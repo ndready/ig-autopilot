@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-07",
+  "time": "19:30",
+  "format": "reel",
+  "topic": "First $1,000 for people paid monthly",
+  "angle": "Fix broke-by-the-20th with a payday-first habit. Day-of-payday transfer of a small fixed amount (e.g. $50) into a separate account, then live on the rest. Show a simple timeline to $1,000 using round example numbers (e.g. $50 a month is $600 a year, so $1,000 needs a bigger or faster start). Be honest that it's slow at first and show how to speed it up.",
+  "pillar": "teach",
+  "hook_formula": "#10 If This, Then Watch",
+  "hook": "Paid monthly but broke by the 20th? Watch this.",
+  "source": "Audience pain point (broke before payday), formula from hooks.json example",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "Paid monthly but broke by the 20th? Watch this.",
+      "score": 82
+    },
+    {
+      "formula": "#22 Contrarian Flip",
+      "text": "Budgeting harder won't fix broke by the 20th. Moving $50 on payday will.",
+      "score": 68
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop saving what's left. On payday, save first.",
+      "score": 61
+    }
+  ],
+  "caption": "Broke before payday isn't a willpower problem. It's an order problem.\n\nMove $50 the day your salary lands, into a separate account. Then live on the rest.\n\nIt's slow at first. $50 a month is $600 a year, so $1,000 takes about 20 months. At $100 a month it's 10. Start small, raise it when you can.\n\nComment TRACKER and I'll send you the free 1-page tracker.\n\n#savingmoney #moneyhabits #paydayroutine #emergencyfund #budgetingforbeginners",
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "scheduled_at": "2026-12-07T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "t": 0,
+      "line": "Paid monthly but broke by the 20th? Watch this.",
+      "text": "Broke by the 20th?",
+      "cta": false
+    },
+    {
+      "t": 3,
+      "line": "Here's the fix. On payday, move $50 out before you spend anything.",
+      "text": "Payday: move $50 first",
+      "cta": false
+    },
+    {
+      "t": 8,
+      "line": "Put it in a separate account. Then live on the rest.",
+      "text": "Separate account. Live on the rest.",
+      "cta": false
+    },
+    {
+      "t": 12,
+      "line": "Honest bit: $50 a month is $600 a year. So $1,000 takes about 20 months.",
+      "text": "$50 a month = 20 months to $1,000",
+      "cta": false
+    },
+    {
+      "t": 17,
+      "line": "Move $100 instead and it's 10 months. Raise it whenever you can.",
+      "text": "$100 a month = 10 months",
+      "cta": false
+    },
+    {
+      "t": 21,
+      "line": "Comment TRACKER and I'll send you the free one-page tracker.",
+      "text": "Comment TRACKER for the free tracker",
+      "cta": true
+    }
+  ],
+  "cover_text": "Broke by the 20th?",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T21:30:00-05:00",
+    "status": "queued"
+  }
+}

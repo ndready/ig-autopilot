@@ -1,0 +1,78 @@
+{
+  "posts": [
+    {
+      "date": "2026-12-02",
+      "time": "19:30",
+      "format": "reel",
+      "topic": "Buy-now-pay-later creep",
+      "angle": "Show how several small BNPL plans stack into one big monthly hit. Use a clearly labelled hypothetical, e.g. three $25 instalments across three stores. Give one rule: if you can't pay it today, wait until payday. No personal results claimed.",
+      "pillar": "teach",
+      "hook_formula": 3,
+      "hook": "We need to talk about buy-now-pay-later.",
+      "source": "Outlier remix (92.9x): 'we need to talk about financial frauds', adapted to BNPL"
+    },
+    {
+      "date": "2026-12-03",
+      "time": "12:00",
+      "format": "carousel",
+      "topic": "Resetting after a bad spending week",
+      "angle": "One bad week doesn't wreck the month. Slides: the myth that you've blown it, what actually matters (the next payday), then a 3-step reset: move a small fixed amount to savings first, set a safe-to-spend number, carry on. End with the TRACKER soft CTA.",
+      "pillar": "teach",
+      "hook_formula": 22,
+      "hook": "One bad week of spending doesn't matter. Your next payday does.",
+      "source": "Outlier remix (138x): 'what happens on a random week doesn't matter'"
+    },
+    {
+      "date": "2026-12-04",
+      "time": "18:00",
+      "format": "reel",
+      "topic": "One page instead of a budgeting app",
+      "angle": "Cold, dry-humour demo of the free 1-page tracker with five blanks: income, bills, savings, fun, safe-to-spend. Aimed at people who tried apps and quit. Spoken CTA: comment TRACKER. Caption: 'Free 1-page tracker, link in bio'.",
+      "pillar": "offer",
+      "hook_formula": 4,
+      "hook": "Your budgeting app would be so mad about this one page.",
+      "source": "Outlier remix (21x): 'he would be so mad if he knew'"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "10:00",
+      "format": "carousel",
+      "topic": "Guilt-free spending: dinner out that's already in the plan",
+      "angle": "Relatable walk through an illustrative $2,100 month (labelled as an example) with a fun line already budgeted, so the dinner out brings no guilt. Show the boundary: fun money is capped, and savings come out first. The owner can swap in a real story before posting.",
+      "pillar": "story",
+      "hook_formula": 20,
+      "hook": "No regrets about that dinner out. It was already in the plan.",
+      "source": "Outlier remix (768x): 'no regrets about the work I've gotten done'"
+    },
+    {
+      "date": "2026-12-07",
+      "time": "19:30",
+      "format": "reel",
+      "topic": "First $1,000 for people paid monthly",
+      "angle": "Fix broke-by-the-20th with a payday-first habit. Day-of-payday transfer of a small fixed amount (e.g. $50) into a separate account, then live on the rest. Show a simple timeline to $1,000 using round example numbers (e.g. $50 a month is $600 a year, so $1,000 needs a bigger or faster start). Be honest that it's slow at first and show how to speed it up.",
+      "pillar": "teach",
+      "hook_formula": 10,
+      "hook": "Paid monthly but broke by the 20th? Watch this.",
+      "source": "Audience pain point (broke before payday), formula from hooks.json example"
+    }
+  ],
+  "engage": [
+    {
+      "username": "herfirst100k",
+      "role": "reach",
+      "why": "Same savings-focused audience. Reply with useful comments on their posts about starting small."
+    },
+    {
+      "username": "humphreytalks",
+      "role": "reach",
+      "why": "Money content with an audience that overlaps ours. Comment early on new posts."
+    },
+    {
+      "username": "thebudgetmom",
+      "role": "peer",
+      "why": "Budgeting audience that has probably tried apps. Reply to questions, and watch comment threads for people who look like our buyers."
+    }
+  ],
+  "notes": "Only three approved handles were given, so the list has three accounts instead of ten, and none are tagged as buyers. Follower counts weren't provided, so roles are best guesses and should be checked. Mix is 3 teach, 1 story, 1 offer, which is 60/20/20 and as close to 60/25/15 as five slots allow. No two consecutive posts share a hook formula (3, 22, 4, 20, 10). The outlier remixes are the BNPL, bad-week, budgeting-app and no-regrets hooks. Formula 13 (the $100K to $1M outlier) was skipped because it needs real personal numbers we don't have. Recent performance data has no formats, hook formulas or saves, and the captions are unrelated travel hashtags, so no performance signal could be drawn. Treat this week as a baseline and track saves and shares per hook formula for the next audit. Every number in the scripts must be labelled as an example, not a personal result.",
+  "week_start": "2026-12-01"
+}

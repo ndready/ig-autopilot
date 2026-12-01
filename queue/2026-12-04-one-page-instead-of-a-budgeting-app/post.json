@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-04",
+  "time": "18:00",
+  "format": "reel",
+  "topic": "One page instead of a budgeting app",
+  "angle": "Cold, dry-humour demo of the free 1-page tracker with five blanks: income, bills, savings, fun, safe-to-spend. Aimed at people who tried apps and quit. Spoken CTA: comment TRACKER. Caption: 'Free 1-page tracker, link in bio'.",
+  "pillar": "offer",
+  "hook_formula": 4,
+  "hook": "Your budgeting app would be so mad about this one page.",
+  "source": "Outlier remix (21x): 'he would be so mad if he knew'",
+  "hook_score": 76,
+  "hooks": [
+    {
+      "formula": 4,
+      "text": "Your budgeting app would be so mad about this one page.",
+      "score": 76,
+      "breakdown": "specific 18, gap 18, speed 18, fit 13, native 9"
+    },
+    {
+      "formula": 10,
+      "text": "If you quit budgeting apps by week two, watch this.",
+      "score": 73,
+      "breakdown": "specific 18, gap 14, speed 18, fit 14, native 9"
+    },
+    {
+      "formula": 18,
+      "text": "This one page shows your safe-to-spend number.",
+      "score": 74,
+      "breakdown": "specific 22, gap 12, speed 18, fit 15, native 7"
+    }
+  ],
+  "caption": "Quit your budgeting app after two weeks? This one page is easier to keep.\n\nFive blanks: income, bills, savings, fun, safe-to-spend.\n\nNo bank login, no subscription. And yes, there's a fun line on purpose. You're allowed to enjoy your money.\n\nOnce bills and savings are covered, safe-to-spend is what you can use this month without the guilt. Handy if you're broke before payday.\n\nFree 1-page tracker, link in bio\n\n#budgeting #moneyhabits #savemoney #emergencyfund",
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "scheduled_at": "2026-12-04T18:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "t": 0,
+      "line": "Your budgeting app would be so mad about this one page.",
+      "text": "App vs. one page",
+      "cta": false
+    },
+    {
+      "t": 3,
+      "line": "No bank login. No reminders. No subscription. Just five blanks.",
+      "text": "No login. No reminders. Five blanks.",
+      "cta": false
+    },
+    {
+      "t": 8,
+      "line": "Income. Bills. Savings. Fun.",
+      "text": "Income. Bills. Savings. Fun.",
+      "cta": false
+    },
+    {
+      "t": 12,
+      "line": "What's left is your safe-to-spend number. That's the only one you check.",
+      "text": "Last blank: safe-to-spend",
+      "cta": false
+    },
+    {
+      "t": 17,
+      "line": "Your app will be fine. Probably.",
+      "text": "Your app will be fine.",
+      "cta": false
+    },
+    {
+      "t": 20,
+      "line": "Comment TRACKER and I'll send you the free page.",
+      "text": "Comment TRACKER. It's free.",
+      "cta": true
+    }
+  ],
+  "cover_text": "One page. Five blanks.",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-04T20:00:00-05:00",
+    "status": "queued"
+  }
+}
