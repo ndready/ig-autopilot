@@ -68,7 +68,8 @@ def run(cfg, task, skills, user, fixture=None, max_tokens=8000):
             last = r.text
             time.sleep(10 * (attempt + 1))
             continue
-        r.raise_for_status()
+        if r.status_code >= 400:
+            raise RuntimeError(f"llm[{task}] HTTP {r.status_code}: {r.text[:500]}")
         text = "".join(b.get("text", "") for b in r.json()["content"] if b.get("type") == "text")
         try:
             out = _extract_json(text)
