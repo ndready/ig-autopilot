@@ -15,7 +15,7 @@ jobs:
           mkdir -p _site && cp -r queue _site/ 2>/dev/null || mkdir -p _site/queue
           touch _site/.nojekyll && echo "ig-autopilot media" > _site/index.html
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with: { path: _site }
       - id: d
         uses: actions/deploy-pages@v4

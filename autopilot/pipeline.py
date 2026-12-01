@@ -10,6 +10,13 @@ from .humanizer import humanize
 from .ig import IG, IGError
 
 HOOKS = ("ig-reel", ["hooks.json"])
+
+
+def _formula_id(v):
+    """Models sometimes return '#22 Contrarian Flip' instead of 22."""
+    import re as _re
+    m = _re.search(r"\d+", str(v or ""))
+    return int(m.group(0)) if m else v
 DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 
 
@@ -177,7 +184,8 @@ def generate(cfg, plan_obj, only=None):
         cap, rep = humanize(out.get("caption", ""))
         tags = " ".join(out.get("hashtags", [])[:5])
         full_caption = (cap + ("\n\n" + tags if tags else ""))[:2200]
-        best = max(out.get("hooks", [{}]), key=lambda h: h.get("score", 0)) if out.get("hooks") else {}
+        best = max(out.get("hooks", [{}]), key=lambda h: h.get("score", 0) or 0) if out.get("hooks") else {}
+        best["formula"] = _formula_id(best.get("formula", spec.get("hook_formula")))
         when = datetime.fromisoformat(f"{spec['date']}T{spec['time']}").replace(tzinfo=tz(cfg))
         post = {**spec, "hook": best.get("text", spec.get("hook")), "hook_formula": best.get("formula", spec.get("hook_formula")),
                 "hook_score": best.get("score"), "hooks": out.get("hooks"), "caption": full_caption,
