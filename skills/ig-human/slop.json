@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "note": "Lexicon for humanize.py. Replacements keep the sentence grammatical. Edit freely.",
+  "invisible": ["​", "‌", "‍", "⁠", "﻿", "­", "᠎", "؜", "‎", "‏"],
+  "spaces": [" ", " ", " ", " "],
+  "punctuation": {"—": ", ", "–": "-", "‘": "'", "’": "'", "“": "\"", "”": "\"", "…": "..."},
+  "replace": {
+    "delve into": "look at", "delve": "dig", "leverage": "use", "utilize": "use", "utilise": "use",
+    "unlock": "get", "unleash": "use", "elevate": "improve", "empower": "help", "seamless": "smooth",
+    "seamlessly": "smoothly", "robust": "solid", "game-changer": "big shift", "game changer": "big shift",
+    "navigate the complexities of": "deal with", "navigate": "handle", "in today's fast-paced world": "these days",
+    "in today's digital age": "now", "it's important to note that": "", "it is important to note that": "",
+    "furthermore": "also", "moreover": "also", "additionally": "also", "embark on": "start",
+    "a testament to": "proof of", "tapestry": "mix", "realm": "world", "landscape": "space",
+    "journey": "path", "transformative": "big", "supercharge": "speed up", "skyrocket": "grow fast",
+    "revolutionize": "change", "revolutionise": "change", "ever-evolving": "changing", "foster": "build",
+    "holistic": "whole", "synergy": "fit", "cutting-edge": "new", "harness": "use", "paramount": "key",
+    "crucial": "key", "pivotal": "key", "boasts": "has", "showcase": "show", "dive into": "get into",
+    "let's dive in": "here's how", "buckle up": "", "without further ado": "", "at the end of the day": "",
+    "in conclusion": "so", "ultimately": "", "whether you're": "if you're"
+  },
+  "banned_openers": ["Are you tired of", "Have you ever wondered", "In a world where", "Imagine a world", "Let's talk about", "Here's the thing"],
+  "bait_closers": ["Thoughts?", "Agree?", "What do you think?", "Let me know in the comments!", "Drop a comment below!"]
+}

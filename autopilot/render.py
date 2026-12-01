@@ -1,0 +1,220 @@
+"""Renders carousel slides (1080x1350), story cards and faceless text reels (1080x1920)."""
+import shutil
+import subprocess
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+from .config import FONTS
+
+W, H = 1080, 1350
+SW, SH = 1080, 1920
+M = 96  # margin
+
+
+def _font(name, size, weight):
+    f = ImageFont.truetype(str(FONTS / f"{name}.ttf"), size)
+    try:
+        axes = f.get_variation_axes()
+        vals = []
+        for a in axes:
+            n = a["name"].decode() if isinstance(a["name"], bytes) else a["name"]
+            if n.lower().startswith("weight"):
+                vals.append(weight)
+            elif n.lower().startswith("optical"):
+                vals.append(min(a["maximum"], max(a["minimum"], size / 2)))
+            else:
+                vals.append(a["default"])
+        f.set_variation_by_axes(vals)
+    except Exception:
+        pass
+    return f
+
+
+def head(size):
+    return _font("Fraunces", size, 650)
+
+
+def body(size, weight=430):
+    return _font("Inter", size, weight)
+
+
+def _wrap(draw, text, font, width):
+    lines = []
+    for para in (text or "").split("\n"):
+        words, cur = para.split(), ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if draw.textlength(t, font=font) <= width:
+                cur = t
+            else:
+                if cur:
+                    lines.append(cur)
+                cur = w
+        lines.append(cur)
+    return lines
+
+
+def _fit(draw, text, maker, width, max_h, start, minimum, spacing=1.12):
+    size = start
+    while size >= minimum:
+        f = maker(size)
+        lines = _wrap(draw, text, f, width)
+        h = int(len(lines) * size * spacing)
+        if h <= max_h:
+            return f, lines, size
+        size -= 4
+    f = maker(minimum)
+    return f, _wrap(draw, text, f, width), minimum
+
+
+def _text(draw, xy, lines, font, size, fill, spacing=1.12):
+    x, y = xy
+    for ln in lines:
+        draw.text((x, y), ln, font=font, fill=fill)
+        y += int(size * spacing)
+    return y
+
+
+def _footer(d, brand, handle, color, w, h, right=None):
+    f = body(30, 520)
+    d.text((M, h - M - 10), f"@{handle}", font=f, fill=color)
+    if right:
+        tw = d.textlength(right, font=f)
+        d.text((w - M - tw, h - M - 10), right, font=f, fill=color)
+
+
+def carousel(post, brand, handle, out_dir):
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    slides = post["slides"]
+    files = []
+    n = len(slides)
+    for i, s in enumerate(slides, 1):
+        kind = s.get("kind", "body")
+        dark = kind in ("cover", "cta")
+        bg, fg = (brand["ink"], brand["paper"]) if dark else (brand["paper"], brand["ink"])
+        img = Image.new("RGB", (W, H), bg)
+        d = ImageDraw.Draw(img)
+        tw = W - 2 * M
+        if kind == "cover":
+            d.rectangle([M, M + 20, M + 120, M + 32], fill=brand["accent"])
+            f, lines, sz = _fit(d, s["title"], head, tw, 700, 128, 64, 1.06)
+            y = _text(d, (M, 300), lines, f, sz, fg, 1.06)
+            if s.get("sub"):
+                fb, lb, szb = _fit(d, s["sub"], lambda z: body(z, 450), tw, 220, 46, 32, 1.3)
+                _text(d, (M, y + 50), lb, fb, szb, brand["soft"], 1.3)
+            _footer(d, brand, handle, brand["soft"], W, H, "swipe  →")
+        elif kind == "cta":
+            f, lines, sz = _fit(d, s["title"], head, tw, 420, 96, 56, 1.08)
+            y = _text(d, (M, 360), lines, f, sz, fg, 1.08)
+            d.rectangle([M, y + 40, M + 120, y + 52], fill=brand["accent"])
+            if s.get("body"):
+                fb, lb, szb = _fit(d, s["body"], lambda z: body(z, 450), tw, 360, 44, 30, 1.35)
+                _text(d, (M, y + 100), lb, fb, szb, brand["soft"], 1.35)
+            _footer(d, brand, handle, brand["soft"], W, H, "save this")
+        else:
+            badge = s.get("n") or f"{i - 1}/{n - 2}"
+            fbad = body(34, 650)
+            bw = d.textlength(badge, font=fbad) + 48
+            d.rounded_rectangle([M, M, M + bw, M + 66], radius=33, fill=brand["accent"])
+            d.text((M + 24, M + 13), badge, font=fbad, fill=brand["paper"])
+            f, lines, sz = _fit(d, s.get("title", ""), head, tw, 420, 104, 54, 1.08)
+            th = int(len(lines) * sz * 1.08)
+            fb = lb = None
+            bh = 0
+            if s.get("body"):
+                fb, lb, szb = _fit(d, s["body"], lambda z: body(z, 430), tw, 560, 56, 32, 1.4)
+                bh = 56 + int(len(lb) * szb * 1.4)
+            top, bottom = M + 120, H - M - 120
+            y = max(top, top + (bottom - top - th - bh) // 2 - 40)
+            y = _text(d, (M, y), lines, f, sz, fg, 1.08)
+            if lb:
+                _text(d, (M, y + 56), lb, fb, szb, fg, 1.4)
+            # progress bar
+            d.rectangle([M, H - M - 60, W - M, H - M - 56], fill=brand["soft"])
+            d.rectangle([M, H - M - 60, M + int((W - 2 * M) * i / n), H - M - 56], fill=brand["accent"])
+            _footer(d, brand, handle, brand["ink"], W, H)
+        p = out / f"slide_{i:02d}.png"
+        img.save(p, optimize=True)
+        files.append(p.name)
+    # carousel API wants JPEG-friendly images; PNG is accepted for image_url but JPEG is safest
+    jpgs = []
+    for fn in files:
+        im = Image.open(out / fn).convert("RGB")
+        jp = fn.replace(".png", ".jpg")
+        im.save(out / jp, quality=92)
+        jpgs.append(jp)
+        (out / fn).unlink()
+    return jpgs
+
+
+def story_card(title, kicker, brand, handle, path):
+    img = Image.new("RGB", (SW, SH), brand["ink"])
+    d = ImageDraw.Draw(img)
+    tw = SW - 2 * M
+    fk = body(40, 600)
+    d.text((M, 380), kicker.upper(), font=fk, fill=brand["accent"])
+    f, lines, sz = _fit(d, title, head, tw, 900, 120, 64, 1.06)
+    y = _text(d, (M, 470), lines, f, sz, brand["paper"], 1.06)
+    d.rectangle([M, y + 50, M + 120, y + 62], fill=brand["accent"])
+    fb = body(40, 480)
+    d.text((M, y + 110), "New on the feed. Tap the profile.", font=fb, fill=brand["soft"])
+    d.text((M, SH - 260), f"@{handle}", font=body(36, 560), fill=brand["soft"])
+    img.save(path, quality=92)
+    return Path(path).name
+
+
+def _reel_frame(text, brand, handle, path, first=False, cta=False):
+    bg = brand["accent"] if cta else (brand["ink"] if first else brand["paper"])
+    fg = brand["paper"] if (first or cta) else brand["ink"]
+    img = Image.new("RGB", (SW, SH), bg)
+    d = ImageDraw.Draw(img)
+    tw = SW - 2 * M
+    maker = head if (first or cta) else (lambda z: _font("Fraunces", z, 560))
+    f, lines, sz = _fit(d, text, maker, tw, 900, 124 if first else 104, 60, 1.08)
+    block = int(len(lines) * sz * 1.08)
+    y0 = (SH - block) // 2 - 80  # keep clear of the bottom UI overlay
+    _text(d, (M, y0), lines, f, sz, fg, 1.08)
+    d.text((M, 300), f"@{handle}", font=body(34, 560), fill=brand["soft"] if (first or cta) else brand["accent"])
+    img.save(path, quality=92)
+
+
+def reel(post, brand, handle, out_dir):
+    """Faceless text reel: one card per beat with crossfades. Returns (video, cover)."""
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    beats = post["beats"]
+    frames, durs = [], []
+    for i, b in enumerate(beats):
+        p = out / f"beat_{i:02d}.jpg"
+        _reel_frame(b.get("text") or b.get("line", ""), brand, handle, p,
+                    first=(i == 0), cta=(i == len(beats) - 1 and b.get("cta", True)))
+        frames.append(p)
+        nxt = beats[i + 1]["t"] if i + 1 < len(beats) else beats[i]["t"] + 4
+        durs.append(max(2.2, float(nxt) - float(b["t"])))
+    cover = out / "cover.jpg"
+    _reel_frame(post.get("cover_text") or beats[0].get("text", ""), brand, handle, cover, first=True)
+    video = out / "reel.mp4"
+    if not shutil.which("ffmpeg"):
+        raise RuntimeError("ffmpeg not found")
+    fade = 0.35
+    cmd = ["ffmpeg", "-y", "-v", "error"]
+    for p, dur in zip(frames, durs):
+        cmd += ["-loop", "1", "-t", f"{dur + fade:.2f}", "-i", str(p)]
+    cmd += ["-f", "lavfi", "-t", f"{sum(durs) + fade:.2f}", "-i", "anullsrc=r=44100:cl=stereo"]
+    parts, offset = [], 0.0
+    for i in range(len(frames)):
+        parts.append(f"[{i}:v]scale={SW}:{SH},setsar=1,fps=30,format=yuv420p[v{i}]")
+    last = "v0"
+    for i in range(1, len(frames)):
+        offset += durs[i - 1]
+        parts.append(f"[{last}][v{i}]xfade=transition=fade:duration={fade}:offset={offset:.2f}[x{i}]")
+        last = f"x{i}"
+    cmd += ["-filter_complex", ";".join(parts), "-map", f"[{last}]", "-map", f"{len(frames)}:a",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", str(video)]
+    subprocess.run(cmd, check=True)
+    for p in frames:
+        p.unlink()
+    return video.name, cover.name

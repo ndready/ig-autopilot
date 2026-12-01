@@ -1,0 +1,37 @@
+name: weekly - plan, write, render
+on:
+  schedule:
+    - cron: "0 13 * * 0"        # Sunday 13:00 UTC (20:00 Vietnam), plans Mon-Sun
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "'today' to plan from today, or YYYY-MM-DD. Empty = next Monday"
+        required: false
+        default: ""
+concurrency: { group: autopilot-git, cancel-in-progress: false }
+permissions: { contents: write, issues: write, pages: write, id-token: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      report: ${{ steps.run.outputs.report }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.start }}" ]; then python -m autopilot weekly --start "${{ inputs.start }}"
+          else python -m autopilot weekly; fi
+      - uses: ./.github/actions/commit
+        with: { message: "weekly: plan and queue" }
+      - name: Weekly report as an issue (you get a GitHub notification)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh issue create --title "Week plan $(date -u +%F)" --body-file "${{ steps.run.outputs.report }}"
+  pages:
+    needs: build
+    uses: ./.github/workflows/pages.yml

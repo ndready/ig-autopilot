@@ -1,0 +1,60 @@
+# ig-autopilot configuration. This is the only file you need to edit.
+# Every skill and every automated run reads it.
+
+account:
+  handle: "ndjunior"            # Instagram username without @
+  language: English
+  niche: "Money habits for people in their 20s-30s on an ordinary salary"
+  promise: "Save your first $1,000 without a spreadsheet obsession"
+
+audience:
+  who: "22-35, first or second job, paid monthly, tried budgeting apps and quit"
+  pains: ["broke before payday", "no emergency fund", "guilt about spending", "buy-now-pay-later creep"]
+  wants: ["a simple system", "permission to enjoy money", "visible progress"]
+
+voice:
+  tone: "calm older sibling, plain words, short sentences, a little dry humour"
+  always: ["real numbers", "one idea per post", "contractions"]
+  never: ["investment or stock tips", "get-rich claims", "hustle-bro tone", "em dashes", "emojis in hooks", "made-up personal results"]
+
+offer:
+  primary: "Free 1-page budget tracker (link in bio)"
+  cta_keyword: "TRACKER"
+  cta_line: "Free 1-page tracker, link in bio"
+
+# Accounts in the niche. Must be Business or Creator accounts for the API to read them.
+# 8-20 is ideal. These feed /ig-viral (outliers) and the weekly engagement list.
+# Starter list: check each handle in the app and add more of your own.
+# Accounts that the API cannot read are skipped and listed in the weekly report.
+competitors:
+  - "humphreytalks"
+  - "herfirst100k"
+  - "thebudgetmom"
+  - "moneywithkatie"
+
+brand:
+  ink: "#1E2A2F"
+  paper: "#F6F1E7"
+  accent: "#D9573B"
+  soft: "#E8DCC4"
+
+schedule:
+  timezone: "America/New_York"     # audience timezone, posts go out at these local times
+  slots:                           # weekday: [format, "HH:MM"]
+    mon: [reel, "19:30"]
+    tue: [carousel, "12:00"]
+    wed: [reel, "19:30"]
+    thu: [carousel, "12:00"]
+    fri: [reel, "18:00"]
+    sat: [carousel, "10:00"]
+  daily_story: true                # story card teasing each post, 2h after it goes out
+  mix: {teach: 60, story: 25, offer: 15}
+
+automation:
+  auto_publish: true
+  auto_reply: true                 # replies to comments on YOUR posts only (allowed by the API)
+  max_replies_per_run: 15
+  outlier_multiple: 3.0            # a post is an outlier when it beats its account median by this much
+  model: "claude-sonnet-5-5"
+  graph_version: "v25.0"
+  media_base_url: "https://ndready.github.io/ig-autopilot"             # GitHub Pages URL, e.g. https://USER.github.io/ig-autopilot  (set during setup)

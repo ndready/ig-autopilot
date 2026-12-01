@@ -1,0 +1,17 @@
+name: test - dry run (no keys needed)
+on: [workflow_dispatch, pull_request]
+jobs:
+  dry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - run: |
+          export AUTOPILOT_DRY=1 AUTOPILOT_ROOT=$(mktemp -d)
+          cp -r config skills assets autopilot "$AUTOPILOT_ROOT"/
+          sed -i 's#media_base_url: ""#media_base_url: "https://example.github.io/x"#' "$AUTOPILOT_ROOT/config/niche.yaml"
+          cd "$AUTOPILOT_ROOT"
+          AUTOPILOT_NOW=2026-12-06T09:00:00-05:00 python -m autopilot weekly
+          AUTOPILOT_NOW=2026-12-07T19:35:00-05:00 python -m autopilot publish
+          python -m autopilot reply
+          python -m autopilot audit

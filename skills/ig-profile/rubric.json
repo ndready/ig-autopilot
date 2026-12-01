@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "total": 100,
+  "note": "Twelve items. Score honestly: most first-pass profiles land between 30 and 55. Award partial points; never round up.",
+  "items": [
+    {"id": "name_field", "label": "Name field", "points": 12, "full_marks": "Name field is searchable: a short name plus the keyword people search for (e.g. 'Mia | Budgeting for beginners'). Instagram search indexes this field. 30 chars max."},
+    {"id": "bio_first_line", "label": "Bio, first line", "points": 12, "full_marks": "First line says who it helps and the outcome, in under 60 characters. Not a job title, not a quote, not emojis only."},
+    {"id": "bio_rest", "label": "Bio, the rest", "points": 8, "full_marks": "One line of proof (a number or result) and one line telling the visitor what to do next, pointing at the link."},
+    {"id": "pinned_posts", "label": "Pinned posts", "points": 10, "full_marks": "Three posts pinned: best performer, the 'start here' post, and the offer or proof post. None older than 6 months unless still the best."},
+    {"id": "link", "label": "Link", "points": 8, "full_marks": "One link that leads to one action (free resource or product). If a link page is used, the first button is the main offer. Link text in bio matches the destination."},
+    {"id": "highlights", "label": "Highlights", "points": 8, "full_marks": "3-5 highlights named by what the visitor wants (Start here, Free tools, Results, FAQ), consistent covers, none empty or stale."},
+    {"id": "grid_covers", "label": "Grid covers", "points": 8, "full_marks": "Reel covers and carousel first slides are readable at thumbnail size: 3-6 words, same type style, the grid looks like one brand."},
+    {"id": "photo", "label": "Photo", "points": 6, "full_marks": "Face or a single bold mark, high contrast, readable at 110px. Faceless brands: a simple logo mark, not a full wordmark."},
+    {"id": "handle", "label": "Handle", "points": 6, "full_marks": "Pronounceable, no underscores or numbers unless unavoidable, ideally hints at the niche."},
+    {"id": "category", "label": "Category", "points": 6, "full_marks": "Professional account with the most relevant category shown (e.g. 'Education', 'Digital creator'), contact button set."},
+    {"id": "recent_activity", "label": "Recent activity", "points": 10, "full_marks": "Posted at least 3 times in the last 7 days, last post within 48 hours, mix of formats."},
+    {"id": "stories", "label": "Stories", "points": 6, "full_marks": "A story posted in the last 24 hours. Active ring on the profile photo."}
+  ]
+}

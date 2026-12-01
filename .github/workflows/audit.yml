@@ -1,0 +1,27 @@
+name: audit - monthly review and profile score
+on:
+  schedule:
+    - cron: "0 2 1 * *"          # 1st of each month, 09:00 Vietnam
+  workflow_dispatch:
+concurrency: { group: autopilot-git, cancel-in-progress: false }
+permissions: { contents: write, issues: write }
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          pip install -q -r requirements.txt
+          git config user.name "ig-autopilot"; git config user.email "ig-autopilot@users.noreply.github.com"
+      - id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python -m autopilot audit
+      - uses: ./.github/actions/commit
+        with: { message: "audit: monthly learnings" }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh issue create --title "Monthly audit $(date -u +%Y-%m)" --body-file "${{ steps.run.outputs.report }}"

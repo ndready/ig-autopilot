@@ -1,0 +1,38 @@
+name: publish - post what is due
+on:
+  schedule:
+    - cron: "*/30 * * * *"       # every 30 min; posts go out at the slot times in config
+  workflow_dispatch:
+concurrency: { group: autopilot-publish, cancel-in-progress: false }
+permissions: { contents: write, pages: write, id-token: write }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      due: ${{ steps.due.outputs.due }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - id: due
+        run: python -m autopilot due
+  pages:
+    needs: check
+    if: needs.check.outputs.due == 'true'
+    uses: ./.github/workflows/pages.yml
+  publish:
+    needs: [check, pages]
+    if: needs.check.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    concurrency: { group: autopilot-git, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python -m autopilot publish
+      - if: always()
+        uses: ./.github/actions/commit
+        with: { message: "publish: update status" }

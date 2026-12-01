@@ -1,0 +1,21 @@
+name: pages - host media for Instagram
+on:
+  workflow_call:
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ github.ref_name }}" }
+      - run: |
+          git pull -q || true
+          mkdir -p _site && cp -r queue _site/ 2>/dev/null || mkdir -p _site/queue
+          touch _site/.nojekyll && echo "ig-autopilot media" > _site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: d
+        uses: actions/deploy-pages@v4
