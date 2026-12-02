@@ -75,7 +75,12 @@
   "story": {
     "file": "story.jpg",
     "scheduled_at": "2026-12-02T01:37:43-05:00",
-    "status": "queued"
+    "status": "published",
+    "published": {
+      "id": "18151818373568283",
+      "permalink": "https://www.instagram.com/stories/nd.ready/4043159181984728017",
+      "at": "2026-12-02T04:02:44.597035-05:00"
+    }
   },
   "test_run": true,
   "error": "17841400369347046/media: Error validating access token: Session has expired on Tuesday, 01-Dec-26 17:00:00 PST. The current time is Tuesday, 01-Dec-26 22:43:52 PST. (code 190)",

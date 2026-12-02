@@ -33,7 +33,7 @@
     "fixes": []
   },
   "scheduled_at": "2026-12-02T01:37:43-05:00",
-  "status": "error",
+  "status": "published",
   "attempts": 1,
   "slides": [
     {
@@ -109,5 +109,10 @@
     "status": "queued"
   },
   "test_run": true,
-  "error": "17841400369347046/media: Error validating access token: Session has expired on Tuesday, 01-Dec-26 17:00:00 PST. The current time is Tuesday, 01-Dec-26 22:43:53 PST. (code 190)"
+  "error": "17841400369347046/media: Error validating access token: Session has expired on Tuesday, 01-Dec-26 17:00:00 PST. The current time is Tuesday, 01-Dec-26 22:43:53 PST. (code 190)",
+  "published": {
+    "id": "18113243516636489",
+    "permalink": "https://www.instagram.com/p/DgcMDSeDGLM/",
+    "at": "2026-12-02T04:03:29.705323-05:00"
+  }
 }
