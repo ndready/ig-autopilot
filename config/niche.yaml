@@ -59,7 +59,7 @@ schedule:
   mix: {teach: 60, story: 25, offer: 15}
 
 threads:
-  enabled: true
+  enabled: false                   # PAUSED while switching to @onepage.habits
   slots: ["11:00", "19:00"]        # used only when posts_per_day is not set
   posts_per_day: 5                 # organic 1M plan: 5/day for the first 2 weeks...
   ramp_to: 10                      # ...then 10/day
@@ -72,7 +72,7 @@ threads:
   made_with_ai: false              # set true to add Meta's "AI info" label to every post
 
 automation:
-  auto_publish: true
+  auto_publish: false              # PAUSED while switching to @onepage.habits
   auto_reply: true                 # replies to comments on YOUR posts only (allowed by the API)
   max_replies_per_run: 15
   outlier_multiple: 3.0            # a post is an outlier when it beats its account median by this much
