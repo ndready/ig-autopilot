@@ -22,9 +22,11 @@ def plan(slots):
     for i, s in enumerate(slots):
         fmt, topic, angle, fid, hook = TOPICS[i % len(TOPICS)]
         posts.append({"date": s["date"], "time": s["time"], "format": s["format"], "topic": topic,
-                      "angle": angle, "pillar": "teach" if i % 4 else "story", "hook_formula": fid,
+                      "angle": angle, "pillar": ["paycheck_math", "spending_traps", "first_1000", "debt_basics", "guilt_free"][i % 5], "score": 80 + i, "hook_formula": fid,
                       "hook": hook, "source": "outlier remix" if fid in (9, 22) else "audience pain"})
-    return {"posts": posts, "engage": [
+    ideas = [{"idea": t[1] + ": " + t[2], "source": "outlier" if t[3] in (9, 22) else "reddit", "score": 80 + i,
+              "demand": 24, "sendability": 24, "math": 16, "fit": 16} for i, t in enumerate(TOPICS)]
+    return {"ideas": ideas, "posts": posts, "engage": [
         {"username": "humphreytalks", "role": "reach", "why": "same audience, big reach"},
         {"username": "thebudgetmom", "role": "reach", "why": "budgeting-first audience"},
         {"username": "moneywithkatie", "role": "peer", "why": "reply-friendly comment section"},
@@ -40,14 +42,16 @@ def carousel(spec):
         ],
         "slides": [
             {"kind": "cover", "title": spec["hook"], "sub": "One page. Five blanks. Ten minutes on payday."},
-            {"kind": "body", "n": "1/5", "title": "Income", "body": "Write what actually lands in your account, not your salary before tax."},
-            {"kind": "body", "n": "2/5", "title": "Fixed bills", "body": "Rent, phone, insurance, subscriptions. Anything that comes out whether you like it or not."},
-            {"kind": "body", "n": "3/5", "title": "Savings first", "body": "Move it the day you're paid. Even $50. What's left at month end is always zero."},
-            {"kind": "body", "n": "4/5", "title": "Fun money", "body": "A fixed amount you can spend with zero guilt. This is why people stick to it."},
-            {"kind": "body", "n": "5/5", "title": "Safe-to-spend", "body": "Income minus the first three, minus fun. Divide by days to payday. That's your number."},
-            {"kind": "cta", "title": "Save this for payday.", "body": "Want the printable version? Free 1-page tracker, link in bio."},
+            {"kind": "body", "n": "1/6", "title": "Why apps fail", "body": "They want every coffee logged. You quit by week 3."},
+            {"kind": "body", "n": "2/6", "title": "Income", "body": "Write what lands. Say $2,400 a month, not your salary before tax."},
+            {"kind": "body", "n": "3/6", "title": "Fixed bills", "body": "Rent, phone, insurance. Say $1,500. They leave no matter what."},
+            {"kind": "body", "n": "4/6", "title": "Savings first", "body": "Move $200 the day you're paid. What's left at month end is zero."},
+            {"kind": "body", "n": "5/6", "title": "Fun money", "body": "$300 you spend with zero guilt. This is why people stick to it."},
+            {"kind": "body", "n": "6/6", "title": "Safe-to-spend", "body": "$2,400 - $1,500 - $200 - $300 = $400. Divide by 30 days: about $13 a day."},
+            {"kind": "body", "n": "", "title": "The whole page", "body": "Income. Bills. Savings. Fun. One number a day. Screenshot this."},
+            {"kind": "cta", "title": "Save this for payday.", "body": "Send it to the friend who keeps quitting budget apps."},
         ],
-        "caption": "A budget doesn't need 40 categories. Mine has five.\n\nI kept quitting apps because they wanted every coffee logged. This page takes ten minutes on payday and that's it.\n\nIncome, fixed bills, savings first, fun money, and one safe-to-spend number for the rest of the month.\n\nSave this for your next payday. The printable version is free, link in bio.",
+        "caption": "A budget doesn't need 40 categories. Mine has five.\n\nI kept quitting apps because they wanted every coffee logged. This page takes ten minutes on payday and that's it.\n\nIncome, fixed bills, savings first, fun money, and one safe-to-spend number for the rest of the month.\n\nNumbers are examples, not advice. Save this for your next payday.",
         "hashtags": ["#budgeting", "#moneytips", "#savingmoney", "#personalfinance"],
         "alt_text": "Carousel explaining a five-part one-page budget.",
     }
@@ -61,14 +65,15 @@ def reel(spec):
             {"formula": 19, "text": "Do this before your next payday.", "score": 58},
         ],
         "beats": [
-            {"t": 0, "line": spec["hook"], "text": spec["hook"]},
-            {"t": 3, "line": "Because at the end of the month there's nothing left. There never is.", "text": "There's never anything left."},
-            {"t": 7, "line": "So flip it. The day you get paid, move your savings first.", "text": "Payday: savings move first."},
-            {"t": 11, "line": "Then spend the rest however you want. No guilt.", "text": "Then spend the rest. No guilt."},
-            {"t": 15, "line": "Even fifty dollars counts. Comment TRACKER and I'll send the page I use.", "text": "Comment TRACKER for the free page", "cta": True},
+            {"t": 0, "line": "Stop saving what's left at the end of the month.", "text": spec["hook"]},
+            {"t": 3, "line": "Because at the end of the month, there is nothing left. There never is. Rent, food, one dinner out, and it's gone.", "text": "There's never anything left"},
+            {"t": 9, "line": "So flip the order. Say you take home $2,400. The day it lands, move $200 to savings first.", "text": "Payday: $200 moves first"},
+            {"t": 15, "line": "That's $2,400 minus $200. You now live on $2,200, and you never even see the rest.", "text": "$2,400 - $200 = $2,200"},
+            {"t": 21, "line": "Then spend the rest however you want. No guilt, no tracking every coffee.", "text": "Spend the rest. No guilt."},
+            {"t": 26, "line": "Do that for a year and you have $2,400 saved without trying. Send this to the friend who always says next month.", "text": "Send this to that friend", "cta": True},
         ],
         "cover_text": "Stop saving what's left",
-        "caption": "Saving what's left at the end of the month never works, because nothing is left.\n\nFlip the order. The day you're paid, move savings first, even $50. Then spend the rest without the guilt.\n\nComment TRACKER and I'll send the free page I use.",
+        "caption": "Saving what's left at the end of the month never works, because nothing is left.\n\nFlip the order. The day you're paid, move savings first, even $50. Then spend the rest without the guilt.\n\nNumbers are examples, not advice. Follow for one money habit a day.",
         "hashtags": ["#savingmoney", "#budgetingtips", "#moneyhabits"],
     }
 

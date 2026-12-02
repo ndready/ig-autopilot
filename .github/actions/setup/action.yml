@@ -1,5 +1,5 @@
 name: setup
-description: Python, ffmpeg and dependencies
+description: Python, ffmpeg, dependencies and the Kokoro voice model
 runs:
   using: composite
   steps:
@@ -7,9 +7,19 @@ runs:
       with:
         python-version: "3.12"
         cache: pip
+    - name: Cache voice model
+      uses: actions/cache@v4
+      with:
+        path: ~/.cache/kokoro
+        key: kokoro-v1.0
     - shell: bash
       run: |
         sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
         pip install -q -r requirements.txt
+        mkdir -p ~/.cache/kokoro
+        for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+          [ -s ~/.cache/kokoro/$f ] || curl -sfL -o ~/.cache/kokoro/$f \
+            https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f || echo "voice model download failed: $f"
+        done
         git config user.name "ig-autopilot"
         git config user.email "ig-autopilot@users.noreply.github.com"

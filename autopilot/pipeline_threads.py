@@ -22,6 +22,30 @@ def _tcfg(cfg):
     return t
 
 
+def day_slots(t, d):
+    """Posting times for date d. With posts_per_day set, times are spread evenly across the
+    window, ramping from posts_per_day to ramp_to after ramp_after_weeks."""
+    n = t.get("posts_per_day")
+    if not n:
+        return list(t["slots"])
+    if t.get("ramp_to") and t.get("ramp_start"):
+        from datetime import date as _date
+        weeks = (d - _date.fromisoformat(str(t["ramp_start"]))).days // 7
+        if weeks >= int(t.get("ramp_after_weeks", 2)):
+            n = int(t["ramp_to"])
+    n = int(n)
+    h0, m0 = map(int, t.get("window", ["08:00", "22:00"])[0].split(":"))
+    h1, m1 = map(int, t.get("window", ["08:00", "22:00"])[1].split(":"))
+    a, b = h0 * 60 + m0, h1 * 60 + m1
+    step = (b - a) / max(1, n - 1)
+    out = []
+    for i in range(n):
+        m = int(round(a + i * step))
+        m = m - m % 5 + (7 if i % 2 else 3)  # avoid round o'clock times
+        out.append(f"{m // 60:02d}:{m % 60:02d}")
+    return out
+
+
 def _posts():
     out = []
     for f in sorted(TQUEUE.glob("*.json")):
@@ -72,7 +96,7 @@ def week(cfg, start=None):
     slots = []
     for i in range(7):
         d = start + timedelta(days=i)
-        for hm in t["slots"]:
+        for hm in day_slots(t, d):
             when = datetime.fromisoformat(f"{d.isoformat()}T{hm}").replace(tzinfo=tz(cfg))
             taken = any(f.name.startswith(f"{d.isoformat()}-{hm.replace(':', '')}-") for f in TQUEUE.glob("*.json"))
             if when >= tnow + timedelta(minutes=30) and not taken:
@@ -223,7 +247,7 @@ def report_lines(cfg, week_start):
     if not _tcfg(cfg)["enabled"]:
         return []
     posts = [p for p in _posts() if p["date"] >= week_start]
-    lines = ["", "## Threads this week", "", f"{len(posts)} posts queued, 2 a day. Tags rotate; polls and bridge posts included.", "",
+    lines = ["", "## Threads this week", "", f"{len(posts)} posts queued (about {round(len(posts) / 7)} a day). Tags rotate; polls and bridge posts included.", "",
              "| Day | Time | Pillar | Post |", "|---|---|---|---|"]
     for p in posts:
         lines.append(f"| {p['date']} | {p['time']} | {p.get('pillar')} | {p['text'][:90].replace('|', '/')} |")

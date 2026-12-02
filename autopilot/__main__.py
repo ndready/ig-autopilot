@@ -56,6 +56,11 @@ def main(argv=None):
             pipeline.insights(cfg, ig)
         except Exception as e:  # a brand-new account has nothing to read yet
             log(f"insights skipped: {e}")
+        try:
+            from . import learning
+            learning.run(cfg)
+        except Exception as e:
+            log(f"learning skipped: {e}")
         if not a.skip_viral:
             try:
                 pipeline.viral(cfg, ig)
@@ -110,8 +115,8 @@ def main(argv=None):
         if post["format"] == "carousel":
             post["files"] = render.carousel(post, cfg["brand"], cfg["account"]["handle"], d)
         else:
-            v, c = render.reel(post, cfg["brand"], cfg["account"]["handle"], d)
-            post["files"], post["cover"] = [v], c
+            from pathlib import Path
+            post["files"], post["cover"], post["voice"] = pipeline._render_reel(cfg, post, Path(d))
         write_json(a.post, post)
         log(f"rendered {a.post}")
 

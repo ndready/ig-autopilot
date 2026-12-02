@@ -218,3 +218,112 @@ def reel(post, brand, handle, out_dir):
     for p in frames:
         p.unlink()
     return video.name, cover.name
+
+
+# ------------------------------------------------------------------ voiced reels
+TEMPLATES = ("ink", "paper", "accent")
+
+
+def _palette(brand, template):
+    if template == "ink":
+        return {"bg": brand["ink"], "head": brand["paper"], "cap": brand["paper"], "hi": brand["accent"], "dim": brand["soft"]}
+    if template == "accent":
+        return {"bg": brand["accent"], "head": brand["paper"], "cap": brand["paper"], "hi": brand["ink"], "dim": brand["soft"]}
+    return {"bg": brand["paper"], "head": brand["ink"], "cap": brand["ink"], "hi": brand["accent"], "dim": brand["accent"]}
+
+
+def _chunks(words, size=3):
+    """Group words into caption chunks of up to `size`, breaking after punctuation."""
+    out, cur = [], []
+    for i, w in enumerate(words):
+        cur.append(i)
+        if len(cur) >= size or w["word"][-1:] in ".,!?;:":
+            out.append(cur)
+            cur = []
+    if cur:
+        out.append(cur)
+    return out
+
+
+def _voiced_frame(path, pal, handle, headline, chunk_words, active, progress, step_label):
+    img = Image.new("RGB", (SW, SH), pal["bg"])
+    d = ImageDraw.Draw(img)
+    # progress bar (retention cue) + handle
+    d.rectangle([0, 0, SW, 14], fill=pal["dim"])
+    d.rectangle([0, 0, int(SW * progress), 14], fill=pal["hi"])
+    d.text((M, 250), f"@{handle}", font=body(34, 560), fill=pal["dim"])
+    if step_label:
+        f = body(34, 600)
+        tw = d.textlength(step_label, font=f)
+        d.text((SW - M - tw, 250), step_label, font=f, fill=pal["dim"])
+    # headline: readable with sound off
+    f, lines, sz = _fit(d, headline, head, SW - 2 * M, 560, 128, 64, 1.06)
+    _text(d, (M, 420), lines, f, sz, pal["head"], 1.06)
+    # spoken caption chunk, current word highlighted
+    fc = body(76, 760)
+    x, y = M, 1060
+    for i, w in chunk_words:
+        word = w["word"]
+        tw = d.textlength(word + " ", font=fc)
+        if x + tw > SW - M:
+            x, y = M, y + 96
+        if i == active:
+            pad = 10
+            d.rounded_rectangle([x - pad, y - 4, x + d.textlength(word, font=fc) + pad, y + 92], 14, fill=pal["hi"])
+            d.text((x, y), word, font=fc, fill=pal["bg"])
+        else:
+            d.text((x, y), word, font=fc, fill=pal["cap"])
+        x += tw
+    img.save(path, quality=90)
+
+
+def reel_voiced(post, brand, handle, out_dir, timing, wav, template="ink"):
+    """Voiced reel: headline per beat + word-by-word captions synced to the voice-over.
+
+    timing: output of voice.synth(). Returns (video, cover)."""
+    out = Path(out_dir)
+    pal = _palette(brand, template)
+    beats = post["beats"]
+    total = timing["duration"]
+    frames = []  # (path, start)
+    n = 0
+    for bi, (b, tb) in enumerate(zip(beats, timing["beats"])):
+        headline = b.get("text") or ""
+        label = f"{bi + 1}/{len(beats)}" if 0 < bi < len(beats) - 1 else ""
+        words = tb["words"]
+        first_start = 0.0 if bi == 0 else tb["start"]
+        for ci, chunk in enumerate(_chunks(words)):
+            cw = [(i, words[i]) for i in chunk]
+            for k, i in enumerate(chunk):
+                start = words[i]["start"]
+                if bi == 0 and ci == 0 and k == 0:
+                    start = 0.0  # hook on screen from the first frame
+                elif ci == 0 and k == 0:
+                    start = first_start
+                p = out / f"vf_{n:04d}.jpg"
+                _voiced_frame(p, pal, handle, headline, cw, i, min(1.0, start / total), label)
+                frames.append((p, start))
+                n += 1
+    cover = out / "cover.jpg"
+    _voiced_frame(cover, pal, handle, post.get("cover_text") or beats[0].get("text", ""), [], -1, 0.0, "")
+    # concat list with exact durations
+    lst = out / "frames.txt"
+    rows = []
+    for j, (p, s) in enumerate(frames):
+        e = frames[j + 1][1] if j + 1 < len(frames) else total
+        rows.append(f"file '{p.name}'\nduration {max(0.04, e - s):.3f}")
+    rows.append(f"file '{frames[-1][0].name}'")
+    lst.write_text("\n".join(rows) + "\n")
+    video = out / "reel.mp4"
+    if not shutil.which("ffmpeg"):
+        raise RuntimeError("ffmpeg not found")
+    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav),
+           "-vf", f"scale={SW}:{SH},setsar=1,fps=30,format=yuv420p",
+           "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(video)]
+    subprocess.run(cmd, check=True, cwd=str(out))
+    for p, _ in frames:
+        p.unlink()
+    lst.unlink()
+    return video.name, cover.name

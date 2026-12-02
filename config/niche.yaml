@@ -17,10 +17,18 @@ voice:
   always: ["real numbers", "one idea per post", "contractions"]
   never: ["investment or stock tips", "get-rich claims", "hustle-bro tone", "em dashes", "emojis in hooks", "made-up personal results"]
 
+# Traffic first: nothing is sold yet. CTAs ask for saves, sends and follows.
 offer:
-  primary: "Free 1-page budget tracker (link in bio)"
-  cta_keyword: "TRACKER"
-  cta_line: "Free 1-page tracker, link in bio"
+  primary: "None yet (traffic first)"
+  cta_keyword: ""
+  cta_line: "Follow for one money habit a day"
+
+content_pillars: {paycheck_math: 35, spending_traps: 25, first_1000: 15, debt_basics: 15, guilt_free: 10}
+
+tts:                               # voice-over for reels
+  enabled: true
+  voice: "af_heart"                # Kokoro voice (Apache-2.0). Others: af_bella, am_michael, bf_emma
+  speed: 1.08
 
 # Accounts in the niche. Must be Business or Creator accounts for the API to read them.
 # 8-20 is ideal. These feed /ig-viral (outliers) and the weekly engagement list.
@@ -52,9 +60,14 @@ schedule:
 
 threads:
   enabled: true
-  slots: ["11:00", "19:00"]        # audience timezone (schedule.timezone)
+  slots: ["11:00", "19:00"]        # used only when posts_per_day is not set
+  posts_per_day: 5                 # organic 1M plan: 5/day for the first 2 weeks...
+  ramp_to: 10                      # ...then 10/day
+  ramp_start: "2026-12-07"         # week 1 of the ramp
+  ramp_after_weeks: 2
+  window: ["08:00", "22:00"]       # first and last post of the day (audience timezone)
   topic_tags: ["Personal Finance", "Budgeting", "Saving Money", "Money Tips"]
-  mix: {money_math: 4, take: 3, question: 3, poll: 2, bridge: 2}   # per 14 posts
+  mix: {money_math: 4, take: 4, question: 3, poll: 3, bridge: 1}   # ratio; scaled to the number of slots
   auto_reply: true                 # replies under OUR Threads posts only
   made_with_ai: false              # set true to add Meta's "AI info" label to every post
 

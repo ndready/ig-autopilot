@@ -98,7 +98,9 @@ class IG:
                          limit=limit).get("data", [])
 
     def insights(self, media_id, product_type):
-        metrics = ["reach", "saved", "shares", "views", "total_interactions"]
+        metrics = ["reach", "saved", "shares", "views", "total_interactions", "follows", "profile_visits"]
+        if product_type == "REELS":
+            metrics = ["reach", "saved", "shares", "views", "total_interactions", "ig_reels_avg_watch_time"]
         try:
             res = self._req("GET", f"{media_id}/insights", metric=",".join(metrics))
         except IGError:

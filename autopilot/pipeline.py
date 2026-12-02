@@ -110,28 +110,43 @@ def week_slots(cfg, start=None):
 
 
 def plan(cfg, start=None):
+    from . import learning, topics
     start, slots = week_slots(cfg, start)
     own = read_json(DATA / "own_posts.json", {}).get("posts", [])
     outl = read_json(DATA / "outliers.json", {})
     learn = (DATA / "learnings.md").read_text(encoding="utf-8") if (DATA / "learnings.md").exists() else ""
+    lstate = read_json(DATA / "learning.json", {})
     recent = [p["topic"] for p in _queue_posts()][-30:]
     perf = [{k: p.get(k) for k in ("caption", "format", "hook_formula", "reach", "views", "saved", "shares", "like_count", "comments_count")}
             for p in own[:20]]
     for p in perf:
         p["caption"] = (p.get("caption") or "")[:120]
     pool = list(outl.get("accounts", {}).keys()) or cfg.get("competitors", [])
+    reddit = topics.reddit_questions()
+    season = topics.seasonal(start.month)
+    write_json(DATA / "topic_sources.json", {"week": start.isoformat(), "seasonal": season, "reddit": reddit})
     user = (
         f"Plan the week starting {start}. The formats and times are FIXED by these slots:\n{json.dumps(slots)}\n\n"
-        f"Content mix target (%): {cfg['schedule'].get('mix')}\n"
+        "STEP 1 - IDEAS. Collect about 30 candidate ideas from these 4 sources and score each out of 100:\n"
+        "  demand (0-30: outlier multiple or seasonal heat or how often real people ask it), "
+        "sendability (0-30: would someone DM this to a specific friend?), "
+        "math (0-20: has a concrete calculation with example numbers someone can copy today), "
+        "pillar fit (0-20: sits squarely in one content pillar and the 'one page, one habit' positioning).\n"
+        f"  a) Niche outliers (reuse their structure, never their wording): "
+        f"{json.dumps([{k: o.get(k) for k in ('formula_id', 'hook', 'your_version', 'multiple')} for o in outl.get('outliers', [])], ensure_ascii=False)}\n"
+        f"  b) Seasonal moments this month: {season}\n"
+        f"  c) Real questions this week on Reddit: {json.dumps([r['title'] for r in reddit][:30], ensure_ascii=False)}\n"
+        f"  d) Our winners to remix (2 new versions each: new hook, other format): {json.dumps(lstate.get('remix', []), ensure_ascii=False)}\n"
+        f"     Threads posts that won on replies: {json.dumps(read_json(DATA / 'threads_winners.json', {}).get('winners', []), ensure_ascii=False)}\n"
+        "STEP 2 - PICK. Fill each slot with the highest-scoring ideas (score >= 75 only), spread across pillars.\n\n"
+        f"Content pillars and target share (%): {cfg.get('content_pillars')}\n"
+        f"Paused hook formulas (do not use): {learning.banned_formulas()}\n"
         f"Topics already used recently (do not repeat): {recent}\n"
         f"Our recent performance: {json.dumps(perf, ensure_ascii=False)}\n"
         f"Learnings from the last audit:\n{learn or '(none yet)'}\n"
-        f"Outliers in the niche (reuse at least two hook structures): "
-        f"{json.dumps([{k: o.get(k) for k in ('formula_id', 'hook', 'your_version', 'multiple')} for o in outl.get('outliers', [])], ensure_ascii=False)}\n"
-        f"Hooks that already won on our Threads (replies) - turn at least one into this week's carousel or reel: "
-        f"{json.dumps(read_json(DATA / 'threads_winners.json', {}).get('winners', []), ensure_ascii=False)}\n"
         f"Accounts you may pick for engagement (ONLY these handles): {pool}\n\n"
-        "Return JSON: {\"posts\": [{\"date\", \"time\", \"format\", \"topic\", \"angle\", \"pillar\" (teach|story|offer), "
+        "Return JSON: {\"ideas\": [{\"idea\", \"source\" (outlier|seasonal|reddit|remix), \"score\", \"demand\", \"sendability\", \"math\", \"fit\"}], "
+        "\"posts\": [{\"date\", \"time\", \"format\", \"topic\", \"angle\", \"pillar\", \"score\", "
         "\"hook_formula\" (int), \"hook\", \"source\"}], \"engage\": [{\"username\", \"role\" (reach|peer|buyer), \"why\"}], "
         "\"notes\"}. One post per slot, same order."
     )
@@ -149,9 +164,51 @@ def plan(cfg, start=None):
 
 
 # ------------------------------------------------------------------ generate + render
+def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
+    brief = json.dumps(spec, ensure_ascii=False)
+    rules = (f"\nDo NOT use these paused hook formulas: {banned}." if banned else "")
+    if feedback:
+        rules += ("\n\nYOUR PREVIOUS DRAFT FAILED THE QUALITY GATE. Fix every point and rewrite it fully:\n- "
+                  + "\n- ".join(feedback) + "\nPrevious draft:\n" + json.dumps(previous, ensure_ascii=False)[:6000])
+    cta = cfg["offer"]["cta_line"]
+    if fmt == "carousel":
+        return llm.run(cfg, "carousel", [("ig-carousel", []), ("ig-caption", []), HOOKS],
+                       "Produce this carousel from the weekly plan.\n" + brief +
+                       "\nGenerate 3 cover hooks (different formulas), score them, use the best on the cover. "
+                       "Cover hook: max 10 words with a number or a contrast. 8-10 slides total: cover, 'why it matters', "
+                       "3-6 slides of worked math with example $ numbers, one screenshot-able summary slide, then a CTA slide. "
+                       f"Max 25 words per slide. Grade-6 English. CTA slide: ask to save it, send it to a friend, and: {cta}. "
+                       "Caption: 2-4 short paragraphs, last line 'Numbers are examples, not advice.'" + rules +
+                       "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"kind\" "
+                       "(cover|body|cta), \"n\", \"title\", \"sub\", \"body\"}], \"caption\", \"hashtags\": [...], \"alt_text\"}",
+                       fixture=lambda: fixtures.carousel(spec))
+    return llm.run(cfg, "reel", [("ig-reel", []), ("ig-caption", []), HOOKS],
+                   "Produce this reel from the weekly plan. It is a FACELESS VOICED reel: a calm voice reads each beat's "
+                   "`line`, and the screen shows that beat's `text` as a big headline (sound-off viewers read only `text`).\n" + brief +
+                   "\nRules: 5-7 beats. Voice-over 80-115 words in total (30-45 seconds). Beat 1: `line` opens with the hook, "
+                   "`text` is the hook itself (max 10 words, a number or a contrast). Middle beats: say one worked calculation "
+                   "out loud with example $ numbers. Last beat: loop back to the hook's idea and ask people to send it to a "
+                   "specific friend ('Send this to the friend who...'). Every `text` max 7 words. Plain words, grade 6, contractions. "
+                   f"Caption: 2-4 short paragraphs, then 'Numbers are examples, not advice.' and: {cta}." + rules +
+                   "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"beats\": [{\"line\", \"text\", \"cta\" (bool)}], "
+                   "\"cover_text\", \"caption\", \"hashtags\": [...]}",
+                   fixture=lambda: fixtures.reel(spec))
+
+
+def _template_for(date_str):
+    """Rotate the 3 reel templates so no template appears more than twice a week."""
+    week = datetime.fromisoformat(date_str).isocalendar()[:2]
+    used = [p.get("template") for p in _queue_posts()
+            if p.get("format") == "reel" and datetime.fromisoformat(p["date"]).isocalendar()[:2] == week]
+    counts = {t: used.count(t) for t in render.TEMPLATES}
+    return min(render.TEMPLATES, key=lambda t: (counts[t], render.TEMPLATES.index(t)))
+
+
 def generate(cfg, plan_obj, only=None):
+    from . import learning, quality, voice
     handle = cfg["account"]["handle"]
     brand = cfg["brand"]
+    banned = learning.banned_formulas()
     made = []
     for spec in plan_obj["posts"]:
         if only and spec["date"] != only:
@@ -161,63 +218,82 @@ def generate(cfg, plan_obj, only=None):
             log(f"generate: {d.name} exists, skipping")
             continue
         fmt = spec["format"]
-        brief = json.dumps(spec, ensure_ascii=False)
-        if fmt == "carousel":
-            out = llm.run(cfg, "carousel", [("ig-carousel", []), ("ig-caption", []), HOOKS],
-                          "Produce this carousel from the weekly plan.\n" + brief +
-                          "\nThe planned hook is a starting point: generate 3 cover hooks (different formulas), "
-                          "score them, use the best on the cover. 6-9 slides total: cover, body slides, cta. "
-                          f"CTA slide must use: {cfg['offer']['cta_line']}\n"
-                          "Return JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"kind\" "
-                          "(cover|body|cta), \"n\", \"title\", \"sub\", \"body\"}], \"caption\", \"hashtags\": [...], \"alt_text\"}",
-                          fixture=lambda: fixtures.carousel(spec))
-        elif fmt == "reel":
-            out = llm.run(cfg, "reel", [("ig-reel", []), ("ig-caption", []), HOOKS],
-                          "Produce this reel from the weekly plan. It is a FACELESS text reel: every beat's on-screen "
-                          "`text` (max 8 words) must carry the meaning without audio.\n" + brief +
-                          "\n15-25 seconds, 4-6 beats, last beat is the CTA "
-                          f"(keyword: {cfg['offer']['cta_keyword']}).\n"
-                          "Return JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"beats\": [{\"t\" (seconds), "
-                          "\"line\", \"text\", \"cta\" (bool)}], \"cover_text\", \"caption\", \"hashtags\": [...]}",
-                          fixture=lambda: fixtures.reel(spec))
-        else:
+        if fmt not in ("carousel", "reel"):
             log(f"generate: unknown format {fmt}")
             continue
+        out = _draft(cfg, spec, fmt, banned)
+        best_hook = lambda o: (max(o.get("hooks") or [{}], key=lambda h: h.get("score", 0) or 0) or {}).get("text")
+        ok, fails, qrep = quality.check(fmt, out, best_hook(out))
+        best = (out, fails, qrep)
+        for attempt in range(2):
+            if ok:
+                break
+            log(f"generate: {spec['date']} gate failed ({len(fails)}): {fails}")
+            out = _draft(cfg, spec, fmt, banned, feedback=fails, previous=out)
+            ok, fails, qrep = quality.check(fmt, out, best_hook(out))
+            if len(fails) < len(best[1]):
+                best = (out, fails, qrep)
+        if not ok:
+            out, fails, qrep = best
         cap, rep = humanize(out.get("caption", ""))
         tags = " ".join(out.get("hashtags", [])[:5])
         full_caption = (cap + ("\n\n" + tags if tags else ""))[:2200]
-        best = max(out.get("hooks", [{}]), key=lambda h: h.get("score", 0) or 0) if out.get("hooks") else {}
-        best["formula"] = _formula_id(best.get("formula", spec.get("hook_formula")))
+        best_h = max(out.get("hooks", [{}]), key=lambda h: h.get("score", 0) or 0) if out.get("hooks") else {}
+        best_h["formula"] = _formula_id(best_h.get("formula", spec.get("hook_formula")))
         when = datetime.fromisoformat(f"{spec['date']}T{spec['time']}").replace(tzinfo=tz(cfg))
-        post = {**spec, "hook": best.get("text", spec.get("hook")), "hook_formula": best.get("formula", spec.get("hook_formula")),
-                "hook_score": best.get("score"), "hooks": out.get("hooks"), "caption": full_caption,
+        post = {**spec, "hook": best_h.get("text", spec.get("hook")), "hook_formula": best_h.get("formula", spec.get("hook_formula")),
+                "hook_score": best_h.get("score"), "hooks": out.get("hooks"), "caption": full_caption,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"], "fixes": rep["fixes"]},
-                "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0}
+                "quality": qrep, "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0}
         d.mkdir(parents=True, exist_ok=True)
         if fmt == "carousel":
-            for s in out["slides"]:
+            for s_ in out["slides"]:
                 for k in ("title", "body", "sub"):
-                    if s.get(k):
-                        s[k] = humanize(s[k])[0]
+                    if s_.get(k):
+                        s_[k] = humanize(s_[k])[0]
             post["slides"] = out["slides"]
             post["files"] = render.carousel(post, brand, handle, d)
             cover_title = out["slides"][0]["title"]
         else:
             for b in out["beats"]:
                 b["text"] = humanize(b.get("text", ""))[0]
+                b["line"] = humanize(b.get("line", ""))[0]
             post["beats"] = out["beats"]
-            post["cover_text"] = out.get("cover_text")
-            video, cover = render.reel(post, brand, handle, d)
-            post["files"] = [video]
-            post["cover"] = cover
-            cover_title = post["cover_text"] or post["beats"][0]["text"]
+            post["cover_text"] = out.get("cover_text") or out["beats"][0]["text"]
+            post["files"], post["cover"], post["voice"] = _render_reel(cfg, post, d)
+            cover_title = post["cover_text"]
         if cfg["schedule"].get("daily_story"):
             sf = render.story_card(cover_title, "new " + fmt, brand, handle, d / "story.jpg")
             post["story"] = {"file": sf, "scheduled_at": (when + timedelta(hours=2)).isoformat(), "status": "queued"}
         write_json(d / "post.json", post)
         made.append(d)
-        log(f"generate: {d.name} ({fmt}, hook #{post['hook_formula']} score {post['hook_score']}, human {rep['score']})")
+        log(f"generate: {d.name} ({fmt}, hook #{post['hook_formula']} score {post['hook_score']}, "
+            f"grade {qrep['grade']}, gate {'pass' if not qrep['fails'] else 'FLAGGED ' + str(len(qrep['fails']))})")
     return made
+
+
+def _render_reel(cfg, post, d):
+    """Voiced reel when the TTS model is available, silent text reel otherwise. Returns (files, cover, voice_info)."""
+    from . import voice
+    handle, brand = cfg["account"]["handle"], cfg["brand"]
+    post["template"] = post.get("template") or _template_for(post["date"])
+    vcfg = cfg.get("tts", {})
+    if vcfg.get("enabled", True) and voice.available():
+        try:
+            wav = d / "voice.wav"
+            timing = voice.synth([b["line"] for b in post["beats"]], wav, voice=vcfg.get("voice", "af_heart"),
+                                 speed=float(vcfg.get("speed", 1.08)))
+            video, cover = render.reel_voiced(post, brand, handle, d, timing, wav, post["template"])
+            wav.unlink(missing_ok=True)
+            return [video], cover, {"voice": vcfg.get("voice", "af_heart"), "duration": timing["duration"]}
+        except Exception as e:  # never block a post on TTS
+            log(f"voice failed, falling back to text reel: {e}")
+    t = 0.0
+    for b in post["beats"]:
+        b["t"] = round(t, 1)
+        t += max(2.4, len((b.get("line") or b.get("text") or "").split()) / 2.6)
+    video, cover = render.reel(post, brand, handle, d)
+    return [video], cover, None
 
 
 # ------------------------------------------------------------------ engage list
@@ -244,7 +320,7 @@ def engage(cfg, plan_obj):
 def weekly_report(cfg, plan_obj, items):
     outl = read_json(DATA / "outliers.json", {})
     lines = [f"# Week of {plan_obj['week_start']}", "",
-             "Everything below is generated, rendered and scheduled. Nothing to do except the 10-minute comment round.", "",
+             "Everything below is generated, rendered and scheduled. Optional: the 10-minute comment round.", "",
              "## Scheduled posts", "", "| Day | Time | Format | Hook | Score |", "|---|---|---|---|---|"]
     for p in sorted(_queue_posts(), key=lambda x: x["scheduled_at"]):
         if p["date"] >= plan_obj["week_start"]:
@@ -263,7 +339,12 @@ def weekly_report(cfg, plan_obj, items):
         lines += ["", "**Skipped accounts:** " + ", ".join(f"@{s['username']} ({s['reason'][:60]})" for s in outl["skipped"])]
     if plan_obj.get("notes"):
         lines += ["", f"_Planner notes: {plan_obj['notes']}_"]
-    from . import pipeline_threads
+    from . import learning, pipeline_threads
+    lines += learning.report_lines()
+    ideas = sorted(plan_obj.get("ideas", []), key=lambda i: -(i.get("score") or 0))[:10]
+    if ideas:
+        lines += ["", "## Top ideas this week (score /100)", "", "| Score | Source | Idea |", "|---|---|---|"]
+        lines += [f"| {i.get('score')} | {i.get('source')} | {(i.get('idea') or '')[:90]} |" for i in ideas]
     lines += pipeline_threads.report_lines(cfg, plan_obj["week_start"])
     path = REPORTS / f"week-{plan_obj['week_start']}.md"
     path.parent.mkdir(parents=True, exist_ok=True)
