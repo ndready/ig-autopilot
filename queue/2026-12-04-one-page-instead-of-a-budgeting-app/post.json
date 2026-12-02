@@ -36,7 +36,7 @@
     "fixes": []
   },
   "scheduled_at": "2026-12-04T18:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "beats": [
     {
@@ -84,6 +84,7 @@
   "story": {
     "file": "story.jpg",
     "scheduled_at": "2026-12-04T20:00:00-05:00",
-    "status": "queued"
-  }
+    "status": "cancelled"
+  },
+  "cancel_reason": "switched to @onepage.habits"
 }

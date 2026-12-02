@@ -98,10 +98,11 @@ def week_slots(cfg, start=None):
         days_ahead = (7 - t.weekday()) % 7 or 7  # next Monday
         start = (t + timedelta(days=days_ahead)).date()
     slots = []
+    taken = {p["date"] for p in _queue_posts() if p.get("status") != "cancelled"}
     for i in range(7):
         d = start + timedelta(days=i)
         s = cfg["schedule"]["slots"].get(DAYS[d.weekday()])
-        if s:
+        if s and d.isoformat() not in taken:
             when = datetime.fromisoformat(f"{d.isoformat()}T{s[1]}").replace(tzinfo=tz(cfg))
             if when < t + timedelta(hours=1):
                 continue  # too late to schedule this slot
