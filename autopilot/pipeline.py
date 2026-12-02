@@ -515,7 +515,38 @@ def publish(cfg, ig: IG):
                 p["story"].update(status="error", error=str(e))
             log(f"publish FAILED {kind} {p['_dir'].name}: {e}")
         _save(p)
+    done += crosspost_facebook(cfg)
     return done
+
+
+def crosspost_facebook(cfg, limit=1):
+    """Post published IG reels to the linked Facebook Page as Facebook Reels. Never blocks Instagram."""
+    fbc = cfg.get("facebook") or {}
+    if not fbc.get("enabled"):
+        return []
+    from .fb import FB, FBError
+    fb = FB(cfg)
+    base = cfg["automation"]["media_base_url"].rstrip("/")
+    t = now(cfg)
+    out = []
+    todo = [p for p in _queue_posts() if p["format"] == "reel" and p.get("status") == "published"
+            and p.get("account", cfg["account"]["handle"]) == cfg["account"]["handle"]
+            and not (p.get("facebook") or {}).get("status") in ("published", "skipped")
+            and (p.get("facebook") or {}).get("attempts", 0) < 3
+            and datetime.fromisoformat(p["published"]["at"]) > t - timedelta(days=2)]
+    for p in sorted(todo, key=lambda p: p["published"]["at"])[:limit]:
+        f = p.setdefault("facebook", {})
+        try:
+            res = fb.publish_reel(f"{base}/queue/{p['_dir'].name}/{p['files'][0]}", p["caption"])
+            f.update(status="published", published={**res, "at": now(cfg).isoformat()})
+            out.append(f"facebook:{p['_dir'].name}")
+            log(f"publish: facebook reel {p['_dir'].name} -> {res.get('permalink')}")
+        except (FBError, KeyError, ValueError) as e:
+            f["attempts"] = f.get("attempts", 0) + 1
+            f.update(status="error", error=str(e)[:300])
+            log(f"publish FAILED facebook {p['_dir'].name}: {e}")
+        _save(p)
+    return out
 
 
 # ------------------------------------------------------------------ replies

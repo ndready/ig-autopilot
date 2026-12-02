@@ -85,6 +85,19 @@ def run(cfg, ig: IG):
         return f"carousel slide container {c} FINISHED (not published)"
     _check(res, "instagram carousel upload", carousel_item)
 
+    from .fb import FB
+    fb = FB(cfg)
+
+    def fb_page():
+        me = fb.page()
+        return f"Page '{me.get('name')}' id {me.get('id')} {me.get('link', '')}"
+    _check(res, "facebook page (token)", fb_page)
+
+    def fb_reel_permission():
+        s = fb.start_reel()
+        return f"reel upload session {s.get('video_id')} opened (nothing posted)"
+    _check(res, "facebook reel posting permission", fb_reel_permission)
+
     th = Threads(cfg)
 
     def threads_account():

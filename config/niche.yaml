@@ -34,6 +34,11 @@ tts:                               # voice-over for reels
 # 8-20 is ideal. These feed /ig-viral (outliers) and the weekly engagement list.
 # Starter list: check each handle in the app and add more of your own.
 # Accounts that the API cannot read are skipped and listed in the weekly report.
+# Facebook Page linked to the IG account: every IG reel is cross-posted there as a Facebook Reel.
+facebook:
+  enabled: true
+  page_id: ""          # empty = the Page that owns the token
+
 # Collab partners: finance creators, ideally 10K-200K followers. The weekly report drafts
 # one joint reel idea + an invite DM for 5 of them (you send it; nothing is sent automatically).
 collab_targets: []
