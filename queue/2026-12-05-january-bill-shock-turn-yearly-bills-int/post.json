@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-05",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "January bill shock: turn yearly bills into a monthly number",
+  "angle": "Divide each yearly bill by 12 and set that amount aside each month. Example: a $600 bill / 12 = $50 a month. Slides walk through listing the bills, doing the division, and adding up the monthly total.",
+  "pillar": "paycheck_math",
+  "score": 89,
+  "hook_formula": 13,
+  "hook": "$600 bill in January? Make it $50 a month.",
+  "source": "seasonal",
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$600 bill in January? Make it $50 a month.",
+      "score": 85
+    },
+    {
+      "formula": "#7 Wrong Way, Right Way",
+      "text": "Wrong: one $600 hit. Right: $50 a month.",
+      "score": 78
+    },
+    {
+      "formula": "#19 The Deadline",
+      "text": "Do this before January bills land all at once.",
+      "score": 73
+    }
+  ],
+  "caption": "Yearly bills feel like a surprise. They're really just a date you forgot to plan for.\n\nHere's the fix. Take each yearly bill, divide it by 12, and set that amount aside every month. A $600 car insurance bill becomes $50 a month.\n\nAdd up all your yearly bills and you get one monthly number. In this example, it's $83. Move it to a separate savings account on payday. That's a sinking fund, a small pot you fill a bit at a time, and it takes the shock out of January.\n\nSave this post so you've got the formula when you sit down with your bills.\nNumbers are examples, not advice.\n\n#moneyhabits #sinkingfund #budgetingtips #personalfinance #savingmoney",
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.7,
+    "hook_words": 9,
+    "numbers": 42,
+    "humanizer": 84,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-05T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "slides": [
+    {
+      "kind": "cover",
+      "n": "",
+      "title": "$600 bill in January? Make it $50 a month.",
+      "sub": "Turn yearly bills into one monthly number.",
+      "body": ""
+    },
+    {
+      "kind": "body",
+      "n": "",
+      "title": "Why January hurts",
+      "sub": "",
+      "body": "Yearly bills don't care that you're paid monthly. They land in one lump, and your balance takes the hit."
+    },
+    {
+      "kind": "body",
+      "n": "1/4",
+      "title": "Step 1: List yearly bills",
+      "sub": "",
+      "body": "Only bills you pay once a year. Example: car insurance $600, renters $180, app plan $120, registration $96."
+    },
+    {
+      "kind": "body",
+      "n": "2/4",
+      "title": "Divide each bill by 12",
+      "sub": "",
+      "body": "Take one bill. Divide it by 12. Car insurance: $600 / 12 = $50 a month."
+    },
+    {
+      "kind": "body",
+      "n": "3/4",
+      "title": "Repeat for the rest",
+      "sub": "",
+      "body": "Renters: $180 / 12 = $15. App plan: $120 / 12 = $10. Registration: $96 / 12 = $8."
+    },
+    {
+      "kind": "body",
+      "n": "4/4",
+      "title": "Add up the monthly total",
+      "sub": "",
+      "body": "$50 + $15 + $10 + $8 = $83. That's your monthly number for yearly bills."
+    },
+    {
+      "kind": "body",
+      "n": "",
+      "title": "Move it on payday",
+      "sub": "",
+      "body": "Send $83 to a separate savings account each payday. When the bill comes, the money's already there."
+    },
+    {
+      "kind": "body",
+      "n": "",
+      "title": "Starting late? Use fewer months",
+      "sub": "",
+      "body": "Bill due in 4 months? Divide by 4. $600 / 4 = $150 a month."
+    },
+    {
+      "kind": "body",
+      "n": "",
+      "title": "The cheat sheet",
+      "sub": "",
+      "body": "Yearly bill / 12 = monthly amount. $600 = $50. $180 = $15. $120 = $10. $96 = $8. Total: $83."
+    },
+    {
+      "kind": "cta",
+      "n": "",
+      "title": "Save. Send. Follow.",
+      "sub": "",
+      "body": "Save this post. Send it to a friend who hates surprise bills. Follow for one money habit a day. @onepage.habits"
+    }
+  ],
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T12:00:00-05:00",
+    "status": "queued"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-04",
+  "time": "18:00",
+  "format": "reel",
+  "topic": "Holiday gift budget: one total, divided by names",
+  "angle": "Pick the total first, then divide. Example: $240 / 8 people = $30 each. Once it's in the plan, you can buy the gifts without guilt. Body shows the three-step page: total, names, per-person number.",
+  "pillar": "guilt_free",
+  "score": 92,
+  "hook_formula": 20,
+  "hook": "You're allowed to buy gifts, but pick the total first.",
+  "source": "seasonal",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to buy gifts, but pick the total first.",
+      "score": 82
+    },
+    {
+      "formula": "#13 Before And After",
+      "text": "$240 for 8 people. $30 each. No guilt.",
+      "score": 76
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop buying gifts first. Pick the total instead.",
+      "score": 71
+    }
+  ],
+  "caption": "Gift guilt usually comes from not having a number, not from the gifts.\n\nPick one total first. Say $240. List your names. Say eight people. Divide it out and you get $30 each.\n\nFound a $22 gift? That leaves $8 spare. You're spending on purpose, not by accident.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#holidaybudget #giftbudget #moneyhabits #budgetingtips #savingmoney",
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 81,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-04T18:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "You're allowed to buy gifts, but pick the total first.",
+      "text": "You're allowed to buy gifts, but pick the total first",
+      "cta": false
+    },
+    {
+      "line": "Most of us buy first, then dread the card bill in January.",
+      "text": "Buying first is the trap",
+      "cta": false
+    },
+    {
+      "line": "Step one. Pick one total. Say it's $240. That's your whole gift pot.",
+      "text": "Step 1: pick one total, $240",
+      "cta": false
+    },
+    {
+      "line": "Step two. List every name. Say you've got eight people.",
+      "text": "Step 2: list names. 8 people",
+      "cta": false
+    },
+    {
+      "line": "Step three. Divide. Two hundred forty dollars split eight ways is thirty dollars each.",
+      "text": "$240 ÷ 8 = $30 each",
+      "cta": false
+    },
+    {
+      "line": "Found a $22 gift? Great. You've got $8 left for wrapping paper or a card.",
+      "text": "$30 - $22 = $8 left",
+      "cta": false
+    },
+    {
+      "line": "So you're allowed to buy gifts. The total just keeps it calm. Send this to the friend who panics every December.",
+      "text": "Send it to the friend who panics",
+      "cta": true
+    }
+  ],
+  "cover_text": "Gift budget in 3 steps",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 31.897
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-04T20:00:00-05:00",
+    "status": "queued"
+  }
+}

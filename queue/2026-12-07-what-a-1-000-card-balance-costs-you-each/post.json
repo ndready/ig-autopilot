@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-07",
+  "time": "19:30",
+  "format": "reel",
+  "topic": "What a $1,000 card balance costs you each month",
+  "angle": "At 24% APR, $1,000 x 0.24 / 12 = about $20 a month in interest, before you pay off any of the balance. Show the one-line calculation on screen, then the 'pay a bit more than the minimum' fix. Use your real card's APR, not 24%.",
+  "pillar": "debt_basics",
+  "score": 86,
+  "hook_formula": 10,
+  "hook": "If you carry a $1,000 card balance, watch this.",
+  "source": "outlier",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "If you carry a $1,000 card balance, watch this.",
+      "score": 84
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you a $1,000 balance costs $20 a month.",
+      "score": 78
+    },
+    {
+      "formula": "#13 Before And After",
+      "text": "$1,000 card balance to $20 a month in interest. Here's the math.",
+      "score": 70
+    }
+  ],
+  "caption": "Your card balance has a monthly price tag. Here's how to work it out in one line.\n\nAt 24% APR, a $1,000 balance costs about $20 a month in interest. That's $1,000 x 0.24 / 12. The minimum payment barely beats it.\n\nPay a bit more than the minimum and more of your money goes to the balance, not the bank. Use your real card's APR, not 24%. You'll find it in your card app or on your statement.\n\nSend this to the friend who only pays the minimum.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#creditcarddebt #moneyhabits #debtfree #personalfinance #budgetingtips",
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 9,
+    "numbers": 16,
+    "humanizer": 84,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-07T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "If you carry a $1,000 card balance, watch this.",
+      "text": "Carry a $1,000 card balance? Watch this.",
+      "cta": false
+    },
+    {
+      "line": "At 24% APR, that balance costs you about $20 a month. Just for existing.",
+      "text": "It costs about $20 a month",
+      "cta": false
+    },
+    {
+      "line": "Here's the math. $1,000 times 0.24 is $240 a year. Divide by 12. That's $20.",
+      "text": "$1,000 x 0.24 / 12 = $20",
+      "cta": false
+    },
+    {
+      "line": "Say your minimum payment is $35. About $20 of it is just interest. Only $15 touches the balance.",
+      "text": "$35 minimum: $20 interest, $15 balance",
+      "cta": false
+    },
+    {
+      "line": "Now pay $70 instead. $50 goes to the balance. That's more than three times as much.",
+      "text": "Pay $70: $50 hits the balance",
+      "cta": false
+    },
+    {
+      "line": "Yours might not be 24%. Swap in your own APR.",
+      "text": "Use your real APR",
+      "cta": false
+    },
+    {
+      "line": "A $1,000 balance shouldn't cost $20 a month for nothing. Send this to the friend who only pays the minimum.",
+      "text": "Send this to a friend with a balance",
+      "cta": true
+    }
+  ],
+  "cover_text": "$1,000 balance = $20 a month",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 43.225
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T21:30:00-05:00",
+    "status": "queued"
+  }
+}
