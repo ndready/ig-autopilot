@@ -156,7 +156,7 @@ def plan(cfg, start=None):
     write_json(DATA / "topic_sources.json", {"week": start.isoformat(), "seasonal": season, "reddit": reddit})
     user = (
         f"Plan the week starting {start}. The formats and times are FIXED by these slots:\n{json.dumps(slots)}\n\n"
-        f"STEP 1 - IDEAS. Collect about {max(30, 2 * len(slots))} candidate ideas from these 4 sources and score each out of 100:\n"
+        f"STEP 1 - IDEAS. Collect about {min(40, max(24, 2 * len(slots)))} candidate ideas from these 4 sources and score each out of 100:\n"
         "  demand (0-30: outlier multiple or seasonal heat or how often real people ask it), "
         "sendability (0-30: would someone DM this to a specific friend?), "
         "math (0-20: has a concrete calculation with example numbers someone can copy today), "
@@ -177,12 +177,13 @@ def plan(cfg, start=None):
         f"Our recent performance: {json.dumps(perf, ensure_ascii=False)}\n"
         f"Learnings from the last audit:\n{learn or '(none yet)'}\n"
         f"Accounts you may pick for engagement (ONLY these handles): {pool}\n\n"
+        "Keep every string short (idea and angle: one sentence each). "
         "Return JSON: {\"ideas\": [{\"idea\", \"source\" (outlier|seasonal|reddit|remix), \"score\", \"demand\", \"sendability\", \"math\", \"fit\"}], "
         "\"posts\": [{\"date\", \"time\", \"format\", \"topic\", \"angle\", \"pillar\", \"score\", "
         "\"hook_formula\" (int), \"hook\", \"source\"}], \"engage\": [{\"username\", \"role\" (reach|peer|buyer), \"why\"}], "
         "\"notes\"}. One post per slot, same order."
     )
-    res = llm.run(cfg, "plan", [("ig-plan", []), HOOKS], user, fixture=lambda: fixtures.plan(slots))
+    res = llm.run(cfg, "plan", [("ig-plan", []), HOOKS], user, fixture=lambda: fixtures.plan(slots), max_tokens=16000)
     posts = res.get("posts", [])
     # enforce slots even if the model drifted
     for p, s in zip(posts, slots):

@@ -70,7 +70,17 @@ def run(cfg, task, skills, user, fixture=None, max_tokens=8000):
             continue
         if r.status_code >= 400:
             raise RuntimeError(f"llm[{task}] HTTP {r.status_code}: {r.text[:500]}")
-        text = "".join(b.get("text", "") for b in r.json()["content"] if b.get("type") == "text")
+        j = r.json()
+        text = "".join(b.get("text", "") for b in j["content"] if b.get("type") == "text")
+        if j.get("stop_reason") == "max_tokens" and body["max_tokens"] < 32000:
+            body["max_tokens"] = min(32000, body["max_tokens"] * 2)  # cut off: retry with more room
+            last = f"cut off at max_tokens (blocks: {[b.get('type') for b in j['content']]}, {len(text)} chars)"
+            log(f"llm[{task}] {last}, retrying with {body['max_tokens']}")
+            continue
+        if not text.strip():
+            last = f"empty reply, stop_reason={j.get('stop_reason')}, blocks={[b.get('type') for b in j['content']]}"
+            log(f"llm[{task}] {last}")
+            continue
         try:
             out = _extract_json(text)
             log(f"llm[{task}] ok")
