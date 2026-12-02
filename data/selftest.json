@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T16:42:52.175041-05:00",
+  "at": "2026-12-02T16:45:17.739758-05:00",
   "ok": false,
   "results": [
     {
@@ -12,55 +12,55 @@
       "check": "instagram token + account",
       "ok": true,
       "detail": "@onepage.habits followers 0 media 0",
-      "secs": 0.2
+      "secs": 0.3
     },
     {
       "check": "media hosting (GitHub Pages)",
       "ok": true,
       "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-02-1930-daily-spending-number/reel.mp4 (1495 KB)",
-      "secs": 0.5
+      "secs": 0.2
     },
     {
       "check": "instagram trial reel upload",
       "ok": false,
       "detail": "IGError: 17841411891304923/media: Application does not have permission for this action (code 10)",
-      "secs": 0.6,
+      "secs": 0.3,
       "warn": true
     },
     {
       "check": "instagram reel upload (fallback)",
       "ok": true,
-      "detail": "reel container 18196994302396377 FINISHED (not published); trial slots will post as normal reels",
-      "secs": 33.7
+      "detail": "reel container 18196994497396377 FINISHED (not published); trial slots will post as normal reels",
+      "secs": 50.7
     },
     {
       "check": "instagram carousel upload",
       "ok": true,
-      "detail": "carousel slide container 18196994326396377 FINISHED (not published)",
-      "secs": 4.3
+      "detail": "carousel slide container 18196994536396377 FINISHED (not published)",
+      "secs": 4.6
     },
     {
       "check": "facebook page (token)",
-      "ok": true,
-      "detail": "Page 'Andy Junior' id 29853170517702999 ",
-      "secs": 0.1
+      "ok": false,
+      "detail": "FBError: me: (#100) Tried accessing nonexisting field (category) (code 100)",
+      "secs": 0.2
     },
     {
       "check": "facebook reel posting permission",
       "ok": false,
-      "detail": "FBError: 29853170517702999/video_reels: Unsupported post request. Object with ID '29853170517702999' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100)",
-      "secs": 0.1
+      "detail": "FBError: me: (#100) Tried accessing nonexisting field (category) (code 100)",
+      "secs": 0.2
     },
     {
       "check": "threads token + account",
       "ok": true,
       "detail": "@onepage.habits",
-      "secs": 0.5
+      "secs": 0.9
     },
     {
       "check": "threads post container",
       "ok": true,
-      "detail": "text container 18099953957227615 created (not published)",
+      "detail": "text container 18099954149227615 created (not published)",
       "secs": 2.5
     },
     {
@@ -73,7 +73,7 @@
       "check": "voice-over (Kokoro TTS)",
       "ok": true,
       "detail": "voice ok, 3.2s",
-      "secs": 2.5
+      "secs": 1.9
     }
   ]
 }
