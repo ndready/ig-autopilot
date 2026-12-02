@@ -17,10 +17,12 @@ def run(cfg, ig, th):
     q = sorted([p for p in pipeline._queue_posts() if p.get("status") == "queued" and p.get("account", me) == me],
                key=lambda p: p["scheduled_at"])
     picks = []
+    done_labels = {p["test_run"]["label"] for p in pipeline._queue_posts()
+                   if isinstance(p.get("test_run"), dict) and p.get("status") == "published"}
     for label, ok in (("reel", lambda p: p["format"] == "reel" and not p.get("trial")),
                       ("trial reel", lambda p: p["format"] == "reel" and p.get("trial")),
                       ("carousel", lambda p: p["format"] == "carousel")):
-        p = next((x for x in q if ok(x)), None)
+        p = None if label in done_labels else next((x for x in q if ok(x)), None)
         if p:
             p["test_run"] = {"label": label, "was_scheduled_at": p["scheduled_at"]}
             p["scheduled_at"] = (t - timedelta(minutes=1)).isoformat()
@@ -35,6 +37,13 @@ def run(cfg, ig, th):
 
     tq = sorted([p for p in pipeline_threads._posts() if p.get("status") == "queued"], key=lambda p: p["scheduled_at"])
     seen = set()
+    for p in pipeline_threads._posts():  # a pillar already posted by an earlier test run counts as done
+        if isinstance(p.get("test_run"), dict) and p.get("status") == "published":
+            seen.add(p.get("pillar"))
+        elif isinstance(p.get("test_run"), dict) and p.get("status") == "error":
+            p.update(attempts=0, status="queued")
+            pipeline_threads._save(p)
+            seen.add(p.get("pillar"))
     for p in tq:
         if p.get("pillar") in seen:
             continue

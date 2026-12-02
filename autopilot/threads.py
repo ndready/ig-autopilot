@@ -89,7 +89,8 @@ class Threads:
     def _uid(self):
         return self.uid or self.me()["id"]
 
-    def _publish(self, creation_id, wait_media=False):
+    def _publish(self, creation_id, wait_media=True):
+        # Meta: wait until the container is FINISHED before publishing (text posts too, or code 24)
         if wait_media:
             for _ in range(30):
                 st = self._req("GET", creation_id, fields="status,error_message")
@@ -98,7 +99,14 @@ class Threads:
                 if st.get("status") in ("ERROR", "EXPIRED"):
                     raise ThreadsError(f"container {creation_id}: {st.get('error_message')}")
                 time.sleep(0 if DRY else 5)
-        res = self._req("POST", f"{self._uid()}/threads_publish", creation_id=creation_id)
+        for attempt in range(4):
+            try:
+                res = self._req("POST", f"{self._uid()}/threads_publish", creation_id=creation_id)
+                break
+            except ThreadsError as e:
+                if "code 24" not in str(e) or attempt == 3:
+                    raise
+                time.sleep(0 if DRY else 10 * (attempt + 1))  # not ready yet
         info = self._req("GET", res["id"], fields="permalink")
         return {"id": res["id"], "permalink": info.get("permalink")}
 
@@ -118,7 +126,7 @@ class Threads:
         else:
             p["media_type"] = "TEXT"
         c = self._req("POST", f"{self._uid()}/threads", **p)["id"]
-        return self._publish(c, wait_media=bool(image_url))
+        return self._publish(c)
 
     def my_posts(self, limit=50):
         return self._req("GET", f"{self._uid()}/threads",
