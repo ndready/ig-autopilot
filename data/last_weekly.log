@@ -8,18 +8,51 @@
 [autopilot] topics: r/povertyfinance 429
 [autopilot] topics: r/Frugal 429
 [autopilot] topics: r/budget 429
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/__main__.py", line 152, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/__main__.py", line 80, in main
-    plan = pipeline.plan(cfg, start)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/pipeline.py", line 185, in plan
-    res = llm.run(cfg, "plan", [("ig-plan", []), HOOKS], user, fixture=lambda: fixtures.plan(slots))
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/llm.py", line 84, in run
-    raise RuntimeError(f"llm[{task}] failed: {last}")
-RuntimeError: llm[plan] failed: 
+[autopilot] llm[plan] ok
+[autopilot] plan: 12 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-02 gate failed (1): ['Hook has 11 words; keep it to 10 or fewer.']
+[autopilot] llm[reel] ok
+[0;93m2026-12-02 15:40:17.936901464 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 7 lines, 37.4s
+[autopilot] generate: 2026-12-02-1930-daily-spending-number (reel, hook #10 score 86, grade 1.5, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] voice: 6 lines, 42.1s
+[autopilot] generate: 2026-12-03-0900-december-sale-cap (reel, hook #19 score 78, grade 2.2, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-03-1100-year-end-money-review-in-ten-minutes (carousel, hook #11 score 78, grade 1.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-03 gate failed (2): ['Hook has 11 words; keep it to 10 or fewer.', 'Hook needs a number or a contrast (but/not/never/nobody/stop/instead...).']
+[autopilot] llm[reel] ok
+[autopilot] voice: 7 lines, 34.5s
+[autopilot] generate: 2026-12-03-1930-rent-went-up-rebuild-your-daily-number (reel, hook #14 score 84, grade 0.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-04 gate failed (1): ['Hook has 12 words; keep it to 10 or fewer.']
+[autopilot] llm[reel] ok
+[autopilot] voice: 7 lines, 33.1s
+[autopilot] generate: 2026-12-04-0900-saying-not-this-month-to-a-group-dinner (reel, hook #20 score 77, grade 1.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] voice: 7 lines, 42.8s
+[autopilot] generate: 2026-12-05-0900-where-to-keep-your-first-1-000 (reel, hook #3 score 76, grade 1.7, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] voice: 6 lines, 35.8s
+[autopilot] generate: 2026-12-05-1930-free-shipping-trap (reel, hook #2 score 84, grade 0.8, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-06 gate failed (1): ['Hook has 11 words; keep it to 10 or fewer.']
+[autopilot] llm[reel] ok
+[autopilot] voice: 6 lines, 42.7s
+[autopilot] generate: 2026-12-06-0900-avalanche-vs-snowball (reel, hook #17 score 76, grade 1.5, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] voice: 7 lines, 34.7s
+[autopilot] generate: 2026-12-06-1930-delivery-fees (reel, hook #22 score 84, grade 1.4, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] voice: 7 lines, 36.8s
+[autopilot] generate: 2026-12-07-0900-bonus-or-holiday-cash-split (reel, hook #26 score 77, grade 2.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] voice: 6 lines, 43.8s
+[autopilot] generate: 2026-12-08-0900-bills-by-date-list (reel, hook #18 score 82, grade 0.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] voice: 7 lines, 41.5s
+[autopilot] generate: 2026-12-08-1930-statement-balance-vs-current-balance (reel, hook #3 score 84, grade 3.5, gate pass)
+[autopilot] llm[comments] ok
+[autopilot] llm[collabs] ok

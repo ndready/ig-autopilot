@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "time": "19:30",
+  "format": "reel",
+  "topic": "Free shipping trap",
+  "angle": "Adding $15 to save $7 on shipping costs you $8 more.",
+  "pillar": "spending_traps",
+  "score": 85,
+  "hook_formula": 2,
+  "hook": "Stop spending $15 to save $7 on shipping.",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Stop spending $15 to save $7 on shipping.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Free shipping isn't free. It costs you $8.",
+      "score": 77
+    },
+    {
+      "formula": 10,
+      "text": "If you've ever padded your cart to hit free shipping, watch this.",
+      "score": 66
+    }
+  ],
+  "caption": "That \"free shipping\" bar is built to make you spend more, not less.\n\nHere's the math. Your cart is $35. Free shipping starts at $50, and shipping costs $7. You add a $15 thing you didn't need to skip the fee. You paid $15 to save $7, so you're $8 down.\n\nNext time, check the gap first. If you'd have to buy filler to hit the number, just pay the shipping. Or wait until something real comes up.\n\nSend this to the friend who always adds one more thing to the cart.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #savingmoney #personalfinance #spendingtraps #budgetingtips",
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 8,
+    "numbers": 15,
+    "humanizer": 90,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-05T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Stop spending $15 to save $7 on shipping.",
+      "text": "Stop spending $15 to save $7",
+      "cta": false
+    },
+    {
+      "line": "Say your cart is $35. Free shipping starts at $50. Shipping costs $7.",
+      "text": "Cart $35. Free shipping at $50.",
+      "cta": false
+    },
+    {
+      "line": "So you add a $15 thing you don't even need. Now you've paid $15 to skip a $7 fee.",
+      "text": "Add $15 item. Skip $7 fee.",
+      "cta": false
+    },
+    {
+      "line": "Do the math. $15 minus $7 is $8. You're $8 down, plus you own something you didn't want.",
+      "text": "$15 - $7 = $8 lost",
+      "cta": false
+    },
+    {
+      "line": "Usually it's cheaper to just pay the $7. Or wait until you need something real.",
+      "text": "Pay the $7. Keep the $8.",
+      "cta": false
+    },
+    {
+      "line": "Don't spend $15 to save $7. Send this to the friend who always adds one more thing to the cart.",
+      "text": "Send this to your cart-filler friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Free shipping isn't free",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 35.773
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T21:30:00-05:00",
+    "status": "queued"
+  }
+}

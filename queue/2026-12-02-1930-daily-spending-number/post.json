@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-02",
+  "time": "19:30",
+  "format": "reel",
+  "topic": "Daily spending number",
+  "angle": "$2,400 take-home minus $1,500 bills and $300 savings leaves $600, or $20 a day.",
+  "pillar": "paycheck_math",
+  "score": 86,
+  "hook_formula": 10,
+  "hook": "Paid monthly and broke by the 20th? Watch this.",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Paid monthly and broke by the 20th? Watch this.",
+      "score": 86
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop guessing what you can spend today.",
+      "score": 72
+    },
+    {
+      "formula": "#18 Cold Open Demo",
+      "text": "This one number tells you what you can spend today.",
+      "score": 66
+    }
+  ],
+  "caption": "Your paycheck isn't the problem. Not knowing your daily number is.\n\nSay you take home $2,400. Bills are $1,500 and savings are $300. That leaves $600, which is $20 a day to spend without guilt.\n\nSpend less today and the extra rolls into tomorrow. No spreadsheet, just one number to check each morning.\n\nSend this to the friend who's always broke by the 20th.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #budgetingtips #paycheck #savemoney #personalfinance",
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 9,
+    "numbers": 13,
+    "humanizer": 88,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-02T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Paid monthly and broke by the 20th? Watch this.",
+      "text": "Paid monthly. Broke by the 20th.",
+      "cta": false
+    },
+    {
+      "line": "It happens because a big paycheck feels endless, so you spend like it'll never run out.",
+      "text": "One big paycheck feels endless",
+      "cta": false
+    },
+    {
+      "line": "Say you take home $2,400. Bills are $1,500. Savings are $300.",
+      "text": "$2,400 in. $1,500 bills. $300 saved.",
+      "cta": false
+    },
+    {
+      "line": "That leaves $600 for food, fun, rides, all of it.",
+      "text": "$600 left for everything else",
+      "cta": false
+    },
+    {
+      "line": "Divide $600 by 30 days. That's $20 a day.",
+      "text": "$600 / 30 days = $20",
+      "cta": false
+    },
+    {
+      "line": "Spent $12 today? The extra $8 rolls over to tomorrow. Spent $30? Tomorrow's number shrinks.",
+      "text": "Under budget? It rolls over.",
+      "cta": false
+    },
+    {
+      "line": "Check one number each morning and the 20th stops being scary. Send this to the friend who's always broke by the 20th.",
+      "text": "Send this to your payday-broke friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Broke by the 20th?",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 37.38
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-02T21:30:00-05:00",
+    "status": "queued"
+  }
+}

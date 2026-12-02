@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-08",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Bills-by-date list",
+  "angle": "List every bill by due date to see which days drain the account.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 18,
+  "hook": "This list shows why you're broke by the 20th.",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "This list shows why you're broke by the 20th.",
+      "score": 82
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "If you get paid on the 1st and you're broke by the 20th, watch this.",
+      "score": 73
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you which bill date drains your account.",
+      "score": 72
+    }
+  ],
+  "caption": "Most months don't fall apart on one big bill. They fall apart on two heavy days.\n\nHere's the list: every bill, sorted by due date. Rent on the 1st, car and phone on the 5th. That's $1,310 out of a $2,400 paycheck before the first week is over.\n\nWhat's left is $1,090, or about $42 a day. Spend like it's $75 and you're dry by the 20th.\n\nSend this to the friend who's broke by the 20th.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #paycheckbudget #budgetingtips #savemoney #personalfinance",
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.1,
+    "hook_words": 9,
+    "numbers": 17,
+    "humanizer": 91,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-08T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "This list shows why you're broke by the 20th. Let me show you.",
+      "text": "This list shows why you're broke by the 20th.",
+      "cta": false
+    },
+    {
+      "line": "Write down every bill with the day it's due. Not the amount. The day.",
+      "text": "List bills by due date",
+      "cta": false
+    },
+    {
+      "line": "Say you're paid $2,400 on the 1st. Rent is $1,000 that same day. Car is $250 and phone is $60 on the 5th.",
+      "text": "$1,000 + $250 + $60 by the 5th",
+      "cta": false
+    },
+    {
+      "line": "That's $1,310 gone by the 5th. $2,400 minus $1,310 leaves $1,090.",
+      "text": "$2,400 - $1,310 = $1,090",
+      "cta": false
+    },
+    {
+      "line": "Split that over the 26 days left. It's about $42 a day. Spend $75 because your balance looks big, and you're out by the 20th.",
+      "text": "$42 a day, not $75",
+      "cta": false
+    },
+    {
+      "line": "So it isn't your pay. It's two heavy days. Send this to the friend who's broke by the 20th and swears it's a mystery.",
+      "text": "Send this to your broke friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Broke by the 20th?",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 43.752
+  }
+}

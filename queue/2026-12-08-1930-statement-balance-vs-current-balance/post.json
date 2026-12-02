@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-08",
+  "time": "19:30",
+  "format": "reel",
+  "topic": "Statement balance vs current balance",
+  "angle": "Pay the statement balance by the due date to avoid interest; the current balance is just today's total.",
+  "pillar": "debt_basics",
+  "score": 78,
+  "hook_formula": 3,
+  "hook": "Nobody tells you which card balance to actually pay.",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 3,
+      "text": "Nobody tells you which card balance to actually pay.",
+      "score": 84
+    },
+    {
+      "formula": 10,
+      "text": "If your card app shows two balances, watch this.",
+      "score": 76
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way to pay your card: the big number. Right way: the statement balance.",
+      "score": 70
+    }
+  ],
+  "caption": "Your card app shows two balances. Only one of them has a deadline.\n\nThe statement balance is what you owed on closing day. Pay that by the due date and you pay $0 interest on it.\n\nThe current balance is just today's total, including whatever you bought since. It rolls onto the next statement.\n\nSend this to the friend who pays whatever number looks smallest.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#creditcards #moneyhabits #personalfinance #debtfree",
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.5,
+    "hook_words": 9,
+    "numbers": 10,
+    "humanizer": 74,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-08T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Nobody tells you which card balance to actually pay.",
+      "text": "Statement vs current balance: pay which?",
+      "cta": false
+    },
+    {
+      "line": "Say your statement shows $800. That's what you owed on closing day.",
+      "text": "Statement balance: $800",
+      "cta": false
+    },
+    {
+      "line": "Since then, you spent $150 on groceries. So your current balance is $950.",
+      "text": "$800 + $150 = $950 current",
+      "cta": false
+    },
+    {
+      "line": "Pay the $800 by the due date. Interest on it: $0. The $150 just rolls onto next month's statement.",
+      "text": "Pay $800 by due date. Interest: $0",
+      "cta": false
+    },
+    {
+      "line": "Pay only $500 instead? The other $300 costs about $6 a month at 24% interest.",
+      "text": "$300 left at 24%: about $6/month",
+      "cta": false
+    },
+    {
+      "line": "So the current balance is just today's total. The statement balance is the one with a deadline.",
+      "text": "Current = today. Statement = deadline.",
+      "cta": false
+    },
+    {
+      "line": "Still not sure which balance to pay? Send this to the friend who pays whatever number looks smallest.",
+      "text": "Send this to that friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Which balance do you pay?",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.476
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T21:30:00-05:00",
+    "status": "queued"
+  }
+}

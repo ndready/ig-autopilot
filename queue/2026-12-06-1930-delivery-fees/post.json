@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-06",
+  "time": "19:30",
+  "format": "reel",
+  "topic": "Delivery fees",
+  "angle": "Say a $15 order adds $11 in fees and tip: eight orders is $88 a month.",
+  "pillar": "spending_traps",
+  "score": 84,
+  "hook_formula": 22,
+  "hook": "Cutting lattes isn't the fix. Delivery fees are the leak.",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Cutting lattes isn't the fix. Delivery fees are the leak.",
+      "score": 84
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you order delivery on payday, watch this.",
+      "score": 76
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to order in. Just not eight times a month.",
+      "score": 66
+    }
+  ],
+  "caption": "The leak isn't your latte. It's the fees stacked on top of your dinner.\n\nA $15 order plus the delivery fee, service fee and tip lands near $26. That's $11 just for the ride. Eight orders a month is $88. Over a year, that's $1,056.\n\nDelivery isn't banned. Just notice the fee part, and pick up one or two orders yourself.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #savingmoney #budgeting #personalfinance #deliveryfees",
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 10,
+    "numbers": 9,
+    "humanizer": 80,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-06T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Cutting lattes isn't the fix. Delivery fees are the leak.",
+      "text": "Lattes aren't the leak. Delivery fees are.",
+      "cta": false
+    },
+    {
+      "line": "Say you order a $15 meal.",
+      "text": "One $15 order",
+      "cta": false
+    },
+    {
+      "line": "Add the delivery fee, the service fee, and the tip. That's about $11 extra.",
+      "text": "Fees plus tip: about $11",
+      "cta": false
+    },
+    {
+      "line": "So your $15 meal costs $26. You paid $11 just to skip the walk.",
+      "text": "$15 meal = $26 paid",
+      "cta": false
+    },
+    {
+      "line": "Now order eight times in a month. Eight times $11 is $88.",
+      "text": "8 orders x $11 = $88",
+      "cta": false
+    },
+    {
+      "line": "That's $88 a month on fees alone. Over a year, it's $1,056. Same food, just pricier.",
+      "text": "$88 a month. $1,056 a year.",
+      "cta": false
+    },
+    {
+      "line": "So it's not the latte. It's the fees. Send this to the friend who has delivery on speed dial.",
+      "text": "Send this to that friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Delivery fees: $88 a month",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 34.692
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T21:30:00-05:00",
+    "status": "queued"
+  }
+}

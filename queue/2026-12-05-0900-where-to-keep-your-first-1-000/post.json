@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Where to keep your first $1,000",
+  "angle": "Use a separate, named account so it stays out of sight and out of your daily balance.",
+  "pillar": "first_1000",
+  "score": 74,
+  "hook_formula": 3,
+  "hook": "Nobody tells you where to keep your first $1,000.",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 76,
+  "hooks": [
+    {
+      "formula": 3,
+      "text": "Nobody tells you where to keep your first $1,000.",
+      "score": 76
+    },
+    {
+      "formula": 2,
+      "text": "Stop keeping your first $1,000 in your checking account.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If your savings sit in checking, watch this.",
+      "score": 68
+    }
+  ],
+  "caption": "Your first $1,000 needs a home that isn't your checking account.\n\nIf it sits where you spend, it quietly gets spent. A checking balance of $1,400 feels like $1,400, even when $1,000 of it is your cushion.\n\nOpen a separate savings account and give it a name, like Rent Buffer. Move the money once. Your checking then shows the honest $400.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #savingmoney #emergencyfund #budgetingtips #personalfinance",
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 9,
+    "numbers": 9,
+    "humanizer": 84,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-05T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Nobody tells you where to keep your first $1,000. Here's the answer.",
+      "text": "Nobody tells you where to keep your first $1,000",
+      "cta": false
+    },
+    {
+      "line": "Not in your checking account. It'll get spent. Not on purpose. Just slowly.",
+      "text": "Not in your checking account",
+      "cta": false
+    },
+    {
+      "line": "Say your checking shows $1,400. Your brain thinks, I've got $1,400.",
+      "text": "Checking says $1,400",
+      "cta": false
+    },
+    {
+      "line": "But $1,000 of that is your cushion. So you really have $400 to spend. $1,400 minus $1,000 is $400.",
+      "text": "$1,400 minus $1,000 = $400 left",
+      "cta": false
+    },
+    {
+      "line": "So open a separate savings account. Give it a name, like Rent Buffer or Car Repairs. Now it's out of sight, and out of your daily balance.",
+      "text": "Open a separate account. Name it.",
+      "cta": false
+    },
+    {
+      "line": "Move it once. Now checking shows $400, the honest number.",
+      "text": "Checking now shows the real $400",
+      "cta": false
+    },
+    {
+      "line": "Nobody told you where to keep it. Send this to the friend who keeps their savings in checking.",
+      "text": "Send this to that friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Where to keep $1,000",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.756
+  }
+}

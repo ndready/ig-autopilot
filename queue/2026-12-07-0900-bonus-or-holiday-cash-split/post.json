@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-07",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Bonus or holiday cash split",
+  "angle": "Say a $600 bonus: $300 to savings, $300 to enjoy, decided before it lands.",
+  "pillar": "first_1000",
+  "score": 77,
+  "hook_formula": 26,
+  "hook": "The simplest rule for holiday cash: half saved, half spent.",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 77,
+  "hooks": [
+    {
+      "formula": 26,
+      "text": "The simplest rule for holiday cash: half saved, half spent.",
+      "score": 77
+    },
+    {
+      "formula": "#19 The Deadline",
+      "text": "Decide your $600 bonus split before it lands, or it's gone.",
+      "score": 74
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop spending your bonus before you've decided what it's for.",
+      "score": 66
+    }
+  ],
+  "caption": "Got holiday cash coming? Give it a job before it shows up.\n\nSay it's a $600 bonus. Half is $300 for savings. The other $300 is for gifts, dinner, or whatever makes December fun.\n\nDecide the split first. Move the savings half the day it lands. Then spend the rest with no guilt, because it's already planned.\n\nSend this to the friend who spends the whole bonus by Friday.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #bonus #savingmoney #emergencyfund #budgetingtips",
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 10,
+    "numbers": 6,
+    "humanizer": 75,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-07T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "The simplest rule for holiday cash: half saved, half spent.",
+      "text": "Holiday cash: half saved, half spent.",
+      "cta": false
+    },
+    {
+      "line": "Say a $600 bonus is coming. Decide the split before it lands.",
+      "text": "$600 bonus. Decide first.",
+      "cta": false
+    },
+    {
+      "line": "Half of $600 is $300. That's $300 to savings.",
+      "text": "$600 ÷ 2 = $300 saved",
+      "cta": false
+    },
+    {
+      "line": "The other $300 is yours. Gifts, dinner, a new jacket. No guilt, because it's planned.",
+      "text": "$300 to enjoy. Zero guilt.",
+      "cta": false
+    },
+    {
+      "line": "Undecided money gets spent by the first sale you see. It's not weakness. It's just December.",
+      "text": "Undecided money disappears fast.",
+      "cta": false
+    },
+    {
+      "line": "Move the $300 the day it lands. Takes two minutes. Spend the rest without the side-eye.",
+      "text": "Move $300 the day it lands.",
+      "cta": false
+    },
+    {
+      "line": "So that's the whole rule: half saved, half spent. Send this to the friend who spends the whole bonus by Friday.",
+      "text": "Send this to that friend.",
+      "cta": true
+    }
+  ],
+  "cover_text": "Half saved, half spent",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 36.783
+  }
+}

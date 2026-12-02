@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-06",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Avalanche vs snowball",
+  "angle": "On $1,200 at 29% and $400 at 12%, add $100 a month and pick the order you'll stick to.",
+  "pillar": "debt_basics",
+  "score": 74,
+  "hook_formula": 17,
+  "hook": "Avalanche vs snowball: pick what you'll use in March.",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 76,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Avalanche vs snowball: pick what you'll use in March.",
+      "score": 76
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Two cards, $1,600 owed, $100 spare? Watch this.",
+      "score": 72
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to pay off the small debt first.",
+      "score": 58
+    }
+  ],
+  "caption": "The best debt plan is the one you'll still be doing in March.\n\nSay you owe $1,200 at 29% and $400 at 12%, with $100 extra a month. Avalanche saves the most interest. Snowball clears a debt faster.\n\nSend this to the friend who's juggling two cards.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#debtpayoff #debtsnowball #debtavalanche #moneyhabits",
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 9,
+    "numbers": 14,
+    "humanizer": 88,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-06T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Avalanche vs snowball: pick what you'll use in March.",
+      "text": "Avalanche vs snowball: pick one you'll keep",
+      "cta": false
+    },
+    {
+      "line": "Say you owe $1,200 at 29%, and $400 at 12%. You've got $100 extra a month.",
+      "text": "$1,200 at 29%. $400 at 12%.",
+      "cta": false
+    },
+    {
+      "line": "Avalanche sends that $100 to the 29% debt. That's $100 times 29%, divided by 12. About $2.42 less interest a month.",
+      "text": "$100 on 29% saves $2.42 a month",
+      "cta": false
+    },
+    {
+      "line": "Put it on the 12% debt and it saves about $1 a month. So avalanche costs less.",
+      "text": "$100 on 12% saves about $1",
+      "cta": false
+    },
+    {
+      "line": "Snowball clears the $400 first, in under five months. That quick win keeps some people going.",
+      "text": "Snowball clears $400 first",
+      "cta": false
+    },
+    {
+      "line": "Neither is wrong. The best plan is the one you'll still be doing in March. Send this to the friend who's juggling two cards.",
+      "text": "Send this to your two-card friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Avalanche or snowball?",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.685
+  }
+}

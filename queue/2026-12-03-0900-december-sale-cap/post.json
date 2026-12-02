@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "December sale cap",
+  "angle": "Set a $75 sale cap from your fun line and unsubscribe from three stores.",
+  "pillar": "spending_traps",
+  "score": 80,
+  "hook_formula": 19,
+  "hook": "Set a $75 cap before sale emails land.",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Set a $75 cap before sale emails land.",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $40.\" Three of those is $120.",
+      "score": 74
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to shop December sales. Set a cap first.",
+      "score": 62
+    }
+  ],
+  "caption": "Sale emails are built to make \"later\" feel like a mistake. A cap makes the decision before the email does.\n\nTake your fun line, say $150 a month. Half of it, $75, is your sale cap. Three $40 deals would cost $120, so you pick the one you really want and leave the rest.\n\nThen unsubscribe from three stores. Fewer emails means fewer chances to talk yourself into it.\n\nSend this to the friend who \"just checks\" the sale page.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #budgetingtips #savingmoney #personalfinance #decemberbudget",
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.2,
+    "hook_words": 8,
+    "numbers": 7,
+    "humanizer": 74,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-03T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Do this before sale emails land, or December's budget is gone. Set a seventy-five dollar sale cap.",
+      "text": "Set a $75 cap before sale emails land.",
+      "cta": false
+    },
+    {
+      "line": "Say your fun line is $150 this month. Take half. That's $75 for sales. Nothing more.",
+      "text": "Fun line $150. Half is $75.",
+      "cta": false
+    },
+    {
+      "line": "Now watch how fast it goes. Three deals at $40 each is $120. That's $45 over your cap.",
+      "text": "3 deals x $40 = $120",
+      "cta": false
+    },
+    {
+      "line": "With a cap, you pick one deal. $40 spent, $35 left to spend on anything else. You still get to shop.",
+      "text": "One deal. $35 left.",
+      "cta": false
+    },
+    {
+      "line": "Then unsubscribe from three stores today. Fewer emails, fewer \"last chance\" moments. It takes two minutes.",
+      "text": "Unsubscribe from 3 stores today",
+      "cta": false
+    },
+    {
+      "line": "Sales come back every year. Your December budget won't. Send this to the friend who \"just checks\" the sale page.",
+      "text": "Send this to your sale-page friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "The $75 sale cap",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.088
+  }
+}

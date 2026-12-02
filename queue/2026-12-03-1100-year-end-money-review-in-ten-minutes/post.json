@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-03",
+  "time": "11:00",
+  "format": "carousel",
+  "topic": "Year-end money review in ten minutes",
+  "angle": "Check income, bills and savings, then copy the three numbers onto one page.",
+  "pillar": "paycheck_math",
+  "score": 81,
+  "hook_formula": 11,
+  "hook": "3 year-end money checks. Number 2 is my favourite.",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 11,
+      "text": "3 year-end money checks. Number 2 is my favourite.",
+      "score": 78
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop guessing your year. Check 3 numbers instead.",
+      "score": 74
+    },
+    {
+      "formula": "19 The Deadline",
+      "text": "Do this before January or repeat this money year.",
+      "score": 70
+    }
+  ],
+  "caption": "You can review your whole money year in ten minutes. No spreadsheet needed.\n\nCheck three things: income, bills and savings. Write each number on one page. In our example, $2,400 comes in, $1,450 goes to bills and $100 gets saved. That leaves $850 for everything else.\n\nBills is the fun one. Forgotten subscriptions are in there, waiting for you.\n\nSave this for your year-end review.\n\nNumbers are examples, not advice.\n\n#moneyhabits #savingmoney #budgeting #yearendreview #personalfinance",
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 9,
+    "numbers": 23,
+    "humanizer": 79,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-03T11:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "slides": [
+    {
+      "kind": "cover",
+      "n": "",
+      "title": "3 year-end money checks. Number 2 is my favourite.",
+      "sub": "Ten minutes. One page.",
+      "body": ""
+    },
+    {
+      "kind": "body",
+      "n": "",
+      "title": "Why bother?",
+      "sub": "",
+      "body": "Your year is almost done. Ten minutes shows where the money went. Then you can plan next year with real numbers."
+    },
+    {
+      "kind": "body",
+      "n": "1/3",
+      "title": "Check 1: Income",
+      "sub": "",
+      "body": "Add up what hit your account. Example: $2,400 a month. That's $28,800 a year. Use take-home pay, not salary."
+    },
+    {
+      "kind": "body",
+      "n": "2/3",
+      "title": "Check 2: Bills",
+      "sub": "My favourite. Leaks hide here.",
+      "body": "List what leaves every month. Rent $950, phone $40, subscriptions $60, other bills $400. Total: $1,450."
+    },
+    {
+      "kind": "body",
+      "n": "3/3",
+      "title": "Check 3: Savings",
+      "sub": "",
+      "body": "Count what you moved to savings. Example: $100 a month, so $1,200 a year. None? Try $25 a payday."
+    },
+    {
+      "kind": "body",
+      "n": "",
+      "title": "What's left?",
+      "sub": "",
+      "body": "$2,400 income. Minus $1,450 bills. Minus $100 savings. You have $850 left each month for everything else."
+    },
+    {
+      "kind": "body",
+      "n": "Summary",
+      "title": "Copy this onto one page",
+      "sub": "",
+      "body": "Income: $2,400. Bills: $1,450. Savings: $100. Left to spend: $850. Swap in your numbers."
+    },
+    {
+      "kind": "cta",
+      "n": "",
+      "title": "Save it. Send it.",
+      "sub": "",
+      "body": "Save this for your review. Send it to a friend. Follow for one money habit a day. @onepage.habits"
+    }
+  ],
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-03T13:00:00-05:00",
+    "status": "queued"
+  }
+}

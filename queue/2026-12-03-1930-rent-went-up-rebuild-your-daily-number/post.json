@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "time": "19:30",
+  "format": "reel",
+  "topic": "Rent went up, rebuild your daily number",
+  "angle": "Rent up $100 leaves $500, about $17 a day, so reset the number.",
+  "pillar": "paycheck_math",
+  "score": 87,
+  "hook_formula": 14,
+  "hook": "Rent went up $100. Payday didn't.",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Rent went up $100. Payday didn't.",
+      "score": 84
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "If your rent went up $100, watch this.",
+      "score": 78
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop using last month's number after rent goes up.",
+      "score": 62
+    }
+  ],
+  "caption": "Your daily number has an expiry date. A rent hike is one way it runs out.\n\nTake what's left after bills. Divide it by 30. That's your safe daily number.\n\n$600 left is $20 a day. After a $100 rent rise, $500 left is about $17 a day.\n\nSmall drop. But keep spending the old number and you're out of money by day 25.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #budgeting #rentincrease #savemoney #personalfinance",
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.1,
+    "hook_words": 6,
+    "numbers": 11,
+    "humanizer": 84,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-03T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Rent went up $100. Payday didn't. This is for you.",
+      "text": "Rent went up $100. Payday didn't.",
+      "cta": false
+    },
+    {
+      "line": "So your daily number is wrong now. Let's fix it fast.",
+      "text": "Your old number is wrong",
+      "cta": false
+    },
+    {
+      "line": "Say you had $600 left after bills. That's $20 a day.",
+      "text": "$600 / 30 days = $20/day",
+      "cta": false
+    },
+    {
+      "line": "Now rent goes up $100. You've got $500 left.",
+      "text": "$600 - $100 = $500",
+      "cta": false
+    },
+    {
+      "line": "Divide $500 by 30 days. That's about $17 a day.",
+      "text": "$500 / 30 = about $17/day",
+      "cta": false
+    },
+    {
+      "line": "Keep spending $20 a day and you're broke by day 25. Spend $17 and you make it to payday.",
+      "text": "$20 a day runs out day 25",
+      "cta": false
+    },
+    {
+      "line": "So reset your number today. Rent went up, payday didn't, so your number has to move. Send this to the friend who just got a rent hike.",
+      "text": "Send this to your rent-hike friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Rent up? Reset your daily number",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 34.543
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-03T21:30:00-05:00",
+    "status": "queued"
+  }
+}

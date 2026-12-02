@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-04",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Saying not this month to a group dinner",
+  "angle": "Offer drinks instead and keep the $90 for the plan.",
+  "pillar": "guilt_free",
+  "score": 77,
+  "hook_formula": 20,
+  "hook": "You're allowed to skip a $90 group dinner.",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 77,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to skip a $90 group dinner.",
+      "score": 77
+    },
+    {
+      "formula": 10,
+      "text": "If your friends book a $90 dinner, watch this.",
+      "score": 71
+    },
+    {
+      "formula": 2,
+      "text": "Stop saying yes to $90 dinners if you want savings.",
+      "score": 66
+    }
+  ],
+  "caption": "You can say no to a group dinner and still be a good friend.\n\nTry this: offer to join for drinks instead. Dinner is $90, two drinks are about $20, so you keep $70 for your savings plan.\n\nDo that once a month and it adds up to $840 in a year. That's most of a first $1,000 emergency fund, and nobody had to feel left out.\n\nSend this to the friend who says yes to every dinner and regrets it by payday.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #savingmoney #budgetingtips #emergencyfund #personalfinance",
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 8,
+    "numbers": 8,
+    "humanizer": 85,
+    "fails": []
+  },
+  "scheduled_at": "2026-12-04T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "You're allowed to skip a $90 group dinner. Just say, not this month.",
+      "text": "You're allowed to skip a $90 dinner.",
+      "cta": false
+    },
+    {
+      "line": "You don't have to vanish. Say, I'm in for drinks after.",
+      "text": "Drinks yes. Dinner not this month.",
+      "cta": false
+    },
+    {
+      "line": "Here's the math. Dinner is $90. Two drinks are about $20. You keep $70.",
+      "text": "$90 - $20 = $70 kept",
+      "cta": false
+    },
+    {
+      "line": "Do that once a month, and it's $70 times 12. That's $840 a year.",
+      "text": "$70 x 12 = $840",
+      "cta": false
+    },
+    {
+      "line": "That's most of a first $1,000, from one polite sentence.",
+      "text": "One polite sentence. $840 saved.",
+      "cta": false
+    },
+    {
+      "line": "Good friends care that you show up. Not what you order.",
+      "text": "Friends want you there.",
+      "cta": false
+    },
+    {
+      "line": "So yes, you're allowed to say not this month. Send this to the friend who says yes to every dinner, then eats noodles till payday.",
+      "text": "Send this to that friend",
+      "cta": true
+    }
+  ],
+  "cover_text": "Skip the $90 dinner",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 33.092
+  }
+}
