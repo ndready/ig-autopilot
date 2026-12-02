@@ -46,6 +46,12 @@ def main(argv=None):
             start = now(cfg).date()
         elif a.start:
             start = date.fromisoformat(a.start)
+        if start is None:
+            nxt, _ = pipeline.week_slots(cfg)
+            from .config import REPORTS
+            if (REPORTS / f"week-{nxt}.md").exists():
+                log(f"weekly: week of {nxt} already planned, nothing to do")
+                return
         try:
             pipeline.insights(cfg, ig)
         except Exception as e:  # a brand-new account has nothing to read yet

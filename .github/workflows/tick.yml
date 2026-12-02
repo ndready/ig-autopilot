@@ -1,0 +1,27 @@
+name: tick - scheduler entrypoint (called every 30 min by cron-job.org)
+on:
+  repository_dispatch:
+    types: [tick]
+  workflow_dispatch:
+  schedule:
+    - cron: "7,37 * * * *"       # GitHub's own schedule, used only as a fallback
+concurrency: { group: tick, cancel-in-progress: true }
+permissions: { actions: write, contents: read }
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start the jobs that are due
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          H=$((10#$(date -u +%H))); M=$((10#$(date -u +%M))); DOW=$(date -u +%u); DOM=$(date -u +%d)
+          echo "UTC $(date -u +%F' '%H:%M), weekday $DOW"
+          gh workflow run publish.yml
+          gh workflow run threads-reply.yml
+          if [ $((H % 2)) -eq 0 ] && [ $M -lt 30 ]; then gh workflow run reply.yml; fi
+          # weekly: Sunday from 13:00 UTC (20:00 Vietnam) until the next week's report exists
+          NEXT_MON=$(date -u -d "next monday" +%F)
+          if [ "$DOW" = "7" ] && [ $H -ge 13 ] && [ ! -f "reports/week-$NEXT_MON.md" ]; then gh workflow run weekly.yml; fi
+          # monthly audit: the 1st, from 02:00 UTC, until this month's audit exists
+          if [ "$DOM" = "01" ] && [ $H -ge 2 ] && [ ! -f "reports/audit-$(date -u +%Y-%m).md" ]; then gh workflow run audit.yml; fi
