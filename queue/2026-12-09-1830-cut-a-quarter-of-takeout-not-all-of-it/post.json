@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-09",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Cut a quarter of takeout, not all of it",
+  "angle": "If one commenter's $400 a month on eating out drops by a quarter, that's $100 a month and $1,200 a year, your first $1,000 with no spreadsheet.",
+  "pillar": "first_1000",
+  "score": 89,
+  "hook_formula": 2,
+  "hook": "Cut a quarter of takeout. That's $1,200 a year.",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Cut a quarter of takeout. That's $1,200 a year.",
+      "score": 85
+    },
+    {
+      "formula": 22,
+      "text": "Quitting takeout won't save you. Cutting a quarter will.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you spend $400 a month on takeout, watch this.",
+      "score": 66
+    }
+  ],
+  "caption": "Quitting takeout cold turkey rarely lasts. A smaller cut does.\n\nSay you spend $400 a month on takeout. At $25 an order, that's about 16 orders. Skip 4 and you keep $100 a month, which is $1,200 a year. Your first $1,000 lands in about ten months.\n\nYou still get 12 orders a month. Set a $100 auto-transfer for payday today. It only counts if you really skip those 4 orders.\n\nSend this to the friend who says they can't save on $400 of takeout.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #savingmoney #emergencyfund #budgetingtips",
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 9,
+    "numbers": 13,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 9,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "accuracy": 9
+    },
+    "notes": [
+      "Hook: \"Cut a quarter of takeout. That's $1,200 a year.\" only holds if the reader spends $400 a month, and the hook never says so. Name the baseline: \"Cut a quarter of $400 takeout: $1,200 a year.\" or \"$400 a month on takeout? Cut a quarter.\" That is a more specific, stronger stop and keeps the math honest.",
+      "Beat 2 on-screen text \"$400 a month = 16 orders\" hides the $25 order price, so a sound-off viewer can't follow the math. Change it to \"16 orders x $25 = $400\". The next beat's \"4 orders x $25 = $100\" then lands without audio.",
+      "Beat 6: \"It only counts if you really skip those four orders.\" reads as a slightly scolding caveat, and it muddies the single action. Cut it from the voiceover and caption, or soften it: \"Skip the four orders, then the transfer is real money.\" Keep one action, the $100 payday auto-transfer.",
+      "Beat 7 is overloaded: a recap, the rule and the send-to-a-friend line in one beat, which is too long for voiceover. Split it. Voice the rule alone (\"Cut 25%, not 100%. You still get 12 orders.\"), and keep the \"Send this to the friend who says they can't save on $400 of takeout\" line short. Also swap \"25 percent\" for \"a quarter\" so the voice matches the text.",
+      "Originality and sends: the cut-a-little-not-everything idea is common, and the opening claim that cold turkey \"rarely lasts\" in the caption has no support. Make the angle fresher by showing the dry-humour trade, for example \"Four orders. That's one a week.\" Then add a quick rule worth saving, such as \"Cut a quarter, keep three-quarters.\" Drop \"rarely lasts\" or phrase it as the reader's likely experience, not a fact."
+    ]
+  },
+  "scheduled_at": "2026-12-09T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "Cut a quarter of takeout. That's $1,200 a year.",
+      "text": "Cut 25% of takeout: $1,200 a year",
+      "cta": false
+    },
+    {
+      "line": "Say you spend $400 a month on takeout. At $25 an order, that's about 16 orders.",
+      "text": "$400 a month = 16 orders",
+      "cta": false
+    },
+    {
+      "line": "Skip four of them. Four orders times $25 is $100.",
+      "text": "4 orders x $25 = $100",
+      "cta": false
+    },
+    {
+      "line": "Move that $100 to savings on payday. Do that twelve months and it's $1,200.",
+      "text": "$100 x 12 = $1,200",
+      "cta": false
+    },
+    {
+      "line": "That's your first $1,000 in ten months. No spreadsheet.",
+      "text": "First $1,000 in 10 months",
+      "cta": false
+    },
+    {
+      "line": "Today, set a $100 payday auto-transfer. It only counts if you really skip those four orders.",
+      "text": "Set a $100 payday transfer",
+      "cta": false
+    },
+    {
+      "line": "You still get twelve orders a month. Cut 25 percent, not 100. Send this to the friend who says they can't save on $400 of takeout.",
+      "text": "Cut 25%, not 100%",
+      "cta": true
+    }
+  ],
+  "cover_text": "Cut 25% of takeout: $1,200",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.772
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T20:30:00-05:00",
+    "status": "queued"
+  }
+}

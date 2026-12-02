@@ -1,58 +1,42 @@
-[autopilot] insights: 0 posts
+[autopilot] insights: 3 posts
 [autopilot] learning: ranked 0, remix 0, banned []
 [autopilot] llm[viral] ok
 [autopilot] viral: 10 outliers from 3 accounts, 1 skipped
-[autopilot] threads insights: 0 posts, 0 winners for Instagram
+[autopilot] threads insights: 7 posts, 0 winners for Instagram
 [autopilot] threads token refreshed, valid 59 days
+[autopilot] timing: no change (not enough data yet)
+[autopilot] llm[playbook] ok
+[autopilot] playbook: 12 rules
 [autopilot] topics: r/personalfinance 404
 [autopilot] topics: r/povertyfinance 429
 [autopilot] topics: r/Frugal 429
 [autopilot] topics: r/budget 429
+[autopilot] llm[research] ok
 [autopilot] llm[plan] ok
-[autopilot] plan: 12 posts, 3 accounts to engage
+[autopilot] plan: 3 posts, 3 accounts to engage
 [autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-02 gate failed (1): ['Hook has 11 words; keep it to 10 or fewer.']
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.1 -> rewrite: ["Accuracy and hook: the math checks out (20% of $5,000 = $1,000, 0.25% of $5,000 = $12.50). But 'A Fed hike adds $12.50' doesn't say it's a quarter-point hike or that it's per year, and a hike is not a given. Rewrite to 'A Fed rate rise adds $12.50 a year. Your 20% APR costs $1,000.' If that breaks the 10-word limit, keep the hook and put 'quarter-point' in beat 4 and the caption. In beat 4, use 'If the Fed raises rates a quarter point' so it doesn't read as a prediction.", "Jargon: 'APR' is never explained, and the audience is people who quit budgeting apps. In beat 2, change 'Say you owe $5,000 on a card at 20%.' to 'Say you owe $5,000 at 20% APR. That's your yearly interest rate.' Keep 'APR' on screen but define it once in the voiceover."]
 [autopilot] llm[reel] ok
-[0;93m2026-12-02 15:40:17.936901464 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] voice: 7 lines, 37.4s
-[autopilot] generate: 2026-12-02-1930-daily-spending-number (reel, hook #10 score 86, grade 1.5, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] voice: 6 lines, 42.1s
-[autopilot] generate: 2026-12-03-0900-december-sale-cap (reel, hook #19 score 78, grade 2.2, gate pass)
+[autopilot] voice: 6 lines, 42.5s
+[autopilot] generate: 2026-12-09-0900-fed-rate-move-vs-the-apr-you-already-pay (reel, editor 7.1, hook #22 score 82, grade -0.1, gate pass)
 [autopilot] llm[carousel] ok
-[autopilot] generate: 2026-12-03-1100-year-end-money-review-in-ten-minutes (carousel, hook #11 score 78, grade 1.9, gate pass)
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 -> rewrite: ["The audience is 22-35 and may not know what an FSA is. Slide 2 never says. Change the title 'Some FSAs are use-it-or-lose-it' to 'An FSA is pre-tax money for medical costs. Unspent cash can vanish.' Also drop 'Some' for a plain claim.", "Slide 2 says 'Many people never check.' That is vague and unsourced. Replace it with a concrete line, such as 'Your plan sets a deadline and a carryover cap. HR can tell you both in one email.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] cut off at max_tokens (blocks: ['thinking', 'text'], 1265 chars), retrying with 4000
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-09-1000-fsa-use-it-or-lose-it-check (carousel, editor 7.3, hook #19 score 82, grade 4.0, gate pass)
 [autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-03 gate failed (2): ['Hook has 11 words; keep it to 10 or fewer.', 'Hook needs a number or a contrast (but/not/never/nobody/stop/instead...).']
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.6 -> rewrite: ['Hook: "Don\'t quit takeout. Cut a quarter: $1,200." The $1,200 has no unit or timeframe, and the payoff beat leads with "first $1,000". Try "Cut a quarter of takeout. That\'s $1,200 a year." It stays under 10 words and the number makes sense on its own.', 'Originality: "cut your eating out" is a common tip. Make the math concrete with orders. Example: "$400 a month is about 16 orders at $25. Skip 4 and that\'s $100." This also backs up "three orders instead of four", which is currently an unexplained claim.']
 [autopilot] llm[reel] ok
-[autopilot] voice: 7 lines, 34.5s
-[autopilot] generate: 2026-12-03-1930-rent-went-up-rebuild-your-daily-number (reel, hook #14 score 84, grade 0.1, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-04 gate failed (1): ['Hook has 12 words; keep it to 10 or fewer.']
-[autopilot] llm[reel] ok
-[autopilot] voice: 7 lines, 33.1s
-[autopilot] generate: 2026-12-04-0900-saying-not-this-month-to-a-group-dinner (reel, hook #20 score 77, grade 1.0, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] voice: 7 lines, 42.8s
-[autopilot] generate: 2026-12-05-0900-where-to-keep-your-first-1-000 (reel, hook #3 score 76, grade 1.7, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] voice: 6 lines, 35.8s
-[autopilot] generate: 2026-12-05-1930-free-shipping-trap (reel, hook #2 score 84, grade 0.8, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-06 gate failed (1): ['Hook has 11 words; keep it to 10 or fewer.']
-[autopilot] llm[reel] ok
-[autopilot] voice: 6 lines, 42.7s
-[autopilot] generate: 2026-12-06-0900-avalanche-vs-snowball (reel, hook #17 score 76, grade 1.5, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] voice: 7 lines, 34.7s
-[autopilot] generate: 2026-12-06-1930-delivery-fees (reel, hook #22 score 84, grade 1.4, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] voice: 7 lines, 36.8s
-[autopilot] generate: 2026-12-07-0900-bonus-or-holiday-cash-split (reel, hook #26 score 77, grade 2.6, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] voice: 6 lines, 43.8s
-[autopilot] generate: 2026-12-08-0900-bills-by-date-list (reel, hook #18 score 82, grade 0.1, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] voice: 7 lines, 41.5s
-[autopilot] generate: 2026-12-08-1930-statement-balance-vs-current-balance (reel, hook #3 score 84, grade 3.5, gate pass)
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 7 lines, 40.8s
+[autopilot] generate: 2026-12-09-1830-cut-a-quarter-of-takeout-not-all-of-it (reel, editor 7.7, hook #2 score 85, grade 1.3, gate pass)
+[autopilot] llm[threads] ok
+[autopilot] llm[editor-threads] ok
+[autopilot] editor: threads reviewed 5, rewrote 5
+[autopilot] threads: 5 posts queued
 [autopilot] llm[comments] ok
 [autopilot] llm[collabs] ok

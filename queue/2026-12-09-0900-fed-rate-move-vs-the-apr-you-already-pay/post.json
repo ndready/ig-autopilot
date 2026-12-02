@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-09",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Fed rate move vs the APR you already pay",
+  "angle": "Work $5,000 at 20% APR: a quarter-point rise adds $12.50 a year, the 20% already costs $1,000, so aim your first spare $100 at the card.",
+  "pillar": "debt_basics",
+  "score": 80,
+  "hook_formula": 22,
+  "hook": "A Fed hike adds $12.50. Your 20% APR costs $1,000.",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A Fed hike adds $12.50. Your 20% APR costs $1,000.",
+      "score": 82
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "If you carry $5,000 on a card, watch this.",
+      "score": 66
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop watching the Fed. Check your card's 20% APR.",
+      "score": 61
+    }
+  ],
+  "caption": "Rate headlines feel huge. On a $5,000 card balance, a quarter-point rise adds $12.50 a year.\n\nThe 20% APR you already pay costs $1,000 a year. That's the number worth your attention.\n\nToday, in under 10 minutes: open your card app, find your APR, and aim your first spare $100 at the balance. Send this to the friend who tracks Fed news but ignores their card.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #creditcarddebt #debtpayoff #personalfinance",
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.1,
+    "hook_words": 10,
+    "numbers": 14,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "accuracy": 7
+    },
+    "notes": [
+      "Accuracy and hook: the math checks out (20% of $5,000 = $1,000, 0.25% of $5,000 = $12.50). But 'A Fed hike adds $12.50' doesn't say it's a quarter-point hike or that it's per year, and a hike is not a given. Rewrite to 'A Fed rate rise adds $12.50 a year. Your 20% APR costs $1,000.' If that breaks the 10-word limit, keep the hook and put 'quarter-point' in beat 4 and the caption. In beat 4, use 'If the Fed raises rates a quarter point' so it doesn't read as a prediction.",
+      "Jargon: 'APR' is never explained, and the audience is people who quit budgeting apps. In beat 2, change 'Say you owe $5,000 on a card at 20%.' to 'Say you owe $5,000 at 20% APR. That's your yearly interest rate.' Keep 'APR' on screen but define it once in the voiceover.",
+      "Missing payoff for the action: beat 5 says to aim the first spare $100 at the card but never shows why it matters. Add a line such as 'Every $100 you clear saves about $20 a year in interest.' (20% of $100). Add the caveat 'Keep making your minimum payment too.' That gives the viewer a reason to act and keeps the math complete.",
+      "One action per post: beat 5 has two tasks ('find your APR' and 'aim your first spare $100') in one long line. Split it. Beat 5: 'Open your card app and find your APR.' Beat 6: 'Then aim your first spare $100 at the balance.' Keep the on-screen text 'First spare $100 hits the card'. Also trim the 25-word voiceover so it is easier to follow with sound off.",
+      "Honest framing and shareability: the comparison sets a one-time change ($12.50) against a full year of interest ($1,000), and the $1,000 assumes the balance doesn't drop. Add 'if the balance stays put' to beat 3. Beat 6 repeats the same numbers, so change the send line to 'Send this to the friend who reads every Fed headline but never opens their card app.' Add a saveable rule such as 'Rule: your APR beats the headline,' and put that rule on screen in the last beat instead of 'Fed $12.50. APR $1,000.'"
+    ]
+  },
+  "scheduled_at": "2026-12-09T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "beats": [
+    {
+      "line": "A Fed hike adds $12.50. Your 20% APR costs $1,000.",
+      "text": "A Fed hike adds $12.50. Your 20% APR costs $1,000.",
+      "cta": false
+    },
+    {
+      "line": "Say you owe $5,000 on a card at 20%.",
+      "text": "$5,000 owed at 20% APR",
+      "cta": false
+    },
+    {
+      "line": "Twenty percent of $5,000 is $1,000 a year in interest.",
+      "text": "20% of $5,000 = $1,000",
+      "cta": false
+    },
+    {
+      "line": "Now the Fed raises rates a quarter point. That's 0.25% of $5,000. Just $12.50 a year.",
+      "text": "0.25% of $5,000 = $12.50",
+      "cta": false
+    },
+    {
+      "line": "So the news isn't your problem. The $1,000 is. Open your card app today and find your APR. Then aim your first spare $100 at that balance.",
+      "text": "First spare $100 hits the card",
+      "cta": false
+    },
+    {
+      "line": "The Fed move is $12.50. Your APR is $1,000. Send this to the friend who tracks Fed news but ignores their card.",
+      "text": "Fed $12.50. APR $1,000.",
+      "cta": true
+    }
+  ],
+  "cover_text": "$12.50 vs $1,000 a year",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.472
+  }
+}

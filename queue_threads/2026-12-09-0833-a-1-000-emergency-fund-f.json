@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "time": "08:33",
+  "scheduled_at": "2026-12-09T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": 3,
+  "text": "A $1,000 emergency fund feels boring, not exciting.\n\nGood. Boring means nothing's on fire.\n\nToday: open your bank app and set a $25 weekly auto-transfer. 40 weeks is $1,000.\n\nWhat's your weekly number?",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Usefulness: the post gives a feeling but no action. Add: \"Open your bank app and set a $25 weekly auto-transfer. 40 weeks is $1,000.\"",
+      "Specificity: the only number is $1,000. Show the math, $25 x 40 weeks = $1,000, so the reader can see the path.",
+      "Shareability: there's no reason to send or save it. Add a rule of thumb or a closing question like \"What's your number?\""
+    ],
+    "rewritten": true
+  },
+  "status": "queued",
+  "attempts": 0
+}

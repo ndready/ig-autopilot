@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-09",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "FSA use-it-or-lose-it check",
+  "angle": "Show an example: $900 left with a $680 carryover loses $220, with no carryover loses $900, so ask HR which rule applies and spend on things you'd buy anyway.",
+  "pillar": "paycheck_math",
+  "score": 78,
+  "hook_formula": 19,
+  "hook": "Before Dec 31, check your FSA. $220 could vanish.",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Before Dec 31, check your FSA. $220 could vanish.",
+      "score": 82
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop guessing your FSA rule. It's $220 or $900.",
+      "score": 74
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "If you have an FSA, check it by Dec 31.",
+      "score": 63
+    }
+  ],
+  "caption": "Your FSA balance has a deadline, and the rule changes from job to job. An FSA is pre-tax money for medical costs, and unspent cash can vanish.\n\nSay you have $900 left. With a $680 carryover, you lose $220. With no carryover, you lose $900. Some plans use a grace period instead: extra months to spend it.\n\nAsk HR which one your plan has, and the exact date. Plan year ends Dec 31? Check yours. $680 is the most a plan may allow, not a promise. Carryover is for health FSAs, not dependent care.\n\nIf you have a balance, spend it on things you'd buy anyway, like copays or glasses. Save this so you check before your deadline.\n\nNumbers are examples, not advice.\n\n#FSA #moneyhabits #paycheckmath #personalfinance",
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.0,
+    "hook_words": 9,
+    "numbers": 15,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 7,
+      "accuracy": 8
+    },
+    "notes": [
+      "Slide 3 (big_number) is muddled. The body reads 'Plan year ends Dec 31? Check yours. And $680 is the most a plan may allow, not a promise.' It adds a question and a new number before the math slide explains either one. Change it to 'Example balance left on Dec 31' and cut the body to 'Whether you lose it depends on your plan.' Move the $680 caveat to the math slide.",
+      "Slide 4 (math) highlights the wrong line. The renderer highlights the last line, 'No carryover: $900 lost', but the main result is '= $220 lost'. Either use a compare/bars layout with 'Carryover plan: $220 lost' and 'No carryover: $900 lost', or make the lines '$900 left', '- $680 carryover kept', '= $220 lost', and put the $900 case in the sub line of the next slide.",
+      "Slide 5 uses vague wording: 'extra months to spend the balance.' Write 'up to 2.5 months, so until Mar 15 on a calendar-year plan.' Also tighten 'A plan offers carryover or a grace period, not both' to 'Your plan has one or the other, not both.' It reads more simply and is still accurate.",
+      "Slide 8 (rule) is slightly off. 'Balance - carryover cap = what you could lose' goes negative when your balance is under the cap. Write 'Balance minus carryover cap = what you could lose (if above $0).' Also turn the example into two short lines so the rule is easier to screenshot. This slide is the save slide, so it deserves a bigger layout than plain text.",
+      "Clarity and trim: the cover says 'Before Dec 31' and the caption says 'Plan year ends Dec 31?' as if every plan is on a calendar year. Add 'Most plans end Dec 31, but yours may differ' once on slide 2. Cut slide 2's title to 'An FSA is pre-tax money. Unspent cash can vanish.' Cut the CTA title to 'Send this to the friend who never checked their FSA.' The caption's dependent-care line is a second idea, so move it out or drop it. Slides 5 and 7 are also dry and could use one calm, dry-humour line."
+    ]
+  },
+  "scheduled_at": "2026-12-09T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "slides": [
+    {
+      "layout": "cover",
+      "kind": "cover",
+      "title": "Before Dec 31, check your FSA. $220 could vanish.",
+      "sub": "For anyone with an FSA balance left"
+    },
+    {
+      "layout": "text",
+      "kind": "body",
+      "title": "An FSA is pre-tax money for medical costs. Unspent cash can vanish.",
+      "body": "Your plan sets a deadline and a carryover cap. HR can tell you both in one email."
+    },
+    {
+      "layout": "big_number",
+      "kind": "body",
+      "number": "$900",
+      "label": "left in your FSA",
+      "body": "Plan year ends Dec 31? Check yours. And $680 is the most a plan may allow, not a promise."
+    },
+    {
+      "layout": "math",
+      "kind": "body",
+      "title": "Same $900, two different plans",
+      "lines": [
+        "$900 left in your FSA",
+        "- $680 carryover",
+        "= $220 lost",
+        "No carryover: $900 lost"
+      ]
+    },
+    {
+      "layout": "text",
+      "kind": "body",
+      "title": "Or your plan has a grace period",
+      "body": "That means extra months to spend the balance. A plan offers carryover or a grace period, not both. Ask which one yours has."
+    },
+    {
+      "layout": "steps",
+      "kind": "body",
+      "title": "Check it in 10 minutes",
+      "items": [
+        "Open your benefits portal",
+        "Find your FSA balance",
+        "Email HR: carryover or grace period?",
+        "Ask for the exact deadline"
+      ]
+    },
+    {
+      "layout": "checklist",
+      "kind": "body",
+      "title": "Spend only on what you'd buy anyway",
+      "items": [
+        "Check your plan's eligible list first",
+        "Prescription and dental copays",
+        "Glasses or contact solution you need",
+        "Skip things you won't use"
+      ]
+    },
+    {
+      "layout": "text",
+      "kind": "body",
+      "title": "Rule to save",
+      "body": "Balance - carryover cap = what you could lose. Example: $900 - $680 = $220. No cap? You could lose all $900."
+    },
+    {
+      "layout": "cta",
+      "kind": "cta",
+      "title": "Save this. Send it to the friend who gets an FSA and has never checked it.",
+      "body": "Follow for one money habit a day."
+    }
+  ],
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T12:00:00-05:00",
+    "status": "queued"
+  }
+}

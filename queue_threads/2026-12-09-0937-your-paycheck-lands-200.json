@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "time": "09:37",
+  "scheduled_at": "2026-12-09T09:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Your paycheck lands $200 short.\n\nRent is $1,200. Car insurance is $140. Phone is $60. Card minimum is $35.\n\nWhich one gets paid first?\n\nOne word is fine.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 67,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Specificity: \"which bill\" has no bills in it. List them: \"Rent $1,200, car insurance $140, phone $60, card minimum $35.\"",
+      "Hook: \"Say your paycheck lands $200 short\" is fine, but it needs the stakes in line one. Open with the list of bills so the reader can picture their own.",
+      "Usefulness: it's a pure question. Make the reader do a tiny bit of sorting, which is the real habit (ranking bills by consequence)."
+    ],
+    "rewritten": true
+  },
+  "status": "queued",
+  "attempts": 0
+}

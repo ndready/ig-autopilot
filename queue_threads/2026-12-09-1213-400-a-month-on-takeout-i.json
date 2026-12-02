@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "time": "12:13",
+  "scheduled_at": "2026-12-09T12:13:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "$400 a month on takeout is $4,800 a year.\n\nCut a quarter. That's $100 a month, $1,200 a year. Your first $1,000, plus $200 to spare.\n\nYou still get Friday pizza. Just skip the Tuesday burrito bowl.\n\nToday: search your bank app for last month's delivery orders and add them up.\n\nSend this to the friend who says \"it's only $15.\"",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Hook: \"Say you spend $400 a month on takeout.\" is flat. Lead with the annual cost: \"$400 a month on takeout is $4,800 a year.\"",
+      "Usefulness: there's no action for today. Add: \"Search your bank app for last month's delivery orders and add them up.\"",
+      "Originality: cutting takeout is the 100th generic tip. Tie it to the goal: $1,200 a year is your first $1,000 plus $200 to spare."
+    ],
+    "rewritten": true
+  },
+  "status": "queued",
+  "attempts": 0
+}
