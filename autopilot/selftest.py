@@ -66,6 +66,15 @@ def run(cfg, ig: IG):
         ig._wait(c)
         return f"trial reel container {c} FINISHED (not published)"
     _check(res, "instagram trial reel upload", trial_container)
+    if not res[-1]["ok"]:
+        res[-1]["warn"] = True  # publish falls back to a normal reel, so this does not block posting
+
+        def normal_container():
+            u = f"{base}/queue/{reel['_dir'].name}/{reel['files'][0]}"
+            c = ig.reel_container(u, "selftest - not published", None, trial=False)
+            ig._wait(c)
+            return f"reel container {c} FINISHED (not published); trial slots will post as normal reels"
+        _check(res, "instagram reel upload (fallback)", normal_container)
 
     def carousel_item():
         if not car:
@@ -108,6 +117,6 @@ def run(cfg, ig: IG):
         return f"voice ok, {t['duration']:.1f}s"
     _check(res, "voice-over (Kokoro TTS)", tts)
 
-    ok = all(r["ok"] for r in res)
+    ok = all(r["ok"] or r.get("warn") for r in res)
     write_json(DATA / "selftest.json", {"at": now(cfg).isoformat(), "ok": ok, "results": res})
     return ok

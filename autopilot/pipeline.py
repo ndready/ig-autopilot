@@ -493,8 +493,9 @@ def publish(cfg, ig: IG):
                     try:
                         res = ig.publish_reel(*args, trial=bool(p.get("trial")))
                     except IGError as e:
-                        if not p.get("trial") or "trial" not in str(e).lower():
+                        if not p.get("trial"):
                             raise
+                        # e.g. "(code 10)": the account is not eligible for trial reels yet
                         log(f"publish: trial reel refused ({e}), posting as a normal reel")
                         res = ig.publish_reel(*args, trial=False)
                         p["trial_fallback"] = str(e)[:200]
