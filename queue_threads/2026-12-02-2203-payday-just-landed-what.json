@@ -1,31 +1,30 @@
 {
-  "date": "2026-12-02",
-  "time": "22:03",
-  "scheduled_at": "2026-12-02T17:59:24.390488-05:00",
-  "pillar": "poll",
-  "hook_formula": null,
-  "text": "Payday just landed. What's your first move?",
-  "topic_tag": "Money Tips",
-  "poll": [
-    "Pay the bills",
-    "Move to savings",
-    "Treat myself",
-    "Check, then panic"
-  ],
-  "humanizer": {
-    "score": 74,
-    "verdict": "FAIL"
-  },
-  "status": "published",
-  "attempts": 0,
-  "test_run": {
-    "label": "poll",
-    "was_scheduled_at": "2026-12-02T22:03:00-05:00"
-  },
-  "error": "30010941095180494/threads_publish: The requested resource does not exist (code 24)",
-  "published": {
-    "id": "17878510575593928",
-    "permalink": "https://www.threads.com/@onepage.habits/post/DgdshFLEfjp",
-    "at": "2026-12-02T18:06:23.367868-05:00"
-  }
+ "date": "2026-12-02",
+ "time": "22:03",
+ "scheduled_at": "2026-12-02T17:59:24.390488-05:00",
+ "pillar": "poll",
+ "hook_formula": null,
+ "text": "Payday just landed. What's your first move?",
+ "topic_tag": "Money Tips",
+ "poll": [
+  "Pay the bills",
+  "Move to savings",
+  "Treat myself",
+  "Check, then panic"
+ ],
+ "humanizer": {
+  "score": 74,
+  "verdict": "FAIL"
+ },
+ "status": "published",
+ "attempts": 0,
+ "test_run": {
+  "label": "poll",
+  "was_scheduled_at": "2026-12-02T22:03:00-05:00"
+ },
+ "published": {
+  "id": "17878510575593928",
+  "permalink": "https://www.threads.com/@onepage.habits/post/DgdshFLEfjp",
+  "at": "2026-12-02T18:06:23.367868-05:00"
+ }
 }

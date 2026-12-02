@@ -194,6 +194,7 @@ def publish(cfg, th: Threads):
             res = th.post(p["text"], topic_tag=p.get("topic_tag"), poll=p.get("poll") if p.get("pillar") == "poll" else None,
                           image_url=img)
             p.update(status="published", published={**res, "at": now(cfg).isoformat()})
+            p.pop("error", None)
             done.append(p["_file"].name)
             log(f"threads publish: {p['_file'].name} -> {res.get('permalink')}")
         except ThreadsError as e:
