@@ -119,6 +119,8 @@ def week(cfg, start=None):
         f"This week's Instagram posts (bridge posts point at a carousel on the same or previous day): {json.dumps(ig_week, ensure_ascii=False)}\n"
         f"Our Threads performance so far: {json.dumps(perf, ensure_ascii=False)}\n"
         f"Niche hook ideas proven elsewhere: {json.dumps(outl[:6], ensure_ascii=False)}\n"
+        f"Our Instagram winners (rewrite 1-2 of them as text posts with a new opening line): "
+        f"{json.dumps([{'hook': w.get('hook'), 'caption': w.get('caption')} for w in read_json(DATA / 'learning.json', {}).get('remix', [])], ensure_ascii=False)}\n"
         f"Audit rules:\n{learn or '(none yet)'}\n"
         f"Do not repeat these recent posts: {json.dumps(recent_texts, ensure_ascii=False)}\n\n"
         "Return JSON: {\"posts\": [{\"date\", \"time\", \"pillar\" (money_math|take|question|poll|bridge), "

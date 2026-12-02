@@ -34,6 +34,10 @@ tts:                               # voice-over for reels
 # 8-20 is ideal. These feed /ig-viral (outliers) and the weekly engagement list.
 # Starter list: check each handle in the app and add more of your own.
 # Accounts that the API cannot read are skipped and listed in the weekly report.
+# Collab partners: finance creators, ideally 10K-200K followers. The weekly report drafts
+# one joint reel idea + an invite DM for 5 of them (you send it; nothing is sent automatically).
+collab_targets: []
+
 competitors:
   - "humphreytalks"
   - "herfirst100k"
@@ -48,14 +52,25 @@ brand:
 
 schedule:
   timezone: "America/New_York"     # audience timezone, posts go out at these local times
-  slots:                           # weekday: [format, "HH:MM"]
+  # 1M organic plan: daily reels + trial reels (non-followers only), carousels 3x a week.
+  reels:
+    per_day: 1                     # weeks 1-2...
+    ramp_to: 2                     # ...then 2 a day
+    trials_per_day: 1              # trial reels: shown to non-followers first, auto-shared if they do well
+    trials_ramp_to: 2
+    ramp_start: "2026-12-02"
+    ramp_after_weeks: 2
+    times: ["19:30", "12:30"]      # first N are used
+    trial_times: ["09:00", "16:00"]
+  carousels: {days: [tue, thu, sat], time: "11:00"}
+  slots:                           # legacy fallback, used only when `reels` is missing
     mon: [reel, "19:30"]
     tue: [carousel, "12:00"]
     wed: [reel, "19:30"]
     thu: [carousel, "12:00"]
     fri: [reel, "18:00"]
     sat: [carousel, "10:00"]
-  daily_story: true                # story card teasing each post, 2h after it goes out
+  daily_story: true                # story card teasing each post (not trial reels), 2h after it goes out
   mix: {teach: 60, story: 25, offer: 15}
 
 threads:

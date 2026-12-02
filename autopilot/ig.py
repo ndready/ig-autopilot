@@ -3,6 +3,7 @@
 Only official endpoints: content publishing, own insights, own comments,
 and Business Discovery for public Business/Creator accounts.
 """
+import json
 import os
 import random
 import time
@@ -77,12 +78,21 @@ class IG:
         c = self._req("POST", f"{self.user}/media", image_url=image_url, caption=caption)["id"]
         return self._publish(c)
 
-    def publish_reel(self, video_url, caption, cover_url=None):
+    def reel_container(self, video_url, caption, cover_url=None, trial=False):
+        """Create (but do not publish) a reel container. trial=True: shown to non-followers first and
+        auto-shared with followers if it performs (graduation_strategy SS_PERFORMANCE)."""
         p = dict(media_type="REELS", video_url=video_url, caption=caption, share_to_feed="true")
         if cover_url:
             p["cover_url"] = cover_url
-        c = self._req("POST", f"{self.user}/media", **p)["id"]
-        return self._publish(c)
+        if trial:
+            p["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
+        return self._req("POST", f"{self.user}/media", **p)["id"]
+
+    def publish_reel(self, video_url, caption, cover_url=None, trial=False):
+        c = self.reel_container(video_url, caption, cover_url, trial)
+        res = self._publish(c)
+        res["trial"] = trial
+        return res
 
     def publish_story(self, image_url):
         c = self._req("POST", f"{self.user}/media", media_type="STORIES", image_url=image_url)["id"]

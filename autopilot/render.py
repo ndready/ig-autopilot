@@ -221,10 +221,18 @@ def reel(post, brand, handle, out_dir):
 
 
 # ------------------------------------------------------------------ voiced reels
-TEMPLATES = ("ink", "paper", "accent")
+TEMPLATES = ("ink", "paper", "accent", "soft", "card", "bar")
 
 
 def _palette(brand, template):
+    if template == "soft":
+        return {"bg": brand["soft"], "head": brand["ink"], "cap": brand["ink"], "hi": brand["accent"], "dim": brand["ink"]}
+    if template == "card":  # headline on a paper card over ink
+        return {"bg": brand["ink"], "head": brand["ink"], "cap": brand["paper"], "hi": brand["accent"], "dim": brand["soft"],
+                "card": brand["paper"]}
+    if template == "bar":  # accent bar down the left edge, accent headline
+        return {"bg": brand["paper"], "head": brand["accent"], "cap": brand["ink"], "hi": brand["ink"], "dim": brand["ink"],
+                "bar": brand["accent"]}
     if template == "ink":
         return {"bg": brand["ink"], "head": brand["paper"], "cap": brand["paper"], "hi": brand["accent"], "dim": brand["soft"]}
     if template == "accent":
@@ -257,8 +265,15 @@ def _voiced_frame(path, pal, handle, headline, chunk_words, active, progress, st
         tw = d.textlength(step_label, font=f)
         d.text((SW - M - tw, 250), step_label, font=f, fill=pal["dim"])
     # headline: readable with sound off
-    f, lines, sz = _fit(d, headline, head, SW - 2 * M, 560, 128, 64, 1.06)
-    _text(d, (M, 420), lines, f, sz, pal["head"], 1.06)
+    f, lines, sz = _fit(d, headline, head, SW - 2 * M - (60 if pal.get("card") else 0), 560, 128, 64, 1.06)
+    text_h = int(len(lines) * sz * 1.06)
+    if pal.get("bar") and headline:
+        d.rectangle([0, 410, 22, 430 + text_h], fill=pal["bar"])
+    if pal.get("card") and headline:
+        d.rounded_rectangle([M - 30, 380, SW - M + 30, min(1020, 430 + text_h + 60)], 36, fill=pal["card"])
+        _text(d, (M + 30, 430), lines, f, sz, pal["head"], 1.06)
+    else:
+        _text(d, (M, 420), lines, f, sz, pal["head"], 1.06)
     # spoken caption chunk, current word highlighted
     fc = body(76, 760)
     x, y = M, 1060

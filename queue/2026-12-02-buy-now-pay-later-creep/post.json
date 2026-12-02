@@ -1,92 +1,93 @@
 {
-  "date": "2026-12-02",
-  "time": "19:30",
-  "format": "reel",
-  "topic": "Buy-now-pay-later creep",
-  "angle": "Show how several small BNPL plans stack into one big monthly hit. Use a clearly labelled hypothetical, e.g. three $25 instalments across three stores. Give one rule: if you can't pay it today, wait until payday. No personal results claimed.",
-  "pillar": "teach",
-  "hook_formula": 3,
-  "hook": "Nobody tells you three $25 plans are really one $75 bill.",
-  "source": "Outlier remix (92.9x): 'we need to talk about financial frauds', adapted to BNPL",
-  "hook_score": 82,
-  "hooks": [
-    {
-      "formula": 3,
-      "text": "Nobody tells you three $25 plans are really one $75 bill.",
-      "score": 82
-    },
-    {
-      "formula": 10,
-      "text": "If you've got three buy-now-pay-later plans running, watch this.",
-      "score": 66
-    },
-    {
-      "formula": 2,
-      "text": "Stop saying \"it's only $25\" if you want money left on payday.",
-      "score": 63
-    }
-  ],
-  "caption": "Small instalments don't feel like debt. Until they all land in the same month.\n\nHypothetical example: three stores, $25 each. That's $75 due, on top of rent, bills and food.\n\nThe rule to stick to: if you can't pay for it today, wait until payday. Boring, but it keeps buy-now-pay-later from creeping up on you.\n\nComment TRACKER and I'll send you the free 1-page tracker, so you can see what's due before it's due.\n\n#buynowpaylater #bnpl #moneyhabits #budgetingtips #savemoney",
-  "humanizer": {
-    "score": 86,
-    "verdict": "PASS",
-    "fixes": []
+ "date": "2026-12-02",
+ "time": "19:30",
+ "format": "reel",
+ "topic": "Buy-now-pay-later creep",
+ "angle": "Show how several small BNPL plans stack into one big monthly hit. Use a clearly labelled hypothetical, e.g. three $25 instalments across three stores. Give one rule: if you can't pay it today, wait until payday. No personal results claimed.",
+ "pillar": "teach",
+ "hook_formula": 3,
+ "hook": "Nobody tells you three $25 plans are really one $75 bill.",
+ "source": "Outlier remix (92.9x): 'we need to talk about financial frauds', adapted to BNPL",
+ "hook_score": 82,
+ "hooks": [
+  {
+   "formula": 3,
+   "text": "Nobody tells you three $25 plans are really one $75 bill.",
+   "score": 82
   },
+  {
+   "formula": 10,
+   "text": "If you've got three buy-now-pay-later plans running, watch this.",
+   "score": 66
+  },
+  {
+   "formula": 2,
+   "text": "Stop saying \"it's only $25\" if you want money left on payday.",
+   "score": 63
+  }
+ ],
+ "caption": "Small instalments don't feel like debt. Until they all land in the same month.\n\nHypothetical example: three stores, $25 each. That's $75 due, on top of rent, bills and food.\n\nThe rule to stick to: if you can't pay for it today, wait until payday. Boring, but it keeps buy-now-pay-later from creeping up on you.\n\nComment TRACKER and I'll send you the free 1-page tracker, so you can see what's due before it's due.\n\n#buynowpaylater #bnpl #moneyhabits #budgetingtips #savemoney",
+ "humanizer": {
+  "score": 86,
+  "verdict": "PASS",
+  "fixes": []
+ },
+ "scheduled_at": "2026-12-02T01:37:43-05:00",
+ "status": "published",
+ "attempts": 1,
+ "beats": [
+  {
+   "t": 0,
+   "line": "Nobody tells you three $25 plans are really one $75 bill.",
+   "text": "3 x $25 = $75 a month",
+   "cta": false
+  },
+  {
+   "t": 3,
+   "line": "Here's a made-up example. Three stores, three $25 instalments.",
+   "text": "Example only: 3 stores, $25 each",
+   "cta": false
+  },
+  {
+   "t": 8,
+   "line": "Each one feels like nothing. But they land in the same month, and that's $75 gone before groceries.",
+   "text": "Small plans stack into one big hit",
+   "cta": false
+  },
+  {
+   "t": 14,
+   "line": "One rule. If you can't pay for it today, wait until payday.",
+   "text": "Can't pay today? Wait for payday.",
+   "cta": false
+  },
+  {
+   "t": 19,
+   "line": "Comment TRACKER and I'll send you a free one-page tracker, so you can see what's due.",
+   "text": "Comment TRACKER for the free tracker",
+   "cta": true
+  }
+ ],
+ "cover_text": "3 x $25 = $75",
+ "files": [
+  "reel.mp4"
+ ],
+ "cover": "cover.jpg",
+ "story": {
+  "file": "story.jpg",
   "scheduled_at": "2026-12-02T01:37:43-05:00",
   "status": "published",
-  "attempts": 1,
-  "beats": [
-    {
-      "t": 0,
-      "line": "Nobody tells you three $25 plans are really one $75 bill.",
-      "text": "3 x $25 = $75 a month",
-      "cta": false
-    },
-    {
-      "t": 3,
-      "line": "Here's a made-up example. Three stores, three $25 instalments.",
-      "text": "Example only: 3 stores, $25 each",
-      "cta": false
-    },
-    {
-      "t": 8,
-      "line": "Each one feels like nothing. But they land in the same month, and that's $75 gone before groceries.",
-      "text": "Small plans stack into one big hit",
-      "cta": false
-    },
-    {
-      "t": 14,
-      "line": "One rule. If you can't pay for it today, wait until payday.",
-      "text": "Can't pay today? Wait for payday.",
-      "cta": false
-    },
-    {
-      "t": 19,
-      "line": "Comment TRACKER and I'll send you a free one-page tracker, so you can see what's due.",
-      "text": "Comment TRACKER for the free tracker",
-      "cta": true
-    }
-  ],
-  "cover_text": "3 x $25 = $75",
-  "files": [
-    "reel.mp4"
-  ],
-  "cover": "cover.jpg",
-  "story": {
-    "file": "story.jpg",
-    "scheduled_at": "2026-12-02T01:37:43-05:00",
-    "status": "published",
-    "published": {
-      "id": "18151818373568283",
-      "permalink": "https://www.instagram.com/stories/nd.ready/4043159181984728017",
-      "at": "2026-12-02T04:02:44.597035-05:00"
-    }
-  },
-  "test_run": true,
-  "error": "17841400369347046/media: Error validating access token: Session has expired on Tuesday, 01-Dec-26 17:00:00 PST. The current time is Tuesday, 01-Dec-26 22:43:52 PST. (code 190)",
   "published": {
-    "id": "17869714242676959",
-    "permalink": "https://www.instagram.com/reel/DgcFUU7oPuB/",
-    "at": "2026-12-02T03:05:04.107226-05:00"
+   "id": "18151818373568283",
+   "permalink": "https://www.instagram.com/stories/nd.ready/4043159181984728017",
+   "at": "2026-12-02T04:02:44.597035-05:00"
   }
+ },
+ "test_run": true,
+ "error": "17841400369347046/media: Error validating access token: Session has expired on Tuesday, 01-Dec-26 17:00:00 PST. The current time is Tuesday, 01-Dec-26 22:43:52 PST. (code 190)",
+ "published": {
+  "id": "17869714242676959",
+  "permalink": "https://www.instagram.com/reel/DgcFUU7oPuB/",
+  "at": "2026-12-02T03:05:04.107226-05:00"
+ },
+ "account": "nd.ready"
 }

@@ -1,7 +1,7 @@
 """The autopilot steps. Each step is idempotent and safe to re-run."""
 import json
 import statistics
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 
 from . import fixtures, llm, render
@@ -92,21 +92,49 @@ def viral(cfg, ig: IG):
 
 
 # ------------------------------------------------------------------ plan
+def day_wants(cfg, d):
+    """What one day should hold: [(format, time, trial)] in posting order."""
+    sch = cfg["schedule"]
+    r = sch.get("reels")
+    if not r:
+        s = sch["slots"].get(DAYS[d.weekday()])
+        return [(s[0], s[1], False)] if s else []
+    ramp = date.fromisoformat(str(r.get("ramp_start", d.isoformat())))
+    late = (d - ramp).days >= 7 * int(r.get("ramp_after_weeks", 2))
+    n_reel = int(r.get("ramp_to" if late else "per_day", 1))
+    n_trial = int(r.get("trials_ramp_to" if late else "trials_per_day", 0))
+    out = [("reel", t, False) for t in r.get("times", ["19:30"])[:n_reel]]
+    out += [("reel", t, True) for t in r.get("trial_times", ["09:00"])[:n_trial]]
+    c = sch.get("carousels", {})
+    if DAYS[d.weekday()] in c.get("days", []):
+        out.append(("carousel", c.get("time", "11:00"), False))
+    return sorted(out, key=lambda x: x[1])
+
+
 def week_slots(cfg, start=None):
     t = now(cfg)
     if start is None:
         days_ahead = (7 - t.weekday()) % 7 or 7  # next Monday
         start = (t + timedelta(days=days_ahead)).date()
+    me = cfg["account"]["handle"]
+    live = [p for p in _queue_posts() if p.get("status") != "cancelled" and p.get("account", me) == me]
     slots = []
-    taken = {p["date"] for p in _queue_posts() if p.get("status") != "cancelled"}
     for i in range(7):
         d = start + timedelta(days=i)
-        s = cfg["schedule"]["slots"].get(DAYS[d.weekday()])
-        if s and d.isoformat() not in taken:
-            when = datetime.fromisoformat(f"{d.isoformat()}T{s[1]}").replace(tzinfo=tz(cfg))
+        have = {}
+        for p in live:
+            if p["date"] == d.isoformat():
+                k = (p["format"], bool(p.get("trial")))
+                have[k] = have.get(k, 0) + 1
+        for fmt, hm, trial in day_wants(cfg, d):
+            k = (fmt, trial)
+            if have.get(k, 0) > 0:  # this kind is already queued for the day
+                have[k] -= 1
+                continue
+            when = datetime.fromisoformat(f"{d.isoformat()}T{hm}").replace(tzinfo=tz(cfg))
             if when < t + timedelta(hours=1):
                 continue  # too late to schedule this slot
-            slots.append({"date": d.isoformat(), "weekday": DAYS[d.weekday()], "format": s[0], "time": s[1]})
+            slots.append({"date": d.isoformat(), "weekday": DAYS[d.weekday()], "format": fmt, "time": hm, "trial": trial})
     return start, slots
 
 
@@ -128,7 +156,7 @@ def plan(cfg, start=None):
     write_json(DATA / "topic_sources.json", {"week": start.isoformat(), "seasonal": season, "reddit": reddit})
     user = (
         f"Plan the week starting {start}. The formats and times are FIXED by these slots:\n{json.dumps(slots)}\n\n"
-        "STEP 1 - IDEAS. Collect about 30 candidate ideas from these 4 sources and score each out of 100:\n"
+        f"STEP 1 - IDEAS. Collect about {max(30, 2 * len(slots))} candidate ideas from these 4 sources and score each out of 100:\n"
         "  demand (0-30: outlier multiple or seasonal heat or how often real people ask it), "
         "sendability (0-30: would someone DM this to a specific friend?), "
         "math (0-20: has a concrete calculation with example numbers someone can copy today), "
@@ -139,7 +167,10 @@ def plan(cfg, start=None):
         f"  c) Real questions this week on Reddit: {json.dumps([r['title'] for r in reddit][:30], ensure_ascii=False)}\n"
         f"  d) Our winners to remix (2 new versions each: new hook, other format): {json.dumps(lstate.get('remix', []), ensure_ascii=False)}\n"
         f"     Threads posts that won on replies: {json.dumps(read_json(DATA / 'threads_winners.json', {}).get('winners', []), ensure_ascii=False)}\n"
-        "STEP 2 - PICK. Fill each slot with the highest-scoring ideas (score >= 75 only), spread across pillars.\n\n"
+        "STEP 2 - PICK. Fill each slot with the highest-scoring ideas (score >= 75 only), spread across pillars. "
+        "Slots with trial=true are TRIAL reels: Instagram shows them to non-followers first and shares them with followers "
+        "only if they do well. Use them to test a bolder hook, a new hook formula, or a strong idea from a different "
+        "pillar (score >= 70 is fine). Never put the same topic on two slots.\n\n"
         f"Content pillars and target share (%): {cfg.get('content_pillars')}\n"
         f"Paused hook formulas (do not use): {learning.banned_formulas()}\n"
         f"Topics already used recently (do not repeat): {recent}\n"
@@ -155,7 +186,7 @@ def plan(cfg, start=None):
     posts = res.get("posts", [])
     # enforce slots even if the model drifted
     for p, s in zip(posts, slots):
-        p.update({"date": s["date"], "time": s["time"], "format": s["format"]})
+        p.update({"date": s["date"], "time": s["time"], "format": s["format"], "trial": s.get("trial", False)})
     res["posts"] = posts[: len(slots)]
     res["engage"] = [e for e in res.get("engage", []) if e.get("username") in pool][:10]
     res["week_start"] = start.isoformat()
@@ -197,12 +228,13 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
 
 
 def _template_for(date_str):
-    """Rotate the 3 reel templates so no template appears more than twice a week."""
+    """Rotate the reel templates evenly within the week, never the same template twice in a row."""
     week = datetime.fromisoformat(date_str).isocalendar()[:2]
     used = [p.get("template") for p in _queue_posts()
             if p.get("format") == "reel" and datetime.fromisoformat(p["date"]).isocalendar()[:2] == week]
     counts = {t: used.count(t) for t in render.TEMPLATES}
-    return min(render.TEMPLATES, key=lambda t: (counts[t], render.TEMPLATES.index(t)))
+    last = used[-1] if used else None
+    return min(render.TEMPLATES, key=lambda t: (t == last, counts[t], render.TEMPLATES.index(t)))
 
 
 def generate(cfg, plan_obj, only=None):
@@ -214,7 +246,7 @@ def generate(cfg, plan_obj, only=None):
     for spec in plan_obj["posts"]:
         if only and spec["date"] != only:
             continue
-        d = QUEUE / f"{spec['date']}-{slug(spec['topic'])}"
+        d = QUEUE / f"{spec['date']}-{spec['time'].replace(':', '')}-{slug(spec['topic'])}"
         if (d / "post.json").exists():
             log(f"generate: {d.name} exists, skipping")
             continue
@@ -263,7 +295,7 @@ def generate(cfg, plan_obj, only=None):
             post["cover_text"] = out.get("cover_text") or out["beats"][0]["text"]
             post["files"], post["cover"], post["voice"] = _render_reel(cfg, post, d)
             cover_title = post["cover_text"]
-        if cfg["schedule"].get("daily_story"):
+        if cfg["schedule"].get("daily_story") and not post.get("trial"):
             sf = render.story_card(cover_title, "new " + fmt, brand, handle, d / "story.jpg")
             post["story"] = {"file": sf, "scheduled_at": (when + timedelta(hours=2)).isoformat(), "status": "queued"}
         write_json(d / "post.json", post)
@@ -318,20 +350,58 @@ def engage(cfg, plan_obj):
     return items
 
 
-def weekly_report(cfg, plan_obj, items):
+def collabs(cfg, plan_obj, n=5):
+    """Draft joint-reel ideas + invite DMs for up to n finance creators. Never sends anything."""
+    accts = read_json(DATA / "outliers.json", {}).get("accounts", {})
+    pool = []
+    for u in list(dict.fromkeys(list(cfg.get("collab_targets") or []) + list(accts) + list(cfg.get("competitors", [])))):
+        pool.append({"username": u, "followers": (accts.get(u) or {}).get("followers")})
+    # mid-size accounts first: they say yes more often
+    pool.sort(key=lambda a: (a["followers"] is None, abs((a["followers"] or 0) - 60000)))
+    pool = pool[:n]
+    if not pool:
+        return []
+    topics = [p.get("topic") for p in plan_obj.get("posts", [])][:12]
+    res = llm.run(cfg, "collabs", [("ig-comment", [])],
+                  "For each account, propose ONE joint reel published as an Instagram Collab post (both accounts co-author it, "
+                  "it shows to both audiences). The idea must fit both accounts and our 'one page, one habit' money niche, "
+                  "and include one worked $ example. Then write a short, friendly invite DM from us (max 70 words, no flattery "
+                  "clichés, no promises of follower numbers, offer to do the script and editing). "
+                  f"Our topics this week for context: {topics}\n"
+                  "Return JSON: {\"collabs\": [{\"username\", \"idea\", \"dm\"}]}\n\n" + json.dumps(pool, ensure_ascii=False),
+                  fixture=lambda: {"collabs": [{"username": a["username"], "idea": "Paycheck split: your version vs mine, same $3,000",
+                                                "dm": "Hi! I run @onepage.habits. Want to co-post a reel?"} for a in pool]})
+    by = {a["username"]: a for a in pool}
+    out = []
+    for c in res.get("collabs", []):
+        if c.get("username") in by:
+            out.append({**by[c["username"]], "idea": c.get("idea", ""), "dm": humanize(c.get("dm", ""))[0]})
+    return out
+
+
+def weekly_report(cfg, plan_obj, items, collab=None):
     outl = read_json(DATA / "outliers.json", {})
     lines = [f"# Week of {plan_obj['week_start']}", "",
+             f"Instagram this week: {sum(1 for p in plan_obj.get('posts', []) if p.get('format') == 'reel' and not p.get('trial'))} reels, "
+             f"{sum(1 for p in plan_obj.get('posts', []) if p.get('trial'))} trial reels, "
+             f"{sum(1 for p in plan_obj.get('posts', []) if p.get('format') == 'carousel')} carousels (new this run).", "",
              "Everything below is generated, rendered and scheduled. Optional: the 10-minute comment round.", "",
              "## Scheduled posts", "", "| Day | Time | Format | Hook | Score |", "|---|---|---|---|---|"]
     for p in sorted(_queue_posts(), key=lambda x: x["scheduled_at"]):
-        if p["date"] >= plan_obj["week_start"] and p.get("status") != "cancelled":
-            lines.append(f"| {p['date']} | {p['time']} | {p['format']} | #{p.get('hook_formula')} {p.get('hook')} | {p.get('hook_score')} |")
+        if p["date"] >= plan_obj["week_start"] and p.get("status") != "cancelled" and p.get("account", cfg["account"]["handle"]) == cfg["account"]["handle"]:
+            lines.append(f"| {p['date']} | {p['time']} | {p['format'] + (' (trial)' if p.get('trial') else '')} | #{p.get('hook_formula')} {p.get('hook')} | {p.get('hook_score')} |")
     lines += ["", "## Comment round (post these by hand, ~10 min)", ""]
     if items:
         for it in items:
             lines += [f"- **@{it['username']}** ({it.get('role')}) {it['permalink']}", f"  > {it['comment']}", ""]
     else:
         lines += ["_No readable accounts this week. Add Business/Creator handles to `competitors` in config/niche.yaml._", ""]
+    if collab:
+        lines += ["## Collab invites (send by hand in the app, then publish the reel as a Collab)", ""]
+        for c in collab:
+            fol = f"{c['followers']:,} followers" if c.get("followers") else "followers unknown"
+            lines += [f"- **@{c['username']}** ({fol}): {c['idea']}", f"  > {c['dm']}", ""]
+        lines += ["_Add the creators you want to `collab_targets` in config/niche.yaml (10K-200K followers say yes most)._", ""]
     if outl.get("outliers"):
         lines += ["## Swipe file (niche outliers)", "", "| x | Account | Hook | Your version |", "|---|---|---|---|"]
         for o in outl["outliers"][:6]:
@@ -419,7 +489,15 @@ def publish(cfg, ig: IG):
                 if p["format"] == "carousel":
                     res = ig.publish_carousel([url(f) for f in p["files"]], p["caption"])
                 else:
-                    res = ig.publish_reel(url(p["files"][0]), p["caption"], url(p["cover"]) if p.get("cover") else None)
+                    args = (url(p["files"][0]), p["caption"], url(p["cover"]) if p.get("cover") else None)
+                    try:
+                        res = ig.publish_reel(*args, trial=bool(p.get("trial")))
+                    except IGError as e:
+                        if not p.get("trial") or "trial" not in str(e).lower():
+                            raise
+                        log(f"publish: trial reel refused ({e}), posting as a normal reel")
+                        res = ig.publish_reel(*args, trial=False)
+                        p["trial_fallback"] = str(e)[:200]
                 p.update(status="published", published={**res, "at": now(cfg).isoformat()})
                 feed_done = True
             else:
@@ -505,3 +583,40 @@ def audit(cfg, ig: IG):
     path.write_text("\n".join(md) + "\n", encoding="utf-8")
     log(f"audit: {path.name}")
     return path
+
+
+# ------------------------------------------------------------------ cross-platform remix (daily)
+def remix_threads(cfg):
+    """Turn a Threads post that clearly won into a reel within ~48h: it takes over the next trial-reel slot."""
+    posts = read_json(DATA / "threads_posts.json", {}).get("posts", [])
+    t = now(cfg)
+    recent = [p for p in posts if p.get("timestamp", "") >= (t - timedelta(days=3)).strftime("%Y-%m-%d")]
+    views = [p.get("views") or 0 for p in posts[:40] if p.get("views")]
+    med = statistics.median(views) if views else 0
+    used = set(read_json(DATA / "remixed.json", []))
+    win = [p for p in recent if p.get("id") not in used and p.get("text")
+           and ((p.get("views") or 0) >= max(500, 2 * med) or (p.get("replies") or 0) >= 5)]
+    win.sort(key=lambda p: ((p.get("replies") or 0), (p.get("views") or 0)), reverse=True)
+    if not win:
+        log("remix: no clear Threads winner in the last 3 days")
+        return None
+    w = win[0]
+    slots = [p for p in _queue_posts() if p.get("trial") and p.get("status") == "queued"
+             and datetime.fromisoformat(p["scheduled_at"]) >= t + timedelta(hours=6)]
+    slots.sort(key=lambda p: p["scheduled_at"])
+    if not slots:
+        log("remix: no open trial-reel slot in the queue")
+        return None
+    old = slots[0]
+    spec = {"date": old["date"], "time": old["time"], "format": "reel", "trial": True,
+            "topic": (w["text"].split("\n")[0])[:70], "pillar": w.get("pillar") or old.get("pillar"),
+            "angle": "Remix of our Threads post that won (" + str(w.get("views")) + " views, " + str(w.get("replies")) +
+                     " replies). Keep its core idea and numbers, write a new spoken hook: " + w["text"][:480],
+            "hook": (w["text"].split("\n")[0])[:80], "hook_formula": old.get("hook_formula"), "source": "threads-remix"}
+    made = generate(cfg, {"posts": [spec]})
+    if made:
+        old.update(status="cancelled", cancelled_reason=f"replaced by Threads remix {w.get('id')}")
+        _save(old)
+        write_json(DATA / "remixed.json", sorted(used | {w.get("id")}))
+        log(f"remix: Threads {w.get('id')} -> {made[0].name}")
+    return made

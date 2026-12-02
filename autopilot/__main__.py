@@ -6,6 +6,8 @@
   python -m autopilot reply                                reply to new comments on our own posts
   python -m autopilot audit                                monthly audit + profile score + learnings
   python -m autopilot render --post queue/X/post.json      re-render one post from its JSON
+  python -m autopilot remix                                daily: a clear Threads winner becomes the next trial reel
+  python -m autopilot selftest                             live checks; creates containers but never publishes
 
 Set AUTOPILOT_DRY=1 to run everything with fake API responses (no keys needed).
 """
@@ -33,6 +35,8 @@ def main(argv=None):
     tw = sub.add_parser("threads-week")
     tw.add_argument("--start", default=None, help="'today' or YYYY-MM-DD (default: next Monday)")
     sub.add_parser("audit")
+    sub.add_parser("remix")
+    sub.add_parser("selftest")
     r = sub.add_parser("render")
     r.add_argument("--post", required=True)
     a = ap.parse_args(argv)
@@ -78,7 +82,12 @@ def main(argv=None):
         if th:
             pipeline_threads.week(cfg, start)
         items = pipeline.engage(cfg, plan)
-        path = pipeline.weekly_report(cfg, plan, items)
+        try:
+            collab = pipeline.collabs(cfg, plan)
+        except Exception as e:
+            log(f"collabs skipped: {e}")
+            collab = []
+        path = pipeline.weekly_report(cfg, plan, items, collab)
         _gh_output("report", str(path))
     elif a.cmd == "due":
         d = bool(pipeline.due(cfg)) or bool(pipeline_threads.due(cfg))
@@ -104,6 +113,17 @@ def main(argv=None):
         except Exception as e:
             log(f"threads insights skipped: {e}")
         pipeline_threads.week(cfg, start)
+    elif a.cmd == "remix":
+        try:
+            pipeline_threads.insights(cfg, Threads(cfg))
+        except Exception as e:
+            log(f"threads insights skipped: {e}")
+        pipeline.remix_threads(cfg)
+    elif a.cmd == "selftest":
+        from . import selftest
+        ok = selftest.run(cfg, ig)
+        if not ok:
+            return 1
     elif a.cmd == "threads-reply":
         pipeline_threads.reply(cfg, Threads(cfg))
     elif a.cmd == "audit":

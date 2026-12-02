@@ -20,6 +20,8 @@ jobs:
           gh workflow run publish.yml
           gh workflow run threads-reply.yml
           if [ $((H % 2)) -eq 0 ] && [ $M -lt 30 ]; then gh workflow run reply.yml; fi
+          # cross-platform remix: daily at 02:00 UTC (09:00 Vietnam)
+          if [ $H -eq 2 ] && [ $M -lt 30 ]; then gh workflow run remix.yml; fi
           # weekly: Sunday from 13:00 UTC (20:00 Vietnam) until the next week's report exists
           NEXT_MON=$(date -u -d "next monday" +%F)
           if [ "$DOW" = "7" ] && [ $H -ge 13 ] && [ ! -f "reports/week-$NEXT_MON.md" ]; then gh workflow run weekly.yml; fi
