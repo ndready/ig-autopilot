@@ -51,7 +51,7 @@ class FB:
             me["token_type"] = "page"
             return me
         except FBError as e:
-            if "User" not in str(e):
+            if "nonexisting field" not in str(e) and "User" not in str(e):
                 raise
         ig_id = os.environ.get("IG_USER_ID")
         pages = self._req("GET", "me/accounts", fields="id,name,link,access_token,tasks,instagram_business_account",
