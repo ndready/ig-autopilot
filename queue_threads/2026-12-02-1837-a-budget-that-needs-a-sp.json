@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "time": "18:37",
-  "scheduled_at": "2026-12-02T18:37:00-05:00",
+  "scheduled_at": "2026-12-02T17:59:24.390488-05:00",
   "pillar": "take",
   "hook_formula": null,
   "text": "A budget that needs a spreadsheet every night won't survive February.\n\nOne that takes five minutes on payday just might.",
@@ -11,6 +11,15 @@
     "score": 80,
     "verdict": "PASS"
   },
-  "status": "queued",
-  "attempts": 0
+  "status": "published",
+  "attempts": 0,
+  "test_run": {
+    "label": "take",
+    "was_scheduled_at": "2026-12-02T18:37:00-05:00"
+  },
+  "published": {
+    "id": "18078296255589609",
+    "permalink": "https://www.threads.com/@onepage.habits/post/DgdsM-5IApm",
+    "at": "2026-12-02T18:03:39.329839-05:00"
+  }
 }

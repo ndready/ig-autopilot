@@ -41,8 +41,8 @@
     "humanizer": 74,
     "fails": []
   },
-  "scheduled_at": "2026-12-03T09:00:00-05:00",
-  "status": "queued",
+  "scheduled_at": "2026-12-02T17:59:24.390488-05:00",
+  "status": "published",
   "attempts": 0,
   "beats": [
     {
@@ -85,5 +85,24 @@
   "voice": {
     "voice": "af_heart",
     "duration": 42.088
+  },
+  "test_run": {
+    "label": "trial reel",
+    "was_scheduled_at": "2026-12-03T09:00:00-05:00"
+  },
+  "trial_fallback": "17841411891304923/media: Application does not have permission for this action (code 10)",
+  "published": {
+    "id": "18403158115201463",
+    "permalink": "https://www.instagram.com/reel/Dgdr_c4CYLu/",
+    "trial": false,
+    "at": "2026-12-02T18:02:19.501003-05:00"
+  },
+  "facebook": {
+    "status": "published",
+    "published": {
+      "id": "1623120825745466",
+      "permalink": "https://www.facebook.com/reel/1623120825745466/",
+      "at": "2026-12-02T18:02:27.849841-05:00"
+    }
   }
 }

@@ -41,8 +41,8 @@
     "humanizer": 79,
     "fails": []
   },
-  "scheduled_at": "2026-12-03T11:00:00-05:00",
-  "status": "queued",
+  "scheduled_at": "2026-12-02T17:59:24.390488-05:00",
+  "status": "published",
   "attempts": 0,
   "slides": [
     {
@@ -114,7 +114,21 @@
   ],
   "story": {
     "file": "story.jpg",
-    "scheduled_at": "2026-12-03T13:00:00-05:00",
-    "status": "queued"
+    "scheduled_at": "2026-12-02T17:59:24.390488-05:00",
+    "status": "published",
+    "published": {
+      "id": "17914735812308964",
+      "permalink": "https://www.instagram.com/stories/onepage.habits/4043582325208553872",
+      "at": "2026-12-02T18:03:31.629478-05:00"
+    }
+  },
+  "test_run": {
+    "label": "carousel",
+    "was_scheduled_at": "2026-12-03T11:00:00-05:00"
+  },
+  "published": {
+    "id": "18207619525335933",
+    "permalink": "https://www.instagram.com/p/DgdsJIeGrFl/",
+    "at": "2026-12-02T18:03:17.078636-05:00"
   }
 }
