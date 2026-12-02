@@ -1,0 +1,26 @@
+name: publish-test - post one of every format now
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ops/publish-test"]       # edit this file to run the checks
+concurrency: { group: autopilot-publish-test, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+      - id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: python -m autopilot publish-test
+      - if: always()
+        uses: ./.github/actions/commit
+        with: { message: "publish-test: results" }

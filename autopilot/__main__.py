@@ -37,6 +37,7 @@ def main(argv=None):
     sub.add_parser("audit")
     sub.add_parser("remix")
     sub.add_parser("selftest")
+    sub.add_parser("publish-test")
     r = sub.add_parser("render")
     r.add_argument("--post", required=True)
     a = ap.parse_args(argv)
@@ -119,6 +120,10 @@ def main(argv=None):
         except Exception as e:
             log(f"threads insights skipped: {e}")
         pipeline.remix_threads(cfg)
+    elif a.cmd == "publish-test":
+        from . import publish_test
+        if not publish_test.run(cfg, ig, Threads(cfg)):
+            return 1
     elif a.cmd == "selftest":
         from . import selftest
         ok = selftest.run(cfg, ig)
