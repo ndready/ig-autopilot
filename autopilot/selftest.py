@@ -90,7 +90,8 @@ def run(cfg, ig: IG):
 
     def fb_page():
         me = fb.page()
-        return f"Page '{me.get('name')}' id {me.get('id')} {me.get('link', '')}"
+        fb._resolved = True
+        return f"Page '{me.get('name')}' id {me.get('id')} ({me.get('token_type')}) tasks {me.get('tasks')} {me.get('link', '')}"
     _check(res, "facebook page (token)", fb_page)
 
     def fb_reel_permission():

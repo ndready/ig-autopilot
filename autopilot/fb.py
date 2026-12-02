@@ -40,14 +40,36 @@ class FB:
         return j
 
     def page(self):
-        me = self._req("GET", "me", fields="id,name,link")
-        self.page_id = self.page_id or me.get("id")
-        return me
+        """Resolve the Page linked to the IG account. If the token is a user token, switch to that Page's token."""
+        if DRY:
+            me = self._req("GET", "me")
+            self.page_id = self.page_id or me["id"]
+            return me
+        try:
+            me = self._req("GET", "me", fields="id,name,link,category")
+            self.page_id = self.page_id or me.get("id")
+            me["token_type"] = "page"
+            return me
+        except FBError as e:
+            if "User" not in str(e):
+                raise
+        ig_id = os.environ.get("IG_USER_ID")
+        pages = self._req("GET", "me/accounts", fields="id,name,link,access_token,tasks,instagram_business_account",
+                          limit=100).get("data", [])
+        pick = [p for p in pages if (p.get("instagram_business_account") or {}).get("id") == ig_id] or \
+               [p for p in pages if p.get("id") == self.page_id]
+        if not pick:
+            raise FBError(f"user token; no Page linked to IG {ig_id} among {[p.get('name') for p in pages]}")
+        pg = pick[0]
+        self.page_id, self.token = pg["id"], pg["access_token"]
+        return {"id": pg["id"], "name": pg["name"], "link": pg.get("link", ""), "tasks": pg.get("tasks"),
+                "token_type": "user -> page"}
 
     def start_reel(self):
         """Opens an upload session only (nothing is posted). Proves the token can post reels to the Page."""
-        if not self.page_id:
+        if not getattr(self, "_resolved", False):
             self.page()
+            self._resolved = True
         return self._req("POST", f"{self.page_id}/video_reels", upload_phase="start")
 
     def publish_reel(self, video_url, description):
