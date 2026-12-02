@@ -74,7 +74,8 @@ def week(cfg, start=None):
         d = start + timedelta(days=i)
         for hm in t["slots"]:
             when = datetime.fromisoformat(f"{d.isoformat()}T{hm}").replace(tzinfo=tz(cfg))
-            if when >= tnow + timedelta(minutes=30):
+            taken = any(f.name.startswith(f"{d.isoformat()}-{hm.replace(':', '')}-") for f in TQUEUE.glob("*.json"))
+            if when >= tnow + timedelta(minutes=30) and not taken:
                 slots.append({"date": d.isoformat(), "time": hm})
     if not slots:
         return []
