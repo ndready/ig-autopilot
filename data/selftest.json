@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T16:45:17.739758-05:00",
+  "at": "2026-12-02T17:05:45.259229-05:00",
   "ok": false,
   "results": [
     {
@@ -12,56 +12,56 @@
       "check": "instagram token + account",
       "ok": true,
       "detail": "@onepage.habits followers 0 media 0",
-      "secs": 0.3
+      "secs": 0.2
     },
     {
       "check": "media hosting (GitHub Pages)",
       "ok": true,
       "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-02-1930-daily-spending-number/reel.mp4 (1495 KB)",
-      "secs": 0.2
+      "secs": 0.3
     },
     {
       "check": "instagram trial reel upload",
       "ok": false,
       "detail": "IGError: 17841411891304923/media: Application does not have permission for this action (code 10)",
-      "secs": 0.3,
+      "secs": 0.4,
       "warn": true
     },
     {
       "check": "instagram reel upload (fallback)",
       "ok": true,
-      "detail": "reel container 18196994497396377 FINISHED (not published); trial slots will post as normal reels",
-      "secs": 50.7
+      "detail": "reel container 18196996159396377 FINISHED (not published); trial slots will post as normal reels",
+      "secs": 75.2
     },
     {
       "check": "instagram carousel upload",
       "ok": true,
-      "detail": "carousel slide container 18196994536396377 FINISHED (not published)",
-      "secs": 4.6
+      "detail": "carousel slide container 18196996228396377 FINISHED (not published)",
+      "secs": 2.5
     },
     {
       "check": "facebook page (token)",
-      "ok": false,
-      "detail": "FBError: me: (#100) Tried accessing nonexisting field (category) (code 100)",
-      "secs": 0.2
+      "ok": true,
+      "detail": "Page 'OnePage.Habits' id 1496257413571782 (user -> page) tasks ['MANAGE', 'CREATE_CONTENT', 'MODERATE', 'MESSAGING', 'ADVERTISE', 'ANALYZE', 'MANAGE_LEADS'] https://www.facebook.com/1496257413571782",
+      "secs": 0.5
     },
     {
       "check": "facebook reel posting permission",
       "ok": false,
-      "detail": "FBError: me: (#100) Tried accessing nonexisting field (category) (code 100)",
+      "detail": "FBError: 1496257413571782/video_reels: (#200) Subject does not have permission to post videos on this target, due to lack of pages_manage_posts permission. (code 200)",
       "secs": 0.2
     },
     {
       "check": "threads token + account",
       "ok": true,
       "detail": "@onepage.habits",
-      "secs": 0.9
+      "secs": 0.3
     },
     {
       "check": "threads post container",
       "ok": true,
-      "detail": "text container 18099954149227615 created (not published)",
-      "secs": 2.5
+      "detail": "text container 18099957755227615 created (not published)",
+      "secs": 2.2
     },
     {
       "check": "claude api",
@@ -73,7 +73,7 @@
       "check": "voice-over (Kokoro TTS)",
       "ok": true,
       "detail": "voice ok, 3.2s",
-      "secs": 1.9
+      "secs": 1.4
     }
   ]
 }
