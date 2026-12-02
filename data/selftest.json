@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-02T10:12:41.590748-05:00",
+  "ok": false,
+  "results": [
+    {
+      "check": "queue",
+      "ok": true,
+      "detail": "IG queued 4 (0 trial), next 2026-12-04T18:00:00-05:00; Threads queued 34, next 2026-12-02T11:37:00-05:00",
+      "secs": 0.0
+    },
+    {
+      "check": "instagram token + account",
+      "ok": true,
+      "detail": "@onepage.habits followers 0 media 0",
+      "secs": 0.2
+    },
+    {
+      "check": "media hosting (GitHub Pages)",
+      "ok": true,
+      "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-04-holiday-gift-budget-one-total-divided-by/reel.mp4 (1369 KB)",
+      "secs": 0.1
+    },
+    {
+      "check": "instagram trial reel upload",
+      "ok": false,
+      "detail": "IGError: 17841411891304923/media: Application does not have permission for this action (code 10)",
+      "secs": 0.5
+    },
+    {
+      "check": "instagram carousel upload",
+      "ok": true,
+      "detail": "carousel slide container 18196951612396377 FINISHED (not published)",
+      "secs": 12.4
+    },
+    {
+      "check": "threads token + account",
+      "ok": true,
+      "detail": "@onepage.habits",
+      "secs": 0.5
+    },
+    {
+      "check": "threads post container",
+      "ok": true,
+      "detail": "text container 18099874547227615 created (not published)",
+      "secs": 1.8
+    },
+    {
+      "check": "claude api",
+      "ok": true,
+      "detail": "claude-sonnet-5-5 replied",
+      "secs": 0.6
+    },
+    {
+      "check": "voice-over (Kokoro TTS)",
+      "ok": true,
+      "detail": "voice ok, 3.2s",
+      "secs": 2.5
+    }
+  ]
+}
