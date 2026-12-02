@@ -1,0 +1,25 @@
+[autopilot] insights: 0 posts
+[autopilot] learning: ranked 0, remix 0, banned []
+[autopilot] llm[viral] ok
+[autopilot] viral: 10 outliers from 3 accounts, 1 skipped
+[autopilot] threads insights: 0 posts, 0 winners for Instagram
+[autopilot] threads token refreshed, valid 59 days
+[autopilot] topics: r/personalfinance 404
+[autopilot] topics: r/povertyfinance 429
+[autopilot] topics: r/Frugal 429
+[autopilot] topics: r/budget 429
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/__main__.py", line 152, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/__main__.py", line 80, in main
+    plan = pipeline.plan(cfg, start)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/pipeline.py", line 185, in plan
+    res = llm.run(cfg, "plan", [("ig-plan", []), HOOKS], user, fixture=lambda: fixtures.plan(slots))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/llm.py", line 84, in run
+    raise RuntimeError(f"llm[{task}] failed: {last}")
+RuntimeError: llm[plan] failed: 

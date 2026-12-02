@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-02T07:45:44.433499-05:00",
+  "updated": "2026-12-02T10:31:22.589322-05:00",
   "threshold": 3.0,
   "accounts": {
     "humphreytalks": {
-      "followers": 906866,
+      "followers": 906844,
       "median_engagement": 1129,
       "latest": {
         "permalink": "https://www.instagram.com/reel/DgYeXAPS-3x/",
@@ -12,7 +12,7 @@
       }
     },
     "herfirst100k": {
-      "followers": 2272471,
+      "followers": 2272430,
       "median_engagement": 12,
       "latest": {
         "permalink": "https://www.instagram.com/reel/DgX8lXGTtcP/",
@@ -21,7 +21,7 @@
       }
     },
     "thebudgetmom": {
-      "followers": 777115,
+      "followers": 777114,
       "median_engagement": 760,
       "latest": {
         "permalink": "https://www.instagram.com/p/DgawZEgo4N8/",
@@ -40,24 +40,24 @@
     {
       "id": "18044919935840542",
       "account": "herfirst100k",
-      "multiple": 786.9,
-      "engagement": 9443,
+      "multiple": 790.0,
+      "engagement": 9480,
       "format": "FEED",
       "permalink": "https://www.instagram.com/p/DgDi43Ykwd8/",
       "timestamp": "2026-11-22T19:21:53+0000",
       "caption": "no regrets about the work I’ve gotten done…\n\nI want to help you too: comment PLAN below and l’ll send you a free financial plan to your inbox!👇",
       "formula_id": 21,
       "formula": "Mid-Sentence Start",
-      "hook": "no regrets about the work I've gotten done…",
-      "hook_score": 38,
-      "why_it_worked": "The hook itself is weak (specific 0, gap 10, speed 20, fit 3, native 5). The reach came from the free-plan comment-to-get offer and a very large audience, so copy the offer mechanic, not the line.",
-      "your_version": "...and that's when I realised broke before payday was a timing problem, not a spending problem."
+      "hook": "no regrets about the work I’ve gotten done…",
+      "hook_score": 40,
+      "why_it_worked": "The 790x almost certainly comes from the free-plan giveaway (comment PLAN), not the hook. The score is specific 0, gap 10, speed 20, fit 0, native 10. The hook is vague, and the trailing ellipsis only gives a mild pattern interrupt.",
+      "your_version": "...and that's when I realised I'd been saving whatever was left, and nothing was ever left."
     },
     {
       "id": "18122298242466524",
       "account": "herfirst100k",
-      "multiple": 768.1,
-      "engagement": 9217,
+      "multiple": 768.5,
+      "engagement": 9222,
       "format": "REELS",
       "permalink": "https://www.instagram.com/reel/DgIkw-0z1T_/",
       "timestamp": "2026-11-24T18:16:43+0000",
@@ -66,14 +66,14 @@
       "formula": "Contrarian Flip",
       "hook": "we cannot ask women to play big then offer them no grace, while society continues to forgive and reward men for far worse.",
       "hook_score": 38,
-      "why_it_worked": "A strong identity and emotion stance that people share and argue about. The hook has no number and runs 21 words (specific 5, gap 10, speed 5, fit 10, native 8).",
-      "your_version": "Guilt isn't a savings plan. A $25 automatic transfer on payday is."
+      "why_it_worked": "It's an emotionally charged, shareable opinion that makes the audience feel seen and gives them something to repost. The score is specific 5, gap 8, speed 5 (21 words), fit 12, native 8.",
+      "your_version": "Willpower is bad advice for saving. Make $40 leave your account on payday."
     },
     {
       "id": "18200118742394374",
       "account": "herfirst100k",
-      "multiple": 434.8,
-      "engagement": 5217,
+      "multiple": 435.2,
+      "engagement": 5222,
       "format": "REELS",
       "permalink": "https://www.instagram.com/reel/DgK_VWCJBbV/",
       "timestamp": "2026-11-25T16:45:33+0000",
@@ -82,14 +82,14 @@
       "formula": "The Statistic",
       "hook": "“crazy that the gender pay gap went up this year huh”",
       "hook_score": 58,
-      "why_it_worked": "Dry sarcasm over a news stat makes a short, quotable, relatable line that is easy to share (specific 10, gap 10, speed 20, fit 8, native 10).",
-      "your_version": "Crazy that {{real, sourced % of workers under 35 with no emergency fund}} have nothing set aside, huh. (Add a real source before posting.)"
+      "why_it_worked": "A dry, sarcastic quote built on a surprising stat the audience already feels. It's short and quotable, and it invites agreement and tagging. The score is specific 10, gap 10, speed 20, fit 8, native 10.",
+      "your_version": "{{X in 10, sourced}} adults couldn't cover a $1,000 emergency. (Use a real, citable stat, e.g. the Federal Reserve's household finances survey, and verify the number before posting.)"
     },
     {
       "id": "17968425672248068",
       "account": "herfirst100k",
-      "multiple": 211.3,
-      "engagement": 2536,
+      "multiple": 212.9,
+      "engagement": 2555,
       "format": "FEED",
       "permalink": "https://www.instagram.com/p/DgSqsbQpJso/",
       "timestamp": "2026-11-28T16:20:00+0000",
@@ -97,15 +97,15 @@
       "formula_id": 13,
       "formula": "Before And After",
       "hook": "I saved $100K at 25. Then I saved $1M at 27. It was the same system both times.",
-      "hook_score": 69,
-      "why_it_worked": "Two concrete numbers with a big jump, plus a 'same system' promise that opens a gap, and a keyword CTA. It runs long for a reel hook (specific 30, gap 18, speed 5, fit 8, native 8).",
-      "your_version": "$0 saved to {{your number}} in {{your months}}. Same one-page system the whole way. (Fill in only your own real result.)"
+      "hook_score": 76,
+      "why_it_worked": "Two concrete jumps plus the 'same system' promise open a strong gap, and the comment-keyword DM turns curiosity into comments. The score is specific 30, gap 20, speed 8 (about 20 words), fit 8 (big claim), native 10.",
+      "your_version": "$0 saved to $1,000 in {{your months}} months on a {{your salary}} salary. One page, no spreadsheet."
     },
     {
       "id": "18157322836527005",
       "account": "herfirst100k",
-      "multiple": 141.8,
-      "engagement": 1702,
+      "multiple": 142.6,
+      "engagement": 1711,
       "format": "REELS",
       "permalink": "https://www.instagram.com/reel/DgX8lXGTtcP/",
       "timestamp": "2026-11-30T17:32:02+0000",
@@ -113,47 +113,47 @@
       "formula_id": 19,
       "formula": "The Deadline",
       "hook": "just a lil cyber mon announcement!!!!!",
-      "hook_score": 55,
-      "why_it_worked": "It rode a timely sales moment (Cyber Monday) and a casual, short 'announcement' open loop, not a strong hook (specific 5, gap 12, speed 20, fit 8, native 10).",
-      "your_version": "Do this before you tap 'pay in 4' this week, or you'll still be paying for it in January."
+      "hook_score": 58,
+      "why_it_worked": "It rode a timely shopping moment (Cyber Monday) and the 'announcement' framing creates curiosity. The score is specific 8, gap 12, speed 20, fit 8, native 10.",
+      "your_version": "Do this before your next sale email or you'll end up paying for it in four installments."
     },
     {
       "id": "18122481415756626",
       "account": "herfirst100k",
-      "multiple": 138.9,
-      "engagement": 1667,
+      "multiple": 139.7,
+      "engagement": 1676,
       "format": "FEED",
       "permalink": "https://www.instagram.com/p/DgFyJhpE58b/",
       "timestamp": "2026-11-23T16:13:43+0000",
       "caption": "what happens on a random week doesn’t matter. \n\nit matters that you stay the course. my investing strategy does not change, no matter what’s going on in the world. (and you’ll notice: this morning, the market has already rebounded!)\n\nwant to learn how to invest? comment SECRETS below and I’ll teach you step by step, including how to navigate the ups and downs👇",
-      "formula_id": 22,
-      "formula": "Contrarian Flip",
-      "hook": "what happens on a random week doesn't matter.",
-      "hook_score": 54,
-      "why_it_worked": "It reassures people in a nervous news week and flips the instinct to react. The timely tie-in and a keyword CTA helped (specific 5, gap 10, speed 20, fit 10, native 9).",
-      "your_version": "One overspent weekend isn't the problem. Skipping your Monday reset is."
+      "formula_id": 2,
+      "formula": "Negative Command",
+      "hook": "what happens on a random week doesn’t matter.",
+      "hook_score": 50,
+      "why_it_worked": "It reassures anxious people during a scary news week, and the 'stay the course' line plus the SECRETS keyword gives them a next step. The score is specific 5, gap 5, speed 20, fit 10, native 10. Our version drops the investing angle, which is off-limits for us.",
+      "your_version": "Stop judging your savings by one bad week if you want a $1,000 cushion."
     },
     {
       "id": "17866807401694969",
       "account": "herfirst100k",
-      "multiple": 93.4,
-      "engagement": 1121,
+      "multiple": 93.5,
+      "engagement": 1122,
       "format": "REELS",
       "permalink": "https://www.instagram.com/reel/DgJE4OtPDhP/",
       "timestamp": "2026-11-24T22:56:35+0000",
       "caption": "we need to talk about financial frauds 👀 #NetflixPartner\n\nft The Altruists, now playing on netflix",
       "formula_id": 3,
       "formula": "Nobody Tells You",
-      "hook": "we need to talk about financial frauds",
+      "hook": "we need to talk about financial frauds 👀 #NetflixPartner",
       "hook_score": 58,
-      "why_it_worked": "The 'we need to talk' open loop is tied to a Netflix partnership and a hit show, so topical reach did most of the work (specific 5, gap 15, speed 20, fit 8, native 10).",
-      "your_version": "Nobody tells you 'pay in 4' is still a loan the second you tap it."
+      "why_it_worked": "It tied into a Netflix partnership and the 'we need to talk' framing promises a juicy topic. The reach probably comes from the borrowed audience and the paid partnership, which we can't copy. The score is specific 5, gap 15, speed 20, fit 8, native 10. Our version drops the emoji.",
+      "your_version": "Nobody tells you buy-now-pay-later is easiest to miss when it's four small payments."
     },
     {
       "id": "18130075027935643",
       "account": "herfirst100k",
-      "multiple": 89.2,
-      "engagement": 1070,
+      "multiple": 89.7,
+      "engagement": 1076,
       "format": "FEED",
       "permalink": "https://www.instagram.com/p/DgVSLrDGocx/",
       "timestamp": "2026-11-29T16:42:14+0000",
@@ -161,9 +161,9 @@
       "formula_id": 19,
       "formula": "The Deadline",
       "hook": "I can help you get closer to debt freedom by the end of this year.",
-      "hook_score": 55,
-      "why_it_worked": "A year-end deadline plus a free 5-day challenge gives a clear, low-friction reason to comment (specific 10, gap 8, speed 20, fit 10, native 7).",
-      "your_version": "Do this before your January rent is due and you won't start the year at $0."
+      "hook_score": 45,
+      "why_it_worked": "It offers a free, low-commitment 5-day challenge with a clear timeframe, and the keyword CTA makes joining a single comment. The score is specific 10, gap 5, speed 15 (14 words), fit 8, native 7.",
+      "your_version": "Do this before your next statement closes or you'll pay interest on the same purchase again."
     },
     {
       "id": "18001743551829031",
@@ -176,26 +176,26 @@
       "caption": "honestly the best testimonial I could give you…🙈\n\nI angel invested in the women behind heyelavi because I love their products — and I’ve never met harder-working women in my life!!!!!\n\nI love to eat these on my way to the gym (bc fun fact: women are never supposed to work out on an empty stomach) or as an afternoon pick-me-up. Sweet, but powerfully packed with protein and fiber.\n\nthey’re running their biggest sale of the year — 25% off their best-selling protein brownies!!!",
       "formula_id": 26,
       "formula": "The Superlative",
-      "hook": "honestly the best testimonial I could give you…",
-      "hook_score": 55,
-      "why_it_worked": "A personal-endorsement tone with a limited sale (25% off) gave it a modest lift. It's a soft superlative with little proof (specific 5, gap 12, speed 20, fit 8, native 10).",
-      "your_version": "The simplest payday rule I've found: move $25 first, spend the rest guilt free."
+      "hook": "honestly the best testimonial I could give you…🙈",
+      "hook_score": 53,
+      "why_it_worked": "A personal endorsement tied to a 25% off sale, and a 26x lift is modest next to the others, so this is the weakest signal. The score is specific 5, gap 10, speed 20, fit 8, native 10. It's a promo, so skip copying the format and borrow only the superlative structure.",
+      "your_version": "The easiest rule I've ever used to stop impulse buys: wait 48 hours."
     },
     {
       "id": "18039744080909547",
       "account": "herfirst100k",
-      "multiple": 21.4,
-      "engagement": 257,
+      "multiple": 21.5,
+      "engagement": 258,
       "format": "REELS",
       "permalink": "https://www.instagram.com/reel/DgTnusYp5NM/",
       "timestamp": "2026-11-29T01:12:25+0000",
       "caption": "he would be so mad if he knew…🫣\n\n1. Flew business class to Europe for $253 using credit card points. Dave says credit cards are like cigarettes. I say they paid for my lie-flat seat.\n\n2. Invested in the stock market while still carrying a low-interest car loan. The 7% rule exists. Use it.\n\n3. Bought a house and kept money in the market instead of paying it off aggressively. Leverage is a thing.\n\n4. Spent freely on travel, restaurants, and plants — while saving 30% of my income. Deprivation doesn’t build wealth. Systems do.\n\n5. Never once put cash in a physical envelope. Not even a little.\n\n6. Negotiated my salary every single time. Women who don’t negotiate lose $1 million over their lifetim",
       "formula_id": 21,
       "formula": "Mid-Sentence Start",
-      "hook": "he would be so mad if he knew…",
-      "hook_score": 65,
-      "why_it_worked": "A strong open loop that names a well-known figure without naming him, and the list body delivers rule-breaking items (specific 5, gap 20, speed 20, fit 10, native 10).",
-      "your_version": "...and that's when I realised {{your number}} a month was leaving my account on autopilot."
+      "hook": "he would be so mad if he knew…🫣",
+      "hook_score": 58,
+      "why_it_worked": "The teaser sets up a 'rule-breaking confession' gap, and the numbered list pays it off with contrarian takes that spark debate and shares. The score is specific 0, gap 20, speed 20, fit 8, native 10. Our version avoids naming anyone and gives no investing advice.",
+      "your_version": "Three money rules people swear by that I ignore. Number 2 is the one that matters."
     }
   ]
 }
