@@ -11,11 +11,16 @@
     "score": 87,
     "verdict": "PASS"
   },
-  "status": "error",
-  "attempts": 1,
+  "status": "published",
+  "attempts": 0,
   "test_run": {
     "label": "money_math",
     "was_scheduled_at": "2026-12-03T08:03:00-05:00"
   },
-  "error": "30010941095180494/threads_publish: The requested resource does not exist (code 24)"
+  "error": "30010941095180494/threads_publish: The requested resource does not exist (code 24)",
+  "published": {
+    "id": "18146989069717906",
+    "permalink": "https://www.threads.com/@onepage.habits/post/Dgdsh5ukViW",
+    "at": "2026-12-02T18:06:37.204943-05:00"
+  }
 }
