@@ -14,4 +14,5 @@ jobs:
           AUTOPILOT_NOW=2026-12-06T09:00:00-05:00 python -m autopilot weekly
           AUTOPILOT_NOW=2026-12-07T19:35:00-05:00 python -m autopilot publish
           python -m autopilot reply
+          python -m autopilot threads-reply
           python -m autopilot audit

@@ -128,6 +128,8 @@ def plan(cfg, start=None):
         f"Learnings from the last audit:\n{learn or '(none yet)'}\n"
         f"Outliers in the niche (reuse at least two hook structures): "
         f"{json.dumps([{k: o.get(k) for k in ('formula_id', 'hook', 'your_version', 'multiple')} for o in outl.get('outliers', [])], ensure_ascii=False)}\n"
+        f"Hooks that already won on our Threads (replies) - turn at least one into this week's carousel or reel: "
+        f"{json.dumps(read_json(DATA / 'threads_winners.json', {}).get('winners', []), ensure_ascii=False)}\n"
         f"Accounts you may pick for engagement (ONLY these handles): {pool}\n\n"
         "Return JSON: {\"posts\": [{\"date\", \"time\", \"format\", \"topic\", \"angle\", \"pillar\" (teach|story|offer), "
         "\"hook_formula\" (int), \"hook\", \"source\"}], \"engage\": [{\"username\", \"role\" (reach|peer|buyer), \"why\"}], "
@@ -261,6 +263,8 @@ def weekly_report(cfg, plan_obj, items):
         lines += ["", "**Skipped accounts:** " + ", ".join(f"@{s['username']} ({s['reason'][:60]})" for s in outl["skipped"])]
     if plan_obj.get("notes"):
         lines += ["", f"_Planner notes: {plan_obj['notes']}_"]
+    from . import pipeline_threads
+    lines += pipeline_threads.report_lines(cfg, plan_obj["week_start"])
     path = REPORTS / f"week-{plan_obj['week_start']}.md"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")

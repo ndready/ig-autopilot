@@ -50,6 +50,14 @@ schedule:
   daily_story: true                # story card teasing each post, 2h after it goes out
   mix: {teach: 60, story: 25, offer: 15}
 
+threads:
+  enabled: true
+  slots: ["11:00", "19:00"]        # audience timezone (schedule.timezone)
+  topic_tags: ["Personal Finance", "Budgeting", "Saving Money", "Money Tips"]
+  mix: {money_math: 4, take: 3, question: 3, poll: 2, bridge: 2}   # per 14 posts
+  auto_reply: true                 # replies under OUR Threads posts only
+  made_with_ai: false              # set true to add Meta's "AI info" label to every post
+
 automation:
   auto_publish: true
   auto_reply: true                 # replies to comments on YOUR posts only (allowed by the API)

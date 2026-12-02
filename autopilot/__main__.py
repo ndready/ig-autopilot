@@ -14,9 +14,10 @@ import os
 import sys
 from datetime import date
 
-from . import pipeline, render
+from . import pipeline, pipeline_threads, render
 from .config import load_config, log, now, read_json, write_json
 from .ig import IG
+from .threads import Threads
 
 
 def main(argv=None):
@@ -28,6 +29,7 @@ def main(argv=None):
     sub.add_parser("due")
     sub.add_parser("publish")
     sub.add_parser("reply")
+    sub.add_parser("threads-reply")
     sub.add_parser("audit")
     r = sub.add_parser("render")
     r.add_argument("--post", required=True)
@@ -51,20 +53,33 @@ def main(argv=None):
                 pipeline.viral(cfg, ig)
             except Exception as e:  # never block the week's content on niche research
                 log(f"viral skipped: {e}")
+        th = Threads(cfg) if cfg.get("threads", {}).get("enabled") else None
+        if th:
+            for step in (lambda: pipeline_threads.insights(cfg, th), th.refresh_token):
+                try:
+                    step()
+                except Exception as e:  # never block the week on Threads housekeeping
+                    log(f"threads step skipped: {e}")
         plan = pipeline.plan(cfg, start)
         pipeline.generate(cfg, plan)
+        if th:
+            pipeline_threads.week(cfg, start)
         items = pipeline.engage(cfg, plan)
         path = pipeline.weekly_report(cfg, plan, items)
         _gh_output("report", str(path))
     elif a.cmd == "due":
-        d = bool(pipeline.due(cfg))
+        d = bool(pipeline.due(cfg)) or bool(pipeline_threads.due(cfg))
         print("true" if d else "false")
         _gh_output("due", "true" if d else "false")
     elif a.cmd == "publish":
-        done = pipeline.publish(cfg, ig)
+        done = pipeline.publish(cfg, ig) if pipeline.due(cfg) else []
+        if pipeline_threads.due(cfg):
+            done += pipeline_threads.publish(cfg, Threads(cfg))
         _gh_output("published", ",".join(done))
     elif a.cmd == "reply":
         pipeline.reply(cfg, ig)
+    elif a.cmd == "threads-reply":
+        pipeline_threads.reply(cfg, Threads(cfg))
     elif a.cmd == "audit":
         path = pipeline.audit(cfg, ig)
         _gh_output("report", str(path))

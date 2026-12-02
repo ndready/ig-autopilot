@@ -1,0 +1,253 @@
+"""Threads steps: plan + write the week, publish what is due, reply, insights, token refresh."""
+import json
+import statistics
+from datetime import datetime, timedelta
+
+from . import llm
+from .config import DATA, QUEUE, ROOT, log, now, read_json, slug, tz, write_json
+from .humanizer import humanize
+from .threads import Threads, ThreadsError
+
+TQUEUE = ROOT / "queue_threads"
+HOOKS = ("ig-reel", ["hooks.json"])
+
+
+def _tcfg(cfg):
+    t = cfg.get("threads", {})
+    t.setdefault("enabled", False)
+    t.setdefault("slots", ["11:00", "19:00"])
+    t.setdefault("topic_tags", ["Personal Finance", "Budgeting", "Saving Money", "Money Tips"])
+    t.setdefault("mix", {"money_math": 4, "take": 3, "question": 3, "poll": 2, "bridge": 2})
+    t.setdefault("auto_reply", True)
+    return t
+
+
+def _posts():
+    out = []
+    for f in sorted(TQUEUE.glob("*.json")):
+        p = read_json(f, {})
+        p["_file"] = f
+        out.append(p)
+    return out
+
+
+def _save(p):
+    f = p.pop("_file")
+    write_json(f, p)
+    p["_file"] = f
+
+
+# ---------------- insights + winners ----------------
+def insights(cfg, th: Threads):
+    rows = []
+    for m in th.my_posts(50):
+        if m.get("is_reply"):
+            continue
+        rows.append({**m, **th.insights(m["id"])})
+    meta = {p.get("published", {}).get("id"): p for p in _posts() if p.get("published")}
+    for r in rows:
+        q = meta.get(r["id"], {})
+        r["pillar"], r["hook_formula"] = q.get("pillar"), q.get("hook_formula")
+    write_json(DATA / "threads_posts.json", {"updated": now(cfg).isoformat(), "posts": rows})
+    # winners = last 14 days, ranked by replies then views
+    recent = [r for r in rows if r.get("timestamp", "") >= (now(cfg) - timedelta(days=14)).strftime("%Y-%m-%d")]
+    recent.sort(key=lambda r: ((r.get("replies") or 0), (r.get("views") or 0)), reverse=True)
+    winners = [{"text": r.get("text"), "replies": r.get("replies"), "views": r.get("views"),
+                "permalink": r.get("permalink"), "pillar": r.get("pillar")} for r in recent[:2]
+               if (r.get("replies") or 0) > 0 or (r.get("views") or 0) > 0]
+    write_json(DATA / "threads_winners.json", {"updated": now(cfg).isoformat(), "winners": winners})
+    log(f"threads insights: {len(rows)} posts, {len(winners)} winners for Instagram")
+    return rows
+
+
+# ---------------- plan + write ----------------
+def week(cfg, start=None):
+    t = _tcfg(cfg)
+    if not t["enabled"]:
+        log("threads disabled")
+        return []
+    tnow = now(cfg)
+    if start is None:
+        start = (tnow + timedelta(days=(7 - tnow.weekday()) % 7 or 7)).date()
+    slots = []
+    for i in range(7):
+        d = start + timedelta(days=i)
+        for hm in t["slots"]:
+            when = datetime.fromisoformat(f"{d.isoformat()}T{hm}").replace(tzinfo=tz(cfg))
+            if when >= tnow + timedelta(minutes=30):
+                slots.append({"date": d.isoformat(), "time": hm})
+    if not slots:
+        return []
+    perf = read_json(DATA / "threads_posts.json", {}).get("posts", [])[:30]
+    perf = [{k: p.get(k) for k in ("text", "pillar", "views", "replies", "likes")} for p in perf]
+    learn = (DATA / "learnings.md").read_text(encoding="utf-8") if (DATA / "learnings.md").exists() else ""
+    outl = [o.get("your_version") for o in read_json(DATA / "outliers.json", {}).get("outliers", []) if o.get("your_version")]
+    ig_week = [{"date": p["date"], "format": p["format"], "hook": p.get("hook")} for p in _ig_queue() if p["date"] >= start.isoformat()]
+    recent_texts = [p.get("text", "")[:80] for p in _posts()][-40:]
+    # scale the pillar mix to the number of slots
+    mix, total = t["mix"], sum(t["mix"].values())
+    want = {k: max(1, round(v * len(slots) / total)) for k, v in mix.items()}
+    user = (
+        f"Write the Threads posts for these slots (one post per slot, same order): {json.dumps(slots)}\n"
+        f"Pillar counts to hit (approximately): {json.dumps(want)}\n"
+        f"Topic tags to rotate (pick one per post, exact spelling): {t['topic_tags']}\n"
+        f"This week's Instagram posts (bridge posts point at a carousel on the same or previous day): {json.dumps(ig_week, ensure_ascii=False)}\n"
+        f"Our Threads performance so far: {json.dumps(perf, ensure_ascii=False)}\n"
+        f"Niche hook ideas proven elsewhere: {json.dumps(outl[:6], ensure_ascii=False)}\n"
+        f"Audit rules:\n{learn or '(none yet)'}\n"
+        f"Do not repeat these recent posts: {json.dumps(recent_texts, ensure_ascii=False)}\n\n"
+        "Return JSON: {\"posts\": [{\"date\", \"time\", \"pillar\" (money_math|take|question|poll|bridge), "
+        "\"hook_formula\" (int or null), \"text\" (<= 480 chars, no hashtags), \"topic_tag\", \"poll\" (list of 2-4 options, poll only)}]}"
+    )
+    res = llm.run(cfg, "threads", [("ig-threads", []), HOOKS], user, fixture=lambda: _fixture(slots, t))
+    made = []
+    TQUEUE.mkdir(parents=True, exist_ok=True)
+    for post, s in zip(res.get("posts", []), slots):
+        text, rep = humanize(post.get("text", ""))
+        if not text:
+            continue
+        when = datetime.fromisoformat(f"{s['date']}T{s['time']}").replace(tzinfo=tz(cfg))
+        item = {"date": s["date"], "time": s["time"], "scheduled_at": when.isoformat(),
+                "pillar": post.get("pillar"), "hook_formula": _int(post.get("hook_formula")),
+                "text": text[:500], "topic_tag": post.get("topic_tag") if post.get("topic_tag") in t["topic_tags"] else t["topic_tags"][0],
+                "poll": [o[:25] for o in (post.get("poll") or [])][:4] or None,
+                "humanizer": {"score": rep["score"], "verdict": rep["verdict"]},
+                "status": "queued", "attempts": 0}
+        if item["pillar"] == "bridge":
+            img = _bridge_image(s["date"])
+            if img:
+                item["image"] = img
+        f = TQUEUE / f"{s['date']}-{s['time'].replace(':', '')}-{slug(text, 24)}.json"
+        if not f.exists():
+            write_json(f, item)
+            made.append(f.name)
+    log(f"threads: {len(made)} posts queued")
+    return made
+
+
+def _int(v):
+    import re
+    m = re.search(r"\d+", str(v or ""))
+    return int(m.group(0)) if m else None
+
+
+def _ig_queue():
+    out = []
+    for f in sorted(QUEUE.glob("*/post.json")):
+        p = read_json(f, {})
+        p["_dir"] = f.parent.name
+        out.append(p)
+    return out
+
+
+def _bridge_image(date):
+    """Cover slide of the latest Instagram carousel on or before this date."""
+    cands = [p for p in _ig_queue() if p.get("format") == "carousel" and p["date"] <= date and p.get("files")]
+    if not cands:
+        return None
+    p = cands[-1]
+    return f"queue/{p['_dir']}/{p['files'][0]}"
+
+
+# ---------------- publish ----------------
+def due(cfg):
+    if not _tcfg(cfg)["enabled"]:
+        return []
+    t = now(cfg)
+    return [p for p in _posts() if p.get("status") in ("queued", "error") and p.get("attempts", 0) < 3
+            and datetime.fromisoformat(p["scheduled_at"]) <= t]
+
+
+def publish(cfg, th: Threads):
+    base = cfg["automation"].get("media_base_url", "").rstrip("/")
+    done = []
+    for p in due(cfg)[:2]:
+        try:
+            img = f"{base}/{p['image']}" if p.get("image") and base else None
+            res = th.post(p["text"], topic_tag=p.get("topic_tag"), poll=p.get("poll") if p.get("pillar") == "poll" else None,
+                          image_url=img)
+            p.update(status="published", published={**res, "at": now(cfg).isoformat()})
+            done.append(p["_file"].name)
+            log(f"threads publish: {p['_file'].name} -> {res.get('permalink')}")
+        except ThreadsError as e:
+            p["attempts"] = p.get("attempts", 0) + 1
+            p.update(status="error", error=str(e))
+            log(f"threads publish FAILED {p['_file'].name}: {e}")
+        _save(p)
+    return done
+
+
+# ---------------- replies ----------------
+def reply(cfg, th: Threads):
+    t = _tcfg(cfg)
+    if not (t["enabled"] and t["auto_reply"]):
+        return []
+    me = th.me().get("username", "").lower()
+    seen = set(read_json(DATA / "threads_replied.json", []))
+    cutoff = (now(cfg) - timedelta(days=3)).strftime("%Y-%m-%d")
+    pending = []
+    for m in th.my_posts(15):
+        if m.get("is_reply") or m.get("timestamp", "") < cutoff:
+            continue
+        for r in th.replies(m["id"]):
+            if r["id"] in seen or (r.get("username") or "").lower() == me or r["id"] in {x["id"] for x in pending}:
+                continue
+            pending.append({"id": r["id"], "username": r.get("username"), "text": (r.get("text") or "")[:400],
+                            "post": (m.get("text") or "")[:200]})
+    pending = pending[: int(cfg["automation"].get("max_replies_per_run", 15))]
+    sent = []
+    if pending:
+        res = llm.run(cfg, "threads-replies", [("ig-threads", []), ("ig-reply", [])],
+                      "These are replies under OUR Threads posts. Triage and answer each (1-2 sentences, conversational). "
+                      "SPAM or bots get reply null. Return JSON: {\"replies\": [{\"id\", \"tag\", \"reply\" (string or null)}]}\n\n"
+                      + json.dumps(pending, ensure_ascii=False, indent=1),
+                      fixture=lambda: {"replies": [{"id": x["id"], "tag": "SPAM" if "follow" in x["text"].lower() else "FAN",
+                                                    "reply": None if "follow" in x["text"].lower() else "Same here. Which one did you cut first?"} for x in pending]})
+        for r in res.get("replies", []):
+            if r.get("reply"):
+                try:
+                    th.post(humanize(r["reply"])[0][:500], reply_to=r["id"])
+                    sent.append(r)
+                except ThreadsError as e:
+                    log(f"threads reply {r['id']}: {e}")
+                    continue
+            seen.add(r["id"])
+    write_json(DATA / "threads_replied.json", sorted(seen)[-2000:])
+    log(f"threads reply: {len(sent)} sent, {len(pending) - len(sent)} skipped")
+    return sent
+
+
+# ---------------- weekly report section ----------------
+def report_lines(cfg, week_start):
+    if not _tcfg(cfg)["enabled"]:
+        return []
+    posts = [p for p in _posts() if p["date"] >= week_start]
+    lines = ["", "## Threads this week", "", f"{len(posts)} posts queued, 2 a day. Tags rotate; polls and bridge posts included.", "",
+             "| Day | Time | Pillar | Post |", "|---|---|---|---|"]
+    for p in posts:
+        lines.append(f"| {p['date']} | {p['time']} | {p.get('pillar')} | {p['text'][:90].replace('|', '/')} |")
+    win = read_json(DATA / "threads_winners.json", {}).get("winners", [])
+    if win:
+        lines += ["", "**Threads winners sent to the Instagram planner:**"] + [f"- {w['text'][:120]} ({w.get('replies')} replies, {w.get('views')} views)" for w in win]
+    handles = cfg.get("competitors", [])[:5]
+    if handles:
+        lines += ["", "**Threads engagement round (manual, ~10 min/day):** reply to a recent post of: " +
+                  ", ".join(f"[@{h}](https://www.threads.com/@{h})" for h in handles)]
+    return lines
+
+
+def _fixture(slots, t):
+    bank = [
+        ("money_math", 6, "Three $25 'pay later' plans are one $75 bill nobody budgeted for.", None),
+        ("take", 22, "Cutting lattes won't fix your month. Your three biggest bills will.", None),
+        ("question", None, "What's the one subscription you'd keep if you could only keep one?", None),
+        ("poll", None, "How do you get paid?", ["Monthly", "Every 2 weeks", "Weekly", "It varies"]),
+        ("bridge", None, "Put my whole budget on one page this week. Five blanks, ten minutes on payday. It's the carousel on my IG.", None),
+        ("money_math", 5, "Say you earn $2,400 a month. Moving $50 on payday is 2%. You won't miss it. You will notice it in a year: $600.", None),
+        ("take", 2, "Stop saving what's left at the end of the month. There's never anything left.", None),
+    ]
+    out = []
+    for i, s in enumerate(slots):
+        p, f, txt, poll = bank[i % len(bank)]
+        out.append({**s, "pillar": p, "hook_formula": f, "text": txt, "topic_tag": t["topic_tags"][i % len(t["topic_tags"])], "poll": poll})
+    return {"posts": out}
