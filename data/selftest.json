@@ -1,6 +1,6 @@
 {
-  "at": "2026-12-02T10:12:41.590748-05:00",
-  "ok": false,
+  "at": "2026-12-02T10:15:18.525574-05:00",
+  "ok": true,
   "results": [
     {
       "check": "queue",
@@ -12,25 +12,32 @@
       "check": "instagram token + account",
       "ok": true,
       "detail": "@onepage.habits followers 0 media 0",
-      "secs": 0.2
+      "secs": 0.5
     },
     {
       "check": "media hosting (GitHub Pages)",
       "ok": true,
       "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-04-holiday-gift-budget-one-total-divided-by/reel.mp4 (1369 KB)",
-      "secs": 0.1
+      "secs": 0.0
     },
     {
       "check": "instagram trial reel upload",
       "ok": false,
       "detail": "IGError: 17841411891304923/media: Application does not have permission for this action (code 10)",
-      "secs": 0.5
+      "secs": 0.7,
+      "warn": true
+    },
+    {
+      "check": "instagram reel upload (fallback)",
+      "ok": true,
+      "detail": "reel container 18196951804396377 FINISHED (not published); trial slots will post as normal reels",
+      "secs": 75.4
     },
     {
       "check": "instagram carousel upload",
       "ok": true,
-      "detail": "carousel slide container 18196951612396377 FINISHED (not published)",
-      "secs": 12.4
+      "detail": "carousel slide container 18196951996396377 FINISHED (not published)",
+      "secs": 4.6
     },
     {
       "check": "threads token + account",
@@ -41,8 +48,8 @@
     {
       "check": "threads post container",
       "ok": true,
-      "detail": "text container 18099874547227615 created (not published)",
-      "secs": 1.8
+      "detail": "text container 18099875231227615 created (not published)",
+      "secs": 2.1
     },
     {
       "check": "claude api",
@@ -54,7 +61,7 @@
       "check": "voice-over (Kokoro TTS)",
       "ok": true,
       "detail": "voice ok, 3.2s",
-      "secs": 2.5
+      "secs": 2.7
     }
   ]
 }
