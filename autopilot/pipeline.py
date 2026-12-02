@@ -324,7 +324,7 @@ def weekly_report(cfg, plan_obj, items):
              "Everything below is generated, rendered and scheduled. Optional: the 10-minute comment round.", "",
              "## Scheduled posts", "", "| Day | Time | Format | Hook | Score |", "|---|---|---|---|---|"]
     for p in sorted(_queue_posts(), key=lambda x: x["scheduled_at"]):
-        if p["date"] >= plan_obj["week_start"]:
+        if p["date"] >= plan_obj["week_start"] and p.get("status") != "cancelled":
             lines.append(f"| {p['date']} | {p['time']} | {p['format']} | #{p.get('hook_formula')} {p.get('hook')} | {p.get('hook_score')} |")
     lines += ["", "## Comment round (post these by hand, ~10 min)", ""]
     if items:
