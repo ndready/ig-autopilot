@@ -213,7 +213,10 @@ def _layout(d, s, brand, fg, tw):
         if title:
             f, lines, sz = _fit(d, title, head, tw, 300, 84, 48, 1.08)
             y = _text(d, (M, y), lines, f, sz, fg, 1.08) + 70
-        fr = head(min(96, (bottom - y) // (len(rows) + 1)))
+        sz_ = min(96, (bottom - y) // (len(rows) + 1))
+        while sz_ > 40 and max(d.textlength(r, font=head(sz_)) for r in rows) > tw:
+            sz_ -= 4
+        fr = head(sz_)
         for k, r in enumerate(rows):
             last = k == len(rows) - 1
             if last:

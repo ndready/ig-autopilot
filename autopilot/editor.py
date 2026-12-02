@@ -45,7 +45,7 @@ def review(cfg, fmt, out, spec):
                   f"You are the senior editor. Review this Instagram {fmt} draft before it is published.\n"
                   f"Brief: {json.dumps(spec, ensure_ascii=False)}\nDraft: {json.dumps(draft, ensure_ascii=False)[:9000]}\n\n"
                   + RUBRIC + "\nReturn JSON: {\"scores\": {" + ", ".join(f'"{d}"' for d in DIMS) + "}, \"notes\": [...]}",
-                  fixture=lambda: {"scores": {d: 9 for d in DIMS}, "notes": []}, max_tokens=2000)
+                  fixture=lambda: {"scores": {d: 9 for d in DIMS}, "notes": []}, max_tokens=5000)
     r = _verdict(res)
     _log(fmt, r)
     return r

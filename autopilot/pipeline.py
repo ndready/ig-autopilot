@@ -279,14 +279,17 @@ def generate(cfg, plan_obj, only=None):
         from . import editor
         try:
             ed = editor.review(cfg, fmt, out, spec)
-            if not ed["pass"] and ed.get("notes"):
+            for _round in range(2):  # up to 2 editor rewrites; keep the best-scoring draft
+                if ed["pass"] or not ed.get("notes"):
+                    break
                 log(f"generate: editor {ed['overall']} -> rewrite: {ed['notes'][:2]}")
                 out2 = _draft(cfg, spec, fmt, banned, feedback=["EDITOR: " + n for n in ed["notes"]], previous=out)
                 ok2, fails2, qrep2 = quality.check(fmt, out2, best_hook(out2))
-                if ok2 or len(fails2) <= len(fails):
-                    ed2 = editor.review(cfg, fmt, out2, spec)
-                    if ed2["overall"] >= ed["overall"]:
-                        out, fails, qrep, ed = out2, fails2, qrep2, ed2
+                if not (ok2 or len(fails2) <= len(fails)):
+                    continue
+                ed2 = editor.review(cfg, fmt, out2, spec)
+                if ed2["overall"] >= ed["overall"]:
+                    out, fails, qrep, ed = out2, fails2, qrep2, ed2
         except Exception as e:  # the editor improves posts; it never blocks them
             log(f"generate: editor skipped: {e}")
             ed = {}
