@@ -30,6 +30,8 @@ def main(argv=None):
     sub.add_parser("publish")
     sub.add_parser("reply")
     sub.add_parser("threads-reply")
+    tw = sub.add_parser("threads-week")
+    tw.add_argument("--start", default=None, help="'today' or YYYY-MM-DD (default: next Monday)")
     sub.add_parser("audit")
     r = sub.add_parser("render")
     r.add_argument("--post", required=True)
@@ -78,6 +80,19 @@ def main(argv=None):
         _gh_output("published", ",".join(done))
     elif a.cmd == "reply":
         pipeline.reply(cfg, ig)
+    elif a.cmd == "threads-week":
+        start = None
+        if a.start == "today":
+            start = now(cfg).date()
+        elif a.start:
+            start = date.fromisoformat(a.start)
+        th = Threads(cfg)
+        log(f"threads account: @{th.me().get('username')}")
+        try:
+            pipeline_threads.insights(cfg, th)
+        except Exception as e:
+            log(f"threads insights skipped: {e}")
+        pipeline_threads.week(cfg, start)
     elif a.cmd == "threads-reply":
         pipeline_threads.reply(cfg, Threads(cfg))
     elif a.cmd == "audit":

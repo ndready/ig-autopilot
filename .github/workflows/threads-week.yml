@@ -1,0 +1,29 @@
+name: threads-week - write and queue Threads posts only
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "'today' or YYYY-MM-DD. Empty = next Monday"
+        required: false
+        default: "today"
+concurrency: { group: autopilot-git, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  week:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: |
+          pip install -q -r requirements.txt
+          git config user.name "ig-autopilot"; git config user.email "ig-autopilot@users.noreply.github.com"
+      - env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          if [ -n "${{ inputs.start }}" ]; then python -m autopilot threads-week --start "${{ inputs.start }}"
+          else python -m autopilot threads-week; fi
+      - uses: ./.github/actions/commit
+        with: { message: "threads-week: queue posts" }
