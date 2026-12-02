@@ -34,7 +34,9 @@ def grade(text):
 def _texts(fmt, out):
     if fmt == "carousel":
         slides = out.get("slides", [])
-        body = " ".join(" ".join(filter(None, [s.get("title"), s.get("sub"), s.get("body")])) for s in slides)
+        body = " ".join(" ".join(filter(None, [s.get("title"), s.get("sub"), s.get("body"), s.get("number"), s.get("label")]
+                                         + [str(x) for x in (s.get("items") or []) + (s.get("lines") or [])]
+                                         + [f"{b.get('label')} {b.get('value')}" for b in (s.get("bars") or [])])) for s in slides)
         return (slides[0].get("title") if slides else ""), body
     beats = out.get("beats", [])
     return (beats[0].get("text") if beats else ""), " ".join(b.get("line", "") for b in beats)
@@ -72,7 +74,8 @@ def check(fmt, out, hook=None, max_grade=6.5):
                 fails.append("Every on-screen headline must be 8 words or fewer.")
                 break
     if fmt == "carousel":
-        long = [s.get("n") for s in out.get("slides", []) if len(" ".join(filter(None, [s.get("title"), s.get("body")])).split()) > 30]
+        long = [s.get("n") or i for i, s in enumerate(out.get("slides", []), 1)
+                if len(" ".join(filter(None, [s.get("title"), s.get("body"), s.get("label")] + [str(x) for x in (s.get("items") or []) + (s.get("lines") or [])])).split()) > 30]
         if long:
             fails.append(f"Slides {long} have more than 30 words; max 25 per slide.")
         if not 8 <= len(out.get("slides", [])) <= 10:

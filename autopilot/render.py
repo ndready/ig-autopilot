@@ -1,6 +1,7 @@
 """Renders carousel slides (1080x1350), story cards and faceless text reels (1080x1920)."""
 import shutil
 import subprocess
+import re
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -92,6 +93,8 @@ def carousel(post, brand, handle, out_dir):
     n = len(slides)
     for i, s in enumerate(slides, 1):
         kind = s.get("kind", "body")
+        if s.get("layout") in ("cover", "cta"):
+            kind = s["layout"]
         dark = kind in ("cover", "cta")
         bg, fg = (brand["ink"], brand["paper"]) if dark else (brand["paper"], brand["ink"])
         img = Image.new("RGB", (W, H), bg)
@@ -114,23 +117,12 @@ def carousel(post, brand, handle, out_dir):
                 _text(d, (M, y + 100), lb, fb, szb, brand["soft"], 1.35)
             _footer(d, brand, handle, brand["soft"], W, H, "save this")
         else:
-            badge = s.get("n") or f"{i - 1}/{n - 2}"
+            badge = f"{i - 1}/{n - 2}"
             fbad = body(34, 650)
             bw = d.textlength(badge, font=fbad) + 48
             d.rounded_rectangle([M, M, M + bw, M + 66], radius=33, fill=brand["accent"])
             d.text((M + 24, M + 13), badge, font=fbad, fill=brand["paper"])
-            f, lines, sz = _fit(d, s.get("title", ""), head, tw, 420, 104, 54, 1.08)
-            th = int(len(lines) * sz * 1.08)
-            fb = lb = None
-            bh = 0
-            if s.get("body"):
-                fb, lb, szb = _fit(d, s["body"], lambda z: body(z, 430), tw, 560, 56, 32, 1.4)
-                bh = 56 + int(len(lb) * szb * 1.4)
-            top, bottom = M + 120, H - M - 120
-            y = max(top, top + (bottom - top - th - bh) // 2 - 40)
-            y = _text(d, (M, y), lines, f, sz, fg, 1.08)
-            if lb:
-                _text(d, (M, y + 56), lb, fb, szb, fg, 1.4)
+            _layout(d, s, brand, fg, tw)
             # progress bar
             d.rectangle([M, H - M - 60, W - M, H - M - 56], fill=brand["soft"])
             d.rectangle([M, H - M - 60, M + int((W - 2 * M) * i / n), H - M - 56], fill=brand["accent"])
@@ -147,6 +139,102 @@ def carousel(post, brand, handle, out_dir):
         jpgs.append(jp)
         (out / fn).unlink()
     return jpgs
+
+
+def _num(v):
+    m = re.search(r"-?\d[\d,]*\.?\d*", str(v))
+    return float(m.group(0).replace(",", "")) if m else 0.0
+
+
+def _layout(d, s, brand, fg, tw):
+    """Body slide layouts from the creative-design skill: text, big_number, compare, steps, checklist, math."""
+    lay = s.get("layout") or "text"
+    top, bottom = M + 120, H - M - 120
+    title = s.get("title", "")
+    if lay == "big_number" and s.get("number"):
+        f, lines, sz = _fit(d, str(s["number"]), lambda z: head(z), tw, 360, 260, 120, 1.0)
+        y = top + 80
+        if title:
+            ft, lt, szt = _fit(d, title, lambda z: body(z, 600), tw, 160, 48, 34, 1.25)
+            y = _text(d, (M, top + 40), lt, ft, szt, fg, 1.25) + 40
+        y = _text(d, (M, y), lines, f, sz, brand["accent"], 1.0)
+        if s.get("label"):
+            fl, ll, szl = _fit(d, s["label"], lambda z: body(z, 600), tw, 200, 56, 36, 1.25)
+            y = _text(d, (M, y + 30), ll, fl, szl, fg, 1.25)
+        if s.get("body"):
+            fb, lb, szb = _fit(d, s["body"], lambda z: body(z, 430), tw, 260, 42, 30, 1.4)
+            _text(d, (M, y + 40), lb, fb, szb, fg, 1.4)
+        return
+    if lay == "compare" and s.get("bars"):
+        bars = s["bars"][:3]
+        y = top + 20
+        if title:
+            f, lines, sz = _fit(d, title, head, tw, 300, 84, 48, 1.08)
+            y = _text(d, (M, y), lines, f, sz, fg, 1.08) + 60
+        mx = max(_num(b.get("value")) for b in bars) or 1
+        bh = min(150, (bottom - y - 40) // len(bars) - 70)
+        fv = head(min(84, bh))
+        vw = max(d.textlength(str(b.get("value")), font=fv) for b in bars) + 30
+        for k, b in enumerate(bars):
+            fl = body(40, 600)
+            d.text((M, y), str(b.get("label", ""))[:40], font=fl, fill=fg)
+            y += 58
+            wbar = max(40, int((tw - vw) * _num(b.get("value")) / mx))
+            col = brand["accent"] if _num(b.get("value")) == mx else brand["soft"]
+            d.rounded_rectangle([M, y, M + wbar, y + bh], radius=18, fill=col)
+            d.text((M + wbar + 24, y + (bh - min(84, bh)) // 2 - 6), str(b.get("value")), font=fv, fill=fg)
+            y += bh + 44
+        return
+    if lay in ("steps", "checklist") and s.get("items"):
+        items = [str(x) for x in s["items"]][:5]
+        y = top + 20
+        if title:
+            f, lines, sz = _fit(d, title, head, tw, 300, 84, 48, 1.08)
+            y = _text(d, (M, y), lines, f, sz, fg, 1.08) + 56
+        room = min(190, (bottom - y) // len(items))
+        fi = body(min(48, max(34, room // 3)), 500)
+        for k, it in enumerate(items, 1):
+            cy = y + 6
+            if lay == "steps":
+                d.ellipse([M, cy, M + 64, cy + 64], fill=brand["accent"])
+                fn_ = body(34, 700)
+                tx = str(k)
+                d.text((M + 32 - d.textlength(tx, font=fn_) / 2, cy + 12), tx, font=fn_, fill=brand["paper"])
+            else:
+                d.rounded_rectangle([M, cy, M + 60, cy + 60], radius=12, outline=brand["accent"], width=6)
+                d.line([M + 14, cy + 32, M + 26, cy + 44, M + 48, cy + 16], fill=brand["accent"], width=7)
+            lines = _wrap(d, it, fi, tw - 100)
+            _text(d, (M + 96, cy + 4), lines[:2], fi, fi.size, fg, 1.25)
+            y += room
+        return
+    if lay == "math" and s.get("lines"):
+        rows = [str(x) for x in s["lines"]][:5]
+        y = top + 20
+        if title:
+            f, lines, sz = _fit(d, title, head, tw, 300, 84, 48, 1.08)
+            y = _text(d, (M, y), lines, f, sz, fg, 1.08) + 70
+        fr = head(min(96, (bottom - y) // (len(rows) + 1)))
+        for k, r in enumerate(rows):
+            last = k == len(rows) - 1
+            if last:
+                y += 18
+                d.rectangle([M, y - 10, W - M, y - 4], fill=fg)
+                y += 22
+            d.text((M, y), r, font=fr, fill=brand["accent"] if last else fg)
+            y += int(fr.size * 1.3)
+        return
+    # text (default)
+    f, lines, sz = _fit(d, title, head, tw, 420, 104, 54, 1.08)
+    th = int(len(lines) * sz * 1.08)
+    lb = None
+    bh = 0
+    if s.get("body"):
+        fb, lb, szb = _fit(d, s["body"], lambda z: body(z, 430), tw, 560, 56, 32, 1.4)
+        bh = 56 + int(len(lb) * szb * 1.4)
+    y = max(top, top + (bottom - top - th - bh) // 2 - 40)
+    y = _text(d, (M, y), lines, f, sz, fg, 1.08)
+    if lb:
+        _text(d, (M, y + 56), lb, fb, szb, fg, 1.4)
 
 
 def story_card(title, kicker, brand, handle, path):

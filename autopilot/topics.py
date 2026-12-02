@@ -48,3 +48,25 @@ def reddit_questions(limit=12):
         except Exception as e:  # never block planning on Reddit
             log(f"topics: r/{sub} failed: {e}")
     return out[:limit * len(SUBS)]
+
+
+def web_research(cfg, start):
+    """Weekly: what US money questions are hot right now (news, deadlines, rate changes, viral debates).
+    Uses Claude's web search tool; returns [] if it is not available."""
+    from . import llm
+    try:
+        res = llm.run(cfg, "research", [("ig-viral", [])],
+                      f"Research the week of {start.isoformat()} for a US personal-finance 'money habits' account "
+                      "(budgeting, paychecks, debt, saving, everyday spending; no investing tips). Search the web for: "
+                      "money news people will talk about this week, deadlines and seasonal money events, price or rate "
+                      "changes that hit everyday budgets, and money debates going viral on social media. "
+                      "Return 8-12 content ideas. Each: the idea, why now (one line), a worked $ angle, and the source URL. "
+                      "Only use facts you found; skip anything you cannot source.\n"
+                      "Return JSON: {\"ideas\": [{\"idea\", \"why_now\", \"angle\", \"source\"}]}",
+                      fixture=lambda: {"ideas": [{"idea": "Holiday return windows close", "why_now": "January returns",
+                                                  "angle": "$180 of gifts you can still return", "source": "https://example.com"}]},
+                      max_tokens=6000, tools=[{"type": "web_search_20250305", "name": "web_search", "max_uses": 6}])
+        return res.get("ideas", [])[:12]
+    except Exception as e:  # research must never block the week
+        log(f"topics: web research skipped: {e}")
+        return []

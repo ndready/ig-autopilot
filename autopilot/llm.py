@@ -7,7 +7,7 @@ import time
 import requests
 import yaml
 
-from .config import DRY, SKILLS, log
+from .config import DATA, DRY, SKILLS, log
 
 API = "https://api.anthropic.com/v1/messages"
 
@@ -33,6 +33,9 @@ def system_prompt(cfg, skills):
     ]
     for name, extras in skills:
         blocks.append(f"=== SKILL: {name} ===\n" + _skill_text(name, extras))
+    pb = DATA / "playbook.md"
+    if pb.exists():
+        blocks.append("=== PLAYBOOK (learned from our own results; follow it) ===\n" + pb.read_text(encoding="utf-8"))
     return "\n\n".join(blocks)
 
 
@@ -48,7 +51,7 @@ def _extract_json(text):
         return json.loads(m.group(0))
 
 
-def run(cfg, task, skills, user, fixture=None, max_tokens=8000):
+def run(cfg, task, skills, user, fixture=None, max_tokens=8000, tools=None):
     """Run one task. In dry-run, returns fixture() instead of calling the API."""
     if DRY:
         log(f"llm[{task}] dry-run fixture")
@@ -60,9 +63,11 @@ def run(cfg, task, skills, user, fixture=None, max_tokens=8000):
         "system": system_prompt(cfg, skills),
         "messages": [{"role": "user", "content": user}],
     }
+    if tools:
+        body["tools"] = tools
     headers = {"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"}
     last = None
-    for attempt in range(4):
+    for attempt in range(6):
         r = requests.post(API, headers=headers, json=body, timeout=300)
         if r.status_code in (429, 500, 502, 503, 529):
             last = r.text
@@ -71,6 +76,10 @@ def run(cfg, task, skills, user, fixture=None, max_tokens=8000):
         if r.status_code >= 400:
             raise RuntimeError(f"llm[{task}] HTTP {r.status_code}: {r.text[:500]}")
         j = r.json()
+        if j.get("stop_reason") == "pause_turn":  # server tool (web search) still working: let it continue
+            body["messages"] = body["messages"][:1] + [{"role": "assistant", "content": j["content"]}]
+            last = "pause_turn"
+            continue
         text = "".join(b.get("text", "") for b in j["content"] if b.get("type") == "text")
         if j.get("stop_reason") == "max_tokens" and body["max_tokens"] < 32000:
             body["max_tokens"] = min(32000, body["max_tokens"] * 2)  # cut off: retry with more room

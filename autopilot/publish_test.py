@@ -32,7 +32,7 @@ def run(cfg, ig, th):
             picks.append(p["_dir"].name)
     log(f"publish-test: Instagram picks {picks}")
     for _ in range(8):  # one feed post per round; stories and the Facebook cross-post follow
-        if not pipeline.publish(cfg, ig):
+        if not (pipeline.publish(cfg, ig) + pipeline.crosspost_facebook(cfg, force=True)):
             break
 
     tq = sorted([p for p in pipeline_threads._posts() if p.get("status") == "queued"], key=lambda p: p["scheduled_at"])

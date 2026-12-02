@@ -34,6 +34,11 @@ def day_slots(t, d):
         if weeks >= int(t.get("ramp_after_weeks", 2)):
             n = int(t["ramp_to"])
     n = int(n)
+    learned = read_json(DATA / "timing.json", {}).get("threads", {})
+    if n > int(t.get("posts_per_day", n)) and (learned.get("ramp_times") or t.get("ramp_times")):
+        return sorted((learned.get("ramp_times") or t["ramp_times"])[:n])
+    if learned.get("times") or t.get("times"):
+        return sorted((learned.get("times") or t["times"])[:n])
     h0, m0 = map(int, t.get("window", ["08:00", "22:00"])[0].split(":"))
     h1, m1 = map(int, t.get("window", ["08:00", "22:00"])[1].split(":"))
     a, b = h0 * 60 + m0, h1 * 60 + m1
@@ -94,13 +99,22 @@ def week(cfg, start=None):
     if start is None:
         start = (tnow + timedelta(days=(7 - tnow.weekday()) % 7 or 7)).date()
     slots = []
+    live = [p for p in _posts() if p.get("status") != "cancelled"]
+    mins = lambda hm: int(hm[:2]) * 60 + int(hm[3:5])
     for i in range(7):
         d = start + timedelta(days=i)
-        for hm in day_slots(t, d):
+        want = day_slots(t, d)
+        have = [p["time"] for p in live if p.get("date") == d.isoformat()]
+        need = len(want) - len(have)
+        for hm in want:
+            if need <= 0:
+                break
+            if any(abs(mins(hm) - mins(h)) < 45 for h in have):
+                continue  # an existing post already covers this time
             when = datetime.fromisoformat(f"{d.isoformat()}T{hm}").replace(tzinfo=tz(cfg))
-            taken = any(f.name.startswith(f"{d.isoformat()}-{hm.replace(':', '')}-") for f in TQUEUE.glob("*.json"))
-            if when >= tnow + timedelta(minutes=30) and not taken:
+            if when >= tnow + timedelta(minutes=30):
                 slots.append({"date": d.isoformat(), "time": hm})
+                need -= 1
     if not slots:
         return []
     perf = read_json(DATA / "threads_posts.json", {}).get("posts", [])[:30]
@@ -126,7 +140,13 @@ def week(cfg, start=None):
         "Return JSON: {\"posts\": [{\"date\", \"time\", \"pillar\" (money_math|take|question|poll|bridge), "
         "\"hook_formula\" (int or null), \"text\" (<= 480 chars, no hashtags), \"topic_tag\", \"poll\" (list of 2-4 options, poll only)}]}"
     )
-    res = llm.run(cfg, "threads", [("ig-threads", []), HOOKS], user, fixture=lambda: _fixture(slots, t))
+    res = llm.run(cfg, "threads", [("ig-threads", []), ("copywriting", []), HOOKS], user,
+                  fixture=lambda: _fixture(slots, t), max_tokens=16000)
+    try:  # independent editor: weak posts are rewritten before they are queued
+        from . import editor
+        res["posts"] = editor.review_threads(cfg, res.get("posts", []))
+    except Exception as e:
+        log(f"threads: editor skipped: {e}")
     made = []
     TQUEUE.mkdir(parents=True, exist_ok=True)
     for post, s in zip(res.get("posts", []), slots):
@@ -139,6 +159,7 @@ def week(cfg, start=None):
                 "text": text[:500], "topic_tag": post.get("topic_tag") if post.get("topic_tag") in t["topic_tags"] else t["topic_tags"][0],
                 "poll": [o[:25] for o in (post.get("poll") or [])][:4] or None,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"]},
+                "editor": post.get("editor"),
                 "status": "queued", "attempts": 0}
         if item["pillar"] == "bridge":
             img = _bridge_image(s["date"])

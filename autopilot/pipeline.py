@@ -103,8 +103,9 @@ def day_wants(cfg, d):
     late = (d - ramp).days >= 7 * int(r.get("ramp_after_weeks", 2))
     n_reel = int(r.get("ramp_to" if late else "per_day", 1))
     n_trial = int(r.get("trials_ramp_to" if late else "trials_per_day", 0))
-    out = [("reel", t, False) for t in r.get("times", ["19:30"])[:n_reel]]
-    out += [("reel", t, True) for t in r.get("trial_times", ["09:00"])[:n_trial]]
+    learned = read_json(DATA / "timing.json", {}).get("instagram", {})
+    out = [("reel", t, False) for t in (learned.get("times") or r.get("times", ["19:30"]))[:n_reel]]
+    out += [("reel", t, True) for t in (learned.get("trial_times") or r.get("trial_times", ["09:00"]))[:n_trial]]
     c = sch.get("carousels", {})
     if DAYS[d.weekday()] in c.get("days", []):
         out.append(("carousel", c.get("time", "11:00"), False))
@@ -153,10 +154,11 @@ def plan(cfg, start=None):
     pool = list(outl.get("accounts", {}).keys()) or cfg.get("competitors", [])
     reddit = topics.reddit_questions()
     season = topics.seasonal(start.month)
-    write_json(DATA / "topic_sources.json", {"week": start.isoformat(), "seasonal": season, "reddit": reddit})
+    web = topics.web_research(cfg, start)
+    write_json(DATA / "topic_sources.json", {"week": start.isoformat(), "seasonal": season, "reddit": reddit, "web": web})
     user = (
         f"Plan the week starting {start}. The formats and times are FIXED by these slots:\n{json.dumps(slots)}\n\n"
-        f"STEP 1 - IDEAS. Collect about {min(40, max(24, 2 * len(slots)))} candidate ideas from these 4 sources and score each out of 100:\n"
+        f"STEP 1 - IDEAS. Collect about {min(40, max(24, 2 * len(slots)))} candidate ideas from these 5 sources and score each out of 100:\n"
         "  demand (0-30: outlier multiple or seasonal heat or how often real people ask it), "
         "sendability (0-30: would someone DM this to a specific friend?), "
         "math (0-20: has a concrete calculation with example numbers someone can copy today), "
@@ -167,6 +169,7 @@ def plan(cfg, start=None):
         f"  c) Real questions this week on Reddit: {json.dumps([r['title'] for r in reddit][:30], ensure_ascii=False)}\n"
         f"  d) Our winners to remix (2 new versions each: new hook, other format): {json.dumps(lstate.get('remix', []), ensure_ascii=False)}\n"
         f"     Threads posts that won on replies: {json.dumps(read_json(DATA / 'threads_winners.json', {}).get('winners', []), ensure_ascii=False)}\n"
+        f"  e) Fresh web research for this week (timely, sourced; 'why now' raises demand): {json.dumps(web, ensure_ascii=False)}\n"
         "STEP 2 - PICK. Fill each slot with the highest-scoring ideas (score >= 75 only), spread across pillars. "
         "Slots with trial=true are TRIAL reels: Instagram shows them to non-followers first and shares them with followers "
         "only if they do well. Use them to test a bolder hook, a new hook formula, or a strong idea from a different "
@@ -205,17 +208,20 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
                   + "\n- ".join(feedback) + "\nPrevious draft:\n" + json.dumps(previous, ensure_ascii=False)[:6000])
     cta = cfg["offer"]["cta_line"]
     if fmt == "carousel":
-        return llm.run(cfg, "carousel", [("ig-carousel", []), ("ig-caption", []), HOOKS],
+        return llm.run(cfg, "carousel", [("ig-carousel", []), ("ig-caption", []), ("copywriting", []), ("creative-design", []), HOOKS],
                        "Produce this carousel from the weekly plan.\n" + brief +
                        "\nGenerate 3 cover hooks (different formulas), score them, use the best on the cover. "
-                       "Cover hook: max 10 words with a number or a contrast. 8-10 slides total: cover, 'why it matters', "
-                       "3-6 slides of worked math with example $ numbers, one screenshot-able summary slide, then a CTA slide. "
+                       "Cover hook: max 10 words with a number or a contrast. 8-10 slides total following the creative-design "
+                       "skill's carousel arc: pick a `layout` for every slide (cover, text, big_number, compare, steps, checklist, "
+                       "math, cta) and fill only that layout's fields. Include at least one big_number, one math and one "
+                       "checklist or steps slide; never the same layout twice in a row except text. "
                        f"Max 25 words per slide. Grade-6 English. CTA slide: ask to save it, send it to a friend, and: {cta}. "
                        "Caption: 2-4 short paragraphs, last line 'Numbers are examples, not advice.'" + rules +
-                       "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"kind\" "
-                       "(cover|body|cta), \"n\", \"title\", \"sub\", \"body\"}], \"caption\", \"hashtags\": [...], \"alt_text\"}",
+                       "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"layout\", \"kind\" "
+                       "(cover|body|cta), \"title\", \"sub\", \"body\", \"number\", \"label\", \"bars\": [{\"label\", \"value\"}], "
+                       "\"items\": [...], \"lines\": [...]}], \"caption\", \"hashtags\": [...], \"alt_text\"}",
                        fixture=lambda: fixtures.carousel(spec))
-    return llm.run(cfg, "reel", [("ig-reel", []), ("ig-caption", []), HOOKS],
+    return llm.run(cfg, "reel", [("ig-reel", []), ("ig-caption", []), ("copywriting", []), ("creative-design", []), HOOKS],
                    "Produce this reel from the weekly plan. It is a FACELESS VOICED reel: a calm voice reads each beat's "
                    "`line`, and the screen shows that beat's `text` as a big headline (sound-off viewers read only `text`).\n" + brief +
                    "\nRules: 5-7 beats. Voice-over 80-115 words in total (30-45 seconds). Beat 1: `line` opens with the hook, "
@@ -269,6 +275,21 @@ def generate(cfg, plan_obj, only=None):
                 best = (out, fails, qrep)
         if not ok:
             out, fails, qrep = best
+        # independent editor: one rewrite with its notes if the draft is below the bar
+        from . import editor
+        try:
+            ed = editor.review(cfg, fmt, out, spec)
+            if not ed["pass"] and ed.get("notes"):
+                log(f"generate: editor {ed['overall']} -> rewrite: {ed['notes'][:2]}")
+                out2 = _draft(cfg, spec, fmt, banned, feedback=["EDITOR: " + n for n in ed["notes"]], previous=out)
+                ok2, fails2, qrep2 = quality.check(fmt, out2, best_hook(out2))
+                if ok2 or len(fails2) <= len(fails):
+                    ed2 = editor.review(cfg, fmt, out2, spec)
+                    if ed2["overall"] >= ed["overall"]:
+                        out, fails, qrep, ed = out2, fails2, qrep2, ed2
+        except Exception as e:  # the editor improves posts; it never blocks them
+            log(f"generate: editor skipped: {e}")
+            ed = {}
         cap, rep = humanize(out.get("caption", ""))
         tags = " ".join(out.get("hashtags", [])[:5])
         full_caption = (cap + ("\n\n" + tags if tags else ""))[:2200]
@@ -278,13 +299,17 @@ def generate(cfg, plan_obj, only=None):
         post = {**spec, "hook": best_h.get("text", spec.get("hook")), "hook_formula": best_h.get("formula", spec.get("hook_formula")),
                 "hook_score": best_h.get("score"), "hooks": out.get("hooks"), "caption": full_caption,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"], "fixes": rep["fixes"]},
-                "quality": qrep, "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0}
+                "quality": qrep, "editor": {k: ed.get(k) for k in ("overall", "pass", "scores", "notes")} if ed else None,
+                "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0}
         d.mkdir(parents=True, exist_ok=True)
         if fmt == "carousel":
             for s_ in out["slides"]:
-                for k in ("title", "body", "sub"):
+                for k in ("title", "body", "sub", "label"):
                     if s_.get(k):
                         s_[k] = humanize(s_[k])[0]
+                for k in ("items",):
+                    if s_.get(k):
+                        s_[k] = [humanize(str(x))[0] for x in s_[k]]
             post["slides"] = out["slides"]
             post["files"] = render.carousel(post, brand, handle, d)
             cover_title = out["slides"][0]["title"]
@@ -301,7 +326,7 @@ def generate(cfg, plan_obj, only=None):
             post["story"] = {"file": sf, "scheduled_at": (when + timedelta(hours=2)).isoformat(), "status": "queued"}
         write_json(d / "post.json", post)
         made.append(d)
-        log(f"generate: {d.name} ({fmt}, hook #{post['hook_formula']} score {post['hook_score']}, "
+        log(f"generate: {d.name} ({fmt}, editor {ed.get('overall')}, hook #{post['hook_formula']} score {post['hook_score']}, "
             f"grade {qrep['grade']}, gate {'pass' if not qrep['fails'] else 'FLAGGED ' + str(len(qrep['fails']))})")
     return made
 
@@ -413,6 +438,8 @@ def weekly_report(cfg, plan_obj, items, collab=None):
         lines += ["", f"_Planner notes: {plan_obj['notes']}_"]
     from . import learning, pipeline_threads
     lines += learning.report_lines()
+    from . import timing
+    lines += timing.report_lines(cfg)
     ideas = sorted(plan_obj.get("ideas", []), key=lambda i: -(i.get("score") or 0))[:10]
     if ideas:
         lines += ["", "## Top ideas this week (score /100)", "", "| Score | Source | Idea |", "|---|---|---|"]
@@ -519,7 +546,25 @@ def publish(cfg, ig: IG):
     return done
 
 
-def crosspost_facebook(cfg, limit=1):
+def facebook_due(cfg):
+    """True when a Facebook slot is open and a recent Instagram reel is waiting for it."""
+    fbc = cfg.get("facebook") or {}
+    if not fbc.get("enabled"):
+        return False
+    t = now(cfg)
+    times = (read_json(DATA / "timing.json", {}).get("facebook", {}).get("times") or fbc.get("times") or [])
+    used = read_json(DATA / "fb_slots.json", {}).get(t.date().isoformat(), [])
+    if times and not [hm for hm in times if hm <= t.strftime("%H:%M") and hm not in used]:
+        return False
+    return any(p["format"] == "reel" and p.get("status") == "published"
+               and (p.get("facebook") or {}).get("status") not in ("published", "skipped")
+               and (p.get("facebook") or {}).get("attempts", 0) < 3
+               and datetime.fromisoformat(p["published"]["at"]) > t - timedelta(days=2)
+               and p.get("account", cfg["account"]["handle"]) == cfg["account"]["handle"]
+               for p in _queue_posts())
+
+
+def crosspost_facebook(cfg, limit=1, force=False):
     """Post published IG reels to the linked Facebook Page as Facebook Reels. Never blocks Instagram."""
     fbc = cfg.get("facebook") or {}
     if not fbc.get("enabled"):
@@ -529,6 +574,15 @@ def crosspost_facebook(cfg, limit=1):
     base = cfg["automation"]["media_base_url"].rstrip("/")
     t = now(cfg)
     out = []
+    times = (read_json(DATA / "timing.json", {}).get("facebook", {}).get("times") or fbc.get("times"))
+    if times and not force:
+        used = read_json(DATA / "fb_slots.json", {})
+        today = t.date().isoformat()
+        open_slots = [hm for hm in times if hm <= t.strftime("%H:%M") and hm not in used.get(today, [])]
+        if not open_slots:
+            return []
+        limit = 1
+        slot = open_slots[-1]
     todo = [p for p in _queue_posts() if p["format"] == "reel" and p.get("status") == "published"
             and p.get("account", cfg["account"]["handle"]) == cfg["account"]["handle"]
             and not (p.get("facebook") or {}).get("status") in ("published", "skipped")
@@ -540,6 +594,11 @@ def crosspost_facebook(cfg, limit=1):
             res = fb.publish_reel(f"{base}/queue/{p['_dir'].name}/{p['files'][0]}", p["caption"])
             f.update(status="published", published={**res, "at": now(cfg).isoformat()})
             out.append(f"facebook:{p['_dir'].name}")
+            if times and not force:
+                used = read_json(DATA / "fb_slots.json", {})
+                used = {k: v for k, v in used.items() if k >= (t - timedelta(days=7)).date().isoformat()}
+                used.setdefault(t.date().isoformat(), []).extend(open_slots)  # late slots are not stacked
+                write_json(DATA / "fb_slots.json", used)
             log(f"publish: facebook reel {p['_dir'].name} -> {res.get('permalink')}")
         except (FBError, KeyError, ValueError) as e:
             f["attempts"] = f.get("attempts", 0) + 1

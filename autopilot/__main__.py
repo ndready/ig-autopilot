@@ -78,6 +78,12 @@ def main(argv=None):
                     step()
                 except Exception as e:  # never block the week on Threads housekeeping
                     log(f"threads step skipped: {e}")
+        for name, step in (("timing", lambda: __import__("autopilot.timing", fromlist=["run"]).run(cfg)),
+                           ("playbook", lambda: __import__("autopilot.editor", fromlist=["playbook"]).playbook(cfg))):
+            try:
+                step()
+            except Exception as e:  # learning steps never block the week
+                log(f"{name} skipped: {e}")
         plan = pipeline.plan(cfg, start)
         pipeline.generate(cfg, plan)
         if th:
@@ -91,11 +97,11 @@ def main(argv=None):
         path = pipeline.weekly_report(cfg, plan, items, collab)
         _gh_output("report", str(path))
     elif a.cmd == "due":
-        d = bool(pipeline.due(cfg)) or bool(pipeline_threads.due(cfg))
+        d = bool(pipeline.due(cfg)) or bool(pipeline_threads.due(cfg)) or pipeline.facebook_due(cfg)
         print("true" if d else "false")
         _gh_output("due", "true" if d else "false")
     elif a.cmd == "publish":
-        done = pipeline.publish(cfg, ig) if pipeline.due(cfg) else []
+        done = pipeline.publish(cfg, ig) if pipeline.due(cfg) else pipeline.crosspost_facebook(cfg)
         if pipeline_threads.due(cfg):
             done += pipeline_threads.publish(cfg, Threads(cfg))
         _gh_output("published", ",".join(done))
