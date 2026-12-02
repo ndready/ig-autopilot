@@ -31,9 +31,11 @@ jobs:
         run: |
           START="${{ inputs.start }}"
           if [ "${{ github.event_name }}" = "push" ]; then START=$(tr -d '[:space:]' < ops/weekly-start); fi
-          if [ -n "$START" ]; then python -m autopilot weekly --start "$START"
-          else python -m autopilot weekly; fi
-      - uses: ./.github/actions/commit
+          set -o pipefail
+          if [ -n "$START" ]; then python -m autopilot weekly --start "$START" 2>&1 | tee data/last_weekly.log
+          else python -m autopilot weekly 2>&1 | tee data/last_weekly.log; fi
+      - if: always()
+        uses: ./.github/actions/commit
         with: { message: "weekly: plan and queue" }
       - name: Weekly report as an issue (you get a GitHub notification)
         env: { GH_TOKEN: "${{ github.token }}" }
