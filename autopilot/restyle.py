@@ -33,6 +33,8 @@ def _convert_carousel(cfg, post):
 
 def run(cfg):
     t = now(cfg)
+    from .config import ROOT
+    force = set((ROOT / "ops" / "restyle").read_text().split()) if (ROOT / "ops" / "restyle").exists() else set()
     feed = pipeline._feed(cfg)
     prev = None
     done = []
@@ -44,7 +46,7 @@ def run(cfg):
         g = ds.ground_for(i + 1, prev)
         prev = g
         d = p["_dir"]
-        if p.get("design") == "onepage.habits" and p.get("ground") == g and p.get("page") == page:
+        if p.get("design") == "onepage.habits" and p.get("ground") == g and p.get("page") == page and d.name not in force:
             continue  # already on the design system with the right slot
         p["ground"], p["page"], p["design"] = g, page, "onepage.habits"
         try:

@@ -492,7 +492,7 @@ def visual_frame(path, ground, page_label, step_label, beat, caption_words, acti
         y += 40
         for k, o in enumerate(opts[:3]):
             hit = kind == "reveal" and str(o) == str(ans)
-            bg = (C["lime"] if ground != "lime" else C["cobalt"]) if hit else C["paper"]
+            bg = (C["lime"] if ground != "lime" else C["cobalt"]) if hit else (C["mist"] if ground == "paper" else C["paper"])
             fg = C["ink"] if not (hit and ground == "lime") else C["paper"]
             d.rounded_rectangle([x0, y, SW - PAD, y + 110], 30, fill=bg)
             d.rounded_rectangle([x0, y + 104, SW - PAD, y + 114], 6, fill=(0, 0, 0, 46))
