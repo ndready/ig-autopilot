@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "15 */2 * * *"       # every 2 hours
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ops/reply"]
 concurrency: { group: autopilot-git, cancel-in-progress: false }
 permissions: { contents: write }
 jobs:
@@ -19,6 +22,9 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-        run: python -m autopilot reply
-      - uses: ./.github/actions/commit
+        run: |
+          set -o pipefail
+          python -m autopilot reply 2>&1 | tee data/last_reply.log
+      - if: always()
+        uses: ./.github/actions/commit
         with: { message: "reply: replied ids" }
