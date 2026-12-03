@@ -32,8 +32,9 @@ GROUNDS = {
     "paper": {"bg": C["paper"], "fg": C["ink"], "acc": C["cobalt"], "hl_bg": C["lime"], "hl_fg": C["ink"], "soft": (14, 14, 20, 158)},
     "ink": {"bg": C["ink"], "fg": C["paper"], "acc": C["lime"], "hl_bg": None, "hl_fg": C["lime"], "soft": (255, 255, 255, 168)},
 }
-# grid rhythm from the README: cobalt, paper, lime | paper, ink, cobalt (ratio 35/35/15/15)
-RHYTHM = ["cobalt", "paper", "lime", "paper", "ink", "cobalt"]
+# grid rhythm (README: ratio cobalt 35 / paper 35 / lime 15 / ink 15, never the same ground twice in a row).
+# A 6-post cycle that also wraps cleanly: cobalt, paper, lime, cobalt, paper, ink.
+RHYTHM = ["cobalt", "paper", "lime", "cobalt", "paper", "ink"]
 DISCLAIMER = COPY["disclaimers"]["short"]
 
 
@@ -67,11 +68,15 @@ def render_job(job, out_dir):
         return out, rep.get("lint", [])
 
 
+def ground_for(n, prev=None):
+    """Ground for the n-th post on the grid (1-based), never the same as the previous post's."""
+    g = RHYTHM[(n - 1) % len(RHYTHM)]
+    return RHYTHM[n % len(RHYTHM)] if g == prev else g
+
+
 def ground_after(prev):
-    """Next ground in the grid rhythm, never the same as the previous post's."""
-    i = RHYTHM.index(prev) + 1 if prev in RHYTHM else 0
-    g = RHYTHM[i % len(RHYTHM)]
-    return RHYTHM[(i + 1) % len(RHYTHM)] if g == prev else g
+    """A ground different from `prev` (used for stories next to a post)."""
+    return next(g for g in ("paper", "cobalt", "lime", "ink") if g != prev)
 
 
 def _variants_for_carousel(items, ground):
@@ -244,8 +249,8 @@ def reel_frame(path, ground, page_label, step_label, headline, caption_words, ac
     x0 = PAD + (72 if ground == "paper" else 0)
     tw = SW - x0 - PAD
     # sparkles in empty space (one large, one small)
-    _sparkle(d, SW - 170, SAFE_TOP + 70, 62, g["acc"])
-    _sparkle(d, SW - 250, SAFE_TOP + 170, 22, g["acc"])
+    _sparkle(d, SW - 150, SAFE_TOP + 4, 50, g["acc"])
+    _sparkle(d, SW - 230, SAFE_BOTTOM - 150, 20, g["acc"])
     # page label + counter (hand)
     d.text((x0, SAFE_TOP - 40), page_label, font=_f("hand", 46), fill=g["acc"])
     if step_label:

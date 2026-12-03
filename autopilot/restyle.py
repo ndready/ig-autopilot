@@ -40,7 +40,7 @@ def run(cfg):
         if p.get("status") != "queued" or p["scheduled_at"] <= (t + timedelta(minutes=90)).isoformat():
             prev = p.get("ground") or prev
             continue
-        g = ds.ground_after(prev)
+        g = ds.ground_for(i + 1, prev)
         prev = g
         d = p["_dir"]
         p["ground"], p["page"], p["design"] = g, page, "onepage.habits"
@@ -68,7 +68,8 @@ def run(cfg):
             done.append(d.name)
             log(f"restyle: {d.name} -> {g}, {page}")
         except Exception as e:
-            log(f"restyle FAILED {d.name}: {e}")
+            import traceback
+            log(f"restyle FAILED {d.name}: {e}\n{traceback.format_exc()[-1500:]}")
     # Threads: design-system rules for what is still queued
     n = 0
     for p in pipeline_threads._posts():

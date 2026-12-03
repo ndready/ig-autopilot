@@ -349,7 +349,7 @@ def _visual_slot(cfg, post):
     """Ground (grid colour rhythm) and notebook page number for a post, from the posts before it."""
     before = [p for p in _feed(cfg) if p["scheduled_at"] < post["scheduled_at"] and p.get("_dir", Path()).name != post.get("_dirname")]
     prev = next((p.get("ground") for p in reversed(before) if p.get("ground")), None)
-    return ds.ground_after(prev), f"page {len(before) + 1:02d}"
+    return ds.ground_for(len(before) + 1, prev), f"page {len(before) + 1:02d}"
 
 
 def _last_hashtags(cfg):
