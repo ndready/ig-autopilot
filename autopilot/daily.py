@@ -176,7 +176,8 @@ def render_md(cfg, rep):
     status = lambda x: ("✅ đúng tiến độ" if (x.get("pct_of_target") or 0) >= 100 else "⚠️ chậm hơn lộ trình") if x.get("now") is not None else "—"
     pub = {}
     for p in rep["posts"]:
-        pub[p["channel"]] = pub.get(p["channel"], 0) + 1
+        k = "story" if p.get("format") == "story" else p["channel"]
+        pub[k] = pub.get(k, 0) + 1
     L = [f"# Báo cáo ngày {rep['date']}", "",
          "## So với mục tiêu 1M (mỗi nền tảng)", "",
          "| | Follower | +/− hôm nay | Mục tiêu hôm nay | Đạt | Mốc kế tiếp | Cần/ngày | Trạng thái |", "|---|---|---|---|---|---|---|---|"]
@@ -185,7 +186,7 @@ def render_md(cfg, rep):
         L.append(f"| {k} | {_n(x['now'])} | {_n(x['delta'])} | {_n(x['target_today'])} | {_n(x['pct_of_target'])}% | {x['checkpoint']} | {_n(x['need_per_day'])} | {status(x)} |")
     L += [f"| Facebook (phụ) | {_n(rep['facebook']['followers'])} | | | | | | |", ""]
     L += ["## Đã đăng 24 giờ qua", "",
-          f"Instagram {pub.get('Instagram', 0)}/{rep['planned']['Instagram']} theo lịch (gồm story) · Threads {pub.get('Threads', 0)}/{rep['planned']['Threads']} · Facebook {pub.get('Facebook', 0)}", "",
+          f"Instagram {pub.get('Instagram', 0)}/{rep['planned']['Instagram']} bài theo lịch (+{pub.get('story', 0)} story) · Threads {pub.get('Threads', 0)}/{rep['planned']['Threads']} · Facebook {pub.get('Facebook', 0)} reel", "",
           "| Kênh | Format | Nội dung | Xem | Thích | Bình luận | Chia sẻ | Lưu | Điểm biên tập |", "|---|---|---|---|---|---|---|---|---|"]
     for p in rep["posts"]:
         hook = (p.get("hook") or "").replace("|", "/").replace("==", "")[:60]

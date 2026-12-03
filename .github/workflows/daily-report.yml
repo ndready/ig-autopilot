@@ -21,7 +21,8 @@ jobs:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
-          python -m autopilot daily
+          set -o pipefail
+          python -m autopilot daily 2>&1 | tee data/last_daily.log
           echo "report=reports/daily-$(TZ=Asia/Ho_Chi_Minh date +%F).md" >> "$GITHUB_OUTPUT"
       - uses: ./.github/actions/commit
         with: { message: "daily: results report" }
