@@ -1,0 +1,18 @@
+{
+  "id": "carousel-paycheck",
+  "type": "carousel",
+  "pillar": "paycheck_math",
+  "defaults": { "page": "page 07" },
+  "items": [
+    { "template": "cover", "variant": "cobalt", "kicker": "paycheck math", "hook": "Split a ==$2,400== paycheck in 4 lines", "sub": "No app. One page. Real math." },
+    { "template": "step", "variant": "paper", "label": "why", "title": "Broke by the 20th is a ==timing== problem", "body": "Bills leave before you plan. So plan first, spend second." },
+    { "template": "step", "variant": "paper", "label": "line 1", "title": "Bills first", "math": ["Rent [-$1,100]", "Phone + wifi [-$120]", "Car insurance [-$100]", "= [-$1,320]"] },
+    { "template": "step", "variant": "mist", "label": "line 2", "title": "Pay future you", "body": "Small and automatic beats big and someday.", "math": ["5% of $2,400", "= [+$120]"] },
+    { "template": "step", "variant": "paper", "label": "line 3", "title": "Debt minimum + a little", "math": ["BNPL + card min [-$130]", "+ extra [-$30]", "= [-$160]"] },
+    { "template": "step", "variant": "ink", "label": "line 4", "title": "What's left is ==guilt-free==", "math": ["$2,400 - 1,320 - 120 - 160", "= [+$800]"] },
+    { "template": "step", "variant": "paper", "label": "the trick", "title": "Split it by week", "body": "Move it to a debit card each Monday.", "math": ["$800 / 4 weeks", "= [+$200] a week"] },
+    { "template": "table", "variant": "paper", "title": "Screenshot this", "rows": [["Bills", "[-$1,320]"], ["Savings", "[+$120]"], ["Debt", "[-$160]"], ["Spend / week", "$200"]], "total": ["Left to spend", "[+$800]"] },
+    { "template": "hottake", "variant": "lime", "text": "A budget is not a diet. It's a ==plan for fun money==.", "tag": "real math, no guilt" },
+    { "template": "cta", "variant": "cobalt", "title": "Send this to the friend who's broke by the 20th", "body": "Examples, not advice. Your numbers will differ.", "chips": ["save", "send", "follow for page 08"] }
+  ]
+}

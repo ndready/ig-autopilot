@@ -1,10 +1,11 @@
 """The autopilot steps. Each step is idempotent and safe to re-run."""
 import json
 import statistics
+import subprocess
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
-from . import fixtures, llm, render
+from . import ds, fixtures, llm, render
 from .config import DATA, QUEUE, REPORTS, log, now, read_json, slug, tz, write_json
 from .humanizer import humanize
 from .ig import IG, IGError
@@ -207,30 +208,35 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
         rules += ("\n\nYOUR PREVIOUS DRAFT FAILED THE QUALITY GATE. Fix every point and rewrite it fully:\n- "
                   + "\n- ".join(feedback) + "\nPrevious draft:\n" + json.dumps(previous, ensure_ascii=False)[:6000])
     cta = cfg["offer"]["cta_line"]
+    brand = ("onepage-brand", [])
     if fmt == "carousel":
-        return llm.run(cfg, "carousel", [("ig-carousel", []), ("ig-caption", []), ("copywriting", []), ("creative-design", []), HOOKS],
-                       "Produce this carousel from the weekly plan.\n" + brief +
-                       "\nGenerate 3 cover hooks (different formulas), score them, use the best on the cover. "
-                       "Cover hook: max 10 words with a number or a contrast. 8-10 slides total following the creative-design "
-                       "skill's carousel arc: pick a `layout` for every slide (cover, text, big_number, compare, steps, checklist, "
-                       "math, cta) and fill only that layout's fields. Include at least one big_number, one math and one "
-                       "checklist or steps slide; never the same layout twice in a row except text. "
-                       f"Max 25 words per slide. Grade-6 English. CTA slide: ask to save it, send it to a friend, and: {cta}. "
-                       "Caption: 2-4 short paragraphs, last line 'Numbers are examples, not advice.'" + rules +
-                       "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"layout\", \"kind\" "
-                       "(cover|body|cta), \"title\", \"sub\", \"body\", \"number\", \"label\", \"bars\": [{\"label\", \"value\"}], "
-                       "\"items\": [...], \"lines\": [...]}], \"caption\", \"hashtags\": [...], \"alt_text\"}",
+        return llm.run(cfg, "carousel", [brand, ("ig-carousel", []), ("copywriting", []), ("creative-design", []), HOOKS],
+                       "Produce this Instagram carousel from the weekly plan, using the onepage.habits design system templates.\n" + brief +
+                       "\nGenerate 3 cover hooks (different formulas from the brand skill), score them, put the best on the cover "
+                       "(max 10 words, a number or a contradiction, ==highlight== the one key word). 8-10 slides in this order: "
+                       "cover, a `step` with label 'why' (the felt problem), 3-6 `step` slides (label like 'line 1' / 'the trick'; "
+                       "at least two carry `math` lines with example $ numbers using [+$x]/[-$x] markup, last math line starts "
+                       "with '='), one `table` (kicker 'screenshot this', 3-6 rows, a total), then `cta` (title = a send/save line that "
+                       "names a person; body includes 'Examples, not advice.'). Max 25 words per slide, grade 6, one ==highlight== per "
+                       "slide at most. Caption (no hashtags, no disclaimer, the system adds them): hook line, 1-2 lines of context with "
+                       f"the key number, then one CTA (default: {cta})." + rules +
+                       "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"template\" (cover|step|table|cta), "
+                       "\"hook\", \"sub\", \"kicker\", \"label\", \"title\", \"body\", \"math\": [...], \"rows\": [[label, value]], "
+                       "\"total\": [label, value]}], \"caption\", \"alt_text\"}",
                        fixture=lambda: fixtures.carousel(spec))
-    return llm.run(cfg, "reel", [("ig-reel", []), ("ig-caption", []), ("copywriting", []), ("creative-design", []), HOOKS],
-                   "Produce this reel from the weekly plan. It is a FACELESS VOICED reel: a calm voice reads each beat's "
-                   "`line`, and the screen shows that beat's `text` as a big headline (sound-off viewers read only `text`).\n" + brief +
-                   "\nRules: 5-7 beats. Voice-over 80-115 words in total (30-45 seconds). Beat 1: `line` opens with the hook, "
-                   "`text` is the hook itself (max 10 words, a number or a contrast). Middle beats: say one worked calculation "
-                   "out loud with example $ numbers. Last beat: loop back to the hook's idea and ask people to send it to a "
-                   "specific friend ('Send this to the friend who...'). Every `text` max 7 words. Plain words, grade 6, contractions. "
-                   f"Caption: 2-4 short paragraphs, then 'Numbers are examples, not advice.' and: {cta}." + rules +
-                   "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"beats\": [{\"line\", \"text\", \"cta\" (bool)}], "
-                   "\"cover_text\", \"caption\", \"hashtags\": [...]}",
+    return llm.run(cfg, "reel", [brand, ("ig-reel", []), ("copywriting", []), ("creative-design", []), HOOKS],
+                   "Produce this reel from the weekly plan. It is a FACELESS VOICED reel in the onepage.habits design system: a calm "
+                   "voice reads each beat's `line`; the screen shows the beat's `text` as a big headline (sound-off viewers read only "
+                   "`text`) under a small hand-written `label`.\n" + brief +
+                   "\nRules: 5-7 beats. Voice-over 80-115 words in total (30-45 seconds). Beat 1: `line` opens with the hook; `text` "
+                   "is the hook itself (max 10 words, number or contradiction, ==highlight== the key word) and becomes the reel cover. "
+                   "Middle beats: say one worked calculation out loud with example $ numbers; `text` max 7 words and may use "
+                   "[+$x]/[-$x] money markup and one ==highlight==; `label` like 'step 1', 'the math', 'the trick'. Last beat: loop "
+                   "back to the hook's idea, label 'remember', and ask people to send it to a specific friend. `line` has NO markup. "
+                   "Plain words, grade 6, contractions. Caption (no hashtags, no disclaimer, the system adds them): hook line, 1-2 "
+                   f"lines of context, one CTA (default: {cta})." + rules +
+                   "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"beats\": [{\"line\", \"text\", \"label\", "
+                   "\"cta\" (bool)}], \"cover_text\", \"cover_sub\" (<=8 words, e.g. 'the math in 30 seconds'), \"caption\"}",
                    fixture=lambda: fixtures.reel(spec))
 
 
@@ -294,44 +300,61 @@ def generate(cfg, plan_obj, only=None):
             log(f"generate: editor skipped: {e}")
             ed = {}
         cap, rep = humanize(out.get("caption", ""))
-        tags = " ".join(out.get("hashtags", [])[:5])
-        full_caption = (cap + ("\n\n" + tags if tags else ""))[:2200]
+        full_caption, tags = ds.caption(cap, None, _last_hashtags(cfg))
         best_h = max(out.get("hooks", [{}]), key=lambda h: h.get("score", 0) or 0) if out.get("hooks") else {}
         best_h["formula"] = _formula_id(best_h.get("formula", spec.get("hook_formula")))
         when = datetime.fromisoformat(f"{spec['date']}T{spec['time']}").replace(tzinfo=tz(cfg))
         post = {**spec, "hook": best_h.get("text", spec.get("hook")), "hook_formula": best_h.get("formula", spec.get("hook_formula")),
-                "hook_score": best_h.get("score"), "hooks": out.get("hooks"), "caption": full_caption,
+                "hook_score": best_h.get("score"), "hooks": out.get("hooks"), "caption": full_caption[:2200], "hashtags": tags,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"], "fixes": rep["fixes"]},
                 "quality": qrep, "editor": {k: ed.get(k) for k in ("overall", "pass", "scores", "notes")} if ed else None,
-                "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0}
+                "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0, "design": "onepage.habits"}
+        post["ground"], post["page"] = _visual_slot(cfg, post)
         d.mkdir(parents=True, exist_ok=True)
         if fmt == "carousel":
             for s_ in out["slides"]:
-                for k in ("title", "body", "sub", "label"):
+                for k in ("title", "body", "sub", "label", "hook", "kicker"):
                     if s_.get(k):
                         s_[k] = humanize(s_[k])[0]
-                for k in ("items",):
-                    if s_.get(k):
-                        s_[k] = [humanize(str(x))[0] for x in s_[k]]
             post["slides"] = out["slides"]
-            post["files"] = render.carousel(post, brand, handle, d)
-            cover_title = out["slides"][0]["title"]
+            post["alt_text"] = out.get("alt_text")
+            post["files"], post["design_lint"] = ds.carousel(post, d, post["page"])
+            cover_title = next((x.get("hook") for x in post["slides"] if x.get("template") == "cover"), post["hook"])
         else:
             for b in out["beats"]:
                 b["text"] = humanize(b.get("text", ""))[0]
-                b["line"] = humanize(b.get("line", ""))[0]
+                b["line"] = ds.plain(humanize(b.get("line", ""))[0])
             post["beats"] = out["beats"]
             post["cover_text"] = out.get("cover_text") or out["beats"][0]["text"]
+            post["cover_sub"] = out.get("cover_sub") or "the math in 30 seconds"
             post["files"], post["cover"], post["voice"] = _render_reel(cfg, post, d)
             cover_title = post["cover_text"]
         if cfg["schedule"].get("daily_story") and not post.get("trial"):
-            sf = render.story_card(cover_title, "new " + fmt, brand, handle, d / "story.jpg")
+            sf = ds.story(cover_title, ds.ground_after(post["ground"]), d / "story.jpg", fmt).name
             post["story"] = {"file": sf, "scheduled_at": (when + timedelta(hours=2)).isoformat(), "status": "queued"}
         write_json(d / "post.json", post)
         made.append(d)
         log(f"generate: {d.name} ({fmt}, editor {ed.get('overall')}, hook #{post['hook_formula']} score {post['hook_score']}, "
             f"grade {qrep['grade']}, gate {'pass' if not qrep['fails'] else 'FLAGGED ' + str(len(qrep['fails']))})")
     return made
+
+
+def _feed(cfg):
+    me = cfg["account"]["handle"]
+    return sorted([p for p in _queue_posts() if p.get("status") != "cancelled" and p.get("account", me) == me],
+                  key=lambda p: p["scheduled_at"])
+
+
+def _visual_slot(cfg, post):
+    """Ground (grid colour rhythm) and notebook page number for a post, from the posts before it."""
+    before = [p for p in _feed(cfg) if p["scheduled_at"] < post["scheduled_at"] and p.get("_dir", Path()).name != post.get("_dirname")]
+    prev = next((p.get("ground") for p in reversed(before) if p.get("ground")), None)
+    return ds.ground_after(prev), f"page {len(before) + 1:02d}"
+
+
+def _last_hashtags(cfg):
+    fe = [p for p in _feed(cfg) if p.get("hashtags")]
+    return fe[-1]["hashtags"] if fe else []
 
 
 def _render_reel(cfg, post, d):
@@ -343,18 +366,26 @@ def _render_reel(cfg, post, d):
     if vcfg.get("enabled", True) and voice.available():
         try:
             wav = d / "voice.wav"
-            timing = voice.synth([b["line"] for b in post["beats"]], wav, voice=vcfg.get("voice", "af_heart"),
+            timing = voice.synth([ds.plain(b["line"]) for b in post["beats"]], wav, voice=vcfg.get("voice", "af_heart"),
                                  speed=float(vcfg.get("speed", 1.08)))
-            video, cover = render.reel_voiced(post, brand, handle, d, timing, wav, post["template"])
+            video, cover = ds.reel_voiced(post, d, timing, wav, post.get("ground", "cobalt"), post.get("page", "page 01"))
             wav.unlink(missing_ok=True)
             return [video], cover, {"voice": vcfg.get("voice", "af_heart"), "duration": timing["duration"]}
         except Exception as e:  # never block a post on TTS
             log(f"voice failed, falling back to text reel: {e}")
-    t = 0.0
+    # no voice model: same design, silent track, timings from word counts
+    t, tb = 0.0, []
     for b in post["beats"]:
-        b["t"] = round(t, 1)
-        t += max(2.4, len((b.get("line") or b.get("text") or "").split()) / 2.6)
-    video, cover = render.reel(post, brand, handle, d)
+        ws = ds.plain(b.get("line") or b.get("text") or "").split() or ["."]
+        dur = max(2.4, len(ws) / 2.6)
+        step = dur / len(ws)
+        tb.append({"line": b.get("line"), "start": t, "end": t + dur,
+                   "words": [{"word": w, "start": round(t + k * step, 3), "end": round(t + (k + 1) * step, 3)} for k, w in enumerate(ws)]})
+        t += dur
+    wav = d / "silence.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo", "-t", f"{t:.2f}", str(wav)], check=True)
+    video, cover = ds.reel_voiced(post, d, {"duration": t, "beats": tb}, wav, post.get("ground", "cobalt"), post.get("page", "page 01"))
+    wav.unlink(missing_ok=True)
     return [video], cover, None
 
 

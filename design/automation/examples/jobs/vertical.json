@@ -1,0 +1,10 @@
+{
+  "id": "vertical",
+  "type": "reel",
+  "items": [
+    { "template": "reel_cover", "variant": "cobalt", "hook": "The ==10-second== balance check", "sub": "do it before every swipe" },
+    { "template": "reel_cover", "variant": "lime", "hook": "BNPL is ==not== free money", "sub": "the math in 30 seconds" },
+    { "template": "story_poll", "variant": "ink", "kicker": "quick poll", "question": "When does your paycheck ==run out==?", "options": ["Before the 15th", "Around the 20th", "It lasts", "What paycheck"], "link_label": "full split on the feed" },
+    { "template": "story_poll", "variant": "cobalt", "kicker": "this or that", "question": "Little treat: daily or ==once a week==?", "options": ["Daily $6", "Weekly $25"] }
+  ]
+}

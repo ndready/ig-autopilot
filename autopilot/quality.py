@@ -31,21 +31,32 @@ def grade(text):
     return round(0.39 * len(words) / len(sents) + 11.8 * syl / len(words) - 15.59, 1)
 
 
+def _plain(x):
+    return re.sub(r"\[([+-])([^\]]+)\]", r"\1\2", str(x or "")).replace("==", "").replace("**", "").replace("\\n", " ")
+
+
+def _slide_text(s):
+    parts = [s.get(k) for k in ("hook", "kicker", "label", "title", "sub", "body", "number", "statement", "stat", "note")]
+    parts += [str(x) for x in (s.get("math") or []) + (s.get("items") or []) + (s.get("lines") or [])]
+    parts += [" ".join(map(str, r)) for r in (s.get("rows") or [])] + [" ".join(map(str, s.get("total") or []))]
+    parts += [f"{b.get('label')} {b.get('value')}" for b in (s.get("bars") or [])]
+    return _plain(" ".join(filter(None, parts)))
+
+
 def _texts(fmt, out):
     if fmt == "carousel":
         slides = out.get("slides", [])
-        body = " ".join(" ".join(filter(None, [s.get("title"), s.get("sub"), s.get("body"), s.get("number"), s.get("label")]
-                                         + [str(x) for x in (s.get("items") or []) + (s.get("lines") or [])]
-                                         + [f"{b.get('label')} {b.get('value')}" for b in (s.get("bars") or [])])) for s in slides)
-        return (slides[0].get("title") if slides else ""), body
+        body = " ".join(_slide_text(s) for s in slides)
+        first = _plain(slides[0].get("hook") or slides[0].get("title")) if slides else ""
+        return first, body
     beats = out.get("beats", [])
-    return (beats[0].get("text") if beats else ""), " ".join(b.get("line", "") for b in beats)
+    return (_plain(beats[0].get("text")) if beats else ""), " ".join(_plain(b.get("line", "")) for b in beats)
 
 
 def check(fmt, out, hook=None, max_grade=6.5):
     """Returns (ok, failures list, report dict)."""
     first, body = _texts(fmt, out)
-    hook = hook or first or ""
+    hook = _plain(hook or first or "")
     fails = []
     words = len(hook.split())
     if words > 10:
@@ -70,12 +81,16 @@ def check(fmt, out, hook=None, max_grade=6.5):
         if spoken > 125:
             fails.append(f"Voice-over is {spoken} words; cut to 80-115 words (30-45 seconds).")
         for b in out.get("beats", [])[1:]:  # beat 1 is the hook (max 10 words, checked above)
-            if len((b.get("text") or "").split()) > 8:
+            if len(_plain(b.get("text")).split()) > 8:
                 fails.append("Every on-screen headline must be 8 words or fewer.")
                 break
     if fmt == "carousel":
-        long = [s.get("n") or i for i, s in enumerate(out.get("slides", []), 1)
-                if len(" ".join(filter(None, [s.get("title"), s.get("body"), s.get("label")] + [str(x) for x in (s.get("items") or []) + (s.get("lines") or [])])).split()) > 30]
+        tpl = [s.get("template") for s in out.get("slides", [])]
+        if tpl and (tpl[0] != "cover" or tpl[-1] != "cta" or "table" not in tpl):
+            fails.append("Carousel must be: cover first, a table ('screenshot this') before the end, cta last.")
+        if sum(1 for s in out.get("slides", []) if s.get("math")) < 1:
+            fails.append("At least one step slide needs `math` lines with example $ numbers.")
+        long = [i for i, s in enumerate(out.get("slides", []), 1) if len(_slide_text(s).split()) > 30]
         if long:
             fails.append(f"Slides {long} have more than 30 words; max 25 per slide.")
         if not 8 <= len(out.get("slides", [])) <= 10:

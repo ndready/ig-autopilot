@@ -16,7 +16,7 @@ def _tcfg(cfg):
     t = cfg.get("threads", {})
     t.setdefault("enabled", False)
     t.setdefault("slots", ["11:00", "19:00"])
-    t.setdefault("topic_tags", ["Personal Finance", "Budgeting", "Saving Money", "Money Tips"])
+    t["topic_tags"] = ["Personal Finance", "Budgeting", "Money Tips", "Saving Money", "Debt"]  # design system: exactly one per post
     t.setdefault("mix", {"money_math": 4, "take": 3, "question": 3, "poll": 2, "bridge": 2})
     t.setdefault("auto_reply", True)
     return t
@@ -137,10 +137,14 @@ def week(cfg, start=None):
         f"{json.dumps([{'hook': w.get('hook'), 'caption': w.get('caption')} for w in read_json(DATA / 'learning.json', {}).get('remix', [])], ensure_ascii=False)}\n"
         f"Audit rules:\n{learn or '(none yet)'}\n"
         f"Do not repeat these recent posts: {json.dumps(recent_texts, ensure_ascii=False)}\n\n"
+        "Follow the onepage-brand skill's Threads rules: 1-3 short lines, one number, lowercase casual first line is fine, "
+        "at most one emoji, exactly one topic tag, polls have exactly 2 options. For `take` posts also write `card`: the "
+        "same take as a graphic line (max 12 words, ==highlight== the key word, [+$x]/[-$x] money markup ok).\n"
         "Return JSON: {\"posts\": [{\"date\", \"time\", \"pillar\" (money_math|take|question|poll|bridge), "
-        "\"hook_formula\" (int or null), \"text\" (<= 480 chars, no hashtags), \"topic_tag\", \"poll\" (list of 2-4 options, poll only)}]}"
+        "\"hook_formula\" (int or null), \"text\" (<= 300 chars, no hashtags), \"topic_tag\", \"poll\" (exactly 2 options, poll only), "
+        "\"card\" (take only)}]}"
     )
-    res = llm.run(cfg, "threads", [("ig-threads", []), ("copywriting", []), HOOKS], user,
+    res = llm.run(cfg, "threads", [("onepage-brand", []), ("ig-threads", []), ("copywriting", []), HOOKS], user,
                   fixture=lambda: _fixture(slots, t), max_tokens=16000)
     try:  # independent editor: weak posts are rewritten before they are queued
         from . import editor
@@ -157,7 +161,7 @@ def week(cfg, start=None):
         item = {"date": s["date"], "time": s["time"], "scheduled_at": when.isoformat(),
                 "pillar": post.get("pillar"), "hook_formula": _int(post.get("hook_formula")),
                 "text": text[:500], "topic_tag": post.get("topic_tag") if post.get("topic_tag") in t["topic_tags"] else t["topic_tags"][0],
-                "poll": [o[:25] for o in (post.get("poll") or [])][:4] or None,
+                "poll": [o[:25] for o in (post.get("poll") or [])][:2] or None,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"]},
                 "editor": post.get("editor"),
                 "status": "queued", "attempts": 0}
@@ -166,11 +170,24 @@ def week(cfg, start=None):
             if img:
                 item["image"] = img
         f = TQUEUE / f"{s['date']}-{s['time'].replace(':', '')}-{slug(text, 24)}.json"
+        if item["pillar"] == "take" and post.get("card"):
+            try:  # HotTake card from the design system, tagged with the post's topic
+                from . import ds
+                TIMG.mkdir(parents=True, exist_ok=True)
+                img = TIMG / (f.stem + ".jpg")
+                ds.hottake(post["card"], item["topic_tag"], ds.RHYTHM[len(made) % len(ds.RHYTHM)], img)
+                item["image"] = f"queue_threads/img/{img.name}"
+                item["card"] = post["card"]
+            except Exception as e:
+                log(f"threads: hottake card skipped: {e}")
         if not f.exists():
             write_json(f, item)
             made.append(f.name)
     log(f"threads: {len(made)} posts queued")
     return made
+
+
+TIMG = TQUEUE / "img"
 
 
 def _int(v):

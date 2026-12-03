@@ -1,0 +1,11 @@
+{
+  "id": "singles",
+  "type": "single",
+  "items": [
+    { "template": "stat", "variant": "cobalt", "kicker": "debt basics", "stat": "47%", "statement": "of BNPL users paid ==late== in the last year", "note": "Examples, not advice.", "source": "LendingTree survey, 2026" },
+    { "template": "hottake", "variant": "paper", "text": "Your ==$7 latte== is not why you're broke. Your [-$1,100] rent is.", "tag": "Personal Finance" },
+    { "template": "hottake", "variant": "ink", "text": "Saving $5 a day is not small. It's ==[+$1,825]== a year.", "tag": "Saving Money" },
+    { "template": "cover", "variant": "lime", "kicker": "first $1,000", "hook": "Your first ==$1,000== takes 20 weeks, not 20 years", "sub": "$50 a week. That's it." },
+    { "template": "cover", "variant": "ink", "kicker": "spending traps", "hook": "3 subscriptions you ==forgot== you pay for", "sub": "Average: [-$38] a month" }
+  ]
+}

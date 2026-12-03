@@ -38,6 +38,7 @@ def main(argv=None):
     sub.add_parser("remix")
     sub.add_parser("selftest")
     sub.add_parser("publish-test")
+    sub.add_parser("restyle")
     r = sub.add_parser("render")
     r.add_argument("--post", required=True)
     a = ap.parse_args(argv)
@@ -126,6 +127,9 @@ def main(argv=None):
         except Exception as e:
             log(f"threads insights skipped: {e}")
         pipeline.remix_threads(cfg)
+    elif a.cmd == "restyle":
+        from . import restyle
+        restyle.run(cfg)
     elif a.cmd == "publish-test":
         from . import publish_test
         if not publish_test.run(cfg, ig, Threads(cfg)):
@@ -144,7 +148,9 @@ def main(argv=None):
         post = read_json(a.post, None)
         d = os.path.dirname(a.post)
         if post["format"] == "carousel":
-            post["files"] = render.carousel(post, cfg["brand"], cfg["account"]["handle"], d)
+            from pathlib import Path
+            from . import ds
+            post["files"], post["design_lint"] = ds.carousel(post, Path(d), post.get("page", "page 01"))
         else:
             from pathlib import Path
             post["files"], post["cover"], post["voice"] = pipeline._render_reel(cfg, post, Path(d))

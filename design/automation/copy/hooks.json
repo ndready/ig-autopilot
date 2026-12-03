@@ -1,0 +1,49 @@
+{
+  "rules": "Max 10 words. Must contain a number or a contradiction. Use ==x== on the one word that matters. Fill {slots} with real, example-labeled numbers.",
+  "formulas": [
+    { "id": "split", "pattern": "Split a =={$amount}== paycheck in {n} lines", "pillar": "paycheck_math" },
+    { "id": "timing", "pattern": "Broke by the {day}th is a ==timing== problem", "pillar": "paycheck_math" },
+    { "id": "check", "pattern": "The =={n}-second== balance check", "pillar": "paycheck_math" },
+    { "id": "not_x_its_y", "pattern": "Your {small_thing} is ==not== why you're broke", "pillar": "spending_traps" },
+    { "id": "forgot", "pattern": "{n} subscriptions you ==forgot== you pay for", "pillar": "spending_traps" },
+    { "id": "real_cost", "pattern": "That {$price} {thing} really costs =={$real}==", "pillar": "spending_traps" },
+    { "id": "weeks_not_years", "pattern": "Your first ==$1,000== takes {n} weeks, not {n} years", "pillar": "first_1k" },
+    { "id": "per_day", "pattern": "Saving {$x} a day is ==not== small", "pillar": "first_1k" },
+    { "id": "bnpl", "pattern": "BNPL is ==not== free money", "pillar": "debt_basics" },
+    { "id": "minimum", "pattern": "Paying the minimum on {$balance} takes =={n} years==", "pillar": "debt_basics" },
+    { "id": "treat", "pattern": "A {$x} treat that ==fits== the plan", "pillar": "little_treats" },
+    { "id": "vs", "pattern": "{option_a} vs {option_b}: the =={period}== math", "pillar": "any" }
+  ],
+  "examples": {
+    "paycheck_math": [
+      "Split a ==$2,400== paycheck in 4 lines",
+      "Broke by the 20th is a ==timing== problem",
+      "The ==10-second== balance check",
+      "Biweekly pay has ==2 bonus checks== a year",
+      "$200 a week beats ==$800== a month"
+    ],
+    "spending_traps": [
+      "Your ==$7 latte== is not why you're broke",
+      "3 subscriptions you ==forgot== you pay for",
+      "That $40 Target run really costs ==$160== a month",
+      "Free shipping cost you ==$23== today"
+    ],
+    "first_1k": [
+      "Your first ==$1,000== takes 20 weeks, not 20 years",
+      "Saving $5 a day is ==not== small",
+      "Round-ups saved ==$31== this month. Here's the math",
+      "Where to keep $1,000 is ==not== under the mattress"
+    ],
+    "debt_basics": [
+      "BNPL is ==not== free money",
+      "4 payments of $50 is still ==$200==",
+      "Paying the minimum on $3,000 takes ==9 years==",
+      "Avalanche vs snowball in ==3 numbers=="
+    ],
+    "little_treats": [
+      "A ==$25== treat budget, no guilt",
+      "Daily $6 or weekly $25? ==Same== money",
+      "The treat is ==not== the problem. The surprise is"
+    ]
+  }
+}

@@ -1,5 +1,9 @@
 name: setup
-description: Python, ffmpeg, dependencies and the Kokoro voice model
+description: Python, ffmpeg, Kokoro voice model, and the onepage.habits design renderer (Node + Playwright)
+inputs:
+  renderer:
+    description: Install the design renderer (only jobs that make creatives need it)
+    default: "false"
 runs:
   using: composite
   steps:
@@ -12,6 +16,20 @@ runs:
       with:
         path: ~/.cache/kokoro
         key: kokoro-v1.0
+    - if: inputs.renderer == 'true'
+      uses: actions/setup-node@v4
+      with:
+        node-version: "22"
+    - if: inputs.renderer == 'true'
+      name: Cache design renderer browser
+      uses: actions/cache@v4
+      with:
+        path: ~/.cache/ms-playwright
+        key: playwright-${{ hashFiles('design/automation/package.json') }}
+    - if: inputs.renderer == 'true'
+      shell: bash
+      run: |
+        cd design/automation && npm install --no-audit --no-fund --silent && npx playwright install --with-deps chromium > /dev/null && cd - > /dev/null
     - shell: bash
       run: |
         sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
