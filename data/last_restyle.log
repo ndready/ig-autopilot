@@ -1,0 +1,65 @@
+[autopilot] voice: 7 lines, 34.5s
+[autopilot] restyle: 2026-12-03-1930-rent-went-up-rebuild-your-daily-number -> cobalt, page 04
+[autopilot] voice: 7 lines, 33.1s
+[autopilot] restyle: 2026-12-04-0900-saying-not-this-month-to-a-group-dinner -> paper, page 05
+[autopilot] voice: 7 lines, 31.9s
+[autopilot] restyle: 2026-12-04-holiday-gift-budget-one-total-divided-by -> ink, page 06
+[autopilot] voice: 7 lines, 42.8s
+[autopilot] restyle: 2026-12-05-0900-where-to-keep-your-first-1-000 -> cobalt, page 07
+[autopilot] llm[restyle-carousel] ok
+[autopilot] restyle: 2026-12-05-january-bill-shock-turn-yearly-bills-int gate notes ['Slides [5] have more than 30 words; max 25 per slide.']
+[autopilot] restyle: 2026-12-05-january-bill-shock-turn-yearly-bills-int -> paper, page 08
+[autopilot] voice: 6 lines, 35.8s
+[autopilot] restyle: 2026-12-05-1930-free-shipping-trap -> lime, page 09
+[autopilot] voice: 6 lines, 42.7s
+[autopilot] restyle: 2026-12-06-0900-avalanche-vs-snowball -> cobalt, page 10
+[autopilot] voice: 7 lines, 34.7s
+[autopilot] restyle: 2026-12-06-1930-delivery-fees -> paper, page 11
+[autopilot] voice: 7 lines, 36.8s
+[autopilot] restyle: 2026-12-07-0900-bonus-or-holiday-cash-split -> ink, page 12
+[autopilot] voice: 7 lines, 43.2s
+[autopilot] restyle: 2026-12-07-what-a-1-000-card-balance-costs-you-each -> cobalt, page 13
+[autopilot] voice: 6 lines, 43.8s
+[autopilot] restyle: 2026-12-08-0900-bills-by-date-list -> paper, page 14
+[autopilot] restyle: 2026-12-08-subscription-audit-small-monthly-charges -> lime, page 15
+[autopilot] voice: 7 lines, 41.5s
+[autopilot] restyle: 2026-12-08-1930-statement-balance-vs-current-balance -> cobalt, page 16
+[autopilot] voice: 6 lines, 42.5s
+[autopilot] restyle: 2026-12-09-0900-fed-rate-move-vs-the-apr-you-already-pay -> paper, page 17
+[autopilot] llm[restyle-carousel] ok
+[autopilot] restyle: 2026-12-09-1000-fsa-use-it-or-lose-it-check gate notes ["Carousel must be: cover first, a table ('screenshot this') before the end, cta last."]
+[autopilot] restyle FAILED 2026-12-09-1000-fsa-use-it-or-lose-it-check: design renderer failed: :159
+  if (!fn) throw new Error(`unknown template "${template}". Use one of: ${TEMPLATE_NAMES.join(', ')}`);
+                 ^
+
+Error: unknown template "undefined". Use one of: cover, step, table, cta, stat, hottake, reel_cover, story_poll
+    at renderHTML (file:///home/runner/work/ig-autopilot/ig-autopilot/design/automation/templates/templates.mjs:159:18)
+    at render (file:///home/runner/work/ig-autopilot/ig-autopilot/design/automation/templates/render.mjs:63:30)
+    at async file:///home/runner/work/ig-autopilot/ig-autopilot/design/automation/templates/render.mjs:90:15
+
+Node.js v22.23.5
+
+Traceback (most recent call last):
+  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/restyle.py", line 56, in run
+    p["files"], p["design_lint"] = ds.carousel(p, d, page)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/ds.py", line 114, in carousel
+    files, lint = render_job(job, out_dir)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/ds.py", line 58, in render_job
+    raise RuntimeError(f"design renderer failed: {r.stderr[-600:] or r.stdout[-600:]}")
+RuntimeError: design renderer failed: :159
+  if (!fn) throw new Error(`unknown template "${template}". Use one of: ${TEMPLATE_NAMES.join(', ')}`);
+                 ^
+
+Error: unknown template "undefined". Use one of: cover, step, table, cta, stat, hottake, reel_cover, story_poll
+    at renderHTML (file:///home/runner/work/ig-autopilot/ig-autopilot/design/automation/templates/templates.mjs:159:18)
+    at render (file:///home/runner/work/ig-autopilot/ig-autopilot/design/automation/templates/render.mjs:63:30)
+    at async file:///home/runner/work/ig-autopilot/ig-autopilot/design/automation/templates/render.mjs:90:15
+
+Node.js v22.23.5
+
+
+[autopilot] voice: 7 lines, 40.8s
+[autopilot] restyle: 2026-12-09-1830-cut-a-quarter-of-takeout-not-all-of-it -> cobalt, page 19
+[autopilot] restyle: 15 Instagram posts, 0 Threads posts updated
