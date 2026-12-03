@@ -1,6 +1,8 @@
 """Live end-to-end checks. Creates IG and Threads containers to prove publishing would work,
 but never calls media_publish / threads_publish, so nothing goes public."""
 import os
+
+from . import tokens
 import time
 
 import requests
@@ -45,6 +47,7 @@ def run(cfg, ig: IG):
         if (p.get("username") or "").lower() != handle and not DRY:
             raise RuntimeError(f"token is for @{p.get('username')}, config says @{handle}")
         return f"@{p.get('username')} followers {p.get('followers_count')} media {p.get('media_count')}"
+    _check(res, "token shape (no secret shown)", lambda: tokens.shape("IG_ACCESS_TOKEN") + " | " + tokens.shape("FB_PAGE_TOKEN"))
     _check(res, "instagram token + account", ig_account)
 
     def pages():

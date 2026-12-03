@@ -4,6 +4,8 @@ Uses the Page access token (IG_ACCESS_TOKEN is the Page token of the Page linked
 or FB_PAGE_TOKEN if set). Needs pages_manage_posts + pages_read_engagement (+ publish_video).
 """
 import os
+
+from . import tokens
 import time
 
 import requests
@@ -19,7 +21,7 @@ class FB:
     def __init__(self, cfg):
         self.v = cfg["automation"].get("graph_version", "v25.0")
         self.base = f"https://graph.facebook.com/{self.v}"
-        self.token = os.environ.get("FB_PAGE_TOKEN") or os.environ.get("IG_ACCESS_TOKEN", "dry-token")
+        self.token = tokens.get("FB_PAGE_TOKEN", "IG_ACCESS_TOKEN")
         self.page_id = os.environ.get("FB_PAGE_ID") or (cfg.get("facebook") or {}).get("page_id")
         self.calls = []
 

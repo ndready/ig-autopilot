@@ -5,6 +5,8 @@ and Business Discovery for public Business/Creator accounts.
 """
 import json
 import os
+
+from . import tokens
 import random
 import time
 
@@ -22,7 +24,7 @@ class IG:
         self.v = cfg["automation"].get("graph_version", "v25.0")
         self.base = f"https://graph.facebook.com/{self.v}"
         self.user = os.environ.get("IG_USER_ID", "dry-user")
-        self.token = os.environ.get("IG_ACCESS_TOKEN", "dry-token")
+        self.token = tokens.get("IG_ACCESS_TOKEN")
         self.calls = []  # dry-run record
 
     # ---------- transport ----------
