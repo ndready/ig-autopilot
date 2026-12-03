@@ -1,55 +1,55 @@
 {
-  "at": "2026-12-03T11:11:05.317947-05:00",
+  "at": "2026-12-03T17:58:23.920501-05:00",
   "ok": false,
   "results": [
     {
       "check": "queue",
       "ok": true,
-      "detail": "IG queued 35 (14 trial), next 2026-12-03T19:30:00-05:00; Threads queued 72, next 2026-12-03T11:37:00-05:00",
+      "detail": "IG queued 35 (14 trial), next 2026-12-03T19:30:00-05:00; Threads queued 71, next 2026-12-03T18:37:00-05:00",
       "secs": 0.0
     },
     {
       "check": "instagram token + account",
       "ok": false,
       "detail": "IGError: 17841411891304923: Malformed access token (code 190)",
-      "secs": 0.2
+      "secs": 0.1
     },
     {
       "check": "media hosting (GitHub Pages)",
       "ok": true,
       "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-03-1930-rent-went-up-rebuild-your-daily-number/reel.mp4 (1465 KB)",
-      "secs": 0.6
+      "secs": 0.2
     },
     {
       "check": "instagram trial reel upload",
       "ok": false,
       "detail": "IGError: 17841411891304923/media: Malformed access token (code 190)",
-      "secs": 0.2,
+      "secs": 0.1,
       "warn": true
     },
     {
       "check": "instagram reel upload (fallback)",
       "ok": false,
       "detail": "IGError: 17841411891304923/media: Malformed access token (code 190)",
-      "secs": 0.2
+      "secs": 0.1
     },
     {
       "check": "instagram carousel upload",
       "ok": false,
       "detail": "IGError: 17841411891304923/media: Malformed access token (code 190)",
-      "secs": 0.2
+      "secs": 0.1
     },
     {
       "check": "facebook page (token)",
       "ok": false,
       "detail": "FBError: me: Malformed access token (code 190)",
-      "secs": 0.2
+      "secs": 0.1
     },
     {
       "check": "facebook reel posting permission",
       "ok": false,
       "detail": "FBError: me: Malformed access token (code 190)",
-      "secs": 0.2
+      "secs": 0.1
     },
     {
       "check": "threads token + account",
@@ -60,20 +60,20 @@
     {
       "check": "threads post container",
       "ok": true,
-      "detail": "text container 18100151969227615 created (not published)",
-      "secs": 2.1
+      "detail": "text container 18100222688227615 created (not published)",
+      "secs": 2.4
     },
     {
       "check": "claude api",
       "ok": true,
       "detail": "claude-sonnet-5-5 replied",
-      "secs": 0.7
+      "secs": 0.6
     },
     {
       "check": "voice-over (Kokoro TTS)",
       "ok": true,
       "detail": "voice ok, 3.2s",
-      "secs": 2.6
+      "secs": 2.2
     }
   ]
 }
