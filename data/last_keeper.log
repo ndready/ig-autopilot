@@ -1,0 +1,8 @@
+[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 4844 chars), retrying with 12000
+[autopilot] llm[daily-scan] ok
+[autopilot] keeper: daily scan +10 ideas
+[autopilot] llm[evergreen] cut off at max_tokens (blocks: ['thinking', 'text'], 2198 chars), retrying with 16000
+[autopilot] llm[evergreen] ok
+[autopilot] keeper: evergreen +30 ideas
+[autopilot] llm[format-trends] ok
+[autopilot] keeper: {"at": "2026-12-02T22:37:12.940377-05:00", "fresh_ideas": 60, "filled_ig": 0, "filled_threads": 0, "replaced": [], "timely": null}
