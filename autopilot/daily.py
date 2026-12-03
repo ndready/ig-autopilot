@@ -52,7 +52,10 @@ def collect(cfg, ig, th):
     def th_followers():
         r = th._req("GET", f"{th._uid()}/threads_insights", metric="followers_count")
         d = (r.get("data") or [{}])[0]
-        return (d.get("total_value") or {}).get("value") or ((d.get("values") or [{}])[-1].get("value"))
+        v = (d.get("total_value") or {}).get("value")
+        if v is None:
+            v = (d.get("values") or [{}])[-1].get("value")
+        return v if v is not None else 0
 
     fb = FB(cfg)
 
