@@ -102,7 +102,32 @@ def _variants_for_carousel(items, ground):
     return out
 
 
+def normalize_slides(slides):
+    """Make every slide a valid design-system item (template inferred when missing or unknown)."""
+    out = []
+    n = len(slides)
+    for i, x in enumerate(slides):
+        it = dict(x)
+        t = it.get("template") or it.get("layout") or it.get("kind")
+        if t not in BRAND["templates"]:
+            t = "cover" if i == 0 else "cta" if i == n - 1 else "table" if it.get("rows") else "step"
+        it["template"] = t
+        if t == "cover" and not it.get("hook"):
+            it["hook"] = it.get("title", "")
+        if t == "step" and not it.get("title"):
+            it["title"] = it.get("hook") or it.get("label") or ""
+        if t == "step" and it.get("lines") and not it.get("math"):
+            it["math"] = it["lines"]
+        if t == "table" and not it.get("rows"):
+            it["template"] = "step"
+        for k in ("layout", "kind", "n"):
+            it.pop(k, None)
+        out.append(it)
+    return out
+
+
 def carousel(post, out_dir, page_label):
+    post["slides"] = normalize_slides(post["slides"])
     items = [dict(x) for x in post["slides"]]
     for it in items:
         it.pop("variant", None)

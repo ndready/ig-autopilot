@@ -24,6 +24,7 @@ def _convert_carousel(cfg, post):
                   "Return JSON: {\"slides\": [...], \"caption\"}",
                   fixture=lambda: {"slides": __import__("autopilot.fixtures", fromlist=["carousel"]).carousel(post)["slides"],
                                    "caption": post.get("caption", "")})
+    res["slides"] = ds.normalize_slides(res.get("slides", []))
     ok, fails, rep = quality.check("carousel", res, None)
     if fails:
         log(f"restyle: {post['_dir'].name} gate notes {fails}")
@@ -43,6 +44,8 @@ def run(cfg):
         g = ds.ground_for(i + 1, prev)
         prev = g
         d = p["_dir"]
+        if p.get("design") == "onepage.habits" and p.get("ground") == g and p.get("page") == page:
+            continue  # already on the design system with the right slot
         p["ground"], p["page"], p["design"] = g, page, "onepage.habits"
         try:
             if p["format"] == "carousel":
