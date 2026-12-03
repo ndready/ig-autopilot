@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "time": "09:37",
+  "scheduled_at": "2026-12-11T09:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Say you take home $2,800.\n\n$1,400 bills. $840 yours to spend. $560 future you. That's a 50/30/20 split.\n\nRate it 1 to 10.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Math checks ($1,400 + $840 + $560 = $2,800), but '$840 yours' is unclear. Write '$840 yours to spend'.",
+      "Name the pattern: $1,400 is 50%, $840 is 30%, $560 is 20%.",
+      "Start with 'Say you take home $2,800' so it reads as a hypothetical."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "status": "queued",
+  "attempts": 0
+}

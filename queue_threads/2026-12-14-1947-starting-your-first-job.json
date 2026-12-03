@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "time": "19:47",
+  "scheduled_at": "2026-12-14T19:47:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Starting your first job? Skip the 10-step plan.\n\nOne habit: $50 a week to savings. $50 x 20 weeks = $1,000.\n\nOpen your bank app and set the transfer today. Send this to the friend who just got their first paycheck.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.6,
+    "pass": false,
+    "notes": [
+      "Math is right ($50 x 20 = $1,000). Show it as '$50 x 20 weeks = $1,000' so a sound-off reader can follow.",
+      "No action and no send line. Add 'Open your bank app and set the transfer today. Send this to the friend who just got their first paycheck.'",
+      "'Skip the 10-step plan' is a good contrast. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-14-1947-starting-your-first-job.jpg",
+  "card": "First job? One habit beats ==ten== plans."
+}

@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-10",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "3-line split of a $2,800 paycheck",
+  "angle": "Example take-home $2,800: bills $1,400, yours $840, future you and debt $560; table to screenshot.",
+  "pillar": "paycheck_math",
+  "score": 84,
+  "hook_formula": 9,
+  "hook": "Steal this 3-line split for a ==$2,800== paycheck",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 9,
+      "text": "Steal this 3-line split for a ==$2,800== paycheck",
+      "score": 84
+    },
+    {
+      "formula": "split (brand paycheck_math)",
+      "text": "Split a ==$2,800== paycheck in 3 lines",
+      "score": 79
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to spend ==$840== of a $2,800 paycheck",
+      "score": 76
+    }
+  ],
+  "caption": "Steal this 3-line split for a $2,800 paycheck.\nExample take-home: $1,400 bills, $560 future you and debt, $840 yours. No guilt.\nSend this to the friend who's broke by the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 8,
+    "numbers": 36,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "accuracy": 8
+    },
+    "notes": [
+      "Slides 2-7 all use the `step` template, six in a row. The design rule is never the same layout twice in a row except `text`. Make 'why' a `text` slide. Make the $1,400 / $560 / $840 results `big_number` or `math` slides. Make 'Think weekly' a `compare` or `big_number` ($210 a week). Only the cover and table currently differ.",
+      "Slides 4 and 7 conflict. Slide 4 says 'Move it on payday', and slide 7 says 'Set a $140 weekly transfer'. A reader paid monthly won't know which to do. Slide 4 body: 'Savings first, then extra debt.' Slide 7: 'Set a $140 weekly transfer' only, and drop 'Move it on payday'. Or make it a single $560 transfer on payday and cut the weekly math there.",
+      "'Future you and debt' is vague, and slide 4's 'Savings, then extra debt' puts two actions in one beat. Define it once: 'Future you and debt: $560. Pay minimums in Bills. This $560 goes to savings first, then extra debt.' That also settles whether minimum payments sit in the $1,400.",
+      "The table is titled 'The 50/20/30 split', but the cover promises a '3-line split'. Most readers know 50/30/20, so 50/20/30 looks like a typo. Retitle the table to 'Your $2,800 in 3 lines' and keep the % in small labels. Or add one line saying 'Bills 50, future you 20, yours 30'. This also helps originality, since the generic rule is the weak point. Lead with the felt problem or a number instead, e.g. 'Broke by the 20th? Split $2,800 in 3 lines.'",
+      "The ending is missing a saveable rule with a number, and the dry humour is weak. 'Enjoy a little treat' is flat. Try 'Yours is $840. Spending it is the plan, not a crime.' Put a rule on the table or cta slide: 'Bills 50, future you 20, yours 30'. The caption also lacks 'Follow for one money page a day'. Add 'Save this table' to the cta, since only 'send' is prompted."
+    ]
+  },
+  "scheduled_at": "2026-12-10T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "lime",
+  "page": "page 21",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Steal this 3-line split for a ==$2,800== paycheck",
+      "sub": "Bills, future you and debt, then yours",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Broke by the ==20th== is a timing problem",
+      "body": "Say you take home $2,800. With no lines, it leaks. Three lines fix that."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "Bills go first: ==$1,400==",
+      "body": "Rent, utilities, phone, groceries. Pay them the day money lands.",
+      "math": [
+        "Take-home [+$2,800]",
+        "Bills [-$1,400]",
+        "= $1,400 left"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "Future you and debt: ==$560==",
+      "body": "Savings, then extra debt. Move it on payday.",
+      "math": [
+        "Left $1,400",
+        "Future you and debt [-$560]",
+        "= $840 left"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "The rest is ==yours==",
+      "body": "No guilt. Bills and future you are already paid. Enjoy a little treat."
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Think ==weekly==, not monthly",
+      "body": "$840 feels big. $210 a week feels doable. Same money.",
+      "math": [
+        "$840 ÷ 4 weeks",
+        "= $210 a week"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "tonight",
+      "title": "Tonight: open your ==bank app==",
+      "body": "Set a $140 weekly transfer to future you. Under 10 minutes.",
+      "math": [
+        "$560 ÷ 4 weeks",
+        "= $140 a week"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The 50/20/30 split",
+      "rows": [
+        [
+          "Bills (50%)",
+          "[-$1,400]"
+        ],
+        [
+          "Future you and debt (20%)",
+          "[-$560]"
+        ],
+        [
+          "Yours (30%)",
+          "[+$840]"
+        ]
+      ],
+      "total": [
+        "Take-home",
+        "[+$2,800]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's broke by the 20th",
+      "body": "Swap in your own numbers. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits showing how to split an example $2,800 paycheck into three lines: $1,400 bills, $560 future you and debt, and $840 that is yours, with a screenshot-ready table at the end.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T12:00:00-05:00",
+    "status": "queued"
+  }
+}

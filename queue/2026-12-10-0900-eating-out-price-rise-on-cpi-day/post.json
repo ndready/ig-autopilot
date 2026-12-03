@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-10",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Eating out price rise on CPI day",
+  "angle": "USDA forecasts eating out up 3.6%, so an example $400 a month is $14.40 more a month, $173 a year; swapping one $15 meal out a month roughly covers it.",
+  "pillar": "spending_traps",
+  "score": 81,
+  "hook_formula": 23,
+  "hook": "Eating out: $400 a month, ==$173== more a year",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "Eating out: $400 a month, ==$173== more a year",
+      "score": 84
+    },
+    {
+      "formula": 10,
+      "text": "If you spend $400 a month eating out, watch this",
+      "score": 71
+    },
+    {
+      "formula": 22,
+      "text": "Cutting all takeout is wrong. ==One $15 meal== is the fix",
+      "score": 66
+    }
+  ],
+  "caption": "Eating out: $400 a month, $173 more a year.\nThe USDA forecasts eating out prices up 3.6%. On an example $400 a month, that's $14.40 more a month. One $15 meal swapped for home cooking roughly covers it.\nSend this to the friend who orders takeout every Friday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 9,
+    "numbers": 15,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "accuracy": 7
+    },
+    "notes": [
+      "Hook 'Eating out: $400 a month, $173 more a year' reads like a label. It never says why the cost rises. Try 'Prices up 3.6%: $400 of eating out costs $173 more a year'. That names the cause and keeps the baseline and the unit.",
+      "Accuracy: 'Swap one $15 meal out for a meal at home. That's $15 back' overstates the saving, because the home meal still costs groceries. Write: 'Say the home meal costs $5. You keep $10, about two-thirds of the $14.40.' Or say 'cook at home and skip a $15 meal out'. Then fix 'covers it' everywhere (beat 4 text, beat 6, caption) so it's honest: 'a $15 meal out skipped, with no replacement, covers it'.",
+      "Rounding and dates: $14.40 x 12 is $172.80, so say 'about $173 a year'. Also name the source properly: 'USDA forecasts eating out prices up 3.6% (its latest forecast for next year)'. Don't leave the period vague, and don't imply it's a guarantee. Add one calm line: 'It's a forecast, not a promise. Your menu may vary.'",
+      "The CPI-day angle isn't used, so the timing hook is lost. Add to beat 1 or 2: 'Inflation numbers (CPI, the monthly price report) come out today.' Define CPI in one plain phrase, or leave it out. Also the beat 3 on-screen text '$400 x 3.6% = [-$14.40] a month' shows a minus sign when it's a cost increase. Use '+$14.40' so a sound-off viewer isn't confused.",
+      "The ending is flat. Beat 6 repeats the hook numbers, and 'Send this to the friend who orders takeout every Friday' has no reason. Replace it with 'Send this to the friend who says takeout is only $15. It's $180 a year.' Give the save a rule with a number, like 'Skip 1 meal out a month per 3.6% rise'. Also add one dry-humour line, e.g. 'Your burrito got a raise. You didn't.'"
+    ]
+  },
+  "scheduled_at": "2026-12-10T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 20",
+  "beats": [
+    {
+      "line": "Eating out: $400 a month, $173 more a year. Here's the math.",
+      "text": "Eating out: $400 a month, ==$173== more a year",
+      "label": "the real number",
+      "cta": false
+    },
+    {
+      "line": "Say you spend $400 a month eating out. The USDA forecasts those prices rising 3.6%.",
+      "text": "Say you spend ==$400== a month",
+      "label": "the setup",
+      "visual": {
+        "type": "count",
+        "number": "$173",
+        "label": "more a year on ==$400== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "$400 times 3.6% is $14.40 more a month. Twelve months of that is $173 a year.",
+      "text": "$400 x 3.6% = [-$14.40] a month",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$14.40",
+        "label": "more a month at ==3.6%=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Now the fix. Swap one $15 meal out for a meal at home. That's $15 back, which roughly covers the $14.40.",
+      "text": "One $15 swap ==covers== it",
+      "label": "the trick",
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and add up last month's eating out. Use your real number.",
+      "text": "Find your ==real== eating out number",
+      "label": "tonight",
+      "cta": false
+    },
+    {
+      "line": "A 3.6% rise on $400 is $173 a year. One $15 swap a month covers it. Send this to the friend who orders takeout every Friday.",
+      "text": "One $15 swap a month ==covers== it",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Eating out: ==$173== more a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.765
+  }
+}

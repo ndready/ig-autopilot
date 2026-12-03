@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-15",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Student loans in default before January",
+  "angle": "If garnishment applies it can take up to 15% of pay, $300 on an example $2,000 paycheck; open your servicer site and confirm status and plan today.",
+  "pillar": "debt_basics",
+  "score": 74,
+  "hook_formula": 19,
+  "hook": "Loans in default? Up to ==$300== of a $2,000 paycheck.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Loans in default? Up to ==$300== of a $2,000 paycheck.",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "If your loans are in default, ==check== this before January",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you default can reach your ==paycheck==",
+      "score": 62
+    }
+  ],
+  "caption": "Loans in default? Up to $300 of a $2,000 paycheck can be garnished.\nSay $2,000 is what's left after taxes. Up to 15% is $300, and federal loans get a notice first. Federal loans hit default after 270 days of missed payments. Private loans follow their own rules. Check studentaid.gov before the new year so you know your options.\nSend this to the friend who stopped opening loan emails.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.2,
+    "hook_words": 10,
+    "numbers": 7,
+    "humanizer": 73,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "accuracy": 6
+    },
+    "notes": [
+      "Accuracy: the 15% cap applies to disposable pay (after legally required deductions), and a minimum amount stays protected. Beat 3 says 'take home $2,000. Up to 15 percent is $300.' Change it to 'Say $2,000 is your pay after taxes. The cap is 15%, so up to $300.' Add a short beat or caption line: 'It's 15% of disposable pay, and some pay is protected.' Without it, $300 looks like a guaranteed number.",
+      "Accuracy and clarity: the hook and beat 1 say 'Loans in default' but the whole script is about federal loans. Private loans follow different rules. Write 'Federal loans in default? Up to $300 of a $2,000 paycheck.' Also fix 'You get a notice first' in beat 3. Say it plainly: 'You get a written notice before any garnishment starts.' Then give the dollar example in a separate sentence.",
+      "Unsupported date: 'before January' and 'before the new year' have no stated reason, which the playbook says to stop doing. Either give the real reason in one plain line, or drop the deadline and end on 'Check your status today.' Don't leave a date that nothing explains.",
+      "One action per beat: the final beat says check before the new year, send this to a friend, and open studentaid.gov together. Beat 5 also stacks a 3-item checklist on top of 'ask about rehabilitation.' Split it. Beat 5 should have one action ('Ask about rehabilitation'). The last beat should be the Send line plus a numbered rule. Cut 'Then open studentaid.gov together' or move it into the caption.",
+      "Shareability and saveability: there's no saveable rule with a number. Add a closing line on screen such as 'Default cap: 15% of pay' or 'Missed 270 days = default'. Make the send target more specific: 'Send this to the friend who stopped opening loan emails after a missed payment.' Also state what rehabilitation involves in one plain phrase, such as 'a set of on-time monthly payments', so the reader knows what to ask for."
+    ]
+  },
+  "scheduled_at": "2026-12-15T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 31",
+  "beats": [
+    {
+      "line": "Loans in default? Up to $300 of a $2,000 paycheck can be garnished. That means taken from your pay.",
+      "text": "Loans in default? Up to ==$300== of a $2,000 paycheck.",
+      "label": "heads up",
+      "cta": false
+    },
+    {
+      "line": "Federal loans go into default after 270 days of missed payments. That's about 9 months.",
+      "text": "Federal default: ==270 days== missed",
+      "label": "plain words",
+      "cta": false
+    },
+    {
+      "line": "You get a notice first. Say you take home $2,000 a paycheck. Up to 15 percent is $300.",
+      "text": "15% x $2,000 = ==$300==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$300",
+        "label": "up to ==15%== x $2,000 a paycheck"
+      },
+      "cta": false
+    },
+    {
+      "line": "Log in at studentaid.gov. It shows your federal loan status and who holds the loan.",
+      "text": "Log in: ==studentaid.gov==",
+      "label": "step 1",
+      "cta": false
+    },
+    {
+      "line": "If it says default, ask about rehabilitation. That's a set of on-time payments that gets you out of default.",
+      "text": "Default? Ask about ==rehabilitation==",
+      "label": "step 2",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Log in at studentaid.gov",
+          "Check your loan status",
+          "Ask about rehabilitation"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Check before the new year, so you know your options. Send this to the friend who stopped opening loan emails. Then open studentaid.gov together.",
+      "text": "Check before the ==new year==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Loans in default? Up to ==$300== of a $2,000 paycheck.",
+  "cover_sub": "the 10-minute status check",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.128
+  }
+}

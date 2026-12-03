@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-12",
+  "time": "15:43",
+  "scheduled_at": "2026-12-12T15:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say you owe $3,000 at 24% APR (the yearly interest rate).\n\nPay $100 a month and it takes about 46 months. Pay $200 and it's about 18. Which payment would you pick?",
+  "topic_tag": "Debt",
+  "poll": [
+    "$100 a month",
+    "$200 a month"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The poll asks for a choice but shows no outcome. Add 'about 46 months' for $100 and 'about 18 months' for $200.",
+      "'Which payment would you pick?' is vague. Say what's being compared: time to pay off.",
+      "Keep the APR definition. It follows the playbook."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-12-1543-say-you-owe-3-000-at-24.jpg",
+  "card": "$3,000 at 24% APR: ==$100== or $200 a month?"
+}

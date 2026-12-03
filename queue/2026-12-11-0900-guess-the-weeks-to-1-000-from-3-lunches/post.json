@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-11",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Guess the weeks to $1,000 from 3 lunches",
+  "angle": "3 lunches x $18 = $54 a week, so about 19 weeks to $1,000; quiz options 12, 19, 28 weeks, then reveal and the plan-for-it angle.",
+  "pillar": "first_1000",
+  "score": 81,
+  "hook_formula": 13,
+  "hook": "$0 to $1,000 on 3 lunches: guess the ==weeks==",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 81,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$0 to $1,000 on 3 lunches: guess the ==weeks==",
+      "score": 81
+    },
+    {
+      "formula": 22,
+      "text": "Lunch out at $18 isn't small. It's ==$54== a week",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you eat lunch out 3 times a week, watch this",
+      "score": 60
+    }
+  ],
+  "caption": "$0 to $1,000 on 3 lunches: guess the weeks.\nThree $18 lunches is $54 a week, so $1,000 takes 19 weeks if you save it. Pack a $5 lunch and you save $39 a week, about 26 weeks.\nSend this to the friend who says lunch out is only $18.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 9,
+    "numbers": 13,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "accuracy": 9
+    },
+    "notes": [
+      "Accuracy: the math checks out. 3 x $18 = $54, and 18 weeks is $972 while 19 is $1,026. $18 - $5 = $13, and 3 x $13 = $39. 25 weeks is $975, so 26 is right. Keep the figures as they are. Add 'Say you pack a $5 lunch' so the $5 reads as a hypothetical rather than a fact.",
+      "Beats 1 and 2 ask the same question twice. Beat 1 line: 'Zero to $1,000 on three lunches. Guess the weeks. Say you skipped three $18 lunches a week and saved the $54.' Cut 'Guess the weeks' from the voice line. Let the hook say it and use the beat to set up the numbers: 'Say you skip three $18 lunches a week. That's $54.' Beat 2 then asks the question once.",
+      "Beat 4 packs in two ideas: a packed-lunch swap and a new weeks calculation. The sound-off math is also missing. Change the on-screen text 'Packed lunch: [+$39] a week' to a units line such as '3 x $13 = $39 a week'. Keep '26 weeks' as the visual. Cut 'Nobody skips lunch, though.' to 'Nobody skips lunch.'",
+      "Beat 6 has two actions: remember the rule, then send to a friend. Playbook says one action per beat. Make the beat text the rule only ('$1,000 / weekly $ = weeks') and move 'Send this to the friend who says lunch out is only $18' to a short final line. Alternatively, drop the rule from the voice line since it's already on screen.",
+      "Originality and hook: the quiz format is fresh, but the stakes are small. Add the yearly cost from the playbook's hook test in beat 3 or 4: '$54 a week is $2,808 a year on lunches out.' The hook '$0 to $1,000 on 3 lunches' also doesn't say $18. Try '3 lunches at $18: guess the weeks to $1,000' so it has a unit and a baseline."
+    ]
+  },
+  "scheduled_at": "2026-12-11T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 23",
+  "beats": [
+    {
+      "line": "Zero to $1,000 on three lunches. Guess the weeks. Say you skipped three $18 lunches a week and saved the $54.",
+      "text": "$0 to $1,000 on 3 lunches: guess the ==weeks==",
+      "label": "guess the number",
+      "cta": false
+    },
+    {
+      "line": "Is $54 a week twelve weeks, nineteen, or twenty-eight until you hit $1,000?",
+      "text": "12, 19 or 28 weeks?",
+      "label": "your guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Save $54 a week. Weeks to $1,000?",
+        "options": [
+          "12 weeks",
+          "19 weeks",
+          "28 weeks"
+        ],
+        "answer": "19 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "It's nineteen. Eighteen weeks is $972. Week nineteen takes you to $1,026.",
+      "text": "It's ==19== weeks",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "Save $54 a week. Weeks to $1,000?",
+        "options": [
+          "12 weeks",
+          "19 weeks",
+          "28 weeks"
+        ],
+        "answer": "19 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Nobody skips lunch, though. Pack a $5 lunch and you save $13 each. That's $39 a week, so about twenty-six weeks. Your sandwich won't mind.",
+      "text": "Packed lunch: [+$39] a week",
+      "label": "the real version",
+      "visual": {
+        "type": "count",
+        "number": "26 weeks",
+        "label": "to $1,000 at ==$39== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Then open your bank app and set a weekly auto-transfer for $39.",
+      "text": "Auto-transfer [+$39] a week",
+      "label": "the trick",
+      "cta": false
+    },
+    {
+      "line": "The rule: divide $1,000 by your weekly number. That's your weeks. Send this to the friend who says lunch out is only $18.",
+      "text": "$1,000 / weekly $ = ==weeks==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "$0 to $1,000 on 3 lunches",
+  "cover_sub": "guess the weeks before the reveal",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.331
+  }
+}

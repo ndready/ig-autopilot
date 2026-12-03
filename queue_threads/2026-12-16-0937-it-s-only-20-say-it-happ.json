@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "time": "09:37",
+  "scheduled_at": "2026-12-16T09:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "'It's only $20.'\n\nSay it happens 3 times a month: that's $60, or $720 a year. The last thing you said it about was ___.\n\nOne word is fine.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 98,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'it's only $20' needs a cost. Add 'three times a month is $60, or $720 a year.'",
+      "Move the quote to the first line so the hook lands faster.",
+      "'One word is fine' is a good easy-answer closer."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0
+}

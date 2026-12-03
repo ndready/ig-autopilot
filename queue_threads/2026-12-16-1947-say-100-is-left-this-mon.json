@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-16",
+  "time": "19:47",
+  "scheduled_at": "2026-12-16T19:47:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say $100 is left this month. You've got $600 on a card at 24% APR (the yearly interest rate), which costs about $12 a month in interest. And $0 saved.\n\nWhere does it go first?",
+  "topic_tag": "Debt",
+  "poll": [
+    "Pay down the card",
+    "Start the $1,000 fund"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "'$100 is left over' has no context. Add '$600 on a card at 24% APR' and '$0 saved.'",
+      "Show what the card costs: about $12 a month in interest.",
+      "Define APR in plain words the first time."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-16-1947-say-100-is-left-this-mon.jpg",
+  "card": "$100 left over: ==card== or cushion?"
+}

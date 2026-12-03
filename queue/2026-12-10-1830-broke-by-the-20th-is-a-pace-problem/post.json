@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-10",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Broke by the 20th is a pace problem",
+  "angle": "Example $1,400 left to spend: $70 a day runs out on day 20, $50 a day lasts 28 days; ask which one they are in 3 words.",
+  "pillar": "paycheck_math",
+  "score": 85,
+  "hook_formula": 17,
+  "hook": "$70 vs $50 a day on $1,400: only one ==lasts==",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "$70 vs $50 a day on $1,400: only one ==lasts==",
+      "score": 85
+    },
+    {
+      "formula": 22,
+      "text": "Broke by the 20th isn't lattes. It's ==pace==.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke by the 20th, watch this.",
+      "score": 63
+    }
+  ],
+  "caption": "Broke by day 20 usually isn't a spending problem.\nSay you've got $1,400 left to spend. At $70 a day it's gone on the 20th. At $50 a day it lasts 28 days. What's your daily number?\nSend this to the friend who's \"fine until the 20th.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 10,
+    "numbers": 17,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "accuracy": 8
+    },
+    "notes": [
+      "Beat 5, \"Subtract bills due before payday first. Then $1,400 over 28 days is $50 a day.\": this is two actions in one beat. It also clashes with beat 2, where $1,400 is already \"left to spend\". Cut the bills clause from the voice line. Write \"Take what's left, divide by days to payday. $1,400 / 28 = $50.\" Keep the bills point for the caption if you want it.",
+      "Beat 4, \"$20 a day is 8 days\": a sound-off viewer can't see where 8 comes from, because the real math is 28 - 20 = 8. Change the on-screen text to \"28 - 20 = 8 extra days\", or show \"$50 lasts 28. $70 lasts 20.\" Also cut \"One takeout order\" or make it dry and hypothetical, e.g. \"About one takeout order\". Right now it reads as a fact, and it crowds the beat with a second idea.",
+      "The brief asks for a 3-word reply, but the reel never asks it, and the caption asks \"What's your daily number?\", which invites a number rather than a 3-word answer. Put the question in the last beat and the caption: \"Which one are you? $70 or $50?\" Answers like \"$70, sadly\" are easy to give.",
+      "The last beat does too much, with a rule, a recap and a send line. The on-screen rule \"Left / days to payday = daily cap\" has no number, and the playbook wants a saveable rule with one. Use \"Left / days to payday = daily cap. $1,400 / 28 = $50.\" Keep beat 6 as the single action, and let the final beat be just the rule plus the send line.",
+      "Caption line 1, \"Broke by day 20 usually isn't a spending problem\", is an unsourced claim, and it's debatable since $70 a day is spending. Swap in the dry, safe version: \"Broke by the 20th is often just math you never ran.\" Also add the 8-day gap to the caption so it works when saved on its own: \"$20 less a day buys 8 more days.\""
+    ]
+  },
+  "scheduled_at": "2026-12-10T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 22",
+  "beats": [
+    {
+      "line": "$70 a day or $50 a day, on $1,400. Only one lasts.",
+      "text": "$70 vs $50 a day on $1,400: only one ==lasts==",
+      "label": "this or that",
+      "cta": false
+    },
+    {
+      "line": "Say it's the 1st. You've got $1,400 left to spend, and payday is the 29th.",
+      "text": "$1,400 for ==28 days==",
+      "label": "the setup",
+      "cta": false
+    },
+    {
+      "line": "Spend $70 a day and it's gone on the 20th. Spend $50 and it lasts all 28 days.",
+      "text": "Same money, different ==pace==",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$70 a day",
+          "value": "20 days",
+          "note": "empty on the 20th"
+        },
+        "right": {
+          "label": "$50 a day",
+          "value": "28 days",
+          "note": "lasts until payday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That gap is $20 a day. One takeout order. It's also 8 extra days before you're broke.",
+      "text": "$20 a day is ==8 days==",
+      "label": "the gap",
+      "visual": {
+        "type": "count",
+        "number": "8 days",
+        "label": "extra from ==$20== less a day"
+      },
+      "cta": false
+    },
+    {
+      "line": "Subtract bills due before payday first. Then $1,400 over 28 days is $50 a day.",
+      "text": "$1,400 / 28 days = ==$50==",
+      "label": "the trick",
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and try that division once. Two minutes.",
+      "text": "Open your bank app. ==Divide==.",
+      "label": "tonight",
+      "cta": false
+    },
+    {
+      "line": "Broke by the 20th is a pace problem. Send this to the friend who's fine until the 20th.",
+      "text": "Left / days to payday = ==daily cap==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "$70 vs $50 a day on $1,400: only one ==lasts==",
+  "cover_sub": "same $1,400, two paces",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.409
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T20:30:00-05:00",
+    "status": "queued"
+  }
+}

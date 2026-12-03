@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-14",
+  "time": "09:37",
+  "scheduled_at": "2026-12-14T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Balance $640. Bills due before payday $410.\n\nThat's $230 left to spend. Payday in 10 days? $23 a day.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 8.3,
+    "pass": true,
+    "notes": [
+      "Math checks out: $640 - $410 = $230, and $230 / 10 = $23.",
+      "Optional: add a send line for the friend who checks only their balance.",
+      "Optional: close with 'Subtract your bills from your balance today.'"
+    ]
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-14-0937-balance-640-bills-due-be.jpg",
+  "card": "Balance [+$640], bills [-$410] = ==$230== left to spend"
+}

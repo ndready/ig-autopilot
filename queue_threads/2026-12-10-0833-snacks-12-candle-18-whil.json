@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "time": "08:33",
+  "scheduled_at": "2026-12-10T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Snacks $12. Candle $18. 'While I'm here' $10.\n\nThat's $40 a store run. One run a week is $2,080 a year.\n\nOpen your bank app and count last month's store runs. Send this to the friend who 'just needs one thing.'",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'Weekly, it's $160 a month' uses 4 weeks a month and never states the weekly habit. Write 'One run a week is $2,080 a year.'",
+      "'$40 a run' is vague. Say 'a store run'.",
+      "No action. End with 'Open your bank app and count last month's store runs.'"
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-10-0833-snacks-12-candle-18-whil.jpg",
+  "card": "Snacks, candle, 'while I'm here': ==[-$40]== a run"
+}

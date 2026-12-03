@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "time": "08:33",
+  "scheduled_at": "2026-12-13T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "$40 every Friday is $1,000 in 25 Fridays. That's under 6 months.\n\nOpen your bank app and set a $40 transfer for this Friday. Rate this plan 1 to 10?",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'rate this plan' is a weak opener and the pillar is money_math. Lead with the result: $1,000 in 25 Fridays.",
+      "'$50 for 20 weeks' repeats other posts this week. Use $40, which gives 25 Fridays, under 6 months.",
+      "Add an action: set the transfer for this Friday."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "status": "queued",
+  "attempts": 0
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "time": "12:13",
+  "scheduled_at": "2026-12-12T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "The best $10 I spent this month was ___.\n\nFun money is allowed. Say you set aside $40 a month for it: that's four $10 wins, $480 a year.\n\nOpen your bank app, find your best $10, and tell us.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "It fits the 'permission to enjoy money' brand, but there's no number beyond $10. Add a fun-money line: $40 a month is $480 a year.",
+      "'Guilt-free answers only' is a good dry line. Keep it.",
+      "Add an action: 'Open your bank app, find your best $10, and tell us.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0
+}

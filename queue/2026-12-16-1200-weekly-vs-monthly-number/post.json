@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-16",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Weekly vs monthly number",
+  "angle": "$200 x 52 = $10,400 but $800 x 12 = $9,600; a 4-week month hides a 13th, so weekly is $800 more honest (examples).",
+  "pillar": "paycheck_math",
+  "score": 78,
+  "hook_formula": 22,
+  "hook": "Counting by the month hides ==$800== a year",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Counting by the month hides ==$800== a year",
+      "score": 80
+    },
+    {
+      "formula": 17,
+      "text": "$200 a week vs $800 a month: the ==52-week== math",
+      "score": 70
+    },
+    {
+      "formula": 13,
+      "text": "$9,600 or ==$10,400==? Same saving, different counting",
+      "score": 61
+    }
+  ],
+  "caption": "Counting by the month hides $800 a year.\nExample: $200 saved a week x 52 is $10,400. $800 a month x 12 is $9,600. A 4-week month leaves out 4 weeks.\nSend this to the friend who says I save $800 a month, so that's $9,600.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 8,
+    "numbers": 25,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 5,
+      "accuracy": 7
+    },
+    "notes": [
+      "Hook and caption: \"Counting by the month hides $800 a year\" has no baseline. The $200 a week only shows up in the voiceover. Write \"$200 a week saved? Monthly math hides $800 a year\" (9 words). The viewer then knows what the $800 is based on, even with sound off.",
+      "Beat 2: \"Most people turn $200 a week into $800 a month.\" This is an unsourced claim. Write \"Say you save $200 a week. Easy math says $800 a month.\" That also keeps the hypothetical framing the playbook asks for.",
+      "Beat 7 and caption: \"the friend who says I save $800 a month, so that's $9,600\" is a logic flaw. If someone really saves $800 a month, $9,600 is correct. The gap only exists for someone who saves weekly and converts it to months. Name the friend as \"the friend who saves $200 a week and calls it $800 a month\". Add quote marks or rephrase so it reads cleanly aloud.",
+      "Beat 7 packs the rule, the monthly-math explanation and the send prompt into one beat. That breaks the one-action-per-beat rule and is too long to read on screen. Cut the voiceover to \"Weekly times 52, not 4 times 12. Send this to the friend who saves $200 a week and calls it $800 a month.\" The action already sits in beat 6.",
+      "Beat 6 and beat 5 weaken the payoff. The $25 transfer ($1,300) doesn't connect to the $200 example, and \"Months are weeks in a trench coat\" is a joke that doesn't clearly land. Also, the audience is paid monthly, so add a bridge line such as \"Paid monthly? Divide your monthly saving by 4.33, not 4.\" Or show that $25 x 4 x 12 = $1,200 vs $25 x 52 = $1,300, so the same $100 gap logic carries through."
+    ]
+  },
+  "scheduled_at": "2026-12-16T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 36",
+  "beats": [
+    {
+      "line": "Counting by the month hides $800 a year. Take $200 saved a week.",
+      "text": "Counting by the month hides ==$800== a year",
+      "label": "paycheck math",
+      "cta": false
+    },
+    {
+      "line": "Most people turn $200 a week into $800 a month. That's 4 weeks a month. Times 12 is $9,600.",
+      "text": "$800 x 12 months = [+$9,600]",
+      "label": "step 1",
+      "cta": false
+    },
+    {
+      "line": "But a year has 52 weeks, not 48. So $200 times 52 is $10,400.",
+      "text": "$200 x 52 weeks = [+$10,400]",
+      "label": "step 2",
+      "cta": false
+    },
+    {
+      "line": "A 4-week month times 12 is 48 weeks. The other 4 are your 13th month. That's $800.",
+      "text": "4 missing weeks = ==$800==",
+      "label": "the catch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "monthly",
+          "value": "$9,600",
+          "note": "48 weeks counted"
+        },
+        "right": {
+          "label": "weekly",
+          "value": "$10,400",
+          "note": "52 weeks counted"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Weekly counts every week. Months are weeks in a trench coat.",
+      "text": "Weekly counts ==every== week",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$800",
+        "label": "hidden by ==4-week== months"
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and set a $25 weekly auto-transfer. That's $1,300 a year.",
+      "text": "$25 x 52 = [+$1,300] a year",
+      "label": "do this tonight",
+      "cta": false
+    },
+    {
+      "line": "Weekly times 52. Monthly times 4 times 12 loses four weeks. Send this to the friend who says I save $800 a month, so that's $9,600.",
+      "text": "Weekly x ==52==, not 4 x 12",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Counting by the month hides ==$800== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.836
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T14:00:00-05:00",
+    "status": "queued"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-14",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Holiday costs that aren't gifts",
+  "angle": "$2,525 average total minus $879 gifts leaves $1,646 for travel, hosting and decor; trim that part 25% to save about $411.",
+  "pillar": "spending_traps",
+  "score": 80,
+  "hook_formula": 22,
+  "hook": "==$1,646== of a $2,525 holiday isn't gifts",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "==$1,646== of a $2,525 holiday isn't gifts",
+      "score": 84
+    },
+    {
+      "formula": 6,
+      "text": "Here's a ==$2,525== holiday, line by line.",
+      "score": 72
+    },
+    {
+      "formula": 12,
+      "text": "\"Gifts wreck my budget.\" They're only ==35%==.",
+      "score": 66
+    }
+  ],
+  "caption": "$1,646 of a $2,525 holiday isn't gifts.\nSay your total is $2,525 and gifts are $879. Take 25% off the other $1,646 and you keep about $410.\nSend this to the friend who skips gifts but still hosts for 12.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 7,
+    "numbers": 17,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "accuracy": 8
+    },
+    "notes": [
+      "Rounding is inconsistent. Beat 4 says '$225, $125 and about $62. About $410 back', but those three add up to $412, and the brief says $411. Write '$225 + $125 + $62 = about $411' and use $411 everywhere, including the on-screen '$410' and the count visual.",
+      "Beats 2 and 3 repeat each other. The receipt visual already shows travel $900, hosting $500 and decor $246, then beat 3 reads the same numbers out again. Fold them into one beat. Use the spare beat to show where the 25% lands, for example 'Travel $900 to $675', or to define the baseline: 'Say your total is $2,525' is hypothetical, but the brief calls it an average, so either name a source or keep it clearly 'say'.",
+      "The hook works but is flat. Beat 1 has no visual and just repeats the hook as the voice line. Turn it into a quick tease: '$2,525 holiday. Gifts: $879.' with the $1,646 held back, so the receipt pays it off in beat 2. Also add a unit or baseline for the sound-off viewer, e.g. 'isn't gifts' becomes 'goes to travel, hosting and decor'.",
+      "The final beat crams too much in: the recap, the rule and the send line. Cut the recap ('Gifts are $879. Everything else is $1,646.') and keep 'Cut 25%, not 100%. Gifts stay.' plus the send line. 'The friend who skips gifts but still hosts for 12' is muddled. Use 'the friend who says gifts are the only cost, then hosts for 12'.",
+      "The action beat gives two jobs: write three lines, then put a number on each. Make it one: 'Open your notes app and type your travel number.' Keep the reindeer joke, it's the right dry touch. Consider moving the action after the rule, so the video ends on the saveable number and the send line."
+    ]
+  },
+  "scheduled_at": "2026-12-14T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 30",
+  "beats": [
+    {
+      "line": "$1,646 of a $2,525 holiday isn't gifts.",
+      "text": "==$1,646== of a $2,525 holiday isn't gifts",
+      "label": "receipt check",
+      "cta": false
+    },
+    {
+      "line": "Say your holiday total is $2,525. Gifts are $879 of it. Travel, hosting and decor are the other $1,646.",
+      "text": "Gifts: $879. Everything else: ==$1,646==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Say your holiday is ==$2,525==",
+        "items": [
+          [
+            "Gifts",
+            "$879"
+          ],
+          [
+            "Travel",
+            "$900"
+          ],
+          [
+            "Hosting",
+            "$500"
+          ],
+          [
+            "Decor",
+            "$246"
+          ]
+        ],
+        "total": [
+          "Total",
+          "$2,525"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say travel is $900, hosting is $500 and decor is $246. That adds up to $1,646.",
+      "text": "$900 + $500 + $246 = ==$1,646==",
+      "label": "the math",
+      "cta": false
+    },
+    {
+      "line": "Now cut each by a quarter. That's $225, $125 and about $62. About $410 back, and the gifts stay.",
+      "text": "25% off = ==$410== back",
+      "label": "the trick",
+      "visual": {
+        "type": "count",
+        "number": "$410",
+        "label": "back from ==25%== off the $1,646"
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your notes app and write three lines: travel, hosting, decor. Put a number on each. Yes, the inflatable reindeer counts.",
+      "text": "Write ==3== lines: travel, hosting, decor",
+      "label": "tonight",
+      "cta": false
+    },
+    {
+      "line": "Gifts are $879. Everything else is $1,646. Cut 25% of non-gift costs, keep the gifts. Send this to the friend who skips gifts but still hosts for 12.",
+      "text": "Cut ==25%== of non-gift costs. Keep gifts.",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "==$1,646== of a $2,525 holiday isn't gifts",
+  "cover_sub": "the math in 30 seconds",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 62.845
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-14T20:30:00-05:00",
+    "status": "queued"
+  }
+}

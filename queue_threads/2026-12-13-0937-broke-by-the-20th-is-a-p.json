@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "time": "09:37",
+  "scheduled_at": "2026-12-13T09:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Broke by the 20th is a pace problem.\n\nSay you've got $1,400 for the next 28 days. That's $50 a day. Spend $70 a day and it's gone on day 20.\n\nDivide what's left by the days to payday.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "'$1,400 ... That's $50 a day' only works over 28 days, and that's never stated. Write 'for the next 28 days.'",
+      "'a timing problem' is the wrong label. It's about pace, so write 'a pace problem'.",
+      "Add a saveable rule: 'Divide what's left by the days to payday.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-0937-broke-by-the-20th-is-a-p.jpg",
+  "card": "Broke by the 20th is a ==timing== problem."
+}

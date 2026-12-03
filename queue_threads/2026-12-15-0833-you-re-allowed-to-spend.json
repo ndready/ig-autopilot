@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "time": "08:33",
+  "scheduled_at": "2026-12-15T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": 20,
+  "text": "You're allowed to spend $40 a week on fun while saving your first $1,000.\n\nSay $50 a week goes to savings and $40 a week to fun. That's $90 a week, or about $390 a month.\n\nGive fun its own line.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'$40 on fun' has no unit or baseline. Write '$40 a week'.",
+      "'while saving $1,000' has no timeline. Put the fun line beside a savings figure, like $50 a week.",
+      "Add the total: $90 a week is about $390 a month. Then 'Give fun its own line.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-15-0833-you-re-allowed-to-spend.jpg",
+  "card": "You're allowed to spend $40 on ==fun== while saving."
+}

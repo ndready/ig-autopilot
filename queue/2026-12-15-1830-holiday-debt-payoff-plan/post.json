@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-15",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Holiday debt payoff plan",
+  "angle": "Example $1,223 owed: $102 a month over 12 months or $204 over 6, before interest; send to the friend who'll sort it in January.",
+  "pillar": "debt_basics",
+  "score": 83,
+  "hook_formula": 13,
+  "hook": "$1,223 holiday debt is ==$102== a month for a year",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 83,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$1,223 holiday debt is ==$102== a month for a year",
+      "score": 83
+    },
+    {
+      "formula": 17,
+      "text": "12 months vs 6 months: ==$102== or $204 a month",
+      "score": 74
+    },
+    {
+      "formula": 19,
+      "text": "Do this before ==January== or holiday debt repeats",
+      "score": 62
+    }
+  ],
+  "caption": "$1,223 holiday debt is $102 a month for a year.\nOver 6 months it's $204 a month. Both assume 0% interest, so check your card's APR (the yearly rate).\nSend this to the friend who says 'I'll deal with the card in January.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 10,
+    "numbers": 13,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "accuracy": 7
+    },
+    "notes": [
+      "The arithmetic is right: $1,223 / 12 = $101.92, rounded to $102, and $1,223 / 6 = $203.83, rounded to $204. The weak spot is beat 3: 'At 22% APR... you'd pay more' names no number, and that's the cost reveal the post needs. Write: 'At 22% APR, 12 months costs about $151 in interest. 6 months costs about $79.' Round with 'about' and add the same figure to the caption.",
+      "The hook, 'is $102 a month for a year', hides the 0% assumption and sounds like the whole cost. Put the baseline in the hook: '$1,223 holiday debt: $102 a month, before interest'. Or use the contrast: '$102 a month or $204. Same $1,223 debt.' Both beat the current line on stopping a thumb.",
+      "Beat 6 contradicts the 0% caveat. If the card charges interest, a $102 auto-payment won't clear $1,223 in 12 months. Say so: 'Set a $102 auto-payment. If your card charges interest, round up to $115.' About $115 is the payment that clears the debt in 12 months at 22% APR. Keep it to one action: set the auto-payment. Also cut or move the 'check your APR' instruction in beat 3, since a second action in beat 3 breaks the one-action-per-beat rule.",
+      "Beat 1, 'Say it's gifts on a card', is awkward filler. Replace it with a hypothetical: 'Say you've got $1,223 in gift charges on one card.' Beat 5, 'Short by the 20th? Take $102', is also unclear. Use 'If $204 leaves you short before payday, take the $102 plan.' The 'plan you quit in March is just a nice idea' line is good dry humour, so keep it.",
+      "The closing rule, 'balance / months = payment', has no number, which the playbook asks for. Use 'Rule: $1,223 / 12 months = $102 a month', or add 'Check the APR first'. The send line is good but could be sharper: 'Send this to the friend who says \"I'll deal with the card in January.\"' Add the reason: 'Show them it's $102, not $1,223.'"
+    ]
+  },
+  "scheduled_at": "2026-12-15T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "lime",
+  "page": "page 33",
+  "beats": [
+    {
+      "line": "$1,223 of holiday debt is $102 a month for a year. Say it's gifts on a card.",
+      "text": "$1,223 holiday debt is ==$102== a month for a year",
+      "label": "the plan",
+      "cta": false
+    },
+    {
+      "line": "$1,223 divided by 12 is $102. That's if your card charges 0%.",
+      "text": "$1,223 / 12 = ==$102==",
+      "label": "the math",
+      "cta": false
+    },
+    {
+      "line": "Interest is the fee for borrowing. At 22% APR, the yearly rate, you'd pay more. Check your APR in your card app.",
+      "text": "Check your ==APR==",
+      "label": "the catch",
+      "cta": false
+    },
+    {
+      "line": "Six months? $1,223 divided by 6 is $204.",
+      "text": "6 months: ==$204== a month",
+      "label": "the choice",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "12 months",
+          "value": "$102",
+          "note": "lighter each payday"
+        },
+        "right": {
+          "label": "6 months",
+          "value": "$204",
+          "note": "gone in half the time"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Pick the one you can keep paying. Short by the 20th? Take $102. A plan you quit in March is just a nice idea.",
+      "text": "Short by the 20th? Take ==$102==",
+      "label": "the test",
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $102 auto-payment.",
+      "text": "Set a ==$102== auto-payment",
+      "label": "tonight",
+      "cta": false
+    },
+    {
+      "line": "Rule: balance divided by months is your payment. Send this to the friend who says 'I'll deal with the card in January.'",
+      "text": "Rule: balance / months = ==payment==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "$1,223 holiday debt, $102 a month",
+  "cover_sub": "the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.239
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T20:30:00-05:00",
+    "status": "queued"
+  }
+}

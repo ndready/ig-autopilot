@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "time": "13:37",
+  "scheduled_at": "2026-12-16T13:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Payday: $2,800 lands. Bills due: $1,400.\n\nWhich number do you check first: balance, bills due, or what's left? One word is plenty.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "'the number I check first on payday is ___' has no number in it. Add a payday example: $2,800 lands, $1,400 in bills due.",
+      "The question has a blank and a 3-option list. Ask one thing: 'Which do you check first?'",
+      "Keep 'One word is plenty.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0
+}

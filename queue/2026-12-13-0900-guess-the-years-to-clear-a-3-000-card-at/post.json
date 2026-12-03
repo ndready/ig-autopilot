@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-13",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Guess the years to clear a $3,000 card at $100 a month",
+  "angle": "At an example 24% APR (the yearly interest rate), about 46 months and $1,630 interest; options 2, 4, 6 years, then one extra $25 a month.",
+  "pillar": "debt_basics",
+  "score": 83,
+  "hook_formula": 10,
+  "hook": "Got a $3,000 card balance? Guess the ==years==.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 83,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Got a $3,000 card balance? Guess the ==years==.",
+      "score": 83
+    },
+    {
+      "formula": 17,
+      "text": "$100 vs $125 a month: the ==months== math",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $100 a month takes ==4 years==",
+      "score": 68
+    }
+  ],
+  "caption": "Got a $3,000 card balance? Guess the years.\nExample: at 24% APR (the yearly interest rate), if you never miss a payment or add new purchases, $100 a month takes about 46 months and $1,630 in interest. An extra $25 a month saves about $500 here.\nSend this to the friend with a card balance and no end date.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 8,
+    "numbers": 17,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 6,
+      "specificity": 9,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 6,
+      "accuracy": 9
+    },
+    "notes": [
+      "Hook: 'Got a $3,000 card balance? Guess the years.' is a question a viewer can answer 'no' to, which the copywriting rules ban. It also gives no payment baseline. Write '$3,000 card, $100 a month. Guess the years.' so the hook carries the stakes and the quiz is already running.",
+      "Usefulness: there is no under-10-minute action for today. The reel ends on a stat and a send prompt. Add one action that names the screen, e.g. 'Open your card app, find your APR, and set a $25 extra auto-payment.' Cut the 'saves about $500' recap from that beat to make room.",
+      "The last beat does two jobs: a recap ('saves about $500') and the send prompt. The playbook says one action per beat. Split it into a rule beat ('Extra $25 = 13 months sooner') and a final send beat. Keep the rule as the on-screen text, as a saveable rule with a number.",
+      "Beat 5: 'So only $40 of your $100 payment cuts the balance' reads as if it stays that way every month. Add 'in month one' to the line and the on-screen text ('$100 - $60 = $40 off balance, month 1'). Then one dry line: 'The card is the real winner here.' That adds the calm humour the voice calls for.",
+      "Shareability: 'Send this to the friend with a card balance and no end date' is decent but generic. Name a trigger, e.g. 'the friend who says 'I always pay more than the minimum'.' Also state '46 months is almost 4 years' once so the quiz answer and the math visibly match. The math checks out: 46 months, about $1,630 interest, 33 months at $125, about $500 saved."
+    ]
+  },
+  "scheduled_at": "2026-12-13T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "lime",
+  "page": "page 27",
+  "beats": [
+    {
+      "line": "Got a $3,000 card balance? Guess the years.",
+      "text": "Got a $3,000 card balance? Guess the ==years==.",
+      "label": "guess the number",
+      "cta": false
+    },
+    {
+      "line": "Say it's 24% APR, the yearly interest rate. $100 a month, no misses, no new purchases. How long?",
+      "text": "$3,000 at 24% APR, $100 a month",
+      "label": "the question",
+      "visual": {
+        "type": "quiz",
+        "question": "Years to clear $3,000 at $100 a month?",
+        "options": [
+          "2 years",
+          "4 years",
+          "6 years"
+        ],
+        "answer": "4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "About four years. That's 46 months, and $1,630 of what you pay is interest.",
+      "text": "About ==46 months==, $1,630 interest",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "Years to clear $3,000 at $100 a month?",
+        "options": [
+          "2 years",
+          "4 years",
+          "6 years"
+        ],
+        "answer": "4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "24% a year is 2% a month. On $3,000, that's $60 of interest in month one.",
+      "text": "$3,000 x 2% a month = [-$60]",
+      "label": "the math",
+      "cta": false
+    },
+    {
+      "line": "So only $40 of your $100 payment cuts the balance.",
+      "text": "$100 - $60 = ==$40== off balance",
+      "label": "step 2",
+      "cta": false
+    },
+    {
+      "line": "Now add $25. Pay $125 a month and you're done in about 33 months. That's 13 months sooner.",
+      "text": "Add $25 a month, ==13 months== sooner",
+      "label": "the trick",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$100 a month",
+          "value": "46 months",
+          "note": "$1,630 interest"
+        },
+        "right": {
+          "label": "$125 a month",
+          "value": "33 months",
+          "note": "about $1,130 interest"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "In this example, an extra $25 a month saves about $500. Send this to the friend with a card balance and no end date.",
+      "text": "Extra ==$25== a month saves about $500",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Got a $3,000 card balance? Guess the ==years==.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.06
+  }
+}

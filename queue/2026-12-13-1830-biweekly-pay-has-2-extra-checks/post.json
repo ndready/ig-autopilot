@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-13",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Biweekly pay has 2 extra checks",
+  "angle": "26 paychecks but 12 bill months; size bills to 24 checks and two $1,500 checks give $3,000 a job; send to the friend paid every other Friday.",
+  "pillar": "paycheck_math",
+  "score": 86,
+  "hook_formula": 13,
+  "hook": "26 paychecks, but your bills only need ==24==",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "26 paychecks, but your bills only need ==24==",
+      "score": 88
+    },
+    {
+      "formula": 10,
+      "text": "Paid every other Friday? ==2 checks== a year are free to place",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Biweekly pay has ==2 checks== your bills never touch",
+      "score": 74
+    }
+  ],
+  "caption": "26 paychecks, but your bills only need 24.\nSame yearly pay, just split into 26 pieces. Say you take home $1,500 a check (example): the last two checks are $3,000, and one of them is past your first $1,000. Tonight, open your calendar and mark your 3-payday months. Takes 2 minutes.\nFollow for one money page a day\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 8,
+    "numbers": 13,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 8,
+      "accuracy": 7
+    },
+    "notes": [
+      "Accuracy: you call them \"those last two checks\" in the line, the count visual and the caption. The two extra checks aren't the last two of the year. They're the third check in two of the months. Fix: \"Say you take home $1,500 a check. Two of your 26 checks are extras. That's $3,000.\" Change the visual label to \"from the 2 extra checks of 26, at $1,500 each\". Drop \"last\" from the caption too.",
+      "Clarity: the 24 vs 26 gap is never tied to how bills work, and twice-a-month pay is also 24 checks. Change beat 2 to \"Bills come monthly. Two checks a month is 24. You get 26.\" Add a short caveat in the caption: \"Paid twice a month, like the 1st and 15th? That's 24, so this isn't you.\"",
+      "Specificity: the math only shows $3,000. Put units on every line, as the playbook asks: \"26 x $1,500 = $39,000 a year\", \"24 x $1,500 = $36,000 for bills\", \"2 x $1,500 = $3,000 extra\". Show these in the math beat so a sound-off viewer can follow without the voiceover.",
+      "One action per beat: the payoff beat says \"each of those two goes to savings\" and \"one check clears your first $1,000\". Cut it to one idea: \"Say one extra check goes to savings. $1,500 clears your first $1,000 with $500 to spare.\" The tonight beat is fine. Trim it to \"Tonight, open your calendar and mark the 2 months with 3 paydays.\" Drop the \"Most years\" hedge. If you keep it, add \"if you're paid every other Friday\". Some years have 27 paydays.",
+      "Saveable rule and tone: the closing text \"Bills use 24. Save the other 2.\" is close. Make it a numbered rule: \"Rule: bills on 24 checks, the other 2 go to savings.\" Add one dry line in beat 4, e.g. \"Pretend the other two don't exist. Your rent won't know the difference.\" Reword the caption's \"one of them is past your first $1,000\" to \"one of them covers your first $1,000\"."
+    ]
+  },
+  "scheduled_at": "2026-12-13T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 28",
+  "beats": [
+    {
+      "line": "26 paychecks a year, but your bills only need 24. Here's the math.",
+      "text": "26 paychecks, but your bills only need ==24==",
+      "label": "paycheck math",
+      "cta": false
+    },
+    {
+      "line": "Same yearly pay, just cut into 26 pieces. But 12 months times 2 checks is only 24.",
+      "text": "Same pay, ==26== pieces",
+      "label": "the catch",
+      "cta": false
+    },
+    {
+      "line": "Say you take home $1,500 a check. Those last two checks are $3,000.",
+      "text": "2 x $1,500 = [+$3,000]",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$3,000",
+        "label": "from the last ==2== of 26 checks at $1,500"
+      },
+      "cta": false
+    },
+    {
+      "line": "So plan your bills around 24 checks. Pretend the other two don't exist.",
+      "text": "Bills use ==24== checks",
+      "label": "the trick",
+      "cta": false
+    },
+    {
+      "line": "Say each of those two goes to savings. One $1,500 check clears your first $1,000.",
+      "text": "One check clears ==$1,000==",
+      "label": "the payoff",
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your calendar and count your paydays each month. Most years, two months show three. Takes two minutes.",
+      "text": "Count your ==3-payday== months",
+      "label": "tonight",
+      "cta": false
+    },
+    {
+      "line": "26 checks, bills use 24. Send this to the friend who's paid every other Friday.",
+      "text": "Bills use ==24==. Save the other 2.",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "26 paychecks, but your bills only need ==24==",
+  "cover_sub": "for anyone paid every other Friday",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.303
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T20:30:00-05:00",
+    "status": "queued"
+  }
+}

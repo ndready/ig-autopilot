@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "time": "15:43",
+  "scheduled_at": "2026-12-11T15:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say your plan is $10,400 a year to spend.\n\nThat's $200 a week, or about $867 a month. Same money, different number.\n\nWhich is easier to plan around?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "$200 a week",
+    "$867 a month"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'Same money either way' is false. $200 x 52 = $10,400, but $800 x 12 = $9,600. A $200 week is about $867 a month.",
+      "The hook, 'Which budget number feels easier', has no figure behind it. Start with 'Say your plan is $10,400 a year.'",
+      "Change the poll option '$800 a month' to '$867 a month'."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-11-1543-say-your-plan-is-10-400.jpg",
+  "card": "$200 a week vs $800 a month: ==same== money"
+}

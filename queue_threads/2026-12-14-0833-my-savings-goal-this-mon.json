@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "time": "08:33",
+  "scheduled_at": "2026-12-14T08:33:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "My savings goal this month is $___.\n\nEven $20 counts. $20 a month is $240 a year, and it's a start.\n\nWhat's your number?",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 96,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'my savings goal this month is $___' has no hook. Add a result: $20 a month is $240 a year.",
+      "'Even $20 counts' is vague. Show the yearly total.",
+      "Keep 'What's your number?' as the closer."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0
+}

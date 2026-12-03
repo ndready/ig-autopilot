@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "time": "15:43",
+  "scheduled_at": "2026-12-13T15:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say your treat money is $25 a week.\n\nSpend it all on Friday, or $5 each weekday? Same $25, different week.\n\nWhich would you actually keep up?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "All on Friday",
+    "$5 a weekday"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "'One Friday blowout or spread it out?' mirrors the poll options. Write '$25 on Friday, or $5 each weekday?'",
+      "Add the line 'Same $25, different week' so the stakes are clear.",
+      "This format is close to posts 3 and 33. Keep one of them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-1543-say-your-treat-money-is.jpg",
+  "card": "$25 treat money: Friday blowout vs ==$5== a weekday"
+}

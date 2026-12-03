@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-16",
+  "time": "10:53",
+  "scheduled_at": "2026-12-16T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say you save $35 a week. That's $1,820 a year either way ($35 x 52).\n\nWould you rather move $5 a day or $35 on Friday? Whichever you'd actually do wins.",
+  "topic_tag": "Saving Money",
+  "poll": [
+    "$5 a day",
+    "$35 on Friday"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "This is the same poll as posts 3 and 18. Add what's new: $35 a week is $1,820 a year either way.",
+      "'Which one would you actually keep up?' is generic. Name what's being tested: daily vs one transfer.",
+      "Poll options are fine."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-16-1053-say-you-save-35-a-week-t.jpg",
+  "card": "$5 a day vs $35 on Friday: ==same== money"
+}

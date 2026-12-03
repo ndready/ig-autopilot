@@ -1,0 +1,145 @@
+{
+  "date": "2026-12-12",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Pay yourself $50 on payday",
+  "angle": "$50 x 26 biweekly paychecks = $1,300 a year; open your bank app and set a payday-morning transfer in under 10 minutes.",
+  "pillar": "paycheck_math",
+  "score": 82,
+  "hook_formula": 26,
+  "hook": "Easiest savings rule: $50 each payday is ==$1,300== a year",
+  "style": "checklist",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 26,
+      "text": "Easiest savings rule: $50 each payday is ==$1,300== a year",
+      "score": 82
+    },
+    {
+      "formula": 13,
+      "text": "==$1,000== saved in 20 paychecks, about 9 months",
+      "score": 76
+    },
+    {
+      "formula": 2,
+      "text": "Stop saving what's left. Pay ==yourself== $50 first",
+      "score": 68
+    }
+  ],
+  "caption": "Easiest savings rule: $50 each payday is $1,300 a year.\n$50 every two weeks gets you to $1,000 in 20 paychecks, about 9 months. Paid monthly? $100 a month is $1,200.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 10,
+    "numbers": 19,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "accuracy": 9
+    },
+    "notes": [
+      "Hook: 'Easiest savings rule: $50 each payday is $1,300 a year' leaves out what the $1,300 is based on. 'Easiest' is also a filler claim. The playbook says to name the baseline. Try: '$50 every two weeks is $1,300 a year.' That's 8 words, and the 26 paychecks are now clear on screen.",
+      "Audience mismatch: the niche reader is paid monthly, but the whole reel assumes biweekly pay. The monthly version ('$100 a month is $1,200') is only in the caption. Add a short beat after the math, such as 'Paid monthly? $100 x 12 = $1,200', or the monthly reader will scroll past. Make sure the on-screen text carries it for sound-off viewers.",
+      "Beat 3 on-screen text: '20 paychecks = $1,000' skips the multiplication. Write '20 x $50 = $1,000' so it matches the '16 orders x $25 = $400' pattern in the playbook. Add the unit to the label as well: '20 paychecks = 40 weeks, about 9 months'. The 9 months is correct, but showing the 40 weeks makes it checkable.",
+      "Beat 6 packs four things into one beat: the rule, 'Spend the rest guilt-free', the $1,300 repeat, and the send line. Cut 'That's $1,300 a year' because it's already been said. Keep the rule as one saveable line with a number: 'Rule: $50 out the morning you're paid.' Then give the send line its own short sentence. 'Spend the rest guilt-free' reads as a promise, so either drop it or turn it into a dry line like 'The rest is yours. Yes, really.'",
+      "Originality and humour: 'pay yourself first' is a very common money tip. The fresh part here is the 20-paychecks-to-$1,000 count, so lead with that, and use the $1,000 hook (formula 13) as the cover instead. Also add one calm, dry line to beat 4. For example, replace 'About one delivery order' with 'About one delivery order you won't remember by Friday.'"
+    ]
+  },
+  "scheduled_at": "2026-12-12T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 26",
+  "beats": [
+    {
+      "line": "Easiest savings rule: $50 each payday is $1,300 a year. Here's the math.",
+      "text": "Easiest savings rule: $50 each payday is ==$1,300== a year",
+      "label": "one page",
+      "cta": false
+    },
+    {
+      "line": "Say you're paid every two weeks. That's 26 paychecks. $50 times 26 is $1,300.",
+      "text": "$50 x 26 paychecks = ==$1,300==",
+      "label": "the math",
+      "cta": false
+    },
+    {
+      "line": "20 paychecks is $1,000, about nine months. So $1,300 is your first $1,000 plus a $300 cushion.",
+      "text": "20 paychecks = ==$1,000==",
+      "label": "the payoff",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "in 20 paychecks, about 9 months"
+      },
+      "cta": false
+    },
+    {
+      "line": "Is $50 a lot? Say you take home $1,250 a paycheck. That's 4%. It's $25 a week. About one delivery order.",
+      "text": "==$25== a week. About one delivery order.",
+      "label": "reality check",
+      "cta": false
+    },
+    {
+      "line": "Here's the ten-minute part. Open your bank app. Set a $50 auto-transfer to savings for payday.",
+      "text": "Ten minutes. One ==transfer==.",
+      "label": "step 1",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open bank app",
+          "Pick savings account",
+          "Schedule $50, every 2 weeks"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: move $50 the morning you get paid. That's $1,300 a year. Spend the rest guilt-free. Send this to the friend who's always broke by the 20th.",
+      "text": "Move ==$50== the morning you're paid",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Easiest savings rule: $50 each payday is ==$1,300== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 49.853
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T20:30:00-05:00",
+    "status": "queued"
+  }
+}

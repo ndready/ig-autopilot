@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-14",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "What $1,000 actually covers",
+  "angle": "Say essentials are $2,500 a month: $1,000 / $2,500 x 30 = 12 days of breathing room, the first target worth hitting.",
+  "pillar": "first_1000",
+  "score": 80,
+  "hook_formula": 12,
+  "hook": "Only $1,000? It covers ==12 days== of $2,500-a-month bills.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "Only $1,000? It covers ==12 days== of $2,500-a-month bills.",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $1,000 is ==12 days== of a $2,500 month.",
+      "score": 73
+    },
+    {
+      "formula": 22,
+      "text": "$1,000 covers ==12 days== of a $2,500 month.",
+      "score": 68
+    }
+  ],
+  "caption": "Only $1,000? It covers 12 days of $2,500-a-month bills.\nSay your essentials are $2,500 a month. That's about $83 a day, so $1,000 buys about 12 days of breathing room.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.1,
+    "hook_words": 9,
+    "numbers": 17,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "accuracy": 9
+    },
+    "notes": [
+      "Beat 6 puts three jobs in one beat: \"Open your bank app. Add up last month's rent, food, power and transit. Then divide by 30.\" Keep one action per beat. Use: \"Open your bank app. Find last month's rent, food, power and transit total.\" Move the divide-by-30 step to a short extra beat or leave it to the caption.",
+      "Beat 2 is the formula \"Savings / daily essentials = days\" with no numbers, and it comes before the example. A sound-off viewer gets abstract words while the hook is still fresh. Cut it, or move it after the math. Let beats 3-4 show it with numbers: \"$2,500 / 30 = $83 a day\", then \"$1,000 / $83 = 12 days\".",
+      "The last beat's on-screen text, \"Savings / (essentials / 30) = days covered\", is a formula, not a rule of thumb with a number. Replace it with something saveable like \"Goal: 30 days of essentials = $2,500\". That also pays off the angle's \"first target\" idea, which the draft never states. The voice line can then say $1,000 is 12 days and a full month is the next stop.",
+      "The claim \"$0 saved means a credit card\" is stated as fact, and the card on-screen note repeats it. Soften it to \"$0 saved often means a credit card\" or \"puts the gap on a card\". Also, \"12 days of bills paid\" is looser than \"12 days of essentials\". Use the same word everywhere.",
+      "The send prompt, \"the friend who says it's only $1,000\", is fine but thin. Give the friend a reason to look smart: \"Send this to the friend who says $1,000 isn't worth saving. Show them it's 12 days of rent, food and power.\" The caption also has no action. Add \"Today: add up last month's essentials.\""
+    ]
+  },
+  "scheduled_at": "2026-12-14T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 29",
+  "beats": [
+    {
+      "line": "Only $1,000? It covers 12 days of $2,500-a-month bills.",
+      "text": "Only $1,000? It covers ==12 days== of $2,500-a-month bills.",
+      "label": "the real number",
+      "cta": false
+    },
+    {
+      "line": "Here's the rule. Savings divided by daily essentials equals days covered.",
+      "text": "Savings / daily essentials = ==days==",
+      "label": "the formula",
+      "cta": false
+    },
+    {
+      "line": "Say your essentials are $2,500 a month. Rent, food, power, transit. Divide by 30. That's $83.33, so call it about $83 a day.",
+      "text": "$2,500 / 30 = ==$83== a day",
+      "label": "step 1",
+      "cta": false
+    },
+    {
+      "line": "Now divide your $1,000 by $83. That's about 12 days of bills paid, with no paycheck.",
+      "text": "$1,000 / $83 = ==12 days==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "12 days",
+        "label": "of bills from ==$1,000=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Say your paycheck is 10 days late. $1,000 covers it. $0 saved means a credit card.",
+      "text": "Paycheck 10 days late? ==$1,000== covers it",
+      "label": "why it matters",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$0 saved",
+          "value": "0 days",
+          "note": "late pay lands on a card"
+        },
+        "right": {
+          "label": "$1,000 saved",
+          "value": "12 days",
+          "note": "a 10-day gap is covered"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app. Add up last month's rent, food, power and transit. Then divide by 30.",
+      "text": "Add last month's essentials. Divide by ==30==.",
+      "label": "do this today",
+      "cta": false
+    },
+    {
+      "line": "So $1,000 is 12 days of breathing room. Send this to the friend who says it's only $1,000.",
+      "text": "Savings / (essentials / 30) = ==days covered==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Only $1,000? It covers ==12 days== of $2,500-a-month bills.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 49.54
+  }
+}

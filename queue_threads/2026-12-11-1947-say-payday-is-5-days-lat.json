@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "time": "19:47",
+  "scheduled_at": "2026-12-11T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Say payday is 5 days late and you've got $300.\n\nOpen your bank app and list the bills due before payday. Rent, phone or groceries: which do you pay first? One word is plenty.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'the first bill I'd pay is ___' has no dollar figure. Add 'Say payday is 5 days late and you've got $300.'",
+      "Name the choices so answers are comparable: rent, phone or groceries.",
+      "Add one action: 'Open your bank app and list the bills due before payday.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0
+}

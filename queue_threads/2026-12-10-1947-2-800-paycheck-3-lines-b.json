@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "time": "19:47",
+  "scheduled_at": "2026-12-10T19:47:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": 9,
+  "text": "$2,800 paycheck. 3 lines: bills, future you, yours.\n\nToday's Instagram carousel shows the split with real numbers. It fits on one page.\n\nSend it to the friend who's broke by the 20th.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'a 3-line split for a $2,800 paycheck' names the lines nowhere. Write 'bills, future you, yours'.",
+      "'Steal it' gives no action. Tell them to look for the split in the carousel and compare it to their own paycheck.",
+      "No send line. Add 'Send it to the friend who's broke by the 20th.'"
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-10-1000-3-line-split-of-a-2-800-paycheck/slide_01.jpg"
+}

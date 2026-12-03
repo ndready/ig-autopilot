@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "time": "08:33",
+  "scheduled_at": "2026-12-11T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": 12,
+  "text": "\"It's only $40.\"\n\nThree of those on pay-later is $120. Say each splits into 4 payments, 2 weeks apart: that's $30 due every 2 weeks, for 6 weeks.\n\nOpen your bank app and list what's due this month.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 99,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'$120 out of every paycheck' is wrong. Three $40 buys are $120 in total. Split in 4 payments, that's $30 per payment, not $120 per paycheck.",
+      "'for about 6 weeks' needs the assumption. Write 'Say each splits into 4 payments, 2 weeks apart.'",
+      "Add a 10-minute action: 'Open your bank app and list what's due this month.'"
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-11-0833-it-s-only-40-three-of-th.jpg",
+  "card": "'It's only $40' x 3 plans = ==[-$120]== every paycheck"
+}

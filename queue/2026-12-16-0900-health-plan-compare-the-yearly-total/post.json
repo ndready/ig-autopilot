@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-16",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Health plan: compare the yearly total",
+  "angle": "Example: $50 less a month is $600 a year, but a $1,000 higher deductible can erase it; check your own plan's deadline, it may differ from Dec 15.",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "$50 off a month can cost you ==$400== more",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "$50 off a month can cost you ==$400== more",
+      "score": 82
+    },
+    {
+      "formula": 10,
+      "text": "If you're picking a health plan this week, watch this",
+      "score": 64
+    },
+    {
+      "formula": 12,
+      "text": "\"The cheaper plan saves me $600.\" Check the deductible",
+      "score": 69
+    }
+  ],
+  "caption": "$50 off a month can cost you $400 more.\nExample: plan B's premium is $600 a year lower, but its deductible is $1,000 higher. The cheaper plan wins if you barely use care.\nPremium x 12 + deductible is your base cost. Copays and coinsurance can add more, so check the out-of-pocket max. Your sign-up deadline may not be Dec 15.\nSend this to the friend picking a plan.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 9,
+    "numbers": 20,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 6,
+      "accuracy": 7
+    },
+    "notes": [
+      "Hook: \"$50 off a month can cost you $400 more.\" A cold viewer can't tell this is about health insurance, and $400 more than what? Write \"A $50 cheaper health plan can cost $400 more\" (9 words). Put the baseline in beat 1's voice line: \"if you end up needing $2,000 of care.\" Use the same wording in the caption.",
+      "Beat 6 on-screen text says \"Your deadline may not be Dec 15\", but the voice says \"open your enrollment page and write each plan's premium and deductible.\" A sound-off viewer sees a different message from the one heard. The date is also wrong for a Dec 16 post, because Dec 15 has already passed. Change the screen text to \"Write down each plan's premium + deductible\". Move the deadline to one line: \"Some sign-up deadlines run past Dec 15. Check yours today.\"",
+      "The last beat has too many jobs: the formula, copays, out-of-pocket max, and the send prompt. Playbook says one action per beat. Keep \"Premium x 12 + deductible = base cost\" plus \"Send this to the friend picking a plan who says the cheaper one saves $600.\" Move the copay and out-of-pocket max caveat to the caption. Naming a specific friend and reason makes the send more likely.",
+      "Define \"premium\" the first time it appears, e.g. \"the premium, your monthly price, is $50 lower.\" Beat 2 defines deductible but leaves premium bare, and the whole reel depends on it. Beat 5 \"Plan A stops your bill at $1,000\" is also loose, because coinsurance can apply after the deductible. Say \"Plan A's deductible is $1,000. Plan B's is $2,000.\" and add \"before copays and coinsurance.\"",
+      "The math checks out ($4,600 vs $5,000, break-even at $1,600 of care), but the story is easy to lose. The $400 is the worst case, and Plan B wins below $1,600. Label beat 4 \"$400 more if you use $2,000+ of care.\" Show the three outcomes on screen: $500 of care, B saves $600; $1,600, a tie; $2,000+, A saves $400. That makes the reel saveable instead of one scenario."
+    ]
+  },
+  "scheduled_at": "2026-12-16T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 34",
+  "beats": [
+    {
+      "line": "$50 off a month can cost you $400 more.",
+      "text": "$50 off a month can cost you ==$400== more",
+      "label": "myth or math",
+      "cta": false
+    },
+    {
+      "line": "A $50 cheaper premium is $600 a year. But the deductible, what you pay first, rises $1,000.",
+      "text": "$50 x 12 = ==$600== saved",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "$50 less a month = $600 saved",
+        "fact": "$600 saved, but the deductible's $1,000 higher",
+        "flip_at": 3.0
+      },
+      "cta": false
+    },
+    {
+      "line": "Plan A: $300 times 12 is $3,600. Plus a $1,000 deductible: $4,600.",
+      "text": "Plan A: $300 x 12 = ==$3,600==",
+      "label": "+ $1,000 deductible = $4,600",
+      "cta": false
+    },
+    {
+      "line": "Plan B, the cheaper premium: $250 times 12 is $3,000. Plus a $2,000 deductible: $5,000. $400 more.",
+      "text": "Plan B (cheaper): $250 x 12 = ==$3,000==",
+      "label": "+ $2,000 deductible = $5,000, $400 more",
+      "cta": false
+    },
+    {
+      "line": "Plan A stops your bill at $1,000. Plan B starts $600 ahead. Under $1,600 of care, plan B wins.",
+      "text": "$1,000 + $600 saved = ==$1,600==",
+      "label": "the break-even",
+      "visual": {
+        "type": "flip",
+        "myth": "Cheaper premium always saves money",
+        "fact": "Under $1,600 of care, plan B wins",
+        "flip_at": 3.5
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your enrollment page and write each plan's premium and deductible.",
+      "text": "Your deadline may not be ==Dec 15==",
+      "label": "tonight: open your enrollment page",
+      "cta": false
+    },
+    {
+      "line": "Premium times 12, plus deductible, is your base cost. Copays can add more, so check the out-of-pocket max, your yearly cap. Send this to the friend picking a plan.",
+      "text": "12 premiums + deductible = ==base cost==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "$50 off a month can cost you ==$400== more",
+  "cover_sub": "the yearly math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 55.513
+  }
+}

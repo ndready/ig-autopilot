@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-10",
+  "time": "15:43",
+  "scheduled_at": "2026-12-10T15:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Same $1,200 a year, two ways.\n\n$50 twice a month or $100 once a month. Which would you actually keep up?",
+  "topic_tag": "Saving Money",
+  "poll": [
+    "$50 twice a month",
+    "$100 once a month"
+  ],
+  "humanizer": {
+    "score": 67,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'$50 each payday' only equals $1,200 a year if you're paid twice a month. Our audience is paid monthly, where it's $600. Write '$50 twice a month'.",
+      "Poll option '$50 each payday' makes the two options unequal for many readers. Fix the option text.",
+      "Say the math: 24 x $50 = $1,200 and 12 x $100 = $1,200."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-10-1543-same-1-200-a-year-two-wa.jpg",
+  "card": "$50 each payday vs $100 a month: ==same== $1,200"
+}

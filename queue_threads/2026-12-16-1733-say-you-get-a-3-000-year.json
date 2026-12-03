@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "time": "17:33",
+  "scheduled_at": "2026-12-16T17:33:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "Say you get a $3,000 yearly raise and about 20% goes to taxes. That's $2,400, or about $46 a week.\n\nToday's Instagram carousel shows where to put it before it vanishes.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'$3,000 raise into about $46 a week' doesn't compute. $3,000 / 52 is $58. $46 only works after about 20% in taxes. Say so.",
+      "'a $3,000 raise' needs a unit: per year.",
+      "Keep 'before it vanishes.' It sets up the carousel."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-16-1000-what-to-do-with-a-raise/slide_01.jpg"
+}

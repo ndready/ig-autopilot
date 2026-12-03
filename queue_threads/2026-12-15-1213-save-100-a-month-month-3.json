@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "time": "12:13",
+  "scheduled_at": "2026-12-15T12:13:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Save $100 a month.\n\nMonth 3: $300. Month 6: $600. Month 10: $1,000. Months, not years.\n\nOpen your bank app and set a $100 transfer for the day after payday. Send this to the friend who says saving takes forever.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "'$50 a week' to $1,000 repeats post 24. Switch to monthly ($100 a month) since our audience is paid monthly.",
+      "The ladder is good for saves. Add the action: set the transfer.",
+      "Add a send line for the friend who says saving takes forever."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-15-1213-save-100-a-month-month-3.jpg",
+  "card": "Week 5 [+$250]. Week 10 [+$500]. Week 20 ==[+$1,000]=="
+}

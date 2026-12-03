@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-16",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Gifts get their own line, not rent's",
+  "angle": "Example $2,400 paycheck: bills $1,500, future you $200, gifts and treats $200, left to spend $500; gifts never come out of line 1.",
+  "pillar": "guilt_free",
+  "score": 80,
+  "hook_formula": 7,
+  "hook": "Gifts from rent money? Give them their own ==$200==.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 7,
+      "text": "Gifts from rent money? Give them their own ==$200==.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==$200== gifts line",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Gifts shouldn't come out of ==rent==. Give them $200.",
+      "score": 68
+    }
+  ],
+  "caption": "Gifts from rent money? Give them their own $200.\nExample: $2,400 a month take-home is $1,500 bills, $200 future you, $200 gifts and treats, and $500 left to spend.\nSend this to the friend who pays for gifts with rent money.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.7,
+    "hook_words": 9,
+    "numbers": 11,
+    "humanizer": 73,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "accuracy": 9
+    },
+    "notes": [
+      "Hook and beat 1 text: 'Give them their own ==$200==.' has no unit or baseline, which the playbook says to stop. Write 'Give gifts their own ==$200== a month.' and keep '$2,400 take-home' on screen in beat 1. The voiceover says it, but a sound-off viewer won't hear it.",
+      "Beat 4 splits the idea: the topic is 'gifts get their own line', but line 3 is 'gifts and treats'. Either rename the line 'gifts' on screen and in the caption, or add one dry line saying treats ride along ('Treats can share it. Rent can't.'). Keep the label and the final rule consistent: 'Gifts: $200 a month' vs 'gifts and treats'.",
+      "Beat 6 ('savings pocket labelled gifts'): 'pocket' is app jargon and some banks don't have it. Write 'move $200 to a separate savings account or sub-account named gifts'. Also tie the action to the screen the viewer already knows: 'Open your bank app, set a $200 transfer to a gifts account.' One action only.",
+      "Add a saveable rule of thumb with a number so people can adapt the example to their own pay. $200 of $2,400 is about 8%, so the last beat could read 'Gifts line: about 8% of take-home'. It is stated as an example, not advice. Right now the reader gets only your numbers, not how to find theirs.",
+      "The ending beat does two jobs: the rule ('Gifts never come out of line one') and the send prompt. Keep both, but make the send reason sharper: 'Send this to the friend who covered gifts with rent money and then panicked on the 1st.' Also, since it's December, add one dry line that this month's gifts may need a bigger number, and January is when the $200 line starts building ahead. Otherwise the post can read as only helpful for next year."
+    ]
+  },
+  "scheduled_at": "2026-12-16T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 37",
+  "beats": [
+    {
+      "line": "Gifts from rent money? Give them their own $200. Say you take home $2,400 a month.",
+      "text": "Gifts from rent money? Give them their own ==$200==.",
+      "label": "one page",
+      "cta": false
+    },
+    {
+      "line": "Line one is bills. $1,500, rent included. Nothing else goes in.",
+      "text": "[-$1,500] ==bills== only",
+      "label": "line 1",
+      "cta": false
+    },
+    {
+      "line": "Line two is future you. $200 a month in savings.",
+      "text": "[-$200] future you, ==savings==",
+      "label": "line 2",
+      "cta": false
+    },
+    {
+      "line": "Line three is gifts and treats. Another $200. December's list doesn't care that rent is due. So give it its own money.",
+      "text": "[-$200] ==gifts== and treats",
+      "label": "line 3",
+      "cta": false
+    },
+    {
+      "line": "Add it up. $1,500 plus $200 plus $200 is $1,900. That leaves $500 to spend.",
+      "text": "[-$1,900] planned, ==$500== left",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$500",
+        "label": "==left to spend== from $2,400 a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Today, open your bank app and move $200 to a savings pocket labelled gifts.",
+      "text": "Move ==$200== to a gifts pocket",
+      "label": "the trick",
+      "cta": false
+    },
+    {
+      "line": "Gifts never come out of line one. Send this to the friend who pays for gifts with rent money.",
+      "text": "Gifts: ==$200== a month, not rent's",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Gifts from rent money? Give them their own ==$200==.",
+  "cover_sub": "$2,400 a month take-home, 4 lines",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 43.204
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T20:30:00-05:00",
+    "status": "queued"
+  }
+}

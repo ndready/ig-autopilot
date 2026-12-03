@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "time": "08:33",
+  "scheduled_at": "2026-12-16T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Round numbers are easier to remember.\n\nYour math says $47.63 a week? Make it $50. That's $2.37 extra a week, about $123 a year.\n\nOpen your bank app and round your savings transfer up to the next $5.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 95,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "'easier to keep' is an unsourced claim. Say 'easier to remember.'",
+      "Show the gap: $50 - $47.63 = $2.37 a week, about $123 a year.",
+      "Add an action: round your transfer up to the next $5."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-16-0833-round-numbers-are-easier.jpg",
+  "card": "$50 a week beats ==$47.63== a week."
+}

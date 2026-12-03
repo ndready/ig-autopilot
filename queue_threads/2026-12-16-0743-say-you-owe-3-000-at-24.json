@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "time": "07:43",
+  "scheduled_at": "2026-12-16T07:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Say you owe $3,000 at 24% APR (the yearly interest rate) and pay $100 a month.\n\nThat's about 46 months and $1,630 of interest.\n\nOpen your card app and find your APR. Send this to the friend who says 'I'll pay it down later.'",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Numbers hold up: about 46 months and about $1,630 interest at 2% a month.",
+      "No action. Add 'Open your card app and find your APR.'",
+      "No send line. Add one for the friend who says 'I'll pay it down later.'"
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-16-0743-say-you-owe-3-000-at-24.jpg",
+  "card": "'It's only $100 a month.' It's ==46 months==."
+}

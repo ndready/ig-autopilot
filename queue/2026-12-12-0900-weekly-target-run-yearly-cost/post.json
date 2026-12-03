@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-12",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Weekly Target run yearly cost",
+  "angle": "Receipt: snacks $12, candle $18, while-I'm-here $10 = $40 a week, $160 a month, $2,080 a year; one line was planned.",
+  "pillar": "spending_traps",
+  "score": 84,
+  "hook_formula": 6,
+  "hook": "==$28== of every Target run wasn't on the list",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "==$28== of every Target run wasn't on the list",
+      "score": 82
+    },
+    {
+      "formula": 10,
+      "text": "If you ==pop into Target== every week, watch this",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who's ==just popping in== to Target",
+      "score": 62
+    }
+  ],
+  "caption": "$28 of every Target run wasn't on the list.\nSay you spend $40 a week. That's $2,080 a year. Skip the candle and $936 a year stays yours.\nSend this to the friend who's just popping into Target.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 9,
+    "numbers": 18,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 9,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 8,
+      "accuracy": 8
+    },
+    "notes": [
+      "Hook: \"$28 of every Target run wasn't on the list\" states a universal fact with no baseline, and \"Say you spend $40 a week\" only arrives in beat 1's voiceover. Make it hypothetical and give the unit: \"Say your $40 Target run has $28 you didn't plan\". Or lead with the yearly cost from the brief and the playbook trial: \"A $40 weekly Target run is $2,080 a year\".",
+      "Math checks out: $12+$18+$10=$40, $40x52=$2,080, $28x52=$1,456, $10x52=$520, $1,456-$520=$936. The label is inconsistent, though. The voiceover says \"Extra item, $10\" and the receipt visual says \"While I'm here\". Use the same name in both, ideally the brief's \"While I'm here\".",
+      "Beat 4 is overloaded. \"Skip the candle, keep one $10 extra. Your run drops from $40 to $22. Extras go from $1,456 a year to $520, so $936 a year stays yours.\" That's one action plus four numbers. Cut it to \"Skip the candle. Run drops $40 to $22. That's $936 a year back.\" The versus visual can carry $1,456 vs $520.",
+      "The action and the rule don't connect. Beat 5 says type your Target list, but the closing rule is \"Extras: $10 a trip, $520 a year\", which reads like a label, not a rule. Make beat 5 \"Type your list, add one $10 extra line\". End with a saveable rule: \"Rule: one planned $10 extra per trip\". Then the notes-app action and the final beat say the same thing.",
+      "Small voice fixes: \"The candle did not need a ride home\" should be \"didn't\" to match the contractions rule. The jokes are good, so keep the dry tone. Also trim beat 1's voiceover, which repeats the on-screen hook, to something like \"Say you spend $40 a week. Here's the receipt.\""
+    ]
+  },
+  "scheduled_at": "2026-12-12T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 25",
+  "beats": [
+    {
+      "line": "$28 of every Target run wasn't on the list. Say you spend $40 a week. Here's the receipt.",
+      "text": "==$28== of every Target run wasn't on the list",
+      "label": "receipt check",
+      "cta": false
+    },
+    {
+      "line": "Say only the snacks were on your list. Snacks, $12. Candle, $18. Extra item, $10. The candle did not need a ride home.",
+      "text": "Only the ==snacks== were on the list",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$40== Target run",
+        "items": [
+          [
+            "Snacks",
+            "[-$12]"
+          ],
+          [
+            "Candle",
+            "[-$18]",
+            "cut"
+          ],
+          [
+            "While I'm here",
+            "[-$10]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$40]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $40. Times 52 weeks is $2,080 a year. The $28 off-list part is $1,456.",
+      "text": "$40 x 52 weeks = ==$2,080==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$2,080",
+        "label": "a year from ==$40== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Skip the candle, keep one $10 extra. Your run drops from $40 to $22. Extras go from $1,456 a year to $520, so $936 a year stays yours.",
+      "text": "Run drops from $40 to ==$22==",
+      "label": "the trick",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$28 extras",
+          "value": "$1,456",
+          "note": "a year, unplanned"
+        },
+        "right": {
+          "label": "$10 extra",
+          "value": "$520",
+          "note": "$936 a year stays yours"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Today, open your notes app and type this week's Target list.",
+      "text": "Type this week's ==Target list==",
+      "label": "do this today",
+      "cta": false
+    },
+    {
+      "line": "Extras: $10 a trip, $520 a year. Send this to the friend who's just popping into Target.",
+      "text": "Extras: ==$10== a trip, $520 a year",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "==$28== of every Target run wasn't on the list",
+  "cover_sub": "the receipt, with real math",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 51.389
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-16",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "What to do with a raise",
+  "angle": "Example $3,000 raise, about $2,400 after tax, is $46 a week; send half ($23) to future you for $1,196 a year, keep half to enjoy.",
+  "pillar": "spending_traps",
+  "score": 77,
+  "hook_formula": 18,
+  "hook": "A $3,000 raise is ==$46== a week. Split it.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "A $3,000 raise is ==$46== a week. Split it.",
+      "score": 84
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to spend ==half== your raise.",
+      "score": 73
+    },
+    {
+      "formula": "7 Wrong Way, Right Way",
+      "text": "Wrong way: spend it all. Right way: ==split== it.",
+      "score": 61
+    }
+  ],
+  "caption": "A $3,000 raise is $46 a week. Split it.\nSay it's about $2,400 after tax. Send $23 a week to future you for $1,196 a year, and keep $23 to enjoy.\nSend this to the friend who just got a raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.6,
+    "hook_words": 9,
+    "numbers": 27,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "accuracy": 7
+    },
+    "notes": [
+      "Hook and baseline mismatch: 'A $3,000 raise is ==$46== a week.' A reader who divides $3,000 by 52 gets $58, not $46, and the hook never says 'after tax' or 'a year'. Rewrite: 'A $3,000 raise is ==$46== a week after tax.' Or lead with the yearly figure, as the playbook suggests: '$2,400 a year after tax is ==$46== a week.' Slide 1 sub 'Example numbers, split in half' should become 'If you get a $3,000 raise this year'.",
+      "The tax step looks like fact but is a guess. 'Taxes, about [-$600]' is a flat 20% with no label, and real withholding varies. Change the body to 'Say about 20% goes to tax. Check your own pay stub.' The math line then reads 'Taxes, about 20% [-$600]'. Also define 'take-home' once: 'what lands in your account'.",
+      "Slides 2-7 are all the same 'step' template, with no big_number or compare slide to break the rhythm. Slide 7 ('Enjoy the other half', $1,196 to enjoy) repeats slide 5, and the table repeats slides 3-7. Cut slide 7 and merge it into slide 5 or the table. Put a big_number slide ('$1,196 a year') in its place for the payoff, and change the labels 'line 1/2/3/4' to 'step 1/2/3'.",
+      "Weak claim and weak ending. 'Raises vanish without a plan' and 'quietly leaks into little spends' are unsourced. Make it concrete and dry: 'Say your raise lands in checking. No job assigned, so it becomes $46 of random Tuesday.' The close also needs a numbered rule of thumb to save. Add to the table or CTA: 'Rule: split every raise 50/50.' The caption should also end with 'Follow for one money page a day' and a 3-word question like 'Half or more?'.",
+      "Tighten the action and the hook for originality. Slide 6 does the right thing by naming the screen, but the cover's 'Split it' is vague. Try 'Split it 50/50' in the hook. Make the CTA name a reason: 'Send this to the friend who just got a raise and says they'll 'figure it out later'.' Slide 5 'No guilt either way' is the real hook for this audience (permission to spend). Consider surfacing it on the cover or as the second hook option."
+    ]
+  },
+  "scheduled_at": "2026-12-16T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 35",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "A $3,000 raise is ==$46== a week. Split it.",
+      "sub": "Example numbers, split in half",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Raises vanish without a plan",
+      "body": "The extra lands in your account and quietly leaks into little spends. Give it a job first."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "Start with the after-tax number",
+      "body": "Taxes take a bite first.",
+      "math": [
+        "Raise a year [+$3,000]",
+        "Taxes, about [-$600]",
+        "= $2,400 take-home"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "Make it weekly",
+      "body": "A week feels doable.",
+      "math": [
+        "Take-home [+$2,400] a year",
+        "Divide by 52 weeks",
+        "= $46 a week"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "Split it in half",
+      "body": "No guilt either way.",
+      "math": [
+        "Raise a week [+$46]",
+        "To future you [-$23]",
+        "= $23 left to enjoy"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Automate the half",
+      "body": "Open your bank app. Set a $23 weekly auto-transfer.",
+      "math": [
+        "[-$23] x 52 weeks",
+        "= $1,196 saved a year"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 4",
+      "title": "Enjoy the other half",
+      "body": "A little treat, guilt-free.",
+      "math": [
+        "[+$23] x 52 weeks",
+        "= $1,196 to enjoy"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Raise, split",
+      "rows": [
+        [
+          "Raise a year",
+          "[+$3,000]"
+        ],
+        [
+          "After tax",
+          "[+$2,400]"
+        ],
+        [
+          "Per week",
+          "[+$46]"
+        ],
+        [
+          "Each half, weekly",
+          "[+$23]"
+        ]
+      ],
+      "total": [
+        "Future you, a year",
+        "[+$1,196]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who just got a raise",
+      "body": "Half to future you, half to enjoy. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on splitting an example $3,000 raise: about $2,400 after tax is $46 a week, $23 goes to savings for $1,196 a year, and $23 is kept to enjoy. Ends with a summary table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T12:00:00-05:00",
+    "status": "queued"
+  }
+}

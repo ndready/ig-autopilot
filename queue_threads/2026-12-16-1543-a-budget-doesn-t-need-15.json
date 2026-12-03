@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "time": "15:43",
+  "scheduled_at": "2026-12-16T15:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "A budget doesn't need 15 categories. It needs 3 lines.\n\nSay you take home $2,800: bills $1,400, future you $560, yours $840.\n\nOpen your notes app and write your 3 lines.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'3 lines: bills, future you, yours' has no numbers. Add $2,800: $1,400, $560, $840.",
+      "The lines should sum to $2,800. They do.",
+      "Add an action: 'Open your notes app and write your 3 lines.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-16-1543-a-budget-doesn-t-need-15.jpg",
+  "card": "A budget fits on ==3 lines==: bills, future you, yours."
+}

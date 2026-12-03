@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-16",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "$5 a day is not small",
+  "angle": "$5 x 365 = $1,825 a year; $5 x 7 = $35 a week, so $1,000 in about 29 weeks; end with a $35 weekly auto-transfer.",
+  "pillar": "first_1000",
+  "score": 80,
+  "hook_formula": 23,
+  "hook": "Move $5 a day. That's ==$1,825== a year.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "Move $5 a day. That's ==$1,825== a year.",
+      "score": 84
+    },
+    {
+      "formula": 13,
+      "text": "$0 to ==$1,000== in 29 weeks on $5 a day",
+      "score": 78
+    },
+    {
+      "formula": 22,
+      "text": "Saving $5 a day is ==not== small. It's $1,825.",
+      "score": 72
+    }
+  ],
+  "caption": "Move $5 a day. That's $1,825 a year.\n$5 x 7 days is $35 a week. 29 weeks of $35 is $1,015, so your first $1,000 is about 29 weeks away. Tip: schedule the transfer for payday.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.1,
+    "hook_words": 8,
+    "numbers": 14,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "accuracy": 8
+    },
+    "notes": [
+      "Fix the weekly-versus-payday mismatch. The audience is paid monthly and often broke before payday, and a $35 weekly pull can bounce in week 4. The caption's 'Tip: schedule the transfer for payday' also clashes with 'weekly'. Change the beat 5 line to 'Open your bank app and set a $35 weekly auto-transfer, starting the day after payday.' Then cut the caption tip, or change it to 'Pick the day after payday.' Keep one action only.",
+      "The idea is the generic 'small amounts add up' tip. Sharpen it with the myth flip the brief half-has. After 'Yes, really.' in beat 1, add a dry line such as 'You don't have to quit coffee. Just move the $5.' Better, make the hook a contrast: '$5 a day feels like nothing. It's $1,825 a year.' This keeps the first line at 10 words or fewer and avoids opening with an imperative.",
+      "Beat 4's on-screen math has no units: '$35 x 29 = $1,015'. The playbook wants units on every line for sound-off viewers. Write '$35 a week x 29 weeks = ==$1,015==' or '$35/wk x 29 wks = ==$1,015==', and show the line at a size that still fits.",
+      "Beat 4's voice line is clunky: 'Yes, 29 weeks of $35 is $1,015, so you get $15 extra.' It repeats 'Yes' from beat 1. Rewrite it as 'Your first $1,000 takes 29 weeks of $35. That's $1,015, so you land $15 over.' Also trim beat 2, 'Say one five dollar coffee goes to savings instead. The coffee will survive...', which is wordy for one beat. Try 'Say a $5 coffee goes to savings instead. The coffee will survive. $5 x 365 days is $1,825.'",
+      "The last beat does two jobs: the rule plus the send prompt. Make the rule line stand alone on screen ('$35 a week = $1,000 in 29 weeks'). Keep the send line in the voice, but name the person and the reason more sharply: 'Send this to the friend who says saving $5 a day is pointless.' The caption should also end with a 3-word-answerable question or save prompt, not only 'Follow...'. For example: 'Save this for payday. Could you move $35 a week?'"
+    ]
+  },
+  "scheduled_at": "2026-12-16T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 38",
+  "beats": [
+    {
+      "line": "Move five dollars a day. That's $1,825 a year. Yes, really.",
+      "text": "Move $5 a day. That's ==$1,825== a year.",
+      "label": "the real number",
+      "cta": false
+    },
+    {
+      "line": "Say one five dollar coffee goes to savings instead. The coffee will survive. Five dollars times 365 days is $1,825.",
+      "text": "$5 x 365 = ==$1,825==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,825",
+        "label": "a year from ==$5== a day"
+      },
+      "cta": false
+    },
+    {
+      "line": "Daily is hard to picture, so go weekly. Five dollars times seven days is $35 a week.",
+      "text": "$5 x 7 = [+$35] a week",
+      "label": "step 1",
+      "cta": false
+    },
+    {
+      "line": "Your first $1,000 is about 29 weeks of that. Yes, 29 weeks of $35 is $1,015, so you get $15 extra.",
+      "text": "$35 x 29 = ==$1,015==",
+      "label": "step 2",
+      "visual": {
+        "type": "count",
+        "number": "29 weeks",
+        "label": "to your first ==$1,000== at $35 a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $35 weekly auto-transfer. That's a transfer that runs by itself.",
+      "text": "Set a ==$35== weekly auto-transfer",
+      "label": "the trick",
+      "cta": false
+    },
+    {
+      "line": "Rule: $35 a week is $1,000 in 29 weeks. Send this to the friend who thinks saving five bucks a day is pointless.",
+      "text": "$35/week = ==$1,000== in 29 weeks",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "Move $5 a day. That's ==$1,825== a year.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 49.405
+  }
+}

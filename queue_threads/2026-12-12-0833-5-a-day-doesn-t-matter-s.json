@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "time": "08:33",
+  "scheduled_at": "2026-12-12T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "\"$5 a day doesn't matter.\"\n\nSay you spend $5 a day on a snack run: $5 x 365 days = $1,825 a year.\n\nCut 25%, not 100%. That's $1.25 less a day, or $456 a year.\n\nOpen your bank app and add up last week's $5 buys.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 98,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'$5 x 365 days = $1,825' is correct, but the $5 has no baseline. Write 'Say you spend $5 a day on a snack run.'",
+      "This is the 100th '$5 a day' post. Add the rule 'Cut 25%, not 100%': $1.25 less a day is $456 a year.",
+      "No action. Add 'Open your bank app and add up last week's $5 buys.'"
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-12-0833-5-a-day-doesn-t-matter-s.jpg",
+  "card": "'$5 a day doesn't matter.' ==$1,825== a year."
+}

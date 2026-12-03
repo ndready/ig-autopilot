@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-10",
+  "time": "12:13",
+  "scheduled_at": "2026-12-10T12:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": 22,
+  "text": "Your latte isn't the leak. Delivery fees are.\n\nOne order adds $15 in fees and tip. Twice a week is $1,560 a year.\n\nOpen your bank app and search 'delivery' for last month. Send this to the friend who 'only' orders on Fridays.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "The math is right ($15 x 2 x 52 = $1,560), but there's no action. Add 'Open your bank app and search \"delivery\" for last month.'",
+      "No send line. Add 'Send this to the friend who 'only' orders on Fridays.'",
+      "The latte-myth flip is common. The $1,560 yearly figure is the fresh part, so keep it in line two."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-10-1213-your-latte-isn-t-the-lea.jpg",
+  "card": "The latte isn't the leak. ==Delivery fees== are."
+}

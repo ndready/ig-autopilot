@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-14",
+  "time": "15:43",
+  "scheduled_at": "2026-12-14T15:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say you owe $800 on a card at 29% and $300 on a card at 15%.\n\nAvalanche: pay the highest interest first (the 29% card). Snowball: pay the smallest balance first (the $300 card).\n\nWhich one would keep you going?",
+  "topic_tag": "Debt",
+  "poll": [
+    "Avalanche",
+    "Snowball"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Both definitions are in the text, but there are no numbers. Add a hypothetical: $800 at 29% and $300 at 15%.",
+      "Show where each method starts: avalanche takes the 29% card, snowball takes the $300 card.",
+      "Avalanche vs snowball is a standard debate. The worked numbers make it fresh."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-14-1543-say-you-owe-800-on-a-car.jpg",
+  "card": "Avalanche or snowball: pick the one you'll ==finish==."
+}

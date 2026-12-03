@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-15",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Rent as a share of take-home",
+  "angle": "Guess before you swipe: $1,200 / $2,800 = 43%, $1,600 left to spend; the action is dividing your own rent by take-home.",
+  "pillar": "paycheck_math",
+  "score": 80,
+  "hook_formula": 23,
+  "hook": "Rent is $1,200, take-home is $2,800. Guess the ==percent==.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "Rent is $1,200, take-home is $2,800. Guess the ==percent==.",
+      "score": 82
+    },
+    {
+      "formula": "not_x_its_y (brand formula)",
+      "text": "Your rent is ==not== the problem. Its share of your pay is.",
+      "score": 66
+    },
+    {
+      "formula": "vs (brand formula)",
+      "text": "Rent vs take-home: the ==percent== math",
+      "score": 58
+    }
+  ],
+  "caption": "Rent is $1,200, take-home is $2,800. Guess the percent.\nIt's 43%, which leaves $1,600 to spend on everything else. Divide your own rent by your take-home tonight.\nSend this to the friend who just signed a new lease.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 9,
+    "numbers": 25,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "accuracy": 7
+    },
+    "notes": [
+      "Slide 7 says 'Divide rent by your last paycheck.' That breaks the math for anyone paid biweekly or twice a month, because rent is monthly. Write 'Open your bank app. Add up last month's take-home. Divide rent by that.' Use 'monthly take-home' on slides 7 and 9 as well.",
+      "'Take-home' is only defined on slide 4, after it has been used three times. Define it on slide 2 or 3 in one plain phrase: 'Take-home = what actually lands in your account after tax.' Then cut the slide 4 body line, which is a weak filler.",
+      "The deck has no saveable rule of thumb with a number, which the playbook asks for. Slides 5, 6 and 8 all restate the same $1,600 / $57 result. Merge slides 5 and 8 and drop one. Use the freed slide for a rule such as 'Rule: rent / monthly take-home. Write your % down.' Or add a $2,000 take-home example showing the same $1,200 rent at 60%, so the reader sees why the share matters.",
+      "Slide 2 body, 'Rent leaves first, then the rest vanishes', is vague, and 'left to spend' on slides 5, 6 and 8 is misleading because bills, food and savings still come out of it. Say 'Rent leaves first. What's left has to cover food, bills and savings.' Relabel the result 'left for everything else'. Make the slide 2 title a sharper felt problem than 'Rent feels big. Is it?', which is a question answerable with 'no'.",
+      "Slides 2 to 7 all use the same 'step' template, and the CTA slide stacks two actions ('Send this' in the title and 'Divide your rent tonight' in the body). Mix in big_number or compare layouts: show 43% as a big number, and use bars for $1,200 rent vs $1,600 left. On the CTA, keep one action: 'Send this to the friend who just signed a new lease. Ask them their percent.' Drop the odd 'Examples, not advice.' or move it to the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-15T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 32",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Rent is $1,200, take-home is $2,800. Guess the ==percent==.",
+      "sub": "Guess before you swipe",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Rent feels big. Is it?",
+      "body": "Rent leaves first, then the rest vanishes. One division shows how big it really is."
+    },
+    {
+      "template": "step",
+      "label": "your guess",
+      "title": "Rent ==$1,200==. Take-home $2,800.",
+      "body": "What share of your pay is rent? A: 30%. B: 43%. C: 55%. Pick one."
+    },
+    {
+      "template": "step",
+      "label": "the answer",
+      "title": "It's ==43%==",
+      "body": "Take-home is what lands in your account.",
+      "math": [
+        "$1,200 / $2,800 = 0.43",
+        "= 43% goes to rent"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "What's ==left== to spend",
+      "body": "That still has to cover bills, food and savings.",
+      "math": [
+        "Take-home [+$2,800]",
+        "Rent [-$1,200]",
+        "= $1,600 left to spend"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "Per ==$100== you earn",
+      "body": "Small numbers are easier to feel.",
+      "math": [
+        "Paycheck [+$100]",
+        "Rent share [-$43]",
+        "= $57 left to spend"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Divide your ==own== rent by pay",
+      "body": "Open your bank app. Divide rent by your last paycheck.",
+      "math": [
+        "Rent / take-home",
+        "= your percent"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Rent share",
+      "rows": [
+        [
+          "Take-home",
+          "[+$2,800]"
+        ],
+        [
+          "Rent",
+          "[-$1,200]"
+        ],
+        [
+          "Rent share",
+          "43%"
+        ]
+      ],
+      "total": [
+        "Left to spend",
+        "[+$1,600]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who just signed a new lease",
+      "body": "Divide your rent by your take-home tonight. Examples, not advice."
+    }
+  ],
+  "alt_text": "Quiz carousel from onepage.habits. Rent of $1,200 on a $2,800 take-home is 43%, leaving $1,600 to spend. The last slides show a summary table and a prompt to divide your own rent by your take-home.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T12:00:00-05:00",
+    "status": "queued"
+  }
+}

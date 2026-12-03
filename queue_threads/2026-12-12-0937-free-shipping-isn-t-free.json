@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12",
+  "time": "09:37",
+  "scheduled_at": "2026-12-12T09:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Free shipping isn't free if you add a $23 item to dodge a $6 fee.\n\nCart's $12, free shipping starts at $35.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 8,
+    "pass": true,
+    "notes": [
+      "Math is right ($35 - $12 = $23). Good fresh angle.",
+      "Optional: add a rule such as 'If it's not on your list, pay the $6.'",
+      "Optional: add a send line for the friend who always pads the cart."
+    ]
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-12-0937-free-shipping-isn-t-free.jpg",
+  "card": "Free shipping cost you ==$23== to save $6"
+}

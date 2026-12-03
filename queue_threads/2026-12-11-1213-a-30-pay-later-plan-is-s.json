@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "time": "12:13",
+  "scheduled_at": "2026-12-11T12:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": 3,
+  "text": "A $30 pay-later plan is still a debt.\n\nIt's small. It's also due. Say it's 4 payments of $7.50, 2 weeks apart. Three plans like that is $22.50 due every 2 weeks.\n\nOpen your bank app and count your pay-later plans.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "'Nobody tells you' is an unsourced claim and a stale opener. Open with the fact: 'A $30 pay-later plan is still a debt.'",
+      "There's no worked example. Add 4 payments of $7.50, then three plans at $22.50 every 2 weeks.",
+      "'It's small. It's also due.' is a good dry line. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-11-1213-a-30-pay-later-plan-is-s.jpg",
+  "card": "A $30 'pay later' plan is still ==debt==."
+}

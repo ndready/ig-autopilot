@@ -118,5 +118,1007 @@
       "Shareability: no send line. Add \"Send this to the friend with 'just one more streaming app.'\"",
       "Poll options are clean and short, and they don't overlap, so keep them."
     ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Hook 'Eating out: $400 a month, $173 more a year' reads like a label. It never says why the cost rises. Try 'Prices up 3.6%: $400 of eating out costs $173 more a year'. That names the cause and keeps the baseline and the unit.",
+      "Accuracy: 'Swap one $15 meal out for a meal at home. That's $15 back' overstates the saving, because the home meal still costs groceries. Write: 'Say the home meal costs $5. You keep $10, about two-thirds of the $14.40.' Or say 'cook at home and skip a $15 meal out'. Then fix 'covers it' everywhere (beat 4 text, beat 6, caption) so it's honest: 'a $15 meal out skipped, with no replacement, covers it'.",
+      "Rounding and dates: $14.40 x 12 is $172.80, so say 'about $173 a year'. Also name the source properly: 'USDA forecasts eating out prices up 3.6% (its latest forecast for next year)'. Don't leave the period vague, and don't imply it's a guarantee. Add one calm line: 'It's a forecast, not a promise. Your menu may vary.'",
+      "The CPI-day angle isn't used, so the timing hook is lost. Add to beat 1 or 2: 'Inflation numbers (CPI, the monthly price report) come out today.' Define CPI in one plain phrase, or leave it out. Also the beat 3 on-screen text '$400 x 3.6% = [-$14.40] a month' shows a minus sign when it's a cost increase. Use '+$14.40' so a sound-off viewer isn't confused.",
+      "The ending is flat. Beat 6 repeats the hook numbers, and 'Send this to the friend who orders takeout every Friday' has no reason. Replace it with 'Send this to the friend who says takeout is only $15. It's $180 a year.' Give the save a rule with a number, like 'Skip 1 meal out a month per 3.6% rise'. Also add one dry-humour line, e.g. 'Your burrito got a raise. You didn't.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Beat 4 contradicts itself. The line 'Skip one $15 meal out with no replacement and that covers it. Or cook it for $5 and keep $10' offers two actions in one beat, which the playbook says to stop. The cook option saves only $10, which is under the $14.40 rise. Pick one honest action: 'Swap two $15 meals out for $5 home meals. That's $20 saved, and it covers the $14.40.' Update the versus visual to match ($20 vs $14.40).",
+      "'No replacement' isn't realistic, because you still eat, and groceries cost money. It also means 'one $15 meal covers it' only works by ignoring the food you'd buy instead. Use the swap framing in beat 4, the closing beat (beat 6) and the caption so the numbers agree.",
+      "The closing line 'Send this to the friend who says takeout's only $15. It's $180 a year.' adds a second number ($180) next to $173. It only holds if that friend buys one meal a month, which the person who says 'only $15' probably doesn't. Rewrite it: 'Send this to the friend who says delivery's only $15 a time. Twice a week is $1,560 a year.' ($15 x 2 x 52 = $1,560.) Or drop the extra figure and keep one number family. Change the caption to match.",
+      "Beat 1 line is too long and clumsy: 'Eating out's forecast up 3.6%, so $400 a month adds about $173 a year. CPI, the monthly price report, is out today.' Split it into short sentences. Say 'USDA forecasts eating out prices up 3.6% this year.' Name the year, as the playbook asks you to avoid assumed dates, and state that the 3.6% applies to the whole year, not the next 12 months from today. Then give CPI its own short line, 'CPI is the monthly price report. It's out today.'",
+      "The last beat has no rule a viewer can reuse. 'One $15 meal skipped covers it' only works for the $400 example. Make the saveable rule a formula, for example 'Rule: eating-out budget x 3.6% = your monthly bump.' Make the action name the screen: 'Open your bank app, total last month's eating out.' Keep the dry 'Your burrito got a raise' line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 4 contradicts itself. Skipping a $15 meal covers the $14.40, but 'Cook for $5 instead and you keep $10' is wrong. Cooking nets $10, which does NOT cover $14.40. The versus card ($15 skip vs $10 cook) repeats the error. Cut the cook option. Write: 'Skip one $15 meal. That's $15 saved, $14.40 covered.' Put one action per beat, with no second option.",
+      "The hook states a forecast as fact: 'Prices up 3.6%'. Beat 2 then says 'a forecast, not a promise'. The hook also has no baseline, because '$400 eating out' lacks 'a month'. Try: 'Forecast: $400 a month eating out costs $173 more a year'. Use the same wording in beat 1's line and the caption, which also say '$400 of eating out' with no period.",
+      "The last beat is muddled. 'Spend x rise = the meal to skip' is not a saveable rule, and 'Monthly, that's $180 a year' adds a new number nobody asked for. Replace it with a rule that has a number: 'Rise of 3.6% on $400 = skip one $15 meal.' Then close with: 'Send this to the friend who orders $15 delivery every week.' Drop the $180 line.",
+      "Fix the unsourced and assumed claims. 'CPI, the price report, drops today' assumes a release date, and 'USDA's latest forecast' doesn't name the year. Write 'USDA forecasts eating out up 3.6% in [year]' using the actual year, and only say 'today' if the CPI date is confirmed. Define CPI in plain words once ('the monthly inflation report') or cut it from beat 1, since it isn't needed for the idea.",
+      "Beat 5 gives a good under-10-minute action, but it competes with the skip-a-meal action in beat 4, so the viewer has two jobs. Make the bank-app step the only action and tie it to the math: 'Open your bank app, add up last month's eating out, multiply by 3.6%.' Keep 'Your burrito got a raise. You didn't.' It's the dry-humour line and it works."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Slides 2-7 all use the `step` template, six in a row. The design rule is never the same layout twice in a row except `text`. Make 'why' a `text` slide. Make the $1,400 / $560 / $840 results `big_number` or `math` slides. Make 'Think weekly' a `compare` or `big_number` ($210 a week). Only the cover and table currently differ.",
+      "Slides 4 and 7 conflict. Slide 4 says 'Move it on payday', and slide 7 says 'Set a $140 weekly transfer'. A reader paid monthly won't know which to do. Slide 4 body: 'Savings first, then extra debt.' Slide 7: 'Set a $140 weekly transfer' only, and drop 'Move it on payday'. Or make it a single $560 transfer on payday and cut the weekly math there.",
+      "'Future you and debt' is vague, and slide 4's 'Savings, then extra debt' puts two actions in one beat. Define it once: 'Future you and debt: $560. Pay minimums in Bills. This $560 goes to savings first, then extra debt.' That also settles whether minimum payments sit in the $1,400.",
+      "The table is titled 'The 50/20/30 split', but the cover promises a '3-line split'. Most readers know 50/30/20, so 50/20/30 looks like a typo. Retitle the table to 'Your $2,800 in 3 lines' and keep the % in small labels. Or add one line saying 'Bills 50, future you 20, yours 30'. This also helps originality, since the generic rule is the weak point. Lead with the felt problem or a number instead, e.g. 'Broke by the 20th? Split $2,800 in 3 lines.'",
+      "The ending is missing a saveable rule with a number, and the dry humour is weak. 'Enjoy a little treat' is flat. Try 'Yours is $840. Spending it is the plan, not a crime.' Put a rule on the table or cta slide: 'Bills 50, future you 20, yours 30'. The caption also lacks 'Follow for one money page a day'. Add 'Save this table' to the cta, since only 'send' is prompted."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Date mismatch: the math is right ($1,400 / $70 = 20 days, / $50 = 28 days, 28 - 20 = 8). But the setup says 'payday is 28 days away', then the hook and close say 'broke by the 20th'. Day 20 of a 28-day stretch is only 'the 20th' if you start on the 1st. Rewrite beat 2 as: \"Say it's the 1st, you've got $1,400 left to spend, and payday is the 29th.\" Or change every 'the 20th' to 'day 20'.",
+      "The saveable rule has no number in the on-screen text. The last beat text 'Broke by the 20th is ==pace==' just repeats the title. Replace it with the formula: 'Left / days to payday = ==daily cap==' and keep '$1,400 / 28 = $50' in beat 5. Viewers will screenshot the formula, not the slogan.",
+      "Beat 5 is missing a one-phrase caveat. Add: \"Subtract bills due before payday first.\" Otherwise someone divides their whole balance, rent included, and gets a fake daily number. Keep it to one short line so it stays one idea.",
+      "The caption question is weak. 'Which one are you? Answer in 3 words' makes people reread the setup and invites replies like 'neither, honestly'. Use a clean 3-word prompt: \"What's your daily number?\" Also, the caption's first line repeats the hook word for word. Open it with the felt problem instead: \"Broke by day 20 usually isn't a spending problem.\"",
+      "The angle is a fairly common 'daily budget' idea. Add a fresh dry-humour line or a sharper cost reveal to beat 4, for example: \"$20 a day is one takeout order. It's also 8 more days of groceries.\" This ties the $20 gap to a real purchase. The send line is good, but add a reason: \"Send this to the friend who's 'fine until the 20th'.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Beat 5 adds a second idea. 'Subtract bills due before payday' brings in bills, but the $1,400 was already 'left to spend'. Cut that clause: 'The rule: divide what's left by days to payday. $1,400 over 28 days is $50.' The numbers stay the same.",
+      "Beat 6 packs several steps into one 'two minutes' action: find the balance, subtract bills, count days, divide. Make it one action that names the screen: 'Tonight, open your bank app. Divide what's left by days to payday. That's your daily cap.' Or drop 'Two minutes', which promises more than the beat delivers.",
+      "Beat 4 has an unsupported claim and a vague line. 'That $20 gap is one takeout order' is an assumption, and 'Plan around it' means nothing. Try: 'Say a takeout order is $20. Skip one a day and you get 8 more days.' Or drop the takeout claim: '$20 less a day buys 8 more days.'",
+      "The final beat's on-screen rule, 'Left / days to payday = daily cap', has no number. The playbook wants a saveable rule with a number. Use '$1,400 / 28 days = $50 a day' or 'Left / days to payday = daily cap. Here: $50.' Also make the hook's baseline explicit: 'on $1,400 left to spend' beats a bare '$1,400'.",
+      "Caption: cut 'usually' in 'usually isn't a spending problem', since it's an unsourced claim and also muddled, because $70 a day is spending. Write 'Broke by day 20 is often a pace problem.' Then match the brief's 3-word question: 'Which one are you? $70 or $50?' The current 'What's your daily number?' invites long answers and doesn't tie to the two options."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Beat 5, \"Subtract bills due before payday first. Then $1,400 over 28 days is $50 a day.\": this is two actions in one beat. It also clashes with beat 2, where $1,400 is already \"left to spend\". Cut the bills clause from the voice line. Write \"Take what's left, divide by days to payday. $1,400 / 28 = $50.\" Keep the bills point for the caption if you want it.",
+      "Beat 4, \"$20 a day is 8 days\": a sound-off viewer can't see where 8 comes from, because the real math is 28 - 20 = 8. Change the on-screen text to \"28 - 20 = 8 extra days\", or show \"$50 lasts 28. $70 lasts 20.\" Also cut \"One takeout order\" or make it dry and hypothetical, e.g. \"About one takeout order\". Right now it reads as a fact, and it crowds the beat with a second idea.",
+      "The brief asks for a 3-word reply, but the reel never asks it, and the caption asks \"What's your daily number?\", which invites a number rather than a 3-word answer. Put the question in the last beat and the caption: \"Which one are you? $70 or $50?\" Answers like \"$70, sadly\" are easy to give.",
+      "The last beat does too much, with a rule, a recap and a send line. The on-screen rule \"Left / days to payday = daily cap\" has no number, and the playbook wants a saveable rule with one. Use \"Left / days to payday = daily cap. $1,400 / 28 = $50.\" Keep beat 6 as the single action, and let the final beat be just the rule plus the send line.",
+      "Caption line 1, \"Broke by day 20 usually isn't a spending problem\", is an unsourced claim, and it's debatable since $70 a day is spending. Swap in the dry, safe version: \"Broke by the 20th is often just math you never ran.\" Also add the 8-day gap to the caption so it works when saved on its own: \"$20 less a day buys 8 more days.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The math checks out: 3 x $18 = $54, 18 weeks is $972, 19 weeks is $1,026. The weak spot is the premise. Skipping lunch out doesn't save the full $18, because a packed lunch costs something. Add one line in the math beat, like 'Pack a $5 lunch and you still save $13 a lunch.' Otherwise 'the $54 transfer' overstates what you'd actually have.",
+      "The hook '$0 to $1,000 on 3 lunches' has no unit or baseline, which the playbook says to stop doing. Try '3 lunches a week at $18: guess the weeks to $1,000'. If that runs long, use '3 lunches a week = $1,000 in how many weeks?'. The viewer should see the weekly rhythm before the quiz starts.",
+      "The beat 1 voice line 'Zero to one thousand dollars on three lunches' reads like you'd get $1,000 from spending on lunches. Say it as 'Three lunches out a week. How many weeks until that's $1,000?'. Also cut the 12-week option. It's too easy to dismiss, so the guess has no tension. Try 15, 19 or 26.",
+      "The final rule 'Three lunches is about nineteen weeks to your first $1,000' is a recap with no habit in it. The playbook wants a saveable rule of thumb with a number, like 'Cut 25%, not 100%'. Add 'Swap 1 lunch a week: $18 x 52 = $936 a year.' Someone who won't drop all three lunches then has a smaller version to try. It also gives the dry-humour line the post is missing.",
+      "The action beat 'set a $54 weekly transfer' only works if the lunches really stop, and that isn't said. Change it to 'Open your bank app and set a weekly auto-transfer. Start at $18 if $54 feels like a lot.' This also keeps to one action per beat. The caption could end with the cta_line 'Follow for one money page a day' after the send line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy check: every calculation holds. 3 x $18 = $54; 18 weeks = $972, 19 weeks = $1,026; $13 x 3 = $39, so about 26 weeks; $13 x 52 = $676. The brief's quiz options were 12, 19, 28, but the draft uses 15, 19, 28. That's fine as long as 15 stays consistent everywhere, but 15 is close enough to 19 that it makes the quiz easy. Use 12 or 14 to keep it a real guess.",
+      "Too many actions. Beat 5 says pack a lunch, beat 6 says set an auto-transfer, and beat 7 says swap one lunch and send this. Beat 7 also adds a new $676 figure on top of the CTA. Keep one action, the bank-app auto-transfer. Cut the 'Swap 1 lunch a week: $676 a year' beat, or fold the $13 swap into beat 5 and drop beat 7's math. Let the last beat be the send line plus one rule.",
+      "The premise is muddled. The quiz asks 'weeks to $1,000' as if the full $54 gets saved, but nobody eats nothing for lunch. Beat 4 hedges with 'if all of it goes to savings', which is easy to miss. Fix beat 1 or 2 to say 'Say you skipped the $54 and saved it' or 'If you moved that $54 to savings'. Then the $5 packed lunch in beat 5 reads as the realistic version rather than a correction.",
+      "Beat 6 says 'Start at $18 if $54 is a lot', but the reel never says what that does to the timeline. $18 a week is 56 weeks to $1,000. Either add 'about 56 weeks, still a start' or cut the line. Right now it leaves a loose number and weakens the 19-week payoff.",
+      "Beat 4 repeats beat 3. Both say 19 weeks and $1,026. Merge them, or use beat 4 for something new, such as a saveable rule: 'Weekly spend x 19 = about $1,000 gone' or 'Divide $1,000 by your weekly number'. A rule with a number gives people something to save. The line 'Your sandwich won't mind' is a good dry touch, so keep it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: the math checks out. 3 x $18 = $54, and 18 weeks is $972 while 19 is $1,026. $18 - $5 = $13, and 3 x $13 = $39. 25 weeks is $975, so 26 is right. Keep the figures as they are. Add 'Say you pack a $5 lunch' so the $5 reads as a hypothetical rather than a fact.",
+      "Beats 1 and 2 ask the same question twice. Beat 1 line: 'Zero to $1,000 on three lunches. Guess the weeks. Say you skipped three $18 lunches a week and saved the $54.' Cut 'Guess the weeks' from the voice line. Let the hook say it and use the beat to set up the numbers: 'Say you skip three $18 lunches a week. That's $54.' Beat 2 then asks the question once.",
+      "Beat 4 packs in two ideas: a packed-lunch swap and a new weeks calculation. The sound-off math is also missing. Change the on-screen text 'Packed lunch: [+$39] a week' to a units line such as '3 x $13 = $39 a week'. Keep '26 weeks' as the visual. Cut 'Nobody skips lunch, though.' to 'Nobody skips lunch.'",
+      "Beat 6 has two actions: remember the rule, then send to a friend. Playbook says one action per beat. Make the beat text the rule only ('$1,000 / weekly $ = weeks') and move 'Send this to the friend who says lunch out is only $18' to a short final line. Alternatively, drop the rule from the voice line since it's already on screen.",
+      "Originality and hook: the quiz format is fresh, but the stakes are small. Add the yearly cost from the playbook's hook test in beat 3 or 4: '$54 a week is $2,808 a year on lunches out.' The hook '$0 to $1,000 on 3 lunches' also doesn't say $18. Try '3 lunches at $18: guess the weeks to $1,000' so it has a unit and a baseline."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Hook: \"It costs 3 weeks\" has no baseline, so a sound-off viewer asks \"3 weeks of what?\" The playbook says to name the unit and the base. Try \"$10 a week of fun money costs 3 weeks.\" The first beat's on-screen text should carry the same $10 so the number has context from frame one.",
+      "Usefulness: the reel never gives the viewer something to do in under 10 minutes. The last beat has a rule and a send prompt, but no action. Add one that names the screen, e.g. \"Open your bank app and set a $50 weekly auto-transfer. The rest is fun money.\" Move the send line to the caption or trim it so the beat holds one action.",
+      "Accuracy and consistency: the math checks out ($60 x 17 = $1,020, $50 x 20 = $1,000, and $10 of $60 is $1 of every $6). But \"Same $1,000\" hides that $60 x 17 is really about $1,020, and the true gap is 3.3 weeks. Say \"about $1,000 either way\" and keep \"about 3 weeks\". Also, the brief's angle says \"$50 plus $25 fun\", which contradicts the draft's $10 fun. Make sure no stray $25 figure ends up in any asset.",
+      "Rule of thumb: \"give fun $1 of every $6\" works only because the example happens to be $60 and $10. State it as the formula it is: \"Fun gets about 15% of what's left.\" Alternatively say \"Say you've got $60 left, $10 is fun\" so the $1-in-$6 line reads as the same example and not a general prescription.",
+      "Weak alt hook: \"Fun money wrecks your plan is wrong. It's 3 weeks.\" is ungrammatical and clunky. Replace with \"Fun money doesn't wreck your plan. It adds 3 weeks.\" Also \"Three weeks buys a plan you'll actually keep\" is a claim, not a fact. Soften it to \"Three weeks is a fair price for a plan you don't quit.\" This keeps the dry tone without overpromising."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.6,
+    "pass": false,
+    "notes": [
+      "Hook: \"$10 a week of fun money costs ==3 weeks==.\" has no baseline, so a sound-off viewer can't tell why it's 3 weeks. Try \"$10 a week of fun money costs ==3 weeks== of saving.\" Or use the brief's hook, \"You're allowed fun money. It costs ==3 weeks==.\" It gives permission and a price, which suits the guilt-free pillar better.",
+      "Accuracy and consistency: the math checks out ($60 x 17 = $1,020, $50 x 20 = $1,000, difference of about 3 weeks). But beat 3 says \"about $1,000\" and then \"$1,020\", and beat 5 says \"About $1,000 either way.\" Fix by saying \"$1,020 in 17 weeks\" and \"$1,000 in 20 weeks\" once, then \"Same goal, 3 weeks later.\" Also state the baseline in beat 1 or 2, \"$60 left a week after bills\", so the 3 weeks isn't read as a universal figure.",
+      "Saveable rule: the last beat, \"Fun is allowed. It costs ==3 weeks==.\", is a recap, not a rule to reuse. Replace it with a rule with a number, e.g. \"Rule: fun money = 1 in 6 dollars\" ($10 of $60), or \"$10 of fun per week adds about 3 weeks to $1,000\". People can save that and adjust it to their own numbers.",
+      "Beat 6 packs in two ideas: \"set a $50 weekly auto-transfer. The rest is fun money.\" Keep one action: \"Open your bank app and set a $50 weekly auto-transfer.\" Then let the dry line land in the next beat, e.g. \"The other $10 is fun money. No receipts required.\"",
+      "Audience fit: your readers are paid monthly, but every example is weekly ($60 left a week). Add a short monthly translation in the caption or beat 4, e.g. \"That's $240 left a month, $40 of it fun.\" Then the example matches how they actually see their pay. Also cut the label \"myth or math\" on beat 1, since it's unclear on screen. Use \"the price\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Beat 1 hook: '3 weeks' has no baseline, so a sound-off viewer doesn't know 3 weeks of what. Keep the hook short, but make the on-screen sub-line or the voice line carry it: 'Fun money costs 3 weeks on a $1,000 goal.' Or lead with '$10 a week of fun money adds 3 weeks.'",
+      "Beat 5 ('That's $240 left a month, $40 of it fun') adds a second set of numbers ($240, $40) right after the clean $60/$50 comparison. It also repeats the '3 weeks' count visual from the versus beat. Cut it, or merge it into beat 4. The reel is tighter if the only numbers are $60, $50, $10, 17, 20 and 3. If you keep it, say 'about $240 a month', because 4 weeks a month is a rounding.",
+      "Last beat stacks three things: 'No receipts', the 1-in-6 rule and the send prompt. Playbook says one action per beat. Split it: put the rule in its own beat ('Rule: $1 in $6 is fun money'), then a short closer: 'Send this to the friend who feels guilty spending anything.' Cut 'No receipts' or fold it into the rule.",
+      "Beat 1 voice states '$60 left a week after bills' as fact, while the caption says 'Say you've got $60'. Use the hypothetical in the voice line too: 'Say you've got $60 left a week.' Also change beat 6 to 'If you've got $60 left, set a $50 weekly auto-transfer' so the action doesn't assume the viewer's numbers. Label beats consistently: beat 4 is 'step 2' but beat 3 is 'the math', so rename to 'the math' and 'the trade'.",
+      "'Three weeks buys a plan you keep' is an unsupported claim about behavior. Soften it to a plain, dry line like 'Three weeks. That's the price of not hating your budget.' The 1-in-6 rule only holds for this $60 example, so frame it as 'In this example, $1 in $6 is fun' to avoid sounding like advice."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Monthly and yearly figures don't reconcile. Beat 3 says \"$160 a month\" (4 weeks), but beat 4 jumps to $2,080 (52 weeks), and $160 x 12 is only $1,920. Fix: change beat 3 to \"$40 a week is about $173 a month\" ($40 x 52 / 12), or drop the monthly step and go straight from $40 a week to $40 x 52 = $2,080. Beats 3 and 4 also say nearly the same thing, so merging them tightens the reel.",
+      "The receipt visual contradicts the trick. Candle and while-I'm-here are both marked \"cut\" (implying $0 extras), but beat 6 says cap extras at $10. Fix: mark only the candle as cut and keep a $10 while-I'm-here line, or change the trick to \"skip the candle, keep one $10 extra\". The two should show the same plan.",
+      "The caption's \"$10 cap keeps $936 of that a year\" never appears in the video. Beat 6 shows only $1,456 vs $520. Add \"$936 stays in your account\" to the versus note or the spoken line so the payoff is on screen. Alternatively, cut $936 from the caption.",
+      "There's no action for today. \"Next trip, give extras a $10 cap\" is a future intention, not a under-10-minute task that names a screen. Replace it with something like: \"Open your notes app and write this week's Target list. Extras cap: $10.\" Keep only one action per beat, and don't pile \"send this\" onto the summary beat.",
+      "Spoken lines are clunky. In beat 1, \"Say you do a weekly $40 Target run, line by line\" sounds like the on-screen hook pasted in. Try \"Say you spend $40 at Target every week. That's $2,080 a year.\" Beat 5's label \"step 1\" is meaningless in a receipt reel, so use \"the leak\". The closing beat repeats the hook, so end on a saveable rule instead, such as \"Extras: $10 a trip\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: I checked every figure and they all hold. $12+$18+$10=$40, $40x52=$2,080, $28x52=$1,456, $10x52=$520, and $1,456-$520=$936. Two small fixes. The visual note '$936 stays in your account' and the spoken 'so $936 stays' both need 'a year', as the caption has. Also add the new weekly total, e.g. 'Your run drops from $40 to $22', so the viewer sees the result.",
+      "Hook: 'line by line' is filler and the line is flat for a tired thumb. Try 'A $40 Target run is $2,080 a year' (8 words, baseline in the hook). Or lead with the leak: '$28 of every Target run wasn't on the list'. Hook 2 is the pattern-bank myth flip reused word for word, so don't offer it as an alternative.",
+      "One action per beat: 'Open your notes app and write this week's Target list. Extras cap: $10.' is two actions, and the checklist slide has three items. Cut to one: 'Open your notes app and type this week's Target list.' Move the $10 cap to the final rule beat only.",
+      "Redundancy: beat 1 already says $2,080 a year and beat 3 repeats the same multiplication. Use beat 1 for the setup only ('Say you spend $40 at Target every week. Here's the receipt.'). Keep the $2,080 reveal for beat 3 so the payoff isn't spoiled. Also, 'Only the snacks were planned' is stated as fact, so make it hypothetical: 'Say only the snacks were on your list.'",
+      "Voice and shareability: the reel has no dry-humour line, and the playbook wants one per post. Add something like 'The candle did not need a ride home.' to the receipt beat. The final rule is more saveable if it carries the year figure: 'Extras: $10 a trip, $520 a year.' Keep the named-friend send line, which is good."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.6,
+    "pass": false,
+    "notes": [
+      "Hook: \"$28 of every Target run wasn't on the list\" states a universal fact with no baseline, and \"Say you spend $40 a week\" only arrives in beat 1's voiceover. Make it hypothetical and give the unit: \"Say your $40 Target run has $28 you didn't plan\". Or lead with the yearly cost from the brief and the playbook trial: \"A $40 weekly Target run is $2,080 a year\".",
+      "Math checks out: $12+$18+$10=$40, $40x52=$2,080, $28x52=$1,456, $10x52=$520, $1,456-$520=$936. The label is inconsistent, though. The voiceover says \"Extra item, $10\" and the receipt visual says \"While I'm here\". Use the same name in both, ideally the brief's \"While I'm here\".",
+      "Beat 4 is overloaded. \"Skip the candle, keep one $10 extra. Your run drops from $40 to $22. Extras go from $1,456 a year to $520, so $936 a year stays yours.\" That's one action plus four numbers. Cut it to \"Skip the candle. Run drops $40 to $22. That's $936 a year back.\" The versus visual can carry $1,456 vs $520.",
+      "The action and the rule don't connect. Beat 5 says type your Target list, but the closing rule is \"Extras: $10 a trip, $520 a year\", which reads like a label, not a rule. Make beat 5 \"Type your list, add one $10 extra line\". End with a saveable rule: \"Rule: one planned $10 extra per trip\". Then the notes-app action and the final beat say the same thing.",
+      "Small voice fixes: \"The candle did not need a ride home\" should be \"didn't\" to match the contractions rule. The jokes are good, so keep the dry tone. Also trim beat 1's voiceover, which repeats the on-screen hook, to something like \"Say you spend $40 a week. Here's the receipt.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Hook: \"$50 each payday is $1,300 a year\" only works if you're paid every two weeks. Our audience is mostly paid monthly, where $50 a payday is $600. The playbook says to name the baseline. Try: \"$50 every two weeks is $1,300 a year.\" Put the same baseline in the beat 1 voice line and the caption's first line.",
+      "Beat 2 says \"Say you get paid every two weeks\" but never covers monthly earners. Add a short line: \"Paid monthly? $100 x 12 = $1,200.\" That keeps the math right for the actual audience and gives more people a reason to save the reel.",
+      "Beat 2 on-screen text \"[+$50] x 26 paychecks\" is awkward, and the brackets look like leftover template syntax. Write \"$50 x 26 paychecks = $1,300\" so a sound-off viewer can follow the math, as the playbook asks.",
+      "Beat 3: \"20 paychecks of $50 is $1,000\" is correct, but add the timeline so it feels real: \"20 paychecks is about 9 months.\" Also change \"That's your first $1,000 done\" to \"That's your first $1,000 by next fall,\" or drop the date, to avoid assuming a start date. The \"easiest savings rule I know\" opener is generic. Open with the sharper contrast from hook 3 (\"$0 to $1,000 in 20 paychecks\") for a fresher angle.",
+      "Beat 4 packs four actions into one beat (open app, pick account, set $50, time for morning). The playbook says one action per beat. Make the spoken line one action: \"Open your bank app and set a $50 transfer for payday morning.\" Cut the checklist to 3 items, since \"pick a savings account\" and \"set $50\" overlap. Finish with a numbered rule, such as \"Save $50 before you spend $1.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Originality is the weak spot. Pay-yourself-first is the most common money tip there is, and nothing makes it fresh. Add one dry, specific line that reframes the $50, such as 'That's $25 a week. About one delivery order.' Better still, tie it to the pain: 'The $1,300 is your first $1,000 plus a $300 cushion.'",
+      "Beats 2 and 3 pack in both pay schedules: 'Paid every two weeks? ... Paid monthly? $100 times 12 is $1,200.' and 'Paid monthly? $100 gets you there in 10.' The monthly branch interrupts the main math twice. Say it once in a single short beat, or keep it only in the caption. Then keep the biweekly path clean: '$50 x 26 = $1,300. 20 paychecks = $1,000.'",
+      "Beat 4 gives two actions in one line: 'Open your bank app and set a $50 transfer for payday morning.' The checklist then adds a third step, 'Run it payday morning'. Cut it to one action per beat. Voice: 'Open your bank app. Set a $50 auto-transfer to savings for payday.' Checklist items: 'Open bank app', 'Pick savings account', 'Schedule $50, every 2 weeks'.",
+      "The rule line 'Save $50 before you spend $1' reads as hyperbole and is hard to repeat. Use a rule with a clear number: 'Rule: move $50 the morning you get paid.' Also add a baseline so the $50 feels real, for example 'On $2,800 a month take-home, $100 is about 3.5%.' Don't leave the amount floating with no income reference.",
+      "Hook 2, '$0 saved to $1,000 in 20 paychecks', has no unit or baseline, and it is not obvious that 20 paychecks is about 9 months. Write '$1,000 saved in 20 paychecks, about 9 months'. The caption also drops the $1,000 payoff and the 'Follow for one money page a day' line. Add both so the caption matches the reel."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Hook: 'Easiest savings rule: $50 each payday is $1,300 a year' leaves out what the $1,300 is based on. 'Easiest' is also a filler claim. The playbook says to name the baseline. Try: '$50 every two weeks is $1,300 a year.' That's 8 words, and the 26 paychecks are now clear on screen.",
+      "Audience mismatch: the niche reader is paid monthly, but the whole reel assumes biweekly pay. The monthly version ('$100 a month is $1,200') is only in the caption. Add a short beat after the math, such as 'Paid monthly? $100 x 12 = $1,200', or the monthly reader will scroll past. Make sure the on-screen text carries it for sound-off viewers.",
+      "Beat 3 on-screen text: '20 paychecks = $1,000' skips the multiplication. Write '20 x $50 = $1,000' so it matches the '16 orders x $25 = $400' pattern in the playbook. Add the unit to the label as well: '20 paychecks = 40 weeks, about 9 months'. The 9 months is correct, but showing the 40 weeks makes it checkable.",
+      "Beat 6 packs four things into one beat: the rule, 'Spend the rest guilt-free', the $1,300 repeat, and the send line. Cut 'That's $1,300 a year' because it's already been said. Keep the rule as one saveable line with a number: 'Rule: $50 out the morning you're paid.' Then give the send line its own short sentence. 'Spend the rest guilt-free' reads as a promise, so either drop it or turn it into a dry line like 'The rest is yours. Yes, really.'",
+      "Originality and humour: 'pay yourself first' is a very common money tip. The fresh part here is the 20-paychecks-to-$1,000 count, so lead with that, and use the $1,000 hook (formula 13) as the cover instead. Also add one calm, dry line to beat 4. For example, replace 'About one delivery order' with 'About one delivery order you won't remember by Friday.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Hook: 'Got a $3,000 card balance? Guess the years.' opens with a question the viewer can answer 'no', which the copywriting rules ban. The on-screen cover also leaves out the $100 a month, so a sound-off viewer can't guess. Try '$3,000 card, $100 a month. Guess the ==years==.' It has no yes/no question and gives both numbers.",
+      "Usefulness: there's no action for today. The reel ends on a send prompt only, and the caption has no action either. Add one under-10-minute step that names the screen, e.g. 'Open your card app, find the APR, and set a $25 extra autopay.' Make that the last beat's action, and keep 'Send this to the friend...' for the caption.",
+      "Beat 4 on-screen text '[+$100] paid, [-$60] interest' is confusing, and the bracket markup reads like stray code. It never shows the $40 that actually reduces the balance. Rewrite it as '$100 paid - $60 interest = $40 off the balance', one number per line.",
+      "Add a calm, dry-humour line, e.g. after the answer: 'The card isn't slow. It's just billing you for the wait.' Also state the assumption that you make no new purchases and the rate stays at 24%. Without it, 46 months may look wrong to viewers. Beat 6's 'Four years, not two' also refers to a guess the viewer never made. Say 'Almost four years' instead.",
+      "Beat 5 and the closing beat repeat the same payoff ('13 months sooner' appears twice) and the last beat stacks a recap and a send prompt. Cut the repeat and end on one saveable rule with a number, e.g. 'Extra $25 a month saves about $500 here.' This keeps the 13 months, the $500 and the 33 months consistent across the video, the caption and the visuals."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Accuracy is good. I re-ran the math at 2% a month: $100 gives about 46.3 months and about $1,627 interest, and $125 gives about 33 months and about $1,128 interest. That matches $1,630, 33 months, 13 months sooner and $500 saved. Add 'if you never miss a payment' to beat 2's assumptions so the numbers hold.",
+      "Beat 2 hides the rate from sound-off viewers. Its on-screen text is '$3,000 at $100 a month', and 24% APR is only in the voiceover. Change the text to '$3,000 at 24% APR, $100 a month' so the quiz can be solved from the screen alone.",
+      "Beat 2's voiceover is too long and has three ideas: the rate, no new purchases, and the question. Cut it to 'Say it's 24% APR, the yearly interest rate. No new purchases. How long?' Then drop 'the rate never changes' or move it to the caption.",
+      "Beat 4's math skips a step. Write '$3,000 x 2% a month = $60 interest', then '$100 - $60 = $40 off the balance'. Say '24% a year is 2% a month' out loud, or the $60 looks like it came from nowhere. Every line should carry its unit, as the playbook asks.",
+      "Beat 6 says 'Rule of thumb: an extra $25 a month saves about $500', but that only holds for this card. Say 'In this example, an extra $25 a month saves about $500.' Also move the 'Send this to the friend with a card balance and no end date' line into the final spoken beat, since it's only in the caption. Add 'Follow for one money page a day' if it fits."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Hook: 'Got a $3,000 card balance? Guess the years.' is a question a viewer can answer 'no' to, which the copywriting rules ban. It also gives no payment baseline. Write '$3,000 card, $100 a month. Guess the years.' so the hook carries the stakes and the quiz is already running.",
+      "Usefulness: there is no under-10-minute action for today. The reel ends on a stat and a send prompt. Add one action that names the screen, e.g. 'Open your card app, find your APR, and set a $25 extra auto-payment.' Cut the 'saves about $500' recap from that beat to make room.",
+      "The last beat does two jobs: a recap ('saves about $500') and the send prompt. The playbook says one action per beat. Split it into a rule beat ('Extra $25 = 13 months sooner') and a final send beat. Keep the rule as the on-screen text, as a saveable rule with a number.",
+      "Beat 5: 'So only $40 of your $100 payment cuts the balance' reads as if it stays that way every month. Add 'in month one' to the line and the on-screen text ('$100 - $60 = $40 off balance, month 1'). Then one dry line: 'The card is the real winner here.' That adds the calm humour the voice calls for.",
+      "Shareability: 'Send this to the friend with a card balance and no end date' is decent but generic. Name a trigger, e.g. 'the friend who says 'I always pay more than the minimum'.' Also state '46 months is almost 4 years' once so the quiz answer and the math visibly match. The math checks out: 46 months, about $1,630 interest, 33 months at $125, about $500 saved."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Accuracy and clarity: 'bonus checks' is loose. If someone's salary is a fixed annual number, biweekly pay isn't extra money, it's just timing. Add a plain caveat in beat 3 or 4, e.g. 'Same yearly pay, just split into 26 pieces. The trick is that your bills only need 24.' Otherwise a monthly-paid viewer will wonder where the $3,000 came from.",
+      "Beat 5 states that exactly two months have three paydays, but that depends on the viewer's pay calendar. Make it a check: 'Open your calendar, count your Fridays, and mark the 2 months with 3 paychecks.' Also name the screen and give a time, e.g. 'takes 2 minutes'. Right now it reads as a fact rather than something to verify.",
+      "Payoff is missing. The reel says 'plan for 24' but never says what the extra $3,000 does. For this audience (first $1,000 goal), add one line in beat 4 or 6: 'Say each extra check goes to savings. $1,500 gets you past your first $1,000 in one payday.' That also gives a saveable rule and fits the account promise.",
+      "Hook: 'Nobody tells you' is an unsourced claim, and 'bonus' oversells. Test a number-led version from the bank, like '26 paychecks, but your bills only need 24' or 'Paid every other Friday? Two checks a year are free to place.' The second hook, 'watch this', is weak (no noun, no number). Replace it.",
+      "Caption is missing the account's CTA line ('Follow for one money page a day') and the under-10-minute action. Also drop 'bill slots' from the third hook, since it's jargon nobody says. Use 'bills use 24 checks' to match beat 2."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Beat 3 uses $3,000 twice with different meanings: \"Two a month is $3,000 for bills. The 2 left over add up to $3,000.\" A sound-off viewer will blur monthly bills and the yearly extra. Rewrite the line as \"Two checks a month is $3,000 for bills. The 2 extra checks are another $3,000, once a year.\" Change the on-screen text from \"2 x $1,500 = [+$3,000]\" to \"2 extra x $1,500 = $3,000 a year\", so the units match the playbook.",
+      "Beat 5 says \"You should find 2 months with three.\" That's usually true but not always, because some years have 27 paydays. Write \"You'll usually find 2 months with three paydays.\" Also state the baseline in beat 3 or the caption: $1,500 x 26 is $39,000 a year take-home. That makes the $3,000 checkable.",
+      "Beat 4 is muddy: \"$1,500 gets you past your first $1,000 in one payday.\" Say \"One extra check is $1,500. That's your first $1,000 plus $500 to spare.\" Change the on-screen text to \"1 extra check = $1,500\". \"Beats $1,000\" has no unit or baseline.",
+      "The hook is solid but abstract. \"26 paychecks, but your bills only need 24\" never says what it's worth. Test the yearly-$ lead from the playbook: \"Biweekly pay hides $3,000 a year in 2 checks\" (based on $1,500 checks). It names the person and the payoff in under 10 words. Keep \"26 vs 24\" for beat 2.",
+      "Beat 1 stacks the hook, a question and \"Here's the math\", and the reel has no dry-humour line. Cut the filler and put one calm joke in beat 2, such as \"Your employer didn't give you a raise. Your calendar just has more Fridays.\" For the send line, add the reason: \"Send this to the friend paid every other Friday who's broke by the 25th.\" Also add one caveat in beat 6 or the caption: this works only if your bills fit inside 2 checks a month."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: you call them \"those last two checks\" in the line, the count visual and the caption. The two extra checks aren't the last two of the year. They're the third check in two of the months. Fix: \"Say you take home $1,500 a check. Two of your 26 checks are extras. That's $3,000.\" Change the visual label to \"from the 2 extra checks of 26, at $1,500 each\". Drop \"last\" from the caption too.",
+      "Clarity: the 24 vs 26 gap is never tied to how bills work, and twice-a-month pay is also 24 checks. Change beat 2 to \"Bills come monthly. Two checks a month is 24. You get 26.\" Add a short caveat in the caption: \"Paid twice a month, like the 1st and 15th? That's 24, so this isn't you.\"",
+      "Specificity: the math only shows $3,000. Put units on every line, as the playbook asks: \"26 x $1,500 = $39,000 a year\", \"24 x $1,500 = $36,000 for bills\", \"2 x $1,500 = $3,000 extra\". Show these in the math beat so a sound-off viewer can follow without the voiceover.",
+      "One action per beat: the payoff beat says \"each of those two goes to savings\" and \"one check clears your first $1,000\". Cut it to one idea: \"Say one extra check goes to savings. $1,500 clears your first $1,000 with $500 to spare.\" The tonight beat is fine. Trim it to \"Tonight, open your calendar and mark the 2 months with 3 paydays.\" Drop the \"Most years\" hedge. If you keep it, add \"if you're paid every other Friday\". Some years have 27 paydays.",
+      "Saveable rule and tone: the closing text \"Bills use 24. Save the other 2.\" is close. Make it a numbered rule: \"Rule: bills on 24 checks, the other 2 go to savings.\" Add one dry line in beat 4, e.g. \"Pretend the other two don't exist. Your rent won't know the difference.\" Reword the caption's \"one of them is past your first $1,000\" to \"one of them covers your first $1,000\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Hook: \"$2,500 bills\" has no time unit, which the playbook says to avoid. Write \"Only $1,000? It covers ==12 days== of $2,500-a-month bills.\" If that runs too long, use \"$1,000 covers ==12 days== of a $2,500 month.\"",
+      "Usefulness: there is no action for today. The reel explains the math but never has the viewer run it on their own numbers. Replace the last beat with one action that names a screen: \"Open your bank app, add up last month's rent, food, power and transit, then divide by 30.\"",
+      "Last beat: \"Remember, $1,000 is 12 days of breathing room. Send this to the friend who says it's only $1,000.\" This puts two actions in one beat. Make the on-screen rule the saveable line: \"Savings / (essentials / 30) = days covered\". Move the send line to the caption, or give it its own beat. Also add the account's CTA line, \"Follow for one money page a day\", to the caption.",
+      "Beats 1 and 2 repeat each other. The hook says 12 days, then beat 2 opens with \"Here's the real number\" and says it again, so the viewer waits through a beat with no new information. Cut beat 2, or use it to state the formula in words: \"Savings divided by daily essentials equals days covered.\" Then the math starts one beat sooner and the reel is tighter.",
+      "Overclaim in beat 5: \"Late paycheck? Car repair?\" A $1,000 repair uses up the whole $1,000, so it doesn't buy 12 days. \"A surprise bill becomes a bad afternoon, not a crisis\" promises too much. Use one honest example: \"Say your paycheck is 10 days late. $1,000 covers it. $0 means a credit card.\" Drop the car repair, or be explicit that this is a cushion for income gaps. Also name the 83.33 rounding once: \"about $83, so about 12 days.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Beat 6 puts three jobs in one beat: \"Open your bank app. Add up last month's rent, food, power and transit. Then divide by 30.\" Keep one action per beat. Use: \"Open your bank app. Find last month's rent, food, power and transit total.\" Move the divide-by-30 step to a short extra beat or leave it to the caption.",
+      "Beat 2 is the formula \"Savings / daily essentials = days\" with no numbers, and it comes before the example. A sound-off viewer gets abstract words while the hook is still fresh. Cut it, or move it after the math. Let beats 3-4 show it with numbers: \"$2,500 / 30 = $83 a day\", then \"$1,000 / $83 = 12 days\".",
+      "The last beat's on-screen text, \"Savings / (essentials / 30) = days covered\", is a formula, not a rule of thumb with a number. Replace it with something saveable like \"Goal: 30 days of essentials = $2,500\". That also pays off the angle's \"first target\" idea, which the draft never states. The voice line can then say $1,000 is 12 days and a full month is the next stop.",
+      "The claim \"$0 saved means a credit card\" is stated as fact, and the card on-screen note repeats it. Soften it to \"$0 saved often means a credit card\" or \"puts the gap on a card\". Also, \"12 days of bills paid\" is looser than \"12 days of essentials\". Use the same word everywhere.",
+      "The send prompt, \"the friend who says it's only $1,000\", is fine but thin. Give the friend a reason to look smart: \"Send this to the friend who says $1,000 isn't worth saving. Show them it's 12 days of rent, food and power.\" The caption also has no action. Add \"Today: add up last month's essentials.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Beat 4 says 'With $0 saved, that gap often hits a card.' The playbook bans vague, unsourced claims like this, and 'often' has no source. Make it a hypothetical: 'With $0 saved, a 10-day gap could land on a card.' Or cut it and let the versus visual (0 days vs 12 days) carry the point.",
+      "The closing beat has two jobs. The spoken line stacks a recap ('So $1,000 is 12 days'), the send prompt and a 'show them' line, while the screen text shows a different thing ('Goal: 30 days of essentials = $2,500'). Cut to one spoken send line: 'Send this to the friend who says $1,000 isn't worth saving.' Put the rule on screen and drop the 'Show them it's 12 days of rent, food and power' sentence.",
+      "The saveable rule only works for this example. Swap the last on-screen text for a reusable formula with a number: 'Days covered = savings / (essentials / 30)'. Or keep '30 days of essentials' and add the example: '$2,500 a month = $2,500 saved'. A formula gives people a reason to save the post.",
+      "The caption says 'add up last month's essentials, then divide by 30', but beat 6 only says to find the total. That's two actions in the caption and one in the video. Make both say the same single action: 'Open your bank app and add up last month's rent, food, power and transit.' Leave the divide-by-30 step for the next post.",
+      "Beat 2's spoken line packs three short sentences plus a list ('Rent, food, power, transit. Divide by 30. That's about $83 a day.'). Split the list from the math, or trim it to 'Say essentials are $2,500 a month. Divide by 30. That's $83 a day.' The $83 is rounded from $83.33, so write 'about $83' on screen too. Add one dry line, such as 'Not exciting, but it's the number that lets you sleep.', since the draft has no humour."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy and hook: 'Gifts aren't the big holiday cost' is shaky. $879 is the largest single line in your own example, and the $1,646 only wins because you lumped three categories together. Reword to something true, like 'Gifts are $879. Everything else is $1,646.' or 'Holiday gifts are a third of the bill. The other two thirds are not gifts.' ($879 / $2,525 is about 35%.)",
+      "Accuracy: 25% of $1,646 is $411.50, so 'about $411' rounds the wrong way. Write 'about $410' or '$412' on every line (beat 4 line and text, visual, caption) so they match. The brief also calls $2,525 an 'average' with no source. Keep the 'Say your total is...' framing everywhere and never imply it's a survey stat.",
+      "Usefulness: 'trim 25%' has no how. Add one worked line, for example 'Travel $900, hosting $500, decor $246. Cut each by a quarter.' Then the viewer sees where $411 comes from. Right now the beat 5 action only asks for a list, with no trim step.",
+      "Specificity and polish: beat 2 on-screen text 'Gifts are only [-$879]' shows raw bracket markup, and the receipt lists costs as negatives, which reads like refunds. Use 'Gifts: $879' and 'Everything else: $1,646' with a plain 'Total: $2,525'. Also give the hook a baseline ('$1,646 of a $2,525 holiday is not gifts').",
+      "Shareability and save value: the last beat 'Trim the $1,646, not the gifts' has no number rule to save. Replace it with 'Cut 25% of non-gift costs, keep the gifts', and name the sender more sharply, for example 'Send this to the friend who skips gifts but still hosts for 12'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Rounding is inconsistent. Beat 4 says '$225, $125 and about $62. About $410 back', but those three add up to $412, and the brief says $411. Write '$225 + $125 + $62 = about $411' and use $411 everywhere, including the on-screen '$410' and the count visual.",
+      "Beats 2 and 3 repeat each other. The receipt visual already shows travel $900, hosting $500 and decor $246, then beat 3 reads the same numbers out again. Fold them into one beat. Use the spare beat to show where the 25% lands, for example 'Travel $900 to $675', or to define the baseline: 'Say your total is $2,525' is hypothetical, but the brief calls it an average, so either name a source or keep it clearly 'say'.",
+      "The hook works but is flat. Beat 1 has no visual and just repeats the hook as the voice line. Turn it into a quick tease: '$2,525 holiday. Gifts: $879.' with the $1,646 held back, so the receipt pays it off in beat 2. Also add a unit or baseline for the sound-off viewer, e.g. 'isn't gifts' becomes 'goes to travel, hosting and decor'.",
+      "The final beat crams too much in: the recap, the rule and the send line. Cut the recap ('Gifts are $879. Everything else is $1,646.') and keep 'Cut 25%, not 100%. Gifts stay.' plus the send line. 'The friend who skips gifts but still hosts for 12' is muddled. Use 'the friend who says gifts are the only cost, then hosts for 12'.",
+      "The action beat gives two jobs: write three lines, then put a number on each. Make it one: 'Open your notes app and type your travel number.' Keep the reindeer joke, it's the right dry touch. Consider moving the action after the rule, so the video ends on the saveable number and the send line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Accuracy of the hook claim: \"Gifts aren't the big holiday cost.\" In your own receipt, gifts ($879) are almost tied with travel ($900) and bigger than hosting or decor. The claim only holds once you bundle three categories. Reword to \"Gifts are only 35% of a $2,525 holiday.\" or \"Gifts are $879. The other $1,646 is the real bill.\" and keep the beat 1 line consistent with it.",
+      "Rounding: 25% of $246 is $61.50, and 25% of $1,646 is $411.50. The draft rounds the decor trim down to $61 and calls the total \"about $411\". That's fine, but make it airtight by saying \"about $61\" in the on-screen math and keeping \"about\" on the $411 text (\"$225 + $125 + ~$61 = ~$411\").",
+      "The action is thin. \"Type your travel number\" gives the reader no next step. Make it one finishable action under 10 minutes: \"Open your notes app, type your travel budget, then cross off 25%. Say $900 becomes $675.\" It's still a single action, and the reader leaves with a real number.",
+      "Sound-off gap in beat 3: the screen shows only \"Travel $900 to $675\", while the hosting ($125 off) and decor ($61 off) trims are voice-only. Add a small receipt or compare visual showing all three before-and-after lines (900 to 675, 500 to 375, 246 to ~185). That also shows where the $411 comes from.",
+      "The reindeer joke in beat 5 targets decor, the smallest line ($246), right after you tell the reader to focus on travel. Either move the joke to the decor line (\"Decor drops $61. The inflatable reindeer survives.\") or drop it. Also check that \"Cut 25%, not 100%\" lands, since nobody was proposing a 100% cut. \"Trim 25%, keep the gifts\" is clearer."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the 15% cap applies to disposable pay (after legally required deductions), not the full paycheck. Change 'On a $2,000 paycheck, that's $300' to 'Say $2,000 is your disposable pay (what's left after taxes and other required deductions). Up to 15% is $300.' Make the caption and the on-screen visual say the same thing.",
+      "Hook and beat 1: 'before January' is never explained, so it reads as an assumed deadline, and the question 'in default?' can be answered 'no'. Name the reason in one beat, or drop the date. For example: 'Up to $300 from a $2,000 paycheck. Check your loan status today.' That puts the $ result and a unit in the hook.",
+      "Beat 5: 'Confirm your plan fits that status. If it says default, ask about options' is two actions with vague nouns. Split it. Step 2: 'If it says default, ask your servicer about rehabilitation (a way to get out of default).' Make the checklist's third item match, e.g. 'Ask about getting out of default'. 'Confirm your plan' tells the reader nothing.",
+      "Beat 2: 'about 270 days with no payment on most federal loans' is a hedge. Say 'on federal student loans, default usually starts after 270 days of missed payments. Private loans follow their own rules.' Beat 4 should also tell them where to look, e.g. 'Log in at your servicer's site and find the line that says loan status.'",
+      "Shareability and originality: this is a generic 'check your loans' reel. The last beat needs a saveable number rule, like 'Rule: garnishment tops out at 15% of disposable pay', so people keep it. Sharpen the send line to the named person and the reason: 'Send this to the friend who stopped opening loan emails.' Also add one dry line, since the only one now is 'status, not a verdict'. For example: 'Ignoring the email doesn't cancel the loan.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy, hook and beat 1: \"Default can take up to $300 from $2,000 of pay\" implies default alone triggers the cut. Garnishment is a possible consequence, and the government has to send notice first. Write: \"If your loans are in default, up to $300 of a $2,000 paycheck can be garnished.\" Say \"garnished\" or define it in one phrase, since beat 3 is the first place the word appears.",
+      "Accuracy and usefulness, beat 4: \"Log in at your loan servicer's site\" can send someone to the wrong place. Defaulted federal loans are often moved to the Department of Education's collections group. Write: \"Log in at studentaid.gov. It shows your federal loan status and who holds the loan.\" Keep the 'under 10 minutes' action on one named screen.",
+      "The brief's whole angle is \"before January\", but no beat says why January matters, and the original hook was dropped. Either add one plain line tying it to the date, such as \"Check before the new year so you know your options\", or cut the timing from the topic. Don't invent a deadline. Replace the weak hook \"watch this\" with something like \"Student loans in default? Up to ==$300== of a $2,000 check.\"",
+      "Clarity, beat 2: it holds three ideas and an undefined term. Write: \"Federal loans go into default after 270 days of missed payments. That's about 9 months.\" Move \"Private loans follow their own rules\" to the caption. Cut \"Ignoring the email doesn't cancel the loan\" or save it as the dry-humour line for the end. Define \"rehabilitation\" in beat 5: \"a set of on-time payments that gets you out of default.\"",
+      "Beat 3 and the on-screen text are messy. \"==15%== of $2,000 = [-$300]\" has stray brackets. Write \"15% x $2,000 = $300\" and show the worked math with units on each line. State that the $2,000 is per paycheck, since pay frequency is unclear. Beat 6 gives both a rule and a send prompt, so make the CTA more specific: \"Send this to the friend who stopped opening loan emails. Then both of you open studentaid.gov.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: the 15% cap applies to disposable pay (after legally required deductions), and a minimum amount stays protected. Beat 3 says 'take home $2,000. Up to 15 percent is $300.' Change it to 'Say $2,000 is your pay after taxes. The cap is 15%, so up to $300.' Add a short beat or caption line: 'It's 15% of disposable pay, and some pay is protected.' Without it, $300 looks like a guaranteed number.",
+      "Accuracy and clarity: the hook and beat 1 say 'Loans in default' but the whole script is about federal loans. Private loans follow different rules. Write 'Federal loans in default? Up to $300 of a $2,000 paycheck.' Also fix 'You get a notice first' in beat 3. Say it plainly: 'You get a written notice before any garnishment starts.' Then give the dollar example in a separate sentence.",
+      "Unsupported date: 'before January' and 'before the new year' have no stated reason, which the playbook says to stop doing. Either give the real reason in one plain line, or drop the deadline and end on 'Check your status today.' Don't leave a date that nothing explains.",
+      "One action per beat: the final beat says check before the new year, send this to a friend, and open studentaid.gov together. Beat 5 also stacks a 3-item checklist on top of 'ask about rehabilitation.' Split it. Beat 5 should have one action ('Ask about rehabilitation'). The last beat should be the Send line plus a numbered rule. Cut 'Then open studentaid.gov together' or move it into the caption.",
+      "Shareability and saveability: there's no saveable rule with a number. Add a closing line on screen such as 'Default cap: 15% of pay' or 'Missed 270 days = default'. Make the send target more specific: 'Send this to the friend who stopped opening loan emails after a missed payment.' Also state what rehabilitation involves in one plain phrase, such as 'a set of on-time monthly payments', so the reader knows what to ask for."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Slide 7 says 'Divide rent by your last paycheck.' That breaks the math for anyone paid biweekly or twice a month, because rent is monthly. Write 'Open your bank app. Add up last month's take-home. Divide rent by that.' Use 'monthly take-home' on slides 7 and 9 as well.",
+      "'Take-home' is only defined on slide 4, after it has been used three times. Define it on slide 2 or 3 in one plain phrase: 'Take-home = what actually lands in your account after tax.' Then cut the slide 4 body line, which is a weak filler.",
+      "The deck has no saveable rule of thumb with a number, which the playbook asks for. Slides 5, 6 and 8 all restate the same $1,600 / $57 result. Merge slides 5 and 8 and drop one. Use the freed slide for a rule such as 'Rule: rent / monthly take-home. Write your % down.' Or add a $2,000 take-home example showing the same $1,200 rent at 60%, so the reader sees why the share matters.",
+      "Slide 2 body, 'Rent leaves first, then the rest vanishes', is vague, and 'left to spend' on slides 5, 6 and 8 is misleading because bills, food and savings still come out of it. Say 'Rent leaves first. What's left has to cover food, bills and savings.' Relabel the result 'left for everything else'. Make the slide 2 title a sharper felt problem than 'Rent feels big. Is it?', which is a question answerable with 'no'.",
+      "Slides 2 to 7 all use the same 'step' template, and the CTA slide stacks two actions ('Send this' in the title and 'Divide your rent tonight' in the body). Mix in big_number or compare layouts: show 43% as a big number, and use bars for $1,200 rent vs $1,600 left. On the CTA, keep one action: 'Send this to the friend who just signed a new lease. Ask them their percent.' Drop the odd 'Examples, not advice.' or move it to the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Interest is the weak spot. \"That's $102 a month, before interest. Interest adds a bit more.\" is vague and leaves jargon undefined. Write: \"That's if your card charges 0%. Interest is the fee for borrowing, so at 22% APR (the yearly rate) you'd pay more each month.\" Then give the one check: \"Open your card app, find the APR, and add it to the plan.\" The closing line \"Holiday debt is just $102 a month\" overpromises and should be cut or softened for the same reason.",
+      "Beat 1 repeats the hook, then adds \"Say that's your number,\" which is filler. Use the line to say what the $1,223 is based on, for example \"Say you put $1,223 of gifts and travel on a card.\" Hook text with a colon and a comma is also clunky. Try \"$1,223 of holiday debt is $102 a month for a year.\" That names the baseline and the unit.",
+      "The ending doesn't give a saveable number rule. Add one: \"Rule: balance / months = your payment.\" Put it in the last beat's on-screen text instead of \"Holiday debt is just $102 a month,\" and keep the 6-month and 12-month versions as the worked example.",
+      "Beat 4 (\"Pick the one you can keep paying\") is the best line, but \"the trick\" is a hype label for plain advice. Relabel it \"the test.\" Make the 20th line the text: \"Short by the 20th? Take $102.\" Add one dry line for tone, such as \"A plan you quit in March is just a nice idea.\"",
+      "The send line, \"the friend who'll sort theirs out in January,\" is ambiguous. It reads as if the friend has a plan, or as if they are putting it off. Be specific: \"Send this to the friend who says 'I'll deal with the card in January.'\" The same goes for the caption. Also check the beat 5 action: \"set a $102 automatic payment for the day after payday\" bundles a payment amount and a date. Tighten it to \"Open your bank app and set a $102 auto-payment.\" Keep the timing to one short clause."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The arithmetic is right: $1,223 / 12 = $101.92, rounded to $102, and $1,223 / 6 = $203.83, rounded to $204. The weak spot is beat 3: 'At 22% APR... you'd pay more' names no number, and that's the cost reveal the post needs. Write: 'At 22% APR, 12 months costs about $151 in interest. 6 months costs about $79.' Round with 'about' and add the same figure to the caption.",
+      "The hook, 'is $102 a month for a year', hides the 0% assumption and sounds like the whole cost. Put the baseline in the hook: '$1,223 holiday debt: $102 a month, before interest'. Or use the contrast: '$102 a month or $204. Same $1,223 debt.' Both beat the current line on stopping a thumb.",
+      "Beat 6 contradicts the 0% caveat. If the card charges interest, a $102 auto-payment won't clear $1,223 in 12 months. Say so: 'Set a $102 auto-payment. If your card charges interest, round up to $115.' About $115 is the payment that clears the debt in 12 months at 22% APR. Keep it to one action: set the auto-payment. Also cut or move the 'check your APR' instruction in beat 3, since a second action in beat 3 breaks the one-action-per-beat rule.",
+      "Beat 1, 'Say it's gifts on a card', is awkward filler. Replace it with a hypothetical: 'Say you've got $1,223 in gift charges on one card.' Beat 5, 'Short by the 20th? Take $102', is also unclear. Use 'If $204 leaves you short before payday, take the $102 plan.' The 'plan you quit in March is just a nice idea' line is good dry humour, so keep it.",
+      "The closing rule, 'balance / months = payment', has no number, which the playbook asks for. Use 'Rule: $1,223 / 12 months = $102 a month', or add 'Check the APR first'. The send line is good but could be sharper: 'Send this to the friend who says \"I'll deal with the card in January.\"' Add the reason: 'Show them it's $102, not $1,223.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy, the main problem: the plan mixes 0% and 22% numbers. $102 and $204 are the 0% payments. The $151 and $79 interest figures only hold if you pay about $114 and $217 a month at 22% APR. At $102 a month and 22%, the card is not paid off in 12 months. Pick one frame. Either keep 0% and cut the interest figures, or give both: '$102 a month at 0%. At 22% APR it's about $114, and you pay about $151 in interest.'",
+      "Caption: 'Six months is $204 a month and about $79 in interest.' This is wrong as written, because $204 at 22% doesn't clear $1,223 in 6 months. Write 'about $217 a month and $79 in interest at 22% APR', or drop the interest from the caption and keep the 0% math.",
+      "Beat 6 (tonight) has two actions: 'set a $102 auto-payment' and 'Round up to $115 if the card charges interest.' The playbook says one action per beat. Most cards do charge interest, so make the one action 'Open your bank app and set a $115 auto-payment', and say once that $115 covers about 22% APR. The screen text 'Set a $102 auto-payment' must then match.",
+      "Beat 3 line: 'At 22% APR, the yearly rate, 12 months costs about $151 in interest.' It is clunky spoken aloud and the 22% is an unexplained assumption. Write 'APR is the yearly interest rate. Say your card charges 22%. Twelve months of payments costs you about $151 extra.' Also make the 'before interest' hook honest by flagging the 22% as an example in beat 1.",
+      "Originality and the last beat: the 12-month versus 6-month split is a common framing. Make the 'remember' beat carry a saveable rule with a number, like 'Pick the payment you can keep for 12 months, not the one you'd brag about.' Also trim the last line to one idea: the rule on screen, then the send line. Right now it repeats '$1,223 / 12 = $102' a third time."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "No action for today. The last beat only says 'Send this to the friend...'. Add one under-10-minute action that names the screen, e.g. 'Open your plan's enrollment page. Write each plan's monthly price and deductible. Multiply the price by 12, then add the deductible.' Make that the main action and keep the send line as the closer.",
+      "Jargon is used before it's defined. 'Deductible' shows up in the beat 2 visual before beat 3 explains it, and 'premiums' in beat 5 is never explained. Define both the first time they appear: 'the monthly price (premium)' and 'the deductible, what you pay before the plan helps'. Then use the same words in every beat.",
+      "The math lines have no units, and the myth and the result blur together. Rewrite beat 3 as '$300 x 12 = $3,600, + $1,000 deductible = $4,600'. Rewrite beat 4 as '$250 x 12 = $3,000, + $2,000 deductible = $5,000'. In beat 4, replace 'That's $400 more, if you need care' with 'In a year you hit the full deductible, the cheaper plan costs $400 more.' The current line is vague about when the $400 applies.",
+      "Missing a saveable rule with a number, and the payoff stays fuzzy. Beat 5 says 'Healthy year? Plan B wins' but gives no threshold. Add the break-even: 'If you'll spend under about $1,600 on care, the cheaper plan wins. Over that, it costs more.' This assumes simple coverage, so keep it as an example, not advice. End on a rule like 'Monthly price x 12 + deductible = your worst-case year.' Also change the last beat text from 'Compare the yearly total' to that rule.",
+      "Tighten the hook and the caption. The hook '$600' has no baseline, so write '$50 less a month isn't always $600 a year saved'. Cut 'Here's why.' from beat 1 because it's filler. The caption mentions 'Dec 15' with no context, so write 'If your plan's sign-up deadline is Dec 15, check it today. Yours may differ.' Also add one dry line, e.g. 'The cheap plan is cheap until you need it.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the last beat says \"That's your worst-case year\" for premium x 12 + deductible. That isn't the worst case, because copays and coinsurance can add cost after the deductible, up to the out-of-pocket maximum. Change it to \"That's your cost if you only pay the deductible\" or \"Premium x 12 + deductible = your base cost.\" Add one calm caveat line: \"Copays and coinsurance can add more, so check the out-of-pocket max.\" Do the same for the caption.",
+      "Clarity: the $1,600 break-even appears with no math, and this is the payoff of the reel. Add a line or on-screen text such as \"$1,000 deductible + $600 saved = $1,600\", so the viewer sees why plan B wins below that. Also say that plan B is the cheaper-premium plan, with overlays like \"Plan B (cheaper premium)\", so a sound-off viewer can follow.",
+      "Playbook, units on every line: the plan overlays read \"$3,600 a year + $1,000 = $4,600\" and \"$3,000 a year + $2,000 = $5,000\" and skip the multiplication. Rewrite as \"$300 x 12 = $3,600\", then \"+ $1,000 deductible = $4,600\", so the math can be followed line by line with sound off.",
+      "Playbook, one action per beat: \"Tonight, open your plan's enrollment page. Write each plan's premium and deductible. Premium times 12, plus deductible.\" has three actions. Keep one: \"Tonight, open your enrollment page and write each plan's premium and deductible.\" Move the formula to the final beat as the saveable rule. Beat 2 is also overloaded with two definitions and two numbers, so trim it to the $50 / $600 / $1,000 idea and cut the extra clause.",
+      "Hook, caption and deadline: the hook \"isn't always $600 a year saved\" is slightly muddled, since the $600 is saved on premium and then spent elsewhere. Try \"$50 off a month can cost you $400 more.\" That works because plan B ends up $400 higher if you hit the full deductible. In the caption, \"The cheap plan is cheap until you need it\" is too absolute, because plan B wins below $1,600 of care. Replace it with \"The cheaper plan wins if you barely use care.\" The Dec 15 deadline sits only in the caption. Put it on screen in the action beat as \"Check your own sign-up deadline, it may not be Dec 15\", or cut it so it doesn't read as an assumed date."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Hook: \"$50 off a month can cost you $400 more.\" A cold viewer can't tell this is about health insurance, and $400 more than what? Write \"A $50 cheaper health plan can cost $400 more\" (9 words). Put the baseline in beat 1's voice line: \"if you end up needing $2,000 of care.\" Use the same wording in the caption.",
+      "Beat 6 on-screen text says \"Your deadline may not be Dec 15\", but the voice says \"open your enrollment page and write each plan's premium and deductible.\" A sound-off viewer sees a different message from the one heard. The date is also wrong for a Dec 16 post, because Dec 15 has already passed. Change the screen text to \"Write down each plan's premium + deductible\". Move the deadline to one line: \"Some sign-up deadlines run past Dec 15. Check yours today.\"",
+      "The last beat has too many jobs: the formula, copays, out-of-pocket max, and the send prompt. Playbook says one action per beat. Keep \"Premium x 12 + deductible = base cost\" plus \"Send this to the friend picking a plan who says the cheaper one saves $600.\" Move the copay and out-of-pocket max caveat to the caption. Naming a specific friend and reason makes the send more likely.",
+      "Define \"premium\" the first time it appears, e.g. \"the premium, your monthly price, is $50 lower.\" Beat 2 defines deductible but leaves premium bare, and the whole reel depends on it. Beat 5 \"Plan A stops your bill at $1,000\" is also loose, because coinsurance can apply after the deductible. Say \"Plan A's deductible is $1,000. Plan B's is $2,000.\" and add \"before copays and coinsurance.\"",
+      "The math checks out ($4,600 vs $5,000, break-even at $1,600 of care), but the story is easy to lose. The $400 is the worst case, and Plan B wins below $1,600. Label beat 4 \"$400 more if you use $2,000+ of care.\" Show the three outcomes on screen: $500 of care, B saves $600; $1,600, a tie; $2,000+, A saves $400. That makes the reel saveable instead of one scenario."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Hook and baseline mismatch: 'A $3,000 raise is ==$46== a week.' A reader who divides $3,000 by 52 gets $58, not $46, and the hook never says 'after tax' or 'a year'. Rewrite: 'A $3,000 raise is ==$46== a week after tax.' Or lead with the yearly figure, as the playbook suggests: '$2,400 a year after tax is ==$46== a week.' Slide 1 sub 'Example numbers, split in half' should become 'If you get a $3,000 raise this year'.",
+      "The tax step looks like fact but is a guess. 'Taxes, about [-$600]' is a flat 20% with no label, and real withholding varies. Change the body to 'Say about 20% goes to tax. Check your own pay stub.' The math line then reads 'Taxes, about 20% [-$600]'. Also define 'take-home' once: 'what lands in your account'.",
+      "Slides 2-7 are all the same 'step' template, with no big_number or compare slide to break the rhythm. Slide 7 ('Enjoy the other half', $1,196 to enjoy) repeats slide 5, and the table repeats slides 3-7. Cut slide 7 and merge it into slide 5 or the table. Put a big_number slide ('$1,196 a year') in its place for the payoff, and change the labels 'line 1/2/3/4' to 'step 1/2/3'.",
+      "Weak claim and weak ending. 'Raises vanish without a plan' and 'quietly leaks into little spends' are unsourced. Make it concrete and dry: 'Say your raise lands in checking. No job assigned, so it becomes $46 of random Tuesday.' The close also needs a numbered rule of thumb to save. Add to the table or CTA: 'Rule: split every raise 50/50.' The caption should also end with 'Follow for one money page a day' and a 3-word question like 'Half or more?'.",
+      "Tighten the action and the hook for originality. Slide 6 does the right thing by naming the screen, but the cover's 'Split it' is vague. Try 'Split it 50/50' in the hook. Make the CTA name a reason: 'Send this to the friend who just got a raise and says they'll 'figure it out later'.' Slide 5 'No guilt either way' is the real hook for this audience (permission to spend). Consider surfacing it on the cover or as the second hook option."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy, the main problem: the draft says '$200 a week versus $800 a month. Looks the same.' But $200 a week is not $800 a month. A real month averages about 4.33 weeks, so $200 a week is about $867 a month. The 'gap' only comes from treating a month as exactly 4 weeks. Fix beat 1 and beat 4 to say so: 'Most people turn $200 a week into $800 a month. That's 4 weeks a month. Your year has 52 weeks, not 48.' Then the $800 is the cost of rounding, not a mystery.",
+      "Beat 5: 'That missing 13th month is $800. Months are just weeks in a trench coat.' Add one plain clause: 'A 4-week month times 12 is 48 weeks. The other 4 weeks are your 13th month.' The dry line is good, but the math has to land first. Also, 'weekly is more honest' is a stretch because both methods are just counting. Say 'weekly counts every week' instead.",
+      "Hook: '$200 a week vs $800 a month: an $800 gap' shows two numbers that look equal, so a tired thumb sees no tension. It also has no baseline. Try 'Your $800 a month is really $10,400 a year' only if the numbers are corrected. A safer hook is 'Counting by the month hides $800 a year.' Follow the playbook and add the base in the next beat: '$200 a week saved'.",
+      "Beat 6: 'One way is to open your bank app tonight and set a weekly transfer. Even $25 a week is $1,300 a year.' Drop the hedge 'One way is to'. Write 'Open your bank app and set a $25 weekly auto-transfer. That's $1,300 a year.' This names the screen and the amount, and the line keeps one action only. Check that the on-screen text '$25 a week = +$1,300 a year' shows '$25 x 52' so a sound-off viewer can follow it.",
+      "Beat 7 and caption: the rule of thumb has no number, and the send line is generic. Replace 'Count weeks, not months' with 'Weekly x 52. Monthly x 4 x 12 loses 4 weeks.' Replace 'the friend who budgets by the month' with 'the friend who says I save $800 a month, so that's $9,600.' Keep the dry tone and keep every number identical in the hook, beats, visuals and caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy and shareability: the send line is wrong. 'Send this to the friend who says I save $800 a month, so that's $9,600.' That friend is correct, because $800 x 12 really is $9,600. The error only happens when someone turns a weekly amount into a monthly one by multiplying by 4. Rewrite to: 'Send this to the friend who saves $200 a week and calls it $800 a month.' Change the caption's last line to match.",
+      "Accuracy: the rule lines are wrong or garbled. The on-screen 'Weekly x 52. Monthly x 48.' and the caption's 'Monthly x 4 x 12 loses 4 weeks' don't compute. $800 x 48 is not the monthly math. Write one correct rule: 'Weekly x 52. Never week x 4 x 12.' Also add one honest line that a real month is about 4.3 weeks, so $200 a week is closer to $867 a month. That keeps the story from being a half-truth.",
+      "Hook: 'Counting by the month hides $800 a year' has no baseline, which the playbook says to stop doing. Name the base in the hook: 'Save $200 a week? Monthly math loses $800.' (8 words, with a number and a contrast.) Use that on the cover and in beat 1.",
+      "Clarity: beat 1 packs three ideas into one line (the hook, the $200-to-$800 setup, and 'counting 4 weeks a month'), then repeats the setup in beat 2. Cut beat 1's voice line to 'Save $200 a week? Monthly math quietly drops $800.' Leave the '4 weeks a month' explanation for beat 4. Also replace 'your 13th month' with 'a 13th four-week block', because 'month' confuses with the calendar months it contrasts with.",
+      "Usefulness and CTA: the action beat jumps from $200 a week to $25 a week with no link between them, and the last beat holds both the rule and the send ask (two actions). Make the action 'Open your bank app and set a weekly auto-transfer. $25 x 52 = $1,300.' Say it's a starter amount. Move the send ask to a short final beat after the rule, or keep only the rule on screen and the send ask in the voice line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Hook and caption: \"Counting by the month hides $800 a year\" has no baseline. The $200 a week only shows up in the voiceover. Write \"$200 a week saved? Monthly math hides $800 a year\" (9 words). The viewer then knows what the $800 is based on, even with sound off.",
+      "Beat 2: \"Most people turn $200 a week into $800 a month.\" This is an unsourced claim. Write \"Say you save $200 a week. Easy math says $800 a month.\" That also keeps the hypothetical framing the playbook asks for.",
+      "Beat 7 and caption: \"the friend who says I save $800 a month, so that's $9,600\" is a logic flaw. If someone really saves $800 a month, $9,600 is correct. The gap only exists for someone who saves weekly and converts it to months. Name the friend as \"the friend who saves $200 a week and calls it $800 a month\". Add quote marks or rephrase so it reads cleanly aloud.",
+      "Beat 7 packs the rule, the monthly-math explanation and the send prompt into one beat. That breaks the one-action-per-beat rule and is too long to read on screen. Cut the voiceover to \"Weekly times 52, not 4 times 12. Send this to the friend who saves $200 a week and calls it $800 a month.\" The action already sits in beat 6.",
+      "Beat 6 and beat 5 weaken the payoff. The $25 transfer ($1,300) doesn't connect to the $200 example, and \"Months are weeks in a trench coat\" is a joke that doesn't clearly land. Also, the audience is paid monthly, so add a bridge line such as \"Paid monthly? Divide your monthly saving by 4.33, not 4.\" Or show that $25 x 4 x 12 = $1,200 vs $25 x 52 = $1,300, so the same $100 gap logic carries through."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Usefulness: the reel ends with no action for today. Add an under-10-minute step that names the screen, e.g. replace the beat 6 line 'Rent never has to know.' with 'Open your bank app and move $200 into a gifts account today.' Keep 'Rent never has to know' as the dry line in the line before it.",
+      "Hook: 'Wrong: gifts from rent money. Right: a $200 gifts line.' reads like a worksheet, and $200 has no baseline. Try 'Gifts shouldn't come out of rent. Give them $200.' or 'On a $2,400 paycheck, gifts get $200.' Either puts the paycheck next to the number.",
+      "Clarity: 'Future you' is never explained, so a first-time viewer may not know it means savings. Say it once: 'Future you gets $200. That's savings.' Also stop mixing 'gifts' and 'gifts and treats'. Pick one label for the on-screen text, the voiceover and the caption.",
+      "Saveable rule: there's no rule of thumb with a number. Add one to beat 6 or 7, such as 'Rule: gifts line = $200 on a $2,400 paycheck' or 'Gifts and treats: about 8% of take-home' ($200 / $2,400 = 8.3%). Present it as an example, not advice.",
+      "Originality and the leftover: the $500 'left to spend' is vague, so name it ('groceries, gas, everything else'). Since it's Dec 16, one dry seasonal line would make this feel fresher than a generic budget split, e.g. 'December's gift list doesn't care that rent is due.' Also trim the repeated hook line in the caption, since it appears three times across the reel."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Hook: \"On a $2,400 paycheck, gifts get $200.\" reads like a flat statement, and it sounds like a rule for everyone. The brief's contrast is stronger and still under 10 words: \"Gifts from rent money? Give them their own $200.\" Alternatively use hypothetical framing: \"Say you take home $2,400. Gifts get $200.\"",
+      "Beats 1 and 5: \"$2,400 paycheck\" never says monthly or take-home, and the 8% line only says take-home at the end. Your audience is paid monthly, so write \"$2,400 a month take-home\" in beat 1 and use the same wording in the caption. Then $200 reads clearly as one month's gifts line, and $200 x 12 = $2,400 a year is a possible yearly hook.",
+      "Last beat has two actions: move $200 into a gifts account, and send this to a friend. The playbook says one action per beat. Cut the line to \"Today, open your bank app and move $200 to a gifts account.\" Put the send line in a separate cta beat or the caption. Also, \"gifts account\" is a new term after three beats of \"line\". Say \"a savings pocket labelled gifts\" or keep \"line\" throughout.",
+      "Beat 6: \"Example rule: gifts get about 8% of take-home.\" A rule built from one example is shaky, and the brief's line is \"gifts and treats\", which the draft drops. Rewrite as \"$200 of $2,400 is about 8%. Pick your own number.\" Or give a saveable rule like \"Gifts: $200 a month, not $0 and not rent.\" Also tie back to the angle: say outright that gifts never come out of line 1.",
+      "Beat 4 joke: \"December's list doesn't care that rent is due\" is slightly muddled. Make the dry line land: \"December's list doesn't care that rent is due. So give it its own money.\" Then trim beat 6's \"Rent never has to know\", since two jokes in one reel is one too many."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Hook and beat 1 text: 'Give them their own ==$200==.' has no unit or baseline, which the playbook says to stop. Write 'Give gifts their own ==$200== a month.' and keep '$2,400 take-home' on screen in beat 1. The voiceover says it, but a sound-off viewer won't hear it.",
+      "Beat 4 splits the idea: the topic is 'gifts get their own line', but line 3 is 'gifts and treats'. Either rename the line 'gifts' on screen and in the caption, or add one dry line saying treats ride along ('Treats can share it. Rent can't.'). Keep the label and the final rule consistent: 'Gifts: $200 a month' vs 'gifts and treats'.",
+      "Beat 6 ('savings pocket labelled gifts'): 'pocket' is app jargon and some banks don't have it. Write 'move $200 to a separate savings account or sub-account named gifts'. Also tie the action to the screen the viewer already knows: 'Open your bank app, set a $200 transfer to a gifts account.' One action only.",
+      "Add a saveable rule of thumb with a number so people can adapt the example to their own pay. $200 of $2,400 is about 8%, so the last beat could read 'Gifts line: about 8% of take-home'. It is stated as an example, not advice. Right now the reader gets only your numbers, not how to find theirs.",
+      "The ending beat does two jobs: the rule ('Gifts never come out of line one') and the send prompt. Keep both, but make the send reason sharper: 'Send this to the friend who covered gifts with rent money and then panicked on the 1st.' Also, since it's December, add one dry line that this month's gifts may need a bigger number, and January is when the $200 line starts building ahead. Otherwise the post can read as only helpful for next year."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Hook: \"$5 a day is $1,825 a year. Not small.\" has a number but no picture, and \"Not small\" is flat. Name what the $5 is. Try \"$5 a day is $1,825 a year. That's a used laptop.\" Or use the playbook's yearly-cost lead with a baseline: \"A $5 coffee a day is $1,825 a year.\" Test hook 3 (\"$0 to $1,000 in 29 weeks on $5 a day\") as the stronger payoff hook.",
+      "Beat 2: \"Say you set aside $5 a day\" never says where the $5 comes from. Add one dry line to ground it, like \"Say you skip one $5 coffee and move the money instead. Five dollars times 365 days is $1,825.\" This also gives the sound-off viewer a concrete noun and fits the 'calm, one dry line' voice.",
+      "Beat 5 holds two actions: set the transfer and \"Pick payday, so it's gone before you can argue.\" The playbook says one action per beat. Keep \"Tonight, open your bank app and set a $35 weekly auto-transfer to savings.\" Move the payday tip to the caption or cut it. Also define \"auto-transfer\" in a few plain words, e.g. \"a transfer that runs by itself\".",
+      "Beat 6 has no saveable rule with a number. \"$5 a day is not small\" repeats the hook. End on a formula people will screenshot: \"Rule: $35 a week is $1,000 in 29 weeks.\" Use that as the on-screen text. Keep the \"Send this to the friend who says it's only five bucks\" line, since the friend already exists.",
+      "Caption and originality: the \"$5 a day adds up\" idea is common, so the angle needs a twist. Add one honest line that 29 weeks of $35 is $1,015, so the viewer sees the rounding. Add the closing CTA \"Follow for one money page a day\" to the caption, because the draft has no follow prompt. Fix the framing mismatch: the reel is about saving $5 a day, but the send line is about a friend who spends \"only $5\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Fix the weekly-versus-payday mismatch. The audience is paid monthly and often broke before payday, and a $35 weekly pull can bounce in week 4. The caption's 'Tip: schedule the transfer for payday' also clashes with 'weekly'. Change the beat 5 line to 'Open your bank app and set a $35 weekly auto-transfer, starting the day after payday.' Then cut the caption tip, or change it to 'Pick the day after payday.' Keep one action only.",
+      "The idea is the generic 'small amounts add up' tip. Sharpen it with the myth flip the brief half-has. After 'Yes, really.' in beat 1, add a dry line such as 'You don't have to quit coffee. Just move the $5.' Better, make the hook a contrast: '$5 a day feels like nothing. It's $1,825 a year.' This keeps the first line at 10 words or fewer and avoids opening with an imperative.",
+      "Beat 4's on-screen math has no units: '$35 x 29 = $1,015'. The playbook wants units on every line for sound-off viewers. Write '$35 a week x 29 weeks = ==$1,015==' or '$35/wk x 29 wks = ==$1,015==', and show the line at a size that still fits.",
+      "Beat 4's voice line is clunky: 'Yes, 29 weeks of $35 is $1,015, so you get $15 extra.' It repeats 'Yes' from beat 1. Rewrite it as 'Your first $1,000 takes 29 weeks of $35. That's $1,015, so you land $15 over.' Also trim beat 2, 'Say one five dollar coffee goes to savings instead. The coffee will survive...', which is wordy for one beat. Try 'Say a $5 coffee goes to savings instead. The coffee will survive. $5 x 365 days is $1,825.'",
+      "The last beat does two jobs: the rule plus the send prompt. Make the rule line stand alone on screen ('$35 a week = $1,000 in 29 weeks'). Keep the send line in the voice, but name the person and the reason more sharply: 'Send this to the friend who says saving $5 a day is pointless.' The caption should also end with a 3-word-answerable question or save prompt, not only 'Follow...'. For example: 'Save this for payday. Could you move $35 a week?'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'Weekly, it's $160 a month' uses 4 weeks a month and never states the weekly habit. Write 'One run a week is $2,080 a year.'",
+      "'$40 a run' is vague. Say 'a store run'.",
+      "No action. End with 'Open your bank app and count last month's store runs.'",
+      "No reason to send. Add 'Send this to the friend who just needs one thing.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'the last thing I bought on impulse was $___' has no number to anchor it. Add a worked example: $40 twice a month is $960 a year.",
+      "Lowercase fragment opening is weak. Lead with 'The last impulse buy I made cost $___.'",
+      "Close on 'What's your number?' so it's easy to answer in 3 words."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "The math is right ($15 x 2 x 52 = $1,560), but there's no action. Add 'Open your bank app and search \"delivery\" for last month.'",
+      "No send line. Add 'Send this to the friend who 'only' orders on Fridays.'",
+      "The latte-myth flip is common. The $1,560 yearly figure is the fresh part, so keep it in line two."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'$50 each payday' only equals $1,200 a year if you're paid twice a month. Our audience is paid monthly, where it's $600. Write '$50 twice a month'.",
+      "Poll option '$50 each payday' makes the two options unequal for many readers. Fix the option text.",
+      "Say the math: 24 x $50 = $1,200 and 12 x $100 = $1,200."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'a 3-line split for a $2,800 paycheck' names the lines nowhere. Write 'bills, future you, yours'.",
+      "'Steal it' gives no action. Tell them to look for the split in the carousel and compare it to their own paycheck.",
+      "No send line. Add 'Send it to the friend who's broke by the 20th.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'$120 out of every paycheck' is wrong. Three $40 buys are $120 in total. Split in 4 payments, that's $30 per payment, not $120 per paycheck.",
+      "'for about 6 weeks' needs the assumption. Write 'Say each splits into 4 payments, 2 weeks apart.'",
+      "Add a 10-minute action: 'Open your bank app and list what's due this month.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Math checks ($1,400 + $840 + $560 = $2,800), but '$840 yours' is unclear. Write '$840 yours to spend'.",
+      "Name the pattern: $1,400 is 50%, $840 is 30%, $560 is 20%.",
+      "Start with 'Say you take home $2,800' so it reads as a hypothetical."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "'Nobody tells you' is an unsourced claim and a stale opener. Open with the fact: 'A $30 pay-later plan is still a debt.'",
+      "There's no worked example. Add 4 payments of $7.50, then three plans at $22.50 every 2 weeks.",
+      "'It's small. It's also due.' is a good dry line. Keep it.",
+      "Add an action: 'Open your bank app and count your pay-later plans.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'Same money either way' is false. $200 x 52 = $10,400, but $800 x 12 = $9,600. A $200 week is about $867 a month.",
+      "The hook, 'Which budget number feels easier', has no figure behind it. Start with 'Say your plan is $10,400 a year.'",
+      "Change the poll option '$800 a month' to '$867 a month'."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'the first bill I'd pay is ___' has no dollar figure. Add 'Say payday is 5 days late and you've got $300.'",
+      "Name the choices so answers are comparable: rent, phone or groceries.",
+      "Add one action: 'Open your bank app and list the bills due before payday.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'$5 x 365 days = $1,825' is correct, but the $5 has no baseline. Write 'Say you spend $5 a day on a snack run.'",
+      "This is the 100th '$5 a day' post. Add the rule 'Cut 25%, not 100%': $1.25 less a day is $456 a year.",
+      "No action. Add 'Open your bank app and add up last week's $5 buys.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 8,
+    "pass": true,
+    "notes": [
+      "Math is right ($35 - $12 = $23). Good fresh angle.",
+      "Optional: add a rule such as 'If it's not on your list, pay the $6.'",
+      "Optional: add a send line for the friend who always pads the cart."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "It fits the 'permission to enjoy money' brand, but there's no number beyond $10. Add a fun-money line: $40 a month is $480 a year.",
+      "'Guilt-free answers only' is a good dry line. Keep it.",
+      "Add an action: 'Open your bank app, find your best $10, and tell us.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The poll asks for a choice but shows no outcome. Add 'about 46 months' for $100 and 'about 18 months' for $200.",
+      "'Which payment would you pick?' is vague. Say what's being compared: time to pay off.",
+      "Keep the APR definition. It follows the playbook."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "'20 weeks is $20 a week' is off. $408 / 20 = $20.40, and 20 x $20 = $400. Use $480 so both lines divide cleanly: $40 and $24.",
+      "'Pick the end date first' needs a follow-up action: open your bank app and set the weekly payment.",
+      "The math ignores interest. 'Say' framing covers it, but keep the numbers clean."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'rate this plan' is a weak opener and the pillar is money_math. Lead with the result: $1,000 in 25 Fridays.",
+      "'$50 for 20 weeks' repeats other posts this week. Use $40, which gives 25 Fridays, under 6 months.",
+      "Add an action: set the transfer for this Friday."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "'$1,400 ... That's $50 a day' only works over 28 days, and that's never stated. Write 'for the next 28 days.'",
+      "'a timing problem' is the wrong label. It's about pace, so write 'a pace problem'.",
+      "Add a saveable rule: 'Divide what's left by the days to payday.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.9,
+    "pass": false,
+    "notes": [
+      "'26 paychecks, not 24' needs a baseline. 24 is what twice-a-month pay gives. Say so.",
+      "'the 2 extras are $3,000' only makes sense if you budget on 24. Say it.",
+      "Add a send line for the friend paid biweekly."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "'One Friday blowout or spread it out?' mirrors the poll options. Write '$25 on Friday, or $5 each weekday?'",
+      "Add the line 'Same $25, different week' so the stakes are clear.",
+      "This format is close to posts 3 and 33. Keep one of them."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'You need one number and one transfer' never shows the number. Add '$200 a month is $1,000 in 5 months.'",
+      "No action. Add 'Open your bank app and set it for the day after payday.'",
+      "Keep the hook. It matches the account's promise."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'my savings goal this month is $___' has no hook. Add a result: $20 a month is $240 a year.",
+      "'Even $20 counts' is vague. Show the yearly total.",
+      "Keep 'What's your number?' as the closer."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 8.3,
+    "pass": true,
+    "notes": [
+      "Math checks out: $640 - $410 = $230, and $230 / 10 = $23.",
+      "Optional: add a send line for the friend who checks only their balance.",
+      "Optional: close with 'Subtract your bills from your balance today.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "'Saving isn't about willpower' is the generic take. Lead with the number: $25 a week is $1,300 a year.",
+      "The action is good. Keep 'Open your bank app and set a $25 weekly auto-transfer.'",
+      "No send line. Add one for the friend who saves 'what's left'."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Both definitions are in the text, but there are no numbers. Add a hypothetical: $800 at 29% and $300 at 15%.",
+      "Show where each method starts: avalanche takes the 29% card, snowball takes the $300 card.",
+      "Avalanche vs snowball is a standard debate. The worked numbers make it fresh."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.6,
+    "pass": false,
+    "notes": [
+      "Math is right ($50 x 20 = $1,000). Show it as '$50 x 20 weeks = $1,000' so a sound-off reader can follow.",
+      "No action and no send line. Add 'Open your bank app and set the transfer today. Send this to the friend who just got their first paycheck.'",
+      "'Skip the 10-step plan' is a good contrast. Keep it."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'$40 on fun' has no unit or baseline. Write '$40 a week'.",
+      "'while saving $1,000' has no timeline. Put the fun line beside a savings figure, like $50 a week.",
+      "Add the total: $90 a week is about $390 a month. Then 'Give fun its own line.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "'Guess the percent' is a good loop, since $1,200 / $2,800 is 43%. Add the formula: rent divided by take-home.",
+      "'swipe today's carousel' has no reason attached. Say it shows the rule for the rest of the paycheck.",
+      "No send line. Add one for the friend picking an apartment."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "'$50 a week' to $1,000 repeats post 24. Switch to monthly ($100 a month) since our audience is paid monthly.",
+      "The ladder is good for saves. Add the action: set the transfer.",
+      "Add a send line for the friend who says saving takes forever."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'$40 a week' has no total. Add '$160 over 4 weeks.'",
+      "'How do you keep it from leaking?' is fine as the question. The setup needs a number to react to.",
+      "Poll options are okay and short."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "'rate this plan: ...' is a weak opener. Start with the result: $20 a week is $1,040 a year.",
+      "The math is right ($20 x 52 = $1,040). Add the action.",
+      "Add 'Open your bank app and name a savings account just in case.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Numbers hold up: about 46 months and about $1,630 interest at 2% a month.",
+      "No action. Add 'Open your card app and find your APR.'",
+      "No send line. Add one for the friend who says 'I'll pay it down later.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "'easier to keep' is an unsourced claim. Say 'easier to remember.'",
+      "Show the gap: $50 - $47.63 = $2.37 a week, about $123 a year.",
+      "Add an action: round your transfer up to the next $5."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'it's only $20' needs a cost. Add 'three times a month is $60, or $720 a year.'",
+      "Move the quote to the first line so the hook lands faster.",
+      "'One word is fine' is a good easy-answer closer."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "This is the same poll as posts 3 and 18. Add what's new: $35 a week is $1,820 a year either way.",
+      "'Which one would you actually keep up?' is generic. Name what's being tested: daily vs one transfer.",
+      "Poll options are fine."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "'Pay $2,800' is unclear. Write 'Take-home $2,800.'",
+      "Math is right ($2,800 - $1,400 - $280 = $1,120). Add that savings is 10%.",
+      "No action. Add 'Open your bank app, add up your bills, and subtract.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "'the number I check first on payday is ___' has no number in it. Add a payday example: $2,800 lands, $1,400 in bills due.",
+      "The question has a blank and a 3-option list. Ask one thing: 'Which do you check first?'",
+      "Keep 'One word is plenty.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'3 lines: bills, future you, yours' has no numbers. Add $2,800: $1,400, $560, $840.",
+      "The lines should sum to $2,800. They do.",
+      "Add an action: 'Open your notes app and write your 3 lines.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'$3,000 raise into about $46 a week' doesn't compute. $3,000 / 52 is $58. $46 only works after about 20% in taxes. Say so.",
+      "'a $3,000 raise' needs a unit: per year.",
+      "Keep 'before it vanishes.' It sets up the carousel."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "'$100 is left over' has no context. Add '$600 on a card at 24% APR' and '$0 saved.'",
+      "Show what the card costs: about $12 a month in interest.",
+      "Define APR in plain words the first time."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'my small money win this week: ___' has no figure to react to. Add '$5 a week is $260 a year.'",
+      "'$5 moved counts' is vague. Say where it moved to.",
+      "Close with 'What's yours?' for an easy answer."
+    ]
   }
 ]

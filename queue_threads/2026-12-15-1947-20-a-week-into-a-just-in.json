@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-15",
+  "time": "19:47",
+  "scheduled_at": "2026-12-15T19:47:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "$20 a week into a 'just in case' fund is $1,040 a year.\n\nOpen your bank app and name a savings account 'just in case'. Then rate the plan: 1 to 10?",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "'rate this plan: ...' is a weak opener. Start with the result: $20 a week is $1,040 a year.",
+      "The math is right ($20 x 52 = $1,040). Add the action.",
+      "Add 'Open your bank app and name a savings account just in case.'"
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "status": "queued",
+  "attempts": 0
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "time": "19:47",
+  "scheduled_at": "2026-12-13T19:47:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "You don't need a spreadsheet to save your first $1,000.\n\nYou need one number and one transfer. $200 a month is $1,000 in 5 months.\n\nOpen your bank app and set it for the day after payday.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'You need one number and one transfer' never shows the number. Add '$200 a month is $1,000 in 5 months.'",
+      "No action. Add 'Open your bank app and set it for the day after payday.'",
+      "Keep the hook. It matches the account's promise."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-1947-you-don-t-need-a-spreads.jpg",
+  "card": "Your first $1,000 needs one ==transfer==, not a spreadsheet."
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-10",
+  "time": "09:37",
+  "scheduled_at": "2026-12-10T09:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "The last impulse buy I made cost $___.\n\nNo judgement. Just the number. Say it's $40 and it happens twice a month: that's $960 a year.\n\nWhat's your number?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'the last thing I bought on impulse was $___' has no number to anchor it. Add a worked example: $40 twice a month is $960 a year.",
+      "Lowercase fragment opening is weak. Lead with 'The last impulse buy I made cost $___.'",
+      "Close on 'What's your number?' so it's easy to answer in 3 words."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0
+}

@@ -1,19 +1,19 @@
 # Playbook (updated 2026-12-02, from our own results)
 
 ## KEEP DOING
-- Early signal (0 views logged, so this comes from the style guide, not results): work one example with real numbers, one per line, like $2,800 take-home minus $1,200 rent = 43%.
-- Early signal: one idea and one action under 10 minutes per post, like the $40 a month = $480 a year post.
-- Early signal: keep hooks at 10 words or fewer, with a concrete noun and a number or contrast.
-- Early signal: keep the calm older-sibling tone with contractions and no shaming.
+- Early signal: work one example with units on every line, like '16 orders x $25 = $400', so a sound-off viewer can follow the math.
+- Early signal: end each post with one saveable rule of thumb that has a number, like 'Cut 25%, not 100%'.
+- Early signal: close with 'Send this to the friend who...' and name a specific person and reason.
+- Early signal: keep hypothetical framing ('Say you've got $220 left') and one calm, dry-humour line per post, never a made-up result.
 
 ## STOP DOING
-- Stop opening with a question that can be answered yes or no, like 'Got a big yearly bill that always ambushes you?'.
-- Stop number-free Threads like 'Payday just landed. What's your first move?'. Put a $ figure in every post.
-- Stop vague amounts ('a lot', 'some apps', 'soon'). Use a real figure or date every time.
-- Stop em dashes, emojis in hooks, and words like hack, secret, or passive income.
+- Stop hook numbers with no unit or baseline: write '$1,200 a year' and name what it's based on ('$400 a month on takeout').
+- Stop unexplained jargon: define APR, FSA and similar terms in one plain phrase the first time they appear.
+- Stop putting two actions in one beat or slide: one action per beat, and split or cut the rest.
+- Stop vague or unsourced claims ('many people never check', 'rarely lasts') and assumed dates: write 'if your plan year ends Dec 31'.
 
 ## TRY THIS WEEK
-- Try this week: open 3 Threads with the $ result in line one and 3 with a question, then compare replies (no baseline exists yet).
-- Try this week: end 3 Threads with a question answerable in 3 words, such as 'What's your number?'.
-- Try this week: add one save-worthy rule of thumb to 2 posts, such as 'Bills under 50% of take-home'.
-- Try this week: add one 'Send this to the friend who says it's only $10' line to 2 posts and compare shares.
+- Try this week: open 3 Threads with the $ result in line one and 3 with a question, then compare replies (no baseline yet).
+- Try this week: end 3 Threads with a question answerable in 3 words, like 'What's your number?', and keep a $ figure in each post.
+- Try this week: end 3 posts with a under-10-minute action that names the screen, like 'Open your bank app and set a $25 weekly auto-transfer'.
+- Try this week: lead 3 hooks with the yearly cost ('$400 a month on takeout is $4,800 a year') and compare views against the other hooks.

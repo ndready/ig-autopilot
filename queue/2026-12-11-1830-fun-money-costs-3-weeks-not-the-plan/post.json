@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Fun money costs 3 weeks, not the plan",
+  "angle": "$60 a week with zero fun hits $1,000 in 17 weeks, $50 plus $25 fun takes 20; three weeks buys a plan you keep.",
+  "pillar": "guilt_free",
+  "score": 80,
+  "hook_formula": 20,
+  "hook": "$10 a week of fun money costs ==3 weeks==.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "$10 a week of fun money costs ==3 weeks==.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Fun money doesn't wreck your plan. It adds ==3 weeks==.",
+      "score": 74
+    },
+    {
+      "formula": 13,
+      "text": "$60 a week takes ==17 weeks==. $50 takes 20.",
+      "score": 66
+    }
+  ],
+  "caption": "$10 a week of fun money costs 3 weeks.\nSay you've got $60 left a week. Save all of it and $1,000 takes about 17 weeks. Keep $10 for fun and it takes 20.\nSend this to the friend who thinks fun money is why they're broke.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 9,
+    "numbers": 15,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "accuracy": 8
+    },
+    "notes": [
+      "Hook: \"$10 a week of fun money costs ==3 weeks==.\" has no baseline, so a sound-off viewer can't tell why it's 3 weeks. Try \"$10 a week of fun money costs ==3 weeks== of saving.\" Or use the brief's hook, \"You're allowed fun money. It costs ==3 weeks==.\" It gives permission and a price, which suits the guilt-free pillar better.",
+      "Accuracy and consistency: the math checks out ($60 x 17 = $1,020, $50 x 20 = $1,000, difference of about 3 weeks). But beat 3 says \"about $1,000\" and then \"$1,020\", and beat 5 says \"About $1,000 either way.\" Fix by saying \"$1,020 in 17 weeks\" and \"$1,000 in 20 weeks\" once, then \"Same goal, 3 weeks later.\" Also state the baseline in beat 1 or 2, \"$60 left a week after bills\", so the 3 weeks isn't read as a universal figure.",
+      "Saveable rule: the last beat, \"Fun is allowed. It costs ==3 weeks==.\", is a recap, not a rule to reuse. Replace it with a rule with a number, e.g. \"Rule: fun money = 1 in 6 dollars\" ($10 of $60), or \"$10 of fun per week adds about 3 weeks to $1,000\". People can save that and adjust it to their own numbers.",
+      "Beat 6 packs in two ideas: \"set a $50 weekly auto-transfer. The rest is fun money.\" Keep one action: \"Open your bank app and set a $50 weekly auto-transfer.\" Then let the dry line land in the next beat, e.g. \"The other $10 is fun money. No receipts required.\"",
+      "Audience fit: your readers are paid monthly, but every example is weekly ($60 left a week). Add a short monthly translation in the caption or beat 4, e.g. \"That's $240 left a month, $40 of it fun.\" Then the example matches how they actually see their pay. Also cut the label \"myth or math\" on beat 1, since it's unclear on screen. Use \"the price\"."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 24",
+  "beats": [
+    {
+      "line": "$10 a week of fun money costs three weeks. That's the whole price.",
+      "text": "$10 a week of fun money costs ==3 weeks==.",
+      "label": "myth or math",
+      "cta": false
+    },
+    {
+      "line": "The myth says fun money wrecks your plan. Say you've got $60 left a week.",
+      "text": "Myth: fun money ==wrecks== the plan",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Fun money wrecks the plan",
+        "fact": "$10 a week adds about 3 weeks",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Save all $60 and you hit about $1,000 in 17 weeks. That's $60 times 17, or $1,020.",
+      "text": "$60 x 17 weeks = ==$1,020==",
+      "label": "the math",
+      "cta": false
+    },
+    {
+      "line": "Now keep $10 for fun. You save $50 a week. $50 times 20 weeks is $1,000.",
+      "text": "$50 x 20 weeks = ==$1,000==",
+      "label": "step 2",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no fun",
+          "value": "17 weeks",
+          "note": "$60 saved a week"
+        },
+        "right": {
+          "label": "$10 fun",
+          "value": "20 weeks",
+          "note": "$50 saved a week"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "About $1,000 either way. Fun adds about three weeks. A fair price for a plan you don't quit.",
+      "text": "About $1,000, ==3 weeks== later",
+      "label": "the trick",
+      "visual": {
+        "type": "count",
+        "number": "3 weeks",
+        "label": "extra for ==$10== a week of fun"
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $50 weekly auto-transfer. The rest is fun money.",
+      "text": "Auto-transfer ==$50== a week",
+      "label": "do this tonight",
+      "cta": false
+    },
+    {
+      "line": "So yes, you're allowed fun money. Send this to the friend who thinks fun money is why they're broke.",
+      "text": "Fun is allowed. It costs ==3 weeks==.",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "cover_text": "$10 of fun costs 3 weeks",
+  "cover_sub": "the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.052
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}

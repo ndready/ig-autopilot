@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "time": "12:13",
+  "scheduled_at": "2026-12-13T12:13:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Paid every other Friday? That's 26 paychecks a year. Twice a month would be 24.\n\nOn $1,500 checks, those 2 extras are $3,000. Give them a job before they vanish.\n\nSend this to the friend who's paid biweekly.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.9,
+    "pass": false,
+    "notes": [
+      "'26 paychecks, not 24' needs a baseline. 24 is what twice-a-month pay gives. Say so.",
+      "'the 2 extras are $3,000' only makes sense if you budget on 24. Say it.",
+      "Add a send line for the friend paid biweekly."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-1213-paid-every-other-friday.jpg",
+  "card": "Biweekly pay isn't 24 checks. It's ==26==."
+}
