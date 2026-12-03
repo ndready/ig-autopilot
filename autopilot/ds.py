@@ -207,7 +207,10 @@ def _runs(s):
     for text, st in out:
         for w in re.split(r"(\s+)", text.replace("\\n", " ")):
             if w and not w.isspace():
-                words.append((w, st))
+                if words and re.fullmatch(r"[.,!?;:)]+", w):
+                    words[-1] = (words[-1][0] + w, words[-1][1])  # keep punctuation on its word
+                else:
+                    words.append((w, st))
     return words
 
 
@@ -334,14 +337,32 @@ def reel_voiced(post, out_dir, timing, wav, ground, page_label):
             continue  # the cover carries the hook beat
         words = tb["words"]
         label = b.get("label") or ("remember" if bi == len(beats) - 1 else f"step {bi}")
-        for ci, chunk in enumerate(_chunks(words)):
-            cw = [(i, words[i]["word"]) for i in chunk]
-            for k, i in enumerate(chunk):
-                start = tb["start"] if (ci == 0 and k == 0) else words[i]["start"]
-                p = out / f"vf_{n:04d}.jpg"
-                reel_frame(p, ground, page_label, label, b.get("text") or "", cw, i, min(1.0, start / total))
-                frames.append((p, start))
-                n += 1
+        t0, t1 = tb["start"], tb["end"]
+        kind = (b.get("visual") or {}).get("type", "headline")
+        n_items = len((b.get("visual") or {}).get("items") or [])
+        # timeline of changes: every spoken word, plus the visual's own motion
+        events = {round(w["start"], 3) for w in words} | {round(t0, 3)}
+        if kind == "count":
+            events |= {round(t0 + k * 0.1, 3) for k in range(7)}
+        if kind == "quiz":
+            events |= {round(t0 + k, 3) for k in range(1, 3)}
+        if kind == "flip":
+            events.add(round(t0 + float((b.get("visual") or {}).get("flip_at", 1.6)), 3))
+        if kind in ("receipt", "checklist") and n_items:
+            span = (t1 - t0) * 0.7
+            events |= {round(t0 + span * k / n_items, 3) for k in range(n_items)}
+        chunks = _chunks(words)
+        for ev in sorted(e for e in events if t0 <= e < t1):
+            wi = max([i for i, w in enumerate(words) if w["start"] <= ev] or [0])
+            ch = next((c for c in chunks if wi in c), chunks[0] if chunks else [])
+            cw = [(i, words[i]["word"]) for i in ch]
+            shown = None
+            if kind in ("receipt", "checklist") and n_items:
+                shown = 1 + int((ev - t0) / max(0.01, (t1 - t0) * 0.7 / n_items))
+            p = out / f"vf_{n:04d}.jpg"
+            visual_frame(p, ground, page_label, label, b, cw, wi, min(1.0, ev / total), ev - t0, shown)
+            frames.append((p, ev))
+            n += 1
     lst = out / "frames.txt"
     rows = []
     for j, (p, s) in enumerate(frames):
@@ -361,3 +382,188 @@ def reel_voiced(post, out_dir, timing, wav, ground, page_label):
         p.unlink()
     lst.unlink()
     return video.name, cover.name
+
+
+# ------------------------------------------------------------------ format library: per-beat visuals
+# Each reel beat may carry a `visual` that matches what the beat says. All drawn in the design system.
+#   headline (default) | receipt | quiz | reveal | versus | flip | count | checklist
+VISUALS = ("headline", "receipt", "quiz", "reveal", "versus", "flip", "count", "checklist")
+
+
+def _base(ground, page_label, step_label):
+    g = GROUNDS[ground]
+    im = Image.new("RGB", (SW, SH), g["bg"])
+    d = ImageDraw.Draw(im, "RGBA")
+    if ground == "paper":
+        for yy in range(SAFE_TOP - 40, SH, 64):
+            d.line([0, yy, SW, yy], fill=(35, 64, 255, 30), width=2)
+        d.line([150, 0, 150, SH], fill=(255, 77, 61, 70), width=3)
+    x0 = PAD + (72 if ground == "paper" else 0)
+    d.text((x0, SAFE_TOP - 40), page_label, font=_f("hand", 46), fill=g["acc"])
+    if step_label:
+        d.text((x0, SAFE_TOP + 40), step_label, font=_f("hand", 52), fill=g["acc"])
+    return im, d, g, x0
+
+
+def _finish(im, d, g, x0, ground, caption_words, active, progress, path, caption_y=1300):
+    if caption_words:
+        words = [(plain(w), "hl" if k == active else "plain") for k, w in caption_words]
+        _draw_rich(d, words, _f("bold", 64), x0, caption_y, SW - x0 - PAD, 80, g, _money(ground))
+    d.rectangle([x0, SAFE_BOTTOM - 70, SW - PAD, SAFE_BOTTOM - 64], fill=g["soft"])
+    d.rectangle([x0, SAFE_BOTTOM - 70, x0 + int((SW - PAD - x0) * max(0, min(1, progress))), SAFE_BOTTOM - 64], fill=g["acc"])
+    fh = _f("text", 30)
+    d.text((x0, SAFE_BOTTOM - 30), "@onepage", font=fh, fill=g["soft"])
+    sx = x0 + d.textlength("@onepage", font=fh) + 18
+    _sparkle(d, sx, SAFE_BOTTOM - 14, 14, g["acc"])
+    d.text((sx + 18, SAFE_BOTTOM - 30), "habits", font=fh, fill=g["soft"])
+    im.save(path, "JPEG", quality=90)
+    return path
+
+
+def _money_text(v):
+    s = str(v)
+    return s if s.startswith("[") else s
+
+
+def _ease(t):  # cubic-out (design system count-up)
+    return 1 - (1 - max(0.0, min(1.0, t))) ** 3
+
+
+def visual_frame(path, ground, page_label, step_label, beat, caption_words, active, progress, t_in_beat=9.0, n_shown=None):
+    """Draw one frame for a beat's visual. t_in_beat: seconds since the beat started (motion);
+    n_shown: how many list items are visible (receipt/checklist build line by line)."""
+    v = beat.get("visual") or {}
+    kind = v.get("type") or "headline"
+    if kind == "headline" or kind not in VISUALS:
+        return reel_frame(path, ground, page_label, step_label, beat.get("text") or "", caption_words, active, progress)
+    im, d, g, x0 = _base(ground, page_label, step_label)
+    tw = SW - x0 - PAD
+    mon = _money(ground)
+    top = SAFE_TOP + 130
+    if kind in ("receipt", "checklist"):
+        items = v.get("items") or []
+        shown = len(items) if n_shown is None else max(1, min(len(items), n_shown))
+        title = v.get("title") or beat.get("text") or ""
+        f, lh = _fit_rich(d, _runs(title), "disp", tw, 230, 96, 60, 1.04)
+        y, _ = _draw_rich(d, _runs(title), f, x0, top, tw, lh, g, mon)
+        # paper receipt card (always white, ink text) for receipts; panel for checklists
+        card_bg = C["paper"] if kind == "receipt" else ((255, 255, 255, 26) if ground in ("cobalt", "ink") else C["mist"])
+        cy0 = y + 30
+        rows_h = 86 * len(items) + (120 if (kind == "receipt" and v.get("total")) else 0) + 60
+        d.rounded_rectangle([x0 - 10, cy0, SW - PAD + 10, cy0 + rows_h], 28, fill=card_bg)
+        ink = C["ink"] if kind == "receipt" or ground in ("paper", "lime") else C["paper"]
+        fh = _f("hand", 58)
+        yy = cy0 + 30
+        for k, it in enumerate(items[:shown]):
+            label, val = (it + [""])[:2] if isinstance(it, list) else (str(it), "")
+            if kind == "checklist":
+                d.rounded_rectangle([x0 + 20, yy + 8, x0 + 70, yy + 58], 10, outline=g["acc"] if kind != "receipt" else C["cobalt"], width=6)
+                d.line([x0 + 32, yy + 34, x0 + 44, yy + 47, x0 + 62, yy + 20], fill=g["acc"], width=7)
+                _draw_rich(d, _runs(label), fh, x0 + 96, yy, tw - 110, 70, {**g, "fg": ink}, mon)
+            else:
+                d.text((x0 + 30, yy), plain(label)[:28], font=fh, fill=ink)
+                vw = [(w, st) for w, st in _runs(val)]
+                if vw:
+                    txt = " ".join(w for w, _ in vw)
+                    col = mon["in"] if vw[0][1] == "in" else mon["out"] if vw[0][1] == "out" else ink
+                    if kind == "receipt":
+                        col = "#0B7F4A" if vw[0][1] == "in" else C["money_out"] if vw[0][1] == "out" else ink
+                    d.text((SW - PAD - 20 - d.textlength(txt, font=fh), yy), txt, font=fh, fill=col)
+                if len(it) > 2 and it[2] == "cut":
+                    d.line([x0 + 24, yy + 36, SW - PAD - 14, yy + 36], fill=C["money_out"], width=6)
+            yy += 86
+        if kind == "receipt" and v.get("total") and shown >= len(items):
+            d.line([x0 + 24, yy + 10, SW - PAD - 14, yy + 10], fill=C["ink"], width=5)
+            d.line([x0 + 24, yy + 20, SW - PAD - 14, yy + 20], fill=C["ink"], width=5)
+            lab, val = (v["total"] + [""])[:2]
+            fb = _f("disp", 66)
+            d.text((x0 + 30, yy + 34), plain(lab), font=fb, fill=C["ink"])
+            txt = plain(val)
+            d.text((SW - PAD - 20 - d.textlength(txt, font=fb), yy + 34), txt, font=fb,
+                   fill="#0B7F4A" if str(val).startswith("[+") else C["money_out"] if str(val).startswith("[-") else C["cobalt"])
+        return _finish(im, d, g, x0, ground, caption_words, active, progress, path, caption_y=max(1300, cy0 + rows_h + 40))
+    if kind in ("quiz", "reveal"):
+        q = v.get("question") or beat.get("text") or ""
+        f, lh = _fit_rich(d, _runs(q), "disp", tw - 100, 420, 112, 64, 1.04)
+        y, _ = _draw_rich(d, _runs(q), f, x0, top, tw - 100, lh, g, mon)
+        opts = v.get("options") or []
+        ans = v.get("answer")
+        fo = _f("bold", 52)
+        y += 40
+        for k, o in enumerate(opts[:3]):
+            hit = kind == "reveal" and str(o) == str(ans)
+            bg = (C["lime"] if ground != "lime" else C["cobalt"]) if hit else C["paper"]
+            fg = C["ink"] if not (hit and ground == "lime") else C["paper"]
+            d.rounded_rectangle([x0, y, SW - PAD, y + 110], 30, fill=bg)
+            d.rounded_rectangle([x0, y + 104, SW - PAD, y + 114], 6, fill=(0, 0, 0, 46))
+            d.text((x0 + 40, y + 24), f"{'ABC'[k]}  {plain(o)}"[:30], font=fo, fill=fg)
+            if hit:
+                _sparkle(d, SW - PAD - 60, y + 55, 30, C["cobalt"] if ground != "lime" else C["lime"])
+            y += 140
+        if kind == "quiz":
+            # countdown ring: 3-2-1 over the beat (one motion per frame), top right in empty space
+            secs = max(1, 3 - int(t_in_beat))
+            cx, cy = SW - PAD - 80, SAFE_TOP + 40
+            d.ellipse([cx - 80, cy - 80, cx + 80, cy + 80], outline=g["acc"], width=10)
+            fc = _f("disp", 110)
+            d.text((cx - d.textlength(str(secs), font=fc) / 2, cy - 70), str(secs), font=fc, fill=g["acc"])
+        return _finish(im, d, g, x0, ground, caption_words, active, progress, path)
+    if kind == "versus":
+        L, R = v.get("left") or {}, v.get("right") or {}
+        mid = SW // 2
+        y0, y1 = top - 10, 1180
+        d.rounded_rectangle([x0 - 10, y0, mid - 14, y1], 30, fill=C["cobalt"] if ground != "cobalt" else C["ink"])
+        d.rounded_rectangle([mid + 14, y0, SW - PAD + 10, y1], 30, fill=C["lime"] if ground != "lime" else C["paper"])
+        for side, (bx0, bx1), fg, acc in ((L, (x0 + 20, mid - 40), C["paper"], C["lime"]), (R, (mid + 40, SW - PAD - 10), C["ink"], C["cobalt"])):
+            d.text((bx0, y0 + 150), plain(side.get("label", ""))[:16], font=_f("hand", 54), fill=acc)
+            val = plain(side.get("value", ""))
+            fv = _f("disp", 120)
+            while fv.size > 56 and d.textlength(val, font=fv) > bx1 - bx0:
+                fv = _f("disp", fv.size - 6)
+            d.text((bx0, y0 + 240), val, font=fv, fill=fg)
+            fn = _f("text", 40)
+            line, yy = "", y0 + 420
+            for w in plain(side.get("note", "")).split():
+                if d.textlength((line + " " + w).strip(), font=fn) > bx1 - bx0:
+                    d.text((bx0, yy), line, font=fn, fill=fg)
+                    yy, line = yy + 52, w
+                else:
+                    line = (line + " " + w).strip()
+            if line:
+                d.text((bx0, yy), line, font=fn, fill=fg)
+        fvs = _f("disp", 72)
+        vy = y0 + 70
+        d.ellipse([mid - 64, vy - 64, mid + 64, vy + 64], fill=g["bg"])
+        d.text((mid - d.textlength("vs", font=fvs) / 2, vy - 46), "vs", font=fvs, fill=g["acc"])
+        return _finish(im, d, g, x0, ground, caption_words, active, progress, path)
+    if kind == "flip":
+        myth, fact = v.get("myth", ""), v.get("fact", "")
+        show_fact = t_in_beat >= float(v.get("flip_at", 1.6))
+        d.text((x0, top), "myth", font=_f("hand", 60), fill=g["acc"])
+        fm = _f("disp", 84)
+        y, _ = _draw_rich(d, _runs(myth), fm, x0, top + 80, tw, 92, {**g, "fg": g["soft"] if show_fact else g["fg"]}, mon)
+        if show_fact:
+            d.line([x0, top + 80 + 46, x0 + tw * 0.92, y - 40], fill=C["money_out"], width=10)
+            d.text((x0, y + 40), "math", font=_f("hand", 60), fill=g["acc"])
+            ff, lh = _fit_rich(d, _runs(fact), "disp", tw, 420, 104, 60, 1.04)
+            _draw_rich(d, _runs(fact), ff, x0, y + 120, tw, lh, g, mon)
+        return _finish(im, d, g, x0, ground, caption_words, active, progress, path)
+    if kind == "count":
+        target = plain(v.get("number", ""))
+        m = re.search(r"-?[\d,]+(\.\d+)?", target)
+        shown = target
+        if m:
+            num = float(m.group(0).replace(",", ""))
+            cur = num * _ease(t_in_beat / 0.6)
+            fmt = f"{cur:,.0f}" if "." not in m.group(0) else f"{cur:,.2f}"
+            shown = target[:m.start()] + fmt + target[m.end():]
+        fn = _f("disp", 260)
+        while fn.size > 100 and d.textlength(shown, font=fn) > tw:
+            fn = _f("disp", fn.size - 10)
+        d.text((x0, top + 60), shown, font=fn, fill=g["acc"])
+        lab = v.get("label") or beat.get("text") or ""
+        fl, lh = _fit_rich(d, _runs(lab), "disp", tw, 300, 84, 52, 1.04)
+        _draw_rich(d, _runs(lab), fl, x0, top + 60 + fn.size + 40, tw, lh, g, mon)
+        _sparkle(d, SW - 150, SAFE_TOP + 4, 50, g["acc"])
+        return _finish(im, d, g, x0, ground, caption_words, active, progress, path)
+    return reel_frame(path, ground, page_label, step_label, beat.get("text") or "", caption_words, active, progress)

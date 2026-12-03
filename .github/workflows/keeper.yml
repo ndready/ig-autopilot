@@ -1,0 +1,32 @@
+name: keeper - research, fill 7 days, replace weak posts
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ops/keeper"]       # edit this file to run the checks
+concurrency: { group: autopilot-keeper, cancel-in-progress: false }
+permissions: { contents: write, pages: write, id-token: write }
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with: { renderer: "true" }
+      - id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          set -o pipefail
+          python -m autopilot keeper 2>&1 | tee data/last_keeper.log
+      - if: always()
+        uses: ./.github/actions/commit
+        with: { message: "keeper: research and fill" }
+  pages:
+    needs: selftest
+    uses: ./.github/workflows/pages.yml

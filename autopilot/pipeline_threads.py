@@ -136,15 +136,17 @@ def week(cfg, start=None):
         f"Our Instagram winners (rewrite 1-2 of them as text posts with a new opening line): "
         f"{json.dumps([{'hook': w.get('hook'), 'caption': w.get('caption')} for w in read_json(DATA / 'learning.json', {}).get('remix', [])], ensure_ascii=False)}\n"
         f"Audit rules:\n{learn or '(none yet)'}\n"
-        f"Do not repeat these recent posts: {json.dumps(recent_texts, ensure_ascii=False)}\n\n"
+        f"Do not repeat these recent posts: {json.dumps(recent_texts, ensure_ascii=False)}\n"
+        f"Fresh researched ideas you can use (idea bank): {json.dumps(_bank_ideas(), ensure_ascii=False)}\n"
+        "Give every post a `style` from the format-library skill's Threads styles and rotate them.\n\n"
         "Follow the onepage-brand skill's Threads rules: 1-3 short lines, one number, lowercase casual first line is fine, "
         "at most one emoji, exactly one topic tag, polls have exactly 2 options. For `take` posts also write `card`: the "
         "same take as a graphic line (max 12 words, ==highlight== the key word, [+$x]/[-$x] money markup ok).\n"
         "Return JSON: {\"posts\": [{\"date\", \"time\", \"pillar\" (money_math|take|question|poll|bridge), "
         "\"hook_formula\" (int or null), \"text\" (<= 300 chars, no hashtags), \"topic_tag\", \"poll\" (exactly 2 options, poll only), "
-        "\"card\" (take only)}]}"
+        "\"card\" (take only), \"style\"}]}"
     )
-    res = llm.run(cfg, "threads", [("onepage-brand", []), ("ig-threads", []), ("copywriting", []), HOOKS], user,
+    res = llm.run(cfg, "threads", [("onepage-brand", []), ("format-library", []), ("ig-threads", []), ("copywriting", []), HOOKS], user,
                   fixture=lambda: _fixture(slots, t), max_tokens=16000)
     try:  # independent editor: weak posts are rewritten before they are queued
         from . import editor
@@ -163,7 +165,7 @@ def week(cfg, start=None):
                 "text": text[:500], "topic_tag": post.get("topic_tag") if post.get("topic_tag") in t["topic_tags"] else t["topic_tags"][0],
                 "poll": [o[:25] for o in (post.get("poll") or [])][:2] or None,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"]},
-                "editor": post.get("editor"),
+                "editor": post.get("editor"), "style": post.get("style"),
                 "status": "queued", "attempts": 0}
         if item["pillar"] == "bridge":
             img = _bridge_image(s["date"])
@@ -188,6 +190,14 @@ def week(cfg, start=None):
 
 
 TIMG = TQUEUE / "img"
+
+
+def _bank_ideas():
+    try:
+        from . import keeper
+        return [{k: i.get(k) for k in ("idea", "angle", "why_now")} for i in sorted(keeper.fresh(), key=lambda i: -(i.get("score") or 0))[:15]]
+    except Exception:
+        return []
 
 
 def _int(v):

@@ -80,6 +80,14 @@ def check(fmt, out, hook=None, max_grade=6.5):
             fails.append(f"Voice-over is {spoken} words; write 80-115 words (30-45 seconds).")
         if spoken > 125:
             fails.append(f"Voice-over is {spoken} words; cut to 80-115 words (30-45 seconds).")
+        for b in out.get("beats", []):
+            v = b.get("visual") or {}
+            if v.get("type") in ("quiz", "reveal") and v.get("answer") not in (v.get("options") or []):
+                fails.append("Quiz: the answer must be one of the options.")
+                break
+            if v.get("type") in ("receipt", "checklist") and not 2 <= len(v.get("items") or []) <= 6:
+                fails.append("Receipt/checklist visuals need 2-6 items.")
+                break
         for b in out.get("beats", [])[1:]:  # beat 1 is the hook (max 10 words, checked above)
             if len(_plain(b.get("text")).split()) > 8:
                 fails.append("Every on-screen headline must be 8 words or fewer.")

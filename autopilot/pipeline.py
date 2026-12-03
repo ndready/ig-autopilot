@@ -140,9 +140,11 @@ def week_slots(cfg, start=None):
     return start, slots
 
 
-def plan(cfg, start=None):
-    from . import learning, topics
+def plan(cfg, start=None, research=True):
+    from . import keeper, learning, topics
     start, slots = week_slots(cfg, start)
+    if not slots:
+        return {"posts": [], "engage": [], "ideas": [], "week_start": start.isoformat()}
     own = read_json(DATA / "own_posts.json", {}).get("posts", [])
     outl = read_json(DATA / "outliers.json", {})
     learn = (DATA / "learnings.md").read_text(encoding="utf-8") if (DATA / "learnings.md").exists() else ""
@@ -153,10 +155,19 @@ def plan(cfg, start=None):
     for p in perf:
         p["caption"] = (p.get("caption") or "")[:120]
     pool = list(outl.get("accounts", {}).keys()) or cfg.get("competitors", [])
-    reddit = topics.reddit_questions()
     season = topics.seasonal(start.month)
-    web = topics.web_research(cfg, start)
-    write_json(DATA / "topic_sources.json", {"week": start.isoformat(), "seasonal": season, "reddit": reddit, "web": web})
+    if research:
+        reddit = topics.reddit_questions()
+        web = topics.web_research(cfg, start)
+        write_json(DATA / "topic_sources.json", {"week": start.isoformat(), "seasonal": season, "reddit": reddit, "web": web})
+        keeper.add_ideas(web, "weekly-research")
+    else:
+        src = read_json(DATA / "topic_sources.json", {})
+        reddit, web = src.get("reddit", []), src.get("web", [])
+    bank_top = [{k: i.get(k) for k in ("idea", "angle", "why_now", "style", "pillar", "score", "source")}
+                for i in sorted(keeper.fresh(), key=lambda i: -(i.get("score") or 0))[:40]]
+    trends = read_json(DATA / "format_trends.json", {}).get("trends", [])
+    sstats = keeper.style_stats()
     user = (
         f"Plan the week starting {start}. The formats and times are FIXED by these slots:\n{json.dumps(slots)}\n\n"
         f"STEP 1 - IDEAS. Collect about {min(40, max(24, 2 * len(slots)))} candidate ideas from these 5 sources and score each out of 100:\n"
@@ -171,6 +182,11 @@ def plan(cfg, start=None):
         f"  d) Our winners to remix (2 new versions each: new hook, other format): {json.dumps(lstate.get('remix', []), ensure_ascii=False)}\n"
         f"     Threads posts that won on replies: {json.dumps(read_json(DATA / 'threads_winners.json', {}).get('winners', []), ensure_ascii=False)}\n"
         f"  e) Fresh web research for this week (timely, sourced; 'why now' raises demand): {json.dumps(web, ensure_ascii=False)}\n"
+        f"  f) Idea bank (researched daily, pre-scored; prefer these): {json.dumps(bank_top, ensure_ascii=False)}\n"
+        "STEP 1b - FORMAT. Give every post a `style` from the format-library skill that fits the idea (reel styles for "
+        "reels, carousel styles for carousels). Mix styles across the week (no style more than twice in a row). Lean on "
+        f"styles that win for us {json.dumps(sstats, ensure_ascii=False)} but keep about 1 in 5 posts on a style we have "
+        f"tried least, so we keep learning. Current format trends: {json.dumps(trends[:6], ensure_ascii=False)}\n"
         "STEP 2 - PICK. Fill each slot with the highest-scoring ideas (score >= 75 only), spread across pillars. "
         "Slots with trial=true are TRIAL reels: Instagram shows them to non-followers first and shares them with followers "
         "only if they do well. Use them to test a bolder hook, a new hook formula, or a strong idea from a different "
@@ -184,10 +200,10 @@ def plan(cfg, start=None):
         "Keep every string short (idea and angle: one sentence each). "
         "Return JSON: {\"ideas\": [{\"idea\", \"source\" (outlier|seasonal|reddit|remix), \"score\", \"demand\", \"sendability\", \"math\", \"fit\"}], "
         "\"posts\": [{\"date\", \"time\", \"format\", \"topic\", \"angle\", \"pillar\", \"score\", "
-        "\"hook_formula\" (int), \"hook\", \"source\"}], \"engage\": [{\"username\", \"role\" (reach|peer|buyer), \"why\"}], "
+        "\"hook_formula\" (int), \"hook\", \"style\", \"source\"}], \"engage\": [{\"username\", \"role\" (reach|peer|buyer), \"why\"}], "
         "\"notes\"}. One post per slot, same order."
     )
-    res = llm.run(cfg, "plan", [("ig-plan", []), HOOKS], user, fixture=lambda: fixtures.plan(slots), max_tokens=16000)
+    res = llm.run(cfg, "plan", [("ig-plan", []), ("format-library", []), ("onepage-brand", []), HOOKS], user, fixture=lambda: fixtures.plan(slots), max_tokens=16000)
     posts = res.get("posts", [])
     # enforce slots even if the model drifted
     for p, s in zip(posts, slots):
@@ -210,8 +226,9 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
     cta = cfg["offer"]["cta_line"]
     brand = ("onepage-brand", [])
     if fmt == "carousel":
-        return llm.run(cfg, "carousel", [brand, ("ig-carousel", []), ("copywriting", []), ("creative-design", []), HOOKS],
-                       "Produce this Instagram carousel from the weekly plan, using the onepage.habits design system templates.\n" + brief +
+        return llm.run(cfg, "carousel", [brand, ("format-library", []), ("ig-carousel", []), ("copywriting", []), ("creative-design", []), HOOKS],
+                       "Produce this Instagram carousel from the weekly plan, using the onepage.habits design system templates "
+                       "and the carousel `style` in the brief (format-library skill; default notebook).\n" + brief +
                        "\nGenerate 3 cover hooks (different formulas from the brand skill), score them, put the best on the cover "
                        "(max 10 words, a number or a contradiction, ==highlight== the one key word). 8-10 slides in this order: "
                        "cover, a `step` with label 'why' (the felt problem), 3-6 `step` slides (label like 'line 1' / 'the trick'; "
@@ -220,11 +237,11 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
                        "names a person; body includes 'Examples, not advice.'). Max 25 words per slide, grade 6, one ==highlight== per "
                        "slide at most. Caption (no hashtags, no disclaimer, the system adds them): hook line, 1-2 lines of context with "
                        f"the key number, then one CTA (default: {cta})." + rules +
-                       "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"template\" (cover|step|table|cta), "
+                       "\nReturn JSON: {\"style\", \"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"template\" (cover|step|table|cta|stat), "
                        "\"hook\", \"sub\", \"kicker\", \"label\", \"title\", \"body\", \"math\": [...], \"rows\": [[label, value]], "
                        "\"total\": [label, value]}], \"caption\", \"alt_text\"}",
                        fixture=lambda: fixtures.carousel(spec))
-    return llm.run(cfg, "reel", [brand, ("ig-reel", []), ("copywriting", []), ("creative-design", []), HOOKS],
+    return llm.run(cfg, "reel", [brand, ("format-library", []), ("ig-reel", []), ("copywriting", []), ("creative-design", []), HOOKS],
                    "Produce this reel from the weekly plan. It is a FACELESS VOICED reel in the onepage.habits design system: a calm "
                    "voice reads each beat's `line`; the screen shows the beat's `text` as a big headline (sound-off viewers read only "
                    "`text`) under a small hand-written `label`.\n" + brief +
@@ -233,10 +250,13 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
                    "Middle beats: say one worked calculation out loud with example $ numbers; `text` max 7 words and may use "
                    "[+$x]/[-$x] money markup and one ==highlight==; `label` like 'step 1', 'the math', 'the trick'. Last beat: loop "
                    "back to the hook's idea, label 'remember', and ask people to send it to a specific friend. `line` has NO markup. "
+                   "Use the reel `style` from the brief (format-library skill; default notebook): give 1-3 middle beats a `visual` "
+                   "from that style's schema so the screen SHOWS the idea (receipt, quiz + reveal, versus, flip, count, checklist). "
+                   "A quiz must reveal the right answer; every number on screen must match the voice-over. "
                    "Plain words, grade 6, contractions. Caption (no hashtags, no disclaimer, the system adds them): hook line, 1-2 "
                    f"lines of context, one CTA (default: {cta})." + rules +
-                   "\nReturn JSON: {\"hooks\": [{\"formula\", \"text\", \"score\"}], \"beats\": [{\"line\", \"text\", \"label\", "
-                   "\"cta\" (bool)}], \"cover_text\", \"cover_sub\" (<=8 words, e.g. 'the math in 30 seconds'), \"caption\"}",
+                   "\nReturn JSON: {\"style\", \"hooks\": [{\"formula\", \"text\", \"score\"}], \"beats\": [{\"line\", \"text\", \"label\", "
+                   "\"visual\" (optional), \"cta\" (bool)}], \"cover_text\", \"cover_sub\" (<=8 words, e.g. 'the math in 30 seconds'), \"caption\"}",
                    fixture=lambda: fixtures.reel(spec))
 
 
@@ -259,7 +279,7 @@ def generate(cfg, plan_obj, only=None):
     for spec in plan_obj["posts"]:
         if only and spec["date"] != only:
             continue
-        d = QUEUE / f"{spec['date']}-{spec['time'].replace(':', '')}-{slug(spec['topic'])}"
+        d = QUEUE / (f"{spec['date']}-{spec['time'].replace(':', '')}-{slug(spec['topic'])}" + (f"-{spec['variant']}" if spec.get("variant") else ""))
         if (d / "post.json").exists():
             log(f"generate: {d.name} exists, skipping")
             continue
@@ -309,6 +329,7 @@ def generate(cfg, plan_obj, only=None):
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"], "fixes": rep["fixes"]},
                 "quality": qrep, "editor": {k: ed.get(k) for k in ("overall", "pass", "scores", "notes")} if ed else None,
                 "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0, "design": "onepage.habits"}
+        post["style"] = out.get("style") or spec.get("style") or "notebook"
         post["ground"], post["page"] = _visual_slot(cfg, post)
         d.mkdir(parents=True, exist_ok=True)
         if fmt == "carousel":
@@ -472,8 +493,23 @@ def weekly_report(cfg, plan_obj, items, collab=None):
         lines += ["", f"_Planner notes: {plan_obj['notes']}_"]
     from . import learning, pipeline_threads
     lines += learning.report_lines()
-    from . import timing
+    from . import keeper, timing
     lines += timing.report_lines(cfg)
+    kp = read_json(DATA / "keeper.json", {})
+    lines += ["## Content supply and quality", "",
+              f"- Idea bank: {len(keeper.fresh())} fresh researched ideas (daily web scan + weekly research + evergreen top-up).",
+              f"- Keeper (daily): filled {kp.get('filled_ig', 0)} Instagram and {kp.get('filled_threads', 0)} Threads slots; "
+              f"replaced {len(kp.get('replaced', []))} weak posts; timely swap: {((kp.get('timely') or {}).get('idea') or 'none')}.", ""]
+    ss = keeper.style_stats()
+    if ss:
+        lines += ["## Formats that work for us", "", "| Format | Posts | Avg views | Shares+saves per reach |", "|---|---|---|---|"]
+        for k, v in sorted(ss.items(), key=lambda kv: -kv[1]["ss_rate"]):
+            lines.append(f"| {k} | {v['n']} | {v['avg_views']:,} | {v['ss_rate']}% |")
+        lines.append("")
+    tr = read_json(DATA / "format_trends.json", {}).get("trends", [])
+    if tr:
+        lines += ["## Format trends this week", ""] + [f"- **{x.get('name')}** ({x.get('platform')}): {x.get('our_version')}"
+                                                       + (" _(needs a new template)_" if x.get("needs_new_template") else "") for x in tr[:6]] + [""]
     ideas = sorted(plan_obj.get("ideas", []), key=lambda i: -(i.get("score") or 0))[:10]
     if ideas:
         lines += ["", "## Top ideas this week (score /100)", "", "| Score | Source | Idea |", "|---|---|---|"]
@@ -505,7 +541,8 @@ def due(cfg):
     t = now(cfg)
     items = []
     for p in _queue_posts():
-        if p.get("status") in ("queued", "error") and p.get("attempts", 0) < 3 and datetime.fromisoformat(p["scheduled_at"]) <= t:
+        if (p.get("status") in ("queued", "error") and p.get("attempts", 0) < 3 and not p.get("hold")
+                and datetime.fromisoformat(p["scheduled_at"]) <= t):
             items.append(("post", p))
         st = p.get("story")
         if st and p.get("status") == "published" and st.get("status") == "queued" and datetime.fromisoformat(st["scheduled_at"]) <= t:
