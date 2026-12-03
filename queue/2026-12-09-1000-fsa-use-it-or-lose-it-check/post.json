@@ -28,7 +28,7 @@
       "score": 63
     }
   ],
-  "caption": "Your FSA balance has a deadline, and the rule changes from job to job. An FSA is pre-tax money for medical costs, and unspent cash can vanish.\n\nSay you have $900 left. With a $680 carryover, you lose $220. With no carryover, you lose $900. Some plans use a grace period instead: extra months to spend it.\n\nAsk HR which one your plan has, and the exact date. Plan year ends Dec 31? Check yours. $680 is the most a plan may allow, not a promise. Carryover is for health FSAs, not dependent care.\n\nIf you have a balance, spend it on things you'd buy anyway, like copays or glasses. Save this so you check before your deadline.\n\nNumbers are examples, not advice.\n\n#FSA #moneyhabits #paycheckmath #personalfinance",
+  "caption": "Before Dec 31, check your FSA. $220 could vanish.\n\nAn FSA is pre-tax money for medical costs, and unspent cash can vanish. Say you have $900 left. With a $680 carryover, you lose $220. With no carryover, you lose $900. Some plans use a grace period instead: extra months to spend it. A plan offers one or the other, not both.\n\nOpen your benefits portal today and email HR for the exact deadline. It takes 10 minutes. If you have a balance, spend it on things you'd buy anyway, like copays or glasses. $680 is the most a plan may allow, not a promise.\n\nSend this to the friend with an FSA they've never checked.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
   "humanizer": {
     "score": 75,
     "verdict": "PASS",
@@ -66,74 +66,91 @@
   "attempts": 0,
   "slides": [
     {
-      "layout": "cover",
-      "kind": "cover",
-      "title": "Before Dec 31, check your FSA. $220 could vanish.",
-      "sub": "For anyone with an FSA balance left"
+      "type": "cover",
+      "hook": "Before Dec 31, check your FSA. ==$220== could vanish.",
+      "sub": "For anyone with an FSA balance left",
+      "kicker": "use it or lose it",
+      "template": "cover"
     },
     {
-      "layout": "text",
-      "kind": "body",
-      "title": "An FSA is pre-tax money for medical costs. Unspent cash can vanish.",
-      "body": "Your plan sets a deadline and a carryover cap. HR can tell you both in one email."
+      "type": "step",
+      "label": "why",
+      "title": "An FSA is pre-tax money for medical costs",
+      "body": "Unspent cash can vanish. Your plan sets a deadline and a carryover cap. HR can tell you both.",
+      "template": "step"
     },
     {
-      "layout": "big_number",
-      "kind": "body",
-      "number": "$900",
-      "label": "left in your FSA",
-      "body": "Plan year ends Dec 31? Check yours. And $680 is the most a plan may allow, not a promise."
+      "type": "step",
+      "label": "the number",
+      "title": "$900 left in your FSA",
+      "body": "Plan year ends Dec 31? Check yours. $680 is the most a plan may allow, not a promise.",
+      "template": "step"
     },
     {
-      "layout": "math",
-      "kind": "body",
-      "title": "Same $900, two different plans",
-      "lines": [
-        "$900 left in your FSA",
-        "- $680 carryover",
-        "= $220 lost",
-        "No carryover: $900 lost"
-      ]
+      "type": "step",
+      "label": "plan A",
+      "title": "Same $900, with a carryover",
+      "math": [
+        "Left in FSA [+$900]",
+        "Carryover cap [-$680]",
+        "= [-$220] lost"
+      ],
+      "template": "step"
     },
     {
-      "layout": "text",
-      "kind": "body",
-      "title": "Or your plan has a grace period",
-      "body": "That means extra months to spend the balance. A plan offers carryover or a grace period, not both. Ask which one yours has."
+      "type": "step",
+      "label": "plan B",
+      "title": "Same $900, no carryover",
+      "math": [
+        "Left in FSA [+$900]",
+        "No carryover",
+        "= [-$900] lost"
+      ],
+      "template": "step"
     },
     {
-      "layout": "steps",
-      "kind": "body",
+      "type": "step",
+      "label": "or a grace period",
+      "title": "Some plans use a grace period",
+      "body": "That means extra months to spend the balance. A plan offers carryover or a grace period, not both.",
+      "template": "step"
+    },
+    {
+      "type": "step",
+      "label": "do this today",
       "title": "Check it in 10 minutes",
-      "items": [
-        "Open your benefits portal",
-        "Find your FSA balance",
-        "Email HR: carryover or grace period?",
-        "Ask for the exact deadline"
-      ]
+      "body": "Open your benefits portal. Find your balance. Email HR: carryover or grace period? Ask for the exact deadline.",
+      "template": "step"
     },
     {
-      "layout": "checklist",
-      "kind": "body",
-      "title": "Spend only on what you'd buy anyway",
-      "items": [
-        "Check your plan's eligible list first",
-        "Prescription and dental copays",
-        "Glasses or contact solution you need",
-        "Skip things you won't use"
-      ]
+      "type": "table",
+      "kicker": "screenshot this",
+      "title": "Balance minus cap is your risk",
+      "rows": [
+        [
+          "FSA balance left",
+          "[+$900]"
+        ],
+        [
+          "Carryover cap",
+          "[-$680]"
+        ],
+        [
+          "No carryover",
+          "[-$900]"
+        ]
+      ],
+      "total": [
+        "With a $680 cap",
+        "[-$220]"
+      ],
+      "template": "table"
     },
     {
-      "layout": "text",
-      "kind": "body",
-      "title": "Rule to save",
-      "body": "Balance - carryover cap = what you could lose. Example: $900 - $680 = $220. No cap? You could lose all $900."
-    },
-    {
-      "layout": "cta",
-      "kind": "cta",
-      "title": "Save this. Send it to the friend who gets an FSA and has never checked it.",
-      "body": "Follow for one money habit a day."
+      "type": "cta",
+      "title": "Send this to the friend with an FSA they've never checked.",
+      "body": "Examples, not advice. Follow for one money page a day.",
+      "template": "cta"
     }
   ],
   "files": [
@@ -151,5 +168,21 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-09T12:00:00-05:00",
     "status": "queued"
-  }
+  },
+  "ground": "ink",
+  "page": "page 18",
+  "design": "onepage.habits",
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 2 (step)",
+      "msg": "slide has 26 words (max 25)"
+    }
+  ],
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ]
 }
