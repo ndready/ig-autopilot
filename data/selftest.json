@@ -1,55 +1,55 @@
 {
-  "at": "2026-12-02T18:31:35.077584-05:00",
-  "ok": true,
+  "at": "2026-12-03T11:11:05.317947-05:00",
+  "ok": false,
   "results": [
     {
       "check": "queue",
       "ok": true,
-      "detail": "IG queued 16 (6 trial), next 2026-12-03T19:30:00-05:00; Threads queued 32, next 2026-12-03T11:37:00-05:00",
+      "detail": "IG queued 35 (14 trial), next 2026-12-03T19:30:00-05:00; Threads queued 72, next 2026-12-03T11:37:00-05:00",
       "secs": 0.0
     },
     {
       "check": "instagram token + account",
-      "ok": true,
-      "detail": "@onepage.habits followers 0 media 3",
-      "secs": 1.3
+      "ok": false,
+      "detail": "IGError: 17841411891304923: Malformed access token (code 190)",
+      "secs": 0.2
     },
     {
       "check": "media hosting (GitHub Pages)",
       "ok": true,
-      "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-03-1930-rent-went-up-rebuild-your-daily-number/reel.mp4 (1416 KB)",
-      "secs": 0.3
+      "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-03-1930-rent-went-up-rebuild-your-daily-number/reel.mp4 (1465 KB)",
+      "secs": 0.6
     },
     {
       "check": "instagram trial reel upload",
       "ok": false,
-      "detail": "IGError: 17841411891304923/media: Application does not have permission for this action (code 10)",
-      "secs": 0.7,
+      "detail": "IGError: 17841411891304923/media: Malformed access token (code 190)",
+      "secs": 0.2,
       "warn": true
     },
     {
       "check": "instagram reel upload (fallback)",
-      "ok": true,
-      "detail": "reel container 18197003191396377 FINISHED (not published); trial slots will post as normal reels",
-      "secs": 26.0
+      "ok": false,
+      "detail": "IGError: 17841411891304923/media: Malformed access token (code 190)",
+      "secs": 0.2
     },
     {
       "check": "instagram carousel upload",
-      "ok": true,
-      "detail": "carousel slide container 18197003350396377 FINISHED (not published)",
-      "secs": 5.7
+      "ok": false,
+      "detail": "IGError: 17841411891304923/media: Malformed access token (code 190)",
+      "secs": 0.2
     },
     {
       "check": "facebook page (token)",
-      "ok": true,
-      "detail": "Page 'OnePage.Habits' id 1496257413571782 (user -> page) tasks ['MANAGE', 'CREATE_CONTENT', 'MODERATE', 'MESSAGING', 'ADVERTISE', 'ANALYZE', 'MANAGE_LEADS'] https://www.facebook.com/1496257413571782",
-      "secs": 0.9
+      "ok": false,
+      "detail": "FBError: me: Malformed access token (code 190)",
+      "secs": 0.2
     },
     {
       "check": "facebook reel posting permission",
-      "ok": true,
-      "detail": "reel upload session 1706196864180175 opened (nothing posted)",
-      "secs": 2.4
+      "ok": false,
+      "detail": "FBError: me: Malformed access token (code 190)",
+      "secs": 0.2
     },
     {
       "check": "threads token + account",
@@ -60,20 +60,20 @@
     {
       "check": "threads post container",
       "ok": true,
-      "detail": "text container 18099971336227615 created (not published)",
-      "secs": 2.4
+      "detail": "text container 18100151969227615 created (not published)",
+      "secs": 2.1
     },
     {
       "check": "claude api",
       "ok": true,
       "detail": "claude-sonnet-5-5 replied",
-      "secs": 0.6
+      "secs": 0.7
     },
     {
       "check": "voice-over (Kokoro TTS)",
       "ok": true,
       "detail": "voice ok, 3.2s",
-      "secs": 2.3
+      "secs": 2.6
     }
   ]
 }
