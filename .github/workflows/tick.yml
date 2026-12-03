@@ -22,6 +22,8 @@ jobs:
           if [ $((H % 2)) -eq 0 ] && [ $M -lt 30 ]; then gh workflow run reply.yml; fi
           # cross-platform remix: daily at 02:00 UTC (09:00 Vietnam)
           if [ $H -eq 2 ] && [ $M -lt 30 ]; then gh workflow run remix.yml; fi
+          # daily results report: 13:30 UTC (20:30 Vietnam), pushed to the phone at 21:00
+          if [ $H -eq 13 ] && [ $M -ge 30 ]; then gh workflow run daily-report.yml; fi
           # keeper: daily at 05:00 UTC (12:00 Vietnam): research, fill the next 7 days, replace weak posts
           if [ $H -eq 5 ] && [ $M -lt 30 ]; then gh workflow run keeper.yml; fi
           # weekly: Sunday from 13:00 UTC (20:00 Vietnam) until the next week's report exists
