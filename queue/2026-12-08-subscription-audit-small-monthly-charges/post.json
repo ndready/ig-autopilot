@@ -27,7 +27,7 @@
       "score": 74
     }
   ],
-  "caption": "Five small charges can quietly eat $720 a year.\n\nHere's the math. Five subscriptions at $12 each is $60 a month. Times 12 months is $720. Keep the two you'd really miss, cancel three, and that's $432 a year back in your pocket.\n\nThe audit takes about ten minutes. Open your bank app, find the repeat charges, and decide which ones earn their spot. Then move the savings somewhere you won't touch them. It's a solid start on your first $1,000.\n\nSave this post for your next payday.\n\nNumbers are examples, not advice.\n\n#subscriptionaudit #moneyhabits #savemoney #budgetingtips #firstthousand",
+  "caption": "It's only $12. Times five is $720 a year.\nFive $12 charges are $60 a month. Keep the two you'd miss, cancel three, and that's $432 a year back. The audit takes ten minutes.\nSend this to the friend with too many apps.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
   "humanizer": {
     "score": 90,
     "verdict": "PASS",
@@ -45,67 +45,95 @@
   "attempts": 0,
   "slides": [
     {
-      "kind": "cover",
-      "n": "",
-      "title": "\"It's only $12.\" Times five, that's $720 a year.",
+      "template": "cover",
+      "hook": "It's only $12. Times five is ==$720== a year.",
       "sub": "A ten-minute subscription audit.",
-      "body": ""
+      "kicker": "subscription audit"
     },
     {
-      "kind": "body",
-      "n": "",
+      "template": "step",
+      "label": "why",
       "title": "Small charges hide well",
-      "sub": "",
       "body": "$12 feels too small to notice. It renews on its own. Nobody chooses it twice."
     },
     {
-      "kind": "body",
-      "n": "1/5",
+      "template": "step",
+      "label": "step 1",
       "title": "List every repeat charge",
-      "sub": "",
-      "body": "Open your bank app. Scan 60 days. Write down each monthly charge. Example: video, music, fitness, storage, news."
+      "body": "Open your bank app. Scan 60 days. Write down each monthly charge: video, music, fitness, storage, news."
     },
     {
-      "kind": "body",
-      "n": "2/5",
+      "template": "step",
+      "label": "step 2",
       "title": "Add them up",
-      "sub": "",
-      "body": "Say you find five charges at $12 each. $12 x 5 = $60 a month."
+      "body": "Say you find five charges at $12 each.",
+      "math": [
+        "5 charges x [-$12]",
+        "= [-$60] a month"
+      ]
     },
     {
-      "kind": "body",
-      "n": "3/5",
+      "template": "step",
+      "label": "step 3",
       "title": "Multiply by 12",
-      "sub": "",
-      "body": "$60 x 12 months = $720 a year. That's most of a $1,000 first goal."
+      "body": "That's most of a $1,000 first goal.",
+      "math": [
+        "[-$60] x 12 months",
+        "= [-$720] a year"
+      ]
     },
     {
-      "kind": "body",
-      "n": "4/5",
+      "template": "step",
+      "label": "step 4",
       "title": "Keep the two you'd miss",
-      "sub": "",
-      "body": "Example: keep music and storage. That's $24 a month. Wouldn't miss it? Let it go."
+      "body": "Example: keep music and storage. Wouldn't miss one? Let it go.",
+      "math": [
+        "2 kept x [-$12]",
+        "= [-$24] a month"
+      ]
     },
     {
-      "kind": "body",
-      "n": "5/5",
+      "template": "step",
+      "label": "step 5",
       "title": "Cancel the rest",
-      "sub": "",
-      "body": "Cancel three. That's $36 a month, or $432 a year. Send it to savings the same day."
+      "body": "Send it to savings the same day.",
+      "math": [
+        "3 canceled x [+$12] = [+$36] a month",
+        "[+$36] x 12 months",
+        "= [+$432] a year"
+      ]
     },
     {
-      "kind": "body",
-      "n": "Recap",
+      "template": "table",
+      "kicker": "screenshot this",
       "title": "The whole audit",
-      "sub": "",
-      "body": "5 x $12 = $60 a month. $60 x 12 = $720 a year. Keep 2, cancel 3: $432 back."
+      "rows": [
+        [
+          "5 charges x $12",
+          "[-$60] a month"
+        ],
+        [
+          "Times 12 months",
+          "[-$720] a year"
+        ],
+        [
+          "Keep 2 you'd miss",
+          "[-$24] a month"
+        ],
+        [
+          "Cancel 3",
+          "[+$36] a month"
+        ]
+      ],
+      "total": [
+        "Back each year",
+        "[+$432]"
+      ]
     },
     {
-      "kind": "cta",
-      "n": "",
-      "title": "Save this for payday",
-      "sub": "",
-      "body": "Send it to a friend with too many apps. Follow for one money habit a day."
+      "template": "cta",
+      "title": "Send this to the friend with too many apps",
+      "body": "Ten minutes, $432 a year back. Examples, not advice."
     }
   ],
   "files": [
@@ -123,5 +151,15 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-08T14:00:00-05:00",
     "status": "queued"
-  }
+  },
+  "ground": "paper",
+  "page": "page 15",
+  "design": "onepage.habits",
+  "design_lint": [],
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ]
 }
