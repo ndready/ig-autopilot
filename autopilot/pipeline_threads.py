@@ -140,11 +140,12 @@ def week(cfg, start=None):
         f"Fresh researched ideas you can use (idea bank): {json.dumps(_bank_ideas(), ensure_ascii=False)}\n"
         "Give every post a `style` from the format-library skill's Threads styles and rotate them.\n\n"
         "Follow the onepage-brand skill's Threads rules: 1-3 short lines, one number, lowercase casual first line is fine, "
-        "at most one emoji, exactly one topic tag, polls have exactly 2 options. For `take` posts also write `card`: the "
-        "same take as a graphic line (max 12 words, ==highlight== the key word, [+$x]/[-$x] money markup ok).\n"
+        "at most one emoji, exactly one topic tag, polls have exactly 2 options. For `take`, `this-or-that`, `receipt` and "
+        "`myth-or-math` posts also write `card`: the post as one graphic line for an image card (max 12 words, "
+        "==highlight== the key word, [+$x]/[-$x] money markup ok). Cards make Threads posts stand out in the feed.\n"
         "Return JSON: {\"posts\": [{\"date\", \"time\", \"pillar\" (money_math|take|question|poll|bridge), "
         "\"hook_formula\" (int or null), \"text\" (<= 300 chars, no hashtags), \"topic_tag\", \"poll\" (exactly 2 options, poll only), "
-        "\"card\" (take only), \"style\"}]}"
+        "\"card\" (take / this-or-that / receipt / myth-or-math), \"style\"}]}"
     )
     res = llm.run(cfg, "threads", [("onepage-brand", []), ("format-library", []), ("ig-threads", []), ("copywriting", []), HOOKS], user,
                   fixture=lambda: _fixture(slots, t), max_tokens=16000)
@@ -172,7 +173,7 @@ def week(cfg, start=None):
             if img:
                 item["image"] = img
         f = TQUEUE / f"{s['date']}-{s['time'].replace(':', '')}-{slug(text, 24)}.json"
-        if item["pillar"] == "take" and post.get("card"):
+        if post.get("card") and not item.get("image"):
             try:  # HotTake card from the design system, tagged with the post's topic
                 from . import ds
                 TIMG.mkdir(parents=True, exist_ok=True)
