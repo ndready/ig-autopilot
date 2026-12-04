@@ -18,5 +18,13 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with: { path: _site }
-      - id: d
+      - id: d1
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - if: steps.d1.outcome == 'failure'
+        run: sleep 45
+      - id: d2
+        if: steps.d1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - id: d
+        run: echo "page_url=${{ steps.d1.outputs.page_url || steps.d2.outputs.page_url }}" >> "$GITHUB_OUTPUT"

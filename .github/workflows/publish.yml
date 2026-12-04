@@ -23,7 +23,8 @@ jobs:
     uses: ./.github/workflows/pages.yml
   publish:
     needs: [check, pages]
-    if: needs.check.outputs.due == 'true'
+    # run even if the Pages deploy hiccups: media for due posts is usually hosted already
+    if: always() && needs.check.outputs.due == 'true'
     runs-on: ubuntu-latest
     concurrency: { group: autopilot-git, cancel-in-progress: false }
     steps:
