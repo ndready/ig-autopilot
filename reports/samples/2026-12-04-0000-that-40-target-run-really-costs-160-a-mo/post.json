@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-04",
+  "time": "00:00",
+  "format": "reel",
+  "trial": true,
+  "topic": "That $40 Target run really costs ==$160== a month",
+  "angle": "$40 a week x 4 = $160 a month, $2,080 a year. Receipt with items (snacks $12, candle $18, 'while I'm here' $10) and the one line that was a plan. Send to whoever says 'it's only $40'. | lead with: A $40 weekly Target run is $2,080 a year",
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook": "A $40 weekly Target run is ==$2,080== a year",
+  "source": "evergreen",
+  "why_now": null,
+  "hook_formula": "Cost Reveal (copywriting)",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "Cost Reveal (copywriting)",
+      "text": "A $40 weekly Target run is ==$2,080== a year",
+      "score": 90
+    },
+    {
+      "formula": "The Receipt (#6)",
+      "text": "Here's one $40 Target run, line by line",
+      "score": 76
+    },
+    {
+      "formula": "The Objection (#12)",
+      "text": "\"It's only $40.\" Here's the ==yearly== math",
+      "score": 74
+    },
+    {
+      "formula": "Head To Head (#17)",
+      "text": "$40 vs $22 Target run: the ==yearly== math",
+      "score": 68
+    },
+    {
+      "formula": "Negative Command (#2)",
+      "text": "Stop saying \"it's only $40\" at Target",
+      "score": 66
+    }
+  ],
+  "caption": "A $40 weekly Target run is $2,080 a year.\nThat's about $173 a month. Say every run is this receipt: $624 of snacks and $1,456 of candle and 'while I'm here.' Cap extras at $10 and you keep $936.\nSend this to the friend who says \"it's only $40\" every Sunday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 9,
+    "numbers": 20,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "No action for today. The last beat says 'Plan $22, not $40', but nothing the viewer can do in 10 minutes. Change the last line to: 'Open your Notes app and type: Target cap $22. Send this to the friend who says it's only $40 every Sunday.' Put that action in the caption too.",
+      "Beat 3 repeats the $2,080 from beat 1 and only adds the $173 monthly figure, so the middle drags. Merge it into beat 1 ('$40 x 52 weeks = $2,080, about $173 a month') or cut it. Use the freed beat for the cap action.",
+      "The $936 shows up twice with different meanings. In beat 4 it's the candle's yearly cost ($18 x 52). In beat 6 it's the total saved ($2,080 - $1,144). That's a coincidence, but a sound-off viewer will think the two are linked. Fix: in beat 4 combine 'Candle + extras' into one $1,456 bar, or say 'saved $936' in beat 6 with the math shown ('$2,080 - $1,144 = $936').",
+      "The cap isn't explained clearly. 'Cap extras at $10' sounds like the extras were $10, but they were $28 ($18 candle + $10 'while I'm here'). Write 'Cap extras at $10 total, so the candle waits' and show '$12 + $10 = $22' on the receipt.",
+      "The saveable rule isn't a reusable formula. 'Plan $22, not $40' only fits this one receipt. End on a rule of thumb with a number, like 'Extras cap: $10 a run' or 'Weekly run x 52 = your yearly bill', so people save it. Also, the brief's '$40 x 4 = $160' conflicts with the draft's 52-week math. The draft is right to use 52, so keep $173 a month and don't bring $160 back."
+    ]
+  },
+  "scheduled_at": "2026-12-04T00:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 01",
+  "beats": [
+    {
+      "line": "A $40 weekly Target run is $2,080 a year. Which line was the plan?",
+      "text": "A $40 weekly Target run is ==$2,080== a year",
+      "label": "every week",
+      "visual": {
+        "type": "count",
+        "number": "$2,080",
+        "label": "a year = ==$40== x 52 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Snacks, $12. Candle, $18. While I'm here, $10. Only snacks made the list.",
+      "text": "Only the snacks were planned",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$40== Target run",
+        "items": [
+          [
+            "Snacks (the plan)",
+            "[-$12]"
+          ],
+          [
+            "Candle",
+            "[-$18]"
+          ],
+          [
+            "While I'm here",
+            "[-$10]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$40]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$40 times 52 weeks is $2,080 a year. That's about $173 a month.",
+      "text": "$2,080 a year. About $173 monthly.",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "a month",
+          "value": "$173",
+          "note": "about, $2,080 / 12"
+        },
+        "right": {
+          "label": "a year",
+          "value": "$2,080",
+          "note": "$40 x 52 weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say every run's like this. Snacks are $624 a year. The candle and extras are $1,456. Nobody planned that.",
+      "text": "$1,456 wasn't on the list",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "$2,080 a year, ==$1,456== unplanned",
+        "items": [
+          [
+            "Snacks (planned)",
+            "$624"
+          ],
+          [
+            "Candle",
+            "$936"
+          ],
+          [
+            "While I'm here",
+            "$520"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Cap extras at $10 and a run is $22. $22 times 52 is $1,144.",
+      "text": "$22 x 52 = $1,144 a year",
+      "label": "the fix",
+      "visual": {
+        "type": "bars",
+        "title": "$12 snacks + $10 extras = ==$22==",
+        "items": [
+          [
+            "$40 x 52",
+            "$2,080"
+          ],
+          [
+            "$22 x 52",
+            "$1,144"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Plan $22, not $40. That's $936 back. Send this to the friend who says 'it's only $40' every Sunday.",
+      "text": "Plan $22, not $40",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$936",
+        "label": "a year back with a ==$22== run"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "$40 a week is $2,080",
+  "cover_sub": "the receipt math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 47.501
+  }
+}

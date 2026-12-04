@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-04",
+  "time": "01:00",
+  "format": "carousel",
+  "trial": true,
+  "topic": "Broke by the 20th is a ==timing== problem",
+  "angle": "Paid on the 1st with $1,400 left to spend. That's $50 a day, or $350 a week. Spend $70 a day early and it's gone on day 20. Versus: $70 a day vs $50 a day. | lead with: $70 a day empties $1,400 by day 20, not day 28",
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook": "$70 a day empties $1,400 by ==day 20==",
+  "source": "evergreen",
+  "why_now": null,
+  "hook_formula": "Lead number (angle)",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Lead number (angle)",
+      "text": "$70 a day empties $1,400 by ==day 20==",
+      "score": 88
+    },
+    {
+      "formula": "Brand: timing",
+      "text": "Broke by the 20th is a ==timing== problem",
+      "score": 84
+    },
+    {
+      "formula": "Head To Head",
+      "text": "$70 a day vs $50 a day: the ==28-day== math",
+      "score": 79
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you $70 a day ends on ==day 20==",
+      "score": 76
+    },
+    {
+      "formula": "If This, Then Watch",
+      "text": "Paid on the 1st, broke by the 20th? ==Check== this",
+      "score": 72
+    }
+  ],
+  "caption": "$70 a day empties $1,400 by day 20.\n$1,400 left to spend after bills lasts 20 days at $70 a day and 28 days at $50. Same money, different timing.\nTonight: open your bank app and divide what's left by 4.\nSend this to the friend who's broke by the 20th.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.1,
+    "hook_words": 8,
+    "numbers": 44,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the 28-day framing quietly assumes a 4-week month, but you're paid on the 1st and a month runs 28-31 days. $1,400 / 30 days is about $47 a day, so the $50 plan runs out on day 28 with 2 days to cover. Add a line on the step or table slide, like '$1,400 / 30 days = about $47 a day. Round down to $45.' Otherwise 'divide by 4' leaves the last 2 days empty.",
+      "Accuracy: the math line 'Left to spend [+$1,400]' on the step slide has stray bracket syntax that will probably render as literal text. Write '$1,400 left to spend', then '/ 4 weeks', then '= $350 a week'.",
+      "Stakes: the big slide repeats the versus slide ('10 days with $0 left'). Make the gap the number instead: 'Days 21-30 at $70 = $700 you don't have.' That's 10 days x $70 = $700, and it makes the credit card line concrete. Replace 'might go on a credit card' with 'That $700 lands on a credit card.'",
+      "Playbook, one action per slide: the checklist slide stacks three steps (open app, divide by 4, write it down), and the caption repeats the same action. Keep the checklist, but tighten it to 'Open bank app / Divide by 4 / Write it down' and make 'Open your bank app and divide what's left by 4' the only action in the caption. Also, the step slide and the table slide both teach 'divide by 4'. Cut the table, or swap its rows for the $70 vs $50 per-week amounts ($490 vs $350).",
+      "Cover and CTA polish: the cover sub 'Count the days.' is vague. Use 'Paid on the 1st? $1,400 left lasts 20 days.' The CTA body 'Examples, not advice.' reads like a disclaimer stuck on the end. Replace it with a dry line like 'Same $1,400. Ten more days of groceries.' Name the friend's habit as well, such as 'who says payday money feels endless.'"
+    ]
+  },
+  "scheduled_at": "2026-12-04T01:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 02",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "$70 a day empties $1,400 by ==day 20==",
+      "sub": "Paid on the 1st? Count the days.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "versus",
+      "title": "Left to spend: $1,400 after bills",
+      "left": {
+        "label": "$70 a day",
+        "value": "20 days",
+        "note": "Gone by day 20"
+      },
+      "right": {
+        "label": "$50 a day",
+        "value": "28 days",
+        "note": "Lasts 4 weeks"
+      }
+    },
+    {
+      "template": "big",
+      "number": "10 days",
+      "title": "with ==$0== left at $70 a day",
+      "body": "Day 21 to 30 might go on a credit card."
+    },
+    {
+      "template": "split",
+      "title": "Your $1,400 at ==$70== a day",
+      "body": "Week 3 runs dry on day 20.",
+      "items": [
+        [
+          "Week 1",
+          "$490"
+        ],
+        [
+          "Week 2",
+          "$490"
+        ],
+        [
+          "Week 3",
+          "$420"
+        ],
+        [
+          "Week 4",
+          "$0"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Split it by week",
+      "body": "$350 a week is $50 a day.",
+      "math": [
+        "Left to spend [+$1,400]",
+        "Divided by 4 weeks",
+        "= $350 a week"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this ==tonight==",
+      "items": [
+        "Open your bank app",
+        "Divide what's left by 4",
+        "Write the number down"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Left to spend / 4 = a week",
+      "rows": [
+        [
+          "$1,000 left",
+          "$250"
+        ],
+        [
+          "$1,400 left",
+          "$350"
+        ],
+        [
+          "$2,000 left",
+          "$500"
+        ]
+      ],
+      "total": [
+        "The rule",
+        "Divide by 4"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's broke by the 20th",
+      "body": "Same $1,400, spent slower. Examples, not advice."
+    }
+  ],
+  "alt_text": "Eight-slide carousel from onepage.habits. With $1,400 left to spend after bills, $70 a day lasts 20 days and $50 a day lasts 28 days. At $70 a day you have 10 days with $0 left in a 30-day month. A weekly view shows $490, $490, $420 and $0. The fix is to divide what's left by 4, which gives $350 a week. A checklist and a table to screenshot close the post.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": []
+}
