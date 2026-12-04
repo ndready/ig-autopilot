@@ -42,7 +42,7 @@
     "fails": []
   },
   "scheduled_at": "2026-12-04T09:00:00-05:00",
-  "status": "queued",
+  "status": "published",
   "attempts": 0,
   "beats": [
     {
@@ -100,5 +100,20 @@
     "#paycheckbudget",
     "#budgetingtips",
     "#savingmoney"
-  ]
+  ],
+  "trial_fallback": "17841411891304923/media: Application does not have permission for this action (code 10)",
+  "published": {
+    "id": "17914495146568841",
+    "permalink": "https://www.instagram.com/reel/Dgh39sbB9OS/",
+    "trial": false,
+    "at": "2026-12-04T09:03:53.230606-05:00"
+  },
+  "facebook": {
+    "status": "published",
+    "published": {
+      "id": "2457408228127159",
+      "permalink": "https://www.facebook.com/reel/2457408228127159/",
+      "at": "2026-12-04T09:04:09.496475-05:00"
+    }
+  }
 }
