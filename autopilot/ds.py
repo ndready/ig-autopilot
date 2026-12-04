@@ -101,6 +101,10 @@ def _variants_for_carousel(items, ground):
             v = next(g for g in ("cobalt", "lime", "ink", "paper") if g != prev and not (g == "lime" and t == "versus"))
         else:
             v = ground
+        prev = out[-1]["variant"] if out else None
+        if v == prev and t != "cover":  # colour changes on every swipe
+            allowed = BRAND["templates"].get(t, {}).get("variants", []) or ["paper", "cobalt", "lime", "ink"]
+            v = next((g for g in ("paper", "cobalt", "ink", "lime", "mist") if g in allowed and g != prev), v)
         out.append({**it, "variant": it.get("variant") if it.get("variant") in BRAND["templates"].get(t, {}).get("variants", []) and it.get("lock") else v})
     return out
 
