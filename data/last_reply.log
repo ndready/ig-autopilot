@@ -1,17 +1,1 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/__main__.py", line 177, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/__main__.py", line 112, in main
-    pipeline.reply(cfg, ig)
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/pipeline.py", line 689, in reply
-    for m in ig.my_media(8):
-             ^^^^^^^^^^^^^^
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/ig.py", line 106, in my_media
-    return self._req("GET", f"{self.user}/media",
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/ig-autopilot/ig-autopilot/autopilot/ig.py", line 43, in _req
-    raise IGError(f"{path}: {j['error'].get('message')} (code {j['error'].get('code')})")
-autopilot.ig.IGError: 17841411891304923/media: Malformed access token (code 190)
+[autopilot] reply: 0 replies sent, 0 skipped
