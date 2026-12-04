@@ -1,0 +1,237 @@
+{
+  "date": "2026-12-06",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "myth",
+  "hook_formula": 13,
+  "topic": "Your latte isn't the leak. Delivery fees are.",
+  "angle": "One order: $6 delivery + $4 service + $5 tip = $15 on top of the food. Twice a week is $30, or $1,560 a year. Myth flip: the latte is $0 of that. Not shaming the tip, just showing the total.",
+  "hook": "Two delivery orders a week hide ==$1,560== a year",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Two delivery orders a week hide ==$1,560== a year",
+      "score": 86
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Not the latte. The ==$15== at checkout.",
+      "score": 80
+    },
+    {
+      "formula": "20 Permission",
+      "text": "Order in if you want. Just know the ==$15==",
+      "score": 74
+    },
+    {
+      "formula": "6 The Receipt",
+      "text": "One order, line by line: ==$15== extra",
+      "score": 73
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop blaming the latte. Check your ==checkout== extras",
+      "score": 71
+    }
+  ],
+  "caption": "Two delivery orders a week hide $1,560 a year.\nOne order: $10 in fees plus a $5 tip is $15 on top of the food. Twice a week that's $1,560 a year. Skip one order a week and $780 stays with you.\nSend this to the friend who skips lattes but orders in twice a week.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.5,
+    "hook_words": 9,
+    "numbers": 35,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 9,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 8,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy is fine. $6+$4+$5 = $15, x2 = $30, x52 = $1,560. The split ($624 + $520 + $416) sums to $1,560, and $15 x 52 = $780. Keep every figure as is.",
+      "The myth flip is asserted, not shown. Slide 2 says the latte is '$0 in this math', but a skeptic will ask what the latte costs. Add one line: 'A $5 latte, 3 times a week, is $780 a year. Real, but it's half of this.' Then the flip is honest and the claim is stronger. Without it, 'the latte is $0' reads as a gotcha.",
+      "Slide 9 repeats slide 4. Both show $15 x 2 x 52 = $1,560, and both are screenshot-style tables. Replace slide 9 with a rule of thumb that has a number, like 'Rule: extras per order x 104 = your year'. Or turn it into a compare with your own numbers. It should be the save slide, not a second pass of the math.",
+      "Slide 2 is a text-only 'step' slide and breaks the sound-off rule. Make it a compare or versus visual: 'Latte $0 of the extras' against 'Checkout extras $15 per order'. Also, slides 2, 4 and 7 all use 'step', which makes the middle of the deck look samey. Make slide 7 a before/after bars slide: $1,560 against $780.",
+      "The ending has two competing actions. Slide 7 says 'skip one order a week' and slide 8 says 'add up 3 orders'. Make the 10-minute action the clear final step: 'Open your delivery app, find your last 3 orders, add up the extras.' Move 'skip one order' into the payoff line. Also change 'Tonight' to 'Today' to match the brief.",
+      "The CTA is clunky. 'Examples, not advice.' tacked onto the formula line reads like a disclaimer. Put the formula alone in the body ('Extras x orders a week x 52'). End with 'Follow for one money page a day'. The hook is good, but the cover sub 'Not the latte' is the strongest curiosity line, so consider using it as part of the cover title."
+    ]
+  },
+  "scheduled_at": "2026-12-06T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 16",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Two delivery orders a week hide ==$1,560== a year",
+      "sub": "Not the latte. The extras on top of the food.",
+      "kicker": "myth or math"
+    },
+    {
+      "template": "step",
+      "label": "myth",
+      "title": "Myth: your latte is the leak",
+      "body": "It's the easy one to blame. In this math, it's $0. The extras at checkout are quieter."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "One order: ==$10 fees== + $5 tip",
+      "rows": [
+        [
+          "Delivery fee",
+          "[-$6]"
+        ],
+        [
+          "Service fee",
+          "[-$4]"
+        ],
+        [
+          "Tip",
+          "[-$5]"
+        ]
+      ],
+      "total": [
+        "Extras on top of the food",
+        "[-$15]"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "math",
+      "title": "How $15 becomes $1,560",
+      "body": "Say you order twice a week.",
+      "math": [
+        "$15 x 2 orders = [-$30] a week",
+        "$30 x 52 weeks",
+        "= [-$1,560] a year"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "The ==$1,560== split, one year",
+      "body": "The tip is your call. It's shown so the total stays honest.",
+      "items": [
+        [
+          "Delivery fees",
+          "$624"
+        ],
+        [
+          "Tip",
+          "$520"
+        ],
+        [
+          "Service fees",
+          "$416"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$1,560",
+      "title": "a year in extras on 2 orders a week",
+      "body": "That's more than your first ==$1,000==, from extras alone."
+    },
+    {
+      "template": "step",
+      "label": "the fix",
+      "title": "Skip one order a week",
+      "body": "Cook once instead. You keep that order's extras.",
+      "math": [
+        "$15 of extras x 52 weeks",
+        "= [+$780] a year back"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Tonight, 10 minutes: add up 3 orders",
+      "items": [
+        "Open your delivery app",
+        "Find your last 3 orders",
+        "Add up fees plus tip"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Extras x orders a week x 52",
+      "rows": [
+        [
+          "Extras per order",
+          "[-$15]"
+        ],
+        [
+          "Orders a week",
+          "2"
+        ],
+        [
+          "Weeks a year",
+          "52"
+        ]
+      ],
+      "total": [
+        "Your yearly number",
+        "[-$1,560]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who skips lattes but orders in twice a week",
+      "body": "Your number: extras x orders a week x 52. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on delivery order extras. A table shows one order has a $6 delivery fee, a $4 service fee and a $5 tip, which is $15 on top of the food. The math slide shows $15 x 2 orders is $30 a week, or $1,560 a year. A bar chart splits the $1,560 into $624 delivery fees, $520 tip and $416 service fees. A big number says $1,560 is more than your first $1,000. A fix slide shows skipping one order a week keeps $780 a year. Then a checklist to add up your last 3 orders, a formula table to screenshot, and a send-to-a-friend slide.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 10 (cta)",
+      "msg": "slide has 26 words (max 25)"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T12:00:00-05:00",
+    "status": "queued"
+  }
+}

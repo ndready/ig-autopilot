@@ -1,42 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Hook: \"The ==10-second== balance check\" reads like a label, not a contrast. It also isn't the Head To Head formula the brief asked for. Lead with the gap: \"Your app says $640. You have $230.\" (8 words, two numbers, no setup).",
-      "Stakes are thin. $23 a day feels small. Add one line to the cost beat that sizes the mistake: \"Treat $640 as spendable and you're $410 short on bills by payday.\" Or note the app overstates your spending money by $410, or 64%, so the gap is the story.",
-      "Final beat has two actions (open the app, subtract the bills) plus a send prompt. The playbook says one action per beat. Cut the checklist to one item, \"Open your bank app. Add bills due before payday.\" Put the subtraction in the rule line instead.",
-      "Beat 5 is labeled \"the twist\" but isn't one. The $35 takeout = 1.5 days comparison is good (35 / 23 = 1.5 checks out). Rename it \"the reality\" and trim the line to \"One $35 takeout is a day and a half of spending. Not a crime. Good to know first.\"",
-      "Shareability: the \"friend who says 'I've got $640' on the 20th\" line is specific and good, but the caption should also hold a saveable rule with a number. Add \"Rule: balance minus bills due before payday, divided by days to payday.\" Also add a 3-word-answer question, like \"What's your daily number?\" The pillar is debt_basics, but nothing here touches debt, so consider a different pillar tag or tie it to the card payment."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Accuracy: \"The app overstates it by 64%.\" is wrong. $640 vs $230 is overstated by about 178%. The 64% is the share of the balance already owed ($410 / $640). Rewrite: \"64% of that $640 is already spoken for.\" Then make the cost beat's on-screen text match.",
-      "Playbook breach, one action per beat: the last beat has the rule, \"Open your bank app and add those bills\" and \"Send this to the friend...\" in one voiceover line. Split it. Beat 6 keeps only the rule: \"Balance minus bills due, divided by days left.\" Move the open-your-app action and the send line into a short separate CTA beat, or cut the send line from the voiceover and keep it in the caption.",
-      "The final beat's on-screen text \"($640-$410) / 10 = $23/day\" repeats beat 3. Use the saveable rule with a number instead, for example \"Balance - bills due = spendable\". The checklist's two items are fine, but the title \"Do this now\" is generic. Use \"Under 10 minutes\".",
-      "Stakes are modest: a $410 gap is felt, but there's no consequence number. In the cost beat, add what the gap causes, e.g. \"Spend $640 and a $60 card payment and rent share bounce.\" Or compare: \"$23 a day is $161 a week.\" Keep it hypothetical.",
-      "Beat 1 has no visual, and the cover is the hook. Add a versus or split visual of \"$640 app\" against \"$230 real\" so the gap lands sound-off in one second. Beat 4's versus then repeats it, so change beat 4 to a bar showing $410 of the $640 as already owed."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Accuracy and framing: the last beat says 'the leak is $1,056 a year. That's your first $1,000', but the fix beat only saves $528. A reader could think pickup gets them to $1,000. Rewrite the last beat to 'Pick up half and keep $528 a year. Do it all year, twice over, and that's your first $1,000.' Or keep $1,056 as the leak and label it 'what 8 orders a month costs you'.",
-      "Usefulness: nothing is a today action under 10 minutes. 'Pick up half your orders' is a habit, not a step. Add a beat or CTA line like 'Open your delivery app, check your last month's orders, and count them.' Put one action in the caption too. 'Send this to...' is the only ask right now.",
-      "Fairness of the twist: '8 lattes at $7 = $56' is a high latte price, and it sets the latte up as a strawman. The comparison also sets a full latte price against fees only. Use a $5.50 latte ($44) and say 'a latte costs $5.50, the fee costs $11'. The point holds and the comparison reads as fairer.",
-      "Hook: it's solid as a myth flip, but it has no number, and the playbook says to lead with the yearly cost. Test 'Delivery fees cost $1,056 a year at 8 orders a month.' Name the base in the hook. The 5 candidates include 'Nobody tells you a $15 order costs $26', which has a concrete reveal and may stop the scroll faster.",
-      "Visual and clarity: beat 1 has no visual, so the cover beat is text only. Add a quick visual, like a latte price tag crossed out next to a delivery receipt. Beat 2 labels the tip as a 'fee' in the line and the receipt ('$11 in fees and tip'). Say 'fees and tip' consistently, and mention that pickup removes the delivery fee, and often the tip, so the $44 saving is easier to trust. Consider defining 'service fee' in a few words."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.9,
     "pass": false,
     "notes": [
@@ -3426,6 +3390,42 @@
       "Slide 3 says '$4,800 over 2 years'. Nothing in the deck says the payment lasts 2 years, so it's an invented baseline. Use only '$2,400 a year at $200 a month' or write 'If it runs 2 years, $4,800'. Make the slide number a single clear figure.",
       "Jargon and logic gap on slide 2. 'forbearance or deferment' is undefined and the body is dense. Write: 'Say your student loan is paused. No payments for now. When it restarts, it's $200 a month.' Slide 7 should also say what the saved money is for, e.g. 'Practice living on $200 less, and build a cushion.' As written, a reader could think they'll pay the loan and also keep saving.",
       "Table slide: the '[+$23]' brackets look like stray markup and may render literally, so drop them or confirm the renderer uses them. The math is correct ($350 gives $80.77, rounds to $81). The 'screenshot this' idea is a good save slide, but add the one-line formula rule near the top, 'Monthly x 12 / 52 = weekly'. Consider moving the table before the checklist so the action is the last thing before the CTA."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Cover: '==$1,560== is.' has no unit or baseline, which the playbook says to stop. Write 'Your latte isn't the leak. ==$1,560 a year== is.' and put '2 delivery orders a week' in the sub instead of 'The myth, flipped, with real math'. The cover also uses formula 22 while the brief asked for 13. Either swap the hook or accept the drift.",
+      "Slide 6 (bars) undercuts the myth. It shows the latte at $520 a year after the cover says it isn't the leak. Label it 'Say a $5 latte, 2 a week' (that price isn't in the brief) and add one dry line such as 'The latte's a leak too. Just a third the size.' Better still, show the gap: $1,560 is 3x the latte.",
+      "Structure: slide 3 (split) and slide 8 (table) show the same $6/$4/$5 data, and slides 4 and 5 both land on $1,560. The save-worthy table also comes after the checklist, which is a weak ending. Cut slide 8, or replace slide 3 with the table and move it before the math. Then use the spare slide for a payoff: '$1,560 is more than your first $1,000.' That ties to the account promise and raises the stakes.",
+      "Checklist: 'Try pickup once this week' is a second action, and it leans toward advice. The playbook wants one action per slide. Keep 'Open your order history', 'Add up fees on 3 orders' and 'Multiply by orders per week', and add a final item for the result such as 'Write the yearly number down'. Move pickup to the caption or drop it.",
+      "Math slide and CTA: '$15 x 2 orders [-$30] a week' reads badly with no equals sign. Write '$15 x 2 orders = $30 a week', then 'x 52 weeks', then '= $1,560 a year'. The CTA stacks two things ('Examples, not advice' plus the rule), and the rule has no number. Use a rule like 'Fees of $15 an order, twice a week, cost $1,560 a year.' The caption should also repeat the saveable rule and end with 'Follow for one money page a day', and add a 3-word question such as 'What's your fee total?'."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Accuracy: the tip is counted as a fee. The table shows $6 + $4 + $5, but the rule says 'fees of $15 an order' and the bars say 'Delivery fees ... $1,560'. The brief says not to shame the tip, so label it honestly. Use 'extras on top of the food' or '$10 fees + $5 tip = $15'. Apply the same wording on the table total, the bars label, the CTA rule and the caption.",
+      "Myth contradiction: the cover says 'Your latte isn't the leak', but slide 5 says 'The latte's a leak too.' The brief says the latte is $0 of the problem. Change slide 5 to 'A $5 latte twice a week is $520 a year. Real, but a third of the extras.' Or change the cover to 'Your latte isn't the biggest leak.' Pick one stance and keep it everywhere.",
+      "Usefulness: the post only diagnoses. Add one fix with its math, for example 'Skip one order a week: $15 x 52 = $780 a year back.' Put it in the 'big' slide body or as a step before the checklist. Keep the checklist to the single 10-minute action: 'Open your delivery app, add up the last 3 orders' extras'. Right now it chains 4 actions, which breaks the one-action-per-slide rule.",
+      "Hook: '$1,560 a year is.' is a dangling number with no baseline, which the playbook says to stop. The cover sub carries the baseline, but the hook alone is weaker than the brief's 'Delivery fees are.' Try 'Your latte isn't the leak. Delivery fees are.' with the sub '$15 extra x 2 orders a week = $1,560 a year'. That puts the unit and base on the cover.",
+      "CTA and rule: 'Rule to keep: fees of $15 an order, twice a week, cost $1,560 a year. Examples, not advice.' is a recap, not a saveable rule, and the disclaimer reads clunky. Replace with a portable formula like 'Extras per order x orders a week x 52 = your yearly number.' Name the friend more specifically: 'Send this to the friend who skips lattes but orders in twice a week.' Cut the disclaimer from the slide."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.7,
+    "pass": false,
+    "notes": [
+      "Accuracy is fine. $6+$4+$5 = $15, x2 = $30, x52 = $1,560. The split ($624 + $520 + $416) sums to $1,560, and $15 x 52 = $780. Keep every figure as is.",
+      "The myth flip is asserted, not shown. Slide 2 says the latte is '$0 in this math', but a skeptic will ask what the latte costs. Add one line: 'A $5 latte, 3 times a week, is $780 a year. Real, but it's half of this.' Then the flip is honest and the claim is stronger. Without it, 'the latte is $0' reads as a gotcha.",
+      "Slide 9 repeats slide 4. Both show $15 x 2 x 52 = $1,560, and both are screenshot-style tables. Replace slide 9 with a rule of thumb that has a number, like 'Rule: extras per order x 104 = your year'. Or turn it into a compare with your own numbers. It should be the save slide, not a second pass of the math.",
+      "Slide 2 is a text-only 'step' slide and breaks the sound-off rule. Make it a compare or versus visual: 'Latte $0 of the extras' against 'Checkout extras $15 per order'. Also, slides 2, 4 and 7 all use 'step', which makes the middle of the deck look samey. Make slide 7 a before/after bars slide: $1,560 against $780.",
+      "The ending has two competing actions. Slide 7 says 'skip one order a week' and slide 8 says 'add up 3 orders'. Make the 10-minute action the clear final step: 'Open your delivery app, find your last 3 orders, add up the extras.' Move 'skip one order' into the payoff line. Also change 'Tonight' to 'Today' to match the brief."
     ]
   }
 ]
