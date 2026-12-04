@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T13:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Payday: $2,800 lands. Bills due: $1,400.\n\nWhich number do you check first: balance, bills due, or what's left? One word is plenty.",
+  "text": "Payday. $2,800 lands. $1,400 is already spoken for.\n\nWhich number do you check first: balance, bills, or what's left?\n\nTomorrow, open your bank app and look at 'what's left' first. Send this to the friend who only checks their balance.\n\nOne word is fine.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.6,
+    "overall": 5.8,
     "pass": false,
     "notes": [
-      "'the number I check first on payday is ___' has no number in it. Add a payday example: $2,800 lands, $1,400 in bills due.",
-      "The question has a blank and a 3-option list. Ask one thing: 'Which do you check first?'",
-      "Keep 'One word is plenty.'"
+      "'Payday: $2,800 lands.' is a scene, not a hook. Add the tension: '$1,400 is already spoken for.'",
+      "There's no action for today. Add 'Open your bank app and look at what's left first.'",
+      "The poll-style question is fine as a 3-word answer. Keep 'One word is fine.'"
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

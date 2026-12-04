@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-06T08:03:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "A $50 a month habit you keep beats a $500 a month plan you quit in March.\n\nSmall and boring wins. Every time.",
+  "text": "Set your savings at the number you'd still hit in your worst month.\n\nSay that's $50. It's $600 a year, and it doesn't need a perfect month.\n\nOpen your bank app and set a $50 auto-transfer for the day after payday.\n\nWhat's your worst-month number?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "The math fails. $500 a month quit in March is still about $1,000, which beats $600 from $50 a month. State the claim honestly or cut it.",
+      "'Small and boring wins. Every time.' is an unsourced absolute. Replace it with a worked rule: 'Pick the amount you'd still hit in your worst month.'",
+      "No action. Add 'Open your bank app and set it as an auto-transfer for the day after payday.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

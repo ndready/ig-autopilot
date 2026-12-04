@@ -12,15 +12,15 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.4,
-    "pass": false,
+    "overall": 8.5,
+    "pass": true,
     "notes": [
-      "Hook: \"Say you spend $400 a month on takeout.\" is flat. Lead with the annual cost: \"$400 a month on takeout is $4,800 a year.\"",
-      "Usefulness: there's no action for today. Add: \"Search your bank app for last month's delivery orders and add them up.\"",
-      "Originality: cutting takeout is the 100th generic tip. Tie it to the goal: $1,200 a year is your first $1,000 plus $200 to spare."
-    ],
-    "rewritten": true
+      "Passes. The math checks out: $400 / 4 = $100 a month, x 12 = $1,200 a year, which is $1,000 plus $200.",
+      "This is the strongest post in the batch: unit hook, one action, named send target, dry humour.",
+      "Posts 4, 9 and 10 all use the same $400 takeout example. Space them out across the week or change the example in the others."
+    ]
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-05",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "What $1,000 earns in a year",
+  "angle": "At the 0.39% FDIC average $1,000 earns about $4 a year, at 4% it earns $41, so the saving habit matters more than the rate.",
+  "pillar": "first_1000",
+  "score": 80,
+  "hook_formula": 23,
+  "hook": "The average savings rate is ==0.39%==. Guess what $1,000 earns.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "The average savings rate is ==0.39%==. Guess what $1,000 earns.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "Chasing a better ==rate== is not the savings fix",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what $1,000 really ==earns==",
+      "score": 70
+    },
+    {
+      "formula": 17,
+      "text": "$4 interest vs ==$1,040== saved in one year",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"I need a better rate.\" The ==math== says no",
+      "score": 68
+    }
+  ],
+  "caption": "The average savings rate is 0.39%. Guess what $1,000 earns.\nIt's about $4 a year. A 4% account pays about $40. Saving $20 a week puts $1,040 a year in your account, so the habit matters more than the rate.\nSend this to the friend who compares savings rates before saving a dollar.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.5,
+    "hook_words": 10,
+    "numbers": 15,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook has no time baseline on screen. 'Average savings rate is 0.39%. Guess what $1,000 earns.' leaves out 'a year', and the playbook says to name the baseline. Use 'Savings pay 0.39%. What does $1,000 earn in a year?' or put '$1,000 for a year' in the hook text.",
+      "The final beat tries to do too much. It has the rule, a new $5,200 five-year figure and the follow CTA, and it has no visual, so a sound-off viewer gets plain text. Cut '$5,200 in five years' or move it to the caption. Add a simple count or growth visual of '$20 a week = $1,040'. End with 'Follow for one money page a day.'",
+      "The twist beat compares $40 of interest with $1,040 of your own deposits. That's a bit apples-to-oranges, and the $40 bar will be almost invisible. Say it plainly: 'Your $20 a week is $1,040. The rate adds $40 to $1,000.' Label the bars 'Interest earned' and 'Money you put in'. This keeps the lesson (habit over rate) and avoids implying the 4% account is worthless.",
+      "Beat 4 says '$40', but the brief's angle says $41 (4% compounded monthly is about $40.74). Pick one and say '$40 at 4%' consistently, with 'about' in the voiceover. Also replace the vague 'still one dinner' with a concrete line such as 'about one takeout dinner' or '$40 is a year of a $3.33-a-month app'.",
+      "The quiz and reveal beats repeat the same question card, and '$14' is a random distractor. Make the quiz more instinctive with options like '$4', '$39' and '$390', so the $10,000 line pays off ('$10,000 earns $39'). Give the reveal a different visual, such as a strike-through or flip, so the two beats feel distinct."
+    ]
+  },
+  "scheduled_at": "2026-12-05T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 12",
+  "beats": [
+    {
+      "line": "The average savings rate is 0.39 percent, says the FDIC, the bank insurance agency. Guess what $1,000 earns in a year.",
+      "text": "Average savings rate is ==0.39%==. Guess what $1,000 earns.",
+      "label": "the setup",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "at ==0.39%== a year"
+      },
+      "cta": false
+    },
+    {
+      "line": "Is it four dollars, fourteen dollars, or four hundred?",
+      "text": "$4, $14 or $400?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$1,000 for a year at 0.39%. Interest earned?",
+        "options": [
+          "$4",
+          "$14",
+          "$400"
+        ],
+        "answer": "$4"
+      },
+      "cta": false
+    },
+    {
+      "line": "Four dollars. About one coffee for the whole year. Even $10,000 only earns $39.",
+      "text": "Just ==$4== in a year",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "$1,000 for a year at 0.39%. Interest earned?",
+        "options": [
+          "$4",
+          "$14",
+          "$400"
+        ],
+        "answer": "$4"
+      },
+      "cta": false
+    },
+    {
+      "line": "A 4% account pays $40. That's ten times more, and still one dinner.",
+      "text": "4% pays only ==$40==",
+      "label": "better rate",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "0.39% average",
+          "value": "$4",
+          "note": "interest on $1,000 a year"
+        },
+        "right": {
+          "label": "4% account",
+          "value": "$40",
+          "note": "interest on $1,000 a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Now save $20 a week. That's $1,040 saved in a year. The 4% interest is $40.",
+      "text": "$20 x 52 weeks = ==$1,040==",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Interest vs ==saved== in a year",
+        "items": [
+          [
+            "4% interest on $1,000",
+            "$40"
+          ],
+          [
+            "Saved at $20 a week",
+            "$1,040"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and set a $20 weekly auto-transfer. That's $1,040 a year.",
+      "text": "Set a ==$20== weekly transfer",
+      "label": "do this",
+      "visual": {
+        "type": "count",
+        "number": "$1,040",
+        "label": "a year at ==$20== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule of thumb: $20 a week is $1,040 a year, and $5,200 in five years, with no interest. Follow for one money page a day.",
+      "text": "$20 a week = ==$1,040== a year",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "The average savings rate is ==0.39%==. Guess what $1,000 earns.",
+  "cover_sub": "most people guess wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.153
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T20:30:00-05:00",
+    "status": "queued"
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-08",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "A $400 repair as a weekly number",
+  "angle": "Say a surprise repair is $400: $400 / 52 is about $8 a week, so it becomes a plan, not a crisis.",
+  "pillar": "first_1000",
+  "score": 77,
+  "hook_formula": 13,
+  "hook": "$400 repair = ==$8== a week",
+  "style": "checklist",
+  "source": "evergreen",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$400 repair = ==$8== a week",
+      "score": 80
+    },
+    {
+      "formula": 22,
+      "text": "$400 repair? ==Not== a crisis. It's $8 a week.",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"I can't save for repairs.\" It's ==$8== a week.",
+      "score": 70
+    },
+    {
+      "formula": 2,
+      "text": "Stop waiting for the ==repair== bill to save for it.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If one car repair would ==wreck== your month, watch this.",
+      "score": 65
+    }
+  ],
+  "caption": "$400 repair = $8 a week.\nSay a brake job costs $400. Save $8 a week for 52 weeks and you've got $416 covered before it ever happens. Can spare $20? That's $1,040 a year.\nSend this to the friend whose check engine light is on.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 6,
+    "numbers": 13,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: 'you've got $416 covered before it ever happens' only holds if the repair waits a full year. If the brakes fail in week 10, you've saved $80. Add one plain caveat to beat 3, e.g. 'Start now and a repair next December is covered. Sooner, you're still $8 a week ahead.'",
+      "Stakes: $8 a week is too small to feel, and the hook sits on it. The $1,040 a year is your strongest number but it's buried in beat 4. Move it up or make it the loop back to the hook, e.g. 'Your car's $400 surprise is $8 a week. Your whole surprise fund is $1,040 a year.'",
+      "Specificity: 'About one sandwich' is a vague comparison and nothing backs it up. Either drop it or make it concrete, e.g. 'About one fast-food combo, $8.' Keep the dry tone, lose the guess.",
+      "One action per beat: beat 5 stacks three steps (open app, pick pot, set transfer) in a spoken line and a checklist. Keep one spoken action, 'Open your bank app and set an $8 weekly auto-transfer', and let the checklist show the sub-steps. Beat 6 also mixes the rule with the send CTA, so give the rule its own half-second before 'Send this to...'.",
+      "Originality and CTA: 'divide the bill by 52' is a common tip. Sharpen it with a fresh angle, such as sorting repairs by month ('tires $800 = $15 a week'), or by showing the 'next surprise' ($640) as the real payoff. The caption also drops the account's line: add 'Follow for one money page a day.' after the send line."
+    ]
+  },
+  "scheduled_at": "2026-12-08T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 32",
+  "beats": [
+    {
+      "line": "$400 repair? That's $8 a week if you start now. About one sandwich.",
+      "text": "$400 repair = ==$8== a week",
+      "label": "the plan",
+      "cta": false
+    },
+    {
+      "line": "Say a brake job costs $400. Pads, rotors, labor. It hasn't happened yet, and that's the point.",
+      "text": "Say a ==$400== brake job",
+      "label": "the bill",
+      "visual": {
+        "type": "receipt",
+        "title": "Say a ==$400== brake job",
+        "items": [
+          [
+            "Brake pads",
+            "[-$180]"
+          ],
+          [
+            "Rotors",
+            "[-$160]"
+          ],
+          [
+            "Labor",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$400]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Divide $400 by 52 weeks. About $8 a week. Save that for a year and you've got $416.",
+      "text": "$400 becomes ==$8== a week",
+      "label": "the split",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no plan",
+          "value": "$400",
+          "note": "one big hit"
+        },
+        "right": {
+          "label": "$8 a week",
+          "value": "$416",
+          "note": "saved in 52 weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Can spare $20 a week? That's $1,040 a year. One $400 repair, plus $640 for the next surprise.",
+      "text": "==$1,040== in a year",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "$20 a week = ==$1,040== a year",
+        "items": [
+          [
+            "Repair",
+            "$400"
+          ],
+          [
+            "Next surprise",
+            "$640"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set an $8 weekly auto-transfer to a savings pot. Ten minutes, tops.",
+      "text": "Do this ==tonight==",
+      "label": "ten minutes",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==tonight==",
+        "items": [
+          "Open your bank app",
+          "Pick a savings pot",
+          "Set $8 weekly auto-transfer"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Repair cost divided by 52 is your weekly number. Send this to the friend whose check engine light is on.",
+      "text": "Repair / 52 = ==weekly== number",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Repair / 52 = ==weekly== number",
+        "items": [
+          [
+            "$200 repair",
+            "$4"
+          ],
+          [
+            "$400 repair",
+            "$8"
+          ],
+          [
+            "$800 repair",
+            "$15"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "$400 repair = ==$8== a week",
+  "cover_sub": "the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.579
+  }
+}

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-13T12:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Paid every other Friday? That's 26 paychecks a year. Twice a month would be 24.\n\nOn $1,500 checks, those 2 extras are $3,000. Give them a job before they vanish.\n\nSend this to the friend who's paid biweekly.",
+  "text": "Paid every other Friday? You get 26 checks, not 24.\n\nSay your take-home is $1,500 a check. Those 2 extra checks are $3,000. They land in 2 months a year, so plan for them early.\n\nOpen your calendar and mark the 2 months with 3 paychecks.\n\nSend this to the friend who's paid biweekly.",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.9,
+    "overall": 8.2,
     "pass": false,
     "notes": [
-      "'26 paychecks, not 24' needs a baseline. 24 is what twice-a-month pay gives. Say so.",
-      "'the 2 extras are $3,000' only makes sense if you budget on 24. Say it.",
-      "Add a send line for the friend paid biweekly."
+      "'Give them a job before they vanish' is vague and gives no action today. Replace it with 'Open your calendar and mark the 2 months with 3 paychecks.'",
+      "'$1,500 checks' should say take-home so it's clear it's after tax.",
+      "Add that the extras land in 2 months a year. That's why people don't notice them."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-13-1213-paid-every-other-friday.jpg",
-  "card": "Biweekly pay isn't 24 checks. It's ==26==."
+  "card": "Biweekly pay isn't 24 checks. It's ==26==.",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

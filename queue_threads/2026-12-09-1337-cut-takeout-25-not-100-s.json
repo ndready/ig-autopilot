@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "time": "13:37",
+  "scheduled_at": "2026-12-09T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Cut takeout 25%, not 100%.\n\nSay you spend $500 a month. A quarter is $125 a month, $1,500 a year. You still have $375 a month for Friday pizza.\n\nOpen your bank app and find last month's takeout total.\n\nSend this to the friend who 'can't cut anything.'",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.9,
+    "pass": false,
+    "notes": [
+      "The hook \"Cut takeout 25%, not 100%.\" is good, but this is a near-copy of post 9: same $400, $100 and $1,200. Change the numbers.",
+      "Use a new example: $500 a month, cut a quarter, that's $125 a month and $1,500 a year.",
+      "Show what's left to enjoy: $375 a month still for Friday pizza. That's the permission-to-enjoy angle."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-09-1337-cut-takeout-25-not-100-s.jpg",
+  "card": "Plan for ==25%== less, not zero",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

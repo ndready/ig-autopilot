@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T19:47:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Say payday is 5 days late and you've got $300.\n\nOpen your bank app and list the bills due before payday. Rent, phone or groceries: which do you pay first? One word is plenty.",
+  "text": "Payday's 5 days late and you've got $300.\n\nPhone bill is $60. Groceries for 5 days are $100. Electric is $180. That's $340, so you're $40 short.\n\nWhich one do you push back first? One word is plenty.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.7,
+    "overall": 6.5,
     "pass": false,
     "notes": [
-      "'the first bill I'd pay is ___' has no dollar figure. Add 'Say payday is 5 days late and you've got $300.'",
-      "Name the choices so answers are comparable: rent, phone or groceries.",
-      "Add one action: 'Open your bank app and list the bills due before payday.'"
+      "Two actions in one post: 'list the bills' and 'which do you pay first?'. Cut the list.",
+      "'Rent, phone or groceries' has no amounts, so there's no real tradeoff. Give the bills $ amounts that add up past $300.",
+      "Hook 'Say payday is 5 days late' is fine, but '$300' should land in the first 8 words."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

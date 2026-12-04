@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-05T22:03:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "A $15 lunch out, three times a week, is about $2,340 a year.\n\nNot a scandal. Just a number you get to decide on, instead of finding out about later.",
+  "text": "A $15 lunch, three times a week, is $2,340 a year.\n\n3 x $15 x 52 weeks. Not a scandal. Just a number you get to pick on purpose.\n\nOpen your bank app, search 'lunch' over the last month and count the receipts.\n\nSend this to the friend who says 'it's only $15.'",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Math is right ($15 x 3 x 52 = $2,340), but the post gives the reader nothing to do. Add: 'Open your bank app, search lunch over the last month and count the receipts.'",
+      "Show the line math: '3 x $15 x 52 weeks' so a sound-off reader can follow it.",
+      "Nothing in it is worth sending. Add 'Send this to the friend who says it's only $15.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

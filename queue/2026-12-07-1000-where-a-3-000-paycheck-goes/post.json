@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-07",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Where a $3,000 paycheck goes",
+  "angle": "Say take-home is $3,000: rent $1,100, car $450, food $400, phone and internet $120, debt $150 leaves $780.",
+  "pillar": "paycheck_math",
+  "score": 84,
+  "hook_formula": 6,
+  "hook": "Where a ==$3,000== paycheck goes, line by line",
+  "style": "receipt",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Where a ==$3,000== paycheck goes, line by line",
+      "score": 88
+    },
+    {
+      "formula": "#22 Contrarian Flip",
+      "text": "Not lattes. Rent and car take ==$1,550==.",
+      "score": 76
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "Take home $3,000 and still broke? ==Start== here",
+      "score": 68
+    }
+  ],
+  "caption": "Where a $3,000 paycheck goes, line by line.\nSay take-home is $3,000 a month. Rent, car, food, phone and debt take $2,220, so $780 is left to spend.\nSend this to the friend who's broke by the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.0,
+    "hook_words": 8,
+    "numbers": 34,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 5
+    },
+    "notes": [
+      "Visual variety is the main problem. Slides 2 to 6 are all the `step` template with a math block, so the middle reads as five similar text slides. Make slide 5 a bars or split view of the $3,000 (Rent $1,100, Car $450, Food $400, Phone $120, Debt $150, Left $780). Put a `big_number` slide with $780 before the table. Keep `step` only where the math is a true sequence.",
+      "Slide 5 math: '= $1,450 - $670 = $780 left' puts two calculations on one line and breaks one number per line. Replace the three lines with a running balance: 'Food [-$400] = $1,050 left', 'Phone + internet [-$120] = $930 left', 'Debt [-$150] = $780 left'. A sound-off viewer can then follow each subtraction.",
+      "Stakes are soft. $780 a month is not felt until you annualize it. Add one line on the table or the big-number slide, such as '$2,220 a month on bills is $26,640 a year, based on $3,000 take-home.' Alternatively open with the yearly cost, as the playbook suggests. Slide 2 could also say 'Say $3,000 a month, or $36,000 a year, is gone by next payday.'",
+      "The cta line 'friend who's broke by the 20th' sits oddly with an example that leaves $780. Either add the felt gap ('Rent and car alone take $1,550, over half of $3,000') or send it to 'the friend who says they have no idea where it goes'. The $1,550 detail is the strongest hidden-cost number in the deck. It is only in the unused hook 2, so move it into slide 3 or 4.",
+      "The trick slide drops in $50 a week with no tie to the $780. Add a line that connects them: '$50 a week is about $217 a month, so it fits inside the $780.' Also split the cta: keep 'Send this to...' as the title and put the rule of thumb ('$50 a week = $1,000 in 20 weeks') on the table slide, since that is the screenshot slide people save."
+    ]
+  },
+  "scheduled_at": "2026-12-07T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 22",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Where a ==$3,000== paycheck goes, line by line",
+      "sub": "Example take-home: $3,000 a month",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Payday lands. Then it ==vanishes==.",
+      "body": "Take-home means pay after taxes. Say yours is $3,000 a month. Here's where it goes."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "Rent comes out first",
+      "body": "It's the biggest line, and you can't skip it.",
+      "math": [
+        "Take-home [+$3,000]",
+        "Rent [-$1,100]",
+        "= $1,900 left"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "The car is more than gas",
+      "body": "Payment, insurance and gas all sit in one line.",
+      "math": [
+        "Still here [+$1,900]",
+        "Car [-$450]",
+        "= $1,450 left"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "Food, phone, then debt",
+      "body": "Groceries, phone plus internet, and one debt payment.",
+      "math": [
+        "Food [-$400]",
+        "Phone + internet [-$120]",
+        "Debt [-$150]",
+        "= $1,450 - $670 = $780 left"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Move ==$50== a week on payday",
+      "body": "Open your bank app. Set a $50 weekly auto-transfer to savings.",
+      "math": [
+        "Move [-$50] a week",
+        "x 20 weeks",
+        "= $1,000 saved"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The $3,000 paycheck, line by line",
+      "rows": [
+        [
+          "Rent",
+          "[-$1,100]"
+        ],
+        [
+          "Car",
+          "[-$450]"
+        ],
+        [
+          "Food",
+          "[-$400]"
+        ],
+        [
+          "Phone + internet",
+          "[-$120]"
+        ],
+        [
+          "Debt",
+          "[-$150]"
+        ]
+      ],
+      "total": [
+        "Left to spend",
+        "[+$780]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's broke by the 20th",
+      "body": "Rule of thumb: $50 a week is $1,000 in 20 weeks. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on a $3,000 monthly take-home example: rent $1,100, car $450, food $400, phone and internet $120 and debt $150 leave $780, plus a $50 a week saving rule that reaches $1,000 in 20 weeks.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 7 (table)",
+      "msg": "text still overflows after shrinking: table"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T12:00:00-05:00",
+    "status": "queued"
+  }
+}

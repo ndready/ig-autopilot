@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-05T15:03:00-05:00",
   "pillar": "take",
   "hook_formula": 22,
-  "text": "Budgeting apps don't fail because you're lazy.\n\nThey fail because they want attention you don't have on a Tuesday night.",
+  "text": "Budgeting apps don't fail because you're lazy.\n\nSay yours wants 15 minutes a day. That's 105 minutes a week, on a Tuesday night when you're tired. Open the app and cut it down to 3 categories: bills, saving, fun.\n\nSend this to the friend who quit their app in week 2.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "No number anywhere. Add 'Say your app wants 15 minutes a day. That's 105 minutes a week.'",
+      "'attention you don't have on a Tuesday night' is a nice line. Keep it.",
+      "No action. Add 'Open the app and cut it down to 3 categories: bills, saving, fun.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

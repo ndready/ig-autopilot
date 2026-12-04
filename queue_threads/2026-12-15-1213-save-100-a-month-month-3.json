@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-15T12:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Save $100 a month.\n\nMonth 3: $300. Month 6: $600. Month 10: $1,000. Months, not years.\n\nOpen your bank app and set a $100 transfer for the day after payday. Send this to the friend who says saving takes forever.",
+  "text": "$100 a month gets you to $1,000 in 10 months.\n\nMonth 3: $300. Month 6: $600. Month 10: $1,000. Months, not years.\n\nOpen your bank app and set a $100 transfer for the day after payday. Send this to the friend who says saving takes forever.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.3,
+    "overall": 7.2,
     "pass": false,
     "notes": [
-      "'$50 a week' to $1,000 repeats post 24. Switch to monthly ($100 a month) since our audience is paid monthly.",
-      "The ladder is good for saves. Add the action: set the transfer.",
-      "Add a send line for the friend who says saving takes forever."
+      "'Save $100 a month.' is a bare command. Open with the payoff: '$100 a month gets you $1,000 in 10 months.'",
+      "'Months, not years.' is a good dry line. Keep it.",
+      "Name what the $100 is based on, like 'about $23 a week'."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-15-1213-save-100-a-month-month-3.jpg",
-  "card": "Week 5 [+$250]. Week 10 [+$500]. Week 20 ==[+$1,000]=="
+  "card": "Week 5 [+$250]. Week 10 [+$500]. Week 20 ==[+$1,000]==",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-06",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Car payment: $450 vs $250",
+  "angle": "$450 vs $250 is $200 a month, $2,400 a year, $14,400 over 72 months.",
+  "pillar": "paycheck_math",
+  "score": 80,
+  "hook_formula": 17,
+  "hook": "$450 vs $250 car payment: ==$2,400== a year.",
+  "style": "versus",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "$450 vs $250 car payment: ==$2,400== a year.",
+      "score": 80
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $200 more.\" That's ==$14,400==.",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "If your car payment is $450, ==watch== this.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "A $200 gap sounds small. Over 72 months it's ==$14,400==.",
+      "score": 62
+    },
+    {
+      "formula": 2,
+      "text": "Stop judging a car by the ==monthly== payment.",
+      "score": 58
+    }
+  ],
+  "caption": "$450 vs $250 car payment: $2,400 a year.\n$200 a month is $2,400 a year, and $14,400 over a 72-month loan. Multiply the payment by the months before you sign.\nSend this to the friend who says it's only $200 more.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 8,
+    "numbers": 20,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Beats 4 and 5 are the same question and options shown twice (quiz, then reveal). The loop is fine, but the second beat's voice line adds nothing new. Make beat 5 pay off with new info, for example: 'Yes, $14,400. That's a used car, in payments you never see coming.' Or cut beat 4 and use the time for the real-life check in the next note.",
+      "Final beat has two actions: 'multiply the payment by the months' and 'Send this to the friend...'. The playbook says one action per beat. Move the send line to its own beat or the caption, and make the on-screen action concrete and under 10 minutes: 'Open the dealer quote, find the monthly payment and the number of months, multiply them.'",
+      "The rule of thumb is not saveable. 'Multiply payment by months' is a task, not a numbered rule. End on one with a number, like 'Payment x months = what you really pay. $450 x 72 = $32,400.' Put that on the last screen instead of repeating $14,400.",
+      "Missing the one caveat that matters. $32,400 vs $18,000 is payments only, with no interest, down payment or insurance, and it assumes both loans run 72 months. Add a short line such as 'Same 72-month loan, interest not counted' under the bars, and say 'in payments' in the voice line. Also add one dry line to match the voice, e.g. 'The shiny one has great cupholders. They cost $14,400.' Replace the vague 'Bigger than it looks.'",
+      "Originality is middling: 'payment x months' is a common car tip. Sharpen it with a fresh angle tied to a paycheck, for example '$200 a month is $2,400 a year, 6 weeks of take-home on $2,800 a month' or '$14,400 is a full emergency fund x 14'. Visuals: beats 1 and 7 have no visual. Give the cover a big '$2,400' count or a versus split, and give the last beat a checklist or receipt card so a sound-off viewer sees the rule."
+    ]
+  },
+  "scheduled_at": "2026-12-06T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 17",
+  "beats": [
+    {
+      "line": "$450 versus $250 car payment. That gap is $2,400 a year.",
+      "text": "$450 vs $250 car payment: ==$2,400== a year.",
+      "label": "car math",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Say two cars both get you to work. One payment is $450 a month. The other is $250.",
+      "text": "Same commute, two payments",
+      "label": "the two cars",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "car A",
+          "value": "$450",
+          "note": "a month, the shiny one"
+        },
+        "right": {
+          "label": "car B",
+          "value": "$250",
+          "note": "a month, the plain one"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $200 a month. Twelve months, so $2,400 a year. Gone, every year.",
+      "text": "$200 x 12 = $2,400",
+      "label": "per year",
+      "visual": {
+        "type": "count",
+        "number": "$2,400",
+        "label": "a year from ==$200== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Now the loan runs 72 months. That's six years. Guess the gap before it shows.",
+      "text": "72 months. What's the gap?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$200 more a month for 72 months. The gap?",
+        "options": [
+          "$9,600",
+          "$14,400",
+          "$19,200"
+        ],
+        "answer": "$14,400"
+      },
+      "cta": false
+    },
+    {
+      "line": "$200 times 72 months is $14,400. Bigger than it looks.",
+      "text": "$200 x 72 = $14,400",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "$200 more a month for 72 months. The gap?",
+        "options": [
+          "$9,600",
+          "$14,400",
+          "$19,200"
+        ],
+        "answer": "$14,400"
+      },
+      "cta": false
+    },
+    {
+      "line": "Total paid: $450 times 72 is $32,400. $250 times 72 is $18,000.",
+      "text": "$32,400 vs $18,000",
+      "label": "total paid",
+      "visual": {
+        "type": "bars",
+        "title": "Total paid over ==72 months==",
+        "items": [
+          [
+            "$450 car",
+            "$32,400"
+          ],
+          [
+            "$250 car",
+            "$18,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Before you sign, multiply the payment by the months. $14,400 hides in that $200. Send this to the friend who says it's only $200 more.",
+      "text": "Multiply payment by ==months==",
+      "label": "remember",
+      "visual": null,
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "$450 vs $250 car payment: ==$2,400== a year.",
+  "cover_sub": "the 72-month math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 53.145
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T14:00:00-05:00",
+    "status": "queued"
+  }
+}

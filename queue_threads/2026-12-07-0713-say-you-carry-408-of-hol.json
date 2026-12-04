@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "time": "07:13",
+  "scheduled_at": "2026-12-07T07:13:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "$408 of holiday debt is $34 a week for 12 weeks.\n\n$408 / 12 = $34. Pick the payoff date first, then divide.\n\nOpen your bank app and set a $34 weekly transfer to that card.\n\nSend this to the friend carrying a January card balance.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The math is right ($408 / 12 = $34). Lead with it: '$408 of holiday debt is $34 a week for 12 weeks.'",
+      "Three actions in one line (open calendar, count weeks, set transfer). Keep one: the transfer.",
+      "Add a send line to someone: 'Send this to the friend carrying a January card balance.'"
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-07-0713-say-you-carry-408-of-hol.jpg",
+  "card": "$408 in 12 weeks: [-$34] a week. In 20 weeks: [-$20]",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

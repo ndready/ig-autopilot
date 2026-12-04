@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-05",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": 13,
+  "topic": "January bill shock: turn yearly bills into a monthly number",
+  "angle": "Divide each yearly bill by 12 and set that amount aside each month. Example: a $600 bill / 12 = $50 a month. Slides walk through listing the bills, doing the division, and adding up the monthly total. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "$600 bill next January? Make it ==$50== a month.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$600 bill next January? Make it ==$50== a month.",
+      "score": 88
+    },
+    {
+      "formula": "#22 Contrarian Flip",
+      "text": "January isn't a money problem. It's a ==timing== problem.",
+      "score": 72
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you January bills arrive ==all at once==.",
+      "score": 66
+    }
+  ],
+  "caption": "$600 bill next January? Make it $50 a month.\nSay three yearly bills add up to $1,020. Divide by 12 and it's $85 a month. Open your bank app and set an $85 auto-transfer for payday.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.1,
+    "hook_words": 9,
+    "numbers": 53,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 9,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 5
+    },
+    "notes": [
+      "Visual: 7 of 9 slides use the same `step` template, and slides 2 to 7 run back to back. The design rules say never repeat a layout on consecutive slides. Use `big_number` for slide 2 ('$1,020' with the label 'yearly bills, one January'). Use `bars` for slide 3, with $600, $240 and $180 drawn as proportional bars. Use `math` for the divide-by-12 slide, and `steps` or `compare` for the rest. Right now it reads as a wall of receipts.",
+      "Clarity: slides 5 and 6 ('Bill due Jan 15?' and 'Start now, ready next January') add a second idea, the late-start penalty, to a post that is meant to be one idea. Cut slide 5 entirely. Fold slide 6 into one dry line on the action slide, for example 'Start in December: $50. Wait until March: $60.' That gives the carousel a tighter 7 to 8 slides.",
+      "Accuracy and audience fit: slide 5 uses '$600 / 2 paydays', which assumes a twice-monthly paycheck. Your reader is paid monthly, so that would be one payday. Slide 7 says 'Move $85 on payday' and also assumes a pay schedule. If you keep the slide, write 'one payday left: $600 at once'. Otherwise cut it as suggested above.",
+      "Accuracy: slide 2's title '$1,020 in bills, one month' and '36% gone in January' only hold if all three bills land in January. Add that to the body: 'Say all three land in January and you take home $2,800.' Otherwise the sub-line 'car insurance and gym fees' implies bills spread across the year, and the number looks inflated.",
+      "Hook: '$600 bill next January?' doesn't say what the bill is, and the playbook says to name the baseline. Try '$600 car insurance bill in January? Make it $50 a month.' That is still 10 words or fewer, so trim 'next'. Keep the hook identical on the cover, in the caption and in the brief. Also add one concrete send reason on the CTA, for example 'Send this to the friend who pays car insurance in one lump.'"
+    ]
+  },
+  "scheduled_at": "2026-12-05T10:00:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 08",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "$600 bill next January? Make it ==$50== a month.",
+      "sub": "For yearly bills like car insurance and gym fees",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "==$1,020== in bills, one month",
+      "body": "Say you take home $2,800.",
+      "math": [
+        "Yearly bills due [-$1,020]",
+        "Take-home [+$2,800]",
+        "= 36% gone in January"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "List your yearly bills",
+      "body": "Notes app. One line per bill.",
+      "math": [
+        "Car insurance [-$600]",
+        "Gym fee [-$240]",
+        "Renter's insurance [-$180]",
+        "= $1,020 a year"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "Divide each one by ==12==",
+      "math": [
+        "$600 / 12 [-$50]",
+        "$240 / 12 [-$20]",
+        "$180 / 12 [-$15]",
+        "= $85 a month"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "this January",
+      "title": "Bill due Jan 15? Time's ==short==",
+      "body": "Say two paydays are left.",
+      "math": [
+        "Car insurance [-$600]",
+        "$600 / 2 paydays [-$300]",
+        "= $300 a payday, not $50"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "next January",
+      "title": "Start now. Ready next ==January==",
+      "math": [
+        "Dec start: $600 / 12 [-$50]",
+        "Mar start: $600 / 10 [-$60]",
+        "= $10 more a month by waiting"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "Move ==$85== on payday",
+      "body": "Open your bank app. Set an $85 auto-transfer.",
+      "math": [
+        "$85 x 12 months",
+        "= $1,020 ready next January"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Yearly bill checklist",
+      "rows": [
+        [
+          "1. List bills",
+          "5 min"
+        ],
+        [
+          "2. Divide by 12",
+          "2 min"
+        ],
+        [
+          "3. Auto-transfer",
+          "[+$85]"
+        ]
+      ],
+      "total": [
+        "Next January",
+        "[+$1,020]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who dreads January bills",
+      "body": "Save this. Rule: yearly bill / 12. Examples, not advice."
+    }
+  ],
+  "alt_text": "Notebook-style carousel on turning yearly bills into a monthly number. Example bills of $600, $240 and $180 total $1,020 a year, which is 36% of a $2,800 take-home. Dividing by 12 gives $85 a month. A slide shows a bill due Jan 15 split over two paydays, then a starting-now versus starting-in-March comparison and a closing checklist.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T12:00:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (topic too small)"
+}

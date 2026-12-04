@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-08T15:03:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "What's one thing you spent money on this year that was completely worth it?\n\nNo guilt allowed in the replies.",
+  "text": "What's one thing under $50 you bought this year that was completely worth it?\n\nNo guilt allowed in the replies. Spending on purpose isn't the problem.\n\nScroll your bank app for 2 minutes and find it.",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "FAIL"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "It's on voice and good for 'permission to enjoy money', but it has no number. Add a cap: 'one thing under $50'.",
+      "'completely worth it' is vague. The $50 cap gives people something concrete to name.",
+      "Add a reason to engage: 'Spending on purpose isn't the problem.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

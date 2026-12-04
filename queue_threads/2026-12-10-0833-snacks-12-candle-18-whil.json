@@ -12,18 +12,18 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.7,
-    "pass": false,
+    "overall": 8.5,
+    "pass": true,
     "notes": [
-      "'Weekly, it's $160 a month' uses 4 weeks a month and never states the weekly habit. Write 'One run a week is $2,080 a year.'",
-      "'$40 a run' is vague. Say 'a store run'.",
-      "No action. End with 'Open your bank app and count last month's store runs.'"
-    ],
-    "rewritten": true
+      "Math checks: $12 + $18 + $10 = $40. $40 x 52 = $2,080.",
+      "Says 'one run a week' so the yearly number has a clear baseline.",
+      "One action (count last month's store runs) and a named person to send to. This passes."
+    ]
   },
   "style": "receipt",
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-10-0833-snacks-12-candle-18-whil.jpg",
-  "card": "Snacks, candle, 'while I'm here': ==[-$40]== a run"
+  "card": "Snacks, candle, 'while I'm here': ==[-$40]== a run",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

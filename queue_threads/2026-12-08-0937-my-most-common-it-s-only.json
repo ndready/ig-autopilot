@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-08",
+  "time": "09:37",
+  "scheduled_at": "2026-12-08T09:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Finish the sentence: 'It's only $12' is my ___.\n\nSay you buy it weekly: $12 x 52 weeks = $624 a year.\n\nScroll your last 30 days in your bank app and find one $12 charge. What's yours? One word is fine.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "The math is right: $12 x 52 = $624.",
+      "'Say it's weekly: $624 a year' skips the math. Write '$12 x 52 weeks = $624 a year.'",
+      "'My most common' sounds like a personal claim. Use the fill-in 'It's only $12 is my ___.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T17:33:00-05:00",
   "pillar": "bridge",
   "hook_formula": null,
-  "text": "Say you get a $3,000 yearly raise and about 20% goes to taxes. That's $2,400, or about $46 a week.\n\nToday's Instagram carousel shows where to put it before it vanishes.",
+  "text": "A $3,000 raise is about $46 a week after tax.\n\nSay 20% goes to tax:\n$3,000 - $600 = $2,400\n$2,400 / 52 weeks = $46\n\nOpen your bank app and set a $46 weekly auto-transfer before it blends into spending. Today's carousel shows where to send it.\n\nSend this to the friend who just got a raise.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,18 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.1,
+    "overall": 6.8,
     "pass": false,
     "notes": [
-      "'$3,000 raise into about $46 a week' doesn't compute. $3,000 / 52 is $58. $46 only works after about 20% in taxes. Say so.",
-      "'a $3,000 raise' needs a unit: per year.",
-      "Keep 'before it vanishes.' It sets up the carousel."
+      "Hook: 'Say you get a $3,000 yearly raise' is flat. Lead with the surprising gap instead: 'A $3,000 raise is only $46 a week after tax.'",
+      "Show the math line by line, as the playbook asks: '$3,000 - $600 tax = $2,400' and '$2,400 / 52 weeks = $46'. Right now the reader has to trust the result.",
+      "'Where to put it before it vanishes' gives no action today. Add one under-10-minute step that names the screen: 'Open your bank app and set a $46 weekly auto-transfer.'"
     ],
     "rewritten": true
   },
   "style": "bridge",
   "status": "queued",
   "attempts": 0,
-  "image": "queue/2026-12-16-1000-what-to-do-with-a-raise/slide_01.jpg"
+  "image": "queue/2026-12-16-1000-what-to-do-with-a-raise/slide_01.jpg",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

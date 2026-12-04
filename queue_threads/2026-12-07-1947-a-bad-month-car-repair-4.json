@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-07",
+  "time": "19:47",
+  "scheduled_at": "2026-12-07T19:47:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "A bad month: car repair $400, vet visit $350, phone screen $250.\n\nThat's exactly $1,000. Open your bank app and name a savings account 'Oops fund'.\n\nSend this to the friend with the cracked screen.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 8.6,
+    "pass": true,
+    "notes": [
+      "Math checks: $400 + $350 + $250 = $1,000.",
+      "The three items make the $1,000 target feel real. One action ('Oops fund'), one named friend. This passes unchanged.",
+      "Optional, not required: keep 'Oops fund' as the recurring name so it becomes a series."
+    ]
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-07-1947-a-bad-month-car-repair-4.jpg",
+  "card": "Bad month: [-$400] [-$350] [-$250] = ==$1,000==",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

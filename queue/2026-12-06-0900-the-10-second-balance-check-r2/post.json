@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-06",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "checklist",
+  "hook_formula": "contradiction (number gap)",
+  "topic": "The ==10-second== balance check",
+  "angle": "Balance $640 minus $410 of bills due before payday = $230 left to spend. Payday in 10 days = $23 a day. One number to check before you tap anything.",
+  "hook": "Your app says $640. You have ==$230==.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "contradiction (number gap)",
+      "text": "Your app says $640. You have ==$230==.",
+      "score": 84
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop trusting the ==number== in your bank app",
+      "score": 72
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For everyone who checks their balance ==one-eyed==",
+      "score": 66
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to spend ==$23== a day",
+      "score": 64
+    },
+    {
+      "formula": "19 The Deadline",
+      "text": "Do this ==before== your next tap",
+      "score": 58
+    }
+  ],
+  "caption": "Your app says $640. You have $230.\nSay $410 of bills land before payday. That's $230 left to spend, or $23 a day for 10 days, food and gas included.\nSend this to the friend who checks their balance with one eye closed.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 7,
+    "numbers": 15,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.6,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 9,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "The math checks out: $250+$45+$55+$60 = $410, $640-$410 = $230, $230/10 = $23, and $410 is 64% of $640, so 'nearly two-thirds' is fair. The problem is the last beat's line: 'So your real number is $23 a day, not $640.' That compares a daily figure to a balance. Write 'So you've got $23 a day to spend, not $640.'",
+      "Stakes are soft. $23 a day doesn't hurt on its own. Add the cost of getting it wrong in beat 3 or 4: 'Spend like you've got $640 and that's about $64 a day. By payday you're $410 short.' ($640 / 10 = $64, and $64 x 10 = $640 against $230 real, so $410 over.) That gives the sound-off viewer a gap that stings.",
+      "The final beat has one voiceover action ('Open your bank app and run it tonight') but the checklist shows three steps. The playbook says one action per beat. Make the line 'Open your bank app and subtract your bills due before payday.' Trim the checklist to two items, or keep three but have the voice say only the first. Also swap 'tonight' for 'now', since the action takes under 10 minutes.",
+      "Beat 4's on-screen text, '$230 over 10 days = $23', drops the unit on the result. Use '$230 / 10 days = $23 a day'. Beat 6's formula '(Balance - bills) / days to payday' is a good saveable rule, but add a number: 'Rule: ($640 - $410) / 10 = $23 a day'. That matches the playbook's 'rule of thumb with a number'.",
+      "Originality is middling because 'safe to spend' is a familiar idea. Lean on the one fresh bit, the $35 takeout order that costs a day and a half. Move it up to beat 3 or open with it, so the reel isn't just the generic formula. Also make the share line more specific: 'Send this to the friend who says \"I've got $640\" on the 20th.' The current 'one eye closed' line is vague."
+    ]
+  },
+  "scheduled_at": "2026-12-06T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 10",
+  "beats": [
+    {
+      "line": "Your app says $640. You've got $230. Here's the 10-second balance check.",
+      "text": "Your app says $640. You have ==$230==.",
+      "label": "the gap",
+      "visual": {
+        "type": "flip",
+        "myth": "Your app says $640",
+        "fact": "You've got $230 to spend",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Add up bills due before payday. Rent share, phone, internet, card. Say that's $410. Nearly two-thirds of that balance already belongs to someone else.",
+      "text": "Add bills due before payday",
+      "label": "step 1",
+      "visual": {
+        "type": "receipt",
+        "title": "Bills due ==before== payday",
+        "items": [
+          [
+            "Rent share",
+            "[-$250]"
+          ],
+          [
+            "Phone",
+            "[-$45]"
+          ],
+          [
+            "Internet",
+            "[-$55]"
+          ],
+          [
+            "Card payment",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "Total due",
+          "[-$410]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Take $640, minus $410. That leaves $230. The app never mentions the bills.",
+      "text": "$640 minus $410 = ==$230==",
+      "label": "step 2",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$640== balance",
+        "items": [
+          [
+            "Bills due",
+            "$410"
+          ],
+          [
+            "Left to spend",
+            "$230"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Payday's 10 days away. Divide $230 by 10. That's $23 a day. And that $23 covers food and gas too.",
+      "text": "$230 over 10 days = ==$23==",
+      "label": "step 3",
+      "visual": {
+        "type": "count",
+        "number": "$23",
+        "label": "a day for ==10== days, food and gas included"
+      },
+      "cta": false
+    },
+    {
+      "line": "One $35 takeout order eats a day and a half of that. Not a crime. Just good to know first.",
+      "text": "$35 takeout = ==1.5 days==",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "One order vs your ==day==",
+        "items": [
+          [
+            "Your daily number",
+            "$23"
+          ],
+          [
+            "One takeout order",
+            "$35"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "So your real number is $23 a day, not $640. Open your bank app and run it tonight.",
+      "text": "(Balance - bills) / days to payday",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Subtract bills due",
+          "Divide by days to payday"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Your app says $640. You have ==$230==.",
+  "cover_sub": "the math in 10 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 47.016
+  },
+  "regen_tries": 2,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

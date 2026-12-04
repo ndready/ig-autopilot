@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "time": "21:07",
+  "scheduled_at": "2026-12-09T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Guilt-free spending is a budget line, not a mood.\n\nSay it's $25 a week: $1,300 a year, spent on purpose. When it's gone, it's gone.\n\nOpen your bank app and name one account 'Fun'. Send this to the friend who feels guilty about every coffee.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Hook 'Say fun money is $40 a week, decided in advance.' is a setup line, not a hook. Open with the contrast: 'Guilt-free spending is a budget line, not a mood.'",
+      "No send line. Add 'Send this to the friend who feels guilty about every coffee.'",
+      "$40 a week = $2,080 a year is correct, but $2,080 also appears in post 3. Use $25 a week = $1,300 here so the batch doesn't repeat itself."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-09-2107-say-fun-money-is-40-a-we.jpg",
+  "card": "Guilt means no plan. Give fun ==$40== a week",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

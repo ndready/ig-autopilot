@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-08T22:03:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Say you save $25 a week.\n\nThat's $100 a month and $1,300 in a year. Your first $1,000 lands in about 40 weeks, no spreadsheet needed.",
+  "text": "$25 a week is your first $1,000 in 40 weeks.\n\nKeep going for 52 weeks and it's $1,300. No spreadsheet needed.\n\nToday: open your bank app and set a $25 weekly auto-transfer.\n\nWhat's your weekly number?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Math error: \"$100 a month and $1,300 in a year\" contradicts itself, since 12 x $100 = $1,200. $25 a week is $1,300 a year, or about $108 a month. Drop the monthly figure.",
+      "The hook \"Say you save $25 a week.\" hides the payoff. Lead with the result: \"$25 a week is your first $1,000 in 40 weeks.\"",
+      "No action. Add \"Open your bank app and set a $25 weekly auto-transfer.\""
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

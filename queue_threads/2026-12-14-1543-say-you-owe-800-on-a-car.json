@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-14T15:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say you owe $800 on a card at 29% and $300 on a card at 15%.\n\nAvalanche: pay the highest interest first (the 29% card). Snowball: pay the smallest balance first (the $300 card).\n\nWhich one would keep you going?",
+  "text": "One card costs you $19 a month in interest. The other costs $4.\n\nSay you owe $800 at 29% yearly interest ($19.33 a month) and $300 at 15% ($3.75 a month).\n\nAvalanche: pay the 29% card first. Snowball: pay the $300 card first.\n\nOpen your card app and check your rates. Which one keeps you going?",
   "topic_tag": "Debt",
   "poll": [
     "Avalanche",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.7,
+    "overall": 5.2,
     "pass": false,
     "notes": [
-      "Both definitions are in the text, but there are no numbers. Add a hypothetical: $800 at 29% and $300 at 15%.",
-      "Show where each method starts: avalanche takes the 29% card, snowball takes the $300 card.",
-      "Avalanche vs snowball is a standard debate. The worked numbers make it fresh."
+      "'Say you owe $800 on a card at 29%...' sets up a scenario and never shows what the choice costs. Add the monthly interest: $800 x 29% / 12 = $19.33 vs $300 x 15% / 12 = $3.75.",
+      "No action for today. Add one, like 'Open your card app and check which card has the higher rate.'",
+      "Define the rate in plain words: '29% yearly interest'."
     ],
     "rewritten": true
   },
@@ -28,5 +28,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-14-1543-say-you-owe-800-on-a-car.jpg",
-  "card": "Avalanche or snowball: pick the one you'll ==finish==."
+  "card": "Avalanche or snowball: pick the one you'll ==finish==.",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-04T18:37:00-05:00",
   "pillar": "take",
   "hook_formula": 20,
-  "text": "You're allowed to be generous.\n\nGift shopping just goes wrong in one place: people pick the presents first and the total last. Flip the order.",
+  "text": "Set the gift total first. The gifts come second.\n\nSay it's $300 for 10 people. That's $30 each, and you know it before you shop.\n\nOpen your notes app and write one total today. Send this to the friend who 'just sees what they find.'",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "'You're allowed to be generous.' is warm but has no number. Lead with 'Set the gift total first. The gifts come second.'",
+      "'Flip the order' gives no action. Add 'Open your notes app and write one total today.'",
+      "No worked example. Add 'Say $300 for 10 people is $30 each.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

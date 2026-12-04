@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "time": "19:47",
+  "scheduled_at": "2026-12-05T19:47:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": 22,
+  "text": "One extra percent costs about $300 in year one on a $30,000 loan.\n\nThat's about $25 a month. Open your latest loan statement and find your interest rate (the % you pay to borrow). Takes 2 minutes.\n\nSend this to the friend who never checks the rate.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "'One extra point of interest' is jargon. Write 'One extra percent costs $300 a year on $30,000.'",
+      "$300 is only the first-year figure, since the balance shrinks as you pay. Say 'about $300 in year one.'",
+      "Define 'rate' the first time: 'your interest rate (the % you pay to borrow).'"
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-05-1947-one-extra-point-of-inter.jpg",
+  "card": "1% on $30,000 is ==$300== a year",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

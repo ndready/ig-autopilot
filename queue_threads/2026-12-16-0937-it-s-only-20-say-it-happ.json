@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T09:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "'It's only $20.'\n\nSay it happens 3 times a month: that's $60, or $720 a year. The last thing you said it about was ___.\n\nOne word is fine.",
+  "text": "'It's only $20.'\n\nSay it happens 3 times a month: $60. That's $720 a year.\n\nOpen your bank app and find your last 'only $20'. Send this to the friend who says it every weekend.\n\nWhat was yours?",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.6,
+    "overall": 7.5,
     "pass": false,
     "notes": [
-      "'it's only $20' needs a cost. Add 'three times a month is $60, or $720 a year.'",
-      "Move the quote to the first line so the hook lands faster.",
-      "'One word is fine' is a good easy-answer closer."
+      "Usefulness is low. There's no action for today. Add 'Open your bank app and find your last 'only $20'.'",
+      "The fill-in-the-blank is hard to answer. Make it 'What was it?'",
+      "Add a send line: 'Send this to the friend who says it.'"
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

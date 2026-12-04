@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-15T19:47:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$20 a week into a 'just in case' fund is $1,040 a year.\n\nOpen your bank app and name a savings account 'just in case'. Then rate the plan: 1 to 10?",
+  "text": "$20 a week is $1,040 a year in a 'just in case' fund.\n\nOpen your bank app, name a savings account 'just in case', and set a $20 weekly transfer. Send this to the friend who always says 'I'll figure it out.'\n\nWhat would you name yours?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 7,
+    "overall": 6.2,
     "pass": false,
     "notes": [
-      "'rate this plan: ...' is a weak opener. Start with the result: $20 a week is $1,040 a year.",
-      "The math is right ($20 x 52 = $1,040). Add the action.",
-      "Add 'Open your bank app and name a savings account just in case.'"
+      "'Then rate the plan: 1 to 10?' is a bait-style closer and a second ask. Replace with 'What would you name yours?'",
+      "Hook starts with the math but has no payoff for the reader. Try '$20 a week is $1,040 a year in a 'just in case' fund.'",
+      "Add a send line, like 'Send this to the friend who always says 'I'll figure it out.'"
     ],
     "rewritten": true
   },
   "style": "rate-it",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

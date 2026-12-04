@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "time": "21:07",
+  "scheduled_at": "2026-12-04T21:07:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Say you pay $12 a month for something you never use.\n\nThat's $144 a year, or $1,440 in 10 years. Scan your bank app for $12 charges. What did you find? One word is fine.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "$144 a year is a small stake. Add the 10-year total: $1,440.",
+      "There's no action. Add 'Scan your bank app for $12 charges.'",
+      "'Say you pay $12...' is a soft open. It works, but the $ result stays buried in line two."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

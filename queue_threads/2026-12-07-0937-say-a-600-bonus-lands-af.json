@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-07",
+  "time": "09:37",
+  "scheduled_at": "2026-12-07T09:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "A $600 bonus is 60% of your first $1,000.\n\nSay it's after tax. What do you do with it?",
+  "topic_tag": "Saving Money",
+  "poll": [
+    "All $600 to savings",
+    "Half saved, half fun",
+    "Mostly fun"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The math is right ($600 is 60% of $1,000). Make it the hook: 'A $600 bonus is 60% of your first $1,000.'",
+      "Add a third option such as 'Mostly fun' so the poll isn't a polite two-way split.",
+      "'Say a $600 bonus lands, after tax' is a flat setup. Put the 'after tax' note on its own line."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-07-0937-say-a-600-bonus-lands-af.jpg",
+  "card": "$600 bonus: all saved or ==half and half==?",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

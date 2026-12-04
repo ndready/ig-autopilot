@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-06",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": 22,
+  "topic": "Your first ==$1,000== takes 20 weeks, not 20 years",
+  "angle": "$50 a week x 20 weeks = $1,000. Show the weekly page, not the yearly one. Count-up with a progress feel: week 5 is $250.",
+  "hook": "Your first ==$1,000== is 20 weeks away, not 20 years",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your first ==$1,000== is 20 weeks away, not 20 years",
+      "score": 86
+    },
+    {
+      "formula": 12,
+      "text": "\"I can't save ==$1,000==.\" It's 20 weeks of $50",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "Broke before payday? ==$1,000== is 20 weeks of $50",
+      "score": 72
+    },
+    {
+      "formula": 13,
+      "text": "$0 to ==$1,000== in 20 weeks of $50",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to start with ==$50== a week",
+      "score": 60
+    }
+  ],
+  "caption": "Your first $1,000 is 20 weeks away, not 20 years.\n$50 a week is about $217 a month. 20 weeks is about 4.5 months, and that's $1,000.\nSend this to the friend who's broke before payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.4,
+    "hook_words": 10,
+    "numbers": 19,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy and clarity: beat 5 says 'Set a $50 weekly transfer' then 'Pick payday as the day'. Your audience is paid monthly, so 'payday' and 'weekly' clash. Either write 'Pick a weekday, like Friday' or switch to '$217 on payday'. Make beat 3 match: 'Move $50 to savings every Friday, then spend what's left'.",
+      "Hook: '20 years' is a straw man. Nobody sourced it, and it's the kind of vague claim the playbook says to stop. Anchor it to the reader's life: 'Your first $1,000 is 20 weeks of $50'. Or keep the contrast but name the baseline in beat 1, e.g. 'Feels like years. It's 20 paydays of $50'.",
+      "Beat 6 is overloaded: two alternate plans, a rule, and the send CTA. The playbook says one action per beat. Cut it to 'Can't do $50? $25 a week takes 40 weeks.' and 'Rule: $50 x 20 weeks = $1,000.' Then close with the send line. The line 'Rule: weekly times weeks is $1,000' is clumsy. Use the worked numbers instead.",
+      "The brief says to show the weekly page, not the yearly one. Beat 2 pivots to '$217 a month, $2,600 a year' and 'fifty-two weeks', which dilutes the count-up. Keep one frame for the leak: '$50 a week of leaks'. Drop the monthly figure from the voiceover, or save the $2,600 for a single big-number beat. Also, 20 weeks is about 4.6 months, not 4.5, so fix the caption or say 'under 5 months'.",
+      "Beats 3 and 5 both tell the reader to move $50 on a schedule, so the action appears twice. Make beat 3 about permission and the trade-off, with one dry line such as 'Delivery stays. It just gets a smaller seat.' Keep the app-screen action only in beat 5. Replace the weak 'count' visual in beat 3 with a before/after split of payday balance, or fold it into the checklist."
+    ]
+  },
+  "scheduled_at": "2026-12-06T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 11",
+  "beats": [
+    {
+      "line": "Your first thousand dollars is twenty weeks away, not twenty years. Here's the weekly page.",
+      "text": "Your first ==$1,000== is 20 weeks away, not 20 years",
+      "label": "the weekly page",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Say delivery and impulse buys leak $50 a week. That's about $217 a month, $2,600 a year. Fifty dollars times fifty-two weeks.",
+      "text": "The ==$50== leak",
+      "label": "the leak",
+      "visual": {
+        "type": "receipt",
+        "title": "A ==$50== week of leaks",
+        "items": [
+          [
+            "Lunch delivery",
+            "[-$18]"
+          ],
+          [
+            "Dinner delivery",
+            "[-$22]"
+          ],
+          [
+            "Impulse add-ons",
+            "[-$10]"
+          ]
+        ],
+        "total": [
+          "Total a week",
+          "[-$50]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You don't have to quit delivery. Move $50 to savings the day you're paid, then spend what's left.",
+      "text": "Move ==$50== first",
+      "label": "the move",
+      "visual": {
+        "type": "count",
+        "number": "$50",
+        "label": "moved on ==payday==, then spend the rest"
+      },
+      "cta": false
+    },
+    {
+      "line": "Week 5, $250. Week 10, $500. Week 15, $750. Week 20, $1,000.",
+      "text": "Week 20: $1,000",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "$50 a week, ==20== weeks",
+        "items": [
+          [
+            "Wk 5",
+            "$250"
+          ],
+          [
+            "Wk 10",
+            "$500"
+          ],
+          [
+            "Wk 15",
+            "$750"
+          ],
+          [
+            "Wk 20",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $50 weekly auto-transfer. No spreadsheet. Just a transfer.",
+      "text": "One weekly auto-transfer",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==tonight==",
+        "items": [
+          "Open your bank app",
+          "Set a $50 weekly transfer",
+          "Pick payday as the day"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Can't do $50? $25 a week takes 40 weeks. $100 takes 10. Rule: weekly times weeks is $1,000. Send this to the friend who's broke before payday.",
+      "text": "Weekly x weeks = $1,000",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Weeks to ==$1,000==",
+        "items": [
+          [
+            "$100 a week",
+            "10 weeks"
+          ],
+          [
+            "$50 a week",
+            "20 weeks"
+          ],
+          [
+            "$25 a week",
+            "40 weeks"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your first ==$1,000== is 20 weeks away, not 20 years",
+  "cover_sub": "the weekly page, in 30 seconds",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 49.384
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T21:30:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 2,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

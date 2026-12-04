@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "time": "09:37",
+  "scheduled_at": "2026-12-05T09:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Rate this split, 1 to 10.\n\nSay take-home is $2,000: $1,000 bills, $500 saving, $500 yours. That's $6,000 saved in a year.\n\nOpen your notes app and write your own three numbers. What's your score?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.8,
+    "pass": false,
+    "notes": [
+      "Math checks out ($1,000 + $500 + $500 = $2,000; $500 x 12 = $6,000). Good.",
+      "Usefulness is the gap. Add 'Open your notes app and write your own three numbers.'",
+      "'What would you change?' invites essays. End on 'What's your score?'"
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T09:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Say you take home $2,800.\n\n$1,400 bills. $840 yours to spend. $560 future you. That's a 50/30/20 split.\n\nRate it 1 to 10.",
+  "text": "$1,400 of bills on $2,800 take-home is 50%. Rule: bills under 50% of pay.\n\nOpen your bank app, add up last month's bills, and divide by what you take home.\n\nWhat's your percent?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7,
+    "overall": 5.8,
     "pass": false,
     "notes": [
-      "Math checks ($1,400 + $840 + $560 = $2,800), but '$840 yours' is unclear. Write '$840 yours to spend'.",
-      "Name the pattern: $1,400 is 50%, $840 is 30%, $560 is 20%.",
-      "Start with 'Say you take home $2,800' so it reads as a hypothetical."
+      "Math is right: $1,400 + $840 + $560 = $2,800, and the split is 50/30/20. It's the same example as posts 7, 11 and 12, so change the angle.",
+      "'Rate it 1 to 10' rates a generic split and gives the reader nothing to do. Ask for their own bills percentage instead.",
+      "Use the rule of thumb: bills under 50% of take-home."
     ],
     "rewritten": true
   },
   "style": "rate-it",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

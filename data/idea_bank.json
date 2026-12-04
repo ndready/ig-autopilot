@@ -12,7 +12,7 @@
       "score": 90,
       "added": "2026-12-03",
       "expires": "2026-12-31",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "b4bb9d5980",
@@ -26,7 +26,7 @@
       "score": 88,
       "added": "2026-12-03",
       "expires": "2026-12-15",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "879fc1ea27",
@@ -40,7 +40,7 @@
       "score": 88,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "41a164c78d",
@@ -54,7 +54,7 @@
       "score": 88,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "06bf179ccc",
@@ -68,7 +68,7 @@
       "score": 88,
       "added": "2026-12-03",
       "expires": "2026-12-24",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "cd4aa69f7b",
@@ -82,6 +82,20 @@
       "score": 88,
       "added": "2026-12-04",
       "expires": "2026-12-24",
+      "used": "2026-12-04"
+    },
+    {
+      "id": "fbce41097c",
+      "idea": "Receipt check: 3 BNPL plans stacked on one paycheck. Hook: 4 payments of ==$105== feels small. It's $420.",
+      "angle": "Say you split three Cyber Week buys into pay-in-four: $200 order (4 x $50), $120 order (4 x $30), $100 order (4 x $25). Each round costs $105 (3 plans), so $420 total. After the first round you still owe $315 over 3 more rounds. If rounds land every 2 weeks, that's about $53 a week. Rule of thumb: add up every plan's next payment before you add another.",
+      "why_now": "Adobe reported on Dec 1 that BNPL hit an all-time high on Cyber Monday at $1.10B online, up 6.0% YoY. A Dec 2 local news report says 63% of Gen Z shoppers are expected to use BNPL this holiday. One lower-quality source says standard pay-in-four Cyber Monday purchases have a second installment around Dec 14. Plans vary by provider, so say 'check your app' rather than stating a date as fact.",
+      "source": "daily-scan",
+      "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+      "pillar": "debt_basics",
+      "style": "receipt",
+      "score": 88,
+      "added": "2026-12-04",
+      "expires": "2026-12-20",
       "used": null
     },
     {
@@ -306,7 +320,7 @@
       "score": 82,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "97a42760de",
@@ -320,6 +334,20 @@
       "score": 82,
       "added": "2026-12-03",
       "expires": "2026-12-10",
+      "used": "2026-12-04"
+    },
+    {
+      "id": "71b51644bc",
+      "idea": "Gift budget per week: turn the average Christmas spend into a weekly cap. Hook: Christmas costs ==$891== on average. Here's a weekly number.",
+      "angle": "CreditFresh's survey says the average planned Christmas spend is $891. Dec 4 to Dec 25 is 3 weeks, so $891 / 3 weeks = $297 a week if you paid it all in the next 3 paychecks' worth of time. A $300 total gift cap is $100 a week. Rule of thumb: pick the cap first, then divide by the weeks left. Use hypothetical framing: 'Say your cap is $300'.",
+      "why_now": "CreditFresh's holiday survey was published Dec 3 and is syndicated widely. It puts average expected holiday spending at $1,660 and Christmas at $891. Caveat: the survey fieldwork was in September 2026 and the sample is 1,000 adults, so label it 'one survey'. There are 3 weeks until Christmas.",
+      "source": "daily-scan",
+      "url": "https://www.boston25news.com/news/1660-holiday-season/B3EMOLX7343ZJJW3CS2YBXUUDA/",
+      "pillar": "little_treats",
+      "style": "breakdown",
+      "score": 82,
+      "added": "2026-12-04",
+      "expires": "2026-12-24",
       "used": null
     },
     {
@@ -376,7 +404,7 @@
       "score": 80,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "adc6374912",
@@ -404,7 +432,7 @@
       "score": 80,
       "added": "2026-12-03",
       "expires": "2027-01-15",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "f3a966bb93",
@@ -418,7 +446,21 @@
       "score": 80,
       "added": "2026-12-04",
       "expires": "2026-12-10",
-      "used": null
+      "used": "2026-12-04"
+    },
+    {
+      "id": "8333677d36",
+      "idea": "Myth or math: 'I saved $30 on Cyber Week.' Hook: 30% off a $100 thing is ==$70== out the door.",
+      "angle": "Myth: 'It's 30% off, so I saved $30.' Math: if it wasn't on your list, you spent $70 you hadn't planned. If it was on your list, then you saved $30. Rule of thumb: only count the discount on things that were already on your list. Hypothetical numbers, no claims about the viewer.",
+      "why_now": "Adobe says Cyber Monday set a record at $15.6B online, up 9.5% YoY, and Cyber Week hit $48.6B. Deals are still running into the second half of the season. Deloitte's 2026 survey says 79% of respondents expect higher prices and 38% are hunting for more value.",
+      "source": "daily-scan",
+      "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+      "pillar": "spending_traps",
+      "style": "myth",
+      "score": 80,
+      "added": "2026-12-04",
+      "expires": "2026-12-12",
+      "used": "2026-12-04"
     },
     {
       "id": "835c2f68d8",
@@ -460,7 +502,7 @@
       "score": 79,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "f4dcad86f7",
@@ -502,7 +544,7 @@
       "score": 78,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "e893d4dba4",
@@ -656,7 +698,7 @@
       "score": 78,
       "added": "2026-12-03",
       "expires": "2026-12-16",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "3fa2e58423",
@@ -698,7 +740,7 @@
       "score": 78,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "ba9f458b45",
@@ -740,7 +782,7 @@
       "score": 78,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "712e548765",
@@ -813,6 +855,20 @@
       "used": null
     },
     {
+      "id": "ccc7fc7769",
+      "idea": "Where your first $1,000 sits: a 0.39% account vs a high-yield savings account. Hook: Your first ==$1,000== earns $4 a year. Or $47.",
+      "angle": "FDIC national average savings rate is 0.39%. Top high-yield accounts are advertising up to 4.70% APY (APY means the yearly rate with compounding). On $1,000 that's about $4 vs about $47 a year, a $43 gap, which is roughly $0.83 a week. Dry-humour line: it's not a vacation, but it's free. Rule of thumb: park your emergency money where it's earning more than the national average. No bank names and no product picks. Say 'rates are variable'.",
+      "why_now": "Fortune's Dec 3 and Dec 4 rate roundups put top HYSAs at up to 4.70% vs the 0.39% FDIC average. The Fed meets Dec 8 to 9, and banks can change savings rates at any time. Sources disagree on the top rate: Fool says up to 5.00% and Forbes says 5.84%, so use Fortune's 4.70% and say 'up to'.",
+      "source": "daily-scan",
+      "url": "https://fortune.com/article/best-savings-account-rates-12-4-2026/",
+      "pillar": "first_1k",
+      "style": "versus",
+      "score": 78,
+      "added": "2026-12-04",
+      "expires": "2026-12-10",
+      "used": "2026-12-04"
+    },
+    {
       "id": "85c50c5d4c",
       "idea": "A $3,000 raise is $46 a week. Where does it go?",
       "angle": "Example: $3,000 raise, about $2,400 after tax = $46 a week. Send half ($23) to future you: $23 x 52 = $1,196 a year, and the other half is a guilt-free upgrade. Keeps lifestyle creep visible.",
@@ -824,7 +880,7 @@
       "score": 77,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "4a2f8446d0",
@@ -880,7 +936,7 @@
       "score": 76,
       "added": "2026-12-04",
       "expires": "2026-12-14",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "a9c43b10a6",
@@ -922,7 +978,7 @@
       "score": 74,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "6581ce76a2",
@@ -936,7 +992,7 @@
       "score": 74,
       "added": "2026-12-03",
       "expires": "2026-12-20",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "9d0b4e336c",
@@ -950,6 +1006,20 @@
       "score": 74,
       "added": "2026-12-04",
       "expires": "2026-12-24",
+      "used": null
+    },
+    {
+      "id": "c150308c41",
+      "idea": "The Fed headline vs your card balance. Hook: A quarter-point Fed move changes a $5,000 balance by ==$12.50== a year.",
+      "angle": "APR is the yearly price of borrowing. A 0.25-point change on a $5,000 card balance is $5,000 x 0.0025 = $12.50 a year, about $1 a month. At about 20% APR, the same $5,000 costs about $83 a month in interest if the balance never moves. Rule of thumb: your payment habit moves your interest more than the headline does. Do not predict the Fed's direction.",
+      "why_now": "The Fed announces its decision Wednesday Dec 9 after a Dec 8 to 9 meeting, so rate talk will be everywhere this week. Sources conflict on what is expected: BankingPower and others say a quarter-point hike is expected, while Fortune's Dec 4 savings piece says observers don't expect a cut. Keep the post direction-neutral. The roughly 20% card APR figure comes from a lower-quality source, so label it 'say your card is 20%'.",
+      "source": "daily-scan",
+      "url": "https://www.bankingpower.com/news/fed-december-2026-decision-savings-rates/",
+      "pillar": "debt_basics",
+      "style": "countup",
+      "score": 74,
+      "added": "2026-12-04",
+      "expires": "2026-12-10",
       "used": null
     },
     {
@@ -978,7 +1048,7 @@
       "score": 72,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "229f8a1908",
@@ -992,6 +1062,20 @@
       "score": 72,
       "added": "2026-12-03",
       "expires": "2026-12-31",
+      "used": null
+    },
+    {
+      "id": "8e7821468e",
+      "idea": "Guess the number (Threads poll plus carousel): how many Gen Z shoppers plan to use BNPL this holiday? Tie it to 'pay in full' math.",
+      "angle": "Poll: '63% of Gen Z shoppers plan to use BNPL this holiday. Pay-in-four on a $200 gift or one payment from savings?' Math line: 4 x $50 = $200, same total, but 3 of those payments come out of paychecks you haven't earned yet. Rule of thumb: if you can't cover the full $200 today, wait or shrink the gift. Two poll options only.",
+      "why_now": "A Dec 2 Spectrum News report says 63% of Gen Z shoppers are expected to use BNPL this holiday, more than any other generation. It also says more Gen Z shoppers expect to pay in full on a credit card than through BNPL. NerdWallet's 2026 holiday report says slightly more than one-third of holiday shoppers plan to use BNPL. The 63% figure comes from a news summary and I could not verify the original study, so say 'one report says'.",
+      "source": "daily-scan",
+      "url": "https://spectrumlocalnews.com/nys/watertown/news/2026/12/02/buy-now-pay-later-genz",
+      "pillar": "debt_basics",
+      "style": "this-or-that",
+      "score": 71,
+      "added": "2026-12-04",
+      "expires": "2026-12-18",
       "used": null
     },
     {
@@ -1034,7 +1118,7 @@
       "score": 70,
       "added": "2026-12-04",
       "expires": "2027-01-15",
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "1da2888936",
@@ -1079,6 +1163,20 @@
       "used": null
     },
     {
+      "id": "c95a8ab09a",
+      "idea": "Raise math: what a 3% raise is worth per week. Hook: A 3% raise on ==$50,000== is $29 a week.",
+      "angle": "Say your pay is $50,000. 3% is $1,500 a year before tax, about $29 a week. Move half to savings automatically ($750 a year, about $14 a week) before it blends into your spending. Rule of thumb: send half of any raise to future you on day one. Hypothetical salary, labelled as an example.",
+      "why_now": "The November jobs report landed Dec 4. Pre-release forecasts expected wage growth of about 3.0% YoY (Barclays) and 2.9% (Continuum). I could not retrieve the actual November wage figure, so frame this as 'wage growth is running around 3%' and do not cite the actual print. October average hourly earnings were $38.00, up 0.4% on the month.",
+      "source": "daily-scan",
+      "url": "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026",
+      "pillar": "paycheck_math",
+      "style": "notebook",
+      "score": 66,
+      "added": "2026-12-04",
+      "expires": "2026-12-11",
+      "used": null
+    },
+    {
       "id": "2482c97284",
       "idea": "This or that: the $60 group dinner vs the gift fund. Use a 'loud budgeting' text to say no without guilt.",
       "angle": "Say a $60 dinner is [-$60]. The same $60 covers 1 gift at $50 plus $10 of wrapping and shipping. Show the script: 'Can't do dinner this month, saving the extra cash.' Verdict: one yes and one no still add up to a plan. Send this to the friend who always picks the pricey place.",
@@ -1118,7 +1216,7 @@
       "score": null,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "0899d4207e",
@@ -1384,7 +1482,7 @@
       "score": null,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     },
     {
       "id": "55bb4fffd8",
@@ -1398,8 +1496,8 @@
       "score": null,
       "added": "2026-12-03",
       "expires": null,
-      "used": null
+      "used": "2026-12-04"
     }
   ],
-  "refreshed": "2026-12-04T00:02:29.287551-05:00"
+  "refreshed": "2026-12-04T11:34:35.082289-05:00"
 }

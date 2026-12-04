@@ -4,16 +4,28 @@
   "scheduled_at": "2026-12-06T15:03:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Where does your money leak the most?",
+  "text": "Which leaks more? $60 a month on delivery is $720 a year. $45 a month on subscriptions is $540.\n\nWhich one's bigger in your life?",
   "topic_tag": "Money Tips",
   "poll": [
     "Food delivery",
-    "Subscriptions"
+    "Subscriptions",
+    "Something else"
   ],
   "humanizer": {
     "score": 71,
     "verdict": "FAIL"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 4.1,
+    "pass": false,
+    "notes": [
+      "'Where does your money leak the most?' has no number and no baseline. Add '$60 a month on delivery is $720 a year.'",
+      "Two options leave out most people. Add 'Something else'.",
+      "Give both options a yearly cost so the vote feels like math, not trivia."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

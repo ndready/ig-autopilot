@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-14T19:47:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Starting your first job? Skip the 10-step plan.\n\nOne habit: $50 a week to savings. $50 x 20 weeks = $1,000.\n\nOpen your bank app and set the transfer today. Send this to the friend who just got their first paycheck.",
+  "text": "Your first $1,000 is 20 weeks away.\n\n$50 a week x 20 weeks = $1,000. That's about $217 a month.\n\nNo 10-step plan. One transfer.\n\nOpen your bank app and set it up today. Send this to the friend who just got their first paycheck and has no plan.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.6,
+    "overall": 7.5,
     "pass": false,
     "notes": [
-      "Math is right ($50 x 20 = $1,000). Show it as '$50 x 20 weeks = $1,000' so a sound-off reader can follow.",
-      "No action and no send line. Add 'Open your bank app and set the transfer today. Send this to the friend who just got their first paycheck.'",
-      "'Skip the 10-step plan' is a good contrast. Keep it."
+      "'Skip the 10-step plan' is a loose contrast. Use the number: 'Your first $1,000 is 20 weeks away.'",
+      "$50 a week is about $217 a month. Say so, so the reader can judge if it fits a first paycheck.",
+      "The friend line is vague. Write 'Send this to the friend who just got their first paycheck and has no plan.'"
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-14-1947-starting-your-first-job.jpg",
-  "card": "First job? One habit beats ==ten== plans."
+  "card": "First job? One habit beats ==ten== plans.",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

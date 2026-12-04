@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "time": "21:07",
+  "scheduled_at": "2026-12-06T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Six gifts at $25 is $150. Six at $100 is $600. That's a $450 gap.\n\nA gift you can afford beats one you're paying off in January. They'll like both. Only one shows up on a bill.\n\nOpen your notes app, list your gift people and write a $ next to each.\n\nSend this to the friend who overspends on gifts.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 100,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "The math is right (6 x $25 = $150, 6 x $100 = $600, gap $450). Strong hook.",
+      "No action today. Add 'Open your notes app, list your gift people and write a $ next to each.'",
+      "Add a named send line: 'Send this to the friend who overspends on gifts.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-06-2107-a-25-gift-you-can-afford.jpg",
+  "card": "A $25 gift beats a $100 gift on ==January's== bill",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-07",
+  "time": "19:30",
+  "format": "reel",
+  "trial": null,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": 13,
+  "topic": "Receipt check: the 4 payments of $50 that run into January. Show that ",
+  "angle": "Say you buy a $200 gift today on a 4-pay plan. That's 4 x $50 = $200, paid every 2 weeks: Dec 4, Dec 18, Jan 1, Jan 15. Two of the four payments land after Christmas. Add a second $200 gift and January starts with $100 already spoken for. Rule of thumb: if the last payment lands after the holiday, it's January's bill, not a December gift. Close with 'Send this to your BNPL buddy'.",
+  "hook": "Buy a $200 gift today. $100 is ==January's== bill",
+  "source": "daily-scan",
+  "why_now": "The College Investor's November 2026 survey found 38% of Americans are still paying off something from last holiday season, and 21% are on BNPL for it. A CouponFollow survey published Dec 2 found 36% used BNPL for gifts they couldn't comfortably afford. Forbes reports a record projected $21.3B of BNPL holiday spend. The 4-pay schedule is a hypothetical, not from the sources.",
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Buy a $200 gift today. $100 is ==January's== bill",
+      "score": 86
+    },
+    {
+      "formula": 12,
+      "text": "\"It's just $50.\" Four of them is ==$200==",
+      "score": 72
+    },
+    {
+      "formula": 19,
+      "text": "Check this before ==Dec 25==, or January pays",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you split gifts in four, ==January== pays half",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the last payment ==lands== after Christmas",
+      "score": 64
+    }
+  ],
+  "caption": "Buy a $200 gift today. $100 of it is January's bill.\nBuy now, pay later in 4 payments of $50, bought Dec 7: two land after Christmas. Add a second gift and January owes $200. Example schedule, plans vary.\nSend this to the friend who says 'it's just four easy payments.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 9,
+    "numbers": 14,
+    "humanizer": 94,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the rule 'each $50 payment after December 25 is January's' is wrong. A payment dated Dec 26-31 is still December's. Your own schedule (Dec 21, Jan 4) never hits that gap, but the rule would mislead. Rewrite beats 5 and 6 and the checklist as 'Find payments dated in January. Each one is January's bill.' Or keep the Dec 25 framing and say 'lands after Christmas', not 'January's bill'.",
+      "Beat 4: 'Now add a second $200 gift. January owes $200.' This only works if gift two is bought the same day on the same 4-pay plan, and the script never says so. Write 'Add a second $200 gift, same day, same plan. January owes 2 x $100 = $200.' That puts units on every line, as the playbook asks. It also fixes the brief, whose '$100 already spoken for' figure is wrong for two gifts.",
+      "Checklist slide: 'Each one is January's bill' is a conclusion, not an action. The third item should be the second action, kept as one tap: 'Add up the January ones' or 'Set a $50 reminder for Jan 4'. It should also name the screen: 'Open your pay-later app, tap Upcoming payments'. That matches the under-10-minute, name-the-screen test in the playbook.",
+      "Stakes: $100 to $200 is relatable but small, and nothing here scales it. Add one line to the stakes beat or caption: 'Four gifts at $200 on this plan is $400 of January's bill'. Don't cite the survey stats as facts about the viewer. If you use one, label it, e.g. 'One Dec 2 survey: 36% used BNPL for gifts they couldn't comfortably afford'.",
+      "Visuals: the two `split` beats (3 and 4) run back to back, and the `count` layout opens and closes the reel. Swap beat 4 for `bars` ($200 owed vs $220 left, or $200 vs $20 still yours), or make the closing beat a `checklist`/rule card. Then the last frame shows the rule 'Last payment after the holiday = January's bill', not a repeat of the $100 from beat 1.",
+      "Shareability: the send line is fine but generic. Use the brief's sharper version, 'Send this to your BNPL buddy', or make it specific: 'Send this to the friend who's buying gift number three on 4 easy payments.' Add a dry line near the end, e.g. 'Easy payments. Hard January.', in the final beat's voiceover so it lands before the CTA."
+    ]
+  },
+  "scheduled_at": "2026-12-07T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 13",
+  "beats": [
+    {
+      "line": "Buy a $200 gift today, and $100 of it is January's bill. That's buy now, pay later: four payments of $50.",
+      "text": "Buy a $200 gift today. $100 is ==January's== bill",
+      "label": "receipt check",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "of a $200 gift is ==January's== bill"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you buy December 7, and your plan bills every two weeks. Here's the receipt. Four payments, $200 total.",
+      "text": "4 payments of ==$50==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$200== gift, bought Dec 7",
+        "items": [
+          [
+            "Dec 7",
+            "[-$50]"
+          ],
+          [
+            "Dec 21",
+            "[-$50]"
+          ],
+          [
+            "Jan 4",
+            "[-$50]"
+          ],
+          [
+            "Jan 18",
+            "[-$50]"
+          ]
+        ],
+        "total": [
+          "4 x $50",
+          "[-$200]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Christmas is December 25. Only two payments land before it. The other two, $100, hit in January.",
+      "text": "Half lands after ==Christmas==",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$200== gift, split by Dec 25",
+        "items": [
+          [
+            "Paid by Dec 25",
+            "$100"
+          ],
+          [
+            "Owed in January",
+            "$100"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Now add a second $200 gift. January owes $200. Say you've got $220 left after bills. That leaves $20. Easy payments, hard January.",
+      "text": "$200 of your $220 is ==gone==",
+      "label": "the stakes",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$220== left in January",
+        "items": [
+          [
+            "Already owed",
+            "$200"
+          ],
+          [
+            "Still yours",
+            "$20"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your pay-later app. Find payments dated after December 25.",
+      "text": "Do this ==tonight==",
+      "label": "under 10 minutes",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you buy gift two",
+        "items": [
+          "Open your pay-later app",
+          "Find payments dated after Dec 25",
+          "Each one is January's bill"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: each $50 payment after December 25 is January's. Send this to the friend who says it's just four easy payments.",
+      "text": "After Dec 25, each ==$50== is January's",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "January's bill from one ==$200== gift"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "$100 of it is ==January's==",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 47.827
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T21:30:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 2,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

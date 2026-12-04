@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-08",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Card at 24% vs savings at 4%",
+  "angle": "$1,000 owed at 24% costs about $240 a year while $1,000 saved at 4% earns $40, a $200 gap.",
+  "pillar": "debt_basics",
+  "score": 78,
+  "hook_formula": 17,
+  "hook": "Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap",
+      "score": 88
+    },
+    {
+      "formula": 22,
+      "text": "Savings at 4% won't beat a ==24%== card",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "Got savings and a card balance? ==Watch== this",
+      "score": 68
+    },
+    {
+      "formula": 12,
+      "text": "\"My savings are safe.\" ==Not== next to 24%",
+      "score": 64
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what a ==24% card== does",
+      "score": 62
+    }
+  ],
+  "caption": "Owe $1,000 at 24%, save $1,000 at 4%: a $200 gap.\nA year of 24% on $1,000 owed costs about $240. A year of 4% on $1,000 saved earns about $40. That's $200 a year, about $17 a month, if both piles stay $1,000.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 10,
+    "numbers": 20,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Hook and beat 1 on-screen text: \"Owe $1,000 at 24%, save $1,000 at 4%: $200 gap\" gives the $200 no unit. The playbook says to stop doing that. Write \"...: a $200-a-year gap\", or cut to \"$1,000 owed at 24% costs $200 a year more than 4% earns\".",
+      "Beat 3 line: \"It's already on your card statement, just in small print.\" This is vague and not quite true, because a statement shows the interest charged, not the net gap. Replace it with a plain, true line: \"That's about $17 a month leaving your pocket. Your card statement shows the $20 side of it.\" The simpler fix is \"That's about $17 a month, gone quietly.\" Better still, merge beats 2 and 3, since the $17 count repeats the same math.",
+      "Beat 4 (\"$2,000 over ten years\") assumes simple interest and a flat balance, and that is never said. A card balance left alone compounds, so the real number would be bigger. Add the caveat in one short phrase: \"Same $1,000, no compounding: $2,000 in ten years.\" That keeps the figure honest and stops anyone from checking it and finding it off.",
+      "Beat 5 example splits the $1,000 in half ($500 saved, $500 to the card, $100 a year). The math is right, but it is a weak, fiddly story, and this audience has no emergency fund, so draining savings is risky. Show one clean contrast instead: \"Pay the full $1,000 and you stop $240 of interest, give up $40 of earnings, and net $200.\" Add a dry line such as \"Keep a small cushion first.\"",
+      "The final beat packs in two actions (open the card app, send this to a friend), a 4-item checklist, and \"20% gap x $1,000 = $200\", where \"20% gap\" is unexplained jargon. Cut it to one action: \"Open your card app and find the APR.\" Make the remembered rule numeric, e.g. \"Card rate minus savings rate, x balance = yearly cost\", and put the 'send this to the friend with a card balance and savings' line in the voiceover and caption only."
+    ]
+  },
+  "scheduled_at": "2026-12-08T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 30",
+  "beats": [
+    {
+      "line": "Owe $1,000 at 24%, save $1,000 at 4%: a $200 gap. Say you owe $1,000 on a card and have $1,000 saved. Two rates, two piles.",
+      "text": "Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap",
+      "label": "this or that",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "owe on card",
+          "value": "24%",
+          "note": "on $1,000 you owe"
+        },
+        "right": {
+          "label": "saved",
+          "value": "4%",
+          "note": "on $1,000 you saved"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A year of 24% on $1,000 owed costs $240. A year of 4% on $1,000 saved earns $40.",
+      "text": "$240 out, $40 in",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$1,000== year",
+        "items": [
+          [
+            "Owed on card",
+            "$1,000"
+          ],
+          [
+            "Saved",
+            "$1,000"
+          ],
+          [
+            "Card interest, 24%",
+            "[-$240]"
+          ],
+          [
+            "Savings interest, 4%",
+            "[+$40]"
+          ]
+        ],
+        "total": [
+          "Net, one year",
+          "[-$200]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Net, that's $200 a year, about $17 a month. It's already on your card statement, just in small print.",
+      "text": "$200 a year is about $17 a month",
+      "label": "per month",
+      "visual": {
+        "type": "count",
+        "number": "$17",
+        "label": "about a month, from ==$200== a year"
+      },
+      "cta": false
+    },
+    {
+      "line": "If both piles stay $1,000, it's $2,000 over ten years.",
+      "text": "$2,000 over ten years",
+      "label": "ten years",
+      "visual": {
+        "type": "bars",
+        "title": "The gap if both piles ==stay== $1,000",
+        "items": [
+          [
+            "1 year",
+            "$200"
+          ],
+          [
+            "5 years",
+            "$1,000"
+          ],
+          [
+            "10 years",
+            "$2,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Example: keep $500 saved, send $500 at the card. That trims the gap by $100 a year.",
+      "text": "Move $500, gain $100 a year",
+      "label": "just an example",
+      "visual": {
+        "type": "flip",
+        "myth": "Leave the whole $1,000 sitting at 4%",
+        "fact": "Move $500 to the card, gain $100 a year",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your card app and find the APR, your yearly rate. Send this to the friend with savings and a card balance.",
+      "text": "Rate above savings? You pay the gap",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your card app",
+          "Find the APR (under 2 min)",
+          "Compare it to your savings rate",
+          "20% gap x $1,000 = $200"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap",
+  "cover_sub": "the math in 30 seconds",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 49.384
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T20:30:00-05:00",
+    "status": "queued"
+  }
+}

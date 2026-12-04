@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-10",
+  "time": "17:33",
+  "scheduled_at": "2026-12-10T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "A $7 lunch looks like nothing. Three a week is $1,092 a year, or $10,920 in 10 years. ($7 x 3 x 52.)\n\nThe sandwich is fine. The math isn't. Pack just one and $364 a year stays yours.\n\nOpen your notes app and pick which day. Send this to the friend who 'only' buys lunch.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 8,
+    "pass": false,
+    "notes": [
+      "Math is correct: $7 x 3 x 52 = $1,092, and one lunch a week is $7 x 52 = $364.",
+      "Stakes are modest and the lunch angle is common. Add the 10-year total ($10,920) to make it feel bigger.",
+      "Add a dry line so it doesn't read like a lecture: 'The sandwich is fine. The math isn't.'"
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-10-1733-a-7-lunch-3-days-a-week.jpg",
+  "card": "$7 lunch x 3 a week: ==$1,092== a year",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-05",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 2,
+  "topic": "Free shipping trap",
+  "angle": "Adding $15 to save $7 on shipping costs you $8 more. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Stop spending $15 to save $7 on shipping.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Stop spending $15 to save $7 on shipping.",
+      "score": 84
+    },
+    {
+      "formula": 17,
+      "text": "$7 shipping vs $15 add-on: the $8 gap",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"It's free shipping.\" Not when you add $15.",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you free shipping can cost $8.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to just pay the $7 shipping.",
+      "score": 61
+    }
+  ],
+  "caption": "Stop spending $15 to save $7 on shipping.\nSay your cart's $35 and you add $15 to hit $50. Paying the $7 is $42, so free shipping costs you $8. Once a month, that's $96 a year.\nSend this to the friend who always adds one more thing to the cart.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.4,
+    "hook_words": 8,
+    "numbers": 14,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Stakes are the weak spot. The $96 a year rests on an unsourced 'once a month' and still feels small. Reframe around a bigger, honest frame, e.g. 'Say you hit a free-shipping threshold 2 times a month: $8 x 24 = $192 a year'. Keep it hypothetical. Put the yearly figure in the hook or the first beat, per the playbook ('lead with the yearly cost').",
+      "Beat 4 line: 'Once a month, that's $96 a year.' It never says what happens once a month, and the playbook says to name the baseline. Write: 'Say you do this once a month. $8 x 12 = $96 a year.' Put the units on every line so a sound-off viewer can follow the math.",
+      "The rule is vague. 'If it's not on your list, pay the $7' has no number, and the playbook wants a saveable rule with one. Replace it with 'If the add-on costs more than the shipping, pay the shipping.' Use that as the final on-screen text: 'Add-on over $7? Pay the $7.' Then trim the checklist to match that single rule.",
+      "Beat 1 and beat 6 have no visual, so the cover is only text. Beat 1: open on a split or a count showing '$15 to save $7' (two big numbers, one crossed out) so the hook reads in one second with the sound off. Beat 6: show a small before/after, '$50 vs $42', or a count of '$8 kept', instead of a plain line.",
+      "Beat 3's voice line packs five numbers into one breath: 'you're out $42... $50... saved $7... spent $15... $8 worse'. Cut it to: 'Pay shipping: $42. Chase free: $50. Free cost you $8 more.' The versus visual already carries the rest. Also add one calm caveat: 'If you needed the candle anyway, that's different.' It removes the shaming feel and makes the rule more credible."
+    ]
+  },
+  "scheduled_at": "2026-12-05T19:30:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "lime",
+  "page": "page 09",
+  "beats": [
+    {
+      "line": "Stop spending $15 to save $7 on shipping. Say your cart's $35 and free shipping starts at $50.",
+      "text": "Stop spending $15 to save ==$7== on shipping",
+      "label": "the trap",
+      "cta": false
+    },
+    {
+      "line": "Shipping's $7. But add $15 and it's free. So you toss in a candle and socks.",
+      "text": "The cart grows to $50",
+      "label": "the cart",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$50== free shipping cart",
+        "items": [
+          [
+            "Phone case",
+            "[-$35]"
+          ],
+          [
+            "Candle",
+            "[-$9]"
+          ],
+          [
+            "Socks",
+            "[-$6]"
+          ],
+          [
+            "Shipping",
+            "$0"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$50]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay shipping, you're out $42. Chase free, you're out $50. You saved $7 and spent $15. That's $8 worse.",
+      "text": "$42 vs $50",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "pay shipping",
+          "value": "$42",
+          "note": "just what you needed"
+        },
+        "right": {
+          "label": "chase free",
+          "value": "$50",
+          "note": "$15 you didn't plan"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Once a month, that's $96 a year. Free shipping, expensive socks.",
+      "text": "$8 a month is $96",
+      "label": "a year of it",
+      "visual": {
+        "type": "count",
+        "number": "$96",
+        "label": "a year from one ==$8== slip a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "The rule: if it's not on your list, pay the $7.",
+      "text": "Not on your list? Skip it",
+      "label": "the rule",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you add to cart",
+        "items": [
+          "Is it on my list?",
+          "No? Skip it.",
+          "Pay the $7."
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Free shipping that costs you $8 isn't free. Send this to the friend who always adds one more thing to the cart.",
+      "text": "Pay the ==$7==. Keep the $8.",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Stop spending $15 to save ==$7== on shipping",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 37.843
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T21:30:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (topic too small)"
+}

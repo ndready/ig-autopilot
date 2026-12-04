@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-06T11:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Do you know what percent of your take-home pay goes to rent?\n\nGuess first, then do the math and tell me how close you were.",
+  "text": "Say rent is $1,200 and take-home is $3,000. That's 40% of your pay gone before groceries.\n\nRent / take-home. Open your calculator and run yours.\n\nWhat's your percent?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 4.5,
+    "pass": false,
+    "notes": [
+      "'Do you know what percent...' is a yes/no opener, which the hook rules ban. Open with the number: 'Rent is $1,200. Take-home is $3,000. That's 40%.'",
+      "No worked example. Show the division, rent / take-home.",
+      "The action is buried. Say 'Open your calculator and run yours.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

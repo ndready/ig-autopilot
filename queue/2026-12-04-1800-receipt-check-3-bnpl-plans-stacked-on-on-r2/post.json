@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-04",
+  "time": "18:00",
+  "format": "reel",
+  "trial": null,
+  "pillar": "guilt_free",
+  "style": "receipt",
+  "hook_formula": 17,
+  "topic": "Receipt check: 3 BNPL plans stacked on one paycheck. Hook: 4 payments ",
+  "angle": "Say you split three Cyber Week buys into pay-in-four: $200 order (4 x $50), $120 order (4 x $30), $100 order (4 x $25). Each round costs $105 (3 plans), so $420 total. After the first round you still owe $315 over 3 more rounds. If rounds land every 2 weeks, that's about $53 a week. Rule of thumb: add up every plan's next payment before you add another.",
+  "hook": "3 BNPL plans vs 1 paycheck: 4 payments of ==$105==",
+  "source": "daily-scan",
+  "why_now": "Adobe reported on Dec 1 that BNPL hit an all-time high on Cyber Monday at $1.10B online, up 6.0% YoY. A Dec 2 local news report says 63% of Gen Z shoppers are expected to use BNPL this holiday. One lower-quality source says standard pay-in-four Cyber Monday purchases have a second installment around Dec 14. Plans vary by provider, so say 'check your app' rather than stating a date as fact.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "3 BNPL plans vs 1 paycheck: 4 payments of ==$105==",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "\"Only $50\" is wrong. 3 plans cost ==$105== a round",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "If you've got 3 BNPL plans, watch ==$105==",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you BNPL plans ==stack==: $105 a round",
+      "score": 74
+    },
+    {
+      "formula": 6,
+      "text": "The BNPL receipt: ==$420== across 3 Cyber Week buys",
+      "score": 76
+    }
+  ],
+  "caption": "3 BNPL plans vs 1 paycheck: 4 payments of $105.\nSay you split $420 of Cyber Week buys into pay-in-four. Each round is $105, about $53 a week if rounds land every 2 weeks. Check your app for real dates.\nSend this to the friend who says it's only four payments of $50.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 10,
+    "numbers": 15,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Define BNPL in beat 1 or 2. Nobody says 'BNPL' out loud, and the playbook says to define jargon the first time it appears. Rewrite beat 2's line as: 'Say you split three Cyber Week buys with buy now, pay later: $200, $120 and $100. Each is four payments.' Do the same for 'pay-in-four' and 'round'. Say 'every two weeks' once, early, so 'round' is clear.",
+      "The hook 'vs 1 paycheck: 4 payments of $105' is a 10-word string of abstractions. A tired thumb has to decode it. Try 'Three $50-ish payments are really $105 every 2 weeks'. Or lead with the total: '$420 of Cyber Week buys, $105 due at once'. The 'Receipt check' framing from the brief is stronger than the rewrite, so keep it somewhere visible.",
+      "Beat 6 crams too much into one beat. It has the rule, 'three plans means $105, not $50', the send line, and a 3-item checklist with a CTA. The playbook says one action per beat. Cut the voice line to: 'Rule: add up every next payment first.' Put the 'Send this to the friend who says it's only four payments of $50' line as the last short beat, or only in the caption. Keep the checklist to the one action 'Open each BNPL app and add the next payments'.",
+      "The stakes feel small ($420 total, $105 a round). Anchor the baseline so the number lands. Use something like: 'Say you take home $2,800 a month. That's $210 a month, or about 7.5% of pay, gone for 6 weeks before rent.' Don't invent a stat. Alternatively, frame it as 'about $53 a week of your pay is already spoken for', which beat 5 half does.",
+      "Beat 4 says 'After round one you've paid $105'. Pay-in-four usually charges the first payment at checkout, so say that, with a 'check your app' caveat. A line like 'The first $105 hits at checkout. Three more rounds follow' makes the $315 bar clearer. Also give the $53 a week line its baseline: '$105 every 2 weeks is about $53 a week'. The visual set is varied, but the two 'count' cards in beats 3 and 5 look alike. Make beat 5 a split or timeline of 4 rounds instead."
+    ]
+  },
+  "scheduled_at": "2026-12-04T18:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 06",
+  "beats": [
+    {
+      "line": "Three BNPL plans versus one paycheck: four payments of $105. Receipt check.",
+      "text": "3 BNPL plans vs 1 paycheck: 4 payments of ==$105==",
+      "label": "receipt check",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Say you split three Cyber Week buys: $200, $120 and $100. Each one is four easy payments.",
+      "text": "3 buys, 3 plans",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Cyber Week, ==3== plans",
+        "items": [
+          [
+            "$200 order, 4 x $50",
+            "[-$50]"
+          ],
+          [
+            "$120 order, 4 x $30",
+            "[-$30]"
+          ],
+          [
+            "$100 order, 4 x $25",
+            "[-$25]"
+          ]
+        ],
+        "total": [
+          "Due each round",
+          "[-$105]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Alone, each looks small. $50, $30 and $25. Stacked, they land together: $105 a round.",
+      "text": "Stacked: ==$105== a round",
+      "label": "the stack",
+      "visual": {
+        "type": "count",
+        "number": "$105",
+        "label": "due every round, not ==$50=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Four rounds is $420. After round one, you've paid $105 and still owe $315.",
+      "text": "$315 still owed",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "After round ==1== of 4",
+        "items": [
+          [
+            "Paid so far",
+            "$105"
+          ],
+          [
+            "Still owed",
+            "$315"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "If rounds land every two weeks, that's about $53 a week. Check your app for real dates.",
+      "text": "About $53 a week",
+      "label": "per week",
+      "visual": {
+        "type": "count",
+        "number": "$53",
+        "label": "a week if rounds land every ==2 weeks=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: add up every plan's next payment first. Three plans means $105, not $50. Send this to the friend who says it's only four payments of $50.",
+      "text": "Add up next payments first",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before plan ==#4==",
+        "items": [
+          "Open each BNPL app",
+          "Add every next payment",
+          "Compare to what's left"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "3 BNPL plans vs 1 paycheck: 4 payments of ==$105==",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.147
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-04T20:00:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 2
+}

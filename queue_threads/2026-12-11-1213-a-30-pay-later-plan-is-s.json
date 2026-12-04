@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T12:13:00-05:00",
   "pillar": "take",
   "hook_formula": 3,
-  "text": "A $30 pay-later plan is still a debt.\n\nIt's small. It's also due. Say it's 4 payments of $7.50, 2 weeks apart. Three plans like that is $22.50 due every 2 weeks.\n\nOpen your bank app and count your pay-later plans.",
+  "text": "Three $30 pay-later plans are $90 of debt.\n\nSay each one is 4 payments of $7.50, two weeks apart, all starting this week. That's $22.50 leaving your account 4 times, $90 total.\n\nSmall debt is still debt. It's just quieter.\n\nOpen your bank app and count your pay-later plans.",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.1,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "'Nobody tells you' is an unsourced claim and a stale opener. Open with the fact: 'A $30 pay-later plan is still a debt.'",
-      "There's no worked example. Add 4 payments of $7.50, then three plans at $22.50 every 2 weeks.",
-      "'It's small. It's also due.' is a good dry line. Keep it."
+      "Hook 'A $30 pay-later plan is still a debt.' is flat. Lead with the total: 'Three $30 pay-later plans are $90 of debt.'",
+      "'$22.50 due every 2 weeks' never says how long it lasts. Write 'comes out 4 times, $90 total'.",
+      "No reason to send it. Add a dry line like 'Small debt is still debt. It's just quieter.'"
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-1213-a-30-pay-later-plan-is-s.jpg",
-  "card": "A $30 'pay later' plan is still ==debt==."
+  "card": "A $30 'pay later' plan is still ==debt==.",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

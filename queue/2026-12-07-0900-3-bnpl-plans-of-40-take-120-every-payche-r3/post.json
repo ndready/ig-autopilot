@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-07",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "3 BNPL plans of $40 take $120 every paycheck",
+  "angle": "3 plans x 4 payments x $40 = $480 owed. Every 2 weeks, $120 leaves before you see it, for 6 weeks. Receipt of the 3 plans with a total. Send to your BNPL buddy.",
+  "hook": "3 pay-later plans of $40 take ==$120== every paycheck",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "3 pay-later plans of $40 take ==$120== every paycheck",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "Small payments aren't small. 3 plans is ==$480==",
+      "score": 77
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you pay-later stacks to ==$120== a paycheck",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you have ==3== pay-later plans, watch this",
+      "score": 68
+    },
+    {
+      "formula": 19,
+      "text": "Check your pay-later apps before ==payday==",
+      "score": 63
+    }
+  ],
+  "caption": "3 pay-later plans of $40 take $120 every paycheck.\nThree $160 buys, four $40 payments each. That's $480 out of your pay in six weeks, if you're paid every two weeks.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.7,
+    "hook_words": 9,
+    "numbers": 13,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Stakes are weak. $480 over 6 weeks reads as small, and beats 4 and 5 both say '$120 gone before you see it'. Replace beat 5 ('the twist', which has no twist) with a hypothetical yearly figure: 'Say you restart three new plans every 6 weeks. That's about $4,160 a year.' ($480 x ~8.7 cycles). Label it clearly as 'say you...'.",
+      "Accuracy: 'with no interest' (beat 5) and 'every paycheck' (hook) overstate. Not every pay-later plan is interest-free, and late fees exist. The $120 hits only 4 paychecks, not forever. Write 'on interest-free plans, $120 leaves 4 paychecks in a row', and keep the 'paid every two weeks' baseline near the hook. The week 0 payment also lands at checkout, not payday, so add 'Say checkout lands on payday.'",
+      "Jargon and term drift: beat 6 and the CTA say 'BNPL' ('Open each BNPL app', 'BNPL buddy') while the hook and beats 1-5 say 'pay-later'. Pick one plain term. Use 'pay-later' everywhere and drop 'BNPL'.",
+      "One action per beat: the voice line in beat 6 says only 'write down the next four due dates', but the checklist shows 3 items, including 'Add up the next 6 weeks'. Cut the checklist to 'Open each pay-later app', 'Write each due date', and say 'Total what's due before your next payday.' Or make it one beat, one action, and name the screen in the line.",
+      "The closing rule is weak and not saveable: 'Plans x $40 = paycheck hit' only works if every plan is $40. Use a general rule with a number: 'Add every pay-later payment due before payday. Subtract it from your paycheck first.' The send line should name a person: 'Send this to the friend who says it's just four payments of $40.'"
+    ]
+  },
+  "scheduled_at": "2026-12-07T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 12",
+  "beats": [
+    {
+      "line": "Three buy now, pay later plans of $40 take $120 every paycheck. Say you're paid every two weeks.",
+      "text": "3 pay-later plans of $40 take ==$120== every paycheck",
+      "label": "three plans",
+      "visual": {
+        "type": "receipt",
+        "title": "Buy now, pay later: ==3== plans",
+        "items": [
+          [
+            "Shoes, 1 of 4",
+            "[-$40]"
+          ],
+          [
+            "Jacket, 1 of 4",
+            "[-$40]"
+          ],
+          [
+            "Gift, 1 of 4",
+            "[-$40]"
+          ]
+        ],
+        "total": [
+          "Every paycheck",
+          "[-$120]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say they're shoes, a jacket and a gift. Each is $160, paid in four $40 chunks.",
+      "text": "Each ==$160== item feels like $40",
+      "label": "the setup",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "price tag",
+          "value": "$160",
+          "note": "per item"
+        },
+        "right": {
+          "label": "at checkout",
+          "value": "$40",
+          "note": "first of four"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Payments hit at checkout, then weeks two, four and six. Three plans times four times $40 is $480.",
+      "text": "3 x 4 x $40 = ==$480==",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "==Paid== so far",
+        "items": [
+          [
+            "Week 0",
+            "$120"
+          ],
+          [
+            "Week 2",
+            "$240"
+          ],
+          [
+            "Week 4",
+            "$360"
+          ],
+          [
+            "Week 6",
+            "$480"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "On a $1,400 paycheck, $120 leaves first. That's about 9%, before groceries.",
+      "text": "About ==9%== gone before you see it",
+      "label": "the bite",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$1,400== paycheck",
+        "items": [
+          [
+            "Pay-later plans",
+            "$120"
+          ],
+          [
+            "Left to spend",
+            "$1,280"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Four paychecks in a row, $120 is gone before you see it. That's $480 spoken for, with no interest.",
+      "text": "==$480== spoken for in 6 weeks",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$480",
+        "label": "gone from ==4 paychecks==, no interest"
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open each pay-later app and write down the next four due dates.",
+      "text": "Find your next ==4 due dates==",
+      "label": "10 minutes",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open each BNPL app",
+          "Write down each due date",
+          "Add up the next 6 weeks"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: plans times payment is your paycheck hit. Three times $40 is $120. Send this to your BNPL buddy.",
+      "text": "Plans x $40 = ==paycheck hit==",
+      "label": "remember",
+      "visual": null,
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "3 pay-later plans of $40 take ==$120== every paycheck",
+  "cover_sub": "the receipt, line by line",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 50.692
+  },
+  "regen_tries": 3
+}

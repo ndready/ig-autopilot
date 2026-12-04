@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-06T22:03:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Your future self isn't mad about the $4 coffee.\n\nYour future self is mad about the \"I'll start saving Monday\" that's been running since March.",
+  "text": "'I'll start saving Monday' has been running since March.\n\nSay that's about 26 weeks. At $25 a week, that's $650 you didn't save.\n\nOpen your bank app and set a $25 weekly transfer. Today counts as Monday.\n\nWhat's your weekly number?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5,
+    "pass": false,
+    "notes": [
+      "No worked number for the 'since March' line. Add: 'About 26 weeks x $25 = $650 not saved.'",
+      "No action. Add: 'Open your bank app and set a $25 weekly transfer.'",
+      "The 'future self' framing is a common line. The dry 'running since March' joke is the fresh part."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-07T18:37:00-05:00",
   "pillar": "take",
   "hook_formula": 20,
-  "text": "Carrying a card balance isn't a moral failing.\n\nNot knowing the number is the expensive part. Start by looking at it.",
+  "text": "Carrying a card balance isn't a moral failing.\n\nBut say it's $2,000 at 24%. That's about $40 a month in interest, whether you look or not.\n\nOpen your card app and write down your balance. Just the number.",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "FAIL"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "'Not knowing the number is the expensive part' names no number. Work one: 'Say it's $2,000 at 24%. That's about $40 a month in interest.'",
+      "'Start by looking at it' is vague. Write 'Open your card app and write down your balance. Just the number.'",
+      "The empathy line is good and on voice. Keep the first sentence."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

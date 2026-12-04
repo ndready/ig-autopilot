@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "time": "09:37",
+  "scheduled_at": "2026-12-06T09:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Two cards, one month: $4.50 in interest versus $30.\n\nSay it's $300 at 18% APR and $1,500 at 24% APR. APR is the yearly price of borrowing. $300 x 18% / 12 = $4.50. $1,500 x 24% / 12 = $30.\n\nOpen your card apps and find each APR. Which one's higher?",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "The hook 'Say you have two cards' is a setup. Lead with the gap: 'Two cards, one month: $4.50 interest versus $30.'",
+      "The post teaches two ideas (what APR is, and which card to pay first). Keep the gap and cut the payoff-order implication, which drifts toward advice.",
+      "The math is right ($300 x 18% / 12 = $4.50, $1,500 x 24% / 12 = $30). Show it on the line."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-06-0937-say-you-have-two-cards-3.jpg",
+  "card": "Pick the debt plan you'll still use in ==March==",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

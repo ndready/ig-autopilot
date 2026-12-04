@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "time": "07:13",
+  "scheduled_at": "2026-12-05T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "A 5-minute Friday check beats a monthly panic.\n\nSay payday is 7 days away and you've got $85 left. That's about $12 a day, and you know it before the weekend.\n\nOpen your bank app and find that one number.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "No $ figure anywhere. Add 'Say payday is 7 days away and you've got $85 left, about $12 a day.'",
+      "Two actions in one post: check the number and set a reminder. Keep only the check.",
+      "'beats a monthly panic' is a claim with no support. The worked $ example now backs it up."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-05-0713-a-5-minute-friday-check.jpg",
+  "card": "Check once a week. ==5 minutes==, not nightly",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

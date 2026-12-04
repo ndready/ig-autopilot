@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-09",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Overdraft turns a coffee into $39",
+  "angle": "Say your bank charges a $35 overdraft fee: a $4 coffee costs $39, so set a low-balance alert.",
+  "pillar": "spending_traps",
+  "score": 74,
+  "hook_formula": 18,
+  "hook": "This $4 coffee cost ==$39==. Here's how.",
+  "style": "receipt",
+  "source": "evergreen",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "This $4 coffee cost ==$39==. Here's how.",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"It's just $4.\" It can cost ==$39==.",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a $4 coffee can cost ==$39==.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "A $4 coffee isn't $4 when you're ==overdrawn==",
+      "score": 69
+    },
+    {
+      "formula": 19,
+      "text": "Set this alert before a $4 coffee costs ==$39==",
+      "score": 66
+    }
+  ],
+  "caption": "This $4 coffee cost $39. Here's how.\nSay you've opted in to overdraft coverage and your bank charges a $35 fee. One overdraft a month is $39 x 12 = $468 a year. Your bank's fee may differ.\nSend this to the friend who says it's only $4.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.2,
+    "hook_words": 7,
+    "numbers": 16,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Final beat line: \"Rule: alert at one fee plus a buffer. $35 plus $15 is $50. Your fee may differ. Send this to the friend who says it's only $4.\" This packs four jobs into one beat. Cut it to: \"Rule: alert = fee + $15. Send this to the friend who says 'it's only $4.'\" Move \"your fee may differ\" to the caption, where it already sits.",
+      "\"Alert at one fee plus a buffer\" is jargon. The first time it appears, put it in plain words: \"Set the alert a bit above your fee, so you get a warning.\"",
+      "The only action is an alert, which warns you but doesn't stop the fee. Add one line to the do-this-tonight beat or the caption: \"While you're in the app, check if overdraft coverage is on. Turning it off means a declined card instead of a $35 fee.\" That's the stronger fix, and it fits the under-10-minute action. Keep it to one action per beat, so either swap it in or give it its own short beat.",
+      "Stakes: \"$39 x 12 months = $468\" assumes an overdraft every month, and the hook sells the coffee, not the overdraft. Write the beat as: \"Overdraft once a month? That's $468 a year, for $4 coffees.\" This ties the yearly number back to the hook, and the \"once a month\" caveat is stated outright.",
+      "The flip visual says \"No alert: you get a $35 fee\". That overclaims, since no alert doesn't guarantee a fee. Change it to \"No alert: you find out after the $35 fee\". Beat 1 also has no visual. Give it a quick receipt or count card (\"$4 -> $39\") so the cover and first beat aren't plain text."
+    ]
+  },
+  "scheduled_at": "2026-12-09T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 38",
+  "beats": [
+    {
+      "line": "This $4 coffee cost $39. Here's how.",
+      "text": "This $4 coffee cost ==$39==. Here's how.",
+      "label": "receipt check",
+      "cta": false
+    },
+    {
+      "line": "Say you've got $3 and buy a $4 coffee. Overdraft means spending more than you have.",
+      "text": "$3 in, ==$4== out",
+      "label": "the setup",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "you have",
+          "value": "$3",
+          "note": "in your account"
+        },
+        "right": {
+          "label": "coffee costs",
+          "value": "$4",
+          "note": "you're $1 short"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "If you've opted in to overdraft coverage, your bank approves it, then charges $35. The coffee was $4. The bank's opinion was $35.",
+      "text": "Approved, plus a ==$35== fee",
+      "label": "the twist",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$4== coffee",
+        "items": [
+          [
+            "Coffee",
+            "-$4"
+          ],
+          [
+            "Bank says",
+            "approved"
+          ],
+          [
+            "Overdraft fee",
+            "-$35"
+          ]
+        ],
+        "total": [
+          "Real cost",
+          "-$39"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One overdraft a month is $39 times 12 months. That's $468 a year.",
+      "text": "$39 x 12 months = ==$468==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$468",
+        "label": "a year: ==$39== x 12 months"
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and set a low-balance alert at $50. It pings you before a coffee pushes you under $0.",
+      "text": "Set a ==$50== alert",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Find low-balance alerts",
+          "Set it to $50"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: alert at one fee plus a buffer. $35 plus $15 is $50. Your fee may differ. Send this to the friend who says it's only $4.",
+      "text": "$35 + $15 = ==$50== alert",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "No alert: you get a $35 fee",
+        "fact": "Alert at $50: you get a warning first",
+        "flip_at": 1.6
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "This $4 coffee cost ==$39==. Here's how.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 44.008
+  }
+}

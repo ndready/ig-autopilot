@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-06",
+  "time": "13:37",
+  "scheduled_at": "2026-12-06T13:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say you've got $400 for holiday gifts.\n\nSet the total in November, or add it up in January?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "Set total now",
+    "Add it up in January"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "'See what happens' is a weak option and slightly mocking. Use 'Add it up in January' so the choice is concrete.",
+      "The $400 holiday budget already appears in posts 7, 9 and 10. Vary the number or the topic.",
+      "Lead with the contrast: 'Set the total in November or add it up in January?'"
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-06-1337-say-you-ve-got-400-for-h.jpg",
+  "card": "Gift total ==first==, or wing it?",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

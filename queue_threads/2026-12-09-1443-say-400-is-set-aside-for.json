@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-09",
+  "time": "14:43",
+  "scheduled_at": "2026-12-09T14:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say $400 is for holiday gifts.\n\nIf it sits in checking next to rent money, it looks like spending money.\n\nWhere does yours live?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "Its own account",
+    "Checking, in my head",
+    "Not set aside yet"
+  ],
+  "humanizer": {
+    "score": 68,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "\"Say $400 is set aside for gifts.\" is weak: no stakes and no reason to care. Add \"If it sits in checking next to rent money, it looks like spending money.\"",
+      "The options leave out people who haven't saved anything. Add \"Not set aside yet\".",
+      "\"Checking, in my head\" is funny and honest. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-09-1443-say-400-is-set-aside-for.jpg",
+  "card": "Holiday $400: ==own account== or in your head?",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

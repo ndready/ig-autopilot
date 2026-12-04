@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T19:47:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say $100 is left this month. You've got $600 on a card at 24% APR (the yearly interest rate), which costs about $12 a month in interest. And $0 saved.\n\nWhere does it go first?",
+  "text": "A $600 card balance at 24% APR (the yearly interest rate) costs about $12 a month. That's about $144 a year if the balance stays put.\n\nSay you've got $100 left this month and $0 saved.\n\nWhere does it go first? No wrong answer, just curious.",
   "topic_tag": "Debt",
   "poll": [
     "Pay down the card",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.7,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "'$100 is left over' has no context. Add '$600 on a card at 24% APR' and '$0 saved.'",
-      "Show what the card costs: about $12 a month in interest.",
-      "Define APR in plain words the first time."
+      "The $12 is a monthly figure and feels small. Add the yearly cost: '$12 a month is about $144 a year.' That's the stakes number the playbook asks for.",
+      "Hook is weak: 'Say $100 is left this month.' Lead with the card cost: 'A $600 card balance costs about $144 a year in interest.'",
+      "'And $0 saved.' is a fragment and reads as clutter. Fold it into one setup sentence."
     ],
     "rewritten": true
   },
@@ -28,5 +28,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-16-1947-say-100-is-left-this-mon.jpg",
-  "card": "$100 left over: ==card== or cushion?"
+  "card": "$100 left over: ==card== or cushion?",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

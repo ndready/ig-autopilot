@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-07T11:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "If $1,000 was sitting untouched in your savings tomorrow, what would change for you?\n\nBe specific. Sleep counts.",
+  "text": "Say $1,000 sat untouched in your savings tomorrow.\n\nWhat's the first thing you'd stop worrying about? Sleep counts.\n\nOpen your bank app and check your savings balance today.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Line one is a hypothetical with no number in the setup. Write 'Say $1,000 sat untouched in your savings tomorrow.' so the figure is the first thing read.",
+      "'what would change for you?' is broad. Narrow it: 'What's the first thing you'd stop worrying about?'",
+      "There's no action. Add one: 'Open your bank app and check your savings balance today.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

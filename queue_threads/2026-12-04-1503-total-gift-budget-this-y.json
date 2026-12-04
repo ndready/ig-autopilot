@@ -4,16 +4,28 @@
   "scheduled_at": "2026-12-04T15:03:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Total gift budget this year?",
+  "text": "Ten gifts at $35 each is $350.\n\nSay your take-home is $2,800 a month. That's 12.5% of a month's pay, on gifts alone.\n\nWhat's your total gift budget this year?",
   "topic_tag": "Money Tips",
   "poll": [
     "Under $100",
-    "$100 to $300"
+    "$100 to $300",
+    "Over $300"
   ],
   "humanizer": {
     "score": 54,
     "verdict": "FAIL"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5,
+    "pass": false,
+    "notes": [
+      "'Total gift budget this year?' has no number or tension. Open with '$35 x 10 gifts = $350' so the reader feels the size of it.",
+      "The poll skips anyone spending over $300. Add 'Over $300' as a third option.",
+      "Add a stakes line: '$350 is 12.5% of a $2,800 month' (hypothetical, labeled with 'Say')."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

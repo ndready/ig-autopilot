@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Phone bill $85 vs $35",
+  "angle": "Say your plan is $85 and a similar one is $35: $50 x 12 is $600 a year, so check your own bill.",
+  "pillar": "spending_traps",
+  "score": 80,
+  "hook_formula": 12,
+  "hook": "\"It's only $50 more.\" That's ==$600== a year.",
+  "style": "showdown",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"It's only $50 more.\" That's ==$600== a year.",
+      "score": 84
+    },
+    {
+      "formula": 17,
+      "text": "$85 vs $35 phone plan: the ==yearly== math",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If your phone bill is ==$85==, watch this",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "\"Only $50\" is ==wrong==. It's $600 a year",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $50 a month is ==$600==",
+      "score": 70
+    }
+  ],
+  "caption": "\"It's only $50 more.\" That's $600 a year.\nSay your plan is $85 and a similar one is $35. If data and coverage match, $50 x 12 is $600, 60% of a first $1,000. Open your bank app and check your own bill.\nSend this to the friend who says it's only fifty more.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.4,
+    "hook_words": 8,
+    "numbers": 19,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 5 action is too thin. \"Open your bank app and find your phone bill\" doesn't tell the viewer whether they're overpaying. Write: \"Open your bank app, find your phone bill, and write down the number.\" Then add one more beat or line: \"Search one similar plan and compare.\" Keep it to one action per beat, so split it across two beats if needed. Right now the viewer finds a number and does nothing with it.",
+      "Hook and beat 1 leave out the unit. \"It's only $50 more.\" doesn't say per month, and the playbook says to name the baseline. Write: \"\\\"Just $50 more a month.\\\" That's ==$600== a year.\" This keeps it under 10 words and the math is clear to a sound-off viewer.",
+      "Beat 3 voice line packs five numbers into one breath: $1,020, $420, $600, 60% and $1,000. Cut to: \"A year of $85 is $1,020. A year of $35 is $420. The gap is $600.\" Move the \"60% of a first $1,000\" tie-in to the caption or beat 4, where it can land on its own. It's a good link to the account promise.",
+      "Beat 4 (\"$600 becomes $3,000\") is just $600 x 5, and its growth visual looks a lot like the beat 3 bars. Make it different. Use a flip or receipt visual, such as \"$600 a year = 5 years of $50 gap = $3,000\". Or swap it for a short caveat beat: \"Only works if data and coverage match.\" Beats 1 and 6 also use the same count visual, so vary beat 6 (a rule card or table).",
+      "Small consistency fixes. The closing line says \"only fifty more\" while the screen says $50, so use \"$50\" throughout. Name the friend more sharply: \"the friend who says 'it's only $50' about every bill.\" Add one dry line, for example \"Your phone doesn't know it's overpaid,\" to match the voice."
+    ]
+  },
+  "scheduled_at": "2026-12-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 28",
+  "beats": [
+    {
+      "line": "\"It's only $50 more.\" That's $600 a year. Say your phone plan is $85 and a similar one is $35.",
+      "text": "\"It's only $50 more.\" That's ==$600== a year.",
+      "label": "phone bill",
+      "visual": {
+        "type": "count",
+        "number": "$600",
+        "label": "a year from $50 x 12 months"
+      },
+      "cta": false
+    },
+    {
+      "line": "One month looks small. $85 next to $35 is a $50 gap. Check that data and coverage match, though.",
+      "text": "A ==$50== gap a month",
+      "label": "one month",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your plan",
+          "value": "$85",
+          "note": "what you pay now"
+        },
+        "right": {
+          "label": "similar plan",
+          "value": "$35",
+          "note": "check data and coverage"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Stretch it. A year of $85 is $1,020. A year of $35 is $420. The gap is $600, 60% of a first $1,000.",
+      "text": "$50 x 12 months = ==$600==",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "Same phone, ==one year==",
+        "items": [
+          [
+            "$85 plan",
+            "$1,020"
+          ],
+          [
+            "$35 plan",
+            "$420"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep that gap going and $600 becomes $3,000 in five years.",
+      "text": "$600 becomes ==$3,000==",
+      "label": "the twist",
+      "visual": {
+        "type": "growth",
+        "title": "A ==$50== gap, kept going",
+        "items": [
+          [
+            "Yr 1",
+            "$600"
+          ],
+          [
+            "Yr 2",
+            "$1,200"
+          ],
+          [
+            "Yr 3",
+            "$1,800"
+          ],
+          [
+            "Yr 5",
+            "$3,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and find your phone bill. That's the whole job tonight.",
+      "text": "Check your own bill",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Find the phone bill"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Monthly gap times 12. $50 is $600. Send this to the friend who says it's only fifty more.",
+      "text": "Monthly gap x 12",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$600",
+        "label": "a year from a ==$50== gap"
+      },
+      "cta": true
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "Only $50 more? ==$600== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.992
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}

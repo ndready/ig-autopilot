@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-04",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Cyber Week myth: 30% off is not $30 saved",
+  "angle": "Say a $100 item is 30% off: if it wasn't on your list you spent $70, only list items count as saved $30.",
+  "pillar": "spending_traps",
+  "score": 82,
+  "hook_formula": 22,
+  "hook": "30% off a $100 jacket? Not ==$30== saved if unplanned.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "30% off a $100 jacket? Not ==$30== saved if unplanned.",
+      "score": 86
+    },
+    {
+      "formula": 12,
+      "text": "\"30% off means I saved.\" Only if ==planned==.",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==30% off== can still be $70 spent.",
+      "score": 72
+    },
+    {
+      "formula": 19,
+      "text": "Do this before the next ==sale email== lands.",
+      "score": 62
+    },
+    {
+      "formula": 17,
+      "text": "Sale vs list: only one ==saves== money.",
+      "score": 64
+    }
+  ],
+  "caption": "30% off a $100 jacket? Not $30 saved if it wasn't on your list.\nUnplanned, that jacket is $70 spent. Five of those a year is $350 gone, even if the store says you saved $150.\nSend this to the friend who says \"but it was 30% off.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 10,
+    "numbers": 16,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: \"Not $30 saved if unplanned\" is a bit abstract for a one-second read. The brief's own hook, \"'I saved $30' is wrong. It's $70 out the door.\", puts the $70 up front and is clearer. Use it, or write \"30% off a $100 jacket is $70 spent, not $30 saved.\"",
+      "Beats 1 and 2 repeat the same math ($100, 30% off, $70). Cut beat 2's spoken line to one short sentence, or merge it into the hook beat, so the Sam vs Jo contrast arrives about 5 seconds sooner and the reel holds attention.",
+      "Stakes: $350 over 5 unplanned deals is real but not big. Say \"Five deals a year, $350 spent, $0 saved\" and add a 10-deal line, or tie it to Cyber Week (\"Cyber Week alone: 5 deals, $350\"). The Cyber Week angle from the brief is missing from the reel and caption, so add it somewhere.",
+      "Beat 6 packs a rule, a counter-case and the send line into one long spoken line. Playbook says one idea per beat. Split it: \"Rule: unplanned means $0 saved.\" Then: \"Send this to the friend who says 'but it was 30% off.'\" Also reconsider the on-screen \"saved is planned price minus price paid\", which is wordy and slightly confusing. Try \"Saved = what you'd planned to spend minus what you paid.\"",
+      "Visual: beats 1 and 6 have no visual (null), and beat 6 is the save moment. Give beat 1 a big \"$30 saved?\" crossed out next to \"$70 spent\" (flip or split). Give beat 6 a one-line rule card, \"Unplanned = $0 saved\", so a sound-off viewer can screenshot it. Also, \"$350 gone\" on the count visual would read cleaner as \"$350 spent\", matching Jo's $70 spent earlier."
+    ]
+  },
+  "scheduled_at": "2026-12-04T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 07",
+  "beats": [
+    {
+      "line": "30% off a $100 jacket? Not $30 saved, if it wasn't on your list.",
+      "text": "30% off a $100 jacket? Not ==$30== saved if unplanned.",
+      "label": "myth or math",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "The math. $100 jacket, 30% off. You pay $70.",
+      "text": "$100 minus $30 is ==$70==",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$100== jacket, 30% off",
+        "items": [
+          [
+            "Price tag",
+            "$100"
+          ],
+          [
+            "30% off ($100 x 0.30)",
+            "-$30"
+          ]
+        ],
+        "total": [
+          "You pay",
+          "$70"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Sam had the jacket on his list. $30 saved. Jo didn't. $70 spent.",
+      "text": "Same jacket, two outcomes",
+      "label": "two people",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Sam, on his list",
+          "value": "$30 saved",
+          "note": "planned $100, paid $70"
+        },
+        "right": {
+          "label": "Jo, off the list",
+          "value": "$70 spent",
+          "note": "planned $0, paid $70"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say Jo does that five times a year. Five $100 deals. The store says $150 off. Her bank says $350 gone.",
+      "text": "Five deals, ==$350== gone",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$350",
+        "label": "gone on 5 unplanned deals. The store says ==$150== off"
+      },
+      "cta": false
+    },
+    {
+      "line": "Before the sale tabs, open your notes app and list 3 things you'd buy anyway. Winter boots, a phone charger, work socks.",
+      "text": "Make the list first",
+      "label": "do this first",
+      "visual": {
+        "type": "checklist",
+        "title": "Notes app: buy anyway",
+        "items": [
+          "Winter boots",
+          "Phone charger",
+          "Work socks"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: saved is planned price minus price paid. Unplanned jacket? $70 spent, $0 saved. Needed it anyway? That $30 is real. Send this to the friend who says, but it was 30% off.",
+      "text": "Unplanned = ==$0== saved",
+      "label": "remember",
+      "visual": null,
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "30% off a $100 jacket? Not ==$30== saved if unplanned.",
+  "cover_sub": "most people guess wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 46.632
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-04T20:30:00-05:00",
+    "status": "queued"
+  }
+}

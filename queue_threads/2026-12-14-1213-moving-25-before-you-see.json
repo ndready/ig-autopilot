@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-14T12:13:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Moving $25 before you see it beats willpower.\n\n$25 x 52 weeks = $1,300 a year.\n\nOpen your bank app and set a $25 weekly auto-transfer. Send this to the friend who says they'll save 'what's left.'",
+  "text": "Willpower won't save $1,300. A $25 transfer will.\n\n$25 x 52 weeks = $1,300 a year.\n\nOpen your bank app and set a $25 weekly auto-transfer. Send this to the friend who says they'll save 'what's left.'",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.9,
+    "overall": 8,
     "pass": false,
     "notes": [
-      "'Saving isn't about willpower' is the generic take. Lead with the number: $25 a week is $1,300 a year.",
-      "The action is good. Keep 'Open your bank app and set a $25 weekly auto-transfer.'",
-      "No send line. Add one for the friend who saves 'what's left'."
+      "Hook 'Moving $25 before you see it beats willpower.' is a generic principle. Lead with the result: 'Willpower won't save $1,300. A $25 transfer will.'",
+      "$1,300 has no baseline. Write '$1,300 a year' in the hook line.",
+      "The math and the send line are good. Keep both."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-14-1213-moving-25-before-you-see.jpg",
-  "card": "Willpower is flaky. ==Auto-transfers== aren't."
+  "card": "Willpower is flaky. ==Auto-transfers== aren't.",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

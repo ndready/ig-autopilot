@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-06",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "A returning loan payment as a weekly number",
+  "angle": "Example only: a $0 payment returns at $200 a month, $200 x 12 / 52 is about $46 a week, set it aside on payday.",
+  "pillar": "debt_basics",
+  "score": 80,
+  "hook_formula": 13,
+  "hook": "$200 a month back? Save ==$47== a week.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$200 a month back? Save ==$47== a week.",
+      "score": 86
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"It's only $200.\" That's ==$2,400== a year.",
+      "score": 74
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Paused loan payment ending? Plan for ==$47== a week",
+      "score": 72
+    }
+  ],
+  "caption": "$200 a month back? Save $47 a week.\nExample only: if a paused loan payment returns at $200 a month, that's $2,400 a year. Setting aside $47 a week covers it.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 8,
+    "numbers": 39,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 5
+    },
+    "notes": [
+      "Hook \"$200 a month back? Save $47 a week.\" is ambiguous. \"Back\" can read as getting $200 back. Use the brief's clearer contrast: \"$0 to $200 a month? That's ==$47== a week.\" Keep $47 in the hook only if the cover or slide 4 explains the round-up. Otherwise use $46 everywhere, so hook, rule and brief all match.",
+      "Slide 6 \"Paid monthly? Move $200 on payday. Or go weekly...\" puts two actions on one slide, which the playbook bans. It also undercuts the $47 weekly number the whole post is built on. Cut the monthly option. Replace the body with one line: \"Paid monthly? Your bank can still move $47 every Friday.\"",
+      "Slide 5 \"$2,800 vs $2,600 left to spend\" is a trivial subtraction and doesn't add a new idea. Replace it with a stakes line. For example: \"$200 a month is 7% of a $2,800 take-home\" ($200 / $2,800 = 7.1%). Or remove it, since slides 2, 3 and 9 already repeat the $2,400.",
+      "Slide 2 (\"$2,400 a year\") and slide 3 (the same $200 x 12 = $2,400) say the same thing. Merge them, or turn slide 2 into a felt-problem line such as \"First bill lands, and your account is $200 lighter.\" Also say what the loan is (\"student loan payment\") and what \"paused\" means in one plain phrase. Cut the filler \"Example only.\" body on slide 3 and keep one disclaimer, on the CTA.",
+      "Visuals are monotone. Eight of ten slides use the same `step` template, and slides 3, 4 and 7 are all stacked math lines. Convert slide 2 to `big_number` ($2,400, \"a year at $200 a month\"). Make slide 5 a `bars` compare, for example $200 monthly vs $188 in 4 weeks vs $235 in 5 weeks. Make slide 8 a `checklist`. Also, the table shows the money you set aside in red negatives (\"[-$47]\", \"[-$2,444]\"). Savings shouldn't look like a cost, so use the neutral or accent style there."
+    ]
+  },
+  "scheduled_at": "2026-12-06T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 16",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "$200 a month back? Save ==$47== a week.",
+      "sub": "If your paused loan payment returns.",
+      "kicker": "debt basics"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "==$2,400== a year",
+      "body": "That's what a $200 monthly payment adds up to. Example only."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "Start with the monthly number",
+      "body": "Example only.",
+      "math": [
+        "Payment [-$200] a month",
+        "x 12 months",
+        "= [-$2,400] a year"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the rule",
+      "title": "Yearly total / 52 = ==weekly== amount",
+      "math": [
+        "$2,400 / 52 = about [-$46]",
+        "Round up to [-$47]",
+        "= $2,444 a year, $44 cushion"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "$2,800 vs ==$2,600== left to spend",
+      "body": "$2,800 take-home a month, minus the $200 payment, leaves $2,600. Example only."
+    },
+    {
+      "template": "step",
+      "label": "paid monthly?",
+      "title": "Paid monthly? Move ==$200== on payday",
+      "body": "Or go weekly: same money, smaller bites. Pick the one you'll keep."
+    },
+    {
+      "template": "step",
+      "label": "check it",
+      "title": "4-week months run ==$12== short",
+      "math": [
+        "4 weeks x [-$47] = [-$188]",
+        "Payment due [-$200]",
+        "= $12 short. 5-week months catch up."
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "One weekly ==auto-transfer==",
+      "body": "Open your bank app and set a $47 weekly auto-transfer."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "$200 a month, other ways",
+      "rows": [
+        [
+          "A month",
+          "[-$200]"
+        ],
+        [
+          "A year",
+          "[-$2,400]"
+        ],
+        [
+          "A week, set aside",
+          "[-$47]"
+        ],
+        [
+          "52 weeks x $47",
+          "[-$2,444]"
+        ]
+      ],
+      "total": [
+        "Weekly auto-transfer",
+        "[-$47]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend whose paused loan payment is coming back",
+      "body": "Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits. Example only: if a paused loan payment returns at $200 a month, that's $2,400 a year. Divide by 52 to get about $46, round up to a $47 weekly auto-transfer. Slides show the math, a $2,800 vs $2,600 left-to-spend comparison, a note for people paid monthly, a 4-week month check, and a summary table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T12:00:00-05:00",
+    "status": "queued"
+  }
+}

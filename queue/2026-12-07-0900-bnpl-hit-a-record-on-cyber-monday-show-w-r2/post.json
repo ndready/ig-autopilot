@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-07",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "BNPL hit a record on Cyber Monday. Show what '4 easy payments' really ",
+  "angle": "Example: three BNPL orders, each 4 payments of $45. Each order is $180, so the three total $540. If each is paid every 2 weeks (check your own terms), $135 leaves your account every 2 weeks for 6 weeks. Compare that to one $540 charge: same money, but it's now three bills. Save rule: 'If the payments add up to more than your left-to-spend for the week, skip it.'",
+  "hook": "Three $180 orders: ==$135== gone every 2 weeks",
+  "source": "daily-scan",
+  "why_now": "Adobe reported BNPL spending hit an all-time high of $1.10B on Cyber Monday (Nov 30), up 6.0% year over year. Adobe forecasts a record $21.3B of BNPL spending for Nov and Dec. In a Credit Karma survey, 50% of Gen Z and 48% of millennials said BNPL makes it easier to overspend at the holidays.",
+  "variant": "r2",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Three $180 orders: ==$135== gone every 2 weeks",
+      "score": 80
+    },
+    {
+      "formula": 10,
+      "text": "Pay in 4 on 3 orders? That's ==$540==.",
+      "score": 76
+    },
+    {
+      "formula": 17,
+      "text": "One $540 charge vs four ==$135== hits",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "'It's only $45.' Here's why that's ==wrong==",
+      "score": 71
+    },
+    {
+      "formula": 22,
+      "text": "'4 easy payments' is ==not== easy math",
+      "score": 70
+    }
+  ],
+  "caption": "Three $180 orders are $135 gone every 2 weeks.\nBuy now, pay later hit a record $1.10B on Cyber Monday (Adobe). Three orders of 4 payments of $45 add up to $540, paid $135 at a time.\nSend this to the friend who says it's only $45.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 8,
+    "numbers": 10,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Versus beat: 'four hits, twelve payments' contradicts '$135 x 4' and confuses a sound-off viewer. Use one unit. Write the right side as '$135 x 4, every 2 weeks' with the note 'four hits over 6 weeks', and drop 'twelve payments'.",
+      "Hook says '$135 gone every 2 weeks' with no end date, so it sounds endless. Name the baseline: 'Three $180 orders: $135 gone every 2 weeks for 6 weeks'. Alternatively, lead with the stronger contrast hook, 'One $540 charge vs four $135 hits'. That one also matches the brief's formula 17, so it is a mismatch to fix as well.",
+      "Pay-in-4 isn't defined, and the 'every two weeks' timing is assumed. In beat 2, add one plain phrase: 'Pay in 4 means you split the price into four payments, the first due at checkout.' The terms check ('Check your own terms') appears only in beat 5, so move it up to the beat that first states the schedule.",
+      "Stakes beat: 'about $270 a month... nearly ten percent of your pay' implies an ongoing cost, but this runs only 6 weeks. Say 'In a month with two payments, $270 leaves your account. That's nearly 10% of $2,800 take-home.' Specify 'take-home' so the base is clear.",
+      "Final beat stacks three actions: open the app, add up what's due, skip it, plus the send line. Split it. The action beat should say only 'Open your pay-later app and add up what's due this week.' The rule beat should say 'Payments over what's left after bills? Skip it.' Give the rule a visual (checklist or flip) instead of plain text. 'Left after bills' should be the same term as the brief's 'left-to-spend for the week'."
+    ]
+  },
+  "scheduled_at": "2026-12-07T09:00:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 12",
+  "beats": [
+    {
+      "line": "Three $180 orders can mean $135 gone every two weeks. Here's the math.",
+      "text": "Three $180 orders: ==$135== gone every 2 weeks",
+      "label": "buy now, pay later",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Say you grab three gifts Cyber Monday with buy now, pay later. Each is four payments of $45. That's $180 an order, $540 total.",
+      "text": "Three orders, ==$45== payments",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Three orders, ==4 easy payments== each",
+        "items": [
+          [
+            "Order 1: 4 x $45",
+            "[-$180]"
+          ],
+          [
+            "Order 2: 4 x $45",
+            "[-$180]"
+          ],
+          [
+            "Order 3: 4 x $45",
+            "[-$180]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$540]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Order all three the same day, and the payments land together. $135 every two weeks, four times.",
+      "text": "$135 every 2 weeks",
+      "label": "the climb",
+      "visual": {
+        "type": "bars",
+        "title": "Total paid, ==$135== every 2 weeks",
+        "items": [
+          [
+            "Week 0",
+            "$135"
+          ],
+          [
+            "Week 2",
+            "$270"
+          ],
+          [
+            "Week 4",
+            "$405"
+          ],
+          [
+            "Week 6",
+            "$540"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "On a $2,800 month, that's about $270 a month. Nearly ten percent of your pay.",
+      "text": "Nearly ==10%== of your pay",
+      "label": "your pay",
+      "visual": {
+        "type": "count",
+        "number": "$270",
+        "label": "a month, nearly ==10%== of $2,800 pay"
+      },
+      "cta": false
+    },
+    {
+      "line": "Same $540 as one charge, but four hits to your account. Check your own terms.",
+      "text": "One charge vs ==four== hits",
+      "label": "same money",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one charge",
+          "value": "$540",
+          "note": "one hit, one day"
+        },
+        "right": {
+          "label": "pay in 4",
+          "value": "$135 x 4",
+          "note": "four hits, twelve payments"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your pay-later app and add up what's due this week. More than what's left after bills? Skip it. Send this to the friend who says it's only $45.",
+      "text": "Payments over what's left? ==Skip== it",
+      "label": "remember",
+      "visual": null,
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Three $180 orders: ==$135== gone every 2 weeks",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 46.227
+  },
+  "regen_tries": 2,
+  "upgrade": "quality-upgrade-2026-12-04",
+  "cancelled_reason": "replaced (editor 6.9 < 7.0)"
+}

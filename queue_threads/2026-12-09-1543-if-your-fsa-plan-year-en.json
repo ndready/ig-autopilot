@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-09T15:43:00-05:00",
   "pillar": "bridge",
   "hook_formula": 19,
-  "text": "If your FSA plan year ends Dec 31, check your balance this week.\n\nSay you've got $220 left and it's use-it-or-lose-it. That's $220 you earned, gone.\n\nSome plans give a grace period or carryover, so check yours first.\n\nToday's carousel on Instagram walks through the 10-minute check.\n\nSend this to the friend who forgot they have an FSA.",
+  "text": "$220 of your pay could vanish on Dec 31.\n\nSay you've got $220 left in an FSA, a pre-tax account for health costs. If your plan year ends Dec 31 and it's use-it-or-lose-it, it's gone. Some plans give a grace period or carryover, so check yours.\n\nOpen your FSA app and check your balance today. The Instagram carousel shows what to look for.\n\nSend this to the friend who forgot they have an FSA.",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.1,
+    "overall": 6.9,
     "pass": false,
     "notes": [
-      "Accuracy: \"Before Dec 31\" assumes every plan year ends then. Write \"If your FSA plan year ends Dec 31.\"",
-      "Accuracy: some plans offer a grace period or carryover, and \"$220 gone\" ignores that. Add \"Some plans give a grace period or carryover, so check yours first.\"",
-      "Shareability: there's no one to send it to. Add \"Send this to the friend who forgot they have an FSA.\""
+      "\"FSA\" is never defined. Add \"an FSA, a pre-tax account for health costs.\"",
+      "The hook opens on jargon and conditions. Lead with \"$220 of your pay could vanish on Dec 31.\"",
+      "Inconsistent with post 8: \"10-minute check\" vs \"3-minute check\". Drop the time promise."
     ],
     "rewritten": true
   },
   "status": "queued",
   "attempts": 0,
-  "image": "queue/2026-12-09-1000-fsa-use-it-or-lose-it-check/slide_01.jpg"
+  "image": "queue/2026-12-09-1000-fsa-use-it-or-lose-it-check/slide_01.jpg",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

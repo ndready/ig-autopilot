@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-08T11:37:00-05:00",
   "pillar": "bridge",
   "hook_formula": null,
-  "text": "\"It's only $12.\" Sure. Until you buy it five times a month.\n\nToday's carousel on Instagram shows what that adds up to over a year.",
+  "text": "'It's only $12.' Sure. Five times a month is $60.\n\n$60 x 120 months is $7,200 over 10 years.\n\nToday's Instagram carousel shows where yours hide.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -13,5 +13,16 @@
   },
   "status": "queued",
   "attempts": 0,
-  "image": "queue/2026-12-08-subscription-audit-small-monthly-charges/slide_01.jpg"
+  "image": "queue/2026-12-08-subscription-audit-small-monthly-charges/slide_01.jpg",
+  "editor": {
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "'what that adds up to over a year' withholds the number. Say it in the post.",
+      "It's nearly a duplicate of post 12. Give it a new number: 10 years makes the stakes bigger. $60 x 120 months = $7,200.",
+      "Confirm the carousel actually covers the $12 idea before the bridge claims it does."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

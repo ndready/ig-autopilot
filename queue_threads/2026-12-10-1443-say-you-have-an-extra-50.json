@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-10",
+  "time": "14:43",
+  "scheduled_at": "2026-12-10T14:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "A $1,500 card at 24% APR costs about $360 a year if the balance just sits. A $300 card at 18% costs about $54. (APR is the yearly price of borrowing.)\n\nSay you've got an extra $50 after minimums. Where does it go?",
+  "topic_tag": "Debt",
+  "poll": [
+    "The $300 card",
+    "The $1,500 card"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Hook 'Say you have an extra $50 and two cards' is slow, and the APR jargon comes before any payoff. Lead with the cost: '$1,500 at 24% APR costs about $360 a year.'",
+      "Add the other card's cost for contrast: $300 at 18% is about $54 a year. Say 'if the balance sits for a year' so the number has a baseline.",
+      "Say 'after minimums' so the question is clear."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-10-1443-say-you-have-an-extra-50.jpg",
+  "card": "Pay the $300 card or the ==higher-rate== card?",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

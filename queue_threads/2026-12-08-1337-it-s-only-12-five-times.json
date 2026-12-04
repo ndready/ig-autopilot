@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-08",
+  "time": "13:37",
+  "scheduled_at": "2026-12-08T13:37:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "'It's only $12.'\n\n$12 x 5 times a month = $60.\n$60 x 12 months = $720 a year.\n\nToday's Instagram carousel shows where the $12s hide. Send it to the friend who says it.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.9,
+    "pass": false,
+    "notes": [
+      "The math is right: 5 x $12 = $60, and $60 x 12 = $720.",
+      "Show units on every line: '$12 x 5 times a month = $60' and '$60 x 12 months = $720 a year.'",
+      "The 'five times a month' angle is common. The line-by-line math makes it easier to follow."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-08-subscription-audit-small-monthly-charges/slide_01.jpg",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

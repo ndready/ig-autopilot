@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-06",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Gym membership cost per visit",
+  "angle": "Say a $40 monthly gym and 5 visits: $480 / 5 is $96 a visit, so plan to use it or plan to drop it.",
+  "pillar": "spending_traps",
+  "score": 78,
+  "hook_formula": 22,
+  "hook": "$40 a month, 5 visits a year: ==$96== a visit.",
+  "style": "receipt",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "$40 a month, 5 visits a year: ==$96== a visit.",
+      "score": 82
+    },
+    {
+      "formula": 17,
+      "text": "5 visits vs 104: ==$96== or $4.62 a visit",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"I'll go more next month.\" That's ==$480== a year.",
+      "score": 74
+    },
+    {
+      "formula": 2,
+      "text": "Stop paying $40 a month for a gym you ==skip==.",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==drop== a gym you don't use.",
+      "score": 64
+    }
+  ],
+  "caption": "$40 a month, 5 visits a year: $96 a visit.\nThat's $480 a year divided by 5. Go twice a week and it's $4.62 a visit, which can be worth it. My rule of thumb: over $10 a visit, cancel.\nSend this to the friend who still pays for a gym they haven't visited since January.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.5,
+    "hook_words": 10,
+    "numbers": 14,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"$40 a month, 5 visits a year: $96 a visit.\" asks a tired thumb to parse three numbers. Lead with the yearly cost and one contrast, e.g. \"$40 a month gym, 5 visits a year? $96 a visit.\" Or use the stronger \"I'll go more next month.\" That's $480 a year.\" It's relatable and names the yearly total, which fits the playbook.",
+      "Stakes: $480 a year is real but modest. Make it land harder with a plain comparison in the twist beat, such as \"$480 is a month of groceries\" or \"$384 wasted if you only go 5 times and could have paid $4 a day-pass\". Keep every figure hypothetical and show the math. Otherwise the payoff stays at 'meh, $480'.",
+      "Missing units: \"Go five times and $480 divided by 5\" and \"That's 104 visits\" don't say 'a year'. A sound-off viewer can't tell if it's 5 a month or 5 a year. Write \"Go 5 times this year\" and \"Twice a week is 104 visits a year\", and put 'a year' on the beat 3 and 4 on-screen text too.",
+      "One action per beat: \"Open your bank app, search gym, and count your visits\" is three steps. Cut the spoken line to \"Tonight, search 'gym' in your bank app and count the charges\". Also note that bank charges show payments, not visits. Say \"count your visits from your check-in app or memory\", or the action doesn't work.",
+      "Final beat does too much: rule, 'My rule of thumb: over $10 a visit, cancel', and the send line all land at once. 'Cancel' also reads like a directive. Soften it to \"Over $10 a visit? Time to rethink it\", keep the rule to the on-screen text, and name the person in a single short sentence. Add the account's 'Follow for one money page a day' line to the caption, since it's missing."
+    ]
+  },
+  "scheduled_at": "2026-12-06T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 18",
+  "beats": [
+    {
+      "line": "$40 a month, five visits a year: that gym costs $96 a visit.",
+      "text": "$40 a month, 5 visits a year: ==$96== a visit.",
+      "label": "gym math",
+      "cta": false
+    },
+    {
+      "line": "Say you pay $40 a month. 12 times $40 is $480, whether you go or not.",
+      "text": "12 x $40 = $480",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$40== gym, running total",
+        "items": [
+          [
+            "Month 1",
+            "[-$40]"
+          ],
+          [
+            "Month 3",
+            "[-$120]"
+          ],
+          [
+            "Month 6",
+            "[-$240]"
+          ],
+          [
+            "Month 9",
+            "[-$360]"
+          ]
+        ],
+        "total": [
+          "Month 12: 12 x $40",
+          "[-$480]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Go five times and $480 divided by 5 is $96 a visit. A pricey hello to the treadmill.",
+      "text": "$480 / 5 visits",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$96",
+        "label": "a visit, from $480 over ==5== visits"
+      },
+      "cta": false
+    },
+    {
+      "line": "Go twice a week? That's 104 visits. $480 divided by 104 is $4.62 each. Worth it.",
+      "text": "104 visits, $4.62 each",
+      "label": "flip it",
+      "visual": {
+        "type": "bars",
+        "title": "Cost a ==visit==, same $480",
+        "items": [
+          [
+            "5 visits",
+            "$96"
+          ],
+          [
+            "104 visits",
+            "$4.62"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app, search gym, and count your visits this year.",
+      "text": "Count your visits tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Five minutes, bank app",
+        "items": [
+          "Open your bank app",
+          "Search 'gym'",
+          "Count visits this year"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Fee divided by visits. My rule of thumb: over $10 a visit, cancel. Send this to the friend who still pays for a gym they haven't visited since January.",
+      "text": "Over ==$10== a visit? Cancel it.",
+      "label": "remember",
+      "visual": {
+        "type": "receipt",
+        "title": "Fee / visits",
+        "items": [
+          [
+            "Gym fee, 1 year",
+            "[-$480]"
+          ],
+          [
+            "Visits you made",
+            "5"
+          ],
+          [
+            "My rule of thumb",
+            "$10 max"
+          ]
+        ],
+        "total": [
+          "$480 / 5 =",
+          "[-$96]"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "$40 a month, 5 visits a year: ==$96== a visit.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 43.027
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T20:30:00-05:00",
+    "status": "queued"
+  }
+}

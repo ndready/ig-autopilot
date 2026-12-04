@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-06",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 22,
+  "topic": "Delivery fees",
+  "angle": "Say a $15 order adds $11 in fees and tip: eight orders is $88 a month. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Fees and tip on 8 orders: ==$1,056== a year",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Fees and tip on 8 orders: ==$1,056== a year",
+      "score": 84
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a $15 order costs $26.",
+      "score": 78
+    },
+    {
+      "formula": 6,
+      "text": "The $15 order that costs $26, line by line.",
+      "score": 74
+    },
+    {
+      "formula": 17,
+      "text": "8 lattes vs 8 deliveries: the ==yearly== math",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If you order delivery 8 times a month, watch this.",
+      "score": 72
+    }
+  ],
+  "caption": "Fees and tip on 8 orders: $1,056 a year.\nSay a $15 order adds $11 in fees and tip. Eight a month is $88, or $1,056 a year. Eight lattes cost $528.\nSend this to the friend who orders 'just one' every Friday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 9,
+    "numbers": 18,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 1 hook 'Fees and tip on 8 orders: $1,056 a year' has no baseline. Write 'Fees and tip on 8 orders a month: $1,056 a year'. Or use the brief's stronger contrast: 'Cutting lattes isn't the fix. Delivery fees are.' Put it in the flip beat as the on-screen text.",
+      "Beat 1 says 'Lattes cost $528' before the viewer knows what a latte costs or how many. Either add 'Eight $5.50 lattes a month cost $528 a year' in line one, or move the latte number to the versus beat and open only on the $1,056.",
+      "Beat 4 line 'Delivery extras cost double. They nearly match the food: $88 on $120.' adds a second idea. $88 of $120 is 73%, so 'nearly match' is a stretch. Cut that sentence. Write 'Eight lattes: $44 a month. Delivery extras: $88. Twice the lattes.' The on-screen text 'Delivery extras cost double' should say 'Twice the lattes'.",
+      "The close has no action for today and the rule is weak ('Say $11 extra an order' reads like a fragment). Replace the final line and text with an under-10-minute action and a saveable rule, e.g. 'Open your delivery app and check last month's orders. Pick up every other one: keep $528 a year.' Use 'Pick up half, keep $528' as the on-screen text. Dry line option: 'The burrito is the cheap part.'",
+      "The 'just one every Friday' friend is about 4 orders a month, but the reel uses 8. Change the send line to 'the friend who orders delivery twice a week'. Also give the last beat a visual (a count or checklist card) so the final frame isn't text only. The fix beat should also say its assumption: pickup skips the $3 and $3 fees and the $5 tip."
+    ]
+  },
+  "scheduled_at": "2026-12-06T19:30:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 11",
+  "beats": [
+    {
+      "line": "Fees and tip on eight delivery orders a month cost $1,056 a year. Lattes cost $528.",
+      "text": "Fees and tip on 8 orders: ==$1,056== a year",
+      "label": "the leak",
+      "visual": {
+        "type": "flip",
+        "myth": "Lattes are the leak",
+        "fact": "Lattes: $528 a year. Delivery extras: $1,056.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you order a $15 meal. Add a $3 delivery fee, a $3 service fee, which is the app's own cut, and a $5 tip. You pay $26.",
+      "text": "$15 food, $26 paid",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$15== order",
+        "items": [
+          [
+            "Food",
+            "[-$15]"
+          ],
+          [
+            "Delivery fee",
+            "[-$3]"
+          ],
+          [
+            "Service fee (app's cut)",
+            "[-$3]"
+          ],
+          [
+            "Add a $5 tip",
+            "[-$5]"
+          ]
+        ],
+        "total": [
+          "You pay",
+          "[-$26]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $11 extra. Eight orders is $88 a month. Times 12 is $1,056.",
+      "text": "$88 x 12 = $1,056",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,056",
+        "label": "a year from ==$88== a month in fees and tip"
+      },
+      "cta": false
+    },
+    {
+      "line": "Eight lattes cost $44 a month, $528 a year. Delivery extras cost double. They nearly match the food: $88 on $120.",
+      "text": "Delivery extras cost double",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "8 lattes a month",
+          "value": "$528",
+          "note": "a year, $5.50 each"
+        },
+        "right": {
+          "label": "extras on 8 orders",
+          "value": "$1,056",
+          "note": "a year, $11 each"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you walk in and grab four of the eight. That's pickup. You keep $528 a year.",
+      "text": "Pick up 4 of 8: keep $528",
+      "label": "the fix",
+      "visual": {
+        "type": "bars",
+        "title": "Fees and tip a year, ==8 orders== a month",
+        "items": [
+          [
+            "Deliver all 8",
+            "$1,056"
+          ],
+          [
+            "Pick up 4 of 8",
+            "$528"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "About $11 extra an order, $1,056 a year. Send this to the friend who orders 'just one' every Friday.",
+      "text": "Say $11 extra an order",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Fees and tip on 8 orders: ==$1,056== a year",
+  "cover_sub": "most people blame the latte",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 51.773
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T21:30:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (topic too small)"
+}

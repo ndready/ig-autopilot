@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-10",
+  "time": "07:13",
+  "scheduled_at": "2026-12-10T07:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Say you find $100 a month in your spending. That's your first $1,000 in 10 months.\n\nOpen your bank app and scroll last month. Where's your $100 hiding? One or two words is fine.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'Found $100 a month?' has no baseline. Say where it could come from, or frame it as a hypothetical ('Say you find $100 a month').",
+      "'$1,200 a year' is true but doesn't tie to the promise. '$100 a month is your first $1,000 in 10 months' is the stronger stake for this audience.",
+      "No action. Add 'Open your bank app and scroll one month.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

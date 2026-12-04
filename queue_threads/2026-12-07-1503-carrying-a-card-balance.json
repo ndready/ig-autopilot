@@ -4,16 +4,28 @@
   "scheduled_at": "2026-12-07T15:03:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Carrying a card balance right now?",
+  "text": "Be honest, nobody's grading.\n\nCarrying a card balance right now? Say it's $1,000 at a 24% rate: that's about $20 a month in interest.",
   "topic_tag": "Money Tips",
   "poll": [
     "No, paid in full",
-    "Yes, under $1,000"
+    "Yes, under $1,000",
+    "Yes, $1,000 or more"
   ],
   "humanizer": {
     "score": 54,
     "verdict": "FAIL"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 4.6,
+    "pass": false,
+    "notes": [
+      "'Carrying a card balance right now?' is a generic poll with no number. Add a hypothetical: 'Say it's $1,000 at a 24% rate: about $20 a month in interest.'",
+      "The options skip anyone over $1,000. Add 'Yes, $1,000 or more' so every reader has an honest answer.",
+      "Add a no-shame line ('Nobody's grading') so people feel safe voting."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

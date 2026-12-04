@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-05",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Start next December's gift fund",
+  "angle": "Say your gift goal is $600: $600 / 52 is about $12 a week, set a $12 auto-transfer named Dec 2027 gifts.",
+  "pillar": "paycheck_math",
+  "score": 80,
+  "hook_formula": 22,
+  "hook": "A $600 December costs ==$12== a week.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A $600 December costs ==$12== a week.",
+      "score": 84
+    },
+    {
+      "formula": 13,
+      "text": "$0 to ==$624== with one $12 weekly transfer",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "If December ==ambushes== your card, watch this",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you December is a ==timing== problem",
+      "score": 70
+    },
+    {
+      "formula": 19,
+      "text": "Do this today or ==next December== hurts again",
+      "score": 68
+    }
+  ],
+  "caption": "A $600 December costs $12 a week.\nSay your gift goal is $600. $600 / 52 weeks is $11.54, so round up to $12 and you land at $624 by next December. Paid monthly? $600 / 12 = $50 on payday.\nSend this to the friend who swipes the card every December.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.2,
+    "hook_words": 7,
+    "numbers": 15,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Stakes: the twist, '$12 interest in month one', is too small to feel. It also repeats the $12 weekly figure, so the two numbers blur. Carry the $600 for a year instead: 'Carry $600 at 24% APR for a year and it costs about $144 extra.' Keep 'about' (that's roughly $12 x 12, before compounding). Put $144 in the on-screen count.",
+      "Audience fit: the account's readers are paid monthly, but the weekly plan leads and '$50 on payday' is buried in the last beat. Either lead with '$50 a payday' or give the monthly version its own beat or on-screen line. Weekly can be the bonus.",
+      "Last beat has too many jobs: the rule, the monthly alternative and the send CTA. Playbook says one action per beat. Split it. Beat 6 line: 'The rule: gift total / 52. Cut it to one number you can repeat.' Put the $50 payday swap in the caption or the earlier beat. Add the Send line as its own short ending.",
+      "Hook wording: 'A $600 December costs $12 a week' is slightly off, because $12 is the saving rate, not the cost. Try 'A $600 December is $12 a week, if you start now.' Or use the yearly framing the playbook asks for: '$600 in gifts is $624 saved by next December.' Keep the unit and baseline in the same line.",
+      "Originality and tone: the 6-gifts-at-$100 scene is generic, and the draft has no dry-humour line. Add one calm line after the receipt, like 'Your cousin did not need a $100 candle.' Keep it hypothetical ('Say...'). Also give the final beat a visual (big number '$600 / 52 = $12' or a simple split), since it is currently text only."
+    ]
+  },
+  "scheduled_at": "2026-12-05T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 11",
+  "beats": [
+    {
+      "line": "A $600 December costs $12 a week. Here's the math.",
+      "text": "A $600 December costs ==$12== a week.",
+      "label": "paycheck math",
+      "cta": false
+    },
+    {
+      "line": "Say December hits you with six gifts at $100 each. That's $600, on one card, due in January.",
+      "text": "Six gifts x $100 = ==$600==",
+      "label": "the scene",
+      "visual": {
+        "type": "receipt",
+        "title": "Say ==6 gifts== at $100",
+        "items": [
+          [
+            "Mom",
+            "[-$100]"
+          ],
+          [
+            "Dad",
+            "[-$100]"
+          ],
+          [
+            "Sister",
+            "[-$100]"
+          ],
+          [
+            "Best friend",
+            "[-$100]"
+          ],
+          [
+            "Roommate",
+            "[-$100]"
+          ],
+          [
+            "Cousin",
+            "[-$100]"
+          ]
+        ],
+        "total": [
+          "December",
+          "[-$600]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Carry that at 24% APR, the yearly interest rate, and month one costs about $12 in interest.",
+      "text": "==$12== interest in month one",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$12",
+        "label": "interest in month one on ==$600== at 24% APR"
+      },
+      "cta": false
+    },
+    {
+      "line": "Now flip it. $600 divided by 52 weeks is $11.54. Round up to $12 and you hit $624 by next December.",
+      "text": "$12 x 52 weeks = ==$624==",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "$12 a week, ==one year==",
+        "items": [
+          [
+            "Now",
+            "$0"
+          ],
+          [
+            "Mar",
+            "$156"
+          ],
+          [
+            "Jun",
+            "$312"
+          ],
+          [
+            "Sep",
+            "$468"
+          ],
+          [
+            "Dec",
+            "$624"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $12 weekly transfer.",
+      "text": "Set a ==$12== weekly transfer",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Set a $12 weekly transfer",
+          "Name it Dec 2027 gifts"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The rule: gift total divided by 52. Paid monthly? Divide by 12, so $50 on payday. Send this to the friend who swipes the card every December.",
+      "text": "$600 / 52 = ==$12== a week",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "A $600 December costs ==$12== a week.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 44.072
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T14:00:00-05:00",
+    "status": "queued"
+  }
+}

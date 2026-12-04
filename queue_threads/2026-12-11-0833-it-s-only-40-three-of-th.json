@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T08:33:00-05:00",
   "pillar": "money_math",
   "hook_formula": 12,
-  "text": "\"It's only $40.\"\n\nThree of those on pay-later is $120. Say each splits into 4 payments, 2 weeks apart: that's $30 due every 2 weeks, for 6 weeks.\n\nOpen your bank app and list what's due this month.",
+  "text": "\"It's only $40.\"\n\nThree of those on pay-later, each split into 4 payments, is $10 x 3 = $30 due every 2 weeks. Four payments, $120 total. Easy to lose track.\n\nOpen your bank app and list every pay-later payment due this month. Send this to the friend who 'only' has three plans.",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "'$120 out of every paycheck' is wrong. Three $40 buys are $120 in total. Split in 4 payments, that's $30 per payment, not $120 per paycheck.",
-      "'for about 6 weeks' needs the assumption. Write 'Say each splits into 4 payments, 2 weeks apart.'",
-      "Add a 10-minute action: 'Open your bank app and list what's due this month.'"
+      "'For 6 weeks' is ambiguous. Four payments start at checkout and run across 6 weeks. Say '4 payments of $30, 2 weeks apart.'",
+      "Show the per-purchase math: $40 / 4 = $10, and three buys = $30 per payment, $120 in total.",
+      "'Pay-later' needs a plain definition on first use: 'pay-later (split into 4 payments)'."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-0833-it-s-only-40-three-of-th.jpg",
-  "card": "'It's only $40' x 3 plans = ==[-$120]== every paycheck"
+  "card": "'It's only $40' x 3 plans = ==[-$120]== every paycheck",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

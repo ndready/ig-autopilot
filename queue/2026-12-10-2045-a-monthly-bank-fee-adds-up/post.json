@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-10",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "A monthly bank fee adds up",
+  "angle": "Say your account charges $12 a month: $12 x 12 is $144 a year, so open your bank app and look up fees.",
+  "pillar": "spending_traps",
+  "score": 72,
+  "hook_formula": 12,
+  "hook": "\"Only $12 a month?\" That's ==$1,440== in 10 years.",
+  "style": "countup",
+  "source": "evergreen",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"Only $12 a month?\" That's ==$1,440== in 10 years.",
+      "score": 80
+    },
+    {
+      "formula": 22,
+      "text": "A $12 bank fee is ==$144== a year. Check yours.",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop ignoring the ==$12== line on your statement.",
+      "score": 66
+    },
+    {
+      "formula": 17,
+      "text": "$12 a month vs 10 years: the ==real== cost",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If your bank charges $12 a month, ==watch this==",
+      "score": 61
+    }
+  ],
+  "caption": "\"Only $12 a month?\" That's $1,440 in 10 years.\nA $12 monthly bank fee is $144 a year, and that's $144 of your first $1,000. Open your bank app, search 'monthly maintenance fee' and ask them to waive it.\nSend this to the friend who says it's only $12.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 95,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.7,
+    "hook_words": 9,
+    "numbers": 14,
+    "humanizer": 82,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 5 stacks four actions: open the app, search, write the number, call to waive. The playbook says one action per beat. Keep 'Open your bank app and search monthly maintenance fee' as the whole beat. Move the waive call to the caption or cut it. Trim the checklist to 3 items and drop 'Menu > Statements', since every app's menus differ.",
+      "The hook is inconsistent. The brief's hook is 'A $12 bank fee is $144 a year. Check yours.' Beat 1 and the caption open with the 10-year line, so the yearly number lands only in beat 2. Pick one. I'd open with '$12 a month is $144 a year', which follows the playbook's yearly-cost lead, then save $1,440 for the payoff. Also give the hook a baseline: '$12 a month bank fee = $144 a year'.",
+      "Beat 6 repeats beat 3. The 1 yr vs 10 yrs versus slide shows the same $144 and $1,440 already seen in the growth slide. Use the last beat for the rule and a fresh visual, or drop the figures and show only 'Fee x 12 = a year'. Don't repeat the numbers a third time.",
+      "The dry-humour line 'A decent dinner out, minus the dinner' is muddy. Try 'That's a dinner out, without the dinner.' Or swap in something concrete: '$144 is about 3 months of a $45 phone plan.' Also cut 'You never see it leave' in beat 1. It's an unsourced claim. 'It leaves quietly on the same day each month' is checkable and plainer.",
+      "The twist beat is the best idea but reads awkwardly: 'eats $144 of your first $1,000. You keep $856.' Reframe it as the account's real goal: 'Save $1,000 this year? A $12 fee takes $144 of it.' Add one honest caveat on stakes: the 10-year total assumes the fee never changes and you never get it waived, so say 'if it never changes'. Originality is also low, because bank-fee tips are common. Name a concrete fix, such as 'many banks waive it with a $500 direct deposit', only if you can state it without a made-up claim."
+    ]
+  },
+  "scheduled_at": "2026-12-10T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 44",
+  "beats": [
+    {
+      "line": "Say your account charges $12 a month. You never see it leave.",
+      "text": "\"Only $12 a month?\" That's ==$1,440== in 10 years.",
+      "label": "bank fees",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$12== bank fee",
+        "items": [
+          [
+            "Monthly fee, Jan",
+            "[-$12]"
+          ],
+          [
+            "Monthly fee, Feb",
+            "[-$12]"
+          ],
+          [
+            "Monthly fee, Mar",
+            "[-$12]"
+          ]
+        ],
+        "total": [
+          "3 months",
+          "[-$36]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $12 times 12 months, $144 a year. A decent dinner out, minus the dinner.",
+      "text": "$12 x 12 months = ==$144==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$144",
+        "label": "a year from ==$12== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Five years is $720. Ten years is $1,440. Same fee, same quiet line.",
+      "text": "Ten years: ==$1,440==",
+      "label": "it piles up",
+      "visual": {
+        "type": "growth",
+        "title": "$12 a month, ==piling up==",
+        "items": [
+          [
+            "1 yr",
+            "$144"
+          ],
+          [
+            "5 yrs",
+            "$720"
+          ],
+          [
+            "10 yrs",
+            "$1,440"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Now the twist. One year of this fee eats $144 of your first $1,000. You keep $856.",
+      "text": "$144 gone, ==$856== left",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "Your first ==$1,000==",
+        "items": [
+          [
+            "Fee, one year",
+            "$144"
+          ],
+          [
+            "Still yours",
+            "$856"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and search 'monthly maintenance fee.' That's the charge for having the account. Write down the number, then call and ask them to waive it.",
+      "text": "Search ==monthly maintenance fee==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Menu > Statements",
+          "Search 'monthly maintenance fee'",
+          "Write down the number",
+          "Call, ask them to waive it"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: fee times 12 is a year. Fee times 120 is ten years. At $12, that's $1,440. Send this to the friend who says it's only $12.",
+      "text": "Fee x ==12== = a year",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "1 year",
+          "value": "$144",
+          "note": "fee x 12"
+        },
+        "right": {
+          "label": "10 years",
+          "value": "$1,440",
+          "note": "fee x 120"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "\"Only $12 a month?\" That's ==$1,440== in 10 years.",
+  "cover_sub": "the ten-year math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.275
+  }
+}

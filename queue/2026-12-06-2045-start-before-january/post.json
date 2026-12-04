@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-06",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Start before January",
+  "angle": "4 weeks x $50 is $200, the head start you get by starting this week instead of on Jan 4.",
+  "pillar": "first_1000",
+  "score": 78,
+  "hook_formula": 19,
+  "hook": "Start now, not Jan 4: you'll be ==$200== ahead",
+  "style": "myth",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Start now, not Jan 4: you'll be ==$200== ahead",
+      "score": 80
+    },
+    {
+      "formula": 22,
+      "text": "'Fresh start in January' is ==wrong==. Start now.",
+      "score": 73
+    },
+    {
+      "formula": 12,
+      "text": "'I'll start in January' delays $1,000 by ==4 weeks==",
+      "score": 77
+    },
+    {
+      "formula": 17,
+      "text": "Start now vs Jan 4: the ==4-week== math",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "Saving $50 a week from ==January==? Watch this.",
+      "score": 68
+    }
+  ],
+  "caption": "Start now, not Jan 4: you'll be $200 ahead.\nJanuary isn't cleaner. Waiting just pushes your first $1,000 back 4 weeks. At $50 a week, that's $2,600 by next December instead of about $2,400.\nSend this to the friend who says 'I'll start in January.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 9,
+    "numbers": 19,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Stakes are the weak point. A $200 head start is small, and beat 6 ($2,600 vs $2,400) is the same $200 gap restated. Make beat 6 a new number or cut it. For example, 'Start now and the $1,000 lands around May 2, not May 30' (20 vs 24 weeks) gives the reader a date they can feel.",
+      "The idea is repeated four times: $200 in beats 1, 3 and 4, then 4 weeks in beats 2 and 5, then $200 again in beat 6. Merge beats 3 and 4 into one 'receipt vs versus' beat. Then use the freed beat for the one thing that is new: the 20 vs 24 weeks, or the savings date.",
+      "The hook has no baseline for the $200. 'Start now, not Jan 4: you'll be ==$200== ahead' doesn't say it's $50 a week. Try 'Start now, not Jan 4: $50 a week is ==$200== ahead'. It's 10 words and the number now has a unit.",
+      "The beat 2 line says 'January's a cleaner start' and then 'January isn't cleaner'. That's the same sentence twice. Change the line to 'Myth: January is a clean start. Math: it's a 4-week delay.' Trim the flip fact on screen to 'January isn't cleaner. It's 4 weeks later.' so it isn't a wall of text.",
+      "The last beat has three checklist items ('Open your bank app', 'Set a $50 weekly transfer', 'Name it head start'). The playbook says one action per beat. Cut it to one action: 'Open your bank app, set $50 weekly.' Then close on a saveable rule with a number, like '$50 a week = $200 a month = $2,600 a year'. Also, your audience is paid monthly, so add 'or $200 a month on payday' as the simple option. In beat 6, 'about $2,400' is exactly $2,400 (48 weeks x $50), so drop 'about'."
+    ]
+  },
+  "scheduled_at": "2026-12-06T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "lime",
+  "page": "page 20",
+  "beats": [
+    {
+      "line": "Start now, not Jan 4, and you'll be $200 ahead. Say you save $50 a week toward a first $1,000.",
+      "text": "Start now, not Jan 4: you'll be ==$200== ahead",
+      "label": "the deadline",
+      "visual": {
+        "type": "count",
+        "number": "$200",
+        "label": "ahead by Jan 4 at ==$50== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Myth: January's a cleaner start. Math: January isn't cleaner. Waiting just pushes your first $1,000 back 4 weeks.",
+      "text": "Is January really cleaner?",
+      "label": "the flip",
+      "visual": {
+        "type": "flip",
+        "myth": "January is a cleaner start",
+        "fact": "January isn't cleaner. Waiting just pushes your first $1,000 back 4 weeks.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Four weeks at $50 is $200. That's what waiting costs you.",
+      "text": "4 weeks x $50",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Four ==$50== weeks",
+        "items": [
+          [
+            "Week 1",
+            "+$50"
+          ],
+          [
+            "Week 2",
+            "+$50"
+          ],
+          [
+            "Week 3",
+            "+$50"
+          ],
+          [
+            "Week 4",
+            "+$50"
+          ]
+        ],
+        "total": [
+          "Ahead by Jan 4",
+          "+$200"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "On Jan 4, one of you has $200. The other has a very nice plan.",
+      "text": "Same $50, different Jan 4",
+      "label": "two people",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "starts now",
+          "value": "$200",
+          "note": "saved by Jan 4"
+        },
+        "right": {
+          "label": "starts Jan 4",
+          "value": "$0",
+          "note": "a very nice plan"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "At $50 a week, $1,000 takes 20 weeks. Start Jan 4, and it's 24 weeks from today.",
+      "text": "20 weeks vs 24 weeks",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Weeks from today to ==$1,000==",
+        "items": [
+          [
+            "Start now",
+            "20"
+          ],
+          [
+            "Start Jan 4",
+            "24"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Stretch it. Start now and you'll hit $2,600 by next December. Start Jan 4 and you'll have about $2,400.",
+      "text": "$2,600 vs $2,400 by December",
+      "label": "a year out",
+      "visual": {
+        "type": "count",
+        "number": "$2,600",
+        "label": "by next December. Jan 4 start: ==$2,400=="
+      },
+      "cta": false
+    },
+    {
+      "line": "So tonight, open your bank app and set a $50 weekly transfer.",
+      "text": "Set the $50 transfer tonight",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Start the ==$50== this week",
+        "items": [
+          "Open your bank app",
+          "Set a $50 weekly transfer",
+          "Name it head start"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Start now, not Jan 4: you'll be ==$200== ahead",
+  "cover_sub": "the 4-week math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 44.783
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "time": "17:33",
+  "scheduled_at": "2026-12-06T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Four lines make a $400 holiday budget.\n\nGifts $250. Food $75. Travel $50. Surprise fund $25. That's $400.\n\nWhen a line's full, the answer is 'next year.'\n\nOpen your notes app and write your four lines.\n\nSend this to the friend who forgets travel costs.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'Say you've got $400 for the season' is vague ('the season') and a setup. Lead with 'Four lines make a $400 holiday budget.'",
+      "The math is right ($250 + $75 + $50 + $25 = $400). Keep the lines.",
+      "Add a send line: 'Send this to the friend who forgets travel costs.'"
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-06-1733-say-you-ve-got-400-for-t.jpg",
+  "card": "$400 holiday: [-$250] [-$75] [-$50] [-$25]",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

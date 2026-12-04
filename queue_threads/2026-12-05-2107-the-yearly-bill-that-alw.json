@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-05",
+  "time": "21:07",
+  "scheduled_at": "2026-12-05T21:07:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "A $600 yearly bill is $50 a month.\n\nSay it lands every November. Set aside $50 a month and it's already paid when it arrives. Open your bank app and set a $50 monthly transfer to savings.\n\nWhat's your number?",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'always surprises me' is a personal claim the account can't back up. Drop it and use a 'Say' example.",
+      "The fill-in-the-blank hook is weak. Lead with '$600 a year is $50 a month.'",
+      "No action. Add 'Open your bank app and set a $50 monthly transfer to savings.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

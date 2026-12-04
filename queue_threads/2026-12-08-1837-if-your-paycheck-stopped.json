@@ -4,16 +4,28 @@
   "scheduled_at": "2026-12-08T18:37:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "If your paycheck stopped, how long would $1,000 last you?",
+  "text": "Say your bills and food run $2,000 a month. That's about $67 a day, so $1,000 lasts about 15 days.\n\nIf your paycheck stopped, how long would your $1,000 last?",
   "topic_tag": "Money Tips",
   "poll": [
     "Under 2 weeks",
-    "About a month"
+    "About a month",
+    "3 months or more"
   ],
   "humanizer": {
     "score": 88,
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Poll options skip the long end. \"Under 2 weeks\" and \"About a month\" leave out anyone with more runway. Add a third option like \"3 months+\".",
+      "\"how long would $1,000 last you?\" has no baseline. Write \"Say your bills and food run $2,000 a month\" so the answer means something.",
+      "Show the math: $2,000 a month is about $67 a day, so $1,000 lasts about 15 days. That gives the poll a reference point."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

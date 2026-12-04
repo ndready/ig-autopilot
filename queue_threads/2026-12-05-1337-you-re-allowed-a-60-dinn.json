@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "time": "13:37",
+  "scheduled_at": "2026-12-05T13:37:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": 20,
+  "text": "You're allowed a $60 dinner out.\n\nSay your fun budget is $240 a month, or $60 a week. One dinner uses one week's worth. The other three weeks still have $180.\n\nToday's carousel shows the one-page plan. Send it to the friend who feels guilty ordering dessert.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "'$240 fun budget' has no period. Write '$240 a month, or $60 a week.'",
+      "'a quarter of the month, and still fine' sounds like approval. Show the math: one dinner uses a week, and the other three weeks still have $180.",
+      "'shows how to plan for it' is vague. Write 'shows the one-page plan.'"
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-05-january-bill-shock-turn-yearly-bills-int/slide_01.jpg",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

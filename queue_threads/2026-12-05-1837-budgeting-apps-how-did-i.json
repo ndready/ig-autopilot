@@ -4,16 +4,28 @@
   "scheduled_at": "2026-12-05T18:37:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Budgeting apps. How did it go?",
+  "text": "Say a budgeting app costs $10 a month. That's $120 a year, whether you open it or not.\n\nHow did your last one go?",
   "topic_tag": "Money Tips",
   "poll": [
     "Still using one",
-    "Quit after a month"
+    "Quit after a month",
+    "Never tried one"
   ],
   "humanizer": {
     "score": 54,
     "verdict": "FAIL"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 4.4,
+    "pass": false,
+    "notes": [
+      "'Budgeting apps. How did it go?' has no number or stake. Add 'Say a budgeting app costs $10 a month. That's $120 a year.'",
+      "Only two options. Add 'Never tried one' so everyone can vote.",
+      "Add one small action: 'Check your card statement for it.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

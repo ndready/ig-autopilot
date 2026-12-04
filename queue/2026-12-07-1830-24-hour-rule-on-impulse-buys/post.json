@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-07",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "24-hour rule on impulse buys",
+  "angle": "Say you skip 2 impulse buys of $50 a month: 2 x $50 x 12 is $1,200 a year, so wait 24 hours first.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 13,
+  "hook": "Two $50 carts a month cost you ==$1,200== a year",
+  "style": "countup",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 76,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Two $50 carts a month cost you ==$1,200== a year",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $50.\" Here's the ==$1,200== problem.",
+      "score": 74
+    },
+    {
+      "formula": 2,
+      "text": "Stop buying at ==11 p.m.== if you want $1,200",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're ==allowed== to want it. Just wait 24 hours.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you add to cart at ==11 p.m.==, watch this.",
+      "score": 66
+    }
+  ],
+  "caption": "Two $50 carts a month cost you $1,200 a year.\nSay a 24-hour wait talks you out of both. That's $100 a month, and $1,200 a year you get to keep.\nSend this to the friend who shops at 11 p.m.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.3,
+    "hook_words": 10,
+    "numbers": 16,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the $25 weekly transfer doesn't match the $1,200 story. 52 x $25 is $1,300, and 'four weeks makes $100' ignores that. Either say 'Move $50 the moment you skip a buy' (that matches the math exactly), or keep weekly and write '$25 a week is $1,300 a year'.",
+      "Consistency: beat 1 says 'most of those buys won't survive a day', but beat 3 says the wait talks you out of 'both', and the finale says 'Skip two $50 buys'. Pick one framing. Use 'Say the wait kills both' in beat 1 and beat 3, and add a dry line like 'Most 11 p.m. carts are just boredom with a payment method.' Also note the brief hook said 'skipped' buys, but the draft hook says carts 'cost you'. A cart isn't a purchase, so write 'Two $50 impulse buys a month cost $1,200 a year'.",
+      "Originality: the 24-hour rule is the 100th version of this tip. Sharpen the angle with something specific and checkable, e.g. 'Put the item in a note called Tomorrow, with the price', or lean on the 11 p.m. detail more. As written, the 11 p.m. hook variants are stronger than the chosen one.",
+      "Visual: the last beat is text only (no visual) and beats 1 and 4 are both 'count' cards. Swap beat 4 to a growth or bars visual ($100, $1,200, $12,000 for 1, 1 and 10 years) and give the final beat a split or checklist that recaps 'Wait 24h. Skip 2 x $50. Keep $1,200.'",
+      "Focus: the $12,000 'twist' adds a second big number right before the action. It raises stakes, but 'No interest, just cash in a jar' is filler. Cut it to 'That's $12,000 in 10 years, just from $100 a month' and add the baseline once: '$100 a month for 120 months'. Then the action beat stays a single action with no extra math."
+    ]
+  },
+  "scheduled_at": "2026-12-07T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 24",
+  "beats": [
+    {
+      "line": "Two $50 carts a month cost you $1,200 a year. Say most of those buys won't survive a day.",
+      "text": "Two $50 carts a month cost you ==$1,200== a year",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$1,200",
+        "label": "a year from ==2== $50 buys a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say it's 11 p.m. A $50 jacket sits in your cart. A $50 gadget ad waits behind it. That's $100 a month.",
+      "text": "Two small buys, every month",
+      "label": "the cart",
+      "visual": {
+        "type": "receipt",
+        "title": "Two ==$50== carts a month",
+        "items": [
+          [
+            "Jacket, 11 p.m.",
+            "[-$50]"
+          ],
+          [
+            "Gadget from an ad",
+            "[-$50]"
+          ],
+          [
+            "One month",
+            "[-$100]"
+          ]
+        ],
+        "total": [
+          "Times 12 months",
+          "[-$1,200]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Wait 24 hours. Say the wait talks you out of both. Still want one tomorrow? Buy it, guilt-free.",
+      "text": "Wait 24 hours first",
+      "label": "the rule",
+      "visual": {
+        "type": "checklist",
+        "title": "The ==24-hour== rule",
+        "items": [
+          "Add it to the cart",
+          "Close the app",
+          "Wait 24 hours",
+          "Still want it? Buy it"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Zoom out. Save that $100 a month for 10 years and it's $12,000. No interest, just cash in a jar.",
+      "text": "$12,000 in 10 years",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$12,000",
+        "label": "in ==10 years== of $100 a month, cash only"
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and set a $25 weekly auto-transfer to savings. Four weeks makes $100.",
+      "text": "Set a $25 weekly transfer",
+      "label": "tonight",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "weekly",
+          "value": "$25",
+          "note": "set it once"
+        },
+        "right": {
+          "label": "4 weeks",
+          "value": "$100",
+          "note": "lands in savings"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Wait 24 hours. Skip two $50 buys. Keep $1,200. Send this to the friend who shops at 11 p.m.",
+      "text": "Skip two $50 buys. Keep ==$1,200==.",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Two $50 carts a month cost you ==$1,200== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.096
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T20:30:00-05:00",
+    "status": "queued"
+  }
+}

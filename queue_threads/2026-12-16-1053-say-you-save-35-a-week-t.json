@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T10:53:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say you save $35 a week. That's $1,820 a year either way ($35 x 52).\n\nWould you rather move $5 a day or $35 on Friday? Whichever you'd actually do wins.",
+  "text": "$35 a week is $1,820 a year. Same total either way.\n\n$35 x 52 = $1,820. $5 x 7 days = $35.\n\nPick the one you'd actually do. Open your bank app and set it up today. Send this to the friend who 'forgets' to save.",
   "topic_tag": "Saving Money",
   "poll": [
     "$5 a day",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.7,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "This is the same poll as posts 3 and 18. Add what's new: $35 a week is $1,820 a year either way.",
-      "'Which one would you actually keep up?' is generic. Name what's being tested: daily vs one transfer.",
-      "Poll options are fine."
+      "'Say you save $35 a week.' is a weak hook. Use '$35 a week is $1,820 a year. Same total either way.'",
+      "'$5 a day' x 7 = $35, so the claim holds. Say it plainly: '$5 x 7 days = $35'.",
+      "'Whichever you'd actually do wins' is good, but add an action: 'Open your bank app and set it up.'"
     ],
     "rewritten": true
   },
@@ -28,5 +28,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-16-1053-say-you-save-35-a-week-t.jpg",
-  "card": "$5 a day vs $35 on Friday: ==same== money"
+  "card": "$5 a day vs $35 on Friday: ==same== money",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

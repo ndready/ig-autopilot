@@ -1,0 +1,243 @@
+{
+  "date": "2026-12-05",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "Broke by the 20th is a ==timing== problem",
+  "angle": "Paid on the 1st with $1,400 left to spend. That's $50 a day, or $350 a week. Spend $70 a day early and it's gone on day 20. Versus: $70 a day vs $50 a day.",
+  "hook": "$20 more a day leaves you ==$560== short",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "$20 more a day leaves you ==$560== short",
+      "score": 86
+    },
+    {
+      "formula": 17,
+      "text": "$70 a day vs $50: ==20== days vs 28",
+      "score": 80
+    },
+    {
+      "formula": 13,
+      "text": "$1,400 gone in ==20== days, not 28",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "Broke by the 20th? $20 a day is ==why==",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"I don't earn enough.\" It's $20 a ==day==",
+      "score": 71
+    }
+  ],
+  "caption": "$20 more a day leaves you $560 short.\nSay payday is 28 days away and you've got $1,400 left after bills and rent. That's $50 a day. Spend $70 and it's gone on day 20. If that repeats monthly, it's $6,720 a year.\nSend this to the friend who's broke by the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 8,
+    "numbers": 14,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Hook \"$20 more a day leaves you ==$560== short\" has no baseline or unit, which the playbook says to stop. Write \"$20 more a day leaves you $560 short each month\" or \"...$560 short by payday\". The reader needs to know what the $560 is measured against.",
+      "Beat 1 line: \"Here's how.\" is filler, and the label \"guess why\" doesn't match what's on screen. Cut \"Here's how.\" and spend the second sentence on the setup, e.g. \"Same $1,400. Same 28 days. Only the daily pace changes.\" Change the label to \"the gap\".",
+      "Beat 3 line: \"Target isn't a bill. It still behaves like one.\" is a muddled joke and breaks the calm, plain voice. Replace it with something clear and dry, like \"None of it feels big. That's the problem.\" Also drop the square brackets in the receipt values (\"[-$30]\"), because they will probably render literally. Use \"-$30\".",
+      "Beat 5 line: \"That lands on a card.\" is vague. It implies debt without showing it. Make it concrete: \"Those 8 days cost $560 you don't have. A card or a buy-now-pay-later plan fills the gap.\" That also speaks to the audience's BNPL pain.",
+      "Beat 6 line: \"Maybe it's pace, not pay.\" is a hedge. State it plainly: \"If this repeats monthly, that's $6,720 a year. It's a pace problem, not a pay problem.\" The last beat also stacks three checklist steps. Per the playbook, keep one action (\"Open your phone calculator and divide your money left by days to payday\") and shorten the checklist, or cut it to one tick. The split visual in beat 2 (four identical $350 rows) is the weakest screen. Show $50 x 28 days = $1,400 instead."
+    ]
+  },
+  "scheduled_at": "2026-12-05T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "lime",
+  "page": "page 09",
+  "beats": [
+    {
+      "line": "$20 more a day leaves you $560 short. Here's how.",
+      "text": "$20 more a day leaves you ==$560== short",
+      "label": "guess why",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$70 a day",
+          "value": "Day 20",
+          "note": "money's gone"
+        },
+        "right": {
+          "label": "$50 a day",
+          "value": "Day 28",
+          "note": "lasts to payday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say payday is 28 days away, with $1,400 left after bills and rent. That's $350 a week, $50 a day.",
+      "text": "$1,400 left to spend",
+      "label": "the setup",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$1,400== left to spend",
+        "items": [
+          [
+            "Week 1",
+            "$350"
+          ],
+          [
+            "Week 2",
+            "$350"
+          ],
+          [
+            "Week 3",
+            "$350"
+          ],
+          [
+            "Week 4",
+            "$350"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Now spend $70. Dinner out, a Target run, a coffee. Target isn't a bill. It still behaves like one.",
+      "text": "A $70 day",
+      "label": "the easy pace",
+      "visual": {
+        "type": "receipt",
+        "title": "One ==$70== day",
+        "items": [
+          [
+            "Dinner out",
+            "[-$30]"
+          ],
+          [
+            "Target run",
+            "[-$25]"
+          ],
+          [
+            "Coffee and snack",
+            "[-$15]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$70]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "At $70 a day, $1,400 lasts 20 days. You're broke on day 20, eight days early.",
+      "text": "Gone on day 20",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Days your ==$1,400== lasts",
+        "items": [
+          [
+            "$50 a day",
+            "28"
+          ],
+          [
+            "$70 a day",
+            "20"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Eight days at $70 is $560. That lands on a card.",
+      "text": "8 days x $70 = $560",
+      "label": "the gap",
+      "visual": {
+        "type": "count",
+        "number": "$560",
+        "label": "short: 8 days x ==$70=="
+      },
+      "cta": false
+    },
+    {
+      "line": "If it happens every month, that's $6,720 a year. Maybe it's pace, not pay.",
+      "text": "$6,720 a year, if monthly",
+      "label": "if it repeats",
+      "visual": {
+        "type": "flip",
+        "myth": "I just don't earn enough.",
+        "fact": "$560 short monthly is $6,720 a year",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: money left, divided by days to payday, is your daily number. Open your phone calculator and find yours.",
+      "text": "Left ÷ days = your daily number",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this in 10 minutes",
+        "items": [
+          "Open your phone calculator",
+          "Type money left after bills, rent",
+          "Divide by days to payday"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "$20 more a day leaves you ==$560== short",
+  "cover_sub": "the math in 30 seconds",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 46.191
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T21:30:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 3
+}

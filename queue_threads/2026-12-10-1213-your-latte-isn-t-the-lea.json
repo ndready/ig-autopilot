@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T12:13:00-05:00",
   "pillar": "take",
   "hook_formula": 22,
-  "text": "Your latte isn't the leak. Delivery fees are.\n\nOne order adds $15 in fees and tip. Twice a week is $1,560 a year.\n\nOpen your bank app and search 'delivery' for last month. Send this to the friend who 'only' orders on Fridays.",
+  "text": "Say each delivery order adds $15 in fees and tip. Two a week is $1,560 a year ($15 x 2 x 52), for the privilege of not walking.\n\nOpen your bank app and search 'delivery' for last month. Add up the fees.\n\nSend this to the friend who 'only' orders on Fridays.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.3,
+    "overall": 7.9,
     "pass": false,
     "notes": [
-      "The math is right ($15 x 2 x 52 = $1,560), but there's no action. Add 'Open your bank app and search \"delivery\" for last month.'",
-      "No send line. Add 'Send this to the friend who 'only' orders on Fridays.'",
-      "The latte-myth flip is common. The $1,560 yearly figure is the fresh part, so keep it in line two."
+      "The latte-versus-delivery take is the most common money-content angle, so originality is low. Lead with the yearly cost and drop the latte comparison.",
+      "The math is correct: $15 x 2 x 52 = $1,560. Show the line so the number has a baseline.",
+      "'Fees and tip' mixes two things. Say 'about $15 in fees and tip per order' and mark it as an example."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-10-1213-your-latte-isn-t-the-lea.jpg",
-  "card": "The latte isn't the leak. ==Delivery fees== are."
+  "card": "The latte isn't the leak. ==Delivery fees== are.",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

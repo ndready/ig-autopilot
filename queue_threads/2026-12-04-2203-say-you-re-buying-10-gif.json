@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-04T22:03:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Say you're buying 10 gifts at $35 each. That's $350.\n\nSpread over three months, it's about $117 a month. Spread over zero planning, it's January's problem.",
+  "text": "Ten gifts at $35 each is $350.\n\nSay you start saving in October. About $117 a month covers it by December. Skip the planning and it's January's problem.\n\nOpen your bank app and set a $117 transfer for payday. Send this to the friend who 'doesn't do gift budgets.'",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Open with the result: 'Ten gifts at $35 each is $350.' It's tighter than 'Say you're buying...'",
+      "'$117 a month' has no start date. Write 'Say you start in October.'",
+      "'Spread over zero planning' is awkward. Write 'Skip the planning and it's January's problem.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

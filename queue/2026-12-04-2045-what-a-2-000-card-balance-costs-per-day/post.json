@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-04",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "What a $2,000 card balance costs per day",
+  "angle": "Say $2,000 at 24% APR (the yearly price of borrowing): $2,000 x 24% / 365 is about $1.32 a day, $480 a year.",
+  "pillar": "debt_basics",
+  "score": 80,
+  "hook_formula": 18,
+  "hook": "$2,000 at 24% APR costs ==$480== a year.",
+  "style": "countup",
+  "source": "evergreen",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"It's only $1.32 a day.\" It's ==$480== a year.",
+      "score": 80
+    },
+    {
+      "formula": 18,
+      "text": "$2,000 at 24% APR costs ==$480== a year.",
+      "score": 82
+    },
+    {
+      "formula": 17,
+      "text": "$2,000 vs $1,000 balance: the ==$240== gap",
+      "score": 71
+    },
+    {
+      "formula": 10,
+      "text": "If you carry a ==$2,000== balance, watch this.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "Your balance is not ==free== to carry. It's $1.32 a day.",
+      "score": 68
+    }
+  ],
+  "caption": "It's only $1.32 a day. It's $480 a year.\nThat's a $2,000 balance at 24% APR, about $40 a month, if the balance stays put. It's closer to $540 if you pay nothing and interest compounds daily.\nSend this to the friend who says it's only $1.32 a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 8,
+    "numbers": 15,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Caption: \"It's closer to $540 if you pay nothing and interest compounds daily.\" The math is right (about $542), but it adds a second yearly number the reel never shows and undercuts the \"$480 a year\" rule. Either cut the line or move it into the reel as a clear caveat. If you cut it, keep \"if the balance stays put\" so the caption matches the reel.",
+      "Beat 1 line: \"Only $1.32 a day? A card's APR is its yearly price of borrowing. At 24%, a $2,000 balance costs $480 a year.\" It crams a hook, a definition and a result into one beat. Split it: voice only the hook and the $480 here, and move the APR definition to the math beat, where \"APR (yearly price)\" already sits on the receipt.",
+      "Beats 1 and 4 both use the same `count` visual with the same $480. Change beat 4 to a formula card or a table, e.g. \"$2,000 x 24% = $480\" next to \"$500 x 24% = $120\", so the rule looks different from the opener and works as a save slide. Beat 6 has no visual at all. Give it a count-style $480 or a simple end card.",
+      "Beat 1 on-screen text, \"\\\"It's only $1.32 a day.\\\" It's ==$480== a year.\", runs to 8 words, over the 7-word cap for reel beats. Trim to \"$1.32 a day? It's ==$480== a year.\" The hook text in the draft has the same issue. Pick one hook and keep it consistent with the brief's version.",
+      "Beat 5 asks for three actions (open the app, find the APR, write it down) in one beat. It's a single task in practice, but the line could say one thing: \"Find your APR in the card app tonight.\" Also add a reason to care, e.g. \"Then multiply it by your balance.\" That ties the action back to the rule on the previous beat."
+    ]
+  },
+  "scheduled_at": "2026-12-04T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 08",
+  "beats": [
+    {
+      "line": "Only $1.32 a day? A card's APR is its yearly price of borrowing. At 24%, a $2,000 balance costs $480 a year.",
+      "text": "\"It's only $1.32 a day.\" It's ==$480== a year.",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$480",
+        "label": "a year, from ==$1.32== a day"
+      },
+      "cta": false
+    },
+    {
+      "line": "Here's the math. $2,000 times 24% is $480 a year. Divide by 365 and it's $1.32 a day. About $40 a month.",
+      "text": "$2,000 x ==24%== = $480",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$2,000== balance",
+        "items": [
+          [
+            "Balance",
+            "$2,000"
+          ],
+          [
+            "APR (yearly price)",
+            "24%"
+          ],
+          [
+            "Per year",
+            "[-$480]"
+          ],
+          [
+            "Per month",
+            "[-$40]"
+          ]
+        ],
+        "total": [
+          "Per day",
+          "[-$1.32]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The bill follows the balance. Carry $1,000 instead, and the same 24% costs $240 a year.",
+      "text": "Half the balance, half the bill",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$2,000 balance",
+          "value": "$480",
+          "note": "a year at 24% APR"
+        },
+        "right": {
+          "label": "$1,000 balance",
+          "value": "$240",
+          "note": "a year at 24% APR"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Save this rule. Balance times APR is your yearly cost, if the balance stays put.",
+      "text": "Balance x APR = ==yearly cost==",
+      "label": "the rule",
+      "visual": {
+        "type": "count",
+        "number": "$480",
+        "label": "==$2,000== x 24%, if the balance stays put"
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your card app, find the APR in the card details, and write it down. Two minutes.",
+      "text": "Find your ==APR==",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Two minutes tonight",
+        "items": [
+          "Open your card app",
+          "Find the APR",
+          "Write it down"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $480 a year. Send this to the friend who says it's only $1.32 a day.",
+      "text": "==$480== a year. Send it on.",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "\"It's only $1.32 a day.\" It's ==$480== a year.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.403
+  }
+}

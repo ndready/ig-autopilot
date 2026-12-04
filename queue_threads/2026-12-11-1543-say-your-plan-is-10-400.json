@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T15:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say your plan is $10,400 a year to spend.\n\nThat's $200 a week, or about $867 a month. Same money, different number.\n\nWhich is easier to plan around?",
+  "text": "$10,400 a year is $200 a week.\n\nIt's also about $867 a month. Same money, two numbers. A week is short and easy to track. A month is easier to lose track of.\n\nPick one, then open your bank app and set a reminder with that number.\n\nWhich would you actually plan around?",
   "topic_tag": "Money Tips",
   "poll": [
     "$200 a week",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.9,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "'Same money either way' is false. $200 x 52 = $10,400, but $800 x 12 = $9,600. A $200 week is about $867 a month.",
-      "The hook, 'Which budget number feels easier', has no figure behind it. Start with 'Say your plan is $10,400 a year.'",
-      "Change the poll option '$800 a month' to '$867 a month'."
+      "Hook 'Say your plan is $10,400 a year to spend.' opens with a hypothetical and no punch. Try '$10,400 a year is $200 a week.'",
+      "There's no action. Add 'Open your bank app and set a reminder with your number.'",
+      "'Same money, different number' is the best line. Move it up or keep it."
     ],
     "rewritten": true
   },
@@ -28,5 +28,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-1543-say-your-plan-is-10-400.jpg",
-  "card": "$200 a week vs $800 a month: ==same== money"
+  "card": "$200 a week vs $800 a month: ==same== money",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

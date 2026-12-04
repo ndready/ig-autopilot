@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-05",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "A $25 a week fun line",
+  "angle": "Say take-home is $3,000 a month: $25 a week is $1,300 a year, about 3.6% of $36,000, so name it fun and spend it with no guilt.",
+  "pillar": "guilt_free",
+  "score": 76,
+  "hook_formula": 20,
+  "hook": "$25 a week on fun is ==$1,300== a year. Allowed.",
+  "style": "breakdown",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "$25 a week on fun is ==$1,300== a year. Allowed.",
+      "score": 84
+    },
+    {
+      "formula": 14,
+      "text": "For everyone guilty spending ==$25== a week on fun",
+      "score": 78
+    },
+    {
+      "formula": 17,
+      "text": "==$25== a week vs $1,300 a year",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $25 a week is ==3.6%==",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "Guilty about $25 a week? Watch the ==math==",
+      "score": 66
+    }
+  ],
+  "caption": "$25 a week on fun is $1,300 a year. Allowed.\nThat's 3.6% of a $36,000 year. The other $34,700 still pays bills and savings.\nSend this to the friend who says sorry for buying a drink.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 10,
+    "numbers": 16,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 1 does too much. The line carries the hook, the $3,000 take-home and the $36,000 year, and the receipt never shows $36,000. Keep beat 1 to the hook and the receipt. Move 'Say you take home $3,000 a month. That's $36,000 a year.' into beat 2 so the quiz question has its baseline on screen first.",
+      "Beats 2 and 3 are the same quiz with the same options, so $1,300 and 3.6% land three times before the split. Merge them into one beat: show the question, then flip to the answer. Use the freed beat to translate for monthly-paid viewers: '$25 a week is about $108 a month'. That figure is more useful and easier to feel than the percentage.",
+      "Beat 6 puts two actions in one beat: 'Open your bank app and set a $25 weekly transfer' plus 'Spend it. No sorry.' The transfer also has no destination, so a viewer won't know where the $25 goes. Write 'Open your bank app. Set a $25 weekly transfer to a separate fun account.' Make the checklist items open the app, name the account 'Fun', and set the transfer. Cut 'Spend it. No sorry.' from the checklist and keep it as a dry spoken line.",
+      "The closing rule 'Weekly fun x 52 = yearly fun' is a tautology and has no number to save. Replace it with a saveable rule: 'Weekly fun x 52 = your yearly fun. Know that number.' Or tie it to the example: '$25 a week is 3.6% of a $36,000 year.' The on-screen text should hold that number too.",
+      "Stakes are modest, and the post never links to the $1,000 promise. Add one line that connects the two, e.g. 'Say you also save $1,000. Fun is $1,300 and savings is $1,000, and both fit.' Also add 'Follow for one money page a day' to the caption, since the CTA line is missing. The beat 5 line 'you lose the fun and the money' is a bit heavy-handed. Try 'Guilty $25 buys you a bad time. Planned $25 buys you a good one.'"
+    ]
+  },
+  "scheduled_at": "2026-12-05T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 14",
+  "beats": [
+    {
+      "line": "$25 a week on fun is $1,300 a year. Allowed. Say you take home $3,000 a month. That's $36,000 a year.",
+      "text": "$25 a week on fun is ==$1,300== a year. Allowed.",
+      "label": "permission",
+      "visual": {
+        "type": "receipt",
+        "title": "==$25== a week, 52 weeks",
+        "items": [
+          [
+            "Fun, week 1",
+            "[-$25]"
+          ],
+          [
+            "Fun, week 2",
+            "[-$25]"
+          ],
+          [
+            "Fun, week 3",
+            "[-$25]"
+          ],
+          [
+            "Fun, 49 more weeks",
+            "[-$1,225]"
+          ]
+        ],
+        "total": [
+          "Fun, one year",
+          "[-$1,300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$25 a week. What share of $36,000 is that? Guess.",
+      "text": "What share of your pay?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$25 a week is what % of $36,000?",
+        "options": [
+          "15%",
+          "3.6%",
+          "8%"
+        ],
+        "answer": "3.6%"
+      },
+      "cta": false
+    },
+    {
+      "line": "$25 times 52 weeks is $1,300. Out of $36,000, that's 3.6 percent.",
+      "text": "$25 x 52 = $1,300 = ==3.6%==",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "$25 a week is what % of $36,000?",
+        "options": [
+          "15%",
+          "3.6%",
+          "8%"
+        ],
+        "answer": "3.6%"
+      },
+      "cta": false
+    },
+    {
+      "line": "So $1,300 is what you set aside for joy. The other $34,700 still pays bills and savings.",
+      "text": "$1,300 fun, $34,700 the rest",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$36,000== year",
+        "items": [
+          [
+            "Fun line",
+            "$1,300"
+          ],
+          [
+            "Bills and savings",
+            "$34,700"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Same $25 either way. Guilty, you lose the fun and the money. Planned, you keep the fun.",
+      "text": "Same $25. Different ==fun==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "guilty",
+          "value": "$25",
+          "note": "fun gone, money gone"
+        },
+        "right": {
+          "label": "planned",
+          "value": "$25",
+          "note": "money gone, fun kept"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and set a $25 weekly transfer.",
+      "text": "Set the ==$25== transfer tonight",
+      "label": "do this",
+      "visual": {
+        "type": "checklist",
+        "title": "Under 10 minutes",
+        "items": [
+          "Open your bank app",
+          "Set $25 weekly transfer",
+          "Spend it. No sorry."
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: weekly fun times 52 is your yearly fun. Send this to the friend who says sorry for buying a drink.",
+      "text": "Weekly fun x 52 = yearly fun",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "a year from ==$25== a week"
+      },
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "$25 a week on fun is ==$1,300== a year. Allowed.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.452
+  }
+}

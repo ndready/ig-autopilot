@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "time": "17:33",
+  "scheduled_at": "2026-12-04T17:33:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Group dinner is $90. Your fun money left this week is $40.\n\nThat's $50 over. Say it happens twice a month: $100 over, $1,200 a year.\n\nWhat's your move?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "Skip it",
+    "Cheaper spot",
+    "Pay, trim next week"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "$50 over is a small stake. Add 'Say it happens twice a month: $100 over, $1,200 a year.'",
+      "Two options leave out the realistic middle. Add 'Pay, trim next week' as a third.",
+      "'What's your move?' is fine, but name the day ('and it's only Wednesday') so the squeeze feels real."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-04-1733-group-dinner-is-90-your.jpg",
+  "card": "$90 dinner, $40 left: skip or ==swap==?",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

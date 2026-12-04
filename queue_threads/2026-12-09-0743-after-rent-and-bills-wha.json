@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-09",
+  "time": "07:43",
+  "scheduled_at": "2026-12-09T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "After rent and bills, what's left on payday?\n\nSay it's $600 a month. That's $20 a day.\n\nMove $100 on payday and you still have $500, about $17 a day. And $1,200 saved in a year.\n\nOpen your bank app and check what was left after your last payday. What's your number?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "The math is right ($600 / 30 = $20), but $20 a day is a small stake and teaches nothing. Show what a $100 move does: $500 left, about $17 a day, $1,200 saved in a year.",
+      "The hook is a generic question. Tie it to the number: \"Say $600 is left after rent and bills.\"",
+      "No action. Add \"Open your bank app and check what was left after your last payday.\""
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

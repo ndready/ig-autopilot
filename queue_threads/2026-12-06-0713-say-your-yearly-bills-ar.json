@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "time": "07:13",
+  "scheduled_at": "2026-12-06T07:13:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "$816 in yearly bills can land in one month.\n\nSay it's car insurance $600, registration $120 and a card annual fee $96. $816 / 52 weeks is about $16 a week.\n\nOpen your bank app and set a $16 weekly transfer called 'Yearly bills'.\n\nSend this to the friend who gets blindsided by every renewal.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "The hook 'Say your yearly bills are...' is a setup, not a stop. Lead with the result: '$816 in yearly bills can land in one month.'",
+      "Add a send line: 'Send this to the friend who gets blindsided by every renewal.'",
+      "Show the division, '$816 / 52 weeks = about $16', so the weekly number isn't a mystery."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-06-0713-say-your-yearly-bills-ar.jpg",
+  "card": "Yearly bills: [-$816] is ==$16== a week",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-07T08:03:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Say your take-home is $2,300 and your bills are $1,400.\n\nYour real spending money is $900. That's $30 a day, not the $76 you get if you divide the whole paycheck by 30.\n\nMost \"where did it go\" months start with the wrong number.",
+  "text": "$2,300 take-home, $1,400 bills: your real daily money is $30.\n\nThat's $900 / 30 days. Divide the whole paycheck and you get about $77, a number that isn't really yours.\n\nOpen your calculator, subtract your bills from your take-home, then divide by 30.\n\nWhat's your daily number?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Calculation error: $2,300 / 30 = $76.67, so say about $77, not $76.",
+      "'Most where did it go months start with the wrong number' is an unsourced claim. Cut it.",
+      "Lead with the real number: '$2,300 take-home, $1,400 bills: your real daily money is $30.'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

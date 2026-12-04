@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-15T09:37:00-05:00",
   "pillar": "bridge",
   "hook_formula": null,
-  "text": "Rent is $1,200 and take-home is $2,800.\n\nGuess the percent in the replies, then swipe today's carousel on Instagram.\n\nTry it with your own rent: rent divided by take-home.",
+  "text": "Rent is $1,200. Take-home is $2,800.\n\nWhat percent of your pay is that? Guess in the replies.\n\nThe answer, and the rule of thumb for rent, are in today's carousel on Instagram.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,18 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.4,
+    "overall": 5.9,
     "pass": false,
     "notes": [
-      "'Guess the percent' is a good loop, since $1,200 / $2,800 is 43%. Add the formula: rent divided by take-home.",
-      "'swipe today's carousel' has no reason attached. Say it shows the rule for the rest of the paycheck.",
-      "No send line. Add one for the friend picking an apartment."
+      "'Rent is $1,200 and take-home is $2,800.' is a statement, not a hook. Ask the question in line two: 'What percent is that?'",
+      "There are two asks (guess in replies, swipe the carousel). Keep one primary ask and make the carousel the payoff.",
+      "'Try it with your own rent' makes the reader do the division. Give the formula once, or leave it for the carousel."
     ],
     "rewritten": true
   },
   "style": "bridge",
   "status": "queued",
   "attempts": 0,
-  "image": "queue/2026-12-15-1000-rent-as-a-share-of-take-home/slide_01.jpg"
+  "image": "queue/2026-12-15-1000-rent-as-a-share-of-take-home/slide_01.jpg",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

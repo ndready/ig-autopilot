@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-14T09:37:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Balance $640. Bills due before payday $410.\n\nThat's $230 left to spend. Payday in 10 days? $23 a day.",
+  "text": "Your $640 balance is really $230.\n\nSay $410 in bills hit before payday. $640 - $410 = $230. Payday in 10 days? That's $23 a day.\n\nOpen your bank app and subtract your bills due before payday from your balance.\n\nSend this to the friend who checks their balance and feels rich.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,19 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 8.3,
-    "pass": true,
+    "overall": 6.2,
+    "pass": false,
     "notes": [
-      "Math checks out: $640 - $410 = $230, and $230 / 10 = $23.",
-      "Optional: add a send line for the friend who checks only their balance.",
-      "Optional: close with 'Subtract your bills from your balance today.'"
-    ]
+      "Hook 'Balance $640. Bills due before payday $410.' reads like a bank statement. Lead with the reveal: 'Your $640 balance is really $230.'",
+      "No action. Add 'Open your bank app and subtract your bills due before payday from your balance.'",
+      "No send or save angle. Add a dry send line for the friend who checks their balance and feels rich."
+    ],
+    "rewritten": true
   },
   "style": "receipt",
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-14-0937-balance-640-bills-due-be.jpg",
-  "card": "Balance [+$640], bills [-$410] = ==$230== left to spend"
+  "card": "Balance [+$640], bills [-$410] = ==$230== left to spend",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-09",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Four weekly numbers from one pile",
+  "angle": "Say $1,200 is left to spend: four $300 weeks tell you when you're done, one pile hides it.",
+  "pillar": "paycheck_math",
+  "score": 78,
+  "hook_formula": 7,
+  "hook": "Wrong: one $1,200 pile. Right: four ==$300== weeks.",
+  "style": "breakdown",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 7,
+      "text": "Wrong: one $1,200 pile. Right: four ==$300== weeks.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "One $1,200 pile hides it. Four ==$300== weeks don't.",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"I've got $1,200 left.\" Split it in ==4== first.",
+      "score": 74
+    },
+    {
+      "formula": 17,
+      "text": "One pile vs four weeks: the ==overspend== math",
+      "score": 71
+    },
+    {
+      "formula": 10,
+      "text": "Broke by the 20th? Divide what's left by ==4==.",
+      "score": 73
+    }
+  ],
+  "caption": "Wrong: one $1,200 pile. Right: four $300 weeks.\nSay $1,200 is left to spend. Four $300 weeks show you're over by day seven. One pile hides it.\nSend this to the friend who's broke by the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 8,
+    "numbers": 14,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Stakes are thin. The whole payoff is being $120 over in one week. Add a bigger consequence in beat 5, for example 'Miss it once and you're $120 short. Miss it every month and that's $1,440 a year.' Then the number feels worth saving.",
+      "The 'pile lies' claim is a bit shaky. The pile viewer can also work out $780 left, so the real gain is the pace per week. Rewrite beat 4's 'The pile says you've still got $780. Plenty, right?' as 'The pile says $780 left. Sounds fine. But that's $260 a week now, not $300.' That makes the hidden gap clear.",
+      "Beat 6 packs in the rule, 'check it every Friday' and the send prompt, and the playbook says one action per beat. Split it: put the rule on screen and the Friday check in the line. Add a named under-10-minute action, like 'Open your notes app and type $300 x 4 today.' Keep the send line in the caption or a very short final line.",
+      "The last visual shows '$300 a week', but the twist beat says the weeks drop to $260. End on the number the viewer will actually use. Either show $300 → $260 or change the final beat's visual to a rule such as 'Left ÷ 4, check Fridays'. Also state the basis in beat 2 ('left to spend this month after bills') so $1,200 and 'four weeks' have a baseline. The hook has no unit.",
+      "Beat 1 is text only, so the opening is the weakest visual. Give it a split or versus visual, 'one $1,200 pile' next to 'four $300 weeks', so a sound-off viewer gets it in one second. Also soften the 'Wrong:/Right:' framing to match the calm older-sibling tone, for example 'One $1,200 pile hides it. Four $300 weeks don't.' (hook 2 scored lower but sounds less scolding)."
+    ]
+  },
+  "scheduled_at": "2026-12-09T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 35",
+  "beats": [
+    {
+      "line": "Wrong: one $1,200 pile. Right: four $300 weeks. Here's why the pile lies to you.",
+      "text": "Wrong: one $1,200 pile. Right: four ==$300== weeks.",
+      "label": "paycheck breakdown",
+      "cta": false
+    },
+    {
+      "line": "Say you've got $1,200 left to spend after bills. One big pile. A Friday dinner, a birthday, a Target run. Nothing feels scary.",
+      "text": "One pile. Feels like ==plenty==.",
+      "label": "the pile",
+      "visual": {
+        "type": "count",
+        "number": "$1,200",
+        "label": "left to spend, in one ==pile=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Now cut it in four. $1,200 divided by 4 is $300 a week. That's your number.",
+      "text": "$1,200 ÷ 4 = ==$300==",
+      "label": "the cut",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$1,200== in 4 weeks",
+        "items": [
+          [
+            "Week 1",
+            "$300"
+          ],
+          [
+            "Week 2",
+            "$300"
+          ],
+          [
+            "Week 3",
+            "$300"
+          ],
+          [
+            "Week 4",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say week one costs $420. The pile says you've still got $780. Plenty, right?",
+      "text": "Week one: ==$420== spent",
+      "label": "week one",
+      "visual": {
+        "type": "bars",
+        "title": "Week 1 vs the ==plan==",
+        "items": [
+          [
+            "Plan",
+            "$300"
+          ],
+          [
+            "Spent",
+            "$420"
+          ],
+          [
+            "Over",
+            "$120"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The weeks say you're $120 over. So the next three weeks get $260 each, not $300. You see it on day seven, not day 28.",
+      "text": "==$120== over by day seven",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one pile",
+          "value": "$780",
+          "note": "looks like plenty"
+        },
+        "right": {
+          "label": "four weeks",
+          "value": "$120 over",
+          "note": "now $260 a week"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: divide what's left by 4, and check it every Friday. Send this to the friend who's broke by the 20th.",
+      "text": "Left to spend ÷ 4 = a week",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$300",
+        "label": "a week from ==$1,200== left"
+      },
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Wrong: one $1,200 pile. Right: four ==$300== weeks.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 47.08
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T14:00:00-05:00",
+    "status": "queued"
+  }
+}

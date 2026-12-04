@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-07",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "$50 a week from three small swaps",
+  "angle": "Three $17 swaps a week (a delivery fee, a lunch, an app) is $51, so $1,000 takes about 20 weeks.",
+  "pillar": "first_1000",
+  "score": 82,
+  "hook_formula": 13,
+  "hook": "Three swaps. ==$1,000== in 20 weeks.",
+  "style": "notebook",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Three swaps. ==$1,000== in 20 weeks.",
+      "score": 84
+    },
+    {
+      "formula": "9 The Steal",
+      "text": "Steal this ==$50== a week plan: 3 swaps",
+      "score": 78
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"It's only ==$20==.\" That's $1,040 a year.",
+      "score": 76
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Cutting lattes won't do it. ==3 swaps== might.",
+      "score": 68
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Broke by the 20th? Try ==$50== a week.",
+      "score": 66
+    }
+  ],
+  "caption": "Three swaps. $1,000 in 20 weeks.\n$50 a week is $2,600 a year. Skip a $14 fee and tip, save $12 on lunch, save $24 on a rideshare. Example, not a promise.\nSend this to the friend who says it's only $20.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.2,
+    "hook_words": 6,
+    "numbers": 1,
+    "humanizer": 66,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the math checks out ($14+$12+$24=$50, $50x20=$1,000, $50x52=$2,600, Dec 7 + 20 weeks = Apr 26). But 'Apr 26' and 'late May' only hold if the viewer starts on Dec 7. Playbook says no assumed dates. Change the versus visual to 'start today: 20 weeks' vs 'start in 4 weeks: 24 weeks', or 'Start Dec 7 and it lands Apr 26' with the start date named. Also cut 'A thousand by late April' from the final line.",
+      "Shareability: the closer says 'the friend who says it's only twenty dollars', but $20 never appears in the reel body, so the line feels random. Either set it up in beat 3 ('It's only $20' x 52 weeks = $1,040) or name a person the reel actually speaks to: 'Send this to the friend who's broke by the 20th.'",
+      "Beats 1 and 3 repeat each other. Beat 1 already says $1,000 in 20 weeks, and the flip then re-proves $50 x 20 = $1,000. Fold the myth flip into beat 1 and use the freed beat for a realism check, e.g. 'No rideshare habit? Swap a $6 coffee x 5 days = $30 instead.' That also widens who the reel fits.",
+      "Beat 2 is overloaded. The voice line packs three swaps and six numbers into one breath. Split it into one beat per swap, or trim the line to 'Delivery fee and tip: $14. Packed lunch: $12. Bus, not rideshare: $24.' so the receipt carries the detail. The $24 rideshare swap also assumes a habit many people in this audience don't have, so add a 'swap yours in' line.",
+      "Hook text: 'Three swaps. $1,000 in 20 weeks.' is clear but flat. Add the baseline and the unit: '3 swaps, $50 a week, $1,000 by spring.' Hook 3 ('$1,040 a year') needs 'a week' to show where the number comes from. The yearly-cost lead the playbook wants to test would be '$50 a week is $2,600 a year'."
+    ]
+  },
+  "scheduled_at": "2026-12-07T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 23",
+  "beats": [
+    {
+      "line": "Three small swaps. One thousand dollars in twenty weeks. Here's the math.",
+      "text": "Three swaps. ==$1,000== in 20 weeks.",
+      "label": "the goal",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "in 20 weeks from ==3 swaps==, no budget app"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you skip a fourteen dollar delivery fee and tip. Pack lunch: fifteen out, three in, twelve saved. Bus, not a twenty-six dollar rideshare: twenty-four saved. Fifty a week.",
+      "text": "Three swaps, ==$50== a week",
+      "label": "the swaps",
+      "visual": {
+        "type": "receipt",
+        "title": "Three swaps, ==$50== a week (example)",
+        "items": [
+          [
+            "Delivery fee + tip skipped",
+            "[+$14]"
+          ],
+          [
+            "Lunch: $15 out, $3 in",
+            "[+$12]"
+          ],
+          [
+            "Rideshare $26, bus $2",
+            "[+$24]"
+          ]
+        ],
+        "total": [
+          "Saved a week",
+          "[+$50]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Saving a thousand sounds like a years thing. It's not. Fifty dollars times twenty weeks is a thousand.",
+      "text": "Not years. ==20 weeks==.",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "Saving $1,000 takes years",
+        "fact": "$50 a week x 20 weeks = $1,000",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Start this week and it lands around April 26. Wait a month, late May. Same plan.",
+      "text": "Waiting costs a ==month==",
+      "label": "the date",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "start this week",
+          "value": "Apr 26",
+          "note": "20 weekly transfers"
+        },
+        "right": {
+          "label": "start in 4 weeks",
+          "value": "late May",
+          "note": "same plan, a month late"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a fifty dollar weekly transfer.",
+      "text": "Set the transfer tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Pick a payday weekday",
+          "Set $50 weekly transfer"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A thousand by late April, twenty-six hundred in a year. Send this to the friend who says it's only twenty dollars.",
+      "text": "$50 a week = ==$2,600== a year",
+      "label": "remember",
+      "visual": {
+        "type": "growth",
+        "title": "==$50== a week, one year",
+        "items": [
+          [
+            "now",
+            "$0"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 20",
+            "$1,000"
+          ],
+          [
+            "1 yr",
+            "$2,600"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Three swaps. ==$1,000== in 20 weeks.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 37.651
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T14:00:00-05:00",
+    "status": "queued"
+  }
+}

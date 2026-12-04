@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "time": "17:33",
+  "scheduled_at": "2026-12-09T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": 22,
+  "text": "$50 every two weeks is $1,300 a year.\n\nPaid monthly instead? 12 x $50 = $600 a year. Still $600 you didn't have.\n\nOpen your bank app and set a $50 payday auto-transfer.\n\nSend this to the friend who says 'I'll start when I earn more.'",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "\"$50 isn't too small.\" has no unit or payoff. Try \"$50 every two weeks is $1,300 a year.\"",
+      "The math is right: 26 x $50 = $1,300 and 12 x $50 = $600. Say \"a year\" on both so the comparison is clear.",
+      "Your audience is paid monthly. Add \"Still $600 you didn't have.\" so the monthly case doesn't feel like the lesser one."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-09-1733-50-isn-t-too-small-paid.jpg",
+  "card": "$50 a payday is ==$1,300== a year",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

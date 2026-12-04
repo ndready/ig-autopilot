@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "time": "19:47",
+  "scheduled_at": "2026-12-06T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Say last year's gifts cost $500. Pick $400 this year and $100 stays in your account.\n\nNow yours: last year I spent about $___ on gifts. Ballpark is fine. Check your December card statement if you want the real one.\n\nWhat's your number?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The fill-in-the-blank opener is fine, but it starts with nothing. Lead with the cut: '$500 down to $400 keeps $100.'",
+      "The math is right ($500 - $400 = $100). Show it as a subtraction line.",
+      "The ending question is good (3 words). Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

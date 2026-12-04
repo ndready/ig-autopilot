@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T09:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "The last impulse buy I made cost $___.\n\nNo judgement. Just the number. Say it's $40 and it happens twice a month: that's $960 a year.\n\nWhat's your number?",
+  "text": "$40 impulse buy, twice a month, is $960 a year.\n\nOpen your bank app and find your last one. No judgement, just the number.\n\nWhat's your number?",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -15,13 +15,14 @@
     "overall": 5.9,
     "pass": false,
     "notes": [
-      "'the last thing I bought on impulse was $___' has no number to anchor it. Add a worked example: $40 twice a month is $960 a year.",
-      "Lowercase fragment opening is weak. Lead with 'The last impulse buy I made cost $___.'",
-      "Close on 'What's your number?' so it's easy to answer in 3 words."
+      "'The last impulse buy I made cost $___.' is a fill-in-the-blank and reads like a personal story. Open with the result: '$40 twice a month is $960 a year.'",
+      "Math is right: $40 x 2 x 12 = $960.",
+      "'No judgement. Just the number.' is a good calm-sibling line. Keep it."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

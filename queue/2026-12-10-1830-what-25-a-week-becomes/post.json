@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-10",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "What $25 a week becomes",
+  "angle": "Say $25 a week: $1,300 a year, $6,500 in 5 years with no interest counted.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 13,
+  "hook": "$0 to ==$6,500== in 5 years on $25 a week.",
+  "style": "growth",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$0 to ==$6,500== in 5 years on $25 a week.",
+      "score": 84
+    },
+    {
+      "formula": 6,
+      "text": "$25 every Friday is ==$1,300== a year.",
+      "score": 83
+    },
+    {
+      "formula": 17,
+      "text": "$25 takeout vs $25 saved: the ==yearly== math",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==enjoy== Friday and still save.",
+      "score": 70
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes won't do it. ==$25== a week will.",
+      "score": 68
+    }
+  ],
+  "caption": "$0 to $6,500 in 5 years on $25 a week.\nThat's 52 Fridays x $25 = $1,300 a year, no interest counted, just your own $25s. Keep some Fridays, save the rest.\nSend this to the friend who says it's only $25.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 10,
+    "numbers": 19,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the loophole beat says 'keep two Fridays a month, save the other two', but the versus card compares 24 saved Fridays against 52. Keeping 24 of 52 Fridays means saving 28, which is $700, not $600. Either say 'save 2 Fridays a month, 24 a year = $600' and drop the 'keep two' wording, or change it to 'keep 24, save 28 = $700'. Keep the 52 and 24 labels consistent on screen and in the voice.",
+      "Clarity: the loophole beat adds a second plan (partial saving) right before the one action 'set $25 every Friday'. It splits the idea and the reader doesn't know which to do. Cut it, or shorten it to one line ('Even half the Fridays is $600') and skip the extra versus card. That frees time for the stronger beats.",
+      "Hook beat line: 'Or the same $6,500 on Friday takeout.' is ambiguous. Does it mean you spend $6,500 or lose it? Write 'Or $6,500 spent on Friday takeout over the same 5 years.' and spell out that 52 x $25 x 5 is the baseline. The on-screen hook is fine.",
+      "Stakes and originality: $6,500 over 5 years is a decent number, but 'small weekly amount adds up' is a common money tip. Sharpen the angle with the playbook's yearly-cost lead, e.g. 'Friday takeout is $1,300 a year.' The 'first $1,000 at week 40' beat is the freshest part, so consider making it the hook or the big number. Also add one dry line, e.g. 'The burrito bowl will survive. Your savings account won't miss it either.'",
+      "Redundancy: beat 4 (count visual, $1,300 and $6,500) and beat 7 (flip, $25 x 52 = $1,300) repeat the same math. Make the final flip show something new, such as myth 'It's only $25' vs fact '$25 a week = first $1,000 by week 40', and keep the rule 'weekly x 52 = yearly' in the voice line. Also define 'no interest counted' in plain words once: 'a savings account would add a little on top.'"
+    ]
+  },
+  "scheduled_at": "2026-12-10T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 42",
+  "beats": [
+    {
+      "line": "$0 to $6,500 in five years, on $25 a week. Or the same $6,500 on Friday takeout.",
+      "text": "$0 to ==$6,500== in 5 years on $25 a week.",
+      "label": "the number",
+      "cta": false
+    },
+    {
+      "line": "Say Friday's a burrito bowl, fries and delivery. That's $25, gone by Sunday.",
+      "text": "One Friday order, ==$25==",
+      "label": "the scene",
+      "visual": {
+        "type": "receipt",
+        "title": "Friday ==takeout==",
+        "items": [
+          [
+            "Burrito bowl",
+            "[-$14]"
+          ],
+          [
+            "Fries",
+            "[-$4]"
+          ],
+          [
+            "Delivery and tip",
+            "[-$7]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$25]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Send that $25 to savings instead. Week ten, $250. Week forty, your first $1,000.",
+      "text": "First $1,000 at week 40",
+      "label": "week by week",
+      "visual": {
+        "type": "growth",
+        "title": "$25 a week, ==first $1,000==",
+        "items": [
+          [
+            "Wk 10",
+            "$250"
+          ],
+          [
+            "Wk 20",
+            "$500"
+          ],
+          [
+            "Wk 30",
+            "$750"
+          ],
+          [
+            "Wk 40",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "52 Fridays times $25 is $1,300 a year. Five years is $6,500. No interest counted, just your own $25s.",
+      "text": "$6,500 in ==5 years==",
+      "label": "the climb",
+      "visual": {
+        "type": "count",
+        "number": "$6,500",
+        "label": "in 5 years from ==$25== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Can't give up every Friday? Keep two Fridays a month, save the other two. That's 24 times $25, or $600 a year.",
+      "text": "Save ==some== Fridays, not all",
+      "label": "the loophole",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "save all 52",
+          "value": "$1,300",
+          "note": "every Friday, one year"
+        },
+        "right": {
+          "label": "save 24 Fridays",
+          "value": "$600",
+          "note": "keep two a month"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $25 Friday auto-transfer.",
+      "text": "Set the transfer tonight",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Pick your savings account",
+          "Set $25 every Friday",
+          "Tap save"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule of thumb: weekly times 52 is yearly. Send this to the friend who says it's only $25.",
+      "text": "Weekly x 52 = ==yearly==",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "$25 a week is too small",
+        "fact": "$25 x 52 = $1,300 a year",
+        "flip_at": 1.6
+      },
+      "cta": true
+    }
+  ],
+  "series": "what it becomes",
+  "cover_text": "$0 to ==$6,500== in 5 years on $25 a week.",
+  "cover_sub": "the 5-year math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 55.257
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T20:30:00-05:00",
+    "status": "queued"
+  }
+}

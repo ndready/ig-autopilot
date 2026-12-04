@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "time": "19:47",
+  "scheduled_at": "2026-12-04T19:47:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Three forgotten subscriptions cost $396 a year.\n\n$10, $15 and $8 sound like nothing. Together that's $33 a month.\n\nOpen your last card statement, scan for 3 minutes, and cancel the $15 one. That's $180 a year back.\n\nSend this to the friend who says 'it's only $10.'",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 8.1,
+    "pass": false,
+    "notes": [
+      "Math is correct, but $396 is the buried headline. Put it in line one: 'Three forgotten subscriptions cost $396 a year.'",
+      "The hook is generic subscription advice. The fresh angle is the unit: show what one cancellation saves ($15 x 12 = $180).",
+      "'cancel one' is vague. Name the one: 'cancel the $15 one.'"
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-04-1947-three-forgotten-subscrip.jpg",
+  "card": "3 forgotten plans: [-$33] a month, ==$396== a year",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

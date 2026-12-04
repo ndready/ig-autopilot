@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-05",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "paycheck_math",
+  "style": "checklist",
+  "hook_formula": "cost reveal (number plus unit plus baseline)",
+  "topic": "Federal student loan borrowers have until Dec 31 to sign up for autopa",
+  "angle": "Example: a $30,000 balance. One percentage point is about $300 a year in interest, or $25 a month, in the first year, before any payments shrink the balance. Checklist: 1) Find your servicer's login. 2) Check that the loans are Direct Loans first paid out on or after July 1, 2012. 3) Turn on autopay. 4) Pick a payment date a few days after payday. Rule of thumb: put the deadline in your calendar today.",
+  "hook": "1 point of interest on $30,000 is ==$300== a year",
+  "source": "daily-scan",
+  "why_now": "Newsweek, Business Insider and AOL all covered it on Dec 1. The deadline is 11:59 p.m. ET on Dec 31, 2026, and it was recently extended from Sept 30. The cut runs through June 30, 2028. Nearly 2 million borrowers have already enrolled. Older loans and loans in default are not eligible. Must say 'examples, not advice' and that eligibility depends on the loan.",
+  "variant": "r2",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "cost reveal (number plus unit plus baseline)",
+      "text": "1 point of interest on $30,000 is ==$300== a year",
+      "score": 88
+    },
+    {
+      "formula": "19 The Deadline",
+      "text": "Federal loans: autopay signup ends ==Dec 31==",
+      "score": 76
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you owe federal loans, read this by ==Dec 31==",
+      "score": 71
+    }
+  ],
+  "caption": "1 point of interest on $30,000 is $300 a year.\nAutopay can cut your federal loan rate through June 30, 2028 if you enroll by Dec 31, 11:59 p.m. ET. Say it's a quarter point: that's $75 a year on $30,000. Not a full point. Still free money.\nSend this to the friend with federal student loans.\nEligibility depends on the loan.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.6,
+    "hook_words": 10,
+    "numbers": 22,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 4
+    },
+    "notes": [
+      "Cover hook '1 point of interest on $30,000 is $300 a year' never says student loans or autopay, and 'point' is jargon. A tired thumb can't tell who it's for. Try: 'Student loans: autopay can cut your rate. Sign up by Dec 31.' Keep the $300 for slide 3, or write 'One point on $30,000 of student loans is $300 a year.'",
+      "The $300 on the cover oversells what the reader gets. Slide 4 admits the real cut is only a guess ('Say the cut is a quarter point'), and $75 is much smaller. Don't let the biggest number on the cover be one most readers won't get. Lead with the $75 example, or with the deadline plus the fact that the cut is small but takes 10 minutes. Add the brief's '$25 a month' to the $300 line so the number is easier to feel.",
+      "Stakes are thin. $75 a year is the real payoff, and 'Still free money' is hype in a calm-sibling voice. It also isn't free, because you have to enroll and your payments get pulled automatically. Replace it with something dry and plain, like 'Small, but it's 10 minutes for $75 a year.' Show the total over the window the cut runs, with the baseline named, e.g. '$75 a year x the months left before June 30, 2028', so the reader sees a bigger real number.",
+      "Visual variety is weak. Slides 2 to 7 all use the same 'step' template, which is mostly text and body copy, and the brief asked for a checklist style. Use `big_number` for the $300 and $75, `compare` bars for 1% ($300) vs 0.25% ($75), and a real `checklist` slide for the four actions. Cut the body lines on slides 2 and 6 so they aren't walls of text. Drop the 'line 1 / line 2 / line 3' labels, which mean nothing to a sound-off viewer.",
+      "The last two slides break the playbook's one-action rule. The table slide's rule is 'put Dec 31 in your calendar', but it lists three actions (check, turn on, pick date) with different timings. Make the rule a number-based one-liner, such as 'Set a Dec 31 reminder for 2 weeks early', and keep the table to one action. Also name the friend on the CTA: 'Send this to the friend who's had student loans since college and never opened the servicer site.' Define 'Direct Loans' in a few plain words, and say 'rate cut' means a lower interest rate (the brief's wording is 'about 0.25 point' only as an example, so keep 'examples, not advice' on the math slide, not only on the last slide)."
+    ]
+  },
+  "scheduled_at": "2026-12-05T10:00:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 08",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "1 point of interest on $30,000 is ==$300== a year",
+      "sub": "Federal loan autopay signup ends Dec 31",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "what autopay gets you",
+      "title": "Autopay earns a ==rate cut==",
+      "body": "Enroll by Dec 31. The cut runs through June 30, 2028. Your servicer lists the exact size."
+    },
+    {
+      "template": "step",
+      "label": "for scale",
+      "title": "What a ==point== is",
+      "body": "One point = 1% of your balance, charged yearly.",
+      "math": [
+        "$30,000 x 1%",
+        "= [-$300] a year"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "example",
+      "title": "Say the cut is a ==quarter== point",
+      "body": "Not a full point. Still free money.",
+      "math": [
+        "$30,000 x 0.25%",
+        "= [+$75] a year saved"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "Check your loans qualify",
+      "body": "Direct Loans first paid out on or after July 1, 2012. Defaulted loans don't qualify."
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "Open your servicer's site",
+      "body": "Your servicer bills your loans. Log in and turn on ==autopay==. About 10 minutes."
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "Pick a date after payday",
+      "body": "Choose a payment date a few days after your paycheck lands. The money's already there."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Rule: put Dec 31 in your calendar today",
+      "rows": [
+        [
+          "Check loans",
+          "Today"
+        ],
+        [
+          "Turn on autopay",
+          "Tonight"
+        ],
+        [
+          "Pick date",
+          "After payday"
+        ]
+      ],
+      "total": [
+        "Deadline",
+        "Dec 31"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend with federal student loans",
+      "body": "Eligibility depends on the loan. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits. One point of interest on a $30,000 example balance is $300 a year. Federal loan autopay can earn a rate cut through June 30, 2028 if you enroll by Dec 31. A quarter point cut would save $75 a year in this example. Steps: check your loans qualify, open your servicer's site and turn on autopay, pick a payment date after payday. Rule: put Dec 31 in your calendar today. Examples, not advice.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T12:00:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 2,
+  "upgrade": "quality-upgrade-2026-12-04",
+  "cancelled_reason": "replaced (editor 6 < 7.0)"
+}

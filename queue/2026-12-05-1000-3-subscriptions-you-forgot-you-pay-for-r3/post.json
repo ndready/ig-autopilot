@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-05",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": "forgot (n subscriptions you forgot)",
+  "topic": "3 subscriptions you ==forgot== you pay for",
+  "angle": "$9.99 + $14.99 + $7.99 = $32.97 a month, about $396 a year. Receipt check with 2 items struck out. Action: scroll your last statement for 3 minutes.",
+  "hook": "3 subscriptions you ==forgot== you pay for",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r3",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "forgot (n subscriptions you forgot)",
+      "text": "3 subscriptions you ==forgot== you pay for",
+      "score": 88
+    },
+    {
+      "formula": "real_cost (that price really costs)",
+      "text": "That $32.97 a month really costs ==$396==",
+      "score": 84
+    },
+    {
+      "formula": "not_x_its_y (contradiction)",
+      "text": "Your ==$9.99== app is not the problem. The other two are",
+      "score": 71
+    }
+  ],
+  "caption": "3 subscriptions you forgot you pay for.\n$9.99 + $14.99 + $7.99 is $32.97 a month. That's about $396 a year, or $8 a week. Example numbers, so check your own statement.\nSend this to the friend who says they don't have subscriptions.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 7,
+    "numbers": 30,
+    "humanizer": 93,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 6
+    },
+    "notes": [
+      "Cover: the brief asks for a cost reveal (number plus unit plus baseline), but the title '3 subscriptions you forgot you pay for' has no dollar figure. The $ number only appears in the small sub line. Make the title 'Three forgotten charges: ==$396== a year', and keep the sub as 'that's $32.97 a month on 3 apps'.",
+      "Visual variety is weak. 7 of 9 slides use the same 'step' template, and slides 2 and 5 are text-only. Switch slide 4 to a big_number ('$396 a year') and slide 3 or 6 to a bars/compare slide ($9.99 vs $14.99 vs $7.99, keep vs cut). The brief's 'receipt with 2 items struck out' should be shown visually, with the two cut lines crossed out on slide 3.",
+      "Slide 3 title 'Say these are the three charges' is clumsy, and 'Trial app' is never explained. Write 'Say your statement shows these 3' and label the third line 'Free trial that renewed'. Also mark which two you'd cut here, so slide 6's 'the two you skip' makes sense.",
+      "Stakes are modest at $396 a year. Add one bigger frame on slide 4 or 6, such as '$276 a year back is a full month of groceries'. Don't turn it into an investing claim. Also, '$8 a week' is rounded from $7.61, so say 'about $7.60 a week' or drop it.",
+      "The CTA slide holds two actions (send to a friend, and scroll your statement). That repeats slide 5 and breaks the one-action rule. Keep CTA as send-only: 'Send this to the friend who says they don't have subscriptions.' Put the 3-minute scroll only on slide 5, and name the screen: 'Open your bank app, search the last 30 days'."
+    ]
+  },
+  "scheduled_at": "2026-12-05T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 08",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "3 subscriptions you ==forgot== you pay for",
+      "sub": "$32.97 a month, about $396 a year",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Small charges ==hide== on a statement",
+      "body": "$8 here, $15 there. You don't feel it, so you don't look."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "Say these are the three charges",
+      "body": "Example numbers. Add them up.",
+      "math": [
+        "Music app [-$9.99]",
+        "Streaming [-$14.99]",
+        "Trial app [-$7.99]",
+        "= [-$32.97] a month"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "Now multiply by 12 months",
+      "body": "That's about $8 a week.",
+      "math": [
+        "$32.97 x 12 months",
+        "= [-$396] a year"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Scroll one statement for ==3 minutes==",
+      "body": "Open your bank app. Look for the same name and amount each month."
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "Say you drop the two you skip",
+      "math": [
+        "Streaming [+$14.99]",
+        "Trial app [+$7.99]",
+        "$22.98 x 12 months",
+        "= [+$276] a year back"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the rule",
+      "title": "Not used in ==30 days==? Pause it",
+      "body": "You can sign up again later."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The receipt (examples)",
+      "rows": [
+        [
+          "Music app (keep)",
+          "[-$9.99]"
+        ],
+        [
+          "Streaming (cut)",
+          "[-$14.99]"
+        ],
+        [
+          "Trial app (cut)",
+          "[-$7.99]"
+        ],
+        [
+          "Back each month",
+          "[+$22.98]"
+        ]
+      ],
+      "total": [
+        "All three, a year",
+        "[-$396]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says they don't have subscriptions",
+      "body": "Then scroll your last statement for 3 minutes. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel in receipt style. Three example subscriptions at $9.99, $14.99 and $7.99 add up to $32.97 a month and $396 a year. Cutting two saves $22.98 a month, about $276 a year. Last slide asks you to send it to a friend.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T12:00:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 3
+}

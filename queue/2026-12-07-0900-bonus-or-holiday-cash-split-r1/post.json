@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-07",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "breakdown",
+  "hook_formula": 17,
+  "topic": "Bonus or holiday cash split",
+  "angle": "Say a $600 bonus: $300 to savings, $300 to enjoy, decided before it lands. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Same $600 bonus. $1,000 by ==June== or September?",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Same $600 bonus. $1,000 by ==June== or September?",
+      "score": 84
+    },
+    {
+      "formula": 13,
+      "text": "Say $600 lands. ==$0== left by Sunday?",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to spend ==half== your bonus",
+      "score": 76
+    },
+    {
+      "formula": 26,
+      "text": "The ==simplest== rule for holiday cash",
+      "score": 70
+    },
+    {
+      "formula": 19,
+      "text": "Decide before your bonus lands or it's ==gone==",
+      "score": 70
+    }
+  ],
+  "caption": "Same $600 bonus. $1,000 by June or September?\nSay it lands Dec 11. Split it $300 and $300, add $25 a week, and week 28 hits $1,000. From zero, it's week 40.\nSend this to the friend who says 'I'll start saving in January.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 95,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 8,
+    "numbers": 13,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 9,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Clarity: the hook asks 'June or September?' but beat 1 never says what the two paths are. The $25 a week only shows up in beat 4. Change the beat 1 line to: 'Same $600 bonus. Split it and save $25 a week, or spend it all and save $25 a week. One hits $1,000 in June, the other in September.' Then the viewer knows the one variable.",
+      "Accuracy: the growth dates don't match the weekly math. From Dec 11, $500 at week 8 is Feb 5 (correct). $700 at week 16 is Apr 2, not Apr 1. $1,000 at week 28 is Jun 25, not Jun 24. Fix both dates, or drop the exact dates and use 'week 8, 16, 28' with 'late June'.",
+      "Redundancy: beats 4, 5 and 7 all argue the same timeline (12 weeks, week 28, June vs September). Cut or merge beat 4 ('Same $300. 12 weeks apart.' is a side point). Use that slot to state the assumption: 'Say you can save $25 a week.' Then let beat 7 be the single bars payoff.",
+      "Stakes: 'June vs September' is soft. Put the gap in the number. Beat 7 text could read 'The Sunday spree costs 12 weeks' (40 minus 28), and the beat 2 receipt could end with 'Gone: $600, and 12 weeks of progress'. Keep it hypothetical and unshaming.",
+      "Action and voice: the checklist step 'Pick your savings' is vague, so write 'Tap your savings account'. Add a timing so it fits the 'decide before it lands' idea: 'Set the $300 transfer before Friday.' Also add one dry line, e.g. beat 2: 'Gone by Sunday. Impressive, honestly.' The reel has no humour right now."
+    ]
+  },
+  "scheduled_at": "2026-12-07T09:00:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 12",
+  "beats": [
+    {
+      "line": "Same $600 bonus. $1,000 saved by June or September? Say it lands Friday, after tax.",
+      "text": "Same $600 bonus. ==$1,000== by June or September?",
+      "label": "say it lands",
+      "visual": {
+        "type": "count",
+        "number": "$600",
+        "label": "bonus, after tax, lands ==Friday=="
+      },
+      "cta": false
+    },
+    {
+      "line": "No plan? Say it goes like this. Gifts, dinners, online carts, just because. Gone by Sunday.",
+      "text": "Gone by ==Sunday==",
+      "label": "no plan",
+      "visual": {
+        "type": "receipt",
+        "title": "A made-up ==$600== weekend",
+        "items": [
+          [
+            "Gift run",
+            "[-$220]"
+          ],
+          [
+            "Dinners out",
+            "[-$140]"
+          ],
+          [
+            "Online cart",
+            "[-$130]"
+          ],
+          [
+            "Just because",
+            "[-$110]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$600]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Decide before it lands. $300 saved. $300 yours, guilt-free.",
+      "text": "Half saved, half ==yours==",
+      "label": "the rule",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$600== bonus",
+        "items": [
+          [
+            "Saved",
+            "$300"
+          ],
+          [
+            "Yours, guilt-free",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Saving $25 a week takes 12 weeks to reach $300. The split does it in one move.",
+      "text": "Same $300. ==12 weeks== apart.",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$25 a week",
+          "value": "12 weeks",
+          "note": "to reach $300"
+        },
+        "right": {
+          "label": "Bonus split",
+          "value": "$300",
+          "note": "in 1 move"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep $25 a week going. If it lands Dec 11, week 28 hits $1,000, late June. From zero, week 40, mid-September.",
+      "text": "$1,000 by late ==June==",
+      "label": "the timeline",
+      "visual": {
+        "type": "growth",
+        "title": "$300 now + ==$25== a week",
+        "items": [
+          [
+            "Dec 11",
+            "$300"
+          ],
+          [
+            "Feb 5",
+            "$500"
+          ],
+          [
+            "Apr 1",
+            "$700"
+          ],
+          [
+            "Jun 24",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "When it lands, open your bank app and move $300 to savings.",
+      "text": "One move, ==2 minutes==",
+      "label": "do this",
+      "visual": {
+        "type": "checklist",
+        "title": "The day it lands",
+        "items": [
+          "Open your bank app",
+          "Pick your savings",
+          "Move $300"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Half saved, half yours. June, not September. Send this to the friend who says 'I'll start saving in January.'",
+      "text": "Late ==June== vs mid-September",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "First ==$1,000==, in weeks",
+        "items": [
+          [
+            "Split now",
+            "28 wks"
+          ],
+          [
+            "From zero",
+            "40 wks"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Same $600 bonus. $1,000 by ==June== or September?",
+  "cover_sub": "the 12-week gap, in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.188
+  },
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (topic too small)"
+}

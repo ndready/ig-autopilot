@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-07",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Buy it guilt-free after 30 days",
+  "angle": "Add the item to a list, wait 30 days, and if you still want it buy it from the fun line.",
+  "pillar": "guilt_free",
+  "score": 76,
+  "hook_formula": 23,
+  "hook": "Two $45 impulse buys a month is ==$1,080== a year.",
+  "style": "checklist",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "Two $45 impulse buys a month is ==$1,080== a year.",
+      "score": 86
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to buy it. Just wait ==30 days==.",
+      "score": 84
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way: never buy. Right way: ==wait 30 days==.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you shop at ==11pm==, watch this.",
+      "score": 70
+    },
+    {
+      "formula": 12,
+      "text": "\"I can't enjoy money.\" You ==can==. Here's how.",
+      "score": 66
+    }
+  ],
+  "caption": "Two $45 impulse buys a month is $1,080 a year.\nAdd the item to your notes app with today's date, wait 30 days, then buy it from your fun line, the $50 a month you spend freely. Buy only the one you still want and it's $540.\nSend this to the friend who says it's only $45.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 97,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.4,
+    "hook_words": 10,
+    "numbers": 10,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy/logic: the 'Buy one, not both' bars assume waiting 30 days kills exactly one of the two buys. Nothing in the reel supports that. Add a hypothetical frame, e.g. 'Say you only still want one of the two', so $540 reads as an example and not a promise. The 2/10 on day 30 is also an illustration, so label it 'say'.",
+      "Consistency: the hook is built on two $45 buys a month ($90), but the fun line is $50 and only covers one. Beat 5 never says this. Add a line like 'Your $50 fun line covers one $45 buy. The second has to wait for next month.' That makes the math hang together and ties the 30-day wait to the budget.",
+      "Clarity: 'fun line' first appears in beat 5 as if the viewer already knows it. Define it in one plain phrase when it first shows up, or rename the label in beat 1 and beat 2 so the payoff isn't a surprise. Also, beat 1's voiceover carries three things (the cost, permission, the wait). Cut 'You're allowed to buy them. Just wait thirty days.' from beat 1 and let beat 2 carry the action.",
+      "Stakes/originality: the 30-day rule is a very common tip, and $540 a year is a modest number. The $2,700 five-year count helps but arrives late. Lead with the yearly cost and show the five-year figure in the bars slide, or open on the 11pm cart moment (the freshest angle here) and drop the generic 'wait 30 days' framing.",
+      "Shareability/CTA: the last beat stacks two actions, 'Wait thirty days' and 'Send this to the friend...'. Keep one. Make the send line specific, e.g. 'Send this to the friend who has 14 things in their cart right now.' Also give a doable action under 10 minutes that names the screen, such as 'Open your notes app and add one item with today's date', and put it in beat 2's voiceover and on-screen text."
+    ]
+  },
+  "scheduled_at": "2026-12-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 26",
+  "beats": [
+    {
+      "line": "Two $45 impulse buys a month is $1,080 a year. You're allowed to buy them. Just wait thirty days.",
+      "text": "Two $45 impulse buys a month is ==$1,080== a year.",
+      "label": "the cost",
+      "cta": false
+    },
+    {
+      "line": "Say a $45 jacket's in your cart at 11pm. Add it to your notes app with today's date.",
+      "text": "Add it to a ==list==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Your notes app list",
+        "items": [
+          "Jacket, $45",
+          "Today's date",
+          "Check again on day 30"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Day one, you want it ten out of ten. Day thirty, what was it again?",
+      "text": "Day 1 vs day 30",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "day 1",
+          "value": "10/10",
+          "note": "I need this now"
+        },
+        "right": {
+          "label": "day 30",
+          "value": "2/10",
+          "note": "what was it again?"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Buy both and it's $1,080 a year. Buy only the one you still want and it's $540.",
+      "text": "Buy one, not both",
+      "label": "the gap",
+      "visual": {
+        "type": "bars",
+        "title": "Two ==$45== buys a month, one year",
+        "items": [
+          [
+            "Buy both",
+            "$1,080"
+          ],
+          [
+            "Wait, buy one",
+            "$540"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay from your fun line. That's the $50 a month you set aside to spend freely. No guilt.",
+      "text": "Your ==$50== fun line",
+      "label": "permission",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$50== fun line",
+        "items": [
+          [
+            "Jacket",
+            "$45"
+          ],
+          [
+            "Left over",
+            "$5"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $540 a year you keep. Over five years, $2,700.",
+      "text": "$2,700 kept in 5 years",
+      "label": "five years",
+      "visual": {
+        "type": "count",
+        "number": "$2,700",
+        "label": "kept in 5 years at ==$540== a year"
+      },
+      "cta": false
+    },
+    {
+      "line": "Wait thirty days. Send this to the friend who says it's only $45.",
+      "text": "Wait ==30 days==, then buy it",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Two $45 impulse buys a month is ==$1,080== a year.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.345
+  }
+}

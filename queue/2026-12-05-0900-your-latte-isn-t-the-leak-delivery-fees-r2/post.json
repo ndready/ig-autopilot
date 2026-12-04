@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-05",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "myth",
+  "hook_formula": 17,
+  "topic": "Your latte isn't the leak. Delivery fees are.",
+  "angle": "One order: $6 delivery + $4 service + $5 tip = $15 on top of the food. Twice a week is $30, or $1,560 a year. Myth flip: the latte is $0 of that. Not shaming the tip, just showing the total.",
+  "hook": "3 lattes: $780 a year. 2 orders a week: ==$1,560==",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "3 lattes: $780 a year. 2 orders a week: ==$1,560==",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "Skipping the latte is ==not== the fix. Check the app",
+      "score": 77
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you delivery adds ==$15== before the food",
+      "score": 76
+    },
+    {
+      "formula": 6,
+      "text": "One delivery order, ==line by line==",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you order twice a week, ==watch this==",
+      "score": 64
+    }
+  ],
+  "caption": "3 lattes a week: $780 a year. 2 delivery orders a week: $1,560 in add-ons.\nOne order adds $15 in delivery, service fee and tip. Twice a week for a year, that's your first $1,000 plus $560. Keep tipping, just count it.\nSend this to the friend who says delivery's a few bucks.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 10,
+    "numbers": 13,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 1 gives away the whole payoff ('3 lattes: $780 a year. 2 orders a week: $1,560') and never says the $5 latte price or that the $1,560 includes tip. Name the baseline in the hook: 'A $5 latte, 3 a week: $780. A $15 delivery add-on, 2 a week: $1,560.' That also sets up the myth flip better than the current line.",
+      "The hook text doesn't match the brief's hook ('Your latte isn't the leak. Delivery fees are.'). It's a strong plain myth flip, so lead with it on beat 1 and show the bars underneath. Right now the cover is a number string a tired thumb has to decode.",
+      "Beat 5 ('the twist') repeats beat 1's comparison, so the open loop is already paid off by then. Cut the $1,560 vs $780 comparison from beat 1 and save it for here. Or make beat 1 just the myth line and let beat 5 be the reveal.",
+      "Beat 7's line 'That's your first $1,000, plus $560' is a muddled jump from the offer promise, and 'Add-ons x orders a week x 52' is a formula, not a rule. Replace it with a rule that has a number: 'Add up your add-ons: $15 x 2 a week x 52 = $1,560.' Then keep the single send line: 'Send this to the friend who says delivery's only a few bucks.'",
+      "Beat 6's checklist has three steps and a spoken line that's different from the on-screen items. Make it one action that names the screen: 'Open your delivery app, check last month's orders, add up the fees. Under 10 minutes.' Also add one dry-humour line, e.g. in beat 4: 'The tip's not the villain. The total's just quiet.' Nothing in the draft is funny right now."
+    ]
+  },
+  "scheduled_at": "2026-12-05T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 07",
+  "beats": [
+    {
+      "line": "Three lattes a week: $780 a year. Two orders a week: $1,560 in add-ons.",
+      "text": "3 lattes: $780 a year. 2 orders a week: ==$1,560==",
+      "label": "myth or math",
+      "visual": {
+        "type": "bars",
+        "title": "One year, ==two== habits",
+        "items": [
+          [
+            "3 lattes a week",
+            "$780"
+          ],
+          [
+            "2 orders a week",
+            "$1,560"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The usual advice: skip the latte. Three a week at $5 is $780 a year. Not nothing. Not the leak.",
+      "text": "Latte: $780 a year. Not the leak.",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Skip the latte, fix your budget.",
+        "fact": "Latte: ==$780== a year. Not nothing. Not the leak.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Now one order. Delivery $6, service fee $4, tip $5. That's $15 before the food.",
+      "text": "$15 before the food",
+      "label": "one order",
+      "visual": {
+        "type": "receipt",
+        "title": "One order, ==no food==",
+        "items": [
+          [
+            "Delivery",
+            "-$6"
+          ],
+          [
+            "Service fee",
+            "-$4"
+          ],
+          [
+            "Tip",
+            "-$5"
+          ]
+        ],
+        "total": [
+          "Add-ons",
+          "-$15"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you order twice a week. That's $30 in add-ons. Keep tipping. Just count it.",
+      "text": "$30 a week in add-ons",
+      "label": "say twice a week",
+      "visual": {
+        "type": "count",
+        "number": "$30",
+        "label": "a week from ==2 orders== at $15"
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,040 a year in fees alone, tip not included. Still more than the lattes.",
+      "text": "Fees alone beat the lattes",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "3 lattes a week",
+          "value": "$780",
+          "note": "$5 each, 52 weeks"
+        },
+        "right": {
+          "label": "Fees only, no tip",
+          "value": "$1,040",
+          "note": "$10 x 2 x 52"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your delivery app and add up last month's fees.",
+      "text": "Check the app tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your delivery app",
+          "Find last month's orders",
+          "Add up the fees"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's your first $1,000, plus $560. Rule: add-ons times orders a week times 52. Send this to the friend who says delivery's a few bucks.",
+      "text": "Add-ons x orders a week x 52",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,560",
+        "label": "a year in ==add-ons==: $15 x 2 x 52"
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "3 lattes: $780 a year. 2 orders a week: ==$1,560==",
+  "cover_sub": "3 lattes vs 2 orders, every week",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 47.705
+  },
+  "regen_tries": 2
+}

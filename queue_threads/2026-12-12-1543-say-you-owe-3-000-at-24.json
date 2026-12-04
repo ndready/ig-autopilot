@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T15:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say you owe $3,000 at 24% APR (the yearly interest rate).\n\nPay $100 a month and it takes about 46 months. Pay $200 and it's about 18. Which payment would you pick?",
+  "text": "Doubling a $100 card payment saves about $1,000.\n\nSay you owe $3,000 at 24% APR (the yearly interest rate). At $100 a month: about 46 months and $1,600 in interest. At $200: about 18 months and $600.\n\nWhich payment fits your month?",
   "topic_tag": "Debt",
   "poll": [
     "$100 a month",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.4,
+    "overall": 6.8,
     "pass": false,
     "notes": [
-      "The poll asks for a choice but shows no outcome. Add 'about 46 months' for $100 and 'about 18 months' for $200.",
-      "'Which payment would you pick?' is vague. Say what's being compared: time to pay off.",
-      "Keep the APR definition. It follows the playbook."
+      "The hook opens on jargon. Lead with the gap: 'Doubling a $100 card payment saves about $1,000.'",
+      "Months are given but not interest. Add 'about $1,600 vs $600 in interest', since that gap is the stakes.",
+      "The poll is obvious as written. Naming the $1,000 saved makes it a real tradeoff."
     ],
     "rewritten": true
   },
@@ -28,5 +28,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-12-1543-say-you-owe-3-000-at-24.jpg",
-  "card": "$3,000 at 24% APR: ==$100== or $200 a month?"
+  "card": "$3,000 at 24% APR: ==$100== or $200 a month?",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

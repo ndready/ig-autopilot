@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-13T19:47:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "You don't need a spreadsheet to save your first $1,000.\n\nYou need one number and one transfer. $200 a month is $1,000 in 5 months.\n\nOpen your bank app and set it for the day after payday.",
+  "text": "You don't need a spreadsheet to save $1,000.\n\nYou need one number and one transfer. Say it's $200 a month: $1,000 in 5 months. Set it for the day after payday so it moves before you can spend it.\n\nSpreadsheets are great. Transfers are faster.\n\nOpen your bank app and schedule that $200 transfer.\n\nSend this to the friend who keeps starting spreadsheets.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.7,
+    "overall": 7.5,
     "pass": false,
     "notes": [
-      "'You need one number and one transfer' never shows the number. Add '$200 a month is $1,000 in 5 months.'",
-      "No action. Add 'Open your bank app and set it for the day after payday.'",
-      "Keep the hook. It matches the account's promise."
+      "No send line. Add 'Send this to the friend who keeps starting spreadsheets.'",
+      "'$200 a month is $1,000 in 5 months' needs an anchor. Say why the transfer goes the day after payday: it moves before you can spend it.",
+      "Add one dry line, e.g. 'Spreadsheets are great. Transfers are faster.'"
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-13-1947-you-don-t-need-a-spreads.jpg",
-  "card": "Your first $1,000 needs one ==transfer==, not a spreadsheet."
+  "card": "Your first $1,000 needs one ==transfer==, not a spreadsheet.",
+  "upgrade": "quality-upgrade-2026-12-04"
 }

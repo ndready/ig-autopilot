@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-05",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 22,
+  "topic": "4 payments of $50 is still $200. Cyber Monday set a BNPL record, so sh",
+  "angle": "Example: a $200 gift split into 4 payments of $50, one per paycheck. Receipt lines: Payment 1 [-$50], Payment 2 [-$50], Payment 3 [-$50], Payment 4 [-$50]. Total [-$200]. The take: the plan has to hold $50 from each of the next 4 paychecks before you tap 'pay later'. One page, one habit: write the 4 payments on your payday page first.",
+  "hook": "4 payments of $50 is still ==$200==",
+  "source": "daily-scan",
+  "why_now": "Adobe reported on Dec 1 that BNPL spending hit an all-time high of $1.10B on Cyber Monday, up 6% year over year. Adobe forecasts a record $21.3B of BNPL spending across Nov and Dec, so more installment plans are being started right now.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Stop tapping 'pay later' until you see the ==receipt==",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "4 payments of $50 is still ==$200==",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $50.\" Four times is ==$200==",
+      "score": 76
+    },
+    {
+      "formula": 6,
+      "text": "A $200 gift, ==4 payments==, line by line",
+      "score": 68
+    },
+    {
+      "formula": 19,
+      "text": "Do this before you tap ==pay later==",
+      "score": 66
+    }
+  ],
+  "caption": "4 payments of $50 is still $200.\nBuy now, pay later (BNPL) splits a purchase into installments. Stack 3 plans of $50 and it's $150 off each of your next 4 paychecks, $600 total.\nSend this to the friend who says \"it's only $50.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 7,
+    "numbers": 16,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy, beat 3: the versus card says \"today $0, feels free\". Many pay-in-4 plans take payment 1 at checkout. Change the left side to \"at checkout: $50 or $0, depends on the plan\", or say \"Check if payment 1 is due today.\" Don't state it as fact for every plan.",
+      "Accuracy and fit, beats 2 and 5: \"one per paycheck\" and \"next 4 paychecks\" assume biweekly pay, but the audience is paid monthly. Pay-in-4 is usually due every 2 weeks, so 4 payments land in about 6 weeks. Write \"Write $50 on each of the 4 due dates\" and keep the $200 total. Then the checklist and rule hold for monthly earners too.",
+      "Beat 5 has two actions in one beat: open the payday page, then write $50 four times. The playbook says one action per beat. Cut the line to \"Write $50 on each due date.\" Make the checklist 3 items on one screen: \"Find the 4 due dates\", \"Write $50 on each\", \"Can't fill them all? Skip.\" Also define \"payday page\" in a few words the first time, e.g. \"your one-page plan for each payday\".",
+      "Beat 2 crams too much: the BNPL definition, the Adobe stat and the setup. The Adobe $1.10 billion figure never appears on screen and doesn't help the habit. Keep \"BNPL = pay in installments\" and \"Say you split a $200 gift in 4.\" Move the Cyber Monday record to the caption as one short line, with its source named, to give the post a reason for today.",
+      "Stakes are small. $200 is easy to shrug off, and the real punch, $150 off every paycheck from 3 plans, is buried in beat 4. Make beat 4 the bigger payoff: \"3 plans = $150 a paycheck, $600 total.\" Show it as bars that grow, or add a line such as \"$600 is half a $1,200 rent.\" Beat 7's \"That's the $200, before you tap\" repeats beat 1, so end on the rule instead: \"Hold the full $200 before you tap.\"",
+      "Beat 6, \"Fits? Tap. Doesn't? Skip.\", is text only. Turn it into a quick two-option visual (a split or flip: \"$50 x 4 fits\" vs \"doesn't fit\"), or merge it into beat 5 so the reel stays visual, since this is the only beat without one. The caption also lacks the under-10-minute action. Add \"Open your notes app and write the 4 due dates.\""
+    ]
+  },
+  "scheduled_at": "2026-12-05T19:30:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "lime",
+  "page": "page 09",
+  "beats": [
+    {
+      "line": "4 payments of $50 is still $200.",
+      "text": "4 payments of $50 is still ==$200==",
+      "label": "pay later math",
+      "cta": false
+    },
+    {
+      "line": "Buy now, pay later, called BNPL, splits a purchase into installments. Adobe says Cyber Monday BNPL hit $1.10 billion. Say you split a $200 gift in 4.",
+      "text": "Four small bills, one big one",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$200== gift, split in 4",
+        "items": [
+          [
+            "Payment 1",
+            "[-$50]"
+          ],
+          [
+            "Payment 2",
+            "[-$50]"
+          ],
+          [
+            "Payment 3",
+            "[-$50]"
+          ],
+          [
+            "Payment 4",
+            "[-$50]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$200]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "It feels like zero today. It's not zero. Pay later is just paying, with a delay.",
+      "text": "Zero today is not zero",
+      "label": "the catch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "today",
+          "value": "$0",
+          "note": "feels free"
+        },
+        "right": {
+          "label": "next 4 paychecks",
+          "value": "$50 each",
+          "note": "$200 total"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Now say you've got 3 plans running. Three times $50 is $150 off every paycheck. Four paychecks. That's $600.",
+      "text": "Stacked plans get heavy fast",
+      "label": "the pile-up",
+      "visual": {
+        "type": "bars",
+        "title": "Plans stacked, ==4 paychecks==",
+        "items": [
+          [
+            "1 plan",
+            "$200"
+          ],
+          [
+            "2 plans",
+            "$400"
+          ],
+          [
+            "3 plans",
+            "$600"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "So open your payday page. Write $50 on each of the next 4 paychecks.",
+      "text": "Plan it before you tap",
+      "label": "do this first",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you tap",
+        "items": [
+          "Open your payday page",
+          "Write $50 on paycheck 1",
+          "Repeat for paychecks 2 to 4"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Fits? Tap. Doesn't? Skip.",
+      "text": "Fits? Tap. Doesn't? ==Skip.==",
+      "label": "then decide",
+      "cta": false
+    },
+    {
+      "line": "The rule: hold $50 times 4 first. That's the $200, before you tap. Send this to the friend who says, it's only $50.",
+      "text": "Hold $50 x 4 first",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$50 x 4",
+        "label": "hold it ==first==, then tap"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "4 payments of $50 is still ==$200==",
+  "cover_sub": "the receipt, in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.785
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T21:30:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 2,
+  "upgrade": "quality-upgrade-2026-12-04",
+  "cancelled_reason": "replaced (editor 6.9 < 7.0)"
+}

@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-06",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "versus",
+  "hook_formula": 17,
+  "topic": "Avalanche vs snowball",
+  "angle": "On $1,200 at 29% and $400 at 12%, add $100 a month and pick the order you'll stick to. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Avalanche or snowball? The difference is ==$23==.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Avalanche or snowball? The difference is ==$23==.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "The 'smart' debt order saves ==$23==. Stalling costs more",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"Highest rate first.\" Here's why it ==barely== matters",
+      "score": 74
+    },
+    {
+      "formula": 2,
+      "text": "Stop hunting the 'best' debt plan. Pick the ==sticky== one",
+      "score": 71
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to pick the ==slower== debt plan",
+      "score": 66
+    }
+  ],
+  "caption": "Avalanche or snowball? The difference is $23.\nSay you owe $1,200 at 29% and $400 at 12%, with $200 a month. Both plans finish in 9 months, but the 29% card alone costs about $29 a month in interest. Tonight, write down both balances and rates.\nSend this to the friend who quit budgeting in week two.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 7,
+    "numbers": 17,
+    "humanizer": 82,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: I re-ran the schedule. Avalanche costs $163 and snowball $186 in interest, and both finish in month 9, so the $23 gap and '9 months' are correct. Add the assumption on screen or in the voiceover, e.g. 'minimums of $60 and $40', so the $60/$40/$100 split doesn't look arbitrary.",
+      "Beat 4: 'That's $348 a year. The plan gap is under one month.' is confusing. The debt is gone in 9 months, so a '$348 a year' figure never happens in this example. 'Under one month' of what? Rewrite: 'The 29% card charges about $29 in interest in month one. The plan gap is $23 over 9 months.' Change the count visual to '$29' with the label 'interest in month one on $1,200 at 29%'.",
+      "Beat 5: '$89' covers only the $1,200 card (3 months at 29% is about $89). The $400 card adds about $12, so the full figure is about $101. Either label it 'on the 29% card alone' or use $101. Also cut 'no late fees'. It reads as if skipping payments is free, and a missed payment would add fees on top. Write 'Skip 3 months of payments: interest on the 29% card alone adds $89.'",
+      "Stakes: $23 is a trivial number, and the brief asked for bigger stakes. Make the total the hero: '$1,600 in debt, $163 in interest, gone in 9 months.' Or frame the $23 against the real risk: 'Picking the wrong plan costs $23. Quitting costs $89 in 3 months.' That puts the stall cost on the cover or hook, where the playbook wants a baseline. Hook 2 already does this.",
+      "Clarity and jargon: 'avalanche' and 'snowball' are never defined in plain words before the numbers, and '29%' has no 'APR (the yearly interest rate)'. Add one beat line: 'Avalanche: biggest interest rate first. Snowball: smallest balance first.' Also there are two actions. The caption says 'write down both balances and rates' while the reel says 'set both minimums to autopay'. Keep the autopay action only, and drop the 'March' assumption or write 'in 3 months'. The flip myth 'Best plan has the highest rate' is weak, so use 'Myth: the math-best plan wins. Fact: the plan you keep paying wins.'"
+    ]
+  },
+  "scheduled_at": "2026-12-06T09:00:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 10",
+  "beats": [
+    {
+      "line": "Avalanche or snowball? The difference is $23. Here's what costs more.",
+      "text": "Avalanche or snowball? The difference is ==$23==.",
+      "label": "the gap",
+      "cta": false
+    },
+    {
+      "line": "Say you owe $1,200 at 29% and $400 at 12%, with $200 a month.",
+      "text": "$200 a month, split up",
+      "label": "the setup",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$200== a month",
+        "items": [
+          [
+            "29% card minimum",
+            "$60"
+          ],
+          [
+            "12% card minimum",
+            "$40"
+          ],
+          [
+            "Extra",
+            "$100"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Avalanche pays the 29% card first. Snowball pays the small one. Interest: $163 versus $186.",
+      "text": "Both done in 9 months",
+      "label": "the race",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "avalanche",
+          "value": "$163",
+          "note": "29% card first"
+        },
+        "right": {
+          "label": "snowball",
+          "value": "$186",
+          "note": "smaller balance first"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "The twist: $1,200 at 29% costs about $29 a month. That's $348 a year. The plan gap is under one month.",
+      "text": "$29 a month adds up",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$348",
+        "label": "a year of interest on ==$1,200== at 29%"
+      },
+      "cta": false
+    },
+    {
+      "line": "The slower order adds $23. Three months of no payments, no late fees, adds $89.",
+      "text": "Stopping costs more",
+      "label": "the catch",
+      "visual": {
+        "type": "bars",
+        "title": "Slower order vs ==no payments==",
+        "items": [
+          [
+            "Slower order",
+            "$23"
+          ],
+          [
+            "No payments, 3 months",
+            "$89"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your card apps and set both minimums to autopay.",
+      "text": "Open your card apps",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Tonight, 5 minutes",
+        "items": [
+          "Open both card apps",
+          "Find the autopay setting",
+          "Set it to minimum due"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Same $200 a month, done in 9 months either way. Pick the plan you'll use in March. Send this to the friend who quit budgeting in week two.",
+      "text": "Pick the one you'll ==use==",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "Best plan has the highest rate",
+        "fact": "Same $200 a month, done in 9 months",
+        "flip_at": 1.6
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Avalanche or snowball? The difference is ==$23==.",
+  "cover_sub": "the gap is smaller than you think",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 51.993
+  },
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (topic too small)"
+}

@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-07",
+  "time": "19:30",
+  "format": "reel",
+  "trial": null,
+  "pillar": "debt_basics",
+  "style": "quiz",
+  "hook_formula": 23,
+  "topic": "What a $1,000 card balance costs you each month",
+  "angle": "At 24% APR, $1,000 x 0.24 / 12 = about $20 a month in interest, before you pay off any of the balance. Show the one-line calculation on screen, then the 'pay a bit more than the minimum' fix. Use your real card's APR, not 24%. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "$25 a month on a $1,000 card? ==$1,032== interest",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "$25 a month on a $1,000 card? ==$1,032== interest",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $20 a month.\" That's ==$240== a year",
+      "score": 76
+    },
+    {
+      "formula": 17,
+      "text": "$25 vs $100 a month: the ==interest== math",
+      "score": 74
+    },
+    {
+      "formula": 2,
+      "text": "Stop paying ==$25== a month on a $1,000 card",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If you carry a ==$1,000== balance, watch this",
+      "score": 66
+    }
+  ],
+  "caption": "$25 a month on a $1,000 card at 24%? That's $1,032 in interest, if you add no new charges.\nOf each $25, $20 is interest and $5 cuts the balance. As an example, $100 a month takes about 12 months and saves about $900. That's four times $25, so try your own number.\nOpen your card app, find your real APR, and run the math once tonight.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 9,
+    "numbers": 21,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 9,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 5,
+      "stakes": 9,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "I checked the math and it holds. At 24% APR, $25 a month pays off in about 81 months with about $1,032 interest. $100 a month takes about 12 months with about $127 interest. Interest inside the $25 is about $19 at month 12, $15 at month 36 and $9 at month 60. The only fixes are wording, below.",
+      "Hook, beat 1: '$25 a month on a $1,000 card? $1,032 interest' has no time baseline, so a thumb-scroller may read $1,032 as a yearly cost. Write: '$25 a month on a $1,000 card? $1,032 in interest over 7 years.' Keep it near 10 words and drop the awkward question mark.",
+      "Beats 3 and 4 ('How much of a $25 payment cuts the balance?', 'Your $25 payment' split of $20/$5) are only true for month 1. Say 'In month 1' in the quiz question, the voice line and the split title. Otherwise beat 5 ($9 interest at month 60) looks like it contradicts beat 4.",
+      "Beat 6 line: 'At $100, about 12.' It's missing the unit when spoken, and on-screen '12 months' is the only clue. Write: 'At $25, about 81 months. Almost 7 years. At $100, about 12 months.' Also change the $100 note to 'about $900 less interest' so it's clear what the $900 refers to.",
+      "Beat 7 is the weakest for shares and saves. 'Pay more than the interest' has no number, and 'Save this for payday' is generic. Make the rule numeric: 'Month 1 interest is $20. Pay $50+ and the balance actually moves.' Close with a named send line: 'Send this to the friend who only pays the minimum.' Also, the brief's fix was 'a bit more than the minimum', but the draft jumps to 4x ($100). Add a mid step like $50, or label $25 as an example minimum.",
+      "Small polish: the receipt total '[-$20]' looks like stray bracket syntax, so confirm it renders or write '-$20'. The caption's 'That's four times $25' is filler, so cut it. Add one dry line, like 'The card is very patient. You won't be.' Say 'use your own card's APR instead of 24%' in the voice line, not only in the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-07T19:30:00-05:00",
+  "status": "cancelled",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 13",
+  "beats": [
+    {
+      "line": "Pay $25 a month on a $1,000 card at 24%? That's $1,032 in interest.",
+      "text": "$25 a month on a $1,000 card? ==$1,032== interest",
+      "label": "card math",
+      "cta": false
+    },
+    {
+      "line": "APR is the yearly rate. At 24%, $1,000 costs $240 a year. That's $20 a month.",
+      "text": "$1,000 x 0.24 / 12 = $20",
+      "label": "the setup",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$20== a month math",
+        "items": [
+          [
+            "Balance",
+            "$1,000"
+          ],
+          [
+            "Times 24% a year",
+            "$240"
+          ],
+          [
+            "Divide by 12 months",
+            "$20"
+          ]
+        ],
+        "total": [
+          "Interest a month",
+          "[-$20]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you pay $25 a month, just an example. How much cuts the balance?",
+      "text": "Where does the $25 go?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "How much of a $25 payment cuts the balance?",
+        "options": [
+          "$5",
+          "$15",
+          "$25"
+        ],
+        "answer": "$5"
+      },
+      "cta": false
+    },
+    {
+      "line": "Just $5. The other $20 is interest.",
+      "text": "$20 interest, $5 balance",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$25== payment",
+        "items": [
+          [
+            "Interest",
+            "$20"
+          ],
+          [
+            "Balance",
+            "$5"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Each payment trims the balance, but slowly. By month 60, $9 of each $25 is interest.",
+      "text": "The $20 shrinks slowly",
+      "label": "the slow part",
+      "visual": {
+        "type": "growth",
+        "title": "Interest inside each ==$25== payment",
+        "items": [
+          [
+            "Mo 1",
+            "$20"
+          ],
+          [
+            "Mo 12",
+            "$19"
+          ],
+          [
+            "Mo 36",
+            "$15"
+          ],
+          [
+            "Mo 60",
+            "$9"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "At $25, it takes about 81 months. Almost 7 years. At $100, about 12, if you add no new charges.",
+      "text": "81 months vs ==12== months",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "pay $25 a month",
+          "value": "$1,032",
+          "note": "interest over 81 months"
+        },
+        "right": {
+          "label": "pay $100 a month",
+          "value": "$127",
+          "note": "about 12 months, $900 less"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "So $25 a month costs $1,032 in interest. Pay more than the interest, or the balance never moves. Save this for payday.",
+      "text": "Pay more than the ==interest==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,032",
+        "label": "interest paying only ==$25== a month at 24%"
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "$25 a month on a $1,000 card? ==$1,032== interest",
+  "cover_sub": "most people guess wrong",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 48.751
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T21:30:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (topic too small)"
+}

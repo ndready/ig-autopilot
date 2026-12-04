@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-04",
+  "time": "13:37",
+  "scheduled_at": "2026-12-04T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": 20,
+  "text": "You're allowed to skip a $90 group dinner.\n\nSay your fun money is $40 a week. That one dinner is 2.25 weeks of it. Skip this one and say yes to the next one you actually want.\n\nSend this to the friend who always picks the pricey place.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'That's the whole trick.' gives no number to remember. Tie the $90 to a weekly fun-money amount so the reader can see the cost.",
+      "No action for today. Add a saveable rule, like 'one yes a month'.",
+      "No one to send it to. Name a friend."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-04-1337-you-re-allowed-to-skip-a.jpg",
+  "card": "You're ==allowed== to skip the $90 dinner"
+}

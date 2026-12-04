@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-10",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Cheaper rent vs the commute",
+  "angle": "Say rent A is $1,100 plus $220 commute = $1,320, rent B is $1,250 with no commute: B is $70 cheaper, $840 a year.",
+  "pillar": "paycheck_math",
+  "score": 80,
+  "hook_formula": 17,
+  "hook": "$1,100 rent plus commute vs ==$1,250== rent",
+  "style": "quiz",
+  "source": "evergreen",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "$1,100 rent plus commute vs ==$1,250== rent",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "The cheaper rent costs ==$840== a year more",
+      "score": 78
+    },
+    {
+      "formula": 13,
+      "text": "$1,100 rent became ==$1,320== once the commute showed up",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop comparing ==rent== alone. Add the commute.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you're comparing two apartments, ==watch== this.",
+      "score": 62
+    }
+  ],
+  "caption": "$1,100 rent plus a commute vs $1,250 rent. Which is cheaper?\nWith a $220 commute, the $1,100 place is $1,320 a month. The $1,250 place wins by $70, or $840 a year.\nSend this to the friend who's comparing two apartments by rent alone.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 7,
+    "numbers": 15,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Clarity: the framing flips between beats. Beat 3 says 'Rent B wins by $70', then beat 5 says '$840 a year extra' and the cheaper-looking place 'costs you extra'. Pick one direction. Write beat 5 as '$70 a month saved is $840 a year in your pocket by picking the pricier rent'. Rewrite hook 2 ('The cheaper rent costs $840 a year more') the same way, because as written it's confusing.",
+      "Beat 1 and beat 2 both end by asking 'Which is cheaper?', and the spoken lines are 12+ words. Cut the question from beat 2's line and let the quiz visual ask it. Trim beat 1 to: 'Rent A is $1,100. Rent B is $1,250. Which is cheaper?'",
+      "Beat 7 packs three actions into one beat: open maps, price the drive, add it to rent, plus the send line. That breaks the playbook rule of one action per beat. Keep one: 'Open your maps app and price the drive for each place.' Move the send line to the caption or give it its own short beat. The checklist should then read 'Rent + drive cost = real total'.",
+      "The rule beat is tied to this one example ('Rent gap is $150 = tie'). Make it a rule people can save: 'If the extra rent is less than the drive cost, pay the rent.' Show $150 extra rent vs $220 drive on screen. That's easier to remember than a four-bar chart that mixes the gap with three drive costs.",
+      "The $220 commute is never defined, so it feels invented. Say what's in it once: 'gas and parking, $220 a month'. Also use 'commute' or 'drive' consistently, not both. The stakes are good ($840 a year, and the $2,640 drive cost is the real shocker). Lead the hook with the yearly number, e.g. 'A $70 cheaper rent costs $840 a year', rather than the monthly setup."
+    ]
+  },
+  "scheduled_at": "2026-12-10T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 41",
+  "beats": [
+    {
+      "line": "$1,100 rent plus a commute, or $1,250 with none. Which is cheaper?",
+      "text": "$1,100 rent plus commute vs ==$1,250== rent",
+      "label": "rent math",
+      "cta": false
+    },
+    {
+      "line": "Say the $1,100 place means a $220 drive every month. At the $1,250 place, you walk. Cheaper a month?",
+      "text": "Which costs less a month?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "A: $1,100 + $220 drive. B: $1,250, no drive. Cheaper a month?",
+        "options": [
+          "Rent A",
+          "Rent B",
+          "Same"
+        ],
+        "answer": "Rent B"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent B. $1,100 plus $220 is $1,320 a month. Rent B is $1,250. That's $70 less.",
+      "text": "Rent B wins by $70",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "A: $1,100 + $220 drive. B: $1,250, no drive. Cheaper a month?",
+        "options": [
+          "Rent A",
+          "Rent B",
+          "Same"
+        ],
+        "answer": "Rent B"
+      },
+      "cta": false
+    },
+    {
+      "line": "The drive costs $2,640 a year. The rent savings are only $1,800.",
+      "text": "Drive $2,640 vs savings $1,800",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the drive",
+          "value": "$2,640",
+          "note": "$220 x 12 months"
+        },
+        "right": {
+          "label": "rent savings",
+          "value": "$1,800",
+          "note": "$150 x 12 months"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "$70 a month, twelve months, is $840. That's what the cheaper-looking place costs you extra.",
+      "text": "$840 a year extra",
+      "label": "the net",
+      "visual": {
+        "type": "count",
+        "number": "$840",
+        "label": "a year extra from ==$70== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent gap is $150. If the drive costs more, the cheap place loses.",
+      "text": "==$150== = tie",
+      "label": "the rule",
+      "visual": {
+        "type": "bars",
+        "title": "Rent gap is ==$150==",
+        "items": [
+          [
+            "Rent gap",
+            "$150"
+          ],
+          [
+            "$100 drive: A wins",
+            "$100"
+          ],
+          [
+            "$150 drive: tie",
+            "$150"
+          ],
+          [
+            "$220 drive: A loses",
+            "$220"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your maps app, price the drive for each place, add it to rent. Send this to the friend who's comparing two apartments by rent alone.",
+      "text": "Rent + drive = real cost",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Rent",
+          "Monthly drive cost",
+          "Total"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "$1,100 rent plus commute vs ==$1,250== rent",
+  "cover_sub": "most people guess wrong",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 55.961
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T14:00:00-05:00",
+    "status": "queued"
+  }
+}

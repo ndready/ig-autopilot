@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-07",
+  "time": "17:33",
+  "scheduled_at": "2026-12-07T17:33:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "$1,400 for 30 days is about $47 a day.\n\nYou start feeling broke on day ___ of the month. What's your day number?\n\nOpen your bank app and divide your balance by the days until payday.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "The math is right: $1,400 / 30 = $46.67, so about $47.",
+      "Open with the number: '$1,400 for 30 days is about $47 a day.' It's a stronger first line than the fill-in-the-blank.",
+      "There's no action. Add 'Open your bank app and divide your balance by the days until payday.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T21:07:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Small money win this week: ___.\n\nEven $5 moved to savings counts. Say you move $5 a week: that's $260 a year.\n\nWhat's yours?",
+  "text": "$5 a week is $260 a year.\n\n$5 x 52 weeks = $260. That's 26% of a first $1,000, with no spreadsheet.\n\nOpen your bank app and set a $5 weekly auto-transfer. Start small enough that you won't cancel it.\n\nWhat's your weekly number?",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6,
+    "overall": 5.1,
     "pass": false,
     "notes": [
-      "'my small money win this week: ___' has no figure to react to. Add '$5 a week is $260 a year.'",
-      "'$5 moved counts' is vague. Say where it moved to.",
-      "Close with 'What's yours?' for an easy answer."
+      "Hook: 'Small money win this week: ___.' is a generic fill-in-the-blank that a tired thumb scrolls past. Open with the number: '$5 a week is $260 a year.'",
+      "The math is correct ($5 x 52 = $260) but buried in line 3. Move it to line 1 and tie it to the goal: $260 is 26% of a first $1,000.",
+      "No action for today. Add: 'Open your bank app and set a $5 weekly auto-transfer.'"
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "quality-upgrade-2026-12-04"
 }

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-05T08:03:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "What's the one bill that shows up once a year and flattens your month?\n\nInsurance, a renewal, a car thing?",
+  "text": "Say your car insurance renews at $480 every March.\n\nSet aside $40 a month and March is already paid for. Skip it and March flattens you.\n\nWhich month hurts most for you?",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'flattens your month' is vivid but has no number. Add 'Say it's a $480 insurance renewal in March.'",
+      "Add the fix math: '$480 / 12 = $40 a month.'",
+      "End on a 3-word question: 'Which month hurts most?'"
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }

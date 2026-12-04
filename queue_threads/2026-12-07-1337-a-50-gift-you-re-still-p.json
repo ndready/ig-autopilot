@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-07",
+  "time": "13:37",
+  "scheduled_at": "2026-12-07T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Say you put five $50 gifts on a card. That's $250.\n\nPay $50 a month and you're still paying 5 months later, before any interest. A gift shouldn't outlast the wrapping paper.\n\nOpen your card app and look for any gift charge you haven't paid off.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 96,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'It's a subscription' is the wrong metaphor. A subscription repeats forever, while this is one purchase paid off slowly. Drop it.",
+      "'still paying for in March' assumes a date. Write 'Say you put five $50 gifts on a card' instead.",
+      "'Five $50 gifts... Pay $50 a month' is hard to follow. Show the math: '5 x $50 = $250. At $50 a month, that's 5 months.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-07-1337-a-50-gift-you-re-still-p.jpg",
+  "card": "A $50 gift paid off in March is a ==subscription==",
+  "upgrade": "quality-upgrade-2026-12-04"
+}

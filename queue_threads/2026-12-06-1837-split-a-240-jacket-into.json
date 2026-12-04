@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-06T18:37:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Split a $240 jacket into four payments of $60 and the jacket costs the same.\n\nBut your cash flow just got $60 smaller for a while. That's how buy-now-pay-later creeps in.",
+  "text": "Buy now, pay later splits a $240 jacket into four $60 payments. It's still $240.\n\nWhat changes is the bill. Say it's $60 every two weeks. Add a second order and you owe $120 every two weeks, on a paycheck that didn't grow.\n\nOpen your bank app and add up what's due in the next 30 days.\n\nSend this to the friend with three 'pay in 4' orders.",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,5 +12,16 @@
     "verdict": "PASS"
   },
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Say what buy now, pay later is in plain words on first use.",
+      "'Cash flow just got $60 smaller for a while' is vague. Write 'You owe $60 every two weeks, for 6 weeks.'",
+      "Show the creep: two orders is $120 every two weeks. That's the real stakes."
+    ],
+    "rewritten": true
+  },
+  "upgrade": "quality-upgrade-2026-12-04"
 }
