@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-04",
+  "time": "00:00",
+  "format": "reel",
+  "trial": true,
+  "topic": "Federal student loan borrowers have until Dec 31 to sign up for autopa",
+  "angle": "Example: a $30,000 balance. One percentage point is about $300 a year in interest, or $25 a month, in the first year, before any payments shrink the balance. Checklist: 1) Find your servicer's login. 2) Check that the loans are Direct Loans first paid out on or after July 1, 2012. 3) Turn on autopay. 4) Pick a payment date a few days after payday. Rule of thumb: put the deadline in your calendar today.",
+  "pillar": "debt_basics",
+  "style": "checklist",
+  "hook": "Autopay by ==Dec 31== saves $112 on $30,000",
+  "source": "daily-scan",
+  "why_now": "Newsweek, Business Insider and AOL all covered it on Dec 1. The deadline is 11:59 p.m. ET on Dec 31, 2026, and it was recently extended from Sept 30. The cut runs through June 30, 2028. Nearly 2 million borrowers have already enrolled. Older loans and loans in default are not eligible. Must say 'examples, not advice' and that eligibility depends on the loan.",
+  "hook_formula": 19,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Autopay by ==Dec 31== saves $112 on $30,000",
+      "score": 84
+    },
+    {
+      "formula": "Before And After (#13)",
+      "text": "10 minutes, ==$112== back on a $30,000 loan",
+      "score": 78
+    },
+    {
+      "formula": "The Objection (#12)",
+      "text": "\"I'll do it ==later==.\" Dec 31 says no",
+      "score": 73
+    },
+    {
+      "formula": "If This, Then Watch (#10)",
+      "text": "Got federal loans? ==$112== is waiting",
+      "score": 72
+    },
+    {
+      "formula": "The Steal (#9)",
+      "text": "Steal this ==4-step== autopay checklist",
+      "score": 63
+    }
+  ],
+  "caption": "Autopay by Dec 31 saves $112 on $30,000.\nIf you enroll by Dec 31, 2026 and it starts in January, a 0.25 point rate cut is about $112 through June 2028. Eligibility depends on your loan.\nSend this to the friend with federal loans who keeps saying 'I'll set it up later.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.0,
+    "hook_words": 8,
+    "numbers": 17,
+    "humanizer": 93,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook 'Autopay by Dec 31 saves $112 on $30,000' gives $112 no time baseline, which the playbook says to stop doing. A tired thumb also can't tell whether it's one year or ten. Write 'Autopay by Dec 31 saves $112 on a $30,000 loan' only if the unit is clear, or better: 'Autopay by Dec 31: $75 a year back on $30,000.' $75 a year is the cleaner, checkable figure. Use $112 only in the 18-month beat.",
+      "Stakes are weak. $75 a year ($6.25 a month) is trivial next to a $30,000 balance. Lead with the framing the brief already gives: 'Every 1 point of interest on $30,000 is $300 a year,' then show the 0.25 autopay cut as one quarter of that. Or frame the $112 as 'about $112 for ten minutes of work.' Right now the big-number visual is small and the reader may feel 'so what.'",
+      "Accuracy and sourcing. (a) The 0.25-point discount isn't in the brief's facts, so verify it against the source before publishing and label 6.00% to 5.75% as 'say.' (b) $75 x 1.5 is $112.50, so the bar, hook and caption should read 'about $110' or '$113,' not a flat $112. (c) Beat 1 and the hook state $112 as a sure saving, but it assumes a January start and a balance that doesn't shrink. Put 'about' and 'if it starts in January' in the on-screen text too, not only in the spoken line.",
+      "Eligibility and disclaimer come too late. 'Examples, not advice' and 'eligibility depends on your loan' are required by the brief, but eligibility only appears in beat 5 and the disclaimer in the last beat. The caption has neither 'examples, not advice' nor the exclusions. Add 'Examples, not advice. Older loans and loans in default aren't eligible' to the caption. In beat 5, add the default exclusion to 'Only federal Direct Loans from July 2012 on qualify.' Also change the checklist item 'Direct Loans (federal), Jul 2012+' to 'Direct Loans first paid out Jul 1, 2012 or later.'",
+      "Beat 4 breaks the one-action-per-beat rule. The line says 'open your servicer login and turn on autopay' while the checklist shows 4 steps. Spoken: 'Step one: find your servicer login. Check your loan type, then turn autopay on.' Also, the opening and closing visuals are the same 'count $112' card, so the reel ends where it started. Make the last visual the calendar action, for example a checklist or flip 'Dec 31 / 11:59 p.m. ET' with 'Set a calendar reminder now,' and keep the 'Send this to the friend...' line in the voice-over."
+    ]
+  },
+  "scheduled_at": "2026-12-04T00:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 01",
+  "beats": [
+    {
+      "line": "Autopay by December 31 saves about $112 on a $30,000 balance.",
+      "text": "Autopay by Dec 31 saves ==$112== on $30,000",
+      "label": "the payoff",
+      "visual": {
+        "type": "count",
+        "number": "$112",
+        "label": "on a ==$30,000== loan if you enroll by Dec 31, 2026"
+      },
+      "cta": false
+    },
+    {
+      "line": "Autopay lowers your interest rate, what borrowing costs, by 0.25 points. Say 6.00% to 5.75%. That's $75 a year.",
+      "text": "Rate drops ==0.25 points==",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$30,000== balance",
+        "items": [
+          [
+            "Balance",
+            "$30,000"
+          ],
+          [
+            "x 0.25% a year",
+            "[+$75]"
+          ],
+          [
+            "$75 / 12 a month",
+            "[+$6.25]"
+          ]
+        ],
+        "total": [
+          "Saved a year",
+          "[+$75]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The cut runs through June 30, 2028. If it starts in January, that's 18 months: about $112, before payments shrink the balance.",
+      "text": "About ==$112== by June 2028",
+      "label": "the window",
+      "visual": {
+        "type": "bars",
+        "title": "Autopay cut, ==18 months==",
+        "items": [
+          [
+            "12 months",
+            "$75"
+          ],
+          [
+            "18 months",
+            "$112"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your servicer login, the company you pay, and turn on autopay.",
+      "text": "Four steps, ten minutes",
+      "label": "tonight's steps",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Find your servicer login",
+          "Direct Loans (federal), Jul 2012+",
+          "Turn on autopay",
+          "Pick a date after payday"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Sign-up closes 11:59 p.m. Eastern, December 31, 2026. Only federal Direct Loans from July 2012 on qualify, so eligibility depends on your loan.",
+      "text": "Sign-up closes ==Dec 31==",
+      "label": "the catch",
+      "visual": {
+        "type": "flip",
+        "myth": "I'll set it up later.",
+        "fact": "Sign-up closes Dec 31, 2026, 11:59 p.m. ET.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Put Dec 31 in your calendar today. Examples, not advice. Send this to the friend with federal loans who says, I'll set it up later.",
+      "text": "Put ==Dec 31== in your calendar today",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$112",
+        "label": "through June 2028 on ==$30,000==, for ten minutes"
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Autopay by ==Dec 31== saves $112 on $30,000",
+  "cover_sub": "ten minutes, about $112 back",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 55.357
+  }
+}

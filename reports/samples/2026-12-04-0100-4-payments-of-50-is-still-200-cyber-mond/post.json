@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-04",
+  "time": "01:00",
+  "format": "carousel",
+  "trial": true,
+  "topic": "4 payments of $50 is still $200. Cyber Monday set a BNPL record, so sh",
+  "angle": "Example: a $200 gift split into 4 payments of $50, one per paycheck. Receipt lines: Payment 1 [-$50], Payment 2 [-$50], Payment 3 [-$50], Payment 4 [-$50]. Total [-$200]. The take: the plan has to hold $50 from each of the next 4 paychecks before you tap 'pay later'. One page, one habit: write the 4 payments on your payday page first.",
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook": "4 payments of $50 is still ==$200==",
+  "source": "daily-scan",
+  "why_now": "Adobe reported on Dec 1 that BNPL spending hit an all-time high of $1.10B on Cyber Monday, up 6% year over year. Adobe forecasts a record $21.3B of BNPL spending across Nov and Dec, so more installment plans are being started right now.",
+  "hook_formula": 4,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 4,
+      "text": "4 payments of $50 is still ==$200==",
+      "score": 88
+    },
+    {
+      "formula": "bnpl",
+      "text": "BNPL is ==not== free money",
+      "score": 74
+    },
+    {
+      "formula": "real_cost",
+      "text": "3 gifts on pay later is ==12 payments==",
+      "score": 79
+    }
+  ],
+  "caption": "4 payments of $50 is still $200.\nBuy now, pay later (BNPL) hit a Cyber Monday record, $1.10B per Adobe. One $200 gift is $50 on each payday, and three gifts is 12 payments, or $600.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 7,
+    "numbers": 42,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 5
+    },
+    "notes": [
+      "Accuracy and timing: the draft says '$50 each payday' and 'Payday 1 (checkout)', but the first payment is due at checkout, not on a payday. It also assumes the reader is paid every 2 weeks, while our audience is paid monthly. Change slide 3 to 'Pay $50 at checkout, then $50 every 2 weeks.' Change the table rows to 'Today (checkout)', 'Week 2', 'Week 4', 'Week 6'. Then tell the reader to mark each due date on their payday page. Also change 'Hold $50 per gift, each payday' to 'Hold $50 per gift for each due date', and use the same wording in the caption.",
+      "One action per slide: the 'trick' slide says to write the 4 payments on the payday page. The next slide says 'Open your bank app. Set a $50 transfer on each payday, per gift.' That is two actions on one slide, and the second one repeats the first. Keep one action, the payday page. Cut the bank-app line, or move it to the CTA as a separate under-10-minute step. Make the rule number-based, for example 'Gifts x $50 = what you owe each time'.",
+      "Visual: 6 of 9 slides use the same 'step' template, and slide 2 is just text. The brief asked for a receipt, but the receipt lines are squashed into 'Payment 1..4 x [-$50]'. Show the four lines as in the brief: Payment 1 [-$50], Payment 2 [-$50], Payment 3 [-$50], Payment 4 [-$50], Total [-$200]. Make slide 2 a big_number ('$1.10B' with the label 'BNPL spend on Cyber Monday'). Make slide 4 a compare/bars slide: 1 gift $200 vs 3 gifts $600.",
+      "Stakes and repetition: the table slide repeats the 12 payments / $600 math from slide 4, so it adds nothing new. Use it for something the reader doesn't already have. For example, put a three-gift receipt (3 x $200 = [-$600]) next to the $220 left. That shows $150 of the first $220 gone at checkout, with 3 more rounds still due. Slide 5's '3 payments [-$150]' also needs a unit: '3 payments x $50 = [-$150]'. And '= $70 left to spend' is missing its brackets, so it doesn't match the other receipt lines.",
+      "Hook and caption polish: option 3 ('3 gifts on pay later is 12 payments') has no dollar baseline, so use '3 gifts on pay later is $600 in payments'. 'BNPL is not free money' is jargon with no number. The caption never gives a save prompt or a rule of thumb. Add a line such as 'Rule: gifts x $50 = what you owe each time', and keep the Adobe stat only as the 'why now' line."
+    ]
+  },
+  "scheduled_at": "2026-12-04T01:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "paper",
+  "page": "page 02",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "4 payments of $50 is still ==$200==",
+      "sub": "Three gifts is 12 payments. That's $600.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Buy now, pay later (BNPL) hit a Cyber Monday ==record==",
+      "body": "Adobe says $1.10B in one day. Each plan is 4 bills, not 1 gift."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "One gift, four payments",
+      "body": "Pay $50 today, then $50 each payday.",
+      "math": [
+        "4 payments x [-$50]",
+        "= [-$200] for one gift"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 2",
+      "title": "Three gifts, three plans",
+      "math": [
+        "3 gifts x 4 payments = 12 payments",
+        "12 x [-$50]",
+        "= [-$600] by the last payment"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "Check each payday",
+      "body": "Say you've got $220 after bills.",
+      "math": [
+        "Left after bills [+$220]",
+        "3 payments [-$150]",
+        "= $70 left to spend"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Write the 4 payments on your payday page",
+      "body": "Do it before you tap 'pay later'. Mark $50 on each payday."
+    },
+    {
+      "template": "step",
+      "label": "the rule",
+      "title": "Hold ==$50== per gift, each payday",
+      "body": "Open your bank app. Set a $50 transfer on each payday, per gift."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "3 gifts, by payday",
+      "rows": [
+        [
+          "Payday 1 (checkout)",
+          "[-$150]"
+        ],
+        [
+          "Payday 2",
+          "[-$150]"
+        ],
+        [
+          "Payday 3",
+          "[-$150]"
+        ],
+        [
+          "Payday 4",
+          "[-$150]"
+        ]
+      ],
+      "total": [
+        "Total",
+        "[-$600]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says \"it's only $50\"",
+      "body": "Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits showing why 4 payments of $50 is still $200. It explains buy now, pay later (BNPL) and the Adobe Cyber Monday figure, then shows example math for one gift ($200), three gifts ($600), and what's left from a $220 example after three $50 payments. It ends with a rule to set a $50 transfer on each payday and a payday table totaling $600.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": []
+}
