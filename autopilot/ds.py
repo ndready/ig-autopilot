@@ -140,8 +140,9 @@ def carousel(post, out_dir, page_label):
     return [f.name for f in files], lint
 
 
-def reel_cover(hook, sub, ground, path):
-    job = {"id": "reel-cover", "type": "reel", "items": [{"template": "reel_cover", "variant": ground, "hook": hook, "sub": sub or ""}],
+def reel_cover(hook, sub, ground, path, kicker=""):
+    job = {"id": "reel-cover", "type": "reel", "items": [{"template": "reel_cover", "variant": ground, "hook": hook, "sub": sub or "",
+                                                          "kicker": kicker or ""}],
            "prefix": "cover"}
     with tempfile.TemporaryDirectory() as tmp:
         files, _ = render_job(job, tmp)
@@ -281,17 +282,18 @@ def reel_frame(path, ground, page_label, step_label, headline, caption_words, ac
     _sparkle(d, SW - 230, SAFE_BOTTOM - 150, 20, g["acc"])
     # page label + counter (hand)
     d.text((x0, SAFE_TOP - 40), page_label, font=_f("hand", 46), fill=g["acc"])
-    if step_label:
+    if step_label and step_label.lower().strip() not in plain(headline).lower():
         d.text((x0, SAFE_TOP + 40), step_label, font=_f("hand", 52), fill=g["acc"])
-    # headline (display, shrink to fit)
+    # headline (display, shrink to fit; fills the page instead of leaving it empty)
     hw = _runs(headline)
+    yend = SAFE_TOP + 120
     if hw:
-        f, lh = _fit_rich(d, hw, "disp", tw - 120, 560, 132, 72, 1.04)
-        _draw_rich(d, hw, f, x0, SAFE_TOP + 120, tw - 120, lh, g, _money(ground))
+        f, lh = _fit_rich(d, hw, "disp", tw - 60, 640, 168, 76, 1.02)
+        yend, _ = _draw_rich(d, hw, f, x0, SAFE_TOP + 120, tw - 60, lh, g, _money(ground))
     # live caption: 3-word chunk, current word lit
     if caption_words:
         fc = _f("bold", 76)
-        cy = 1060
+        cy = min(1250, max(1060, yend + 70))
         words = []
         for k, w in caption_words:
             words.append((plain(w), "hl" if k == active else "plain"))
@@ -329,8 +331,15 @@ def reel_voiced(post, out_dir, timing, wav, ground, page_label):
     beats = post["beats"]
     total = timing["duration"]
     cover = out / "cover.jpg"
-    reel_cover(post.get("cover_text") or beats[0].get("text", ""), post.get("cover_sub") or "", ground, cover)
+    reel_cover(post.get("cover_text") or beats[0].get("text", ""), post.get("cover_sub") or "", ground, cover,
+               kicker=post.get("series") or "")
     frames = [(cover, 0.0)]
+    # colour cut on every beat: each beat gets its own ground, never the same as the one before
+    seq, prev = [], ground
+    for k in range(len(beats)):
+        g_k = ground if k == 0 else BEAT_RHYTHM[(BEAT_RHYTHM.index(prev) + 1) % len(BEAT_RHYTHM)]
+        seq.append(g_k)
+        prev = g_k
     n = 0
     for bi, (b, tb) in enumerate(zip(beats, timing["beats"])):
         if bi == 0:
@@ -360,7 +369,7 @@ def reel_voiced(post, out_dir, timing, wav, ground, page_label):
             if kind in ("receipt", "checklist") and n_items:
                 shown = 1 + int((ev - t0) / max(0.01, (t1 - t0) * 0.7 / n_items))
             p = out / f"vf_{n:04d}.jpg"
-            visual_frame(p, ground, page_label, label, b, cw, wi, min(1.0, ev / total), ev - t0, shown)
+            visual_frame(p, seq[bi], page_label, label, b, cw, wi, min(1.0, ev / total), ev - t0, shown)
             frames.append((p, ev))
             n += 1
     lst = out / "frames.txt"
@@ -373,6 +382,10 @@ def reel_voiced(post, out_dir, timing, wav, ground, page_label):
     video = out / "reel.mp4"
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg not found")
+    try:  # soft pop on every beat cut, mixed under the voice
+        wav = _with_pops(Path(wav), [tb["start"] for tb in timing["beats"][1:]], out / "mix.wav")
+    except Exception as e:  # never block a reel over sound effects
+        print(f"[ds] pops skipped: {e}")
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(wav),
            "-vf", f"scale={SW}:{SH},setsar=1,fps=30,format=yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -381,13 +394,57 @@ def reel_voiced(post, out_dir, timing, wav, ground, page_label):
     for p, _ in frames[1:]:
         p.unlink()
     lst.unlink()
+    (out / "mix.wav").unlink(missing_ok=True)
     return video.name, cover.name
 
 
 # ------------------------------------------------------------------ format library: per-beat visuals
 # Each reel beat may carry a `visual` that matches what the beat says. All drawn in the design system.
 #   headline (default) | receipt | quiz | reveal | versus | flip | count | checklist
-VISUALS = ("headline", "receipt", "quiz", "reveal", "versus", "flip", "count", "checklist")
+BEAT_RHYTHM = ("cobalt", "paper", "lime", "ink")
+
+
+def _with_pops(wav, times, out_path):
+    """Mix a short soft 'pop' under the voice at each time (seconds). Returns the new wav path."""
+    import wave
+    import numpy as np
+    with wave.open(str(wav)) as w:
+        sr, ch, sw, n = w.getframerate(), w.getnchannels(), w.getsampwidth(), w.getnframes()
+        raw = w.readframes(n)
+    if sw != 2:
+        return wav
+    a = np.frombuffer(raw, dtype=np.int16).astype(np.float32).reshape(-1, ch)
+    t = np.arange(int(sr * 0.09)) / sr
+    pop = (np.sin(2 * np.pi * (520 + 900 * np.exp(-t * 60)) * t) * np.exp(-t * 45)) * 0.16 * 32767
+    for s0 in times:
+        i = int(s0 * sr)
+        if 0 <= i < len(a):
+            j = min(len(a), i + len(pop))
+            a[i:j] += pop[: j - i, None]
+    a = np.clip(a, -32768, 32767).astype(np.int16)
+    with wave.open(str(out_path), "wb") as w:
+        w.setnchannels(ch); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes(a.tobytes())
+    return out_path
+
+
+def _num(s):
+    m = re.search(r"-?[\d,]+(\.\d+)?", plain(str(s)))
+    return float(m.group(0).replace(",", "")) if m else 0.0
+
+
+def _count_text(target, frac):
+    """target like '$1,825' shown at frac (0-1) of its value, keeping the prefix/suffix."""
+    target = plain(str(target))
+    m = re.search(r"-?[\d,]+(\.\d+)?", target)
+    if not m:
+        return target
+    cur = float(m.group(0).replace(",", "")) * frac
+    fmt = f"{cur:,.0f}" if "." not in m.group(0) else f"{cur:,.2f}"
+    return target[:m.start()] + fmt + target[m.end():]
+
+
+VISUALS = ("headline", "receipt", "quiz", "reveal", "versus", "flip", "count", "checklist", "bars", "split", "growth")
 
 
 def _base(ground, page_label, step_label):
@@ -566,4 +623,74 @@ def visual_frame(path, ground, page_label, step_label, beat, caption_words, acti
         _draw_rich(d, _runs(lab), fl, x0, top + 60 + fn.size + 40, tw, lh, g, mon)
         _sparkle(d, SW - 150, SAFE_TOP + 4, 50, g["acc"])
         return _finish(im, d, g, x0, ground, caption_words, active, progress, path)
+    if kind in ("bars", "split", "growth"):
+        items = [it for it in (v.get("items") or v.get("points") or []) if isinstance(it, (list, tuple)) and len(it) >= 2][:5]
+        title = v.get("title") or beat.get("text") or ""
+        f, lh = _fit_rich(d, _runs(title), "disp", tw, 300, 104, 60, 1.04)
+        y, _ = _draw_rich(d, _runs(title), f, x0, top, tw, lh, g, mon)
+        y += 50
+        grow = _ease(t_in_beat / 0.9)
+        vals = [_num(it[1]) for it in items] or [1]
+        vmax = max(vals) or 1
+        palette = [g["acc"], g["fg"], C["cobalt"] if ground != "cobalt" else C["paper"], C["money_out"], g["soft"]]
+        fl, fv = _f("hand", 54), _f("disp", 64)
+        if kind == "bars":
+            for k, it in enumerate(items):
+                frac = max(0.0, min(1.0, grow * 1.6 - k * 0.3))
+                d.text((x0, y), plain(it[0])[:26], font=fl, fill=g["fg"])
+                bw = int((tw - 20) * (vals[k] / vmax) * frac)
+                d.rounded_rectangle([x0, y + 74, x0 + max(24, bw), y + 174], 24, fill=palette[k % 3])
+                txt = _count_text(it[1], frac)
+                tx = x0 + max(24, bw) + 20
+                if tx + d.textlength(txt, font=fv) > SW - PAD:
+                    tx = x0 + 24
+                    col = C["ink"] if palette[k % 3] in (C["lime"], C["paper"], C["mist"]) else C["paper"]
+                else:
+                    col = g["fg"]
+                d.text((tx, y + 88), txt, font=fv, fill=col)
+                y += 230
+            return _finish(im, d, g, x0, ground, caption_words, active, progress, path, caption_y=max(1300, y + 20))
+        if kind == "split":
+            total = sum(vals) or 1
+            bx, bh = x0, 170
+            cols = {"cobalt": [C["lime"], C["paper"], "#FF8A7E", C["ink"]],
+                    "paper": [C["cobalt"], C["lime"], C["money_out"], C["ink"]],
+                    "lime": [C["cobalt"], C["ink"], C["money_out"], C["paper"]],
+                    "ink": [C["lime"], C["cobalt"], "#FF8A7E", C["paper"]]}[ground]
+            for k, it in enumerate(items):
+                frac = max(0.0, min(1.0, grow * 1.6 - k * 0.3))
+                w_k = int(tw * vals[k] / total * frac)
+                if w_k > 4:
+                    d.rounded_rectangle([bx, y, bx + w_k, y + bh], 18, fill=cols[k % len(cols)])
+                bx += int(tw * vals[k] / total)
+            y += bh + 60
+            for k, it in enumerate(items):
+                d.rounded_rectangle([x0, y + 14, x0 + 44, y + 58], 10, fill=cols[k % len(cols)])
+                d.text((x0 + 70, y), plain(it[0])[:22], font=fl, fill=g["fg"])
+                txt = plain(it[1])
+                d.text((SW - PAD - d.textlength(txt, font=fv), y - 4), txt, font=fv, fill=g["fg"])
+                y += 92
+            return _finish(im, d, g, x0, ground, caption_words, active, progress, path, caption_y=max(1300, y + 20))
+        # growth: columns rise one by one, the last value counts up big
+        n_it = max(1, len(items))
+        gap = 26
+        cw_ = (tw - gap * (n_it - 1)) // n_it
+        base_y = 1180
+        hmax = base_y - y - 170
+        for k, it in enumerate(items):
+            frac = max(0.0, min(1.0, grow * 1.8 - k * 0.35))
+            h = int(hmax * (vals[k] / vmax) * frac)
+            cx0 = x0 + k * (cw_ + gap)
+            d.rounded_rectangle([cx0, base_y - max(12, h), cx0 + cw_, base_y], 18,
+                                fill=g["acc"] if k == n_it - 1 else (g["soft"] if ground != "paper" else C["mist"]))
+            fx = _f("hand", 46)
+            lab = plain(it[0])[:10]
+            d.text((cx0 + (cw_ - d.textlength(lab, font=fx)) / 2, base_y + 14), lab, font=fx, fill=g["fg"])
+            if frac > 0.05:
+                vt = _count_text(it[1], frac)
+                fvv = _f("disp", 50)
+                while fvv.size > 30 and d.textlength(vt, font=fvv) > cw_ + gap:
+                    fvv = _f("disp", fvv.size - 4)
+                d.text((cx0 + (cw_ - d.textlength(vt, font=fvv)) / 2, base_y - max(12, h) - fvv.size - 14), vt, font=fvv, fill=g["fg"])
+        return _finish(im, d, g, x0, ground, caption_words, active, progress, path, caption_y=1300)
     return reel_frame(path, ground, page_label, step_label, beat.get("text") or "", caption_words, active, progress)

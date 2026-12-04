@@ -105,8 +105,17 @@ def day_wants(cfg, d):
     n_reel = int(r.get("ramp_to" if late else "per_day", 1))
     n_trial = int(r.get("trials_ramp_to" if late else "trials_per_day", 0))
     learned = read_json(DATA / "timing.json", {}).get("instagram", {})
-    out = [("reel", t, False) for t in (learned.get("times") or r.get("times", ["19:30"]))[:n_reel]]
-    out += [("reel", t, True) for t in (learned.get("trial_times") or r.get("trial_times", ["09:00"]))[:n_trial]]
+    def pick(learned_t, default_t, n):  # learned hours first, topped up from config; never two reels at one time
+        seen, res = set(), []
+        for t in list(learned_t or []) + list(default_t or []):
+            if t not in seen:
+                seen.add(t)
+                res.append(t)
+        return res[:n]
+    reel_t = pick(learned.get("times"), r.get("times", ["19:30"]), n_reel)
+    trial_t = [t for t in pick(learned.get("trial_times"), r.get("trial_times", ["09:00"]), n_trial + n_reel) if t not in reel_t][:n_trial]
+    out = [("reel", t, False) for t in reel_t]
+    out += [("reel", t, True) for t in trial_t]
     c = sch.get("carousels", {})
     if DAYS[d.weekday()] in c.get("days", []):
         out.append(("carousel", c.get("time", "11:00"), False))
@@ -149,7 +158,7 @@ def plan(cfg, start=None, research=True):
     outl = read_json(DATA / "outliers.json", {})
     learn = (DATA / "learnings.md").read_text(encoding="utf-8") if (DATA / "learnings.md").exists() else ""
     lstate = read_json(DATA / "learning.json", {})
-    recent = [p["topic"] for p in _queue_posts()][-30:]
+    recent = [f"{p.get('topic')} | {p.get('hook')}" for p in _queue_posts()][-60:]
     perf = [{k: p.get(k) for k in ("caption", "format", "hook_formula", "reach", "views", "saved", "shares", "like_count", "comments_count")}
             for p in own[:20]]
     for p in perf:
@@ -174,7 +183,14 @@ def plan(cfg, start=None, research=True):
         "  demand (0-30: outlier multiple or seasonal heat or how often real people ask it), "
         "sendability (0-30: would someone DM this to a specific friend?), "
         "math (0-20: has a concrete calculation with example numbers someone can copy today), "
-        "pillar fit (0-20: sits squarely in one content pillar and the 'one page, one habit' positioning).\n"
+        "pillar fit (0-20: sits squarely in one content pillar and the 'one page, one habit' positioning). "
+        "Then SUBTRACT up to 30 for low stakes (a trivial $5-$20 payoff with no yearly/lifetime total or surprising gap) "
+        "and up to 30 for sameness (the same sub-theme as a recent post, e.g. another 'daily spending number').\n"
+        "  Ideas that win in US money content right now: the real yearly/lifetime cost of a normal habit (car payment, "
+        "subscriptions, DoorDash, a $6 latte), 'guess the number' on interest and payoff time, paycheck breakdowns at real "
+        "salaries ($45k, $60k, $85k after tax), this-or-that money choices (lease vs buy, 15 vs 30-year loan, Roth vs "
+        "traditional), compound growth by age, money myths people repeat, 'rich habit vs broke habit', timely rules "
+        "(new year limits, tax season, holiday spending). Use them as angles, with our own numbers.\n"
         f"  a) Niche outliers (reuse their structure, never their wording): "
         f"{json.dumps([{k: o.get(k) for k in ('formula_id', 'hook', 'your_version', 'multiple')} for o in outl.get('outliers', [])], ensure_ascii=False)}\n"
         f"  b) Seasonal moments this month: {season}\n"
@@ -190,7 +206,7 @@ def plan(cfg, start=None, research=True):
         "STEP 2 - PICK. Fill each slot with the highest-scoring ideas (score >= 75 only), spread across pillars. "
         "Slots with trial=true are TRIAL reels: Instagram shows them to non-followers first and shares them with followers "
         "only if they do well. Use them to test a bolder hook, a new hook formula, or a strong idea from a different "
-        "pillar (score >= 70 is fine). Never put the same topic on two slots.\n\n"
+        "pillar (score >= 70 is fine). Never put the same topic on two slots, and no sub-theme more than twice a week.\n\n"
         f"Content pillars and target share (%): {cfg.get('content_pillars')}\n"
         f"Paused hook formulas (do not use): {learning.banned_formulas()}\n"
         f"Topics already used recently (do not repeat): {recent}\n"
@@ -243,20 +259,32 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
                        fixture=lambda: fixtures.carousel(spec))
     return llm.run(cfg, "reel", [brand, ("format-library", []), ("ig-reel", []), ("copywriting", []), ("creative-design", []), HOOKS],
                    "Produce this reel from the weekly plan. It is a FACELESS VOICED reel in the onepage.habits design system: a calm "
-                   "voice reads each beat's `line`; the screen shows the beat's `text` as a big headline (sound-off viewers read only "
-                   "`text`) under a small hand-written `label`.\n" + brief +
+                   "voice reads each beat's `line`; the screen SHOWS each beat as a moving visual (sound-off viewers read the screen "
+                   "only), with a small hand-written `label`. Every beat cuts to a new colour, so the screen keeps changing.\n" + brief +
+                   "\nWhat makes people stop, watch to the end and send it:\n"
+                   "- STAKES: turn the small number into the one that hurts or delights: the yearly, 10-year or lifetime total, or "
+                   "the gap between two choices. '$8 a day' is weak; '$2,920 a year, $40,000 by 40 if invested' is strong.\n"
+                   "- A CURIOSITY GAP in the first 2 seconds that only the last beats close (a question, a 'most people get this "
+                   "wrong', a surprising number). Never give the answer in the hook.\n"
+                   "- One concrete scene people recognise (the Target run, the 3rd streaming app, the car payment, the friend's "
+                   "wedding), not abstract advice.\n"
+                   "- A twist or reveal in the second half (the number is bigger than they guessed, the 'cheap' option costs more).\n"
                    "\nRules: 5-7 beats. Voice-over 80-115 words in total (30-45 seconds). Beat 1: `line` opens with the hook; `text` "
                    "is the hook itself (max 10 words, number or contradiction, ==highlight== the key word) and becomes the reel cover. "
-                   "Middle beats: say one worked calculation out loud with example $ numbers; `text` max 7 words and may use "
-                   "[+$x]/[-$x] money markup and one ==highlight==; `label` like 'step 1', 'the math', 'the trick'. Last beat: loop "
-                   "back to the hook's idea, label 'remember', and ask people to send it to a specific friend. `line` has NO markup. "
-                   "Use the reel `style` from the brief (format-library skill; default notebook): give 1-3 middle beats a `visual` "
-                   "from that style's schema so the screen SHOWS the idea (receipt, quiz + reveal, versus, flip, count, checklist). "
-                   "A quiz must reveal the right answer; every number on screen must match the voice-over. "
+                   "EVERY middle beat gets a `visual` (at most one plain headline beat in the middle), using at least 2 different "
+                   "visual types from the format-library schema: receipt, quiz + reveal, versus, flip, count, checklist, bars, split, "
+                   "growth. Pick the visual that SHOWS that beat's idea (two choices -> versus or bars; where money goes -> split or "
+                   "receipt; money over time -> growth or count; a number people misjudge -> quiz then reveal). `text` (max 7 words) "
+                   "is a fallback headline. `label` is short and hand-written ('the math', 'the twist', 'guess'), never repeats the text. "
+                   "Last beat: pay off the hook with the payoff number, label 'remember', then ONE call to action that fits the post "
+                   "(rotate: 'save this for payday', 'comment the word X', 'send it to the friend who...', 'follow for part 2'). "
+                   "`line` has NO markup. Every number on screen must match the voice-over and the math must be right. "
+                   "`series`: the style's series name from the format-library (e.g. 'receipt check', 'guess the number'). "
                    "Plain words, grade 6, contractions. Caption (no hashtags, no disclaimer, the system adds them): hook line, 1-2 "
-                   f"lines of context, one CTA (default: {cta})." + rules +
-                   "\nReturn JSON: {\"style\", \"hooks\": [{\"formula\", \"text\", \"score\"}], \"beats\": [{\"line\", \"text\", \"label\", "
-                   "\"visual\" (optional), \"cta\" (bool)}], \"cover_text\", \"cover_sub\" (<=8 words, e.g. 'the math in 30 seconds'), \"caption\"}",
+                   f"lines of context with the payoff number, one CTA (default: {cta})." + rules +
+                   "\nReturn JSON: {\"style\", \"series\", \"hooks\": [{\"formula\", \"text\", \"score\"}] (5 hooks, different formulas), "
+                   "\"beats\": [{\"line\", \"text\", \"label\", \"visual\", \"cta\" (bool)}], \"cover_text\", "
+                   "\"cover_sub\" (<=8 words, a promise like 'the math in 30 seconds' or 'most people guess wrong'), \"caption\"}",
                    fixture=lambda: fixtures.reel(spec))
 
 
@@ -276,6 +304,7 @@ def generate(cfg, plan_obj, only=None):
     brand = cfg["brand"]
     banned = learning.banned_formulas()
     made = []
+    recent_hooks = [p.get("hook") for p in _queue_posts() if p.get("hook")][-60:]
     for spec in plan_obj["posts"]:
         if only and spec["date"] != only:
             continue
@@ -289,14 +318,14 @@ def generate(cfg, plan_obj, only=None):
             continue
         out = _draft(cfg, spec, fmt, banned)
         best_hook = lambda o: (max(o.get("hooks") or [{}], key=lambda h: h.get("score", 0) or 0) or {}).get("text")
-        ok, fails, qrep = quality.check(fmt, out, best_hook(out))
+        ok, fails, qrep = quality.check(fmt, out, best_hook(out), recent=recent_hooks)
         best = (out, fails, qrep)
         for attempt in range(2):
             if ok:
                 break
             log(f"generate: {spec['date']} gate failed ({len(fails)}): {fails}")
             out = _draft(cfg, spec, fmt, banned, feedback=fails, previous=out)
-            ok, fails, qrep = quality.check(fmt, out, best_hook(out))
+            ok, fails, qrep = quality.check(fmt, out, best_hook(out), recent=recent_hooks)
             if len(fails) < len(best[1]):
                 best = (out, fails, qrep)
         if not ok:
@@ -305,12 +334,12 @@ def generate(cfg, plan_obj, only=None):
         from . import editor
         try:
             ed = editor.review(cfg, fmt, out, spec)
-            for _round in range(2):  # up to 2 editor rewrites; keep the best-scoring draft
+            for _round in range(3):  # up to 3 editor rewrites; keep the best-scoring draft
                 if ed["pass"] or not ed.get("notes"):
                     break
                 log(f"generate: editor {ed['overall']} -> rewrite: {ed['notes'][:2]}")
                 out2 = _draft(cfg, spec, fmt, banned, feedback=["EDITOR: " + n for n in ed["notes"]], previous=out)
-                ok2, fails2, qrep2 = quality.check(fmt, out2, best_hook(out2))
+                ok2, fails2, qrep2 = quality.check(fmt, out2, best_hook(out2), recent=recent_hooks)
                 if not (ok2 or len(fails2) <= len(fails)):
                     continue
                 ed2 = editor.review(cfg, fmt, out2, spec)
@@ -346,6 +375,7 @@ def generate(cfg, plan_obj, only=None):
                 b["text"] = humanize(b.get("text", ""))[0]
                 b["line"] = ds.plain(humanize(b.get("line", ""))[0])
             post["beats"] = out["beats"]
+            post["series"] = out.get("series") or ""
             post["cover_text"] = out.get("cover_text") or out["beats"][0]["text"]
             post["cover_sub"] = out.get("cover_sub") or "the math in 30 seconds"
             post["files"], post["cover"], post["voice"] = _render_reel(cfg, post, d)
@@ -355,6 +385,7 @@ def generate(cfg, plan_obj, only=None):
             post["story"] = {"file": sf, "scheduled_at": (when + timedelta(hours=2)).isoformat(), "status": "queued"}
         write_json(d / "post.json", post)
         made.append(d)
+        recent_hooks.append(post.get("hook"))
         log(f"generate: {d.name} ({fmt}, editor {ed.get('overall')}, hook #{post['hook_formula']} score {post['hook_score']}, "
             f"grade {qrep['grade']}, gate {'pass' if not qrep['fails'] else 'FLAGGED ' + str(len(qrep['fails']))})")
     return made

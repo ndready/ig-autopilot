@@ -38,7 +38,7 @@ tts:                               # voice-over for reels
 facebook:
   enabled: true
   page_id: ""          # empty = the Page that owns the token
-  times: ["09:00", "13:00", "19:00"]   # Facebook peaks: weekday 9am (best), midday, early evening; one reel per slot
+  times: ["08:15", "11:00", "13:30", "16:30", "19:00", "21:30"]   # one reel per slot; covers every IG reel of the day
 
 # Collab partners: finance creators, ideally 10K-200K followers. The weekly report drafts
 # one joint reel idea + an invite DM for 5 of them (you send it; nothing is sent automatically).
@@ -60,17 +60,17 @@ schedule:
   timezone: "America/New_York"     # audience timezone, posts go out at these local times
   # 1M organic plan: daily reels + trial reels (non-followers only), carousels 3x a week.
   reels:
-    per_day: 1                     # weeks 1-2...
-    ramp_to: 2                     # ...then 2 a day
-    trials_per_day: 1              # trial reels: shown to non-followers first, auto-shared if they do well
+    per_day: 3                     # 2026-12-04: volume up (owner asked for more): 3 reels a day now...
+    ramp_to: 3
+    trials_per_day: 2              # trial reels: shown to non-followers first (fall back to normal reels while Meta blocks trials)
     trials_ramp_to: 2
     ramp_start: "2026-12-02"
     ramp_after_weeks: 2
     # Research defaults (US Eastern): evening 6-8pm is the biggest window, then midday and 9am.
     # data/timing.json (learned weekly from our own results) swaps in better hours once there is data.
-    times: ["18:30", "12:00"]      # first N are used
+    times: ["18:30", "12:00", "07:45"]   # first N are used
     trial_times: ["09:00", "20:45"]
-  carousels: {days: [tue, wed, thu], time: "10:00"}   # weekday mornings: saves and shares peak
+  carousels: {days: [mon, tue, wed, thu, fri, sat, sun], time: "10:00"}   # daily; mornings: saves and shares peak
   slots:                           # legacy fallback, used only when `reels` is missing
     mon: [reel, "19:30"]
     tue: [carousel, "12:00"]
@@ -84,14 +84,14 @@ schedule:
 threads:
   enabled: true
   slots: ["11:00", "19:00"]        # used only when posts_per_day is not set
-  posts_per_day: 5                 # organic 1M plan: 5/day for the first 2 weeks...
-  ramp_to: 10                      # ...then 10/day
+  posts_per_day: 12                # 2026-12-04: volume up: 12/day now
+  ramp_to: 12
   ramp_start: "2026-12-02"         # week 1 of the ramp
   ramp_after_weeks: 2
   window: ["08:00", "22:00"]       # fallback only; `times` below wins
   # Research defaults: weekday mornings 8-11am are strongest (Thu 9am best), midday and 7-9pm next.
-  times: ["08:33", "09:37", "12:13", "15:43", "19:47"]
-  ramp_times: ["07:43", "08:33", "09:37", "10:53", "12:13", "13:37", "15:43", "17:33", "19:47", "21:07"]
+  times: ["07:13", "08:33", "09:37", "10:53", "12:13", "13:37", "14:43", "15:43", "17:33", "19:47", "21:07", "22:17"]
+  ramp_times: ["07:13", "08:33", "09:37", "10:53", "12:13", "13:37", "14:43", "15:43", "17:33", "19:47", "21:07", "22:17"]
   topic_tags: ["Personal Finance", "Budgeting", "Saving Money", "Money Tips"]
   mix: {money_math: 4, take: 4, question: 3, poll: 3, bridge: 1}   # ratio; scaled to the number of slots
   auto_reply: true                 # replies under OUR Threads posts only

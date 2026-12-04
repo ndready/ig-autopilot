@@ -35,10 +35,12 @@ def day_slots(t, d):
             n = int(t["ramp_to"])
     n = int(n)
     learned = read_json(DATA / "timing.json", {}).get("threads", {})
-    if n > int(t.get("posts_per_day", n)) and (learned.get("ramp_times") or t.get("ramp_times")):
-        return sorted((learned.get("ramp_times") or t["ramp_times"])[:n])
-    if learned.get("times") or t.get("times"):
-        return sorted((learned.get("times") or t["times"])[:n])
+    pool = []  # learned hours first, topped up from config so the day always gets n posts
+    for x in (learned.get("ramp_times") or []) + (learned.get("times") or []) + (t.get("ramp_times") or []) + (t.get("times") or []):
+        if x not in pool:
+            pool.append(x)
+    if len(pool) >= n:
+        return sorted(pool[:n])
     h0, m0 = map(int, t.get("window", ["08:00", "22:00"])[0].split(":"))
     h1, m1 = map(int, t.get("window", ["08:00", "22:00"])[1].split(":"))
     a, b = h0 * 60 + m0, h1 * 60 + m1

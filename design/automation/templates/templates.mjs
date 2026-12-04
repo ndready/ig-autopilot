@@ -132,10 +132,11 @@ T.hottake = (d, v) => ({
 
 T.reel_cover = (d, v) => ({
   w: 1080, h: 1920,
-  body: `${spark(880, 420, 90, VARIANTS[v].acc)}${spark(200, 1500, 40, VARIANTS[v].acc, .8)}
-  <div class="frame" style="padding-top:300px;padding-bottom:420px">
-   <div class="disp fit" data-name="hook" data-min="80" style="font-size:150px;flex:1;max-height:900px">${md(d.hook)}</div>
-   ${d.sub ? `<div class="fit" data-name="sub" style="font-size:52px;margin-top:30px;max-height:200px">${md(d.sub)}</div>` : ''}
+  body: `${spark(950, 190, 64, VARIANTS[v].acc)}${spark(150, 1590, 34, VARIANTS[v].acc, .8)}
+  <div class="frame" style="padding-top:300px;padding-bottom:420px;justify-content:center">
+   ${d.kicker ? `<div class="hand acc" style="font-size:64px;margin-bottom:24px">${md(d.kicker)}</div>` : ''}
+   <div class="disp fit" data-name="hook" data-min="80" style="font-size:168px;flex:none;max-height:960px">${md(d.hook)}</div>
+   ${d.sub ? `<div class="fit" data-name="sub" style="font-size:56px;margin-top:40px;max-height:200px">${md(d.sub)}</div>` : ''}
   </div>`
 });
 

@@ -53,8 +53,25 @@ def _texts(fmt, out):
     return (_plain(beats[0].get("text")) if beats else ""), " ".join(_plain(b.get("line", "")) for b in beats)
 
 
-def check(fmt, out, hook=None, max_grade=6.5):
-    """Returns (ok, failures list, report dict)."""
+def _toks(t):
+    return {w for w in re.findall(r"[a-z$0-9]+", _plain(t).lower()) if len(w) > 2 and w not in STOP}
+
+
+STOP = {"the", "and", "you", "your", "this", "that", "for", "with", "are", "but", "not", "its", "it's", "just", "what", "how"}
+
+
+def too_similar(hook, recent, limit=0.5):
+    """The recent hook this one copies (token overlap >= limit), or None."""
+    a = _toks(hook)
+    for r in recent or []:
+        b = _toks(r)
+        if a and b and len(a & b) / len(a | b) >= limit:
+            return r
+    return None
+
+
+def check(fmt, out, hook=None, max_grade=6.5, recent=None):
+    """Returns (ok, failures list, report dict). `recent`: hooks already used (novelty check)."""
     first, body = _texts(fmt, out)
     hook = _plain(hook or first or "")
     fails = []
@@ -63,6 +80,9 @@ def check(fmt, out, hook=None, max_grade=6.5):
         fails.append(f"Hook has {words} words; keep it to 10 or fewer.")
     if not (NUM.search(hook) or CONTRAST.search(hook)):
         fails.append("Hook needs a number or a contrast (but/not/never/nobody/stop/instead...).")
+    twin = too_similar(hook, recent)
+    if twin:
+        fails.append(f"Hook is too close to a recent post ('{twin}'). Find a fresh angle and fresh words.")
     nums = NUM.findall(body)
     if len(nums) < 2:
         fails.append("Include at least one worked calculation with real example numbers (2+ numbers).")
@@ -88,7 +108,22 @@ def check(fmt, out, hook=None, max_grade=6.5):
             if v.get("type") in ("receipt", "checklist") and not 2 <= len(v.get("items") or []) <= 6:
                 fails.append("Receipt/checklist visuals need 2-6 items.")
                 break
-        for b in out.get("beats", [])[1:]:  # beat 1 is the hook (max 10 words, checked above)
+        beats = out.get("beats", [])
+        mid = beats[1:-1]
+        vis = [(b.get("visual") or {}).get("type") for b in mid if (b.get("visual") or {}).get("type") not in (None, "headline")]
+        if len(vis) < max(3, len(mid) - 1):
+            fails.append(f"Only {len(vis)} of {len(mid)} middle beats SHOW something. Give every middle beat (at most one "
+                         "exception) a `visual` (receipt, quiz+reveal, versus, flip, count, checklist, bars, split, growth).")
+        if len(set(vis) - {"reveal"}) < 2:
+            fails.append("Use at least 2 different visual types in one reel, so the screen keeps changing.")
+        for b in mid:
+            v = b.get("visual") or {}
+            if v.get("type") in ("bars", "split", "growth"):
+                its = v.get("items") or v.get("points") or []
+                if not 2 <= len(its) <= 5 or not all(isinstance(i, list) and len(i) >= 2 and NUM.search(str(i[1])) for i in its):
+                    fails.append(f"{v['type']} visual needs 2-5 items like [\"label\", \"$1,200\"].")
+                    break
+        for b in beats[1:]:  # beat 1 is the hook (max 10 words, checked above)
             if len(_plain(b.get("text")).split()) > 8:
                 fails.append("Every on-screen headline must be 8 words or fewer.")
                 break

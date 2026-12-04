@@ -11,25 +11,33 @@ import statistics
 from . import llm
 from .config import DATA, log, now, read_json, write_json
 
-DIMS = ("hook", "usefulness", "specificity", "clarity", "originality", "shareability", "accuracy")
-PASS_OVERALL, PASS_MIN, PASS_ACCURACY = 8.0, 7, 9
+DIMS = ("hook", "usefulness", "specificity", "clarity", "originality", "shareability", "stakes", "accuracy")
+IG_DIMS = DIMS + ("visual",)
+PASS_OVERALL, PASS_MIN, PASS_ACCURACY, PASS_HOOK = 8.5, 7, 9, 8
 EDITOR_SKILLS = [("copywriting", []), ("creative-design", [])]
 
 RUBRIC = (
     "Score 1-10 on each: hook (stops a tired thumb in 1 second), usefulness (reader can act today), "
     "specificity (worked $ example, concrete nouns, no vague words), clarity (grade 6, one idea), "
     "originality (not the 100th generic money tip; a fresh angle or number), shareability (clear reason to send "
-    "or save, names who to send it to), accuracy (every calculation is correct, numbers consistent everywhere, "
+    "or save, names who to send it to), stakes (the number is big enough to feel: a yearly, 10-year or lifetime total, "
+    "a surprising gap, not a trivial $8), accuracy (every calculation is correct, numbers consistent everywhere, "
     "no financial-advice language, no invented facts). Be strict: 8 means genuinely good, 10 is rare. "
     "Then give up to 5 concrete notes, each a fix the writer can apply (quote the weak line, say what to write instead)."
 )
 
 
-def _verdict(r):
+VISUAL_RUBRIC = (" Also score visual (1-10): would the screen hold a sound-off viewer? Every beat/slide SHOWS the idea "
+                 "(receipt, bars, split, growth, quiz, versus, flip, count, checklist, table), the visuals vary, nothing is a "
+                 "wall of text, the cover reads in 1 second.")
+
+
+def _verdict(r, dims=DIMS):
     sc = r.get("scores") or {}
-    vals = [int(sc.get(d, 0) or 0) for d in DIMS]
+    vals = [int(sc.get(d, 0) or 0) for d in dims]
     r["overall"] = round(statistics.mean(vals), 1) if vals else 0
-    r["pass"] = r["overall"] >= PASS_OVERALL and min(vals) >= PASS_MIN and int(sc.get("accuracy", 0) or 0) >= PASS_ACCURACY
+    r["pass"] = (r["overall"] >= PASS_OVERALL and min(vals) >= PASS_MIN and int(sc.get("accuracy", 0) or 0) >= PASS_ACCURACY
+                 and int(sc.get("hook", 0) or 0) >= PASS_HOOK)
     return r
 
 
@@ -44,9 +52,9 @@ def review(cfg, fmt, out, spec):
     res = llm.run(cfg, f"editor-{fmt}", EDITOR_SKILLS,
                   f"You are the senior editor. Review this Instagram {fmt} draft before it is published.\n"
                   f"Brief: {json.dumps(spec, ensure_ascii=False)}\nDraft: {json.dumps(draft, ensure_ascii=False)[:9000]}\n\n"
-                  + RUBRIC + "\nReturn JSON: {\"scores\": {" + ", ".join(f'"{d}"' for d in DIMS) + "}, \"notes\": [...]}",
-                  fixture=lambda: {"scores": {d: 9 for d in DIMS}, "notes": []}, max_tokens=5000)
-    r = _verdict(res)
+                  + RUBRIC + VISUAL_RUBRIC + "\nReturn JSON: {\"scores\": {" + ", ".join(f'"{d}"' for d in IG_DIMS) + "}, \"notes\": [...]}",
+                  fixture=lambda: {"scores": {d: 9 for d in IG_DIMS}, "notes": []}, max_tokens=5000)
+    r = _verdict(res, IG_DIMS)
     _log(fmt, r)
     return r
 
@@ -58,7 +66,7 @@ def review_threads(cfg, items):
     brief = [{"i": i, "pillar": it.get("pillar"), "text": it.get("text"), "poll": it.get("poll")} for i, it in enumerate(items)]
     res = llm.run(cfg, "editor-threads", EDITOR_SKILLS + [("ig-threads", [])],
                   "You are the senior editor for our Threads account. Review every post below.\n" + RUBRIC +
-                  f"\nA post passes with an average >= {PASS_OVERALL}, nothing below {PASS_MIN}, accuracy >= {PASS_ACCURACY}. "
+                  f"\nA post passes with an average >= {PASS_OVERALL}, nothing below {PASS_MIN}, hook >= {PASS_HOOK}, accuracy >= {PASS_ACCURACY}. "
                   "For every post that does NOT pass, also write `rewrite`: the improved post (<= 480 chars, same pillar, "
                   "same poll options unless they are weak, no hashtags). Keep passing posts unchanged (no rewrite).\n"
                   f"Posts: {json.dumps(brief, ensure_ascii=False)}\n"
