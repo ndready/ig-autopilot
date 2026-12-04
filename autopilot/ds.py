@@ -682,7 +682,7 @@ def visual_frame(path, ground, page_label, step_label, beat, caption_words, acti
             h = int(hmax * (vals[k] / vmax) * frac)
             cx0 = x0 + k * (cw_ + gap)
             d.rounded_rectangle([cx0, base_y - max(12, h), cx0 + cw_, base_y], 18,
-                                fill=g["acc"] if k == n_it - 1 else (g["soft"] if ground != "paper" else C["mist"]))
+                                fill=g["acc"] if k == n_it - 1 else {"lime": C["ink"], "paper": C["mist"]}.get(ground, (255, 255, 255, 70)))
             fx = _f("hand", 46)
             lab = plain(it[0])[:10]
             d.text((cx0 + (cw_ - d.textlength(lab, font=fx)) / 2, base_y + 14), lab, font=fx, fill=g["fg"])

@@ -30,6 +30,19 @@ def _ig(cfg, limit):
         except Exception as e:  # keep going; the old post stays queued
             log(f"upgrade: failed {p['_dir'].name}: {e}")
             continue
+        if new and ((read_json(new / "post.json", {}).get("editor") or {}).get("overall") or 0) < 7.5 and ideas:
+            # the topic itself is too small: switch to the best fresh idea and build once more
+            alt = ideas.pop(0)
+            nxt = read_json(new / "post.json", {})
+            nxt["_dir"] = new
+            log(f"upgrade: {new.name} scored low, switching topic to '{alt['idea'][:60]}'")
+            try:
+                new2 = keeper.regenerate(cfg, nxt, "topic too small", alt)
+                if new2:
+                    new = new2
+                    keeper.mark_used([alt["idea"]])
+            except Exception as e:
+                log(f"upgrade: topic switch failed: {e}")
         if new:
             np_ = read_json(new / "post.json", {})
             np_["upgrade"] = TAG
@@ -64,9 +77,16 @@ def _threads(cfg):
     return len(items), n_rw
 
 
-def run(cfg, limit=12, threads=False):
+def run(cfg, limit=12, threads=False, fill=False):
     rep = read_json(DATA / "upgrade.json", {"runs": []})
-    done = _ig(cfg, limit)
+    done = _ig(cfg, limit)  # soonest posts first
+    if fill:  # then the new cadence: Threads (quick), then the empty IG slots of the next 7 days, built to the new bar
+        from . import pipeline_threads
+        try:
+            pipeline_threads.week(cfg, now(cfg).date())
+        except Exception as e:
+            log(f"upgrade: threads fill failed: {e}")
+        keeper.run(cfg)
     tr = _threads(cfg) if threads else None
     rep["runs"].append({"at": now(cfg).isoformat(), "ig_rebuilt": done, "threads": tr})
     left = [p["_dir"].name for p in pipeline._feed(cfg)

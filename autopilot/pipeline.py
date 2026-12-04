@@ -316,16 +316,19 @@ def generate(cfg, plan_obj, only=None):
         if fmt not in ("carousel", "reel"):
             log(f"generate: unknown format {fmt}")
             continue
+        # novelty is checked against other posts, not against the old version of this same slot
+        slot_hooks = {p.get("hook") for p in _queue_posts() if p.get("date") == spec["date"] and p.get("time") == spec["time"]}
+        others = [h for h in recent_hooks if h not in slot_hooks]
         out = _draft(cfg, spec, fmt, banned)
         best_hook = lambda o: (max(o.get("hooks") or [{}], key=lambda h: h.get("score", 0) or 0) or {}).get("text")
-        ok, fails, qrep = quality.check(fmt, out, best_hook(out), recent=recent_hooks)
+        ok, fails, qrep = quality.check(fmt, out, best_hook(out), recent=others)
         best = (out, fails, qrep)
         for attempt in range(2):
             if ok:
                 break
             log(f"generate: {spec['date']} gate failed ({len(fails)}): {fails}")
             out = _draft(cfg, spec, fmt, banned, feedback=fails, previous=out)
-            ok, fails, qrep = quality.check(fmt, out, best_hook(out), recent=recent_hooks)
+            ok, fails, qrep = quality.check(fmt, out, best_hook(out), recent=others)
             if len(fails) < len(best[1]):
                 best = (out, fails, qrep)
         if not ok:
@@ -334,15 +337,21 @@ def generate(cfg, plan_obj, only=None):
         from . import editor
         try:
             ed = editor.review(cfg, fmt, out, spec)
-            for _round in range(3):  # up to 3 editor rewrites; keep the best-scoring draft
-                if ed["pass"] or not ed.get("notes"):
+            last = (out, ed)
+            for _round in range(3):  # up to 3 editor rewrites from the latest attempt; keep the best-scoring draft
+                if ed["pass"] or not last[1].get("notes"):
                     break
-                log(f"generate: editor {ed['overall']} -> rewrite: {ed['notes'][:2]}")
-                out2 = _draft(cfg, spec, fmt, banned, feedback=["EDITOR: " + n for n in ed["notes"]], previous=out)
-                ok2, fails2, qrep2 = quality.check(fmt, out2, best_hook(out2), recent=recent_hooks)
-                if not (ok2 or len(fails2) <= len(fails)):
-                    continue
+                log(f"generate: editor {last[1]['overall']} (best {ed['overall']}) -> rewrite: {last[1]['notes'][:2]}")
+                notes = ["EDITOR: " + n for n in last[1]["notes"]]
+                out2 = _draft(cfg, spec, fmt, banned, feedback=notes, previous=last[0])
+                ok2, fails2, qrep2 = quality.check(fmt, out2, best_hook(out2), recent=others)
+                if not ok2 and len(fails2) > len(fails):  # fix the gate first, then let the editor look again
+                    out2 = _draft(cfg, spec, fmt, banned, feedback=fails2 + notes, previous=out2)
+                    ok2, fails2, qrep2 = quality.check(fmt, out2, best_hook(out2), recent=others)
+                    if not ok2 and len(fails2) > len(fails):
+                        continue
                 ed2 = editor.review(cfg, fmt, out2, spec)
+                last = (out2, ed2)
                 if ed2["overall"] >= ed["overall"]:
                     out, fails, qrep, ed = out2, fails2, qrep2, ed2
         except Exception as e:  # the editor improves posts; it never blocks them

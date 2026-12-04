@@ -44,6 +44,7 @@ def main(argv=None):
     up = sub.add_parser("upgrade")
     up.add_argument("--limit", type=int, default=12)
     up.add_argument("--threads", action="store_true")
+    up.add_argument("--fill", action="store_true")
     r = sub.add_parser("render")
     r.add_argument("--post", required=True)
     a = ap.parse_args(argv)
@@ -137,7 +138,7 @@ def main(argv=None):
         daily.run(cfg, ig, Threads(cfg))
     elif a.cmd == "upgrade":
         from . import upgrade
-        upgrade.run(cfg, a.limit, a.threads)
+        upgrade.run(cfg, a.limit, a.threads, a.fill)
     elif a.cmd == "keeper":
         from . import keeper
         keeper.run(cfg)
