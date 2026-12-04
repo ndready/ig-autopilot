@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-07",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "3 BNPL plans of $40 take $120 every paycheck",
+  "angle": "3 plans x 4 payments x $40 = $480 owed. Every 2 weeks, $120 leaves before you see it, for 6 weeks. Receipt of the 3 plans with a total. Send to your BNPL buddy. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "3 pay-later plans of $40 take ==$120== every paycheck",
+  "source": "evergreen",
+  "variant": "r4",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "3 pay-later plans of $40 take ==$120== every paycheck",
+      "score": 86
+    },
+    {
+      "formula": 10,
+      "text": "Paid every 2 weeks with 3 plans open? ==$120== leaves",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $40.\" Three plans say ==$120==",
+      "score": 74
+    },
+    {
+      "formula": 14,
+      "text": "For anyone with ==3== pay-later plans open",
+      "score": 65
+    },
+    {
+      "formula": 13,
+      "text": "$1,300 paycheck to ==$1,180== before you see it",
+      "score": 70
+    }
+  ],
+  "caption": "3 pay-later plans of $40 take $120 every paycheck.\nOn a $1,300 paycheck, that's 9% gone before you see it, and $3,120 a year if new plans keep coming (just an example). Rule of thumb: pulls under 10% of a paycheck.\nSend this to your BNPL buddy.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 9,
+    "numbers": 14,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Duration is missing. The hook and beat 1 say '$120 every paycheck', but 3 plans x 4 payments means $120 leaves for only 4 paychecks (about 6 weeks). The $480 total is hidden in a small visual note. Change beat 1's line to: 'Three $40 plans pull $120 a paycheck for 4 paychecks. That's $480.' Put '$480 total' in the receipt as a second total line.",
+      "Beat 3 buries the key fact. 'Feels like $40. You owe $160.' is clear, but 'The price didn't change. Your view of it did.' is vague and filler. Replace it with the dry line 'Three $40s are one $480 bill.' Then the $480 lands where the viewer is already looking.",
+      "The share line is weak. 'Send this to your BNPL buddy' uses jargon that is never defined, and it names no reason. Write: 'Send this to the friend who says \"it's only $40\".' Drop 'BNPL' everywhere, or define it once as 'buy now, pay later'. The draft says 'pay-later' in the hook and 'BNPL' at the end.",
+      "Beat 5 has two actions: 'Open your pay-later apps. Add up the next 2 weeks of pulls.' The playbook allows one action per beat. Make it one action that names the screen: 'Open each pay-later app and write down the next due date and amount.' Then cut one checklist item or move 'Under 10% of pay?' to the rule beat.",
+      "Stakes lean on a hypothetical: $3,120 a year only if plans keep replacing each other. That's honestly framed, but the beat 4 text '$3,120 a year in pulls' drops the 'if'. Change it to 'Keep replacing plans: $3,120 a year'. The 10% rule is stated as fact with no source, so call it 'a rule of thumb' on screen too. The last beat's count visual ($130) is the weakest frame, so consider a split showing $130 against the $120 pulled, to show the user is at 9%."
+    ]
+  },
+  "scheduled_at": "2026-12-07T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 21",
+  "beats": [
+    {
+      "line": "Three pay-later plans of $40 take $120 every paycheck. Here's the receipt.",
+      "text": "3 pay-later plans of $40 take ==$120== every paycheck",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "One ==paycheck==, 3 plans",
+        "items": [
+          [
+            "Plan 1 payment",
+            "[-$40]"
+          ],
+          [
+            "Plan 2 payment",
+            "[-$40]"
+          ],
+          [
+            "Plan 3 payment",
+            "[-$40]"
+          ]
+        ],
+        "total": [
+          "Out this payday",
+          "[-$120]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you're paid every 2 weeks, $1,300 each. $120 is 9% of it, gone before you see it.",
+      "text": "$120 is 9% of your paycheck",
+      "label": "your paycheck",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$1,300== paycheck",
+        "items": [
+          [
+            "Pay-later pulls",
+            "$120"
+          ],
+          [
+            "Left to spend",
+            "$1,180"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Each plan feels like $40. You owe $160. The price didn't change. Your view of it did.",
+      "text": "Feels like $40. You owe $160.",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "feels like",
+          "value": "$40",
+          "note": "one small payment"
+        },
+        "right": {
+          "label": "you owe each",
+          "value": "$160",
+          "note": "4 x $40, $480 for three"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say new plans keep replacing old ones. $120 times 26 paychecks is $3,120 a year.",
+      "text": "$3,120 a year in pulls",
+      "label": "just an example",
+      "visual": {
+        "type": "count",
+        "number": "$3,120",
+        "label": "a year if ==$120== leaves each of 26 paychecks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your pay-later apps. Add up the next 2 weeks of pulls.",
+      "text": "Add up the next 2 weeks",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your pay-later apps",
+          "Add up the next 2 weeks",
+          "Under 10% of pay?"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule of thumb: pulls under 10% of a paycheck. That's $130 on yours. Send this to your BNPL buddy.",
+      "text": "Pulls under 10% of pay",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$130",
+        "label": "10% of a ==$1,300== paycheck"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "3 pay-later plans of $40 take ==$120== every paycheck",
+  "cover_sub": "the receipt, line by line",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.589
+  }
+}
