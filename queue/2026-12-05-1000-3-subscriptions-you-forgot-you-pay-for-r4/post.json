@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-05",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": "real_cost",
+  "topic": "3 subscriptions you ==forgot== you pay for",
+  "angle": "$9.99 + $14.99 + $7.99 = $32.97 a month, about $396 a year. Receipt check with 2 items struck out. Action: scroll your last statement for 3 minutes. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "2 forgotten apps cost ==$276== a year",
+  "source": "evergreen",
+  "variant": "r4",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "real_cost",
+      "text": "2 forgotten apps cost ==$276== a year",
+      "score": 90
+    },
+    {
+      "formula": "forgot",
+      "text": "3 subscriptions you ==forgot== you pay for",
+      "score": 76
+    },
+    {
+      "formula": "Negative Command",
+      "text": "Stop skipping your ==statement==. $276 hides there",
+      "score": 72
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to ==cancel== what you forgot",
+      "score": 64
+    },
+    {
+      "formula": "If This, Then Watch",
+      "text": "If you're broke by the 20th, check ==this==",
+      "score": 60
+    }
+  ],
+  "caption": "2 forgotten apps cost $276 a year.\nSay you pay $32.97 a month for 3 apps and only use 1. The other 2 are $22.98 a month, or $1,380 over 5 years.\nSend this to the friend who pays for 3 apps and uses 1.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.3,
+    "hook_words": 7,
+    "numbers": 32,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Cover: '2 forgotten apps cost $276 a year' gives no baseline, and the playbook says to name what the number is based on. Try '2 unused apps at $22.98 a month cost $276 a year'. If that's too long, put '$22.98 a month' in the sub: 'A receipt check. 3 charges, 2 unused.' becomes '$14.99 + $7.99 a month, never opened.'",
+      "Checklist slide stacks three actions: open the bank app, scroll for 3 minutes, cancel. The playbook allows one action per slide. Make the checklist one under-10-minute action that names the screen, like 'Open your bank app. Scroll last month for 3 minutes.' Then move 'Cancel what you don't use' to the rule slide, or cut it, since cancelling can take longer than 10 minutes.",
+      "Stakes are modest. The versus slide only multiplies $276 by 5, so it feels like filler. Use the yearly total against a goal the reader cares about: '$276 is over a quarter of a $1,000 first-savings goal'. Move that line from the big slide's body to the versus slide as its main contrast, or compare $276 with '$0 saved' next to 'one month of groceries'. Drop the vague 'an example' note.",
+      "Originality is generic. 'Check your subscriptions' is the 100th version of this tip. The receipt format is the fresh part, so push it. Make the cover look like a receipt, with a visible strike-through on the 2 unused rows and a 'cut' stamp on the first table. Add one dry line like 'You haven't opened the fitness app since January.' Say it as a hypothetical, not a claim about the reader.",
+      "Consistency and redundancy: the first table marks 2 rows 'cut' but leaves the used streaming row unmarked. Add 'keep' to row 1 so the receipt reads clearly with sound off. Slide 7 repeats the $276 math from slides 3 and 4. Make it a true save-slide with a rule of thumb with a number, like 'Unused 30 days? Cancel. Every $10 a month is $120 a year.' The caption also lacks the 'Follow for one money page a day' line and the under-10-minute action. Add both."
+    ]
+  },
+  "scheduled_at": "2026-12-05T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 10",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "2 forgotten apps cost ==$276== a year",
+      "sub": "A receipt check. 3 charges, 2 unused.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "None of them feels like a bill",
+      "body": "Each one is under $15, so it slides past you every month."
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt",
+      "title": "3 small charges, one month",
+      "rows": [
+        [
+          "Streaming plan, used",
+          "[-$9.99]"
+        ],
+        [
+          "Fitness app, unused",
+          "[-$14.99]",
+          "cut"
+        ],
+        [
+          "Cloud storage, unused",
+          "[-$7.99]",
+          "cut"
+        ]
+      ],
+      "total": [
+        "All 3, per month",
+        "[-$32.97]"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$276",
+      "title": "A year for 2 apps you don't use",
+      "body": "$22.98 a month x 12 is about $276. More than a quarter of a $1,000 savings goal."
+    },
+    {
+      "template": "versus",
+      "title": "If nothing changes",
+      "left": {
+        "label": "1 year",
+        "value": "$276",
+        "note": "2 unused apps, left running"
+      },
+      "right": {
+        "label": "5 years",
+        "value": "$1,380",
+        "note": "$276 x 5, an example"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Open your bank app",
+        "Scroll last month for 3 minutes",
+        "Cancel what you don't use"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Rule: unused 30 days, cancel",
+      "rows": [
+        [
+          "Fitness app, cut a year",
+          "[+$180]"
+        ],
+        [
+          "Cloud storage, cut a year",
+          "[+$96]"
+        ],
+        [
+          "Streaming, you use it",
+          "[+$0]"
+        ]
+      ],
+      "total": [
+        "Saved a year",
+        "[+$276]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who pays for 3 apps and uses 1",
+      "body": "Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel in receipt style. A receipt lists three example subscriptions: streaming at $9.99 (used), a fitness app at $14.99 (unused) and cloud storage at $7.99 (unused), $32.97 a month in total. A big number shows $276 a year for the 2 unused apps, more than a quarter of a $1,000 savings goal. A this-or-that card compares $276 over 1 year with $1,380 over 5 years. A checklist says to open your bank app, scroll last month for 3 minutes and cancel what you don't use. A final table shows the rule, cancel anything unused for 30 days, saving $180 and $96 a year, $276 in total. The last slide says to send it to the friend who pays for 3 apps and uses 1.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T12:00:00-05:00",
+    "status": "queued"
+  }
+}

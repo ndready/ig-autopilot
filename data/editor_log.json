@@ -1,149 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Slide 6 ('Start late, pay double') drops the $1,500 example and switches to a new $600 bill. The 'start late' idea is also a second idea. Cut it, or redo it with the same bills: 'Start in July: $1,500 / 6 = $250 a month, not $125.' That keeps every number consistent and shows the cost of waiting.",
-      "The post goes out Dec 5 and promises 'make it $125 a month' for a January bill. Starting now, you'd have about $125 by January, not $1,500. Add one honest line, e.g. on slide 5 or 7: 'This January's bills still need a plan. Start the $125 now so next January is covered.' As written, the hook over-promises.",
-      "Visuals are monotone. Slides 2-7 are all 'step' with a math list. Swap in the layouts that fit: big_number for '$1,500 = 54% of your paycheck' (slide 2), bars for the three bills vs their monthly share (slide 4), compare for '$1,500 once vs $125 x 12' (slide 6), and checklist for the save slide. Never use the same layout twice in a row.",
-      "Slide 8 (table) is muddled. 'Main account [+$2,675]' beside 'Yearly bills [-$1,500]' mixes unrelated signs and rows, and the reader can't tell what to screenshot. Make it the saveable rule instead: rows 'Car insurance $900 / 12 = $75', 'Software $480 / 12 = $40', 'Renter's $120 / 12 = $10', total 'Move $125 every payday'. Then repeat 'Yearly bill / 12' as the rule of thumb.",
-      "Tighten the vague bits. 'Prime + software [-$480]' doesn't add up as Prime (Prime is not $480 a year), so use 'Streaming + software $480'. Slide 2: write '54% of a $2,800 monthly take-home paycheck' so the baseline is clear. Slides 5 and 7 each carry an action (separate account, then set the transfer). Keep the 'separate bills account' idea on slide 5 as context and leave the single action for slide 7."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 5.7,
-    "pass": false,
-    "notes": [
-      "The carousel never says what autopay gets you. The hook and slide 2 show '1 point on $30,000 is $300 a year' but never say the sign-up earns an interest-rate cut. Add a big_number slide after the cover: the actual rate cut from the source, 'through June 30, 2028', and 'for borrowers who enroll by Dec 31'. Don't invent the size of the cut. Take it from the source article.",
-      "The 1-point example risks overstating the benefit. If autopay doesn't cut a full point, readers will think they're saving $300 a year when the real saving is smaller. Slide 4 half-fixes this with $75 per quarter point, but it comes too late and is framed as a side note. Make the quarter-point math the main example, or label the 1-point math clearly as 'for scale'. Add the dry line 'Not a full point. Still free money.'",
-      "'Point' is unexplained jargon, and the hook has no baseline. Change the hook to '1 point of interest on $30,000 is $300 a year'. In slide 3, define it in one phrase: 'One point = 1% of your balance, charged yearly.' Slide 2 ('Interest adds up quietly') is vague and repeats the math slide, so cut it or turn it into the big_number slide.",
-      "The visuals are weak for a sound-off viewer. Seven of ten slides use the same 'step' template with a title and body line. Swap slide 2 for a big_number slide ('$300 a year', label 'interest on $30,000 at 1%'). Show slide 4 as bars ($300 / $150 / $75) instead of math lines. Merge slides 5-8 into one steps slide or one checklist, since the table at slide 9 repeats them. That leaves about 8 slides with varied layouts.",
-      "The end of the carousel has two actions and no 10-minute step. The CTA says 'Send this to the friend...' and 'Put Dec 31 in your calendar today.' Keep one per slide. Put the calendar rule on the table slide ('Rule: put Dec 31 in your calendar today'), and make the CTA the send line only. Add a screen-named action such as 'Open your servicer's site and turn on autopay'. Move 'Examples, not advice' into the caption too, and check that the '[-$300]' markup in the math lines renders as intended."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Cover hook '1 point of interest on $30,000 is $300 a year' never says student loans or autopay, and 'point' is jargon. A tired thumb can't tell who it's for. Try: 'Student loans: autopay can cut your rate. Sign up by Dec 31.' Keep the $300 for slide 3, or write 'One point on $30,000 of student loans is $300 a year.'",
-      "The $300 on the cover oversells what the reader gets. Slide 4 admits the real cut is only a guess ('Say the cut is a quarter point'), and $75 is much smaller. Don't let the biggest number on the cover be one most readers won't get. Lead with the $75 example, or with the deadline plus the fact that the cut is small but takes 10 minutes. Add the brief's '$25 a month' to the $300 line so the number is easier to feel.",
-      "Stakes are thin. $75 a year is the real payoff, and 'Still free money' is hype in a calm-sibling voice. It also isn't free, because you have to enroll and your payments get pulled automatically. Replace it with something dry and plain, like 'Small, but it's 10 minutes for $75 a year.' Show the total over the window the cut runs, with the baseline named, e.g. '$75 a year x the months left before June 30, 2028', so the reader sees a bigger real number.",
-      "Visual variety is weak. Slides 2 to 7 all use the same 'step' template, which is mostly text and body copy, and the brief asked for a checklist style. Use `big_number` for the $300 and $75, `compare` bars for 1% ($300) vs 0.25% ($75), and a real `checklist` slide for the four actions. Cut the body lines on slides 2 and 6 so they aren't walls of text. Drop the 'line 1 / line 2 / line 3' labels, which mean nothing to a sound-off viewer.",
-      "The last two slides break the playbook's one-action rule. The table slide's rule is 'put Dec 31 in your calendar', but it lists three actions (check, turn on, pick date) with different timings. Make the rule a number-based one-liner, such as 'Set a Dec 31 reminder for 2 weeks early', and keep the table to one action. Also name the friend on the CTA: 'Send this to the friend who's had student loans since college and never opened the servicer site.' Define 'Direct Loans' in a few plain words, and say 'rate cut' means a lower interest rate (the brief's wording is 'about 0.25 point' only as an example, so keep 'examples, not advice' on the math slide, not only on the last slide)."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "Visual: slides 2-8 all use the `step` template, which is a long run of text-and-math cards. Change slide 3 to `big_number` ($300 a year, label 'interest on $30,000 at 1%'). Change slide 4 to `math` or `compare` bars (interest with and without the example cut). Make slide 8 a `checklist` of the 4 actions instead of 4 separate step cards, or at least vary them. Otherwise a sound-off viewer sees seven look-alike cards.",
-      "Two numbers clash: slide 3 teaches '1% of $30,000 is $300 a year ($25 a month)', then slide 4 switches to 0.25% and $75 with no bridge. The brief's angle was the 1% example. Either keep 1% throughout ('Each 1 point of interest on $30,000 is $300 a year') and show 0.25% as a quarter of that, or drop slide 3's monthly line. Also check the real autopay discount against the source. The brief never states 0.25%, so label it clearly as 'Example cut, check your servicer'.",
-      "Stakes are weak. $75 a year and '$113 at most' won't make anyone act. Lead with the bigger frame the brief supports, which is the $300-a-year-per-point scale. Or add a plain total such as '$113 for 10 minutes of setup'. Cover sub 'Small cut, 10 minutes. Example: $75 a year.' needs its baseline, so write 'Example: $75 a year on a $30,000 balance.'",
-      "The rule of thumb and today's action are off-brief and misplaced. The brief says 'put the deadline in your calendar today.' The draft's 'set a reminder 2 weeks early' (Dec 17) is a different rule and sits in a table. Make the rule 'Put Dec 31 in your calendar today' and make it the final saveable line on slide 9 and in the CTA. The post goes up Dec 5, so 'today' works.",
-      "Date and eligibility precision: 'Dec 31' and 'June 2028' are loose. Write 'Dec 31, 2026, 11:59 p.m. ET' once (slide 2 or the table) and 'June 30, 2028'. Slide 7 puts two ideas in one beat ('payments pull monthly' and 'defaulted loans don't qualify'). Keep one, and move eligibility ('older loans and loans in default are not eligible') to slide 6 so the caveat sits next to the Direct Loan check. Add 'eligibility depends on your loan' to the caption, which currently only says 'if your federal loans qualify'."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "Cover hook: 'One point on $30,000 really costs $300 a year' never says student loans or autopay, and a tired thumb won't know what 'one point' means. 'Really' is filler. Try: 'Student loan autopay: sign up by ==Dec 31==' with the sub 'Example: 1 percentage point on $30,000 is $300 a year.' The Dec 31 deadline is your strongest urgency, so don't bury it in the sub.",
-      "Stakes and accuracy: the cover leads with $300, but the draft's own example cut is a quarter point, which is $75 a year. The cover sub switches to $75 with no explanation, so the reader sees two numbers. The 0.25 figure also isn't in the brief, so label it plainly: 'Say your servicer offers a 0.25-point cut'. Then make slide 4 carry the payoff and show it as $6.25 a month, not just $75 a year. Use the brief's '$25 a month' for the 1-point line. It is currently missing.",
-      "Slide 4: 'x 1.5 years = [+$113]' has no explanation. Write 'Dec 2026 to June 2028 = 1.5 years' so a sound-off viewer can follow, and show the unrounded math: '$75 x 1.5 = $112.50'. Also define the jargon once, in plain words: 'A percentage point is 1% of the balance per year' and 'Direct Loans: loans made directly by the U.S. government'.",
-      "Slide 2 mismatch: the title 'Interest keeps running' doesn't match the body about autopay, and the body crams three facts (lower rate, deadline, end date). Split it. Make slide 2 'Autopay can cut your rate. Deadline: Dec 31, 2026, 11:59 p.m. ET.' and move 'cut runs to June 30, 2028' to slide 4 where the 1.5 years is calculated. Also: the cover and slide 8 say 'Dec 31' with no year.",
-      "Visual: slides 2 to 8 are all the 'step' template, which breaks the no-repeat rule and reads as a wall of similar cards. Use big_number for '$300 a year', bars for 1 point vs 0.25 point ($300 vs $75), and one real checklist slide for the four steps. Slide 9 is the weak spot: the table rows ('Today, Today, By Dec 31') are filler, and the 'Example cut' total repeats slide 4. Make it a true checklist, then end on the calendar rule: 'Put Dec 31 in your calendar today.' The CTA currently repeats that rule, and the draft gives two actions on slide 9 plus the CTA."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Stakes are the weak spot. The $96 a year rests on an unsourced 'once a month' and still feels small. Reframe around a bigger, honest frame, e.g. 'Say you hit a free-shipping threshold 2 times a month: $8 x 24 = $192 a year'. Keep it hypothetical. Put the yearly figure in the hook or the first beat, per the playbook ('lead with the yearly cost').",
-      "Beat 4 line: 'Once a month, that's $96 a year.' It never says what happens once a month, and the playbook says to name the baseline. Write: 'Say you do this once a month. $8 x 12 = $96 a year.' Put the units on every line so a sound-off viewer can follow the math.",
-      "The rule is vague. 'If it's not on your list, pay the $7' has no number, and the playbook wants a saveable rule with one. Replace it with 'If the add-on costs more than the shipping, pay the shipping.' Use that as the final on-screen text: 'Add-on over $7? Pay the $7.' Then trim the checklist to match that single rule.",
-      "Beat 1 and beat 6 have no visual, so the cover is only text. Beat 1: open on a split or a count showing '$15 to save $7' (two big numbers, one crossed out) so the hook reads in one second with the sound off. Beat 6: show a small before/after, '$50 vs $42', or a count of '$8 kept', instead of a plain line.",
-      "Beat 3's voice line packs five numbers into one breath: 'you're out $42... $50... saved $7... spent $15... $8 worse'. Cut it to: 'Pay shipping: $42. Chase free: $50. Free cost you $8 more.' The versus visual already carries the rest. Also add one calm caveat: 'If you needed the candle anyway, that's different.' It removes the shaming feel and makes the rule more credible."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Math checks out: $35 + $7 = $42, $35 + $15 = $50, a gap of $8, and $8 x 24 = $192. The receipt adds up too ($35 + $9 + $6 = $50). Don't change the numbers, only the framing.",
-      "Stakes are only medium. $192 a year is the biggest number you use, and it only shows up in beat 4. Lead with it in the hook: 'Free shipping on $15 add-ons costs $192 a year.' If you want a bigger number, add a line like '$192 a year is $1,920 in 10 years.' Keep the 'twice a month' baseline so the number doesn't float.",
-      "The beat 5 checklist isn't a checklist. 'Add-on costs $15' and 'Shipping costs $7' are facts, not checks. Replace them with 3 real checks: 'Would I buy this at full price?', 'Is the add-on bigger than the shipping?', 'Can I wait until the cart hits $50 naturally?'. That gives a saveable slide.",
-      "There's no action to do today. The close is only 'send this', and the playbook wants a under-10-minute action that names a screen. Change the end of beat 6 to: 'Open your cart app and delete the add-on.' Or: 'Open your last 3 orders and check for filler items.' Keep one action per beat.",
-      "The final text 'Add-on over $7? Pay the $7.' hard-codes this example, so it's weaker as a rule of thumb. Write 'Add-on costs more than shipping? Pay shipping.' The caveat 'If you needed the candle anyway, that's different' in beat 3 is good, but it crowds the $42 vs $50 reveal. Move it to the caption or to beat 5."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Beat 1 hook and on-screen text: 'Free shipping on $15 add-ons costs you $192 a year.' The baseline only shows up in the voice line, so a sound-off viewer sees a $192 claim with no basis. Write 'Twice a month, free shipping costs $192 a year' or 'Chasing free shipping twice a month costs $192 a year' as the on-screen text.",
-      "The math is right ($35 + $7 = $42, $35 + $15 = $50, 24 x $8 = $192, $1,920 over 10 years). But the $8 loss only holds if you didn't want the add-ons, and that caveat is only in the caption. Put it in the video as a short line in beat 3, e.g. 'Add-ons you didn't plan on.' Otherwise the 'lost $8' flip reads as overclaiming.",
-      "Beat 6 has two actions: the rule 'Pay shipping' and 'Open your cart app and delete the add-on'. Pick one. Make the on-screen rule numeric and saveable, e.g. 'Gap to free bigger than shipping? Pay the shipping.' Keep the delete action only if it fits the voice line.",
-      "Checklist: 'Buy it at full price?' is ambiguous and 'Can I wait until $50 naturally?' is clunky and over 7 words. Rewrite as 'Would I buy it anyway?', 'Is the add-on over $7?', 'Can it wait a week?'. The middle check should use the real shipping number so the slide ties back to the example.",
-      "Stakes and originality are middling. $192 a year is small, and 'free shipping trap' is a familiar tip. Raise it with a fresh angle: the progress bar makes you spend $15 you hadn't planned on. Try a higher order count (e.g. 3 a month = $288) or lead with the $1,920 over 10 years, which is currently buried in beat 4. Also name the target in the CTA: 'Send this to the friend who lives for the progress bar' is good, so say it in the last voiced beat too, not only in the caption."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Accuracy: the math holds ($35+$7=$42, $35+$9+$6=$50, $8 gap, $8x36=$288, $2,880 over 10 years). But the hook 'Chasing free shipping 3 times a month: $288 a year' states the cost as fact, and it only holds if every add-on is unplanned. Make the first beat say it: 'Chasing free shipping with stuff you didn't plan on, 3 times a month: $288 a year.' If that runs too long on screen, keep the caveat in the voice line.",
-      "Usefulness: there's no under-10-minute action for today. Replace the last beat's 'Send this to...' stacking with one action naming a screen, e.g. 'Open your cart app and delete the last add-on you only picked for the bar.' Then put the send line in the caption only. Beat 6 now holds a rule and a send prompt, which breaks the one-action-per-beat rule.",
-      "Logic gap: the checklist item 'Is the add-on over $7?' is confusing, since the add-on in the example is $15 and the real comparison is gap vs shipping. The closing rule ('Gap bigger than $7? Pay shipping') also ignores the first check ('Would I buy it anyway?'). Rewrite item 2 as 'Is the gap to free more than the shipping?' and make the rule 'Only add what you'd buy anyway. Otherwise pay the $7.'",
-      "Stakes: $288 a year is decent, but the screen only shows it on beat 4. Frame it earlier with a bigger anchor, such as the $2,880 over 10 years in the hook beat or the count visual. Also shorten the count label, 'a year from $8 x 36 orders, $2,880 in 10 years', to something like '$288 a year' with a one-line sub '$2,880 in 10 years'. It's too much text for a sound-off viewer.",
-      "Visual and polish: beat 1 (the hook) has no visual, so open on the progress bar at '$15 away' or the $50 receipt. The receipt bracket markup like '[-$35]' should be checked in the renderer. In beat 3 'Free cost you $8' reads oddly; write 'Free cost you $8 more.' Originality is middling because shipping-threshold tips are common. The receipt-with-the-bar-items framing is the fresh part, so lead with it."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Stakes are low. $200 total is small, and the draft never says why it matters beyond 'same price'. Add a pile-up beat: 'Say you've got 3 plans running: $50 x 3 = $150 off every paycheck for 4 paychecks, $600 total.' That makes the real trap (stacking plans) feel big.",
-      "Hook: the spoken line is 'Cyber Monday set a pay-later record, so here's the receipt.' That's 16 words, and the on-screen text mixes the number with no baseline. Cut the spoken hook to '4 payments of $50 is still $200.' and move the Cyber Monday fact to beat 2 or the caption. Also name the source: 'Adobe says Cyber Monday BNPL hit $1.10B.' The draft currently has no sourced claim at all.",
-      "Beat 1 does the old 'Pay later' jargon without defining it, and the caption says 'BNPL' with no definition. Write 'buy now, pay later (BNPL) means splitting a purchase into installments' once, in plain words. Playbook says define jargon the first time.",
-      "Beat 4 packs two actions into one beat: open the payday page, write $50 on each of 4 paychecks, then decide to tap or skip. Split it. Beat 4: 'Open your payday page. Write $50 on the next 4 paychecks.' Beat 5: 'Fits? Tap. Doesn't? Skip.' Or cut the checklist to 3 items.",
-      "The share line is generic: 'Send this to your pay-later buddy.' Write 'Send this to the friend who says \"it's only $50.\"' It names a person and a reason, and it ties back to the hook. Also add a dry-humour line, like 'Pay later is just paying, with a delay.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Accuracy, beat 3: the versus card says \"today $0, feels free\". Many pay-in-4 plans take payment 1 at checkout. Change the left side to \"at checkout: $50 or $0, depends on the plan\", or say \"Check if payment 1 is due today.\" Don't state it as fact for every plan.",
-      "Accuracy and fit, beats 2 and 5: \"one per paycheck\" and \"next 4 paychecks\" assume biweekly pay, but the audience is paid monthly. Pay-in-4 is usually due every 2 weeks, so 4 payments land in about 6 weeks. Write \"Write $50 on each of the 4 due dates\" and keep the $200 total. Then the checklist and rule hold for monthly earners too.",
-      "Beat 5 has two actions in one beat: open the payday page, then write $50 four times. The playbook says one action per beat. Cut the line to \"Write $50 on each due date.\" Make the checklist 3 items on one screen: \"Find the 4 due dates\", \"Write $50 on each\", \"Can't fill them all? Skip.\" Also define \"payday page\" in a few words the first time, e.g. \"your one-page plan for each payday\".",
-      "Beat 2 crams too much: the BNPL definition, the Adobe stat and the setup. The Adobe $1.10 billion figure never appears on screen and doesn't help the habit. Keep \"BNPL = pay in installments\" and \"Say you split a $200 gift in 4.\" Move the Cyber Monday record to the caption as one short line, with its source named, to give the post a reason for today.",
-      "Stakes are small. $200 is easy to shrug off, and the real punch, $150 off every paycheck from 3 plans, is buried in beat 4. Make beat 4 the bigger payoff: \"3 plans = $150 a paycheck, $600 total.\" Show it as bars that grow, or add a line such as \"$600 is half a $1,200 rent.\" Beat 7's \"That's the $200, before you tap\" repeats beat 1, so end on the rule instead: \"Hold the full $200 before you tap.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "The closing rule contradicts the plan. Beat 7 says 'hold the full $200 before you tap', but the angle and the checklist say to plan $50 from each of the next 4 due dates. Pick one. Suggested: 'Rule: 4 due dates, $50 each, all on your page before you tap.' Change the count visual to '$50 x 4' so the rule matches the receipt.",
-      "The pile-up beat claims too much. 'Now say you've got 3 plans running. That's $150 on every due date' is only true if all three plans share due dates. Write: 'Say 3 plans line up on the same dates. That's $150 each due date, $600 total, half a $1,200 rent.' Add the same 'if they line up' wording to the caption.",
-      "'usually every two weeks' is an unsourced claim, and it clashes with the audience being paid monthly. Replace it with 'Say the plan bills every 2 weeks, so 4 payments land inside 6 weeks, across 2 paychecks.' That is a hypothetical, and it shows why a monthly earner feels squeezed. Add one more beat or caption line saying to check the due dates in the app.",
-      "The checklist ('Can't fill them all? Skip.') and the next beat ('Fits? Tap. Doesn't? Skip.') say the same thing, and the next beat adds a second action. Cut the third checklist item to 'Check each date against your pay'. Keep the decision beat as the only fit/skip moment. Then use the freed beat for stakes, for example '3 plans a month for a year = $7,200 in installments'. Label it as hypothetical.",
-      "Stakes are low. $200 is easy to shrug off, and the $600 pile-up arrives late. Move '$600, half a $1,200 rent' earlier or into the hook area. Better: 'Three $50 plans cost $600. Half your rent.' The caption's CTA also differs from the video. The video says 'payday page' and the caption says 'notes app'. Make both say: 'Tonight, open your notes app and write the 4 due dates under $50 each.'"
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.7,
     "pass": false,
@@ -3522,6 +3378,54 @@
       "The rule on slide 7 is wrong as written. 'gifts x $50 = what you owe each time' only works for $200 gifts. Say 'Rule: each $200 gift = $50 due, 4 times. Three gifts = $150 each time.' Replace 'Hold $50 per gift for each due date' with 'Each $200 gift needs $50 set aside per due date'. Then the rule is saveable and correct.",
       "Slides 5, 6 and 7 are all 'step' in a row, and 6 and 7 are text-heavy with no visual. That breaks the no-repeat-layout rule and the visual rhythm. Turn slide 5 into 'bars' ($200 vs $600) and slide 7 into a 'checklist' or 'math' layout: '$200 gift / 4 = $50', '3 gifts x $50 = $150', '= $150 each due date'. Keep slide 6 as one plain 'text' slide. Slide 6 also asks for two things (write the dates, mark 4 dates), and it uses 'payday page' without explaining it. Say 'your payday page (a note listing what's due before next pay)'.",
       "The CTA is weak and the action is buried. 'Examples, not advice.' wastes the body line. Use 'Open your notes app and write the 4 due dates before you tap pay later. Takes 5 minutes.' Also make slide 2 matter to the reader: '$1.10B' is a big number with no personal link. Add 'up 6% from last year' or tie it to 'so more 4-payment plans are starting this week'. Cut the cover sub to the one unit-bearing claim, 'Three $200 gifts on pay later = 12 payments, $600 total.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Accuracy: the math checks out ($32.97 x 12 = $395.64, about $396; $22.98 x 12 = about $276; $9.99 x 12 = about $120). The wording on the 'the cut' slide is the problem. 'Keep the one you used this month' contradicts the fixed math, which always keeps streaming. Rewrite the body as 'Say you only used the streaming plan.' Change the last math line to '= $22.98 a month saved, about $276 a year'. As written, a reader can take $22.98 as what they still pay.",
+      "Redundancy: slides 5, 6 and 8 all say the same thing (strike 2, keep about $120). Cut one. The simplest fix is to drop the 'the cut' math and let the versus slide carry the result. Then use the freed slot for the stakes line below, or make the final table the only screenshot slide.",
+      "Stakes: $396 is fine, but it lands harder next to the audience's goal. Add a line to the big-number slide body: 'That's 40% of a first $1,000.' ($396 / $1,000 = 39.6%.) Plain arithmetic, not a promise, and it ties to the account's promise.",
+      "Checklist breaks the one-action-per-slide rule. 'Open your bank app / Scroll last month's statement: 3 minutes / Circle charges you forgot / Rule: unused 30 days, pause it' mixes steps with a rule. Make it 3 steps: 'Open your bank app', 'Scroll last month for 3 minutes', 'Circle any charge you forgot'. Move 'Rule: unused 30 days, pause it' to the cta body, where it already sits, so it appears once.",
+      "Copy and visuals: slide 2 says 'Your bank pays them quietly'. Banks charge, they don't pay, so write 'They get charged quietly, every month.' The brief promised a receipt with 2 items struck out, but the table rows only show brackets. Mark the fitness and cloud rows as struck through on the table slides so a sound-off viewer sees it. The caption also needs the account line 'Follow for one money page a day' and the 3-minute statement action."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Framing contradiction: the cover says '3 subscriptions you forgot you pay for', but the receipt (slides 3 and 7) treats streaming as in use and only 2 as forgotten. Change the cover sub to 'Small charges add up. 2 of these 3 go unused.' Change the slide 3 title from '3 forgotten charges, one month' to '3 small charges, one month'. Then the story is 3 charges, 2 forgotten, and every slide agrees.",
+      "Cover hook 'That $33 a month really costs ==$396== a year' has filler ('really') and rounds $32.97 to $33 with no baseline. Try '3 small charges cost ==$396== a year' (7 words, a number and a unit) and keep the $32.97 math on slide 3. The brief's 'forgot' hook is also fine if you fix the contradiction above.",
+      "The stakes stop at $396. Slide 4 already ties it to a first $1,000 (40%), which is good. Add one line of plain arithmetic, such as '$396 x 5 years = $1,980', so the number feels bigger. Keep it as an example, not a promise. Also consider a stronger slide 4 label like '40% of your first $1,000 is hiding in 3 apps'.",
+      "The CTA slide holds two ideas: the send prompt and a new rule ('unused for 30 days, pause it'). The playbook says one action per slide. Move the rule to its own saveable line with a number, e.g. slide 6 or the caption: 'Rule: unused 30 days, cancel it.' Keep the CTA as just 'Send this to the friend who pays for 3 apps and uses 1.' Also drop 'pause' if you mean cancel, so the slide 7 math ('struck out') matches.",
+      "The checklist has 3 steps, but the under-10-minute action in the brief is one thing: 'scroll your last statement for 3 minutes'. Tighten it to: 'Open your bank app', 'Scroll last month, 3 minutes', 'Cancel one charge you forgot'. 'Circle' doesn't work in a bank app. Also, slide 7's '+$180' and '+$96' signs on struck-out items read oddly. Label them 'saved a year' so a sound-off viewer follows without the title."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Accuracy: the cover says '3 small charges cost $396 a year' and the caption says '2 of them go unused'. But the streaming plan is marked 'used', so the real waste is $276 ($180 + $96), not $396. Either rewrite the hook around the waste ('2 forgotten apps cost $276 a year') or make all 3 unused. Right now the headline overstates the loss.",
+      "Accuracy and stakes: the 'never cancelled' slide and the caption's '$1,980 over 5 years' count the streaming plan, which the reader keeps. Use the unused pair: $276 x 5 = $1,380. That is the true 'if nothing changes' number, and it keeps the receipt, big number and caption consistent.",
+      "Slide 4 title: '40% of a first $1,000 hides in 3 apps' is clunky and only roughly right (396/1,000 = 39.6%). Write 'That's 40% of a first $1,000' or use the $276 version ('More than a quarter of a first $1,000'). Name the base: $1,000 savings goal.",
+      "Repetition: slides 4, 5 and 6 all restate the same $396 in three layouts, and 'table' and 'step' each appear twice. Merge the big number and bars slides, or swap bars for a before/after that shows something new (a $23-a-month cancel, a 5-year growth bar). Cut one slide to keep the arc tight at 8-9.",
+      "Slide 2 body: 'Here's an example statement.' is filler and 'Small charges are easy to miss' is a vague claim. Write something like 'Each one is under $15, so none of them feels like a bill.' Slide 7 'Rule' math shows only the fitness app. Show the rule as 'Unused 30 days = cancel' with one line of math, or add the storage line so it matches the checklist. Also keep one action per slide: the checklist item 'Cancel one charge you forgot' and the 3-minute scroll are two jobs, so lead with the scroll and make cancelling the last step."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Cover: '2 forgotten apps cost $276 a year' gives no baseline, and the playbook says to name what the number is based on. Try '2 unused apps at $22.98 a month cost $276 a year'. If that's too long, put '$22.98 a month' in the sub: 'A receipt check. 3 charges, 2 unused.' becomes '$14.99 + $7.99 a month, never opened.'",
+      "Checklist slide stacks three actions: open the bank app, scroll for 3 minutes, cancel. The playbook allows one action per slide. Make the checklist one under-10-minute action that names the screen, like 'Open your bank app. Scroll last month for 3 minutes.' Then move 'Cancel what you don't use' to the rule slide, or cut it, since cancelling can take longer than 10 minutes.",
+      "Stakes are modest. The versus slide only multiplies $276 by 5, so it feels like filler. Use the yearly total against a goal the reader cares about: '$276 is over a quarter of a $1,000 first-savings goal'. Move that line from the big slide's body to the versus slide as its main contrast, or compare $276 with '$0 saved' next to 'one month of groceries'. Drop the vague 'an example' note.",
+      "Originality is generic. 'Check your subscriptions' is the 100th version of this tip. The receipt format is the fresh part, so push it. Make the cover look like a receipt, with a visible strike-through on the 2 unused rows and a 'cut' stamp on the first table. Add one dry line like 'You haven't opened the fitness app since January.' Say it as a hypothetical, not a claim about the reader.",
+      "Consistency and redundancy: the first table marks 2 rows 'cut' but leaves the used streaming row unmarked. Add 'keep' to row 1 so the receipt reads clearly with sound off. Slide 7 repeats the $276 math from slides 3 and 4. Make it a true save-slide with a rule of thumb with a number, like 'Unused 30 days? Cancel. Every $10 a month is $120 a year.' The caption also lacks the 'Follow for one money page a day' line and the under-10-minute action. Add both."
     ]
   }
 ]
