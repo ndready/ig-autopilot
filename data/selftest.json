@@ -1,85 +1,85 @@
 {
-  "at": "2026-12-03T18:02:51.199036-05:00",
+  "at": "2026-12-03T23:03:57.369423-05:00",
   "ok": true,
   "results": [
     {
       "check": "queue",
       "ok": true,
-      "detail": "IG queued 35 (14 trial), next 2026-12-03T19:30:00-05:00; Threads queued 71, next 2026-12-03T18:37:00-05:00",
+      "detail": "IG queued 34 (14 trial), next 2026-12-04T09:00:00-05:00; Threads queued 69, next 2026-12-04T08:03:00-05:00",
       "secs": 0.0
     },
     {
       "check": "token shape (no secret shown)",
       "ok": true,
-      "detail": "IG_ACCESS_TOKEN: len 198 raw / 197 clean, starts 'EAAl', whitespace/quotes stripped=True, odd chars=none | FB_PAGE_TOKEN: len 0 raw / 0 clean, starts '', whitespace/quotes stripped=False, odd chars=none",
+      "detail": "IG_ACCESS_TOKEN: len 201 raw / 201 clean, starts 'EAAl', whitespace/quotes stripped=False, odd chars=none | FB_PAGE_TOKEN: len 0 raw / 0 clean, starts '', whitespace/quotes stripped=False, odd chars=none",
       "secs": 0.0
     },
     {
       "check": "instagram token + account",
       "ok": true,
-      "detail": "@onepage.habits followers 0 media 3",
-      "secs": 0.2
+      "detail": "@onepage.habits followers 0 media 4",
+      "secs": 0.7
     },
     {
       "check": "media hosting (GitHub Pages)",
       "ok": true,
-      "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-03-1930-rent-went-up-rebuild-your-daily-number/reel.mp4 (1465 KB)",
-      "secs": 0.1
+      "detail": "200 https://ndready.github.io/ig-autopilot/queue/2026-12-04-0900-saying-not-this-month-to-a-group-dinner/reel.mp4 (1283 KB)",
+      "secs": 0.3
     },
     {
       "check": "instagram trial reel upload",
       "ok": false,
       "detail": "IGError: 17841411891304923/media: Application does not have permission for this action (code 10)",
-      "secs": 0.4,
+      "secs": 0.8,
       "warn": true
     },
     {
       "check": "instagram reel upload (fallback)",
       "ok": true,
-      "detail": "reel container 18197156623396377 FINISHED (not published); trial slots will post as normal reels",
-      "secs": 25.3
+      "detail": "reel container 18197186329396377 FINISHED (not published); trial slots will post as normal reels",
+      "secs": 26.6
     },
     {
       "check": "instagram carousel upload",
       "ok": true,
-      "detail": "carousel slide container 18197156629396377 FINISHED (not published)",
-      "secs": 12.7
+      "detail": "carousel slide container 18197186389396377 FINISHED (not published)",
+      "secs": 12.4
     },
     {
       "check": "facebook page (token)",
       "ok": true,
-      "detail": "Page 'OnePage.Habits' id 1496257413571782 (user -> page) tasks ['MANAGE', 'CREATE_CONTENT', 'MODERATE', 'MESSAGING', 'ADVERTISE', 'ANALYZE', 'MANAGE_LEADS'] https://www.facebook.com/1496257413571782",
-      "secs": 0.5
+      "detail": "Page 'OnePage.Habits' id 1496257413571782 (user -> page) tasks ['MODERATE', 'ANALYZE', 'CREATE_CONTENT'] https://www.facebook.com/1496257413571782",
+      "secs": 2.1
     },
     {
       "check": "facebook reel posting permission",
       "ok": true,
-      "detail": "reel upload session 1479522137704825 opened (nothing posted)",
-      "secs": 1.2
+      "detail": "reel upload session 2058232014887702 opened (nothing posted)",
+      "secs": 2.0
     },
     {
       "check": "threads token + account",
       "ok": true,
       "detail": "@onepage.habits",
-      "secs": 0.2
+      "secs": 0.7
     },
     {
       "check": "threads post container",
       "ok": true,
-      "detail": "text container 18100223378227615 created (not published)",
-      "secs": 2.5
+      "detail": "text container 18100265759227615 created (not published)",
+      "secs": 2.3
     },
     {
       "check": "claude api",
       "ok": true,
       "detail": "claude-sonnet-5-5 replied",
-      "secs": 0.5
+      "secs": 1.3
     },
     {
       "check": "voice-over (Kokoro TTS)",
       "ok": true,
       "detail": "voice ok, 3.2s",
-      "secs": 3.0
+      "secs": 2.3
     }
   ]
 }
