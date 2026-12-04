@@ -96,6 +96,9 @@ def _variants_for_carousel(items, ground):
             v = "cobalt" if ground != "cobalt" else "lime"
         elif t == "stat":
             v = "ink" if ground != "ink" else "cobalt"
+        elif t in ("bars", "big", "checklist", "versus", "split"):
+            prev = out[-1]["variant"] if out else ground
+            v = next(g for g in ("cobalt", "lime", "ink", "paper") if g != prev and not (g == "lime" and t == "versus"))
         else:
             v = ground
         out.append({**it, "variant": it.get("variant") if it.get("variant") in BRAND["templates"].get(t, {}).get("variants", []) and it.get("lock") else v})

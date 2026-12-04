@@ -153,6 +153,98 @@ T.story_poll = (d, v) => ({
   </div>`
 });
 
+// ---- visual slides (2026-12-04): show the idea instead of telling it
+const num = (s = '') => { const m = String(s).replace(/,/g, '').match(/-?\d+(\.\d+)?/); return m ? parseFloat(m[0]) : 0; };
+const plainTxt = (s = '') => String(s).replace(/==|\*\*/g, '').replace(/\[([+-])([^\]]+)\]/g, '$1$2');
+
+T.bars = (d, v) => {
+  const items = (d.items || []).slice(0, 4);
+  const max = Math.max(...items.map((i) => num(i[1])), 1);
+  const fills = [VARIANTS[v].acc, VARIANTS[v].fg, C.out, VARIANTS[v].soft];
+  return {
+    w: 1080, h: 1350,
+    extraCss: `.bar{height:120px;border-radius:24px;display:flex;align-items:center;padding:0 28px;font:900 italic 60px/1 Rubik,sans-serif;white-space:nowrap}`,
+    body: `<div class="frame">${top(d, v)}
+     <div class="hand acc" style="font-size:52px;margin-top:60px">${md(d.label || 'the gap')}</div>
+     <div class="disp fit" data-name="title" data-min="52" style="font-size:88px;max-height:300px;margin-top:10px">${md(d.title)}</div>
+     <div style="margin-top:50px">${items.map(([a, b], k) => {
+       const w = Math.max(16, Math.round(100 * num(b) / max));
+       const bg = fills[k % fills.length];
+       const dark = [C.lime, C.paper, C.mist].includes(bg) || bg === VARIANTS.paper.fg && false;
+       const inside = w > 45;
+       const col = inside ? ([C.lime, C.paper, C.mist].includes(bg) ? C.ink : C.paper) : VARIANTS[v].fg;
+       return `<div style="font-size:44px;margin:26px 0 12px">${md(a)}</div>
+        <div style="display:flex;align-items:center;gap:22px"><div class="bar" style="width:${w}%;background:${bg};color:${col}">${inside ? esc(plainTxt(b)) : ''}</div>${inside ? '' : `<span class="disp" style="font-size:60px">${esc(plainTxt(b))}</span>`}</div>`;
+     }).join('')}</div>
+     ${d.body ? `<div class="fit" data-name="body" style="font-size:42px;max-height:160px;margin-top:40px">${md(d.body)}</div>` : ''}
+     <div style="flex:1"></div>
+     ${foot(d, v, esc(d.right || 'swipe →'))}
+    </div>`
+  };
+};
+
+T.big = (d, v) => ({
+  w: 1080, h: 1350,
+  body: `${spark(920, 250, 60, VARIANTS[v].acc)}
+  <div class="frame">${top(d, v)}
+   <div class="hand acc" style="font-size:52px;margin-top:110px">${md(d.label || 'the real number')}</div>
+   <div class="disp acc fit" data-name="number" data-min="120" style="font-size:280px;line-height:1;margin-top:10px;max-height:330px;white-space:nowrap">${md(d.number)}</div>
+   <div class="disp fit" data-name="title" data-min="48" style="font-size:80px;margin-top:30px;max-height:360px">${md(d.title)}</div>
+   ${d.body ? `<div class="fit" data-name="body" style="font-size:42px;max-height:180px;margin-top:30px">${md(d.body)}</div>` : ''}
+   <div style="flex:1"></div>
+   ${foot(d, v, esc(d.right || 'swipe →'))}
+  </div>`
+});
+
+T.checklist = (d, v) => ({
+  w: 1080, h: 1350,
+  extraCss: `.ck{display:flex;gap:28px;align-items:flex-start;font-size:50px;font-weight:600;margin-top:34px}.box{flex:none;width:64px;height:64px;border-radius:16px;background:${VARIANTS[v].acc};color:${VARIANTS[v].acc === C.lime ? C.ink : C.paper};font:900 46px/64px Rubik,sans-serif;text-align:center;margin-top:2px}`,
+  body: `<div class="frame">${top(d, v)}
+   <div class="hand acc" style="font-size:52px;margin-top:60px">${md(d.label || 'do this tonight')}</div>
+   <div class="disp fit" data-name="title" data-min="52" style="font-size:88px;max-height:280px;margin-top:10px">${md(d.title)}</div>
+   <div class="fit" data-name="items" style="margin-top:30px;max-height:640px">${(d.items || []).slice(0, 5).map((it) => `<div class="ck"><span class="box">✓</span><span>${md(it)}</span></div>`).join('')}</div>
+   <div style="flex:1"></div>
+   ${foot(d, v, esc(d.right || 'save this →'))}
+  </div>`
+});
+
+T.versus = (d, v) => {
+  const L = d.left || {}, R = (typeof d.right === 'object' && d.right) || d.right_side || {};
+  const card = (s, bg, fg, acc) => `<div style="flex:1 1 0;min-width:0;overflow:hidden;background:${bg};color:${fg};border-radius:32px;padding:40px 34px;display:flex;flex-direction:column">
+     <div class="hand" style="font-size:50px;color:${acc}">${md(s.label || '')}</div>
+     <div class="disp fit" data-name="value" data-min="48" style="font-size:104px;margin-top:20px;max-height:240px;white-space:nowrap">${md(s.value || '')}</div>
+     <div class="fit" data-name="note" style="font-size:40px;margin-top:20px;max-height:300px">${md(s.note || '')}</div></div>`;
+  const lbg = v === 'cobalt' ? C.ink : C.cobalt, rbg = v === 'lime' ? C.paper : C.lime;
+  return {
+    w: 1080, h: 1350,
+    body: `<div class="frame">${top(d, v)}
+     <div class="hand acc" style="font-size:52px;margin-top:60px">${md(d.label || 'this or that')}</div>
+     <div class="disp fit" data-name="title" data-min="52" style="font-size:84px;max-height:260px;margin-top:10px">${md(d.title)}</div>
+     <div style="display:flex;gap:26px;margin-top:44px;height:560px">${card(L, lbg, C.paper, C.lime)}${card(R, rbg, C.ink, C.cobalt)}</div>
+     ${d.body ? `<div class="fit" data-name="body" style="font-size:42px;max-height:140px;margin-top:30px">${md(d.body)}</div>` : ''}
+     <div style="flex:1"></div>
+     ${foot(d, v, esc(d.footnote || 'swipe →'))}
+    </div>`
+  };
+};
+
+T.split = (d, v) => {
+  const items = (d.items || []).slice(0, 5);
+  const tot = items.reduce((a, i) => a + num(i[1]), 0) || 1;
+  const cols = { cobalt: [C.lime, C.paper, '#FF8A7E', C.ink], paper: [C.cobalt, C.lime, C.out, C.ink], lime: [C.cobalt, C.ink, C.out, C.paper], ink: [C.lime, C.cobalt, '#FF8A7E', C.paper], mist: [C.cobalt, C.lime, C.out, C.ink] }[v] || [C.cobalt, C.lime, C.out, C.ink];
+  return {
+    w: 1080, h: 1350,
+    body: `<div class="frame">${top(d, v)}
+     <div class="hand acc" style="font-size:52px;margin-top:60px">${md(d.label || 'where it goes')}</div>
+     <div class="disp fit" data-name="title" data-min="52" style="font-size:88px;max-height:280px;margin-top:10px">${md(d.title)}</div>
+     <div style="display:flex;height:150px;border-radius:26px;overflow:hidden;margin-top:50px">${items.map((i, k) => `<div style="width:${100 * num(i[1]) / tot}%;background:${cols[k % cols.length]}"></div>`).join('')}</div>
+     <div style="margin-top:40px">${items.map(([a, b], k) => `<div style="display:flex;align-items:center;gap:22px;font-size:48px;margin-top:22px"><span style="width:44px;height:44px;border-radius:10px;background:${cols[k % cols.length]};flex:none"></span><span style="flex:1">${md(a)}</span><b class="disp" style="font-size:56px">${esc(plainTxt(b))}</b></div>`).join('')}</div>
+     <div style="flex:1"></div>
+     ${foot(d, v, esc(d.right || 'swipe →'))}
+    </div>`
+  };
+};
+
 export const TEMPLATE_NAMES = Object.keys(T);
 
 export function renderHTML(template, data, variant, fontsHref) {

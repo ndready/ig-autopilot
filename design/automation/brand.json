@@ -323,6 +323,80 @@
         "ink",
         "lime"
       ]
+    },
+    "bars": {
+      "fields": [
+        "label?",
+        "title",
+        "items[[label,value]]",
+        "body?"
+      ],
+      "variants": [
+        "paper",
+        "cobalt",
+        "lime",
+        "ink",
+        "mist"
+      ]
+    },
+    "big": {
+      "fields": [
+        "label?",
+        "number",
+        "title",
+        "body?"
+      ],
+      "variants": [
+        "paper",
+        "cobalt",
+        "lime",
+        "ink",
+        "mist"
+      ]
+    },
+    "checklist": {
+      "fields": [
+        "label?",
+        "title",
+        "items[]"
+      ],
+      "variants": [
+        "paper",
+        "cobalt",
+        "lime",
+        "ink",
+        "mist"
+      ]
+    },
+    "versus": {
+      "fields": [
+        "label?",
+        "title",
+        "left{label,value,note}",
+        "right{label,value,note}",
+        "body?"
+      ],
+      "variants": [
+        "paper",
+        "cobalt",
+        "lime",
+        "ink",
+        "mist"
+      ]
+    },
+    "split": {
+      "fields": [
+        "label?",
+        "title",
+        "items[[label,value]]"
+      ],
+      "variants": [
+        "paper",
+        "cobalt",
+        "lime",
+        "ink",
+        "mist"
+      ]
     }
   },
   "rotation_rules": [

@@ -14,8 +14,8 @@ TAG = "quality-upgrade-2026-12-04"
 
 
 def _new_bar(p):
-    """Built with the new brief already (the editor scored `visual`, which only the new editor does)."""
-    return p.get("upgrade") == TAG or "visual" in ((p.get("editor") or {}).get("scores") or {})
+    """Built to the current content standard already."""
+    return int(p.get("bar") or 0) >= pipeline.BAR
 
 
 def _ig(cfg, limit):

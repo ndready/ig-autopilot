@@ -4,8 +4,11 @@ from .config import ROOT, log, now
 
 
 def run(cfg):
+    import shutil
     out = ROOT / "reports" / "samples"
+    shutil.rmtree(out, ignore_errors=True)  # one test set at a time
     out.mkdir(parents=True, exist_ok=True)
+    keeper.rescore(cfg)
     ideas = sorted(keeper.fresh(), key=lambda i: -(i.get("score") or 0))[:2]
     day = now(cfg).date().isoformat()
     specs = []

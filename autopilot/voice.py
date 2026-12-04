@@ -77,7 +77,7 @@ def speakable(text):
     return t
 
 
-def synth(lines, out_wav, voice="af_heart", speed=1.08, gap=0.22):
+def synth(lines, out_wav, voice="af_heart", speed=1.14, gap=0.18):
     """Speak each line in order. Returns per-line timings and per-word timings.
 
     Word timings inside a line are spread by character length (punctuation adds a

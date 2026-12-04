@@ -20,6 +20,7 @@ BANK = DATA / "idea_bank.json"
 FLOOR = 7.0          # editor overall (1-10). The editor is strict: 8 means genuinely good.
 MIN_FRESH = 40
 HORIZON_DAYS = 7
+IDEA_RUBRIC = ("score 0-100: demand 25 (most US workers 22-35 face it), sendability 25, stakes 25 (a big yearly/10-year/lifetime number or a surprising gap), math 15, fit 10; an idea that only applies to a narrow group (one loan program, one state, one app) scores 60 at most")
 
 
 def _id(text):
@@ -72,7 +73,7 @@ def refill(cfg):
                       "that changed, money posts and debates going viral. Turn the best into 6-10 post ideas for onepage.habits "
                       "(one habit, one calculation, examples not advice; no investing tips). For each: idea, angle (the worked $ "
                       "example), why_now, the best `style` from the format library, pillar, expires (YYYY-MM-DD, when it stops "
-                      "being timely), score 0-100 (demand 30, sendability 30, math 20, fit 20), source URL. Only facts you found.\n"
+                      "being timely), " + IDEA_RUBRIC + ", source URL. Only facts you found.\n"
                       "Return JSON: {\"ideas\": [{\"idea\", \"angle\", \"why_now\", \"style\", \"pillar\", \"expires\", \"score\", \"source\"}]}",
                       fixture=lambda: {"ideas": [{"idea": "Holiday return windows are closing", "angle": "$180 of gifts back",
                                                   "why_now": "returns close in January", "style": "receipt", "pillar": "spending_traps",
@@ -92,7 +93,7 @@ def refill(cfg):
                       f"Our idea bank is low. Write 30 NEW evergreen post ideas for onepage.habits across the pillars "
                       f"{cfg.get('content_pillars')}. Each must be genuinely useful (one habit, one worked $ calculation), "
                       "surprising enough to send or useful enough to save, and fit a format-library style. Score each 0-100 "
-                      "honestly (demand 30, sendability 30, math 20, fit 20). Do not repeat these: " + json.dumps(used, ensure_ascii=False) +
+                      "honestly: " + IDEA_RUBRIC + ". Do not repeat these: " + json.dumps(used, ensure_ascii=False) +
                       "\nReturn JSON: {\"ideas\": [{\"idea\", \"angle\", \"style\", \"pillar\", \"score\"}]}",
                       fixture=lambda: {"ideas": [{"idea": f"Evergreen idea {k}", "angle": "$100 example", "style": "notebook",
                                                   "pillar": "paycheck_math", "score": 80} for k in range(30)]},
@@ -102,6 +103,30 @@ def refill(cfg):
     b["refreshed"] = t.isoformat()
     _save_bank(b)
     return len(fresh())
+
+
+def rescore(cfg, n=80):
+    """Re-score the top fresh ideas with the stakes-weighted rubric (one call)."""
+    b = bank()
+    pool = sorted([i for i in b["ideas"] if not i.get("used")], key=lambda i: -(i.get("score") or 0))[:n]
+    if not pool:
+        return 0
+    res = llm.run(cfg, "rescore", [("onepage-brand", []), ("copywriting", [])],
+                  "Re-score these post ideas for a US money-habits account (audience: workers 22-35). " + IDEA_RUBRIC + ". "
+                  "Be strict: 85+ only for ideas most people would stop for and send. Ideas: " +
+                  json.dumps([{"i": k, "idea": i["idea"], "angle": i.get("angle")} for k, i in enumerate(pool)], ensure_ascii=False) +
+                  "\nReturn JSON: {\"scores\": [{\"i\", \"score\", \"stakes_angle\" (the big number to lead with, <= 12 words)}]}",
+                  fixture=lambda: {"scores": [{"i": k, "score": 80, "stakes_angle": ""} for k in range(len(pool))]}, max_tokens=8000)
+    for r in res.get("scores", []):
+        k = r.get("i")
+        if isinstance(k, int) and 0 <= k < len(pool):
+            pool[k]["score"] = r.get("score", pool[k].get("score"))
+            if r.get("stakes_angle"):
+                pool[k]["angle"] = f"{pool[k].get('angle') or ''} | lead with: {r['stakes_angle']}".strip(" |")
+            pool[k]["rescored"] = True
+    _save_bank(b)
+    log(f"keeper: rescored {len(pool)} ideas")
+    return len(pool)
 
 
 def mark_used(topics_used):
@@ -204,6 +229,11 @@ def run(cfg):
     t = now(cfg)
     report = {"at": t.isoformat(), "fresh_ideas": None, "filled_ig": 0, "filled_threads": 0, "replaced": [], "timely": None}
     report["fresh_ideas"] = refill(cfg)
+    try:
+        if any(not i.get("rescored") for i in fresh()):
+            rescore(cfg)
+    except Exception as e:
+        log(f"keeper: rescore skipped: {e}")
     if t.weekday() == 6 or not (DATA / "format_trends.json").exists():
         format_trends(cfg)
 

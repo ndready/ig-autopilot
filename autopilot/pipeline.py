@@ -245,17 +245,22 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
         return llm.run(cfg, "carousel", [brand, ("format-library", []), ("ig-carousel", []), ("copywriting", []), ("creative-design", []), HOOKS],
                        "Produce this Instagram carousel from the weekly plan, using the onepage.habits design system templates "
                        "and the carousel `style` in the brief (format-library skill; default notebook).\n" + brief +
-                       "\nGenerate 3 cover hooks (different formulas from the brand skill), score them, put the best on the cover "
-                       "(max 10 words, a number or a contradiction, ==highlight== the one key word). 8-10 slides in this order: "
-                       "cover, a `step` with label 'why' (the felt problem), 3-6 `step` slides (label like 'line 1' / 'the trick'; "
-                       "at least two carry `math` lines with example $ numbers using [+$x]/[-$x] markup, last math line starts "
-                       "with '='), one `table` (kicker 'screenshot this', 3-6 rows, a total), then `cta` (title = a send/save line that "
-                       "names a person; body includes 'Examples, not advice.'). Max 25 words per slide, grade 6, one ==highlight== per "
-                       "slide at most. Caption (no hashtags, no disclaimer, the system adds them): hook line, 1-2 lines of context with "
-                       f"the key number, then one CTA (default: {cta})." + rules +
-                       "\nReturn JSON: {\"style\", \"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"template\" (cover|step|table|cta|stat), "
-                       "\"hook\", \"sub\", \"kicker\", \"label\", \"title\", \"body\", \"math\": [...], \"rows\": [[label, value]], "
-                       "\"total\": [label, value]}], \"caption\", \"alt_text\"}",
+                       "\nGenerate 5 cover hooks (different formulas from the brand skill), score them, put the best on the cover "
+                       "(max 10 words, a number or a contradiction, a curiosity gap the slides close, ==highlight== the one key word). "
+                       "8-10 slides. SHOW, don't tell: at least 4 slides are visual templates, and never two `step` slides in a row. "
+                       "Templates: `cover` (first), `bars` (2-4 bars: items [[label, \"$1,560\"], ...] for a gap between choices), "
+                       "`big` (one huge `number` + `title`: the yearly/10-year/lifetime total), `split` (items that add up to a whole: "
+                       "where a paycheck goes), `versus` (left/right: {label, value, note<=8 words}), `checklist` (3-5 actions, <=6 "
+                       "words each), `step` (label + title + `math` lines with [+$x]/[-$x], last line starts with '='), `table` "
+                       "(kicker 'screenshot this', 3-6 rows + total), `cta` (last; title = a send/save line naming a person; body "
+                       "includes 'Examples, not advice.'). Shape: hook -> why it matters -> the surprising number (big or bars) -> "
+                       "how it works (step/split/versus) -> what to do (checklist) -> table to screenshot -> cta. Use the stakes: "
+                       "show the yearly or 10-year total, not just the monthly one. Max 25 words per slide, grade 6, one ==highlight== "
+                       "per slide at most. Every number must agree across slides. Caption (no hashtags, no disclaimer, the system adds "
+                       f"them): hook line, 1-2 lines of context with the key number, then one CTA (default: {cta})." + rules +
+                       "\nReturn JSON: {\"style\", \"hooks\": [{\"formula\", \"text\", \"score\"}], \"slides\": [{\"template\", "
+                       "\"hook\", \"sub\", \"kicker\", \"label\", \"title\", \"body\", \"number\", \"math\": [...], \"items\": [...], "
+                       "\"left\": {...}, \"right\": {...}, \"rows\": [[label, value]], \"total\": [label, value]}], \"caption\", \"alt_text\"}",
                        fixture=lambda: fixtures.carousel(spec))
     return llm.run(cfg, "reel", [brand, ("format-library", []), ("ig-reel", []), ("copywriting", []), ("creative-design", []), HOOKS],
                    "Produce this reel from the weekly plan. It is a FACELESS VOICED reel in the onepage.habits design system: a calm "
@@ -269,7 +274,7 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
                    "- One concrete scene people recognise (the Target run, the 3rd streaming app, the car payment, the friend's "
                    "wedding), not abstract advice.\n"
                    "- A twist or reveal in the second half (the number is bigger than they guessed, the 'cheap' option costs more).\n"
-                   "\nRules: 5-7 beats. Voice-over 80-115 words in total (30-45 seconds). Beat 1: `line` opens with the hook; `text` "
+                   "\nRules: 5-6 beats. Voice-over 70-95 words in total (30-38 seconds; short sentences). Beat 1: `line` opens with the hook; `text` "
                    "is the hook itself (max 10 words, number or contradiction, ==highlight== the key word) and becomes the reel cover. "
                    "EVERY middle beat gets a `visual` (at most one plain headline beat in the middle), using at least 2 different "
                    "visual types from the format-library schema: receipt, quiz + reveal, versus, flip, count, checklist, bars, split, "
@@ -296,6 +301,9 @@ def _template_for(date_str):
     counts = {t: used.count(t) for t in render.TEMPLATES}
     last = used[-1] if used else None
     return min(render.TEMPLATES, key=lambda t: (t == last, counts[t], render.TEMPLATES.index(t)))
+
+
+BAR = 2  # content standard version: 2 = visual beats/slides, stakes, novelty, strict editor (2026-12-04)
 
 
 def generate(cfg, plan_obj, only=None):
@@ -366,7 +374,8 @@ def generate(cfg, plan_obj, only=None):
                 "hook_score": best_h.get("score"), "hooks": out.get("hooks"), "caption": full_caption[:2200], "hashtags": tags,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"], "fixes": rep["fixes"]},
                 "quality": qrep, "editor": {k: ed.get(k) for k in ("overall", "pass", "scores", "notes")} if ed else None,
-                "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0, "design": "onepage.habits"}
+                "scheduled_at": when.isoformat(), "status": "queued", "attempts": 0, "design": "onepage.habits",
+                "bar": BAR}
         post["style"] = out.get("style") or spec.get("style") or "notebook"
         post["ground"], post["page"] = _visual_slot(cfg, post)
         d.mkdir(parents=True, exist_ok=True)

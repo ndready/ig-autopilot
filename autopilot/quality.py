@@ -40,6 +40,8 @@ def _slide_text(s):
     parts += [str(x) for x in (s.get("math") or []) + (s.get("items") or []) + (s.get("lines") or [])]
     parts += [" ".join(map(str, r)) for r in (s.get("rows") or [])] + [" ".join(map(str, s.get("total") or []))]
     parts += [f"{b.get('label')} {b.get('value')}" for b in (s.get("bars") or [])]
+    parts += [f"{(s.get(k) or {}).get('label', '')} {(s.get(k) or {}).get('value', '')} {(s.get(k) or {}).get('note', '')}"
+              for k in ("left", "right") if isinstance(s.get(k), dict)]
     return _plain(" ".join(filter(None, parts)))
 
 
@@ -96,10 +98,10 @@ def check(fmt, out, hook=None, max_grade=6.5, recent=None):
         fails.append("Remove stock tickers, guarantees and direct investment advice.")
     if fmt == "reel":
         spoken = len(body.split())
-        if spoken < 75:
-            fails.append(f"Voice-over is {spoken} words; write 80-115 words (30-45 seconds).")
-        if spoken > 125:
-            fails.append(f"Voice-over is {spoken} words; cut to 80-115 words (30-45 seconds).")
+        if spoken < 62:
+            fails.append(f"Voice-over is {spoken} words; write 70-95 words (30-38 seconds).")
+        if spoken > 100:
+            fails.append(f"Voice-over is {spoken} words; cut to 70-95 words (30-38 seconds).")
         for b in out.get("beats", []):
             v = b.get("visual") or {}
             if v.get("type") in ("quiz", "reveal") and v.get("answer") not in (v.get("options") or []):
@@ -131,8 +133,13 @@ def check(fmt, out, hook=None, max_grade=6.5, recent=None):
         tpl = [s.get("template") for s in out.get("slides", [])]
         if tpl and (tpl[0] != "cover" or tpl[-1] != "cta" or "table" not in tpl):
             fails.append("Carousel must be: cover first, a table ('screenshot this') before the end, cta last.")
-        if sum(1 for s in out.get("slides", []) if s.get("math")) < 1:
-            fails.append("At least one step slide needs `math` lines with example $ numbers.")
+        if sum(1 for s in out.get("slides", []) if s.get("math") or s.get("items") or s.get("number") or s.get("rows")) < 2:
+            fails.append("At least two slides must carry the numbers visually (math, bars, big, split, table).")
+        vis_t = [t for t in tpl if t in ("bars", "big", "split", "versus", "checklist", "table")]
+        if len(vis_t) < 4:
+            fails.append(f"Only {len(vis_t)} visual slides; use at least 4 of bars/big/split/versus/checklist/table.")
+        if any(a == b == "step" for a, b in zip(tpl, tpl[1:])):
+            fails.append("Two `step` slides in a row; turn one into a visual slide (bars, big, split, versus, checklist).")
         long = [i for i, s in enumerate(out.get("slides", []), 1) if len(_slide_text(s).split()) > 30]
         if long:
             fails.append(f"Slides {long} have more than 30 words; max 25 per slide.")

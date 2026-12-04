@@ -25,6 +25,8 @@ jobs:
           set -o pipefail
           python -m autopilot sample 2>&1 | tee reports/samples.log
       - if: always()
+        run: git checkout -- data && git clean -fdq data   # samples never touch shared state
+      - if: always()
         uses: ./.github/actions/commit
         with: { message: "sample: test build" }
 
