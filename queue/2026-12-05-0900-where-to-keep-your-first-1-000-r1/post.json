@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-05",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "myth",
+  "hook_formula": 19,
+  "topic": "Where to keep your first $1,000",
+  "angle": "Use a separate, named account so it stays out of sight and out of your daily balance. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Your ==$1,000== has a 20-week expiry date",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your ==$1,000== has a 20-week expiry date",
+      "score": 82
+    },
+    {
+      "formula": 2,
+      "text": "Stop leaving your first ==$1,000== where you can see it",
+      "score": 74
+    },
+    {
+      "formula": 17,
+      "text": "Checking vs named account: the ==20-week== math",
+      "score": 71
+    },
+    {
+      "formula": 12,
+      "text": "\"It's safe, it's in my account.\" ==20 weeks== later",
+      "score": 69
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==hide== your first $1,000 from you",
+      "score": 66
+    }
+  ],
+  "caption": "Your $1,000 has a 20-week expiry date.\nDip into it $50 a week and it's gone in 20 weeks. Give it a name, like Car Repairs, and it takes one extra step to spend.\nSend this to the friend who keeps their savings in checking.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 7,
+    "numbers": 8,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy, beat 4: \"The dip outlives the $1,000\" and \"$50 a week is $2,600 a year\" contradict beats 2-3, where the $1,000 is gone by week 20. The $2,600 would have to come from other money. Reframe it: \"Keep dipping $50 a week and that's $2,600 a year out of your pay.\" Or cut the beat and spend the time on the fix.",
+      "Accuracy, beat 5 and the final count visual: the versus card says checking ends at $0 and the named account stays at $1,000, and the last beat says \"still whole at week 20.\" That promises the named account stops all dipping, which it won't for everyone. Add the caveat in plain words: \"It won't stop you. It just adds a step to think.\" Change the last visual to something like \"$1,000 still there if you skip the dip\".",
+      "Hook: \"Your $1,000 has a 20-week expiry date\" has no baseline, which the playbook says to stop doing. The $50 a week appears only in beat 2. Try \"$50 a week empties your first $1,000 in 20 weeks.\" That is 10 words and names the unit. Keep the current line as the runner-up.",
+      "Beat 5 and the brief angle: the brief says to keep the money out of sight and out of your daily balance, but the fix only says \"one extra step.\" Say why. For example: \"Name it, and it drops out of the balance you see at checkout. Out of sight, out of your dinner budget.\" Say that a separate account keeps it out of your checking balance. That is the actual 'where to keep it' answer.",
+      "Final beat packs two actions into one line: \"Give it a name and a job\" plus \"Send this to...\". Cut the first so the on-screen rule stays clean. Also add a saveable rule with a number, such as \"Rule: $1,000 gets its own account, $0 in checking.\" Name the friend's reason with a dry line: \"Send this to the friend whose 'emergency fund' is their checking balance.\""
+    ]
+  },
+  "scheduled_at": "2026-12-05T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "cobalt",
+  "page": "page 07",
+  "beats": [
+    {
+      "line": "Your first $1,000 has a 20-week expiry date. Here's what sets the clock.",
+      "text": "Your ==$1,000== has a 20-week expiry date",
+      "label": "start here",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Money in checking feels like savings. But you see it every day. So you dip $50 a week. Just this once.",
+      "text": "It's savings if it's in my account",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "It's savings if it's in my account",
+        "fact": "$50 a week empties $1,000 in 20 weeks",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Week five, $750. Week ten, $500. Week twenty, zero.",
+      "text": "$1,000 down to $0",
+      "label": "the clock",
+      "visual": {
+        "type": "growth",
+        "title": "$1,000 with a ==$50== weekly dip",
+        "items": [
+          [
+            "wk 0",
+            "$1,000"
+          ],
+          [
+            "wk 5",
+            "$750"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 15",
+            "$250"
+          ],
+          [
+            "wk 20",
+            "$0"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "And the dips don't stop there. $50 a week is $2,600 a year.",
+      "text": "The dip outlives the $1,000",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$2,600",
+        "label": "a year at ==$50== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Put the same $1,000 in a named account and spending it takes one extra step. That step is the whole trick.",
+      "text": "One extra step wins",
+      "label": "the fix",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "checking",
+          "value": "$0",
+          "note": "gone by week 20"
+        },
+        "right": {
+          "label": "named account",
+          "value": "$1,000",
+          "note": "one extra step to spend"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app, make a savings account, and name it Car Repairs.",
+      "text": "Do it tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Under 10 minutes",
+        "items": [
+          "Open your bank app",
+          "Add a new savings account",
+          "Name it Car Repairs"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Give it a name and a job, and the clock stops. Send this to the friend who keeps their savings in checking.",
+      "text": "Name it. Give it a job.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "still whole at week ==20=="
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your ==$1,000== has a 20-week expiry date",
+  "cover_sub": "the 20-week math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.324
+  },
+  "regen_tries": 1,
+  "upgrade": "quality-upgrade-2026-12-04"
+}

@@ -1156,5 +1156,65 @@
       "Beat 5 gives two actions: search restaurant and delivery, then add it up. The closing beat 6 stacks a rule and a send prompt, and \"It's $14.40, not $100\" is a confusing, unsupported comparison. Split it. Beat 5: \"Open your bank app. Search 'restaurant' for last month.\" Beat 6: \"Rule: 3.6% of your eating-out budget is the price rise. Send this to the friend who orders out every Friday.\"",
       "Rule of thumb: \"One meal out a month covers 3.6% on $400\" only works for the $400 example, so it's less saveable. Make it portable: \"Take your monthly eating-out total x 0.036. Skip that much once a month.\" It keeps the number and works for any budget. In the hook, caption and beat 1, also add the caveat \"if you spend the same\", since the $173 assumes your habits don't change."
     ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Hook: \"Same 8 names. One plan costs $160 less.\" never says less than what, and \"one plan\" is vague. The playbook says to name the baseline. Try \"8 gifts at $50 is $400. Make it $240.\" or, to keep the guilt-free angle, \"You can buy all 8 gifts. Pick the total first.\" The brief's permission hook was dropped, so the guilt_free pillar only shows up in the last beat.",
+      "Stakes: $160 is the whole payoff, and it's a one-off. Anchor it to the reader's pay: \"Say you take home $2,800. $400 is 14% of the month. $240 is under 9%.\" Add that line to the beat 5 line and the versus visual note. Both percentages check out ($400/$2,800 = 14.3%, $240/$2,800 = 8.6%).",
+      "Beat 5: \"$160 you keep, 16% of your first $1,000\" is correct but confusing, because the viewer hasn't been told $1,000 is a goal. Replace it with \"$160 kept. That's 16% of the way to your first $1,000.\" Or cut it and use the pay-percentage line above.",
+      "Ending: there's no under-10-minute action. Beat 6 gives the rule and the send prompt, but never says what to do today. Add one: \"Open your notes app. Type your total, then your names.\" Make the rule a formula with a number, like \"Total / names = $ per gift\". $30 a name is just this example. Split the send line to name the person and the reason: \"Send this to the friend who says 'I'll sort gifts later'. It's December 4.\" Check the beat doesn't run long with all three.",
+      "Visual and polish: Beat 1 is text only, so give it a visual, such as a flip card from $400 to $240 or a small receipt. The \"count\" visual is used in both beats 3 and 6, so switch beat 6 to a checklist of total, names, $ each. Check that the brackets in the receipt values (\"[-$150]\") don't render literally. Beat 2's line is about 22 words, so cut it to \"Say you're at the mall. Eight names, $50 each, no plan. That's $400.\" Add one dry line, e.g. \"The mall has a plan. It's your whole paycheck.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy, beat 4: \"The dip outlives the $1,000\" and \"$50 a week is $2,600 a year\" contradict beats 2-3, where the $1,000 is gone by week 20. The $2,600 would have to come from other money. Reframe it: \"Keep dipping $50 a week and that's $2,600 a year out of your pay.\" Or cut the beat and spend the time on the fix.",
+      "Accuracy, beat 5 and the final count visual: the versus card says checking ends at $0 and the named account stays at $1,000, and the last beat says \"still whole at week 20.\" That promises the named account stops all dipping, which it won't for everyone. Add the caveat in plain words: \"It won't stop you. It just adds a step to think.\" Change the last visual to something like \"$1,000 still there if you skip the dip\".",
+      "Hook: \"Your $1,000 has a 20-week expiry date\" has no baseline, which the playbook says to stop doing. The $50 a week appears only in beat 2. Try \"$50 a week empties your first $1,000 in 20 weeks.\" That is 10 words and names the unit. Keep the current line as the runner-up.",
+      "Beat 5 and the brief angle: the brief says to keep the money out of sight and out of your daily balance, but the fix only says \"one extra step.\" Say why. For example: \"Name it, and it drops out of the balance you see at checkout. Out of sight, out of your dinner budget.\" Say that a separate account keeps it out of your checking balance. That is the actual 'where to keep it' answer.",
+      "Final beat packs two actions into one line: \"Give it a name and a job\" plus \"Send this to...\". Cut the first so the on-screen rule stays clean. Also add a saveable rule with a number, such as \"Rule: $1,000 gets its own account, $0 in checking.\" Name the friend's reason with a dry line: \"Send this to the friend whose 'emergency fund' is their checking balance.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 4 muddles the math. The $1,000 is gone by week 20, so \"$2,600 a year out of your pay\" reads as a new, different loss. Rewrite the line as: \"Same $50 a week for a year is $2,600 of spending you never planned.\" Or cut the beat and use the room for the fix.",
+      "The dip is never framed as hypothetical, so it reads as a claim about the viewer. Open beat 2 with \"Say you dip into it for $50 a week.\" That fits the playbook's hypothetical framing and keeps the numbers from sounding invented. Also name what the $50 is, such as \"$50 a week on takeout and rides.\"",
+      "Beat 5 has a wording clash. The line says \"checkout balance\" and the visual says \"checking balance.\" Use \"checking balance\" in both. The versus value of \"$0\" for the named account is also confusing. Change the right side to \"$1,000 / in its own account\" with the note \"not in your checking balance\". Then change \"Out of sight, out of dinner money\" to something plainer, like \"Out of sight, out of your daily balance.\"",
+      "The action for tonight leaves an empty account, so nothing gets protected. Add the missing step: \"Move your first $50 in.\" That makes it open app, add account, name it, then move $50, and it names the screen. Also say why \"Car Repairs\" is the name: \"a boring name makes you think twice before you tap.\" Right now it comes out of nowhere.",
+      "The flip in beat 2 is weak. The \"fact\" ($50 a week empties $1,000 in 20 weeks) repeats the hook and doesn't disprove \"checking counts as savings.\" Use a real contrast instead, such as fact: \"Money you see daily gets spent daily.\" Also drop the \"Here's where it should live\" phrasing in beat 1 and use \"Here's where to park it,\" which sounds less like instruction. Beat 1 also has no visual. Give it a big count or growth cover so the first second reads sound-off."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Frame the $50 as a hypothetical, with a baseline. The hook and beat 1 state '$50 a week empties your first $1,000' as fact. Write 'Say you dip into it for $50 a week (a few takeout orders)' in beat 1's line, and change the on-screen text to 'A $50 weekly dip empties $1,000 in 20 weeks'. Drop 'Here's how.' too, since the next beat doesn't explain how.",
+      "The $2,600 beat is muddled. 'Keep dipping $50 a week and that's $2,600 a year out of your pay' mixes savings withdrawals with pay. Write: '$50 a week is $2,600 a year you spend without planning it. That's 2.6 first-$1,000s.' Change the count label to 'a year at $50 a week'.",
+      "The final rule is wrong as written: 'Rule: $1,000 gets its own account, $0 in checking.' Nobody should keep $0 in checking to pay bills. Replace it with a numeric rule that's true: 'Rule: your first $1,000 gets its own named account. Checking is for bills.' Also cut 'Send this to...' from the rule beat's voiceover into its own short closing sentence, so it's one idea per beat.",
+      "Beat 6 packs three actions into one beat (open the app, add an account, name it). Make it one action: 'Open your bank app and add a savings account named Emergency $1,000.' Car Repairs also clashes with the 'emergency fund' framing in the CTA. Keep the checklist items, but trim the voiceover to one sentence.",
+      "The visuals are decent but repetitive: 'count' appears twice and beat 1 has no visual. Give beat 1 a bold single-number cover treatment, like '20 weeks' as a big number. Make the last beat a 'versus' or a short rule card ('$1,000 = own account') instead of another count. 'Still there if you skip the dip' is weak, so write 'Still $1,000 in week 21'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The $2,600 twist muddles the story. Beats 1-3 say the $1,000 is gone in 20 weeks, then beat 4 says $2,600 a year 'out of your pay'. Say the link out loud: 'Once it's gone, the $50 a week keeps coming out of your pay. That's $50 x 52 = $2,600 a year.' The math is right, but the viewer has to guess the bridge.",
+      "The rule line 'Rule: $1,000 gets its own account, $0 in checking' reads as 'keep nothing in checking'. Write: 'Rule: your first $1,000 lives in its own account, not checking.' Put the same wording on the final beat's on-screen text.",
+      "The versus visual shows 'kept in named account: $0'. A sound-off viewer will read that as having no money. Change it to left '$1,000 in checking, shows at every checkout' and right '$1,000 in its own account, $0 added to your checking balance'. Better still, use a value of '$1,000' on both sides and let the notes carry the difference.",
+      "The action beat has no hypothetical framing and ends before the money moves. 'Add a savings account called Car Repairs' sets up an account but saves nothing, and the name doesn't match a 'first $1,000' fund. Make it 'Open your bank app, make an account named First $1,000, and set a $25 weekly auto-transfer.' It still fits in under 10 minutes. Split the transfer into its own checklist line so each line is one action.",
+      "Beat 2 says 'you dip $50' as if it were fact. The playbook wants hypothetical framing and a calmer opening beat. Rewrite the first line as: 'Say you've got $1,000 in checking. Then it's a $50 dinner, twice a week.' Also cut the awkward 'adds a step to think' in beat 5. Use 'It won't stop you. It just makes you pause.'"
+    ]
   }
 ]

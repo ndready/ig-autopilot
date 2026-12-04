@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-04",
+  "time": "18:00",
+  "format": "reel",
+  "trial": null,
+  "pillar": "guilt_free",
+  "style": "notebook",
+  "hook_formula": 17,
+  "topic": "Holiday gift budget: one total, divided by names",
+  "angle": "Pick the total first, then divide. Example: $240 / 8 people = $30 each. Once it's in the plan, you can buy the gifts without guilt. Body shows the three-step page: total, names, per-person number. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Same 8 names. One plan costs ==$160== less.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Same 8 names. One plan costs ==$160== less.",
+      "score": 80
+    },
+    {
+      "formula": 13,
+      "text": "8 gifts: $400 down to ==$240==, same names.",
+      "score": 74
+    },
+    {
+      "formula": 22,
+      "text": "Gift guilt isn't overspending. It's a ==missing number==.",
+      "score": 72
+    },
+    {
+      "formula": 19,
+      "text": "Set your gift total before ==Saturday==, or the mall will.",
+      "score": 69
+    },
+    {
+      "formula": 10,
+      "text": "If you panic-buy gifts in December, watch this.",
+      "score": 62
+    }
+  ],
+  "caption": "Same 8 names. One plan costs $160 less.\nPick $240 first, divide by 8, and it's $30 a gift instead of $400 when you wing it. That's 16% of your first $1,000 kept.\nSend this to the friend who says 'I'll sort gifts later'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 100,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 8,
+    "numbers": 13,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: \"Same 8 names. One plan costs $160 less.\" never says less than what, and \"one plan\" is vague. The playbook says to name the baseline. Try \"8 gifts at $50 is $400. Make it $240.\" or, to keep the guilt-free angle, \"You can buy all 8 gifts. Pick the total first.\" The brief's permission hook was dropped, so the guilt_free pillar only shows up in the last beat.",
+      "Stakes: $160 is the whole payoff, and it's a one-off. Anchor it to the reader's pay: \"Say you take home $2,800. $400 is 14% of the month. $240 is under 9%.\" Add that line to the beat 5 line and the versus visual note. Both percentages check out ($400/$2,800 = 14.3%, $240/$2,800 = 8.6%).",
+      "Beat 5: \"$160 you keep, 16% of your first $1,000\" is correct but confusing, because the viewer hasn't been told $1,000 is a goal. Replace it with \"$160 kept. That's 16% of the way to your first $1,000.\" Or cut it and use the pay-percentage line above.",
+      "Ending: there's no under-10-minute action. Beat 6 gives the rule and the send prompt, but never says what to do today. Add one: \"Open your notes app. Type your total, then your names.\" Make the rule a formula with a number, like \"Total / names = $ per gift\". $30 a name is just this example. Split the send line to name the person and the reason: \"Send this to the friend who says 'I'll sort gifts later'. It's December 4.\" Check the beat doesn't run long with all three.",
+      "Visual and polish: Beat 1 is text only, so give it a visual, such as a flip card from $400 to $240 or a small receipt. The \"count\" visual is used in both beats 3 and 6, so switch beat 6 to a checklist of total, names, $ each. Check that the brackets in the receipt values (\"[-$150]\") don't render literally. Beat 2's line is about 22 words, so cut it to \"Say you're at the mall. Eight names, $50 each, no plan. That's $400.\" Add one dry line, e.g. \"The mall has a plan. It's your whole paycheck.\""
+    ]
+  },
+  "scheduled_at": "2026-12-04T18:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "ground": "ink",
+  "page": "page 06",
+  "beats": [
+    {
+      "line": "Same eight names. One plan costs $160 less. Here's the page.",
+      "text": "Same 8 names. One plan costs ==$160== less.",
+      "label": "gift math",
+      "cta": false
+    },
+    {
+      "line": "Say you're at the mall on a Saturday. Eight names, $50 a gift, no plan. That's $400 before you've wrapped anything.",
+      "text": "8 names, no plan: ==$400==",
+      "label": "the mall",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$400== mall run",
+        "items": [
+          [
+            "Family 3 x $50",
+            "[-$150]"
+          ],
+          [
+            "Friends 3 x $50",
+            "[-$150]"
+          ],
+          [
+            "Work 2 x $50",
+            "[-$100]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$400]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Step one: pick the total before you open one tab. Say $240. That's what your payday can carry.",
+      "text": "Step 1: pick the ==total==",
+      "label": "step 1",
+      "visual": {
+        "type": "count",
+        "number": "$240",
+        "label": "your ==total==, picked first"
+      },
+      "cta": false
+    },
+    {
+      "line": "Step two: divide by the names. $240 over eight people is $30 each. Three family, three friends, two coworkers. Done.",
+      "text": "$240 / 8 names = ==$30== each",
+      "label": "step 2",
+      "visual": {
+        "type": "split",
+        "title": "$240 over ==8 names==",
+        "items": [
+          [
+            "Family 3 x $30",
+            "$90"
+          ],
+          [
+            "Friends 3 x $30",
+            "$90"
+          ],
+          [
+            "Work 2 x $30",
+            "$60"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Winging it: $400. The plan: $240. That's $160 you keep, 16% of your first $1,000, and everyone still gets a gift.",
+      "text": "The plan keeps ==$160==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no plan",
+          "value": "$400",
+          "note": "8 gifts x $50"
+        },
+        "right": {
+          "label": "the plan",
+          "value": "$240",
+          "note": "8 gifts x $30"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: total first, then divide. $30 a name, $160 kept, zero guilt. Send this to the friend who says 'I'll sort gifts later'.",
+      "text": "Total, names, ==$30== each",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$160",
+        "label": "kept, same ==8 names=="
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Same 8 names. One plan costs ==$160== less.",
+  "cover_sub": "the gift math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 49.96
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-04T20:00:00-05:00",
+    "status": "queued"
+  },
+  "regen_tries": 1,
+  "upgrade": "quality-upgrade-2026-12-04"
+}
