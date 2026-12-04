@@ -1,0 +1,30 @@
+name: sample - test build of 1 reel + 1 carousel (never posted)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ops/sample"]
+concurrency: { group: autopilot-sample, cancel-in-progress: false }
+permissions: { contents: write, pages: write, id-token: write }
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with: { renderer: "true" }
+      - id: run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: |
+          set -o pipefail
+          python -m autopilot sample 2>&1 | tee reports/samples.log
+      - if: always()
+        uses: ./.github/actions/commit
+        with: { message: "sample: test build" }
+

@@ -41,6 +41,7 @@ def main(argv=None):
     sub.add_parser("restyle")
     sub.add_parser("keeper")
     sub.add_parser("daily")
+    sub.add_parser("sample")
     up = sub.add_parser("upgrade")
     up.add_argument("--limit", type=int, default=12)
     up.add_argument("--threads", action="store_true")
@@ -136,6 +137,9 @@ def main(argv=None):
     elif a.cmd == "daily":
         from . import daily
         daily.run(cfg, ig, Threads(cfg))
+    elif a.cmd == "sample":
+        from . import sample
+        sample.run(cfg)
     elif a.cmd == "upgrade":
         from . import upgrade
         upgrade.run(cfg, a.limit, a.threads, a.fill)
