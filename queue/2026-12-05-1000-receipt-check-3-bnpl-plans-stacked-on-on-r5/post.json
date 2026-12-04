@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-05",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": "real_cost",
+  "topic": "Receipt check: 3 BNPL plans stacked on one paycheck. Hook: 4 payments ",
+  "angle": "Say you split three Cyber Week buys into pay-in-four: $200 order (4 x $50), $120 order (4 x $30), $100 order (4 x $25). Each round costs $105 (3 plans), so $420 total. After the first round you still owe $315 over 3 more rounds. If rounds land every 2 weeks, that's about $53 a week. Rule of thumb: add up every plan's next payment before you add another.",
+  "hook": "3 BNPL plans mean 4 payments of ==$105==",
+  "source": "daily-scan",
+  "why_now": "Adobe reported on Dec 1 that BNPL hit an all-time high on Cyber Monday at $1.10B online, up 6.0% YoY. A Dec 2 local news report says 63% of Gen Z shoppers are expected to use BNPL this holiday. One lower-quality source says standard pay-in-four Cyber Monday purchases have a second installment around Dec 14. Plans vary by provider, so say 'check your app' rather than stating a date as fact.",
+  "variant": "r5",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "real_cost",
+      "text": "3 BNPL plans mean 4 payments of ==$105==",
+      "score": 88
+    },
+    {
+      "formula": "vs",
+      "text": "1 plan vs 3 plans: the ==$105== round",
+      "score": 72
+    },
+    {
+      "formula": "forgot",
+      "text": "3 plans you ==forgot== add up to $420",
+      "score": 70
+    },
+    {
+      "formula": "not_x_its_y",
+      "text": "Your $25 plan is ==not== the problem. Three are",
+      "score": 66
+    },
+    {
+      "formula": "bnpl",
+      "text": "BNPL is ==not== free money",
+      "score": 60
+    }
+  ],
+  "caption": "3 BNPL plans mean 4 payments of $105.\nSay you start 3 pay-in-four plans on the same day. That's $420 in total, due $105 every 2 weeks. Plans vary, so check your app for dates.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.3,
+    "hook_words": 8,
+    "numbers": 52,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 8,
+      "specificity": 9,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Cover hook: \"3 BNPL plans mean 4 payments of ==$105==\" reads as if 3 plans cause 4 payments, and BNPL isn't defined until slide 2. Write \"Three small plans. One ==$105== bill, four times.\" or \"3 'small' plans = ==$105== due every 2 weeks.\" Both are plain, have a unit, and avoid the acronym.",
+      "The $420 and $105 figures repeat on the cover, slide 3, slide 4, slide 5 and slide 6. Slide 4 (bars) mostly repeats the slide 3 table, and slide 6 repeats slide 5. Cut the bars slide or turn it into a timeline of the four due dates (week 0, 2, 4, 6) with $105 each. That shows the stack without restating the sum.",
+      "Slide 2 body packs three ideas (a BNPL definition, a pay-in-four definition, an Adobe stat) into one text block, which is a wall of text for a sound-off viewer. Keep one idea: \"Pay-in-four = 4 equal payments. Three plans = three bills at once.\" Move the Adobe stat to a one-line label or the caption, and say \"Adobe reported a record $1.10B online on Cyber Monday.\"",
+      "Slide 5 states \"every 2 weeks, starting day 1\" and \"By week 6\" as fact, while slides 3 and the caption hedge. Change it to \"Say they land every 2 weeks: day 1, week 2, week 4, week 6.\" That keeps the \"check your app\" caveat and shows the timeline. Also soften \"payments that felt small\" to avoid implying what the reader feels.",
+      "The rule of thumb has no number, and the playbook wants a saveable rule with one. The CTA says \"Rule: add up every plan's next payment before you add another. Examples, not advice.\" Replace it with something like \"Rule: next payment x plans left = what you owe. $105 x 4 = $420.\" Drop the stray \"Examples, not advice.\" or move it to the caption. The cta slide is also the only place the friend is named, so keep that line and make the checklist item \"Open each app's payments screen\" the single action for today."
+    ]
+  },
+  "scheduled_at": "2026-12-05T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 10",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "3 BNPL plans mean 4 payments of ==$105==",
+      "sub": "3 plans. $105 due every round. $420 total.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Small plans ==stack==",
+      "body": "BNPL means buy now, pay later. Pay-in-four splits a price into 4 equal payments. Adobe: record $1.10B online Cyber Monday.",
+      "math": []
+    },
+    {
+      "template": "table",
+      "kicker": "Say all 3 started the same day",
+      "title": "Payment ==1== of 4, each plan",
+      "body": "Check your app for dates.",
+      "rows": [
+        [
+          "$200 order",
+          "[-$50]"
+        ],
+        [
+          "$120 order",
+          "[-$30]"
+        ],
+        [
+          "$100 order",
+          "[-$25]"
+        ]
+      ],
+      "total": [
+        "Round 1",
+        "[-$105]"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "One round: single plans vs ==all three==",
+      "items": [
+        [
+          "$100 order alone",
+          "$25"
+        ],
+        [
+          "$200 order alone",
+          "$50"
+        ],
+        [
+          "All 3 plans",
+          "$105"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$420",
+      "title": "4 payments of $105, every 2 weeks, starting day 1.",
+      "body": "By week 6, $420 is gone from payments that felt small."
+    },
+    {
+      "template": "split",
+      "title": "After round 1, you still owe ==$315==",
+      "body": "$420 - $105 = $315, over 3 more rounds.",
+      "items": [
+        [
+          "Paid, round 1",
+          "$105"
+        ],
+        [
+          "Still owed",
+          "$315"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "per week",
+      "title": "Easier to feel it weekly",
+      "body": "Say rounds land every 2 weeks.",
+      "math": [
+        "$105 a round",
+        "÷ 2 weeks",
+        "= about $53 a week"
+      ]
+    },
+    {
+      "template": "split",
+      "title": "Say you take home ==$2,800== a month",
+      "body": "Two rounds in a month is $210. That's 7.5% (example).",
+      "items": [
+        [
+          "Two rounds of plans",
+          "$210"
+        ],
+        [
+          "Left for everything else",
+          "$2,590"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Your 10-minute check",
+      "items": [
+        "Open each app's payments screen",
+        "Write down each next payment",
+        "Add them up before buying more"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever says \"it's only $25\"",
+      "body": "Rule: add up every plan's next payment before you add another. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about stacking three buy now, pay later plans. A receipt table shows first payments of $50, $30 and $25, so $105 in round 1. A bar chart compares single plans at $25 and $50 with all three at $105. A big number shows $420 total, 4 payments of $105 every 2 weeks. A split shows $105 paid and $315 still owed after round 1. A step shows $105 a round over 2 weeks is about $53 a week. A second split shows $210 of an example $2,800 take-home, leaving $2,590. A checklist says to open each app's payments screen, write down each next payment and add them up before buying more.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-05T12:00:00-05:00",
+    "status": "queued"
+  }
+}
