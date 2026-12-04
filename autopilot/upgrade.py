@@ -13,11 +13,16 @@ from .config import DATA, log, now, read_json, write_json
 TAG = "quality-upgrade-2026-12-04"
 
 
+def _new_bar(p):
+    """Built with the new brief already (the editor scored `visual`, which only the new editor does)."""
+    return p.get("upgrade") == TAG or "visual" in ((p.get("editor") or {}).get("scores") or {})
+
+
 def _ig(cfg, limit):
     t = now(cfg)
     soon = (t + timedelta(hours=2)).isoformat()
     todo = [p for p in pipeline._feed(cfg)
-            if p.get("status") == "queued" and p["scheduled_at"] > soon and p.get("upgrade") != TAG]
+            if p.get("status") == "queued" and p["scheduled_at"] > soon and not _new_bar(p)]
     todo = todo[:limit]
     ideas = sorted(keeper.fresh(), key=lambda i: -(i.get("score") or 0))
     seen_topics, done = [], []
@@ -86,11 +91,13 @@ def run(cfg, limit=12, threads=False, fill=False):
             pipeline_threads.week(cfg, now(cfg).date())
         except Exception as e:
             log(f"upgrade: threads fill failed: {e}")
+        tr = _threads(cfg) if threads else None
         keeper.run(cfg)
-    tr = _threads(cfg) if threads else None
+    else:
+        tr = _threads(cfg) if threads else None
     rep["runs"].append({"at": now(cfg).isoformat(), "ig_rebuilt": done, "threads": tr})
     left = [p["_dir"].name for p in pipeline._feed(cfg)
-            if p.get("status") == "queued" and p.get("upgrade") != TAG and p["scheduled_at"] > (now(cfg) + timedelta(hours=2)).isoformat()]
+            if p.get("status") == "queued" and not _new_bar(p) and p["scheduled_at"] > (now(cfg) + timedelta(hours=2)).isoformat()]
     rep["ig_left"] = left
     write_json(DATA / "upgrade.json", rep)
     log(f"upgrade: rebuilt {len(done)} IG posts, {len(left)} left")
