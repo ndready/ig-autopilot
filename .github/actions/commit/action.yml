@@ -12,7 +12,7 @@ runs:
         if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
         git commit -q -m "${{ inputs.message }}"
         for i in 1 2 3 4 5; do
-          git pull -q --rebase && git push -q && exit 0
+          if git pull -q --rebase -X theirs; then git push -q && exit 0; else git rebase --abort || true; fi
           sleep $((i * 5))
         done
         exit 1

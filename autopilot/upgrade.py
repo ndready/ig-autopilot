@@ -7,7 +7,7 @@ rewritten in place when they miss the bar. Usage: python -m autopilot upgrade [-
 """
 from datetime import timedelta
 
-from . import keeper, pipeline, quality
+from . import gitsync, keeper, pipeline, quality
 from .config import DATA, log, now, read_json, write_json
 
 TAG = "quality-upgrade-2026-12-04"
@@ -55,6 +55,7 @@ def _ig(cfg, limit, weak_only=False):
             np_["upgrade"] = TAG
             write_json(new / "post.json", np_)
             seen_topics.append(np_.get("topic") or "")
+            gitsync.checkpoint(f"upgrade: {new.name}")
             if idea:
                 keeper.mark_used([idea["idea"]])
             done.append(new.name)
@@ -81,6 +82,7 @@ def _threads(cfg):
                 n_rw += 1
             write_json(f, new)
     log(f"upgrade: threads reviewed {len(items)}, rewrote {n_rw}")
+    gitsync.checkpoint("upgrade: threads review")
     return len(items), n_rw
 
 

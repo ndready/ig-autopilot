@@ -404,6 +404,8 @@ def generate(cfg, plan_obj, only=None):
         write_json(d / "post.json", post)
         made.append(d)
         recent_hooks.append(post.get("hook"))
+        from . import gitsync
+        gitsync.checkpoint(f"generate: {d.name}")
         log(f"generate: {d.name} ({fmt}, editor {ed.get('overall')}, hook #{post['hook_formula']} score {post['hook_score']}, "
             f"grade {qrep['grade']}, gate {'pass' if not qrep['fails'] else 'FLAGGED ' + str(len(qrep['fails']))})")
     return made
