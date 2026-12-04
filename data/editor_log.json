@@ -1,42 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Accuracy: I ran the month-by-month math at 29%/12% APR with $60 and $40 minimums plus $100 extra. Avalanche interest comes to about $163, which matches. Snowball comes to about $185, not $186, so the gap is about $22, not $23. Either recheck the model and keep $23 everywhere, or switch to $163 vs $185 and a $22 gap in the hook, beats, bars and caption.",
-      "Accuracy and clarity: the $89 'quitting' number isn't a like-for-like comparison. $89 is the interest on $1,200 at 29% over 3 months of paying nothing. It ignores the payments you'd have made and the late fees, and the 9-month plan gap is a different time span. Reword it as 'Pause payments 3 months and the 29% card balance grows $89, before late fees.' Show it as a separate cost, not as 'the plan gap vs quitting'.",
-      "Hook: '$23 gap. Quitting costs $89' has no baseline, and 'avalanche' and 'snowball' are jargon a tired scroller won't know. Name the stakes in plain words, for example: 'Two debt plans, $22 apart. Skipping 3 months costs $89.' You could also drop the jargon and say 'Highest rate first or smallest balance first? It's a $22 difference.'",
-      "Stakes: the brief asked for bigger stakes, but $23 is the headline, and that argues the choice barely matters. Lead with the bigger number. The 29% card costs $29 a month in interest on $1,200, which is $348 a year if you leave it alone. Then show that either plan clears it in 9 months. Right now that $29 sits in beat 4, where it feels like a detour.",
-      "Structure: beat 4 ('$29 in month one') repeats the idea without moving the story. Its line mixes monthly interest with the 9-month plan gap. Merge it into the setup or the hook as the stakes, and use the freed beat for the real payoff: 'Pick the order you'll stick to,' with the one rule 'Under $25 apart? Pick the one you'll keep paying.' Also, the tonight action only covers autopay minimums. Add a clear next step for the extra $100: 'Point the extra $100 at one card.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Hook: \"The 10-second balance check\" is a label, not a hook. It has no contrast and no payoff. Use the gap instead, e.g. \"Your app says $640. You have $230.\" (8 words, concrete, with a built-in surprise). Your own alt \"Stop trusting the number in your bank app\" is stronger than the chosen one. Keep \"10-second\" as the beat 1 line.",
-      "Stakes: $23 a day is small and nothing on screen makes it feel big. Show the gap in beat 2 and the hook: $410 of the $640 (64%) is already spoken for. Add a dry line like \"Nearly two-thirds of that balance already belongs to someone else.\" That is the number that makes a thumb stop.",
-      "Accuracy and clarity: \"$230 left to spend\" and \"$23 a day\" can read as fun money, but that $23 also has to cover groceries and transport. Add one caveat in beat 4: \"That $23 covers food and gas too.\" Without it, the $35 takeout twist implies a bigger problem than it is.",
-      "One action per beat: the final line says \"Tonight, open your bank app and run it\" and \"Send this to the friend who...\", and the checklist shows 4 steps. Cut the spoken line to the one action (\"Open your bank app and run it tonight\"). Keep the send line as the caption or a short tail. The playbook also wants a saveable rule with a number. Replace the \"$23 a day, not $640\" remember text with a formula such as \"(Balance - bills due) / days to payday\".",
-      "Visual: beat 1 has no visual, only the hook text, so the opening is a plain text card. Give it a versus or split showing \"$640\" struck through next to \"$230\", and keep the receipt in beat 2. Beat 2's text \"Bills due first: [-$410]\" repeats the receipt total, so make it a short instruction like \"Add bills due before payday\"."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.6,
-    "pass": false,
-    "notes": [
-      "The math checks out: $250+$45+$55+$60 = $410, $640-$410 = $230, $230/10 = $23, and $410 is 64% of $640, so 'nearly two-thirds' is fair. The problem is the last beat's line: 'So your real number is $23 a day, not $640.' That compares a daily figure to a balance. Write 'So you've got $23 a day to spend, not $640.'",
-      "Stakes are soft. $23 a day doesn't hurt on its own. Add the cost of getting it wrong in beat 3 or 4: 'Spend like you've got $640 and that's about $64 a day. By payday you're $410 short.' ($640 / 10 = $64, and $64 x 10 = $640 against $230 real, so $410 over.) That gives the sound-off viewer a gap that stings.",
-      "The final beat has one voiceover action ('Open your bank app and run it tonight') but the checklist shows three steps. The playbook says one action per beat. Make the line 'Open your bank app and subtract your bills due before payday.' Trim the checklist to two items, or keep three but have the voice say only the first. Also swap 'tonight' for 'now', since the action takes under 10 minutes.",
-      "Beat 4's on-screen text, '$230 over 10 days = $23', drops the unit on the result. Use '$230 / 10 days = $23 a day'. Beat 6's formula '(Balance - bills) / days to payday' is a good saveable rule, but add a number: 'Rule: ($640 - $410) / 10 = $23 a day'. That matches the playbook's 'rule of thumb with a number'.",
-      "Originality is middling because 'safe to spend' is a familiar idea. Lean on the one fresh bit, the $35 takeout order that costs a day and a half. Move it up to beat 3 or open with it, so the reel isn't just the generic formula. Also make the share line more specific: 'Send this to the friend who says \"I've got $640\" on the 20th.' The current 'one eye closed' line is vague."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 7,
     "pass": false,
     "notes": [
@@ -3426,6 +3390,42 @@
       "Slide 2 body packs three ideas (a BNPL definition, a pay-in-four definition, an Adobe stat) into one text block, which is a wall of text for a sound-off viewer. Keep one idea: \"Pay-in-four = 4 equal payments. Three plans = three bills at once.\" Move the Adobe stat to a one-line label or the caption, and say \"Adobe reported a record $1.10B online on Cyber Monday.\"",
       "Slide 5 states \"every 2 weeks, starting day 1\" and \"By week 6\" as fact, while slides 3 and the caption hedge. Change it to \"Say they land every 2 weeks: day 1, week 2, week 4, week 6.\" That keeps the \"check your app\" caveat and shows the timeline. Also soften \"payments that felt small\" to avoid implying what the reader feels.",
       "The rule of thumb has no number, and the playbook wants a saveable rule with one. The CTA says \"Rule: add up every plan's next payment before you add another. Examples, not advice.\" Replace it with something like \"Rule: next payment x plans left = what you owe. $105 x 4 = $420.\" Drop the stray \"Examples, not advice.\" or move it to the caption. The cta slide is also the only place the friend is named, so keep that line and make the checklist item \"Open each app's payments screen\" the single action for today."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Cover: 'Your $0 payment returns at $200. Save $46 a week.' The $200 has no unit or baseline, and '$0 payment' is never explained. Write: 'Paused loan payment back at $200 a month? Save $46 a week.' That's 11 words, so trim it, e.g. 'Paused loan back at $200 a month? Save $46 a week.'",
+      "The purpose of saving is muddled. If the payment is $0 now, the reader wonders what the $46 a week is for, and week 22 is framed as 'your first $1,000'. Say it on slide 2 or 6: 'Practice the $200 payment now. The $46 a week builds a cushion before the bill returns.' Then tie the $1,012 to that cushion.",
+      "Stakes are soft. $2,400 a year is the only big number, and it is buried on slide 3. Lead with it in the cover sub: '$2,400 a year is coming back. Here's the weekly number.' You could also add a 2-year line ($4,800) on the big-number slide.",
+      "Slides 4 (math), 5 (versus), 6 (bars) and 8 (table) all restate $200 / $46 / $2,400. Slide 8 repeats slide 4 almost line for line. Cut the table or swap it for something new, such as 'If your payment is $350: $350 x 12 / 52 = $81 a week', so the saveable rule works for the reader's own number.",
+      "The checklist has four actions, and the playbook says one action per slide. Keep 'Set a $46 weekly transfer' as the single action and name the screen: 'Open your bank app, set a $46 weekly auto-transfer.' Also change the CTA's 'restarts soon' to a concrete time like 'restarts in January', or drop it, since 'soon' is vague."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Accuracy, timing: slide 6 says 'A ==$1,012== cushion is ready before the bill returns', but 22 weeks of saving can't finish before a January restart. Today is Dec 6, so you'd have about 4 weeks and $184 saved. Rewrite to 'By the time it restarts, you'll have $184 set aside, and the bill won't surprise you.' Or drop the claim and show the 22-week bar as 'where it's headed'.",
+      "The versus slide ('no practice $0 saved' vs 'practice now $1,012') uses 'practice' without explaining it, and the $1,012 only exists after 22 weeks. Change it to 'Waiting: $0 saved, first payment hits cold' vs 'Start today: $46 a week, $184 by Jan 1'. That's honest and still shows a gap.",
+      "Slides 5 and 6 repeat the same $46 x 22 weeks idea in two visuals. Merge them. Keep the bars slide and cut the versus slide, or turn versus into a different point, like a $0 budget line vs a $200 budget line. That frees a slide for one plain line saying what the $46 is for: a head start so the $200 doesn't feel like a pay cut.",
+      "Assumed date and jargon: 'restarts in January' appears on slides 2, 6, 9 and in the caption, and the loan type is never named. Write 'if your payment restarts in January' once, and name the case ('student loan on pause, forbearance or deferment') in one plain phrase. In the CTA, use 'Send this to the friend whose paused loan payment is about to restart' so it doesn't depend on a month.",
+      "Cover and slide 4 polish: the cover hook is 10 words, which is fine. But slide 4's '[-$2,400]' bracket notation and 'x 12 months' don't read cleanly on screen. Use the lines '$200 a month x 12 = $2,400 a year', '$2,400 / 52 weeks', '= about $46 a week'. Also note on the table slide that the figures are rounded, e.g. '$350 = $80.77, rounds to $81'."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Weekly vs monthly pay mismatch: the audience is paid monthly, but slide 8 says 'Set a $46 weekly transfer' while the angle says 'set it aside on payday'. Change the item to 'Set a $200 transfer for payday' and keep $46 as the 'how it feels' number. Or say 'a $46 weekly auto-transfer, if your bank allows it'. Pick one action.",
+      "Bars slide is confusing. '22 weeks = $1,012' is never explained, and the body 'The rest is where it's headed' is vague filler. Make 22 weeks the payoff: title 'Your first $1,000 in 22 weeks', body 'At $46 a week, $1,012 by week 22.' That ties to the account promise and adds the stakes the deck lacks.",
+      "Slide 3 says '$4,800 over 2 years'. Nothing in the deck says the payment lasts 2 years, so it's an invented baseline. Use only '$2,400 a year at $200 a month' or write 'If it runs 2 years, $4,800'. Make the slide number a single clear figure.",
+      "Jargon and logic gap on slide 2. 'forbearance or deferment' is undefined and the body is dense. Write: 'Say your student loan is paused. No payments for now. When it restarts, it's $200 a month.' Slide 7 should also say what the saved money is for, e.g. 'Practice living on $200 less, and build a cushion.' As written, a reader could think they'll pay the loan and also keep saving.",
+      "Table slide: the '[+$23]' brackets look like stray markup and may render literally, so drop them or confirm the renderer uses them. The math is correct ($350 gives $80.77, rounds to $81). The 'screenshot this' idea is a good save slide, but add the one-line formula rule near the top, 'Monthly x 12 / 52 = weekly'. Consider moving the table before the checklist so the action is the last thing before the CTA."
     ]
   }
 ]

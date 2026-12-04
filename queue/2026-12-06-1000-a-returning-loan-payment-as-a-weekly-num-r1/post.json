@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-06",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "notebook",
+  "hook_formula": 13,
+  "topic": "A returning loan payment as a weekly number",
+  "angle": "Example only: a $0 payment returns at $200 a month, $200 x 12 / 52 is about $46 a week, set it aside on payday. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Paused loan returns at $200 a month? Save ==$46== weekly.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Paused loan returns at $200 a month? Save ==$46== weekly.",
+      "score": 88
+    },
+    {
+      "formula": "The Deadline (#19)",
+      "text": "Do this before a ==$200== a month payment returns",
+      "score": 79
+    },
+    {
+      "formula": "Head To Head (#17)",
+      "text": "$200 a month vs $46 a week: the ==same== math",
+      "score": 76
+    },
+    {
+      "formula": "real_cost",
+      "text": "A paused loan comes back at ==$2,400== a year",
+      "score": 74
+    },
+    {
+      "formula": "not_x_its_y",
+      "text": "A $0 loan payment is ==not== staying $0",
+      "score": 70
+    }
+  ],
+  "caption": "Paused loan returns at $200 a month? Save $46 weekly.\nSay your student loan is on pause and the payment comes back at $200 a month. That's $2,400 a year, or about $46 a week to set aside on payday.\nSend this to the friend whose paused loan payment is about to restart.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.0,
+    "hook_words": 10,
+    "numbers": 44,
+    "humanizer": 94,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Weekly vs monthly pay mismatch: the audience is paid monthly, but slide 8 says 'Set a $46 weekly transfer' while the angle says 'set it aside on payday'. Change the item to 'Set a $200 transfer for payday' and keep $46 as the 'how it feels' number. Or say 'a $46 weekly auto-transfer, if your bank allows it'. Pick one action.",
+      "Bars slide is confusing. '22 weeks = $1,012' is never explained, and the body 'The rest is where it's headed' is vague filler. Make 22 weeks the payoff: title 'Your first $1,000 in 22 weeks', body 'At $46 a week, $1,012 by week 22.' That ties to the account promise and adds the stakes the deck lacks.",
+      "Slide 3 says '$4,800 over 2 years'. Nothing in the deck says the payment lasts 2 years, so it's an invented baseline. Use only '$2,400 a year at $200 a month' or write 'If it runs 2 years, $4,800'. Make the slide number a single clear figure.",
+      "Jargon and logic gap on slide 2. 'forbearance or deferment' is undefined and the body is dense. Write: 'Say your student loan is paused. No payments for now. When it restarts, it's $200 a month.' Slide 7 should also say what the saved money is for, e.g. 'Practice living on $200 less, and build a cushion.' As written, a reader could think they'll pay the loan and also keep saving.",
+      "Table slide: the '[+$23]' brackets look like stray markup and may render literally, so drop them or confirm the renderer uses them. The math is correct ($350 gives $80.77, rounds to $81). The 'screenshot this' idea is a good save slide, but add the one-line formula rule near the top, 'Monthly x 12 / 52 = weekly'. Consider moving the table before the checklist so the action is the last thing before the CTA.",
+      "Hook is fine but plain at 10 words with a question mark. The cost reveal in the deck's own hook list is stronger for stakes: 'A paused loan comes back at $2,400 a year', or lead the cover with '$2,400 a year' and put '$46 a week' in the sub. That follows the playbook's yearly-cost test, and the yearly figure is big enough for a thumb to stop on."
+    ]
+  },
+  "scheduled_at": "2026-12-06T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 16",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Paused loan returns at $200 a month? Save ==$46== weekly.",
+      "sub": "That's $2,400 a year. Here's the weekly number.",
+      "kicker": "debt basics"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Paused isn't gone",
+      "body": "Say your student loan is paused (forbearance or deferment). If your payment restarts in January, it's ==$200== a month."
+    },
+    {
+      "template": "big",
+      "number": "$2,400",
+      "title": "a year at $200 a month. $4,800 over 2 years."
+    },
+    {
+      "template": "step",
+      "label": "math",
+      "title": "Month to week",
+      "math": [
+        "$200 a month x 12 = $2,400 a year",
+        "$2,400 / 52 weeks",
+        "= about ==$46== a week"
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Your budget line",
+      "left": {
+        "label": "paused",
+        "value": "$0 a month",
+        "note": "What your budget shows today"
+      },
+      "right": {
+        "label": "restarted",
+        "value": "$200 a month",
+        "note": "Same paycheck, $200 less to spend"
+      }
+    },
+    {
+      "template": "bars",
+      "title": "$46 a week, saved up",
+      "items": [
+        [
+          "4 weeks",
+          "$184"
+        ],
+        [
+          "13 weeks",
+          "$598"
+        ],
+        [
+          "22 weeks",
+          "$1,012"
+        ]
+      ],
+      "body": "About ==$184== in 4 weeks. The rest is where it's headed."
+    },
+    {
+      "template": "step",
+      "label": "the point",
+      "title": "A head start, not a pay cut",
+      "body": "The $46 a week gets you used to ==$200== a month early."
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Check your loan's restart date",
+        "Open your bank app",
+        "Set a $46 weekly transfer",
+        "Name it 'loan restart'"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Monthly to weekly",
+      "rows": [
+        [
+          "$100/mo",
+          "[+$23]"
+        ],
+        [
+          "$200/mo",
+          "[+$46]"
+        ],
+        [
+          "$350/mo",
+          "[+$81]"
+        ],
+        [
+          "$500/mo",
+          "[+$115]"
+        ]
+      ],
+      "body": "$350 = $80.77, rounds to $81",
+      "total": [
+        "Formula",
+        "x 12 / 52"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend whose paused loan payment is about to restart",
+      "body": "A $0 payment won't always stay $0. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel about a paused student loan payment (forbearance or deferment) that returns at $200 a month. Slides show the $2,400 a year total, the math of about $46 a week, a $0 versus $200 budget line, bars of $46 a week saved over 4, 13 and 22 weeks ($184, $598, $1,012), a tonight checklist for setting up a weekly transfer, and a table converting $100, $200, $350 and $500 monthly payments to weekly amounts.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-06T12:00:00-05:00",
+    "status": "queued"
+  }
+}
