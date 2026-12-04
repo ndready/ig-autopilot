@@ -18,11 +18,13 @@ def _new_bar(p):
     return int(p.get("bar") or 0) >= pipeline.BAR
 
 
-def _ig(cfg, limit):
+def _ig(cfg, limit, weak_only=False):
     t = now(cfg)
     soon = (t + timedelta(hours=2)).isoformat()
     todo = [p for p in pipeline._feed(cfg)
             if p.get("status") == "queued" and p["scheduled_at"] > soon and not _new_bar(p)]
+    if weak_only:  # v1 reels (visual beats, ~7.0-7.3) are kept; redo carousels (new templates) and the weakest reels
+        todo = [p for p in todo if p.get("format") == "carousel" or ((p.get("editor") or {}).get("overall") or 0) < 7.0]
     todo = todo[:limit]
     ideas = sorted(keeper.fresh(), key=lambda i: -(i.get("score") or 0))
     seen_topics, done = [], []
@@ -82,9 +84,9 @@ def _threads(cfg):
     return len(items), n_rw
 
 
-def run(cfg, limit=12, threads=False, fill=False):
+def run(cfg, limit=12, threads=False, fill=False, weak_only=False):
     rep = read_json(DATA / "upgrade.json", {"runs": []})
-    done = _ig(cfg, limit)  # soonest posts first
+    done = _ig(cfg, limit, weak_only)  # soonest posts first
     if fill:  # then the new cadence: Threads (quick), then the empty IG slots of the next 7 days, built to the new bar
         from . import pipeline_threads
         try:
