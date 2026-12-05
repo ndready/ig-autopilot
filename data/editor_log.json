@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Accuracy: the receipt row 'Interest, fees | not counted' is wrong. A monthly payment already includes the interest. Down payment, tax, insurance and dealer fees are what it leaves out. Change the row to 'Down payment, tax, insurance | not counted'. Fix the bars title 'Payments only, 72 months, no interest' to 'Total of 72 payments'.",
-      "Accuracy and rule: 'Payment x months = real price' overclaims, because the product is only the total of payments. Rewrite the closing beat and caption as 'Payment x months = what the loan costs you'. Then the rule on screen and the rule in the voice match.",
-      "Beats 3 and 4 use the same question and the same three options in a quiz and then a reveal. That wastes a beat and the 'Say' opener repeats ('Say two cars...', 'Say both loans...'). Merge them into one quiz-to-reveal beat. Use the freed beat to show the $2,800 take-home on screen: '$14,400 / $2,800 = 5+ months of pay'. Right now the $2,800 is only spoken, so a sound-off viewer can't follow the math.",
-      "Hook: '$450 vs $250 car payment: $2,400 a year' doesn't name the $200 gap it's based on, and $2,400 is the smaller number in the story. Try '$200 more a month on a car is $14,400.' Or keep the current hook and add '(72-month loan)' to the sub text. The playbook asks for a stated baseline.",
-      "Usefulness and originality: 'Open the quote, multiply' is thin, and the 72-month car-payment angle is common. Make the action sharper: 'Open the dealer quote. Ask for the total of all payments, then compare it to the cheaper car.' Also add a calm line on the 72-month term itself, for example '48 months would be a $9,600 gap'. Add 'Follow for one money page a day' to the caption, since the CTA line is missing."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Accuracy: beat 6 says 'At 48 months the gap is $9,600.' That treats the $200 difference as fixed, but a shorter loan raises the monthly payment. The gap would not stay $200 a month. Cut it, or say 'Ask what the payment would be at 48 months.' Also drop 'Ask about 48 months' from the checklist, or reword it to match.",
-      "One action per beat: beat 6 packs the dealer quote, total of payments, comparison and 48 months into one beat. Keep one action: 'Open the dealer quote and find the total of all payments.' Make the checklist 3 items and cut the 48-month line.",
-      "Beat 1 line: 'The real gap is bigger.' is vague and the hook already says $2,400. Replace it with 'Over a 72-month loan, that's $14,400.' Beat 1 on-screen text also repeats the hook word for word. Use 'Same commute. $200 apart.' instead.",
-      "Receipt beat: the row 'Down payment, tax, insurance | not counted' is confusing and invites doubt about the math. Replace it with a plain row such as 'Extra a month $200 | x 72 months | = $14,400', and keep the rule 'Payment x months = total cost' as the only takeaway. The title should say 'total of payments', not 'loan cost', because 'loan cost' is ambiguous.",
-      "Hook and stakes: '$2,400 a year' is a smaller number than the $14,400 you have. Test leading with the big total ('$200 more a month is $14,400 over 72 months') and name the baseline ('$450 vs $250 a month car payment'). Also 'sounds small' framing from hook 4 is fresher than the generic 'versus' pattern. The topic is common, so add one dry line, e.g. 'The dealer will happily call it $200 more.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Beat 6 packs three actions into one checklist (open the quote, find the total, check it against the cheaper car). Playbook: one action per beat. Cut it to \"Multiply payment x months. Takes 1 minute.\" The viewer may not have a dealer quote, and this works on a car they already own.",
-      "Beat 1 text \"Same commute. ==$200== apart.\" is filler and doesn't match the $14,400 count visual. Replace it with \"$200 a month = $14,400\" so a sound-off viewer gets the point in one second.",
-      "The $14,400 gap only holds if both loans run 72 months at the same rate, and a cheaper payment often comes with different terms or interest. Add one dry caveat line, e.g. \"Same 72 months, interest not included.\" Without it, it reads as a fact about every car.",
-      "Beat 7 receipt: \"Extra a month [-$200]\" and \"Gap in total [-$14,400]\" show minus signs on a saving, which is confusing. Use \"$200 x 72 months = $14,400\" or drop the minus. The beat also carries the rule and the send CTA in one breath, so split the voiceover. Rule first, then \"Send this to the friend who says 'it's only $200.'\"",
-      "The angle is common (monthly payment vs total cost). Make it fresher by using the $2,400 a year from the brief in the video, not just the caption. A line like \"$2,400 a year is $200 a month on a $2,800 paycheck\" ties it to the take-home and ties the beats together."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Hook: 'Nobody tells you the $40 gym is $96 a visit' leaves out the baseline, which the playbook says to stop doing. '$40' has no 'a month' and '$96' has no visit count. Try 'A $40 gym used 5 times a year is $96 a visit.' It's 11 words, so cut 'a' or use 'Five visits a year makes a $40 gym $96 a visit.' Also, 'Nobody tells you' is an unsourced claim and a cliché.",
-      "Beat 5 puts two actions in one beat: 'Use it or drop it', plus a four-item checklist. Pick one. Write: 'Open your bank app, search gym, count your visits this year. Fee divided by visits.' Then give the rule as 'Over $10 a visit? Cancel it.' Put the drop-or-keep decision in the last beat, not here. The $10 line needs a label like 'My rule of thumb', so it doesn't read as a universal fact.",
-      "Beat 2's receipt is three identical $160 rows, which shows nothing new and pads the screen. Use unit math the sound-off viewer can follow: '$40 x 12 months = $480', or 12 small rows with a running total. Update the line to match, e.g. 'Say you pay $40 a month. 12 x $40 is $480, whether you go or not.'",
-      "The comparison of 5 visits vs 120 is a straw man, so the payoff feels staged. Add or swap in a realistic middle case: 'Go twice a week? 104 visits. $480 / 104 = $4.62 a visit.' Mention that the gym can still be worth it at $4.62. That fits the 'permission to enjoy money' want and gives the stakes a fresher angle, such as '$480 a year for 5 visits is $384 you didn't use.' Say it as '$480 minus 5 x $4' only if you show that math.",
-      "The final beat has no visual and the line is too long for one breath. Cut it to: 'Fee divided by visits. Over $10, cancel.' Show the rule as a big '$480 / 5 = $96' receipt-style total, then the CTA. Keep the send line, but name the reason: 'Send this to the friend who still pays for a gym they haven't visited since January.' Check the caption too: it leads with the same unqualified hook, so update it once the hook is fixed."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 7.3,
     "pass": false,
     "notes": [
@@ -3510,6 +3462,54 @@
       "Your audience is paid monthly, but the main example is biweekly and monthly is a late afterthought on slide 6. Make that slide a real version for them: '$50 x 12 paydays = $600' and '$100 x 12 = $1,200'. Say which is which instead of quietly raising the ask from $50 to $100. Move it up to slide 4 or 5 so monthly readers don't feel it's not for them.",
       "The arc is off and slides repeat. Slide 5 ('$1,000 is 20 paychecks') repeats slide 3's big-number idea and the table's $1,000 row. Cut slide 5, or merge it into the table. Then put the table ('screenshot this') before the checklist, so the checklist is the last save slide before the CTA. That is cleaner than checklist, then table, then CTA.",
       "Slide 2 makes soft, unsourced claims: 'Money you can see gets spent' and 'already gone by the 20th'. Make it hypothetical and dry: 'Say you get paid $1,400 and have $0 left by the 20th.' It's also a better hook for the versus slide's '$0'. In the versus slide, 'Say $0 is left' is a strawman, so write a real figure like 'Say $38 is left'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Accuracy of framing: the math is right ($200 x 52 = $10,400, $800 x 12 = $9,600, gap $800). But the $800 isn't hidden. It's a rounding error from treating a month as exactly 4 weeks (a real month is about 4.3 weeks). Change 'hides $800 a year' to something like 'Calling a month 4 weeks shorts you $800 a year' and add one plain line: 'A month is really about 4.3 weeks.' That keeps it true and makes the hook more specific.",
+      "Hook has no baseline (playbook: no hook numbers without one). '$800 a year' doesn't say it's based on $200 a week. Try: 'Saving $200 a week? Your monthly math is $800 short.' Same idea, with the baseline and the unit in the first line.",
+      "Send line misfires: 'Send this to the friend who says I save $800 a month.' That friend may truly save $800 a month, so they've done nothing wrong and the line doesn't fit the video. Write: 'Send this to the friend who says a month is basically 4 weeks.' Also the audience is paid monthly. Add one beat: 'Paid every 2 weeks? That's 26 paychecks, not 24.' That is a more relatable use of the same 52 vs 48 idea.",
+      "No action for today. 'Count weekly' is a rule, not a under-10-minute task. End with one screen-specific step: 'Open your bank app, find your weekly auto-transfer, and multiply it by 52.' Keep the rule 'A year is 52 weeks, not 48' as the saveable line, and cut the extra instructions from the final beat so it has one action.",
+      "Visuals: the bars beat shows $9,600 vs $10,400, which is two nearly equal bars, so the $800 gap looks tiny. Show the gap itself instead: a count visual '+$800 = 4 skipped weeks' or a 52-box grid with 4 boxes highlighted. Beat 2's versus compares $200 with $800 (different time units), which is confusing, so use $200 x 4 weeks = $800 as a math or receipt visual. Beat 1 has no visual, and versus and count each appear twice, so vary more (receipt, flip, checklist)."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your monthly math is $800 short' has no unit or baseline, and it reads wrong. Monthly, the gap is only about $67 ($866.67 vs $800). The $800 is a yearly figure. Write 'Saving $200 a week? Monthly math loses $800 a year' (9 words), and use the same 'a year' wording in beat 1's on-screen text and the caption.",
+      "Originality: the brief's best angle is missing. '4-week months hide a 13th' is the fresh part (13 x 4 = 52). Rebuild beat 1 or 2 around it: 'A year has 13 four-week months, not 12. The 13th is $800.' The receipt can end with a 13th line. That is the visual stakes upgrade the rewrite asked for.",
+      "Clarity and one idea: the paycheck beat ('26 paychecks, not 24') adds a second idea. It also muddies the math, since 2 extra checks is not the same unit as 4 skipped weeks. Cut it, or fold it into the caption. Use the freed beat to explain where 48 comes from: 'Month math = 4 weeks x 12 = 48 weeks. Real year = 52.' Beat 3 currently says 'not 48' without ever showing that.",
+      "CTA beat holds too many actions, against the playbook's 'one action per beat'. It has open the app, multiply by 52, a rule, and a send line. Keep one action: 'Open your bank app and multiply your weekly transfer by 52.' Put the rule ('52 weeks, not 48') on screen only. Give the send line its own short closing beat. Also tighten the friend line: 'Send this to the friend who budgets in 4-week months.'",
+      "Caption and stakes: remove the stray '(examples)' tag, which reads like a leftover note. The $4,000 over 5 years only holds if $200 a week never changes, so say 'at $200 a week'. Consider a bigger, relatable stake like '$800 a year is a $1,000 goal at 80% done', or show the 10-year total of $8,000 in the count visual."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy: the math checks out ($200 x 52 = $10,400, $800 x 12 = $9,600, 6 x $800 = $4,800, $800 x 10 = $8,000). The wording is the problem. \"Monthly math loses $800 a year\" is wrong, because nobody loses money. They undercount it. Use the brief's own verb: \"Saving $200 a week? Monthly math hides ==$800== a year.\" Do the same in the first beat line and the caption.",
+      "Clarity: \"a year has thirteen four-week months\" collides with the 12 calendar months the viewer knows. Say \"13 four-week blocks\" or \"a year is 52 weeks, not 48\" and drop the \"13th month\" framing. Beats 2 and 3 explain the same gap twice (receipt, then versus). Merge them into one beat: a versus of 48 weeks x $200 = $9,600 against 52 weeks x $200 = $10,400, then say the gap is 4 weeks x $200 = $800.",
+      "One idea: cut \"$800 alone is 80% of a $1,000 goal\". It's a second point, it clutters the stakes beat, and it's never shown on screen. The 10-year $8,000 beat is the right size of stakes. Put units on its on-screen text: \"$8,000 over 10 years, never counted\" instead of the bare \"$8,000 your plan never counted\".",
+      "Usefulness and audience fit: this audience is paid monthly, and a $200 weekly transfer is a lot for someone chasing a first $1,000. The closing action, \"multiply your weekly transfer by 52\", is only arithmetic and assumes a weekly transfer exists. Replace it with something that changes behaviour. For example: \"Open your bank app and set a $50 weekly auto-transfer. That's $2,600 a year, not $2,400.\" Keep the checklist to one action, not three steps.",
+      "Visual and rule of thumb: beats 1 and 6 are text only, so give the hook beat a quick versus or count visual ($9,600 vs $10,400). Beat 3's \"4 x 12 = 48, not 52\" has no units, so write \"4 wks x 12 = 48 wks\". The send line is generic. Name the person and the reason: \"Send this to the friend who says 'I save about $800 a month.'\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy and shareability: the send line is muddled. 'Send this to the friend who says I save about $800 a month' describes someone who saves monthly, and their $9,600 is correct. The gap only exists if you save weekly and then plan in months. Change it to: 'Send this to the friend who saves every Friday but budgets by the month.' Also fix the caption's matching line.",
+      "Clarity: the draft never says why monthly math fails. Beat 2 says 'a month is four weeks' but doesn't say a month is really about 4.3 weeks. Add one plain line: 'A month is a bit over 4 weeks, so 12 of them fall 4 weeks short of a year.' That also answers the brief's 'hidden 13th' angle.",
+      "Clarity and usefulness: the hook is built on $200 a week, then beat 4 switches to a $50 weekly transfer and the gap drops to $200. The reader loses the thread. Either keep it on $200 ('Set a $200 weekly transfer, $10,400 a year, not $9,600') or add a line saying '$50 is a starter size, the gap is still 4 weeks.' Better still, tell them to check their own weekly number: 'weekly amount x 52'.",
+      "Hook: 'Saving $200 a week?' is a question that can be answered 'no', which the skill rules out. Lead with the person instead: 'If you save $200 a week, monthly math hides ==$800== a year.' It stays at 10 words or fewer and keeps the baseline and the unit.",
+      "Stakes and visual: 'ten years of $800' is just $800 x 10. Say it's the gap in a plan, not extra money earned. Beat 5 is plain text with no visual, so end on a quick flip or checklist: 'x 52, not x 48' next to 'weekly amount x 52'. Beats 2 and 4 are both versus layouts, so make beat 4 a steps or receipt visual. Make the beat 1 number bigger than its label."
     ]
   }
 ]

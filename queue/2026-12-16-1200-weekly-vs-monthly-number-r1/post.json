@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-16",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "Weekly vs monthly number",
+  "angle": "$200 x 52 = $10,400 but $800 x 12 = $9,600; a 4-week month hides a 13th, so weekly is $800 more honest (examples). (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Saving $200 a week? Monthly math hides ==$800== a year",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Saving $200 a week? Monthly math hides ==$800== a year",
+      "score": 90
+    },
+    {
+      "formula": 12,
+      "text": "\"A month is 4 weeks.\" That hides ==$800== a year",
+      "score": 82
+    },
+    {
+      "formula": 17,
+      "text": "12 months vs 52 weeks: the ==$800== gap",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a year is ==52== weeks, not 48",
+      "score": 74
+    },
+    {
+      "formula": 2,
+      "text": "Stop counting a year as ==48== weeks",
+      "score": 71
+    }
+  ],
+  "caption": "Saving $200 a week? Monthly math hides $800 a year.\nFour weeks x 12 is 48 weeks, but a year is 52. That's $9,600 counted versus $10,400 real.\nSend this to the friend who says 'I save about $800 a month.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 10,
+    "numbers": 14,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy and shareability: the send line is muddled. 'Send this to the friend who says I save about $800 a month' describes someone who saves monthly, and their $9,600 is correct. The gap only exists if you save weekly and then plan in months. Change it to: 'Send this to the friend who saves every Friday but budgets by the month.' Also fix the caption's matching line.",
+      "Clarity: the draft never says why monthly math fails. Beat 2 says 'a month is four weeks' but doesn't say a month is really about 4.3 weeks. Add one plain line: 'A month is a bit over 4 weeks, so 12 of them fall 4 weeks short of a year.' That also answers the brief's 'hidden 13th' angle.",
+      "Clarity and usefulness: the hook is built on $200 a week, then beat 4 switches to a $50 weekly transfer and the gap drops to $200. The reader loses the thread. Either keep it on $200 ('Set a $200 weekly transfer, $10,400 a year, not $9,600') or add a line saying '$50 is a starter size, the gap is still 4 weeks.' Better still, tell them to check their own weekly number: 'weekly amount x 52'.",
+      "Hook: 'Saving $200 a week?' is a question that can be answered 'no', which the skill rules out. Lead with the person instead: 'If you save $200 a week, monthly math hides ==$800== a year.' It stays at 10 words or fewer and keeps the baseline and the unit.",
+      "Stakes and visual: 'ten years of $800' is just $800 x 10. Say it's the gap in a plan, not extra money earned. Beat 5 is plain text with no visual, so end on a quick flip or checklist: 'x 52, not x 48' next to 'weekly amount x 52'. Beats 2 and 4 are both versus layouts, so make beat 4 a steps or receipt visual. Make the beat 1 number bigger than its label."
+    ]
+  },
+  "scheduled_at": "2026-12-16T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 58",
+  "beats": [
+    {
+      "line": "Saving $200 a week? Monthly math hides $800 a year.",
+      "text": "Saving $200 a week? Monthly math hides ==$800== a year",
+      "label": "weekly math",
+      "visual": {
+        "type": "count",
+        "number": "$800",
+        "label": "hidden a year at ==$200== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Most of us count a month as four weeks. Four weeks times 12 is 48 weeks. A year is 52. Those four weeks at $200 are $800.",
+      "text": "4 wks x $200 = ==$800==",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "monthly math",
+          "value": "$9,600",
+          "note": "48 wks x $200"
+        },
+        "right": {
+          "label": "real year",
+          "value": "$10,400",
+          "note": "52 wks x $200"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $8,000 in ten years your plan never counted. Same habit, just a shorter year.",
+      "text": "$8,000 over 10 years, never counted",
+      "label": "the stakes",
+      "visual": {
+        "type": "bars",
+        "title": "$200 a week, ==uncounted==",
+        "items": [
+          [
+            "1 year",
+            "$800"
+          ],
+          [
+            "5 years",
+            "$4,000"
+          ],
+          [
+            "10 years",
+            "$8,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $50 weekly auto-transfer. That's $2,600 a year, not $2,400.",
+      "text": "Set a ==$50== weekly transfer",
+      "label": "tonight",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "monthly math",
+          "value": "$2,400",
+          "note": "$50 x 4 x 12"
+        },
+        "right": {
+          "label": "weekly real",
+          "value": "$2,600",
+          "note": "$50 x 52 weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A year is 52 weeks, not 48. Send this to the friend who says 'I save about $800 a month.'",
+      "text": "==52== weeks, not 48",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Saving $200 a week? Monthly math hides ==$800== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 35.631
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T14:00:00-05:00",
+    "status": "queued"
+  }
+}
