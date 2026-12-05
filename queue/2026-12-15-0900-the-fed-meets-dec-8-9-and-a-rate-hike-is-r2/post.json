@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-15",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "myth",
+  "hook_formula": 22,
+  "topic": "The Fed meets Dec 8-9 and a rate hike is widely expected. Myth or math",
+  "angle": "Example: a $1,500 card balance at the 22.36% average APR costs about $335 a year in interest, or about $28 a month. A quarter-point hike adds about $3.75 a year, roughly $0.31 a month. The bigger lever is the starting rate. Rule of thumb: pay the card balance down by $25 a week and you cut more interest than the hike adds. Define APR in one phrase: the yearly price of borrowing.",
+  "hook": "A quarter-point hike adds ==$3.75== a year on $1,500",
+  "source": "daily-scan",
+  "why_now": "The Fed decision is due Dec 9 at 2 p.m. ET. The Nov 25 Political.org piece cites CME FedWatch pricing a 97.8% chance of a quarter-point hike, and the Nov 27 Charting Lens piece cites 99.2%. The Fed's G.19 report put the average APR on cards accruing interest at 22.36% in Q3 2026. November inflation data follows on Dec 10. Say 'markets expect', since nothing is official until Dec 9.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A quarter-point hike adds ==$3.75== a year on $1,500",
+      "score": 84
+    },
+    {
+      "formula": 17,
+      "text": "Quarter point vs $25 a week: ==$3.75== vs $115",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"The Fed wrecked my card.\" Here's the ==math==",
+      "score": 73
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a quarter point is ==$3.75==",
+      "score": 71
+    },
+    {
+      "formula": 10,
+      "text": "If you carry ==$1,500== on a card, watch this",
+      "score": 68
+    }
+  ],
+  "caption": "A quarter-point hike adds $3.75 a year on $1,500.\nExample: at the 22.36% average card APR (the yearly price of borrowing), that balance costs about $335 a year, or $28 a month. A quarter point adds about $3.75 more. Paying $25 a week cuts about $115 in interest if you add no new charges.\nSend this to a friend carrying a balance into January.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.2,
+    "hook_words": 9,
+    "numbers": 14,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Timing is stale. The reel is scheduled for Dec 15, but the Fed decision was Dec 9. Beat 1 says 'Whatever the Fed did', which sounds like the writer doesn't know the outcome. Write 'Any quarter-point rate move adds $3.75 a year on $1,500' and drop the Fed-did-what line. If the outcome can't be verified, don't frame it as news at all. Also cut 'ignore the Fed' in the last beat, which reads as a blanket instruction. 'The rate move is the small number' works better.",
+      "The $115 claim has no stated baseline. 'It cuts about $115 in interest' leaves the viewer asking compared to what. The figure is roughly $335 with no payments versus about $222 with $25 a week over 52 weeks, and it assumes no new charges. Put it on screen and in the voiceover: '$335 a year if you pay nothing. About $222 at $25 a week. $113 less.' Make the beat 4 versus note 'less interest than paying nothing'. Keep the 'no new charges' caveat in the voiceover as well as the caption. Use one number everywhere, either $115 or about $113. 'About $110' is safest.",
+      "'30 times the hike' compares two different things. The $3.75 is extra interest from the rate move, and the $115 is savings from paying down the balance. The hook line 'Quarter point vs $25 a week: $3.75 vs $115' is the weakest option for the same reason. Keep the comparison, but label it plainly: 'Paying down saves $113. The hike costs $3.75.' Skip the '30 times' multiplier unless the baselines match.",
+      "The myth is never named. The format is 'myth', but nothing on screen says what people believe. Rewrite beat 1's label or voiceover as 'Myth: the Fed hike is wrecking your card.' Then pay it off at beat 3 with '$0.31 a month.' This also gives the 'Fed wrecked my card' hook line a home. Hook formula 22 is also the safest of the five hooks. It works because it has the $, the unit and the baseline, so keep it as the lead.",
+      "Visuals are fairly good, but beat 1 has no visual and two beats reuse the 'count' type. Give beat 1 a bold split-screen or flip, for example '97.8% expected hike' against '$0.31 a month', so the cover reads in 1 second. Change beat 6 from a repeated count to a simple receipt or a table: 'Per year at 22.36% APR: pay nothing $335 / $25 a week about $222.' In beat 5, cut the checklist to two items, because 'Pick your card balance' and 'Set $25 weekly auto-transfer' are really one action."
+    ]
+  },
+  "scheduled_at": "2026-12-15T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 53",
+  "beats": [
+    {
+      "line": "A quarter-point hike adds $3.75 a year on $1,500. Whatever the Fed did, here's the math.",
+      "text": "A quarter-point hike adds ==$3.75== a year on $1,500",
+      "label": "myth or math",
+      "cta": false
+    },
+    {
+      "line": "APR, the yearly price of borrowing, averages 22.36% on cards. On $1,500, that's $335 a year. About $28 a month.",
+      "text": "The real bill is ==$335==",
+      "label": "the real bill",
+      "visual": {
+        "type": "count",
+        "number": "$335",
+        "label": "a year on ==$1,500== at 22.36% APR"
+      },
+      "cta": false
+    },
+    {
+      "line": "A quarter point adds $3.75. That's 31 cents a month.",
+      "text": "The hike is the ==small== number",
+      "label": "the punchline",
+      "visual": {
+        "type": "bars",
+        "title": "Yearly cost on ==$1,500==",
+        "items": [
+          [
+            "Card interest",
+            "$335"
+          ],
+          [
+            "Quarter-point hike",
+            "$3.75"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Your lever: $25 a week is $1,300 a year. It cuts about $115 in interest, 30 times the hike.",
+      "text": "$25 a week ==beats== the hike",
+      "label": "the bigger lever",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "quarter-point hike",
+          "value": "$3.75",
+          "note": "extra a year on $1,500"
+        },
+        "right": {
+          "label": "$25 a week",
+          "value": "$115",
+          "note": "less interest in a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app. Set a $25 weekly auto-transfer.",
+      "text": "One ==tap== in your bank app",
+      "label": "the move",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Pick your card balance",
+          "Set $25 weekly auto-transfer"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay $25 a week, ignore the Fed. Send this to a friend carrying a balance into January.",
+      "text": "Pay $25 a week, ignore the ==Fed==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$115",
+        "label": "less interest in a year from ==$25== a week"
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "A quarter-point hike adds ==$3.75== a year on $1,500",
+  "cover_sub": "whatever the Fed did last week",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 44.365
+  }
+}

@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Accuracy: the hook says '3 forgotten subscriptions cost $396 a year', but the example keeps cloud storage. Only 2 are forgotten, and cutting them saves $22.98 a month, about $276 a year. Either use '2 forgotten charges = $22.98 a month, about $276 a year' as the hook and big number, or make all 3 forgotten and cut all 3.",
-      "Accuracy: slide 4 says '$1,980 over 5 years' and slide 5 says the cuts return $22.98 a month. These don't match. The 5-year figure should come from the money you actually get back: $276 x 5 = about $1,380. Use that number in the slide 4 title, the math and the caption so the hook, slides and caption agree.",
-      "Specificity: 'Free trial ended in March' assumes a date, which the playbook says to stop. Write 'Say a free trial ended months ago. Still billing.' Also state the baseline in the hook, for example '$32.97 a month is $396 a year', so the yearly figure has a visible source.",
-      "Visual: 4 of 8 slides use the same 'step' template, and slides 4 and 5 sit back to back. Slide 6 repeats the table from slide 3. Replace slide 4 with a big_number ('$276' / 'back in your pocket each year') and slide 5 with a bars or compare slide showing $32.97 vs $9.99. Make the slide 6 checklist a real saveable list: 'Scan statement', 'Circle repeat charges', 'Cancel unused ones'.",
-      "CTA and action: the slide holds two actions (send this, and open your bank app and scroll 3 months), and it doesn't match the brief's 'scroll your last statement for 3 minutes'. Move the action to the rule slide: 'Open your bank app. Scroll last month's statement for 3 minutes.' Keep the CTA slide to one send prompt: 'Send this to the friend who says \"it's only $8\".' That names a specific person and reason."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Accuracy/dates: the math is right ($1,400 / 28 = $50, $1,400 / $70 = 20 days, 8 x $70 = $560). But the post is dated Dec 5 and the plan assumes a 28-day month, so 'eight days left' only holds for February. Fix: say 'Say it's 28 days to your next payday' in beat 2, or use $1,550 over 31 days ($50 a day, gone on day 22). Keep one version everywhere.",
-      "Last beat: 'Those eight days cost $560. Divide what's left by 28. That's your day. Send this...' packs a stat, a rule and a CTA into one beat, and the on-screen 'Left to spend ÷ 28' doesn't match the $560 visual. Split it. Make the rule beat read 'Left to spend ÷ days to payday = your day' with its own visual (e.g. $1,400 ÷ 28 = $50). Give the $560 its own earlier beat, or fold it into the twist beat. '÷ 28' also hard-codes a number that won't fit the viewer's month.",
-      "Action: there's no under-10-minute step that names a screen. Add one line before the send CTA: 'Open your calculator now. Take what's left after bills, divide by days to payday.' This follows the playbook's 'name the screen' test. The reader then walks away with their own number, not just ours.",
-      "Hook and stakes: 'Broke by the 20th is a timing problem' is clear but has no number, and $560 short is a modest gap. Reframe the stakes: '$20 more a day = $560 short' or '$20 a day extra is $7,300 a year' only if it's labelled as a baseline. At minimum put '$20 a day' on screen in the hook beat. Also drop alt hook 4: '$20 a day ends your month on day 20' is confusing and wrong (it's $20 over, not $20 total).",
-      "Visual: beat 1 is text only, so the cover is the weakest frame. Add a simple visual, such as a 28-day strip with day 20 marked, or '$1,400' next to 'Day 20' as a big count. Two 'count' visuals appear in the reel (beats 3 and 6). Swap the last one for a table or checklist-style formula card ('$1,400 / 28 days = $50') so the rule is what stays on screen."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Hook: \"Broke by the 20th is a ==timing== problem\" has no money number, and \"timing\" is the wrong word, because the fix is your daily pace, not when you get paid. Your own alt hook, \"$70 a day vs $50 a day: ==20== days vs 28\", is stronger. Or try \"$20 more a day leaves you $560 short\". Both lead with a number and a contrast.",
-      "Accuracy: the \"28 days to payday\" setup clashes with \"paid on the 1st\" and \"broke by the 20th\". If you're paid on the 1st, the next payday is about 30 days out, so day 28 isn't payday. Say \"Say payday is 28 days away\" and drop any calendar-date framing in the setup, or switch to 30 days ($1,400 ÷ 30 = $46.67). Keep one version everywhere.",
-      "Stakes: \"$560 short\" reads as a one-off. Add the repeat cost in the gap beat: \"$560 short a month is $6,720 a year on a card.\" Frame it as a hypothetical (\"If it happens every month\"). Also add the \"8 days x $70 = $560\" line, so the math shows on screen with units.",
-      "Last beat has two actions (\"Open your calculator now\" and \"Send this to...\") and the checklist has four items. The checklist says \"tonight\" while the line says \"now\". Make it one action under 10 minutes: \"Open your phone calculator. Type your money left after bills, divide by days to payday.\" Keep the send line in the caption only, or as a short separate closing line. \"Money left after bills\" should also say \"after bills and rent\" so the number is clear.",
-      "Beat 1's count visual (\"$20 more a day. Broke by day 20\") shows a number before any setup, so a sound-off viewer can't tell what $20 is. Replace it with a cover-style visual that reads in 1 second, like \"$70 vs $50 a day\" and \"Day 20 vs day 28\". Rename the rule text \"Left ÷ days = your day\" to \"Left ÷ days = your daily number\", and add one dry line, like \"Target is not a bill. It still behaves like one.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "Hook \"$20 more a day leaves you ==$560== short\" has no baseline or unit, which the playbook says to stop. Write \"$20 more a day leaves you $560 short each month\" or \"...$560 short by payday\". The reader needs to know what the $560 is measured against.",
-      "Beat 1 line: \"Here's how.\" is filler, and the label \"guess why\" doesn't match what's on screen. Cut \"Here's how.\" and spend the second sentence on the setup, e.g. \"Same $1,400. Same 28 days. Only the daily pace changes.\" Change the label to \"the gap\".",
-      "Beat 3 line: \"Target isn't a bill. It still behaves like one.\" is a muddled joke and breaks the calm, plain voice. Replace it with something clear and dry, like \"None of it feels big. That's the problem.\" Also drop the square brackets in the receipt values (\"[-$30]\"), because they will probably render literally. Use \"-$30\".",
-      "Beat 5 line: \"That lands on a card.\" is vague. It implies debt without showing it. Make it concrete: \"Those 8 days cost $560 you don't have. A card or a buy-now-pay-later plan fills the gap.\" That also speaks to the audience's BNPL pain.",
-      "Beat 6 line: \"Maybe it's pace, not pay.\" is a hedge. State it plainly: \"If this repeats monthly, that's $6,720 a year. It's a pace problem, not a pay problem.\" The last beat also stacks three checklist steps. Per the playbook, keep one action (\"Open your phone calculator and divide your money left by days to payday\") and shorten the checklist, or cut it to one tick. The split visual in beat 2 (four identical $350 rows) is the weakest screen. Show $50 x 28 days = $1,400 instead."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 7.1,
     "pass": false,
@@ -3510,6 +3462,54 @@
       "Accuracy and audience fit: the twist assumes two paychecks a month ($600 a month, $7,200 a year). Our audience is paid monthly. Use the monthly case ($2,000 a month, up to $300 a month, $3,600 a year) or label it \"if you're paid twice a month\". The $7,200 is a worst case that runs all year, so say \"up to\" in the final beat too: \"Up to $7,200 a year vs 10 minutes\".",
       "Clarity: jargon is left undefined. \"Default\", \"servicer\" and \"garnished\" all show up cold. Add one plain phrase early: \"Default means months of missed payments, usually about 9.\" Replace \"servicer\" with \"the company that bills you for your loan\" the first time it appears. Also, the beat 1 voiceover says \"garnished\" but the on-screen text says \"take\", so make them match.",
       "Usefulness and the brief: beat 5 \"Call the servicer. Ask how to get out.\" is vague and adds a second action after the tonight checklist. Name the real options in one line (\"ask about rehabilitation or consolidation\"), or cut it to \"If it says default, write down the number to call. Call tomorrow.\" The \"before January\" angle also disappeared. Add \"Do it before the year ends\" or a similar timing line, only if the date is accurate. The last beat needs a saveable rule with a number, like \"Rule: up to 15% of take-home\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Timing problem: the brief says the Fed meets Dec 8-9, but this posts Dec 15, after the decision. Either move the publish date to before Dec 9 and say 'markets expect a quarter-point hike', or reframe the hook as 'After the Fed's hike, your card costs $335 a year, not $339'. Right now the reel never names the meeting or the expectation, so the 'why now' is lost and it reads as evergreen.",
+      "The 'Rule' beat holds two actions: pay $25 a week, and send this to a friend. It also has no under-10-minute action that names a screen. Split it: beat 5 ends 'Open your bank app and set a $25 weekly auto-transfer to the card.' The final beat then holds the rule 'Quarter-point hike = $3.75 a year on $1,500' plus the send line.",
+      "The versus beat compares unlike things. 'One $25 payment ... $6' sits next to '$3.75 a year' while the rule says '$25 a week'. $25 x 22.36% is $5.59, so '$6' overstates it. Write '$5.59 less interest a year' and add a line such as '$25 a week = $1,300 a year toward the $1,500'. That is the real stake and makes the weekly rule match the numbers.",
+      "Stakes are thin. The point is that the hike adds only $3.75, and $335 sits only in the hook. Open with the yearly cost as the playbook suggests: '$1,500 on a card costs $335 a year. The Fed adds $3.75.' Also say '$335 assumes the balance stays at $1,500', since interest drops as you pay it down. That is the one caveat that matters.",
+      "Beat 2's on-screen text '$1,500 costs ==$335== a year' is ambiguous. Change it to '$1,500 balance = $335 a year in interest'. The first beat just repeats the hook, so use it to name the myth ('A hike will wreck my card') and keep the hook text distinct. The brief's hook formula is 19 but the draft uses 22, so confirm the formula label. Also add 'about $28 a month' and cite the 22.36% as the Fed's average card APR, so a sound-off viewer sees where it comes from."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Timing is stale. This is scheduled for Dec 15, but the Fed met Dec 8-9. 'Before the next Fed hike' and 'Markets expected a quarter-point hike Dec 9' leave the viewer unsure whether it happened. Either move the post to before Dec 9, or rewrite as a post-decision piece: 'The Fed moved rates this month. Here's what a quarter point costs on $1,500.' State the actual outcome only if it's confirmed. Don't guess it.",
+      "Hook is vague and doesn't set up the myth. 'do this 10-minute thing' has no number or noun to stop a thumb. Try: 'A Fed hike adds $3.75 a year to your card.' Or lead with the stakes: '$1,500 on a card costs $335 a year. The Fed adds $3.75.' Both have a unit and a baseline, as the playbook asks.",
+      "The saved-interest math mixes two plans. Beat 5 says 'One $25 payment saves $5.59 a year', then tells the viewer to set a $25 weekly transfer. The caption adds '$25 a week is $1,300 a year', which nearly clears the $1,500 balance. A weekly plan saves far more than $5.59, so the numbers don't match the action. Pick one framing. Either 'one $25 payment cuts $5.59 a year, more than the hike adds', or work out the weekly plan, e.g. 'after 12 weeks you've paid $300 and the balance is about $1,200'. Keep the screen number, voiceover and caption identical.",
+      "'The Fed's average card APR' reads as if the Fed sets your card rate. Say 'the average card APR, per the Fed's G.19 report, is 22.36%'. Also put 'if the balance stays put' on screen or in the voiceover, not only in the caption. $335 is a flat one-year estimate.",
+      "Beats 3 and 4 ask and reveal the same quiz, and beat 5 then repeats the $3.75 figure. Merge the quiz and reveal into one beat, or cut one. That frees a beat for a clearer stakes line, such as '$335 a year is the real bill, so the starting rate matters more than the hike'. The final beat's 'Send this to the friend dreading the Fed' is okay, but 'the friend who's carrying a card balance into the new year' gives a more specific reason to send."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "TIMING (blocker): the brief is scheduled for 2026-12-15, but the Fed decision was Dec 9 and the 'expected hike' is already past. Either move the slot to before Dec 9 or rewrite as a post-decision piece, e.g. 'Whatever the Fed did last week, here's what a quarter point costs on $1,500.' If it stays pre-meeting, the draft never says 'markets expect', so it states the hike as certain.",
+      "HOOK: 'A Fed hike adds $3.75 a year to your card' has no baseline, which the playbook says to stop doing. Write: 'A Fed hike adds $3.75 a year on a $1,500 balance.' It's still 10 words if you drop 'to your card'. The hook also asserts a hike as fact. 'A quarter-point hike adds $3.75 a year on $1,500' is safer and is true however the Fed votes.",
+      "CAPTION MATH WORDING: 'A quarter-point hike adds about $3.75 of that' implies the $3.75 is part of the $335. It's extra on top. Write 'adds about $3.75 more.' The arithmetic itself checks out: $1,500 x 22.36% is $335.40 and 0.25% of $1,500 is $3.75.",
+      "MISSING RULE OF THUMB: the angle's saveable rule was '$25 a week', but the draft swapped it for a single $25 payment saving $5.59 a year. That is small stakes, only $1.84 more than the hike, and 'balance stays put' on the payment is confusing. Rewrite beat 5 as: '$25 a week is $1,300 a year. That cuts about $145 in interest, 38 times the hike.' Check the $145 figure before publishing. It assumes a balance falling steadily from $1,500 to about $200 at 22.36%. Use that as the final count and the saveable rule: 'Pay $25 a week, ignore the Fed.'",
+      "STAKES AND ONE-ACTION: the final screen is a $5.59 number, which won't make a tired thumb care. Open with the $335 a year and its $28 a month as the felt cost, with the $3.75 as the dry punchline. Beat 5 also stacks a comparison and an action ('Open your bank app and pay it'). Keep one action, such as 'Open your bank app and set a $25 weekly auto-transfer to the card,' and move the comparison to the previous beat."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Timing is stale. The reel is scheduled for Dec 15, but the Fed decision was Dec 9. Beat 1 says 'Whatever the Fed did', which sounds like the writer doesn't know the outcome. Write 'Any quarter-point rate move adds $3.75 a year on $1,500' and drop the Fed-did-what line. If the outcome can't be verified, don't frame it as news at all. Also cut 'ignore the Fed' in the last beat, which reads as a blanket instruction. 'The rate move is the small number' works better.",
+      "The $115 claim has no stated baseline. 'It cuts about $115 in interest' leaves the viewer asking compared to what. The figure is roughly $335 with no payments versus about $222 with $25 a week over 52 weeks, and it assumes no new charges. Put it on screen and in the voiceover: '$335 a year if you pay nothing. About $222 at $25 a week. $113 less.' Make the beat 4 versus note 'less interest than paying nothing'. Keep the 'no new charges' caveat in the voiceover as well as the caption. Use one number everywhere, either $115 or about $113. 'About $110' is safest.",
+      "'30 times the hike' compares two different things. The $3.75 is extra interest from the rate move, and the $115 is savings from paying down the balance. The hook line 'Quarter point vs $25 a week: $3.75 vs $115' is the weakest option for the same reason. Keep the comparison, but label it plainly: 'Paying down saves $113. The hike costs $3.75.' Skip the '30 times' multiplier unless the baselines match.",
+      "The myth is never named. The format is 'myth', but nothing on screen says what people believe. Rewrite beat 1's label or voiceover as 'Myth: the Fed hike is wrecking your card.' Then pay it off at beat 3 with '$0.31 a month.' This also gives the 'Fed wrecked my card' hook line a home. Hook formula 22 is also the safest of the five hooks. It works because it has the $, the unit and the baseline, so keep it as the lead.",
+      "Visuals are fairly good, but beat 1 has no visual and two beats reuse the 'count' type. Give beat 1 a bold split-screen or flip, for example '97.8% expected hike' against '$0.31 a month', so the cover reads in 1 second. Change beat 6 from a repeated count to a simple receipt or a table: 'Per year at 22.36% APR: pay nothing $335 / $25 a week about $222.' In beat 5, cut the checklist to two items, because 'Pick your card balance' and 'Set $25 weekly auto-transfer' are really one action."
     ]
   }
 ]
