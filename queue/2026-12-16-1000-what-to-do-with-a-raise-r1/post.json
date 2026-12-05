@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-16",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "notebook",
+  "hook_formula": 18,
+  "topic": "What to do with a raise",
+  "angle": "Example $3,000 raise, about $2,400 after tax, is $46 a week; send half ($23) to future you for $1,196 a year, keep half to enjoy. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "A $3,000 yearly raise is ==$46== a week after tax.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 83,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "A $3,000 yearly raise is ==$46== a week after tax.",
+      "score": 83
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your $3,000 raise is ==$46== a week.",
+      "score": 73
+    },
+    {
+      "formula": "13 Before And After",
+      "text": "$0 to ==$1,196== saved from one raise.",
+      "score": 70
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop letting a ==$46== weekly raise vanish.",
+      "score": 69
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to spend half your ==raise==.",
+      "score": 65
+    }
+  ],
+  "caption": "A $3,000 yearly raise is $46 a week after tax.\nWith an example 20% tax, send $23 a week to future you. That's $1,196 a year, or $11,960 in 10 years. Spend the other $23.\nSend this to the friend who just got a raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.3,
+    "hook_words": 10,
+    "numbers": 42,
+    "humanizer": 83,
+    "fails": [
+      "Slides [4] have more than 30 words; max 25 per slide."
+    ]
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 9,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Pay cadence mismatch: the audience is paid monthly, but every action is weekly. The checklist says 'Do this on payday' and then 'Set a $23 weekly auto-transfer'. Either add a monthly version ('$100 a month, about $1,200 a year') or change the first item to 'Open your bank app' and drop 'payday'. The weekly figure works as the hook, but the action should match how they get paid.",
+      "The cover's strongest stake is buried. The $11,960 over 10 years sits in small sub text, while the hook only gives $46 a week. Make the sub '$1,196 a year, $11,960 in 10 years' or lead the cover with the yearly total. Stakes are still modest, so the 10-year figure needs to be the visual payoff.",
+      "Slide 7 breaks the one-action-per-slide rule. The checklist has four items, and 'Spend the other $23, guilt-free' is a permission line, not a task. Cut it to 3 steps: 'Open your bank app', 'Set a $23 weekly transfer', 'Name it future you'. Move the spend-it permission to the split slide or the CTA.",
+      "Slides 6 and 8 both show the same $23 growth, as bars and then as a table, so one is redundant. Keep the bars. Make slide 8 a different payoff, such as 'Week 44: your first $1,000', or merge it into a single big_number slide. That also pays off the 'first $1,000' promise more clearly.",
+      "Slide 6's 'No interest counted, so real savings could be a bit higher' is a hedge and implies returns. Change it to 'Same raise every year, no interest counted' or 'Assumes this raise stays the same for 10 years', which states the assumption plainly. Also define 'after tax' once, e.g. 'after an example 20% tax', on slide 2 or 3, since the cover and big slide use the phrase before the math appears.",
+      "The angle is a common one ('save half your raise'). To make it fresher, add a dry-humour line on slide 2, like 'Raises don't vanish. They just get delivered.' Or contrast the two outcomes: $0 saved versus $1,196, on the split slide. The slide 2 body is also a text-heavy sentence; show it as a mini receipt of 2 x $20 + $6 = $46."
+    ]
+  },
+  "scheduled_at": "2026-12-16T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "lime",
+  "page": "page 57",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "A $3,000 yearly raise is ==$46== a week after tax.",
+      "sub": "$23 a week saved is $11,960 in 10 years.",
+      "kicker": "raise math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Where a raise goes",
+      "body": "Say ==$46== a week turns into 2 delivery orders at $20 and a $6 coffee. Gone by Friday."
+    },
+    {
+      "template": "big",
+      "number": "$46",
+      "title": "a week from a $3,000 yearly raise, after tax"
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "Raise to weekly pay",
+      "body": "The 20% tax is just an example rate. Yours will differ.",
+      "math": [
+        "Raise [+$3,000]",
+        "Example tax, 20% [-$600]",
+        "$2,400 a year ÷ 52 weeks",
+        "= $46 a week"
+      ]
+    },
+    {
+      "template": "split",
+      "title": "Your ==$46== a week",
+      "items": [
+        [
+          "Future you",
+          "$23"
+        ],
+        [
+          "Little treat: dinner out",
+          "$23"
+        ]
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "$23 a week saved, ==10 years==",
+      "body": "No interest counted, so real savings could be a bit higher.",
+      "items": [
+        [
+          "1 year",
+          "$1,196"
+        ],
+        [
+          "5 years",
+          "$5,980"
+        ],
+        [
+          "10 years",
+          "$11,960"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this on payday",
+      "items": [
+        "Open your bank app",
+        "Set a $23 weekly auto-transfer",
+        "Name it future you",
+        "Spend the other $23, guilt-free"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "$23 a week, week by week",
+      "rows": [
+        [
+          "Week 4",
+          "[+$92]"
+        ],
+        [
+          "Week 12",
+          "[+$276]"
+        ],
+        [
+          "Week 26",
+          "[+$598]"
+        ],
+        [
+          "Week 44",
+          "[+$1,012]"
+        ]
+      ],
+      "total": [
+        "First $1,000 saved",
+        "Week 44"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who just got a raise",
+      "body": "Rule: save half of the after-tax raise. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits using an example $3,000 yearly raise. With an example 20% tax it's $2,400 a year, or $46 a week. Half, $23 a week, goes to future you: $1,196 a year, $11,960 in 10 years with no interest counted. The other $23 is a treat like a dinner out. It includes a bar chart of 1, 5 and 10 years, a payday checklist, a screenshot table showing the savings reaching $1,012 by week 44, and a send prompt.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T12:00:00-05:00",
+    "status": "queued"
+  }
+}
