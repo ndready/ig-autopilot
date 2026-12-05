@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 20,
+  "topic": "The 'small habit from your 20s' math. A viral Reddit thread has people",
+  "angle": "A commenter put eating out 2-3 times a week at about $400 a month, almost $5k a year (source). Cutting just a quarter of that is $100 a month, or $1,200 a year (my math). That is your first $1,000 with no spreadsheet, and you still get to eat out. | lead with: Eating out at $400 a month is almost $5,000 a year",
+  "hook": "Keep eating out. Still save ==$1,200== a year.",
+  "source": "weekly-research",
+  "why_now": "The thread was posted around Thanksgiving and is being covered as it spreads. It matches the audience's guilt-about-spending pain.",
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Keep eating out. Still save ==$1,200== a year.",
+      "score": 86
+    },
+    {
+      "formula": "weeks_not_years",
+      "text": "Your first ==$1,000== is hiding in your takeout",
+      "score": 80
+    },
+    {
+      "formula": "per_day",
+      "text": "Saving $23 a week is ==not== small",
+      "score": 72
+    },
+    {
+      "formula": "not_x_its_y",
+      "text": "Takeout is ==not== why you're broke. No plan is",
+      "score": 68
+    },
+    {
+      "formula": "real_cost",
+      "text": "Eating out at $400 a month is ==$4,800== a year",
+      "score": 66
+    }
+  ],
+  "caption": "Keep eating out. Still save $1,200 a year.\nOne commenter put eating out at about $400 a month, about $4,800 a year, almost $5,000. Cut a quarter and that's $100 a month, so your first $1,000 lands in 10 months. The $400 is theirs, the rest is my math.\nSend this to whoever just said 'it's only a $20 lunch'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.5,
+    "hook_words": 8,
+    "numbers": 44,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Cover hook 'Keep eating out. Still save $1,200 a year.' gives no baseline, and the playbook says to name what the number is based on. The sub is small and says 'a quarter of a $400 a month habit'. Make the sub 'Cut 25% of $400 a month takeout' so the cover works alone. Or use the brief's lead-with line, 'Eating out at $400 a month is $4,800 a year', as the hook and keep the permission line as the sub.",
+      "Number mismatch: slide 2 uses $40 a meal, but the final CTA says 'it's only a $20 lunch'. Change the CTA to 'it's only a $40 dinner', or use 'it's only one meal out'. Also label the $40 as your assumption. Slide 2 reads 'About $40 a meal. A Reddit commenter put it near $400', which blurs sourced and assumed numbers. Try 'Our assumption: $40 a meal. A Reddit commenter's total was about $400.'",
+      "Slide 4 puts two operations in one line: '$400 a month x 25% = [+$100]'. It also has an empty body. Split it into '$400 a month' / 'x 25% cut = $100 a month' / '$100 x 12 months = $1,200' so a sound-off viewer can follow each step. Move '10 months to your first $1,000' to the big-number slide, where it already appears.",
+      "The checklist skips the step that makes the plan personal. 'Add up last month's takeout' goes straight to 'Set a $23 weekly auto-transfer', but the reader's cut is a quarter of their own total. Use: 'Open your bank app', 'Add up last month's takeout', 'Divide it by 4', 'Set that as a weekly auto-transfer'. Drop the fixed $23, which only fits the $400 example.",
+      "Slide 8 is a second table that repeats the compounding-by-addition idea from slides 3 and 6 and adds little. Replace it with a stakes or relief beat, such as '$100 a month for 5 years is $6,000. You still eat out 7 or 8 times a month.' Show it as a big number or a split. Tell the reader whether it is $400 a month or the 10 meals that stays, so the permission promise lands. This also fixes the visual repetition of two tables and two step slides."
+    ]
+  },
+  "scheduled_at": "2026-12-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 28",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Keep eating out. Still save ==$1,200== a year.",
+      "sub": "Cut a quarter of a $400 a month habit",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Say you eat out 10 times a month",
+      "body": "About $40 a meal. A Reddit commenter put it near $400.",
+      "math": [
+        "10 meals x $40",
+        "= [-$400] a month"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt",
+      "title": "$400 a month adds up",
+      "rows": [
+        [
+          "1 month",
+          "[-$400]"
+        ],
+        [
+          "3 months",
+          "[-$1,200]"
+        ],
+        [
+          "6 months",
+          "[-$2,400]"
+        ]
+      ],
+      "total": [
+        "12 months, almost $5,000",
+        "[-$4,800]"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "Cut a quarter, not all of it",
+      "body": "",
+      "math": [
+        "$400 a month x 25% = [+$100]",
+        "$100 x 12 months = [+$1,200]",
+        "= your first $1,000 in 10 months"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Same year, ==$1,200== apart",
+      "items": [
+        [
+          "Eat out as usual",
+          "$4,800"
+        ],
+        [
+          "Cut a quarter",
+          "$3,600"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "10 months",
+      "title": "to your first $1,000",
+      "body": "$100 a month, or about $23 a week. No spreadsheet."
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Open your bank app",
+        "Add up last month's takeout",
+        "Set a $23 weekly auto-transfer"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "$100 a month, still eating out",
+      "rows": [
+        [
+          "1 year",
+          "[+$1,200]"
+        ],
+        [
+          "2 years",
+          "[+$2,400]"
+        ],
+        [
+          "3 years",
+          "[+$3,600]"
+        ]
+      ],
+      "total": [
+        "5 years, just adding",
+        "[+$6,000]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever just said 'it's only a $20 lunch'",
+      "body": "Cut a quarter, keep the fun. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel about eating out. A receipt table shows $400 a month adds up to $4,800 a year. Bars compare $4,800 with $3,600 after cutting a quarter, a $1,200 gap. Saving $100 a month, about $23 a week, reaches $1,000 in 10 months. A three-item checklist and a screenshot table showing $6,000 in 5 years close the post.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}

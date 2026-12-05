@@ -32,3 +32,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 6 lines, 47.0s
+[autopilot] generate: 2026-12-07-2045-paycheck-vs-prices-a-3-raise-doesn-t-cov-r3 (reel, editor 6.8, hook #Cost reveal score 86, grade 1.3, gate pass)
+[autopilot] keeper: replaced 2026-12-07-2045-the-408-holiday-hangover-the-average-sho-r2 (editor 6.8 < 7.0) -> 2026-12-07-2045-paycheck-vs-prices-a-3-raise-doesn-t-cov-r3
+[autopilot] keeper: 2026-12-08-1200-free-shipping-cost-you-23-today-r2 still weak after 2 tries (editor 6.8 < 7.0); holding it and filling the slot from the bank
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-08 gate failed (3): ["Hook is too close to a recent post ('Eating out: $400 a month, ==$173== more a year'). Find a fresh angle and fresh words.", 'Reading level is grade 9.0; rewrite in shorter sentences and plainer words (grade 6 or lower).', 'Slides [5, 9] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Accuracy, checklist: 'Take 25% of that total' then 'Set that as a weekly transfer'. 25% of a monthly total is monthly, so a weekly transfer of that amount would be $100 a week, or $400 a month. Fix: 'Take 25% of last month's takeout ($100 on $400)' and 'Set a $23 weekly auto-transfer'. That also matches slide 7's $23 a week and the playbook's screen-naming action.", "Accuracy, caption: 'almost $4,800 a year' is wrong. $400 x 12 is exactly $4,800, and the 'almost' belongs to the $5,000 figure. Write 'about $4,800 a year, almost $5,000'. Slide 4 says 'Almost $5,000', so the caption should use the same wording."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Cover hook 'Keep eating out. Still save $1,200 a year.' gives no baseline, and the playbook says to name what the number is based on. The sub is small and says 'a quarter of a $400 a month habit'. Make the sub 'Cut 25% of $400 a month takeout' so the cover works alone. Or use the brief's lead-with line, 'Eating out at $400 a month is $4,800 a year', as the hook and keep the permission line as the sub.", "Number mismatch: slide 2 uses $40 a meal, but the final CTA says 'it's only a $20 lunch'. Change the CTA to 'it's only a $40 dinner', or use 'it's only one meal out'. Also label the $40 as your assumption. Slide 2 reads 'About $40 a meal. A Reddit commenter put it near $400', which blurs sourced and assumed numbers. Try 'Our assumption: $40 a meal. A Reddit commenter's total was about $400.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7.2) -> rewrite: ["Slides 4, 5, 6 and 9 all show the same $400 -> $300 -> $1,200 comparison. Cut the 'table' slide (9) or the 'versus' slide (6), and use the freed slot for something new. For example, show the same 25% cut at $200 and $600 a month so readers can find their own number. Keep it labeled as an example, not a result. A table after the checklist also weakens the save slide and delays the CTA.", "Checklist: 'Open your bank app / Add up last month's takeout / Divide it by 4 / Set it as a monthly auto-transfer' packs four actions into one slide, and 'Divide it by 4' doesn't say what the result is. Rewrite it as: 'Open your bank app', 'Add up last month's takeout', 'Take 25% of it: that's your monthly save', 'Set that as an auto-transfer'. Or cut it to the one action 'Open your bank app and set a $100 monthly auto-transfer'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
