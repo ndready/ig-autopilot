@@ -241,9 +241,10 @@ def publish(cfg, th: Threads):
     done = []
     for p in due(cfg)[:2]:
         try:
-            img = f"{base}/{p['image']}" if p.get("image") and base else None
-            res = th.post(p["text"], topic_tag=p.get("topic_tag"), poll=p.get("poll") if p.get("pillar") == "poll" else None,
-                          image_url=img)
+            poll = p.get("poll") if p.get("pillar") == "poll" else None
+            # Threads refuses a poll on an image post: polls go out as text
+            img = f"{base}/{p['image']}" if p.get("image") and base and not poll else None
+            res = th.post(p["text"], topic_tag=p.get("topic_tag"), poll=poll, image_url=img)
             p.update(status="published", published={**res, "at": now(cfg).isoformat()})
             p.pop("error", None)
             done.append(p["_file"].name)

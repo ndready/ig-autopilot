@@ -26,10 +26,11 @@
     "rewritten": true
   },
   "style": "this-or-that",
-  "status": "error",
+  "status": "cancelled",
   "attempts": 3,
   "image": "queue_threads/img/2026-12-04-1733-group-dinner-is-90-your.jpg",
   "card": "$90 dinner, $40 left: skip or ==swap==?",
   "upgrade": "quality-upgrade-2026-12-04",
-  "error": "30010941095180494/threads: The parameter 'poll_attachment' cannot be used with the IMAGE media type (code 100)"
+  "error": "30010941095180494/threads: The parameter 'poll_attachment' cannot be used with the IMAGE media type (code 100)",
+  "note": "poll+image refused by Threads; topic posted as a take the same day"
 }
