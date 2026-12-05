@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-15",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "checklist",
+  "hook_formula": 19,
+  "topic": "Student loans in default before January",
+  "angle": "If garnishment applies it can take up to 15% of pay, $300 on an example $2,000 paycheck; open your servicer site and confirm status and plan today. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Defaulted federal loans can take ==$300== of a $2,000 paycheck.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Defaulted federal loans can take ==$300== of a $2,000 paycheck.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"I'll deal with it later.\" Later costs ==$300== a paycheck.",
+      "score": 71
+    },
+    {
+      "formula": 17,
+      "text": "==10 minutes== tonight vs $300 a paycheck later",
+      "score": 68
+    },
+    {
+      "formula": 2,
+      "text": "Stop ignoring loan emails if you want a ==full== paycheck.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If your federal loans are in ==default==, watch this.",
+      "score": 62
+    }
+  ],
+  "caption": "Defaulted federal loans can take $300 of a $2,000 paycheck.\nIf you're garnished, it's about 15% of take-home pay, and that's $300 each paycheck. Before January, open studentaid.gov, log in and read your loan status.\nSend this to the friend who says 'I'll deal with the loan after the holidays.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 10,
+    "numbers": 11,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"Defaulted federal loans can take ==$300== of a $2,000 paycheck.\" It drops the \"up to\" from the brief and states the cap as if it were a fact. $300 is the ceiling, not the norm. Write \"Defaulted federal loans can take up to ==$300== of a $2,000 paycheck.\" That's 12 words, so trim: \"Default can take up to ==$300== of a $2,000 paycheck.\" Alternatively, lead with the bigger yearly figure the playbook asks for: \"Default can cost $7,200 a year in pay (if garnished twice a month).\"",
+      "Accuracy and jargon: \"If you're garnished, they take about 15% of take-home\". \"Garnished\" is never defined, and the legal cap is 15% of disposable pay (pay after required taxes), not take-home. Add a plain phrase the first time: \"Garnished means they take money straight from your paycheck.\" Then change beat 2's text to \"Up to 15% of pay after taxes\". Add one calm caveat: you get written notice before garnishment starts, which is also a reason to check now.",
+      "\"Before January\" has no reason behind it. The brief uses it, but the draft never says why, and the playbook says to stop assuming dates. Either cut it and use \"tonight\", or give a real reason. Don't imply a January deadline you can't source. Also change \"10 minutes tonight\" so the action and the timing say the same thing everywhere (beat 4 line, caption).",
+      "Beat 5: \"call the number listed and ask how to get out of default\". It's vague about which number. Write \"Call the servicer or the default number on the site. Ask what it takes to get out of default.\" Keep it to one action. The pay-off is already in the visual, so the line only needs to tell them to call.",
+      "Caption: it repeats the hook word for word, has a clunky line (\"it's about 15% of take-home pay, and that's $300 each paycheck\"), and is missing the standard close \"Follow for one money page a day.\" Rewrite the middle as \"At most 15% of pay after taxes. On $2,000, that's up to $300 a paycheck.\" Put the $7,200-a-year math (twice a month, if it applies) in the caption as the stakes. Keep the named-friend send line and add the follow line."
+    ]
+  },
+  "scheduled_at": "2026-12-15T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 53",
+  "beats": [
+    {
+      "line": "Defaulted federal loans can take $300 of a $2,000 paycheck.",
+      "text": "Defaulted federal loans can take ==$300== of a $2,000 paycheck.",
+      "label": "heads up",
+      "visual": {
+        "type": "count",
+        "number": "$300",
+        "label": "off a ==$2,000== paycheck, if garnished"
+      },
+      "cta": false
+    },
+    {
+      "line": "Default means about 9 months of missed payments. If you're garnished, they take about 15% of take-home. On $2,000, that's $300.",
+      "text": "About 15% of take-home",
+      "label": "the cap",
+      "visual": {
+        "type": "split",
+        "title": "If garnished, ==$2,000== take-home",
+        "items": [
+          [
+            "You keep",
+            "$1,700"
+          ],
+          [
+            "Garnished",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you're paid twice a month. That's $600 a month. $7,200 a year.",
+      "text": "$300 twice a month adds up",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "If ==$300== comes out twice a month",
+        "items": [
+          [
+            "Per paycheck",
+            "$300"
+          ],
+          [
+            "Per month",
+            "$600"
+          ],
+          [
+            "Per year",
+            "$7,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Before January, open studentaid.gov and log in. Read your loan status.",
+      "text": "Check status: 10 minutes",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Check your status",
+        "items": [
+          "Open studentaid.gov",
+          "Log in",
+          "Read your loan status"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "If it says default, call the number listed and ask how to get out of default.",
+      "text": "Default? Call the listed number",
+      "label": "next step",
+      "visual": {
+        "type": "flip",
+        "myth": "Default means I'm stuck.",
+        "fact": "Call the listed number. Ask how to get out.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "About 15% of take-home. On $2,000, that's $300. Send this to the friend who says 'I'll deal with the loan after the holidays.'",
+      "text": "15% of take-home = ==$300==",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "tonight",
+          "value": "10 min",
+          "note": "log in, read your status"
+        },
+        "right": {
+          "label": "later",
+          "value": "$300",
+          "note": "off each paycheck, if garnished"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Defaulted federal loans can take ==$300== of a $2,000 paycheck.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 38.392
+  }
+}
