@@ -41,7 +41,7 @@
     "fails": []
   },
   "scheduled_at": "2026-12-08T12:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "slides": [
     {
@@ -161,5 +161,6 @@
     "#paycheckbudget",
     "#budgetingtips",
     "#savingmoney"
-  ]
+  ],
+  "cancelled_reason": "replaced (quality upgrade: more visual, bigger stakes)"
 }

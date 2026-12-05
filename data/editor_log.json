@@ -1,36 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "The setup is fine but both options are abstract. Spell them out: 'decide the total now' vs 'find out in January.'",
-      "No stakes. Add what January looks like.",
-      "Keep the options; they're short."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Math checks out ($250 + $75 + $50 + $25 = $400). Say that line out loud as the result.",
-      "'Say you've got $400 for the season' is a weak hook. Lead with the split, or the 'next year' rule.",
-      "Add a 5-minute action naming the screen."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "'Now you can pick this year's number first' is muddled. Show the saving: $500 down to $400 keeps $100.",
-      "'Last year's holiday gifts cost me about $___' reads as a personal result. Phrase it as the reader's number.",
-      "End with an easy question."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.9,
     "pass": false,
     "notes": [
@@ -3450,6 +3420,42 @@
       "The CTA gives two jobs: \"Send this to whoever just said 'it's only $12'\" plus a new rule, \"cancel anything you haven't used in 30 days\". That rule also contradicts the \"keep the two you'd miss\" test used all through the deck. Pick one rule. Use \"Keep 2, cancel 3: $432 a year back\" and delete \"Examples, not advice.\" It sounds like a disclaimer and breaks the calm-sibling voice.",
       "The stakes are modest and the $720 appears three times: cover, big number, split title. Make slide 3 do something new. Show the 5-year total for the same plans ($3,600), or reframe the $432 saved as a concrete item. Then the table's 3-year $1,296 builds on it instead of repeating it. Also cut \"That $12 free trial really costs $144\" from the hook list. It's weak and its math is easy to misread.",
       "Slide 5 (\"Find the repeat charges\") is plain text with an empty math array, so a sound-off viewer gets nothing to see. Turn it into a steps layout with 3 short steps: \"Open your bank app\", \"Search 'subscription' or 'monthly'\", \"Screenshot every repeat\". Also fix checklist item 2, \"Add them up, then x 12\", which holds two actions. Split it, or use \"Total them: $__ x 12\"."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Caption error: 'That's $17 more than paying the fee, and $276 a year if you do it monthly'. $276 is the total spent on filler (12 x $23). The extra cost is $204 (12 x $17), which is what slide 7's body says. Rewrite as: 'That's $17 more than paying the fee, or $204 extra a year if you do it monthly (an example).'",
+      "The hook says it 'cost you $23', but slide 6 says the real extra is $17, because you skip the $6 fee. A sharp reader will catch the gap. Either keep the hook and make slide 4 land the reveal ('$23 filler, $6 fee skipped, $17 net loss'), or switch to the yearly angle: 'Dodging a $6 fee costs $204 a year'. That one is also bigger and more consistent.",
+      "Slide 7's bars compare 'Fees dodged $72' with 'Filler bought $276'. The viewer has to subtract to get $204. Make the bar values $72 saved vs $276 spent, and put '$204 extra' as a big callout line. Better still, give slide 7 its own big_number '$204' so the stakes land in 1 second.",
+      "Slides 5, 6 and 9 all repeat the same $18 vs $35 vs $17 comparison, and the slide 3 receipt and slide 9 table are the same layout. Cut slide 9, or turn it into a new idea: the break-even rule 'If the add-on costs more than the $6 fee, pay the fee'. That would also make the save slide more useful.",
+      "There is no under-10-minute action that names a screen, which the playbook asks for. Change the checklist's generic items ('Check the filler: $23') to: 'Open your cart and find the shipping fee', 'Subtract the fee from the add-on price', 'Add-on costs more than the fee? Pay the fee', 'Only add things already on your list'. Use that last item to cover the case where you needed the item anyway."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the hook says it 'cost you $23', but slide 5 says you 'lost $17', and the caption says '$17 more'. Both figures only hold if the filler is worthless, and no slide says so. Add one line, e.g. 'If you didn't need the item, that's $17 gone', and make the hook match, e.g. 'Free shipping cost you ==$17== today'. If you keep $23, show the $17 comparison on the very next slide.",
+      "The receipt is missing the comparison that makes the point. Add a second column or row: 'Pay the fee: $12 + $6 = $18' against 'Dodge the fee: $12 + $23 = $35'. The gap is $17. Right now the table shows $35 with no baseline, so a sound-off viewer can't see the loss. Strike out the $23 row as the brief's angle asks.",
+      "The rule is weak and partly wrong. 'Add-on over the fee? Pay the fee' is almost always true, so it tells the reader nothing. It also ignores items they would have bought anyway. Replace it with a saveable rule that has a number, e.g. 'Only add what's already on your list. Otherwise pay the $6.' Then fix checklist item 3 ('Add-on costs more? Pay the fee'), which repeats the rule, and item 2 ('Subtract the fee from the add-on'), which is clumsy. Use: 'Ask: would I buy this at full price?'.",
+      "Stakes are modest. $204 a year rests on an unstated assumption that you do this monthly and buy worthless filler. Say so on the bars slide, e.g. 'Say you pad one cart a month'. Then add a cost anchor, e.g. '$204 is a month of groceries for one'. Slides 4 ($23), 5 ($17) and 7 ($204) also stack three big-number beats. Merge slide 7 into the bars slide and cut one repeated number to tighten the flow.",
+      "Copy and flow. Slide 2 is a text-only 'step' slide that restates the cover. Replace it with a one-line dry joke, e.g. 'Free shipping costs $23. Funny how that works.' Or cut it and move the receipt to slide 2. The CTA's 'Examples, not advice.' reads like a legal tag and is two ideas in one slide. Keep the send line and put the rule in the body: 'Not on your list? Pay the $6.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy: I checked every calculation and it holds. $12+$23=$35, $12+$6=$18, gap $17, 12x$23=$276, 12x$6=$72, $276-$72=$204. The one problem is the unsupported claim 'That's about a month of groceries' on the bars slide. It has no baseline and may not be true for the reader. Cut it, or replace it with a dry line that needs no claim, such as 'Say it's filler. That's $204 for stuff you didn't need.'",
+      "Redundancy: the same $12/$23/$6/$17 math appears on slides 2, 3, 4, 6 and 8. The last table slide repeats the versus slide almost line for line. Replace slide 8 with something new, such as a rule card ('Add-on under 3x the fee? Skip it') or a 'what $204 buys' slide. Alternatively make slide 8 a pure screenshot rule: 'Fee $6. Filler $23. Pay the fee.'",
+      "Stakes: $17 on its own is trivial, and the $204 only shows up on slide 5. Pull it into the story earlier, for example a cover sub-line like 'The $23 add-on that turns into $204 a year'. The hook can stay at $17, but name the baseline ('if you padded one cart a month') so the yearly figure doesn't read as invented.",
+      "Usefulness: the checklist is for the next checkout, not something to do in 10 minutes today. Add a one-screen action to the CTA or checklist, for example 'Open your last order email and check for an add-on you didn't need.' The CTA also holds two actions (send it, then pay the $6). Keep the send line only, and move 'Not on your list? Pay the $6' into the rule slide. 'Examples, not advice.' reads like a legal tag, so drop it or move it to the caption.",
+      "Hook and checklist wording: 'cost you $17 today' assumes the reader padded a cart today, and it drifted from the brief's $23 (the $17 net is the more accurate figure). Try 'Free shipping can cost you $17 on a $12 cart'. In the checklist, 'Is it already on my list?' and 'Would I pay full price?' have opposite yes/no polarity, so 'No to both?' is confusing. Rewrite them both as yes/no questions that point the same way: 'On my list already?' and 'Would I buy it at full price?', then 'Not both yes? Pay the $6'."
     ]
   }
 ]

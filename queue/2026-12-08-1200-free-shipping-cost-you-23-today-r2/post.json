@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": "real_cost",
+  "topic": "Free shipping cost you ==$23== today",
+  "angle": "Cart is $12, free shipping starts at $35, so you add a $23 item to dodge a $6 fee. You paid $23 to save $6. Receipt format with the added item struck out.",
+  "hook": "Free shipping cost you ==$23== today",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 91,
+  "hooks": [
+    {
+      "formula": "real_cost",
+      "text": "Free shipping cost you ==$23== today",
+      "score": 91
+    },
+    {
+      "formula": "not_x_its_y",
+      "text": "The $6 fee is ==not== the problem. The add-on is",
+      "score": 78
+    },
+    {
+      "formula": "Negative Command (#2)",
+      "text": "Stop adding $23 to dodge a ==$6== fee",
+      "score": 84
+    },
+    {
+      "formula": "Contrarian Flip (#22)",
+      "text": "Free shipping is ==not== free. It cost $23 today",
+      "score": 80
+    },
+    {
+      "formula": "Head To Head (#17)",
+      "text": "$6 fee vs $23 add-on: the ==checkout== math",
+      "score": 69
+    }
+  ],
+  "caption": "Free shipping cost you $23 today.\nA $12 cart plus a $23 filler item hits $35 and dodges a $6 fee. That's $17 more than paying the fee, and $276 a year if you do it monthly (an example).\nSend this to the friend who pads carts for free shipping.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.1,
+    "hook_words": 6,
+    "numbers": 36,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Caption error: 'That's $17 more than paying the fee, and $276 a year if you do it monthly'. $276 is the total spent on filler (12 x $23). The extra cost is $204 (12 x $17), which is what slide 7's body says. Rewrite as: 'That's $17 more than paying the fee, or $204 extra a year if you do it monthly (an example).'",
+      "The hook says it 'cost you $23', but slide 6 says the real extra is $17, because you skip the $6 fee. A sharp reader will catch the gap. Either keep the hook and make slide 4 land the reveal ('$23 filler, $6 fee skipped, $17 net loss'), or switch to the yearly angle: 'Dodging a $6 fee costs $204 a year'. That one is also bigger and more consistent.",
+      "Slide 7's bars compare 'Fees dodged $72' with 'Filler bought $276'. The viewer has to subtract to get $204. Make the bar values $72 saved vs $276 spent, and put '$204 extra' as a big callout line. Better still, give slide 7 its own big_number '$204' so the stakes land in 1 second.",
+      "Slides 5, 6 and 9 all repeat the same $18 vs $35 vs $17 comparison, and the slide 3 receipt and slide 9 table are the same layout. Cut slide 9, or turn it into a new idea: the break-even rule 'If the add-on costs more than the $6 fee, pay the fee'. That would also make the save slide more useful.",
+      "There is no under-10-minute action that names a screen, which the playbook asks for. Change the checklist's generic items ('Check the filler: $23') to: 'Open your cart and find the shipping fee', 'Subtract the fee from the add-on price', 'Add-on costs more than the fee? Pay the fee', 'Only add things already on your list'. Use that last item to cover the case where you needed the item anyway."
+    ]
+  },
+  "scheduled_at": "2026-12-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 28",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Free shipping cost you ==$23== today",
+      "sub": "A $12 cart, a $6 fee, one bad deal",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Free shipping has a price tag",
+      "body": "Stores set a minimum. You add filler to reach it.",
+      "math": []
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt",
+      "title": "Your cart at checkout",
+      "rows": [
+        [
+          "Your cart",
+          "[-$12]"
+        ],
+        [
+          "Filler item added",
+          "[-$23]"
+        ],
+        [
+          "Shipping (free!)",
+          "$0"
+        ]
+      ],
+      "total": [
+        "Total",
+        "[-$35]"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$23",
+      "title": "spent to dodge a $6 fee"
+    },
+    {
+      "template": "versus",
+      "title": "Same cart, two checkouts",
+      "left": {
+        "label": "pay the fee",
+        "value": "$18",
+        "note": "$12 plus $6 fee"
+      },
+      "right": {
+        "label": "hit the $35",
+        "value": "$35",
+        "note": "$12 plus $23 filler"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "You saved $6, spent $17 more",
+      "body": "",
+      "math": [
+        "Filler item [-$23]",
+        "Fee skipped [+$6]",
+        "= [-$17] extra vs paying the fee"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Once a month, for ==one year==",
+      "items": [
+        [
+          "Fees dodged",
+          "$72"
+        ],
+        [
+          "Filler bought",
+          "$276"
+        ]
+      ],
+      "body": "Example: 12 months, same $23 filler. That's $204 extra."
+    },
+    {
+      "template": "checklist",
+      "title": "Before you hit checkout",
+      "items": [
+        "Check the fee: $6",
+        "Check the filler: $23",
+        "Need it anyway? Add it",
+        "Don't need it? Pay $6"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Free shipping, two ways",
+      "rows": [
+        [
+          "Cart plus $6 fee",
+          "[-$18]"
+        ],
+        [
+          "Cart plus $23 filler",
+          "[-$35]"
+        ]
+      ],
+      "total": [
+        "Extra to dodge $6",
+        "[-$17]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who pads carts for free shipping",
+      "body": "Add-on pricier than the $6 fee? Pay the fee. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits showing a $12 cart with a $23 filler item added to reach a $35 free shipping minimum. It dodges a $6 fee but costs $17 more than paying the fee. Includes a versus comparison of $18 vs $35, a yearly bar comparison of $72 in fees dodged vs $276 in filler items, a checkout checklist and a summary table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}
