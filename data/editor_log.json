@@ -1,53 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Clarity: the line \"Waiting doesn't save $200. It just pushes your $1,000 back 4 weeks.\" reads backwards, because nobody thought waiting saved $200. Write: \"January isn't cleaner. Waiting just pushes your first $1,000 back 4 weeks.\" Use the same wording in the flip visual's fact and in the caption.",
-      "Two actions in the last beat (the playbook says one per beat): \"Tonight, set a $50 weekly transfer. Send this to the friend who says 'I'll start in January.'\" The voiceover should give only the transfer action. Move the send line to the caption, or to a short closing beat after the checklist, and name the screen: \"Open your bank app and set a $50 weekly transfer.\"",
-      "Stakes: $200 is a small number and the $2,600 a year is buried in beat 6. Lead with it or move it up. Example: \"$50 a week is $2,600 a year. Starting Jan 4 costs you $200 of it.\" The current hook also has no baseline for \"$200 ahead\". Try: \"Start now, not Jan 4: you'll be $200 ahead.\"",
-      "Repetition: $200 and 4 x $50 appear in beats 1, 3, 4 and 7, and beat 7 repeats beat 3 line for line. Cut the beat 7 recap and use the time to introduce the $1,000 goal earlier. Beat 2 says \"your $1,000\" with no setup, so add \"Say your goal is $1,000\" in beat 1 or 3.",
-      "Beat 6 (\"$50 x 52 = $2,600\") is a new idea that drifts from \"start before January\". Tie it back: \"Start now and you'll hit $2,600 by next December. Start Jan 4 and you'll have about $2,400.\" That is 48 weeks x $50, the same 4-week gap and a real consequence. Also drop the literal brackets in the receipt values (\"[+$50]\") unless the renderer needs them, and make the beat 1 hook beat show a visual, since it's the cover."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Stakes are the weak point. A $200 head start is small, and beat 6 ($2,600 vs $2,400) is the same $200 gap restated. Make beat 6 a new number or cut it. For example, 'Start now and the $1,000 lands around May 2, not May 30' (20 vs 24 weeks) gives the reader a date they can feel.",
-      "The idea is repeated four times: $200 in beats 1, 3 and 4, then 4 weeks in beats 2 and 5, then $200 again in beat 6. Merge beats 3 and 4 into one 'receipt vs versus' beat. Then use the freed beat for the one thing that is new: the 20 vs 24 weeks, or the savings date.",
-      "The hook has no baseline for the $200. 'Start now, not Jan 4: you'll be ==$200== ahead' doesn't say it's $50 a week. Try 'Start now, not Jan 4: $50 a week is ==$200== ahead'. It's 10 words and the number now has a unit.",
-      "The beat 2 line says 'January's a cleaner start' and then 'January isn't cleaner'. That's the same sentence twice. Change the line to 'Myth: January is a clean start. Math: it's a 4-week delay.' Trim the flip fact on screen to 'January isn't cleaner. It's 4 weeks later.' so it isn't a wall of text.",
-      "The last beat has three checklist items ('Open your bank app', 'Set a $50 weekly transfer', 'Name it head start'). The playbook says one action per beat. Cut it to one action: 'Open your bank app, set $50 weekly.' Then close on a saveable rule with a number, like '$50 a week = $200 a month = $2,600 a year'. Also, your audience is paid monthly, so add 'or $200 a month on payday' as the simple option. In beat 6, 'about $2,400' is exactly $2,400 (48 weeks x $50), so drop 'about'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Beat 1 line: 'That's not the real cost of waiting.' It sets up a bigger cost, but the twist is only April vs May. Cut that sentence. Write: 'Start before January: $50 a week is $200 ahead. Here's what that buys you.' Then pay it off with the April vs May beat.",
-      "Stakes are thin. The whole gap is $200 and one month. Move the yearly figure into the middle and tie it to the delay: 'Waiting 4 weeks at $50 a week leaves $200 unsaved this year.' Or reframe the hook as 'Starting Jan 4 costs you 4 transfers of $50', so the loss feels like something you lose. The final '$2,600 a year' is a separate idea and doesn't match the $200 hook.",
-      "Beat 6 has two actions: 'set $50 weekly' and 'Send this to the friend...'. The playbook says one action per beat. Keep the bank-app action in beat 6 and move the send line to a short closing beat or caption. Also write 'set a $50 weekly auto-transfer' so it names the exact screen action.",
-      "The caption line 'At $50 a week, that's $2,600 a year.' follows the April-to-May sentence, so 'that's' reads as if the delay costs $2,600. Write: 'Saved every week, $50 is $2,600 a year.' In beat 3, '4 transfers by Jan 4' depends on your start day. Say 'about 4 weeks' or name the dates (Dec 6, 13, 20, 27).",
-      "Visuals: beat 1 has no visual, so the hook is plain text. Beats 5 and 6 are both 'count' back to back. Make the hook a big '$200' number card. Turn beat 5 into a small 5-step payday row or a table of $200 x 5 = $1,000. Keep 'count' for the final $2,600. Also the 20 vs 24 bars look almost equal, so add the 'April' and 'May' labels on the bars. Beat 2 repeats the myth in the on-screen text and again in the flip, so trim one."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Visual variety is the main problem. Slides 2 to 6 are all the `step` template with a math block, so the middle reads as five similar text slides. Make slide 5 a bars or split view of the $3,000 (Rent $1,100, Car $450, Food $400, Phone $120, Debt $150, Left $780). Put a `big_number` slide with $780 before the table. Keep `step` only where the math is a true sequence.",
-      "Slide 5 math: '= $1,450 - $670 = $780 left' puts two calculations on one line and breaks one number per line. Replace the three lines with a running balance: 'Food [-$400] = $1,050 left', 'Phone + internet [-$120] = $930 left', 'Debt [-$150] = $780 left'. A sound-off viewer can then follow each subtraction.",
-      "Stakes are soft. $780 a month is not felt until you annualize it. Add one line on the table or the big-number slide, such as '$2,220 a month on bills is $26,640 a year, based on $3,000 take-home.' Alternatively open with the yearly cost, as the playbook suggests. Slide 2 could also say 'Say $3,000 a month, or $36,000 a year, is gone by next payday.'",
-      "The cta line 'friend who's broke by the 20th' sits oddly with an example that leaves $780. Either add the felt gap ('Rent and car alone take $1,550, over half of $3,000') or send it to 'the friend who says they have no idea where it goes'. The $1,550 detail is the strongest hidden-cost number in the deck. It is only in the unused hook 2, so move it into slide 3 or 4.",
-      "The trick slide drops in $50 a week with no tie to the $780. Add a line that connects them: '$50 a week is about $217 a month, so it fits inside the $780.' Also split the cta: keep 'Send this to...' as the title and put the rule of thumb ('$50 a week = $1,000 in 20 weeks') on the table slide, since that is the screenshot slide people save."
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 6.4,
     "pass": false,
@@ -3510,6 +3462,54 @@
       "There's no under-10-minute action that names a screen. The checklist has two moves in one beat (\"Move $150 today\" and \"Move $150 next week\"), which breaks the one-action-per-beat rule. Make the action \"Open your bank app and move $150 to savings now\", and leave next week's move to the caption.",
       "The hook says \"Christmas averages $891\" with no baseline, and \"one survey\" only arrives in beat 2. Try \"One survey: Christmas averages $891. Say your cap is $300.\" Or open with the gap: \"$891 average. Your cap: $300.\"",
       "Stakes and tone are soft. A $591 gap is the best number here, but it only appears mid-reel as a label. Move \"$591 under the average\" into the hook or the on-screen text of beat 1. Add one dry line, like \"The survey doesn't know your rent.\" Replace the flat \"Your call, not a stranger's.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Number mismatch in the last beat. Fix: the line says 'about $50 a week is $1,000 in 20 weeks' but the on-screen text says '$51 a week: $1,000 in 20 weeks', and 20 x $51 is $1,020. Make both say '$51 a week is $1,020 in 20 weeks'. Or round the whole reel to $50 (3 swaps of about $17 = $50, 20 weeks = $1,000). Don't mix $50 and $51. The alt hook '$50 a week is nothing... $2,652 a year' has the same problem, since $2,652 is 52 x $51, not $50.",
+      "An 'unused app' at $17 a week ($884 a year) isn't believable. Apps and subscriptions bill monthly. Change the third swap to something that really costs about $17 a week, such as 'Rideshare home, $17' or 'Coffee runs, 4 x $4.25', or say 'Two $8.50 subscriptions' and show the math. Also, a swapped lunch rarely saves the full $17. Say 'Lunch out $17 vs $0 leftovers' or call them 'cuts' and be honest.",
+      "There is no under-10-minute action. The reel ends on 'send this' and never says where the $51 goes. Add one beat before the CTA: 'Open your bank app and set a $51 auto-transfer every Friday.' It names the screen and is the single action. 'Use your own prices' in beat 3 is a second action, so cut it or move it into the caption.",
+      "Hook '$1,000 in 20 weeks' gives no baseline, which the playbook says to stop. Rewrite it to include the unit: 'Three $17 swaps a week. $1,020 in 20 weeks.' That's 8 words and keeps the contrast. Alternatively, lead with the yearly cost, as the playbook suggests testing: 'Three $17 swaps is $2,652 a year.'",
+      "The send line is weak: 'Send this to the friend who says it's only $17.' It names a person but gives no reason to look smart. Try 'Send this to the friend who says $17 doesn't matter. It's $884 a year.' ($17 x 52 = $884.) Also add a saveable rule with a number, such as 'Rule: three $17 cuts = $1,000 in 20 weeks.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Accuracy check passed. 3 x $17 = $51, and $51 x 20 = $1,020. The growth checkpoints ($255, $510, $765, $1,020) are right, as are $51 x 52 = $2,652 and $17 x 52 = $884. The numbers are consistent across hook, beats and caption.",
+      "Beat 1 has no `visual`, so the cover is text only. Add a simple one, such as three '$17' chips adding up to '$51', or a count visual showing '$1,020' with the label '20 weeks'. A sound-off viewer should see the math in the first second.",
+      "'Swaps' and 'cuts' are used interchangeably. A swap implies you buy something cheaper, but the math assumes you spend $0 on all three. Make the first beat say 'Skip a $17 delivery fee...' and use 'skips' everywhere, or add one dry line: 'Skip them, don't replace them with $12 versions.' This also fixes the quiet accuracy gap.",
+      "The last beat holds a rule, a send prompt and a new number: 'Rule: three $17 cuts, $1,020 in 20 weeks. Send this to the friend who says $17 doesn't matter. It's $884 a year.' The playbook says one idea per beat, and $884 appears nowhere on screen. Trim the voice to: 'Rule: three $17 skips a week is $1,020 in 20 weeks. Send this to the friend who says $17 is nothing.' Keep $884 in the caption, or put it on screen as '$17 x 52 = $884'.",
+      "The twist beat adds $2,652 a year without a baseline in the hook, and it competes with the 20-week goal. Keep it, but tie it to the goal: 'Keep going past week 20 and it's $2,652 in a year.' It also helps stakes. A weekly transfer fits awkwardly with the monthly-paid audience, so add a short caveat like 'Paid monthly? Move $204 on payday.' ($51 x 4 = $204.)"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Beat 5 \"Paid monthly? Move $204 on payday. Set it in your bank app.\" has two actions and a math problem. $51 x 4 is $204, but a year has about 4.33 weeks per month, so $204 x 12 is $2,448, not the $2,652 shown one beat earlier. Fix: \"Open your bank app. Set a $51 weekly auto-transfer.\" If you keep the monthly version, use $221 ($51 x 52 / 12) and say \"about $221 a month\".",
+      "The brief says swaps and the draft says skips. Skipping a lunch means you still eat, which a sharp viewer will notice. In beat 2, make the lunch line \"Lunch out, packed lunch instead\" and add one dry line, e.g. \"Yes, you still eat.\" This also adds the calm, dry-humour line the playbook asks for.",
+      "Beat 2's receipt visual shows \"Ride (12-min walk)\", an invented detail that is not in the voiceover. Either say it aloud (\"a $17 ride home you could walk\") or change the label to \"Ride home\". The bracketed \"[-$17]\" and \"[+$51]\" values look like template leftovers and may render with literal brackets. Use \"-$17\" and \"+$51\".",
+      "The $2,652 a year payoff is the strongest stakes number, but it only arrives in beat 4. The playbook says to lead some hooks with the yearly cost. Test an alternate hook, e.g. \"Three $17 skips a week is $2,652 a year.\" Keep the 20-week $1,020 version as the first-$1,000 promise.",
+      "The final beat's voiceover is overloaded: a rule and a send line in one breath. Split it: \"Rule: 3 x $17 = $51 a week.\" Then: \"Send this to the friend who says $17 is nothing.\" The first-beat text and the last-beat text are also nearly identical, so give the last beat a fresh number such as \"$51 a week = $1,020 by April 26\" or define the rule with a ceiling. The April 26 date appears only in the voiceover and should show on screen."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Accuracy: the packed lunch isn't free. 'Lunch out (packed lunch)' with '-$17' assumes it costs $0. Say a $17 lunch out becomes a $5 packed one, so the saving is $12. Then fix the totals, for example $17 + $12 + $17 = $46 a week, $920 by week 20. Or keep $51 by making the lunch swap $22 vs $5 = $17. Update the hook, math, flip, caption and count visual to match.",
+      "Hook: '==$1,000== in 20 weeks' has no baseline, and the draft's own math gives $1,020. Write 'Three $17 swaps. $1,000 in 20 weeks.' so the viewer sees where the number comes from. If you keep the unit-less version, it's weaker than the $2,652 year-cost hooks the playbook wants tested.",
+      "Last beat: 'Rule: three $17 swaps is $51 a week. $1,020 by April 26 if you start today. Send this to the friend who says $17 is nothing.' This is three ideas in one beat. Cut the date from the voiceover. Make it 'Rule: $17 swaps, three a week, is $1,000 in 20 weeks. Send this to the friend who says $17 is nothing.' The 'if you start today' date also goes stale if the reel is watched later, so drop April 26 or write 'if you start Dec 7' on screen only.",
+      "Receipt visual: every row reads '-$17' under 'cut' and the total reads '+$51'. A sound-off viewer sees minus signs and a plus total and gets confused. Show each row as '$17 saved' or '+$17', with the total as '+$51 a week'.",
+      "Beat 5 asks for two things: open the app and set a transfer. It's one task, but the voice says 'Open your bank app. Set a $51 weekly auto-transfer.' and the checklist repeats it as three items. Trim the checklist to 'Open bank app' and 'Auto-transfer $51 weekly' so it isn't read as three actions. Also add a dry line to the 'twist' beat, such as 'Small, but it adds up' or 'The latte was never the villain', for the calm-sibling voice."
     ]
   }
 ]

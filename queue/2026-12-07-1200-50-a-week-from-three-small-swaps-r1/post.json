@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-07",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "notebook",
+  "hook_formula": 13,
+  "topic": "$50 a week from three small swaps",
+  "angle": "Three $17 swaps a week (a delivery fee, a lunch, an app) is $51, so $1,000 takes about 20 weeks. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "Three $17 skips a week. ==$1,020== in 20 weeks.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Three $17 skips a week. ==$1,020== in 20 weeks.",
+      "score": 86
+    },
+    {
+      "formula": 12,
+      "text": "\"$51 a week is nothing.\" It's ==$2,652== a year.",
+      "score": 79
+    },
+    {
+      "formula": 10,
+      "text": "Broke by the 20th? Try ==$51== a week",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop waiting for a raise to save ==$1,020==",
+      "score": 70
+    },
+    {
+      "formula": 17,
+      "text": "Three $17 skips vs one ==big== cut: the math",
+      "score": 64
+    }
+  ],
+  "caption": "Three $17 skips a week. $1,020 in 20 weeks.\nA delivery fee, a lunch out and a ride home at $17 each is $51 a week. Skip all three and week 20 is $1,020. Keep going and a year is $2,652. Even one $17 skip is $884 a year.\nSend this to the friend who says $17 is nothing.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 9,
+    "numbers": 22,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 9,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 5 \"Paid monthly? Move $204 on payday. Set it in your bank app.\" has two actions and a math problem. $51 x 4 is $204, but a year has about 4.33 weeks per month, so $204 x 12 is $2,448, not the $2,652 shown one beat earlier. Fix: \"Open your bank app. Set a $51 weekly auto-transfer.\" If you keep the monthly version, use $221 ($51 x 52 / 12) and say \"about $221 a month\".",
+      "The brief says swaps and the draft says skips. Skipping a lunch means you still eat, which a sharp viewer will notice. In beat 2, make the lunch line \"Lunch out, packed lunch instead\" and add one dry line, e.g. \"Yes, you still eat.\" This also adds the calm, dry-humour line the playbook asks for.",
+      "Beat 2's receipt visual shows \"Ride (12-min walk)\", an invented detail that is not in the voiceover. Either say it aloud (\"a $17 ride home you could walk\") or change the label to \"Ride home\". The bracketed \"[-$17]\" and \"[+$51]\" values look like template leftovers and may render with literal brackets. Use \"-$17\" and \"+$51\".",
+      "The $2,652 a year payoff is the strongest stakes number, but it only arrives in beat 4. The playbook says to lead some hooks with the yearly cost. Test an alternate hook, e.g. \"Three $17 skips a week is $2,652 a year.\" Keep the 20-week $1,020 version as the first-$1,000 promise.",
+      "The final beat's voiceover is overloaded: a rule and a send line in one breath. Split it: \"Rule: 3 x $17 = $51 a week.\" Then: \"Send this to the friend who says $17 is nothing.\" The first-beat text and the last-beat text are also nearly identical, so give the last beat a fresh number such as \"$51 a week = $1,020 by April 26\" or define the rule with a ceiling. The April 26 date appears only in the voiceover and should show on screen."
+    ]
+  },
+  "scheduled_at": "2026-12-07T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 23",
+  "beats": [
+    {
+      "line": "Three $17 skips a week. $1,020 in 20 weeks.",
+      "text": "Three $17 skips a week. ==$1,020== in 20 weeks.",
+      "label": "the plan",
+      "visual": {
+        "type": "count",
+        "number": "$1,020",
+        "label": "in ==20 weeks== from three $17 skips"
+      },
+      "cta": false
+    },
+    {
+      "line": "Skip a $17 delivery fee, a $17 lunch out, a $17 ride home. Skip them, don't swap in $12 versions.",
+      "text": "Three ==$17== skips, not swaps",
+      "label": "the skips",
+      "visual": {
+        "type": "receipt",
+        "title": "Three ==$17== skips",
+        "items": [
+          [
+            "Delivery fee",
+            "[-$17]",
+            "cut"
+          ],
+          [
+            "Lunch out",
+            "[-$17]",
+            "cut"
+          ],
+          [
+            "Ride (12-min walk)",
+            "[-$17]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Back to you",
+          "[+$51]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Three times $17 is $51 a week. Week 10, $510. Week 20, $1,020. From December 7, that's April 26.",
+      "text": "3 x $17 = ==$51== a week",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "==$51== a week, kept",
+        "items": [
+          [
+            "Wk 5",
+            "$255"
+          ],
+          [
+            "Wk 10",
+            "$510"
+          ],
+          [
+            "Wk 15",
+            "$765"
+          ],
+          [
+            "Wk 20",
+            "$1,020"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep going past week 20 and it's $2,652 in a year.",
+      "text": "Same $51 is ==$2,652== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "$51 a week is too small to matter",
+        "fact": "A full year of it is ==$2,652==",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid monthly? Move $204 on payday. Set it in your bank app.",
+      "text": "Paid monthly? ==$204== on payday",
+      "label": "do this now",
+      "visual": {
+        "type": "count",
+        "number": "$204",
+        "label": "moved on ==payday== ($51 x 4)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: three $17 skips a week is $1,020 in 20 weeks. Send this to the friend who says $17 is nothing.",
+      "text": "Three $17 skips = ==$1,020==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "The rule",
+        "items": [
+          "3 skips x $17",
+          "= $51 a week",
+          "= $1,020 in 20 weeks"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Three $17 skips a week. ==$1,020== in 20 weeks.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 43.661
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T14:00:00-05:00",
+    "status": "queued"
+  }
+}
