@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-09",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "What your first $1,000 actually covers",
+  "angle": "Receipt of a bad month: car repair $400 + vet visit $350 + phone screen $250 = $1,000. Makes the goal feel real, not boring. Send to the friend with no emergency fund.",
+  "hook": "One bad month costs ==$1,000==. Here's the receipt.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "One bad month costs ==$1,000==. Here's the receipt.",
+      "score": 86
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to save ==$1,000== for boring stuff",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "A $1,000 fund is ==not== a vacation fund",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what ==$1,000== is for",
+      "score": 68
+    },
+    {
+      "formula": 13,
+      "text": "$0 saved to ==$1,000== in 20 weeks",
+      "score": 66
+    }
+  ],
+  "caption": "One bad month costs $1,000. Here's the receipt.\nCar repair $400, vet visit $350, phone screen $250. With no cushion, a card at an example 25% APR adds about $250 in a year. Say you've got $50 a week to spare: you're at $1,000 in 20 weeks.\nSend this to the friend with no emergency fund.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 96,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 13,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 8,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 9
+    },
+    "notes": [
+      "Accuracy, beat 3: 'Leave the $1,000 for a year and you owe about $1,250' only works as simple interest with no payments. Card interest compounds monthly, so 25% APR is closer to $1,282. Either write 'at least $250 in interest' or 'about $280', and change the versus card, on-screen text and caption to match. 'No cushion costs $250 extra' states it as fact, so make it 'Could cost $250+ extra'.",
+      "Accuracy and framing, beats 1 and 6: 'One bad month costs $1,000' reads as a universal fact. The brief's angle is a hypothetical. Change the hook to 'Say one bad month hits $1,000. Here's the receipt.' or 'A bad month can cost $1,000'. That also fits the playbook's hypothetical framing. Use the same wording in the caption and the final beat.",
+      "Clarity, beat 3: the line packs three ideas (no cushion goes on a card, what APR means, the yearly math) into one voiceover beat. The playbook says one idea per beat. Cut it to: 'No cushion? It goes on a card. At 25% APR, that's $250 in interest if you carry it a year.' Keep 'APR' defined, but shorter, e.g. 'APR is the yearly interest rate.'",
+      "Rule of thumb, beat 6: 'Rule: one bad month is $1,000' isn't something a reader can reuse. Replace it with a saveable rule with a number, such as 'First goal: $1,000. That's $50 a week for 20 weeks.' Change the on-screen text to match. It also fixes the weak 'Bad month = $1,000. $50 a week.' text.",
+      "Stakes and hook: $1,000 against a $1,000 bill isn't a big gap. Strengthen the cost reveal by showing what the bad month does without a cushion, e.g. 'then $250 in card interest on top, $1,250 total'. Also the draft hook differs from the brief's formula 20 and hook line. That's fine because it's stronger, but check it isn't the same hook pattern as yesterday's post. The final beat also leaves out the account's 'Follow for one money page a day' line, so add it to the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-09T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 36",
+  "beats": [
+    {
+      "line": "One bad month costs $1,000. Here's the receipt.",
+      "text": "One bad month costs ==$1,000==. Here's the receipt.",
+      "label": "bad month",
+      "visual": {
+        "type": "flip",
+        "myth": "$1,000 is a boring goal",
+        "fact": "$1,000 = 3 surprises in one bad month",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Car repair, $400. Vet visit, $350. Phone screen, $250. That's $1,000. Not one splurge.",
+      "text": "Three surprises, zero splurges",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "One ==bad month==",
+        "items": [
+          [
+            "Car repair",
+            "[-$400]"
+          ],
+          [
+            "Vet visit",
+            "[-$350]"
+          ],
+          [
+            "Phone screen",
+            "[-$250]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$1,000]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "No cushion? It lands on a card. Say your card charges 25% APR, the yearly interest rate. Leave the $1,000 for a year and you owe about $1,250.",
+      "text": "No cushion costs ==$250== extra",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no cushion",
+          "value": "+$250",
+          "note": "interest in a year, example"
+        },
+        "right": {
+          "label": "with cushion",
+          "value": "$0",
+          "note": "fund pays it, no interest"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you've got $50 a week to spare. That's $1,000 in 20 weeks.",
+      "text": "$50 a week gets there",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "$50 a week, ==20 weeks==",
+        "items": [
+          [
+            "wk 5",
+            "$250"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 15",
+            "$750"
+          ],
+          [
+            "wk 20",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app. Tap Transfers, set $50 weekly. Ten minutes.",
+      "text": "Set it once tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Tap Transfers",
+          "Set $50 weekly"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: one bad month is $1,000. Send this to the friend with no emergency fund.",
+      "text": "Bad month = ==$1,000==. $50 a week.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "one ==bad month==, 20 weeks of $50"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "One bad month costs ==$1,000==. Here's the receipt.",
+  "cover_sub": "the receipt of one bad month",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.251
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T20:30:00-05:00",
+    "status": "queued"
+  }
+}
