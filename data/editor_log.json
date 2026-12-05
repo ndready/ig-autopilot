@@ -4,46 +4,6 @@
     "overall": 6.6,
     "pass": false,
     "notes": [
-      "The gap is never stated. Write 'That's $50 over.' ($90 - $40).",
-      "The two options miss the most realistic move: go and trim next week. Add it as a third option.",
-      "'What's the move?' is fine, but the $ gap should be in line one."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Forgotten subscriptions are the 100th tip in this niche. The math is right, but nothing here is fresh.",
-      "Add a send line: 'Send this to the friend who says it's only $10.'",
-      "Say what the $396 is: money for things you don't use."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "The fill-in-the-blank opener is flat. Open with the $ figure: 'Say you pay $12 a month for something you never use.'",
-      "'Say it's $12. That's $144 a year.' reads as an afterthought. Put the yearly total next to the monthly price.",
-      "End with something answerable in one word."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.4,
-    "pass": false,
-    "notes": [
-      "'A budget you check once a week beats one you check never' is obvious and has no number. Lead with a concrete ritual.",
-      "Say what to look at. 'Bank app, 5 minutes' is vague; name the one number: what's left until payday.",
-      "Add a reminder action, like setting a Friday alarm."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
       "The math is right, but the saving's yearly stakes are missing. Add '$500 a month is $6,000 a year.'",
       "'Rate this split' is a good prompt, but put the split in line one so the thumb sees it.",
       "Rent can run over 50% for many people. Add 'Adjust the halves to your life' so the split reads as an example."
@@ -3428,6 +3388,54 @@
       "Clarity: beat 4's voiceover packs four things into one line: end date, the APR definition, the interest, and the weekly math. Split it. Beat 4: 'Say it's a 24% card. That's the yearly rate. Twelve weeks adds about $11.' Let the receipt carry $419 / 12. Say plainly that 24% is an assumed rate, not the reader's rate, and tell them to swap in their own.",
       "Stakes and flow: the survey beat (44% / 56%) delays the habit. The 56% is just the complement of 44%, and it may include 'unsure' answers. Cut the bars beat or fold the stat into beat 1. Then spend the freed beat on a bigger number. The 20-week trade only costs $8 more, which is trivial, so say so honestly or frame it as '$35 vs $21 a week, you pick'. Show the cost of drifting: $8 a month, about $96 a year if it sits on the card.",
       "Ending: the last beat has two jobs, the rule and the send prompt, and there's no action for today. Playbook: one action per beat, ideally an under-10-minute action naming a screen. Add 'Open your bank app and set a $35 weekly auto-transfer.' Make the rule line 'End date first, then divide.' Make the send line specific: 'Send this to the friend who says they'll deal with it in January.' Also fix '$419 / 12 = about $35' on screen, which has no unit. Use '$419 / 12 weeks = $35 a week'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Usefulness: the reel never gives a under-10-minute action. The only ask is 'Send this...'. Add one beat before the send line: 'Open your bank app and list each bill with its due date.' Name the screen and keep it to one action.",
+      "The last beat does too much: a rule, a new number ($27 vs $80) and a send ask. Playbook says one action per beat. Split it. Beat A: '$800 / 30 days = $27 a day.' Beat B: the send line.",
+      "The '$80' in 'a day, not $80' is never explained. $80 only works as $2,400 / 30 days, and nowhere does the reel say that. Add it to the reveal: '$2,400 / 30 = $80. Looks fine. It's not.' Otherwise a sound-off viewer sees a number from nowhere.",
+      "Remember line 'Bills first, then divide' has no number, but the playbook wants a saveable rule with one. Use 'Pay bills first. Divide what's left by 30.' Or 'Real daily number = (pay - bills) / 30.' That gives a save-worthy formula on screen.",
+      "Stakes and angle: the brief says 'which days drain the account', but the list is just five bills and the reel never shows the drain. Make the stakes bigger by showing $1,600 of bills in the first 15 days, or by saying you're out of money for the last 10 days of every month. That is 120 days a year with $0. The quiz and the reveal also repeat the same question on two beats. Merge them, or make the reveal show a bar draining day by day, to free a beat for the action."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook: \"This list shows why you're broke by the 20th.\" has no number and refers to a list the viewer hasn't seen. Try \"Paid $2,400 on the 1st? Broke by the 20th.\" It keeps the 20th, adds a figure and a baseline, and needs no list.",
+      "The idea drifts. The angle is to see which days drain the account, but beats 3-4 switch to a daily-spend number. Pick one. Either keep the list and name the heaviest day (\"$1,100 leaves on the 1st\"), or retitle the post around the $27 a day. Add a line to the checklist like \"Circle your biggest day\" so the action matches the angle.",
+      "Beat 3 jumps from $1,600 to $800 without showing the subtraction. Add a math line: \"$2,400 - $1,600 = $800 left\", then \"$800 / 30 = $27 a day\". Sound-off viewers should be able to follow every step. Also add units, like \"$80 a day looks fine\".",
+      "Beat 4 uses \"$40 a day\" with no reason. Say \"You see $80 and spend $40, because it feels safe.\" Then raise the stakes: $40 - $27 = $13 over a day, $13 x 30 = $390, about $400 a month on a card, or $4,800 a year. That is bigger and more honest than \"120 days a year\". The bars title says \"120 days a year\" but the bars show one month (30/20/10), which is inconsistent. Show the month, or add \"x 12\" explicitly.",
+      "One action per beat. Beat 5 says \"Open your bank app. List each bill with its due date.\" Make it one: \"Open your bank app and list bills by due date.\" The last beat has three actions (pay bills first, divide by 30, send this). Keep the rule \"(pay - bills) / 30\" and the named send line, and cut \"Pay bills first\". Also define \"card minimum\" on the receipt, e.g. \"15th Card minimum payment\", since the term is unexplained."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Beat 4 (the twist) is overloaded. 'You see $80 a day and spend $40. $800 lasts 20 days. There's your 20th. That's $13 over: $390 a month, $4,680 a year.' crams five ideas into one beat. Split it into two beats: (1) '$80 looks spendable, but only $27 is' and (2) 'Spend $40 a day and $800 runs out on day 20.' Then give the yearly figure its own on-screen number.",
+      "The reel runs two ideas: bills by due date, and the daily-spend number. The brief angle was 'see which days drain the account', but the draft never says which day drains it. Either add one line ('The 1st takes $1,100, that's 46% of your pay in one day') or cut the list focus and call the post 'your real daily number'. Right now the 'Circle your biggest day' step has no payoff.",
+      "Beat 5 breaks the one-action rule. The voice says one action, but the checklist shows 3 ('Open your bank app', 'List bills by due date', 'Circle your biggest day'). Cut it to one step: 'Open your bank app and list bills by due date.' Cut or merge the other two. The last beat also holds both a formula and a send prompt. Keep the formula on screen and say the send line only in the voice and caption.",
+      "The hook list contains a wrong claim. 'Nobody tells you $2,400 is really $27 a day' is false: $2,400 is $80 a day, and $27 is the $800 left after bills. Fix it to 'Your $2,400 is really $27 a day after bills', or drop it. Also drop 'Do this before payday or repeat the 20th' (score 62). It's vague and gives no number.",
+      "The numbers are mostly consistent but have two small gaps. $800 / 30 is $26.67, so $13 over times 30 gives $390 where the unrounded math gives $400. Add 'about' before $27 and $4,680. Also say 'take-home' on the first line ('Paid $2,400 take-home on the 1st'), and say once that the $800 must also cover food and gas, so the $27 reads as an honest limit. Because the $40 spend is hypothetical, write 'Say you spend $40' so it doesn't read as a made-up result."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "The hook and the angle don't match. The hook says the bills list explains being broke by the 20th. The math says the cause is spending $40 a day against a $27 limit. Fix by making the list do the work: add a beat showing $1,380 (58% of pay) leaves by the 3rd, so the list really does show which days drain the account. Then the $27 limit follows from it.",
+      "The last beat has two actions: 'Open your bank app and list bills by due date. Send this to the friend who's broke by the 20th.' The playbook says one action per beat. Make the spoken beat 'Open your bank app and list every bill by due date.' Keep the send line in the caption. Alternatively, move it to a short final line with its own reason: 'Send this to the friend who says payday money is gone by the 20th.'",
+      "The bars beat is muddy. 'Pay / 30 days $80' compares $2,400 over 30 days to $800 over 30 days, and the reader has to work out why. Relabel the bars 'Pay a day, before bills: $80' and 'Left after bills, a day: $27'. 'Safe limit' also sounds like advice. Use 'Real daily limit'.",
+      "'$4,800 a year over' needs a plain-language anchor. You can't be over by $400 a month without a credit card or an overdraft. Say it: 'Spend $40 a day and you're $400 short each month. On a card, that's $4,800 a year.' It makes the stakes concrete and ties to the buy-now-pay-later pain.",
+      "Visual variety slips at the end. Beats 5 and 6 both use the 'count' visual, and beat 1 has no visual. Put a split or checklist visual on the final beat, such as a 3-line rule card: 'Bills by date / Pay minus bills / Divide by 30'. Give the hook beat a visual too, like the receipt header or a calendar with the 1st and 20th marked. Also, the on-screen text '(Pay - bills) / 30' is hard to read as a rule. Write 'Left after bills ÷ 30 = your day'."
     ]
   }
 ]

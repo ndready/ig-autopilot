@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-08",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": 10,
+  "topic": "Bills-by-date list",
+  "angle": "List every bill by due date to see which days drain the account. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Paid ==$2,400== on the 1st? Broke by the 20th.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Paid ==$2,400== on the 1st? Broke by the 20th.",
+      "score": 84
+    },
+    {
+      "formula": 6,
+      "text": "Your ==$1,600== in bills, line by line",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $2,400 is really ==$27== a day",
+      "score": 74
+    },
+    {
+      "formula": 22,
+      "text": "Your balance lies. ==$80== a day is really $27",
+      "score": 77
+    },
+    {
+      "formula": 19,
+      "text": "Do this before ==payday== or repeat the 20th",
+      "score": 62
+    }
+  ],
+  "caption": "Paid $2,400 on the 1st? Broke by the 20th.\nSay bills take $1,600 and leave $800. That's $27 a day. Spend $40 instead and you're $13 over daily, $4,680 a year.\nSend this to the friend who's broke by the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.7,
+    "hook_words": 9,
+    "numbers": 23,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 4 (the twist) is overloaded. 'You see $80 a day and spend $40. $800 lasts 20 days. There's your 20th. That's $13 over: $390 a month, $4,680 a year.' crams five ideas into one beat. Split it into two beats: (1) '$80 looks spendable, but only $27 is' and (2) 'Spend $40 a day and $800 runs out on day 20.' Then give the yearly figure its own on-screen number.",
+      "The reel runs two ideas: bills by due date, and the daily-spend number. The brief angle was 'see which days drain the account', but the draft never says which day drains it. Either add one line ('The 1st takes $1,100, that's 46% of your pay in one day') or cut the list focus and call the post 'your real daily number'. Right now the 'Circle your biggest day' step has no payoff.",
+      "Beat 5 breaks the one-action rule. The voice says one action, but the checklist shows 3 ('Open your bank app', 'List bills by due date', 'Circle your biggest day'). Cut it to one step: 'Open your bank app and list bills by due date.' Cut or merge the other two. The last beat also holds both a formula and a send prompt. Keep the formula on screen and say the send line only in the voice and caption.",
+      "The hook list contains a wrong claim. 'Nobody tells you $2,400 is really $27 a day' is false: $2,400 is $80 a day, and $27 is the $800 left after bills. Fix it to 'Your $2,400 is really $27 a day after bills', or drop it. Also drop 'Do this before payday or repeat the 20th' (score 62). It's vague and gives no number.",
+      "The numbers are mostly consistent but have two small gaps. $800 / 30 is $26.67, so $13 over times 30 gives $390 where the unrounded math gives $400. Add 'about' before $27 and $4,680. Also say 'take-home' on the first line ('Paid $2,400 take-home on the 1st'), and say once that the $800 must also cover food and gas, so the $27 reads as an honest limit. Because the $40 spend is hypothetical, write 'Say you spend $40' so it doesn't read as a made-up result.",
+      "The bars visual labels are confusing. 'Looks like $80 / You spend $40 / Real limit $27' mixes a perception, a behavior and a limit. Relabel them 'Pay / 30 days: $80', 'You spend: $40', 'Safe limit: $27', and keep the $4,680 as the big number in the caption or the next beat so the stakes land visually."
+    ]
+  },
+  "scheduled_at": "2026-12-08T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "lime",
+  "page": "page 27",
+  "beats": [
+    {
+      "line": "Paid $2,400 on the 1st? Broke by the 20th.",
+      "text": "Paid ==$2,400== on the 1st? Broke by the 20th.",
+      "label": "paycheck math",
+      "cta": false
+    },
+    {
+      "line": "Rent leaves the 1st: $1,100. Then car, phone, insurance, card minimum payment. $1,600 gone by the 15th.",
+      "text": "==$1,100== leaves on the 1st",
+      "label": "the list",
+      "visual": {
+        "type": "receipt",
+        "title": "Bills by ==due date==",
+        "items": [
+          [
+            "1st Rent",
+            "[-$1,100]"
+          ],
+          [
+            "3rd Car payment",
+            "[-$280]"
+          ],
+          [
+            "8th Phone",
+            "[-$65]"
+          ],
+          [
+            "12th Insurance",
+            "[-$95]"
+          ],
+          [
+            "15th Card minimum payment",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "Gone by the 15th",
+          "[-$1,600]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$2,400 minus $1,600 leaves $800. Over 30 days, that's $27 a day.",
+      "text": "$800 / 30 days = ==$27== a day",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "$2,400 - $1,600 = ==$800== left",
+        "items": [
+          [
+            "Bills",
+            "$1,600"
+          ],
+          [
+            "Left to spend",
+            "$800"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You see $80 a day and spend $40. $800 lasts 20 days. There's your 20th. That's $13 over: $390 a month, $4,680 a year.",
+      "text": "==$4,680== a year over",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "$13 over a day, ==$4,680== a year",
+        "items": [
+          [
+            "Looks like",
+            "$80"
+          ],
+          [
+            "You spend",
+            "$40"
+          ],
+          [
+            "Real limit",
+            "$27"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and list bills by due date.",
+      "text": "List bills by ==due date==",
+      "label": "under 10 minutes",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "List bills by due date",
+          "Circle your biggest day"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Your number: $27 a day. Pay minus bills, divided by 30. Send this to the friend who's broke by the 20th.",
+      "text": "(Pay - bills) / ==30==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$27",
+        "label": "a day: (pay - bills) / ==30=="
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Paid ==$2,400== on the 1st? Broke by the 20th.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.496
+  }
+}
