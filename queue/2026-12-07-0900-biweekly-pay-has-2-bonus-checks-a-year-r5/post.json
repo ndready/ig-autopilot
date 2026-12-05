@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-07",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "notebook",
+  "hook_formula": 6,
+  "topic": "Biweekly pay has ==2 bonus checks== a year",
+  "angle": "Biweekly means 26 paychecks, but bills come 12 times. Size bills to 24 checks and the 2 extra on a $1,500 check are $3,000. Give them a job before they vanish. Notebook, send to the friend paid every other Friday.",
+  "hook": "Biweekly pay has ==2 bonus checks== a year",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r5",
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Biweekly pay has ==2 bonus checks== a year",
+      "score": 85
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Paid every other Friday? ==Watch== this.",
+      "score": 76
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you biweekly pay hides ==$3,000==",
+      "score": 78
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop budgeting biweekly pay like it's ==12== checks",
+      "score": 72
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "==26== paychecks vs 12 bill days: the gap",
+      "score": 74
+    }
+  ],
+  "caption": "Biweekly pay has 2 bonus checks a year.\nSize bills to 24 checks and the 2 extra on a $1,500 check are $3,000. Give them a job before they vanish.\nSend this to the friend paid every other Friday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 8,
+    "numbers": 12,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 8,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Usefulness: no action for today. The reel ends on a recap plus the send line. Add one under-10-minute action that names a screen, and cut the recap that repeats the hook. Example: 'Open your calendar and circle the 2 months with 3 paydays. Move that check to savings the day it lands.' This also tells the viewer when the bonus checks actually arrive.",
+      "Accuracy and clarity, beat 3: 'Size bills to 24 checks and they're $36,000. You'll get $39,000.' This reads as if bills cost $36,000, and 'size to 24 checks' isn't explained. Write: 'Say you take home $1,500 every other Friday. Plan your bills on 24 checks: $36,000. You'll actually get 26 checks: $39,000.' Add 'take-home' so the $1,500 has a baseline. Also say once that the example assumes bills use all 24 checks, so the $3,000 is only extra if that's true.",
+      "Hook: 'Biweekly pay has 2 bonus checks a year' has no unit or baseline, which the playbook says to stop doing. Try the yearly-cost lead: '$1,500 biweekly checks hide $3,000 a year.' If you keep the current hook, put '$3,000 on a $1,500 check' on the cover sub-line. 'Bonus' can also read as extra money from the boss, so the beat 1 line should say 'extra checks, not extra pay'.",
+      "Beat 5 holds three jobs for the money: $2,000, $500 and $500. The playbook says one action per beat. Cut to one clear job, such as '$2,000 to an emergency fund, first', and keep the treat as the dry-humour line. Spell out 'buy-now-pay-later' once, and drop the BNPL abbreviation on screen. Make the split read as an example ('Say you split it...') so it doesn't sound like advice.",
+      "Shareability and saves: add a saveable rule with a number, such as 'Plan bills on 24 checks. The other 2 are yours to assign.' Use it as the on-screen text of the last beat instead of '2 extra checks = $3,000'. Keep 'Send this to the friend paid every other Friday', and add the reason: 'so they stop wondering where $3,000 went.'"
+    ]
+  },
+  "scheduled_at": "2026-12-07T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 21",
+  "beats": [
+    {
+      "line": "Biweekly pay has two bonus checks a year. Here's where they hide.",
+      "text": "Biweekly pay has ==2 bonus checks== a year",
+      "label": "paycheck math",
+      "cta": false
+    },
+    {
+      "line": "Paid every other Friday? That's 26 paychecks. But your bills only show up 12 times.",
+      "text": "26 checks, 12 bill days",
+      "label": "the catch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "paychecks",
+          "value": "26",
+          "note": "every other Friday"
+        },
+        "right": {
+          "label": "bill days",
+          "value": "12",
+          "note": "once a month"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say your check is $1,500. Size bills to 24 checks and they're $36,000. You'll get $39,000.",
+      "text": "Bills fit in ==24== checks",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "Bills vs ==26== checks a year",
+        "items": [
+          [
+            "Bills, 24 checks",
+            "$36,000"
+          ],
+          [
+            "All 26 checks",
+            "$39,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The gap is $3,000. It won't feel extra. It just leaks into takeout and Target runs.",
+      "text": "The gap: ==$3,000==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$3,000",
+        "label": "from 2 extra ==$1,500== checks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Give it a job first. $2,000 to an emergency fund, $500 on buy-now-pay-later, and a $500 little treat.",
+      "text": "Give the $3,000 a job",
+      "label": "the job",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$3,000== gets a job",
+        "items": [
+          [
+            "Emergency fund",
+            "$2,000"
+          ],
+          [
+            "Pay down BNPL",
+            "$500"
+          ],
+          [
+            "Little treat",
+            "$500"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Two extra $1,500 checks is $3,000. Send this to the friend paid every other Friday.",
+      "text": "2 extra checks = ==$3,000==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Biweekly pay has ==2 bonus checks== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.525
+  }
+}
