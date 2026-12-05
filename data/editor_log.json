@@ -1,36 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "$120 is too small to feel. Use a $600 yearly bill: $50 a month.",
-      "'About $2 a week' rounds down; $120 / 52 is $2.31. Use the monthly figure.",
-      "'Yearly bill that surprises me' is good; say what to do: set up a monthly transfer."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "'Renewal $120' is unclear. Name it: 'registration renewal'.",
-      "Say these are yearly bills so the reader knows $816 is a year.",
-      "$816 / 52 is $15.69, so $16 a week covers it. Good."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.5,
-    "pass": false,
-    "notes": [
-      "'Highest rate first saves more' has no numbers and could read as debt advice. Show the interest on each card instead.",
-      "'Pick the one you'll still use in March' is unclear. Cut it.",
-      "Define APR in plain words the first time it appears."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.1,
     "pass": false,
     "notes": [
@@ -3444,6 +3414,42 @@
       "Stakes: the biggest number is the 11 broke days, and it carries a shaky yearly total. Try a dollar or weekly stake instead: '$70 a day is $490 a week. You only have $350 a week.' That is a $140 weekly gap and it's accurate. It matches the brief's $350 a week and gives the video a real number to stand on.",
       "Hypothetical framing and clarity: beat 1 states 'Paid on the 1st, $1,400 left after bills' as if it's the viewer's situation. Open with 'Say you're paid on the 1st and have $1,400 left after bills.' Also, the title 'timing problem' doesn't match the content, which is a pace problem. Either say 'It's a pace problem, not a timing problem' or move the 'timing' hook out of the main cover. Rename 'Plan A / Plan B' to '$45 a day' and '$70 a day' so the viewer doesn't have to hold the labels.",
       "Visual and CTA: 3 of 6 beats are 'count' (beats 1, 4 and 6). Turn beat 4 into a 'bars' or 'table' visual, such as a 31-day strip where days 1-20 are filled and days 21-31 are empty. That shows the idea faster than a number. The last beat packs the $45 rule, the 'Same paycheck. Different pace.' line and the send CTA into one beat. Keep the rule on screen and make the send line the spoken CTA only. For the closing rule of thumb, add a saveable number: 'Left after bills / 31 = your daily number.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Stakes: $720 a year is fine, but the payoff is buried. Tie the $432 back to the account promise. On the table or CTA slide, add a line like '$432 back = almost half your first $1,000'. Move that to the payoff slide so it lands harder than the $720 cost.",
+      "Repetition: $720 appears on the cover, big, versus, math, bars and table slides. The big, versus and math slides all say the same thing. Cut the 'versus' slide (monthly vs yearly) and use the slot for the missing how-to: 'Search your bank app for charges that repeat monthly. Check the last 3 months.' Finding the forgotten ones is the hard part, and the draft skips it.",
+      "One action per slide: the checklist item 'Open your bank app, list them' is two actions. Write 'Open your bank app' as step one and 'Write down every repeat charge' as step two. Also make the checklist work for any reader, not just five at $12: 'Add up the monthly total' and 'Cancel anything you wouldn't miss'. Keep the $12 example for the math slide.",
+      "Redundant end slides: the checklist and the table back to back both restate the math. Drop the table, or turn it into the payoff slide: '$720 now, $288 after, $432 back'. Right now both slides are 'do this' lists with the same figures, which weakens the screenshot-and-save slide.",
+      "Voice and CTA: there's no dry-humour line and no 'Follow for one money page a day' anywhere. Add one calm line, e.g. slide 2: 'Nobody remembers signing up. The card does.' Add the follow line to the caption and the CTA body. Also fix the cover sub 'Add them up before you swipe', which is vague. Use 'Five charges. One honest total.' Strip the literal [-$12] bracket markup if the renderer doesn't convert it."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Slide 8 title: \"$432 back is almost half your first $1,000\". $432 is 43%, so \"almost half\" oversells it. Write \"$432 a year back is 43% of your first $1,000\", or \"$432 back. Add one more cancel and you're past half.\"",
+      "Slides 5, 6 and 8 all show the same $720 vs $288 comparison (bars, math, table). Cut or merge one. Replace the table with a different payoff: \"$432 a year back = $36 a month, so about 12 months to reach $432\" or a 3-year view of $1,296. That also raises the stakes.",
+      "The \"keep the two you'd miss\" step lives only in the math slide. Add it to the checklist as its own item, \"Circle the 2 you'd miss\", so the sequence is list, total, choose, cancel. Right now the checklist skips the choose step.",
+      "Slide 4 body gives two actions in one beat: \"Search your bank app for charges that repeat monthly. Check the last 3 months.\" Keep one: \"Search your bank app for charges that repeat monthly.\" Also slide 2's \"Nobody remembers signing up. The card does.\" is a vague claim. Swap it for hypothetical framing and one dry line, like \"Say you've got five $12 plans. Your card remembers. You don't.\"",
+      "There's no saveable rule with a number. Add one to the CTA or checklist slide, like \"Rule: cancel anything you haven't used in 30 days.\" The angle is also the generic subscription audit, so a fresher hook would help. Try naming the $12 charges you'd forget, like a cloud storage plan, a free-trial app, or a streaming service you only use on one show."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Cover sub and caption list only three items: \"Cloud storage, a dead free trial, one show.\" Slide 4 lists five (adds Music app and Fitness app). Make the sub and caption match, e.g. \"Cloud, music, fitness, a dead trial, one show.\" Every item should be the same on the cover, the list and the caption.",
+      "\"Five $12 plans you forgot\" clashes with \"keep the two you'd miss\". You wouldn't miss something you forgot. Change the hook to \"Five $12 plans, $720 a year. Most go unused.\" Drop the \"most go unused\" part if you can't back it. A safer version is \"Five $12 plans cost $720 a year. Which two would you miss?\"",
+      "The CTA gives two jobs: \"Send this to whoever just said 'it's only $12'\" plus a new rule, \"cancel anything you haven't used in 30 days\". That rule also contradicts the \"keep the two you'd miss\" test used all through the deck. Pick one rule. Use \"Keep 2, cancel 3: $432 a year back\" and delete \"Examples, not advice.\" It sounds like a disclaimer and breaks the calm-sibling voice.",
+      "The stakes are modest and the $720 appears three times: cover, big number, split title. Make slide 3 do something new. Show the 5-year total for the same plans ($3,600), or reframe the $432 saved as a concrete item. Then the table's 3-year $1,296 builds on it instead of repeating it. Also cut \"That $12 free trial really costs $144\" from the hook list. It's weak and its math is easy to misread.",
+      "Slide 5 (\"Find the repeat charges\") is plain text with an empty math array, so a sound-off viewer gets nothing to see. Turn it into a steps layout with 3 short steps: \"Open your bank app\", \"Search 'subscription' or 'monthly'\", \"Screenshot every repeat\". Also fix checklist item 2, \"Add them up, then x 12\", which holds two actions. Split it, or use \"Total them: $__ x 12\"."
     ]
   }
 ]

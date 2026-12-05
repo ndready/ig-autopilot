@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "spending_traps",
+  "style": "notebook",
+  "hook_formula": 12,
+  "topic": "Subscription audit: small monthly charges add up",
+  "angle": "Five subscriptions at $12 each is $60 a month, which is $720 a year. Slides: list yours, add them up, multiply by 12, keep the two you'd miss, cancel the rest. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "\"It's only $12.\" Times five is ==$720== a year.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"It's only $12.\" Times five is ==$720== a year.",
+      "score": 88
+    },
+    {
+      "formula": "forgot (subscriptions)",
+      "text": "5 subscriptions you ==forgot== you pay for",
+      "score": 76
+    },
+    {
+      "formula": "real_cost",
+      "text": "That $12 subscription really costs ==$144== a year",
+      "score": 74
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "$60 a month vs ==$720== a year: same charges",
+      "score": 68
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone with ==5== subscriptions",
+      "score": 60
+    }
+  ],
+  "caption": "\"It's only $12.\" Times five is $720 a year.\nFive subscriptions at $12 each is $60 a month. Keep the two you'd miss, cancel three, and that's $432 a year back.\nSend this to whoever just said \"it's only $12.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.5,
+    "hook_words": 9,
+    "numbers": 28,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Stakes: $720 a year is fine, but the payoff is buried. Tie the $432 back to the account promise. On the table or CTA slide, add a line like '$432 back = almost half your first $1,000'. Move that to the payoff slide so it lands harder than the $720 cost.",
+      "Repetition: $720 appears on the cover, big, versus, math, bars and table slides. The big, versus and math slides all say the same thing. Cut the 'versus' slide (monthly vs yearly) and use the slot for the missing how-to: 'Search your bank app for charges that repeat monthly. Check the last 3 months.' Finding the forgotten ones is the hard part, and the draft skips it.",
+      "One action per slide: the checklist item 'Open your bank app, list them' is two actions. Write 'Open your bank app' as step one and 'Write down every repeat charge' as step two. Also make the checklist work for any reader, not just five at $12: 'Add up the monthly total' and 'Cancel anything you wouldn't miss'. Keep the $12 example for the math slide.",
+      "Redundant end slides: the checklist and the table back to back both restate the math. Drop the table, or turn it into the payoff slide: '$720 now, $288 after, $432 back'. Right now both slides are 'do this' lists with the same figures, which weakens the screenshot-and-save slide.",
+      "Voice and CTA: there's no dry-humour line and no 'Follow for one money page a day' anywhere. Add one calm line, e.g. slide 2: 'Nobody remembers signing up. The card does.' Add the follow line to the caption and the CTA body. Also fix the cover sub 'Add them up before you swipe', which is vague. Use 'Five charges. One honest total.' Strip the literal [-$12] bracket markup if the renderer doesn't convert it."
+    ]
+  },
+  "scheduled_at": "2026-12-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 28",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "\"It's only $12.\" Times five is ==$720== a year.",
+      "sub": "Add them up before you swipe",
+      "kicker": "spending traps"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Small charges hide well",
+      "body": "Each one feels small, so nobody adds them up. $12 a month is $144 a year.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$720",
+      "title": "a year from five $12 subscriptions"
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "monthly",
+        "value": "$60",
+        "note": "Feels small. Easy to ignore."
+      },
+      "right": {
+        "label": "yearly",
+        "value": "$720",
+        "note": "Same charges, real size."
+      }
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "Add them up, then multiply",
+      "body": "",
+      "math": [
+        "5 subscriptions x [-$12] each",
+        "[-$60] a month x 12 months",
+        "= [-$720] a year"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Same five, ==three== choices",
+      "items": [
+        [
+          "Keep all 5",
+          "$720"
+        ],
+        [
+          "Keep 3",
+          "$432"
+        ],
+        [
+          "Keep 2",
+          "$288"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Open your bank app, list them",
+        "Add up the monthly total",
+        "Multiply by 12",
+        "Keep the two you'd miss",
+        "Cancel the rest"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Audit",
+      "rows": [
+        [
+          "5 x $12",
+          "[-$60] a month"
+        ],
+        [
+          "x 12",
+          "[-$720] a year"
+        ],
+        [
+          "Keep two",
+          "[-$288] a year"
+        ]
+      ],
+      "total": [
+        "Cancel three",
+        "[+$432] a year"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever just said \"it's only $12\"",
+      "body": "Examples, not advice. Rule: keep the two you'd miss."
+    }
+  ],
+  "alt_text": "Carousel on subscription costs: five $12 subscriptions are $60 a month and $720 a year. Keeping two and canceling three gets $432 a year back, with a checklist and a table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}
