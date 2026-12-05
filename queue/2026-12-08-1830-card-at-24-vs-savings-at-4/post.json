@@ -81,7 +81,7 @@
     ]
   },
   "scheduled_at": "2026-12-08T18:30:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "ground": "ink",
@@ -218,5 +218,6 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-08T20:30:00-05:00",
     "status": "queued"
-  }
+  },
+  "cancelled_reason": "replaced (quality upgrade: more visual, bigger stakes)"
 }

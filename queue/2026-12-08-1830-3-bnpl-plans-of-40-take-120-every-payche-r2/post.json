@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-08",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": 13,
+  "topic": "3 BNPL plans of $40 take $120 every paycheck",
+  "angle": "3 plans x 4 payments x $40 = $480 owed. Every 2 weeks, $120 leaves before you see it, for 6 weeks. Receipt of the 3 plans with a total. Send to your BNPL buddy.",
+  "hook": "Three BNPL plans. ==$480== gone in 6 weeks.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 79,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Three BNPL plans. ==$480== gone in 6 weeks.",
+      "score": 79
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $40.\" Three of them: ==$480==",
+      "score": 76
+    },
+    {
+      "formula": 6,
+      "text": "Three BNPL plans, line by line: ==$480==",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "Three BNPL plans open? ==$120== leaves every two weeks",
+      "score": 74
+    },
+    {
+      "formula": 17,
+      "text": "3 BNPL plans vs 1: ==$3,120== vs $1,040 a year",
+      "score": 73
+    }
+  ],
+  "caption": "Three BNPL plans. $480 gone in six weeks.\nThat's $120 every two weeks, or $240 in a month with two payments. Open your BNPL app tonight and add it up.\nSend this to the friend who says \"it's only $40.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 8,
+    "numbers": 11,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 2 line: \"Four $40 payments each. That's $480.\" This reads as $480 per plan, but each plan is $160 and the total is $480. Write: \"Four $40 payments each. That's $160 a plan, $480 for all three.\" The receipt already shows this, so the voice should match it.",
+      "Beat 4 \"Keep them rolling all year: $3,120\" quietly assumes you start new plans nonstop. Say so: \"Say you keep replacing each plan the day it ends.\" Also, 0% BNPL is spending, not a fee, so \"gone\" in the hook and \"leaves before you see it\" feel off. Frame it as \"$3,120 of your pay already spoken for.\" That's honest and still has stakes.",
+      "Jargon: the hook and beat 1 use \"BNPL\" before it's explained (\"buy now, pay later\" only appears in beat 2 and the receipt title). Open with \"Three buy now, pay later plans. $480 due in 6 weeks.\" Alternatively, spell it out in beat 1's voiceover.",
+      "No saveable rule of thumb with a number. The playbook asks for one. Add a line before the CTA, for example \"Rule: payments under 10% of take-home\" ($280 on $2,800). Also put the 9% on screen, because beat 3's voiceover says \"about 9%\" but the split visual doesn't show it.",
+      "Audience mismatch: your readers are paid monthly, but the hook says \"every paycheck\" and the body says every 2 weeks. Pick one. Make the hook \"every two weeks\" and say \"even if you're paid monthly, these hit twice a month.\" Also, beat 5's checklist has three steps for one action. Cut it to \"Open your BNPL app, add up this month's payments.\""
+    ]
+  },
+  "scheduled_at": "2026-12-08T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 30",
+  "beats": [
+    {
+      "line": "Three BNPL plans. $480 gone in six weeks.",
+      "text": "Three BNPL plans. ==$480== gone in 6 weeks.",
+      "label": "the setup",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Say you've got three buy now, pay later plans. A jacket, sneakers, a gift. Four $40 payments each. That's $480.",
+      "text": "3 plans, 4 payments each",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "3 ==BNPL== plans (buy now, pay later)",
+        "items": [
+          [
+            "Jacket, 4 x $40",
+            "[-$160]"
+          ],
+          [
+            "Sneakers, 4 x $40",
+            "[-$160]"
+          ],
+          [
+            "Gift, 4 x $40",
+            "[-$160]"
+          ]
+        ],
+        "total": [
+          "Owed in 6 weeks",
+          "[-$480]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A payment lands every two weeks. Three plans means $120. Say you take home $2,800 a month. Two payments is $240 before rent. About 9%.",
+      "text": "$120 every 2 weeks, $240 a month",
+      "label": "the catch",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,800== month",
+        "items": [
+          [
+            "BNPL payments (2 x $120)",
+            "$240"
+          ],
+          [
+            "Everything else",
+            "$2,560"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Here's the twist. Keep them rolling all year: $3,120 for three plans, $1,040 for one.",
+      "text": "Rolling all year: $3,120 vs $1,040",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "3 plans rolling",
+          "value": "$3,120",
+          "note": "26 x $120 a year"
+        },
+        "right": {
+          "label": "1 plan rolling",
+          "value": "$1,040",
+          "note": "26 x $40 a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your BNPL app and add up what's due this month.",
+      "text": "Add up what's due this month",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your BNPL app",
+          "List each payment",
+          "Add up this month"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$480 in six weeks. Send this to the friend who says \"it's only $40.\"",
+      "text": "$480 in 6 weeks",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$480",
+        "label": "out in ==6== weeks (3 x 4 x $40)"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Three BNPL plans. ==$480== gone in 6 weeks.",
+  "cover_sub": "the receipt, line by line",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.275
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T20:30:00-05:00",
+    "status": "queued"
+  }
+}

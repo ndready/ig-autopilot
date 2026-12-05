@@ -1,46 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Good question, but 'I start feeling broke' reads as a personal claim. Make it 'you'.",
-      "The $47 a day is a good number, but add a reaction: what happens when it runs out?",
-      "Ask for the day number only."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 8,
-    "pass": false,
-    "notes": [
-      "The math is exact ($400 + $350 + $250 = $1,000). Strong stakes.",
-      "'Suddenly the first $1,000 isn't boring' is a bit abstract. Replace it with an action.",
-      "Add who to send it to."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "No number beyond $1,000 and no scenario. Add one line of context.",
-      "'Where should your first $1,000 live?' invites advice. Make it 'where would you keep it'.",
-      "Options are fine; adjust the first for clarity."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.1,
-    "pass": false,
-    "notes": [
-      "'Markets expect a quarter-point Fed hike this week' is an unsourced, time-sensitive claim. Make it hypothetical.",
-      "$1,500 x 0.25% is about $4 a year, which is correct. But the real number is $330 a year at 22%.",
-      "Add an action: check your card's APR."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7.4,
     "pass": false,
     "notes": [
@@ -3464,6 +3424,54 @@
       "Beat 5 holds three actions: open the app, find the APR, keep a cushion. The playbook says one action per beat. Keep only \"Open your card app and find the APR, the yearly interest rate. Takes 2 minutes.\" Drop \"Keep a cushion, though\", or move it to the caption as one calm caveat.",
       "\"Pay it down first\" in the last beat reads as financial advice and contradicts the cushion line. Use a plain rule with a number instead, like \"Rule: a 24% card costs 6x what 4% savings earns.\" Also make beat 4 honest: \"Five years at this balance: $1,000\" is fine, but \"A flight and a laptop\" is vague, so use one concrete item like \"$1,000 is a month of rent\" or drop it. Note in the caption that the figures are simple interest, which is why they're rounded (\"about\").",
       "\"Gap\" is used loosely. $240 out and $40 in is a $200 net loss, but the card and savings rates differ by $280 in cost versus earnings. Say \"net $200 lost a year\" in beat 2 and the count visual so the math reads line by line (\"-$240 card interest, +$40 savings interest, = -$200 a year\"). Also add the CTA \"Follow for one money page a day\" to the caption, which is missing."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Pay cycle mismatch: the audience is paid monthly, but the whole reel assumes biweekly paychecks ('26 biweekly paydays', '$120 out each payday'). A monthly-paid viewer would see two $120 hits, so $240 a month. Say 'every 2 weeks' for the payments instead of tying them to payday, and add a monthly line: 'That's $240 a month before rent.'",
+      "'Three $40 plans' is misleading. Each plan is a $160 purchase paid in $40 installments, so it reads as three $40 purchases. Change the hook to 'Three $40 payments. Every two weeks.' or 'Three BNPL plans take $120 every two weeks'. Beat 1's 'Three $40 plans' needs the same fix.",
+      "'One empty payday' overclaims, because $120 isn't an empty paycheck. Give a baseline: 'Say you take home $1,400 every two weeks. $120 is gone before you shop, about 9%.' That makes the stakes honest and gives viewers a number to compare with their own.",
+      "No action for today. The last beat has a rule plus 'send this', which is two asks in one beat, and the playbook says one action per beat. Add one under-10-minute step: 'Open your BNPL app and add up what's due this month.' Then split the send line into its own short beat, or move it to the caption.",
+      "The $3,120 twist is a hypothetical ('if the plans keep rolling'), but the rule then says 'one plan at a time, $40 a payday'. That also rolls, so it's $1,040 a year, and the contrast is never shown. Either state the yearly gap ($3,120 vs $1,040) so the versus slide pays off, or cut the twist and use the saved time for the action step. Also define BNPL on screen once ('buy now, pay later'), since the on-screen text says only 'BNPL'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Beat 2 line: \"Four $40 payments each. That's $480.\" This reads as $480 per plan, but each plan is $160 and the total is $480. Write: \"Four $40 payments each. That's $160 a plan, $480 for all three.\" The receipt already shows this, so the voice should match it.",
+      "Beat 4 \"Keep them rolling all year: $3,120\" quietly assumes you start new plans nonstop. Say so: \"Say you keep replacing each plan the day it ends.\" Also, 0% BNPL is spending, not a fee, so \"gone\" in the hook and \"leaves before you see it\" feel off. Frame it as \"$3,120 of your pay already spoken for.\" That's honest and still has stakes.",
+      "Jargon: the hook and beat 1 use \"BNPL\" before it's explained (\"buy now, pay later\" only appears in beat 2 and the receipt title). Open with \"Three buy now, pay later plans. $480 due in 6 weeks.\" Alternatively, spell it out in beat 1's voiceover.",
+      "No saveable rule of thumb with a number. The playbook asks for one. Add a line before the CTA, for example \"Rule: payments under 10% of take-home\" ($280 on $2,800). Also put the 9% on screen, because beat 3's voiceover says \"about 9%\" but the split visual doesn't show it.",
+      "Audience mismatch: your readers are paid monthly, but the hook says \"every paycheck\" and the body says every 2 weeks. Pick one. Make the hook \"every two weeks\" and say \"even if you're paid monthly, these hit twice a month.\" Also, beat 5's checklist has three steps for one action. Cut it to \"Open your BNPL app, add up this month's payments.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "The closing rule contradicts the middle of the reel. Beat 3 calls $240 a month (about 9%) 'the catch', but the rule says 'payments under 10% of take-home, $280 max'. That makes the reader's 9% look fine. Pick one frame. Either drop the 10% rule, or lower the threshold and tie it to the example, e.g. 'Rule: one plan at a time. $40 a payment, not $120.' A rule that fixes the problem you just showed is more saveable than an unsourced 10%.",
+      "Beat 4 says 'replace each plan the day it ends'. With pay-in-4, the last payment lands that same day, so you'd owe two payments at once and the math gets muddy. Say 'Say you start a new plan every time one ends. 26 payday-weeks x $120 = $3,120 a year.' Also show the unit on the screen text: '26 x $120' is only in a small note, so move it into the main line.",
+      "Beat 5 puts two actions in one beat and one checklist: 'open your pay-later app' and 'add up this month's payments'. The playbook says one action per beat. Make it a single action: 'Open your pay-later app. Write down the total due this month.' Replace the 2-item checklist with something that adds info, such as the app's 'upcoming payments' screen, or cut the checklist visual.",
+      "The last beat does too much: rule, $280 figure and a send CTA. Split them, or cut the $280 line. For the send line, name the friend and the reason more sharply: 'Send this to the friend with three pay-later carts open.' That's more specific than 'says it's only $40'. Keep one dry line, such as 'Small payments, big pile.'",
+      "Beat 1 has no visual (visual: null), so the cover is plain text. Show a mini receipt stacking up $40 + $40 + $40 = $120, so the hook is seen in 1 second. The chosen formula-17 hook ('3 pay-later plans vs 1') is not the one in beat 1, and the brief's 'BNPL' is never defined. Use beat 1 as the cover, and define it once in plain words: 'buy now, pay later (BNPL) means paying in 4 chunks'. The mixed cadence of 'paid monthly' versus 'every two weeks' also needs one clarifying line, so the audience (paid monthly) can follow."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook and beat 1 text, '1 BNPL plan vs 3: the ==yearly== math': it has no dollar figure, no unit, and the jargon is undefined. It also doesn't match the receipt on screen, which shows $120 every 2 weeks and nothing yearly. The brief's hook was stronger. Use something like 'Three $40 pay-later plans take $120 every payday', or lead with the yearly cost and its baseline: '$120 every 2 weeks is $3,120 a year'. Keep 'BNPL' out of the first line, or write 'pay-later'.",
+      "Accuracy, beats 4 and 6 and the caption: 'cost $3,120' and 'one plan saves $2,080' are misleading. The $3,120 is the price of everything you bought (26 payments x $120), not an extra fee. Most pay-later plans charge no interest. Say what the number is: 'Three plans rolled over all year means $3,120 of payments.' Replace 'saves $2,080' with 'that's $2,080 you'd have bought less of', or 'that's $2,080 less going out.' Also state the assumption on screen: 'if you start new plans as old ones end'.",
+      "Clarity: the video swaps between a plan, a payment, 6 weeks, a month and a year, and 'a $40 plan' is ambiguous. Say once, early, 'each plan is 4 payments of $40, so $160 of stuff'. Then tell it in order: $120 per payday, $480 over 6 weeks, $240 a month, $3,120 a year. Beat 3's '$240 before rent' is a loose claim. Write 'two paydays x $120 = $240 a month' so a sound-off viewer can follow it.",
+      "Beat 5 puts two actions in one beat ('Open your pay-later app. Write down what's due this month.'). It also contradicts itself: the receipt totals $360, which is the remaining payments over about 8 weeks, not this month. Cut to one action: 'Open the app. Add up the next 30 days.' Show an example that matches that, such as 'Due in 30 days: $240', or label the receipt 'All remaining payments'.",
+      "The closing rule, 'Rule: $40 a payment, not $120', is arbitrary and reads like advice. Give a saveable rule with a number, such as 'Keep pay-later payments under 5% of take-home: $140 on $2,800.' Then use 'One plan is $1,040 a year, three is $3,120' as the payoff. Also add the 'Follow for one money page a day' line to the caption, and make beat 2's text show the result: '3 x 4 x $40 = $480'."
     ]
   }
 ]
