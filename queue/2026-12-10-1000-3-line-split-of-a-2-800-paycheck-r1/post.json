@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-10",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": "real_cost (brand)",
+  "topic": "3-line split of a $2,800 paycheck",
+  "angle": "Example take-home $2,800: bills $1,400, yours $840, future you and debt $560; table to screenshot. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Guilt-free $840 a month is ==$10,080== a year",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 89,
+  "hooks": [
+    {
+      "formula": "real_cost (brand)",
+      "text": "Guilt-free $840 a month is ==$10,080== a year",
+      "score": 89
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to spend ==$840== of your $2,800 paycheck",
+      "score": 84
+    },
+    {
+      "formula": "not_x_its_y (brand)",
+      "text": "Your $840 is ==not== a splurge. It's line 2",
+      "score": 77
+    },
+    {
+      "formula": "9 The Steal",
+      "text": "Steal this 3-line split for a ==$2,800== paycheck",
+      "score": 75
+    },
+    {
+      "formula": "split (brand)",
+      "text": "Split a ==$2,800== paycheck in 3 lines",
+      "score": 74
+    }
+  ],
+  "caption": "Guilt-free $840 a month is $10,080 a year.\nSay you take home $2,800 a month: $1,400 for bills and basics, $840 that's yours, $560 for future you and debt.\nThat's $210 a week, about $28 a day.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 97,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 6.2,
+    "hook_words": 8,
+    "numbers": 47,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 9,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Slide 4 (big number $10,080) repeats the cover hook almost word for word, so the deck spends a slide on something the reader already saw. Replace it with a new reveal. For example, a big_number of '$900 a month on rent is 32% of pay' or a 'what $840 buys' line. Or cut the slide and let the split flow straight into line 1.",
+      "The action doesn't match the story. The deck is about guilt-free spending, but the only 10-minute job is the $280 savings transfer, and the $280 to debt never gets an action. Pick one action and make it the payoff. For example, change the checklist title to 'One 10-minute job tonight' and the items to 'Open your bank app', 'Pick your savings account', 'Set $280 auto-transfer on payday'. Then cut the debt half from the example, or label it 'optional second transfer' on a later post.",
+      "The split is 50/30/20 with different labels (bills $1,400 = 50%, yours $840 = 30%, future you $560 = 20%). That's fine, but the hook sells it as new. Lean on the fresh angle, which is the guilt-free $840 shown as $10,080 a year. The cta rule 'Rule of thumb: 30% of take-home is yours' should say it's the example's split: 'In this example, 30% of take-home is yours.' That avoids sounding like advice.",
+      "The weekly maths is slightly off. '$210 a week' is based on 4 weeks, but 52 weeks x $210 is $10,920, not $10,080. Either write '$210 a week (4 weeks a month)' in the note or use '$193 a week' ($10,080 / 52) so it ties to the yearly number. The caption's 'about $28 a day' ($840 / 30) is fine.",
+      "The step slides are inconsistent. Slide 5 has the label 'line 1' but its title lacks the 'Line 1:' prefix that slides 6 and 7 have. Slide 7 also stacks a body line and 3 math lines. Make the titles match ('Line 1: ==$1,400== covers bills and basics') and drop the body on slide 7 so the math carries it. The 'x 4 months' line also needs the unit: '$280 x 4 months = $1,120'."
+    ]
+  },
+  "scheduled_at": "2026-12-10T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 40",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Guilt-free $840 a month is ==$10,080== a year",
+      "sub": "A 3-line split of a $2,800 paycheck",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "big",
+      "number": "$2,800",
+      "title": "==Take-home== pay, paid monthly",
+      "body": "Say you take home $2,800 a month. That's what hits your bank after tax."
+    },
+    {
+      "template": "split",
+      "title": "Where your ==$2,800== goes",
+      "items": [
+        [
+          "Bills and basics",
+          "$1,400"
+        ],
+        [
+          "Yours",
+          "$840"
+        ],
+        [
+          "Future you and debt",
+          "$560"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$10,080",
+      "title": "a year that's ==yours==, guilt-free",
+      "body": "$840 a month times 12. Call it the $10,080 line. Spend it guilt-free."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "==Half== goes to bills and basics",
+      "math": [
+        "Rent [-$900]",
+        "Power and phone [-$200]",
+        "Groceries [-$300]",
+        "= Bills and basics [-$1,400]"
+      ]
+    },
+    {
+      "template": "versus",
+      "kicker": "line 2",
+      "title": "Line 2: ==$840== is yours, no guilt",
+      "left": {
+        "label": "a week",
+        "value": "$210",
+        "note": "$840 over 4 weeks"
+      },
+      "right": {
+        "label": "a day",
+        "value": "$28",
+        "note": "$840 over 30 days"
+      }
+    },
+    {
+      "template": "step",
+      "label": "line 3",
+      "title": "Line 3: future you gets ==$560==",
+      "body": "$280 to savings, $280 to debt.",
+      "math": [
+        "Savings [+$280] a month",
+        "x 4 months",
+        "= $1,120, past $1,000"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "One ==10-minute== job tonight",
+      "items": [
+        "Open your bank app",
+        "Pick your savings account",
+        "Set $280 savings auto-transfer on payday"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your year",
+      "rows": [
+        [
+          "Line, a month",
+          "Year"
+        ],
+        [
+          "Bills, $1,400",
+          "[-$16,800]"
+        ],
+        [
+          "Yours, $840",
+          "[-$10,080]"
+        ],
+        [
+          "Future you, $560",
+          "[+$6,720]"
+        ]
+      ],
+      "total": [
+        "Year of pay",
+        "$33,600"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who feels guilty spending",
+      "body": "Rule of thumb: 30% of take-home is yours. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on a 3-line split of an example $2,800 monthly take-home paycheck. A split bar shows $1,400 for bills and basics, $840 that is yours, and $560 for future you and debt. The $840 line is $10,080 a year, or $210 a week and about $28 a day. Bills are $900 rent, $200 power and phone, and $300 groceries. The $560 line is $280 to savings and $280 to debt, and $280 a month in savings passes $1,000 in 4 months. A checklist covers setting a $280 payday auto-transfer to savings in the bank app. A screenshot table shows the year: $16,800 bills, $10,080 yours, $6,720 future you and debt, $33,600 total.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T12:00:00-05:00",
+    "status": "queued"
+  }
+}
