@@ -82,7 +82,7 @@
     ]
   },
   "scheduled_at": "2026-12-05T10:00:00-05:00",
-  "status": "queued",
+  "status": "published",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 2,
@@ -226,5 +226,10 @@
     "status": "queued"
   },
   "regen_tries": 5,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "quality-upgrade-2026-12-04",
+  "published": {
+    "id": "18062599967818337",
+    "permalink": "https://www.instagram.com/p/DgkjwfUDE0b/",
+    "at": "2026-12-05T10:04:35.487301-05:00"
+  }
 }
