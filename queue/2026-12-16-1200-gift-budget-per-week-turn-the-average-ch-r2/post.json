@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-16",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "breakdown",
+  "hook_formula": 22,
+  "topic": "Gift budget per week: turn the average Christmas spend into a weekly c",
+  "angle": "CreditFresh's survey says the average planned Christmas spend is $891. Dec 4 to Dec 25 is 3 weeks, so $891 / 3 weeks = $297 a week if you paid it all in the next 3 paychecks' worth of time. A $300 total gift cap is $100 a week. Rule of thumb: pick the cap first, then divide by the weeks left. Use hypothetical framing: 'Say your cap is $300'.",
+  "hook": "Christmas averages ==$891==. Say your cap is $300.",
+  "source": "daily-scan",
+  "why_now": "CreditFresh's holiday survey was published Dec 3 and is syndicated widely. It puts average expected holiday spending at $1,660 and Christmas at $891. Caveat: the survey fieldwork was in September 2026 and the sample is 1,000 adults, so label it 'one survey'. There are 3 weeks until Christmas.",
+  "variant": "r2",
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Christmas averages ==$891==. Say your cap is $300.",
+      "score": 78
+    },
+    {
+      "formula": 17,
+      "text": "$891 vs $300: the ==weekly== math",
+      "score": 74
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==$300== Christmas",
+      "score": 70
+    },
+    {
+      "formula": 12,
+      "text": "\"I can't afford gifts.\" Try ==$150== a week",
+      "score": 66
+    },
+    {
+      "formula": 19,
+      "text": "Do this before ==Christmas week== or overspend",
+      "score": 55
+    }
+  ],
+  "caption": "Christmas averages $891. Say your cap is $300.\nThat's $150 a week for 2 weeks (this week plus Christmas week). The $891 comes from one survey of 1,000 adults.\nSend this to the friend who says it's only a few gifts.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 8,
+    "numbers": 14,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Final beat: \"$150 a week, not $891\" compares a weekly figure with a 2-week total, so it misleads. Write \"$300 total, not $891\", or keep the weekly frame with \"$150 a week for 2 weeks\". Also swap the vague \"divide by weeks left\" for a rule with a number, like \"Cap first. Cap / weeks left = weekly amount.\"",
+      "Payday beat: \"Say $300 is left after rent\" blurs the cap with leftover cash. Those are different things, and the reader may think they must spend everything left. Use \"Say your cap is $300 and payday is Friday. Move $150 into a separate savings pot.\" Or cut the beat and tighten the math beat.",
+      "There's no under-10-minute action that names a screen. The checklist has two moves in one beat (\"Move $150 today\" and \"Move $150 next week\"), which breaks the one-action-per-beat rule. Make the action \"Open your bank app and move $150 to savings now\", and leave next week's move to the caption.",
+      "The hook says \"Christmas averages $891\" with no baseline, and \"one survey\" only arrives in beat 2. Try \"One survey: Christmas averages $891. Say your cap is $300.\" Or open with the gap: \"$891 average. Your cap: $300.\"",
+      "Stakes and tone are soft. A $591 gap is the best number here, but it only appears mid-reel as a label. Move \"$591 under the average\" into the hook or the on-screen text of beat 1. Add one dry line, like \"The survey doesn't know your rent.\" Replace the flat \"Your call, not a stranger's.\"",
+      "Beat 1 has no visual, and beats 2 and 6 both use count. Show the cap in beat 1 with a bars visual of $891 vs $300, and make beat 6 a checklist or receipt-style recap so the end looks different from the start."
+    ]
+  },
+  "scheduled_at": "2026-12-16T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 58",
+  "beats": [
+    {
+      "line": "One survey says Christmas costs $891. Say your cap is $300. Here's the weekly math.",
+      "text": "Christmas averages ==$891==. Say your cap is $300.",
+      "label": "the cap",
+      "cta": false
+    },
+    {
+      "line": "It asked 1,000 adults in September. It's an average, not a target.",
+      "text": "The ==$891== average",
+      "label": "one survey",
+      "visual": {
+        "type": "count",
+        "number": "$891",
+        "label": "average planned ==Christmas== spend, one survey"
+      },
+      "cta": false
+    },
+    {
+      "line": "Your $300 cap is $591 under it. Your call, not a stranger's.",
+      "text": "$591 under the average",
+      "label": "the gap",
+      "visual": {
+        "type": "bars",
+        "title": "Average vs ==your cap==",
+        "items": [
+          [
+            "Survey average",
+            "$891"
+          ],
+          [
+            "Your cap",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "It's Dec 16. That's this week plus Christmas week. $300 over 2 weeks is $150 a week.",
+      "text": "$300 over 2 weeks",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$300== cap, 2 weeks",
+        "items": [
+          [
+            "This week",
+            "$150"
+          ],
+          [
+            "Christmas week",
+            "$150"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid monthly? Say $300 is left after rent. Move $150 now, $150 next week.",
+      "text": "Two $150 moves",
+      "label": "payday link",
+      "visual": {
+        "type": "checklist",
+        "title": "Say ==$300== is left after rent",
+        "items": [
+          "Cap: $300 total",
+          "Move $150 today",
+          "Move $150 next week"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Cap first, then divide by weeks left. $150 a week, not $891. Send this to the friend who says it's only a few gifts.",
+      "text": "==$150== a week, not $891",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$150",
+        "label": "a week from a ==$300== cap"
+      },
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Christmas averages ==$891==. Say your cap is $300.",
+  "cover_sub": "the weekly math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 42.893
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T14:00:00-05:00",
+    "status": "queued"
+  }
+}
