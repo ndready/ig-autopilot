@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-16",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "myth",
+  "hook_formula": 13,
+  "topic": "Health plan: compare the yearly total",
+  "angle": "Example: $50 less a month is $600 a year, but a $1,000 higher deductible can erase it; check your own plan's deadline, it may differ from Dec 15. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "+$600 in a healthy year, ==-$400== in a big one",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "+$600 in a healthy year, ==-$400== in a big one",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "$50 less a month can cost ==$400== more a year",
+      "score": 80
+    },
+    {
+      "formula": 12,
+      "text": "\"The cheaper plan saves money.\" ==Not== always",
+      "score": 74
+    },
+    {
+      "formula": 17,
+      "text": "Low premium vs low deductible: the ==yearly== math",
+      "score": 73
+    },
+    {
+      "formula": 2,
+      "text": "Stop picking health plans by the ==premium== alone",
+      "score": 68
+    }
+  ],
+  "caption": "+$600 in a healthy year, -$400 in a big one.\nExample: Plan B costs $50 less a month, so $600 less a year. But its deductible is $1,000 higher, so on a $5,000 bill it ends up $400 behind. Assumes the plan pays the rest after the deductible. The two plans break even at about $1,600 in bills. Check your own enrollment deadline, since employer plans differ, and compare each plan's out-of-pocket max too.\nSend this to the friend who always picks the cheapest plan.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.4,
+    "hook_words": 10,
+    "numbers": 15,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Math checks out: A is $4,800 + $1,000 = $5,800 and B is $4,200 + $2,000 = $6,200, so B is $400 worse. Break-even at $1,600 in bills is also right. Beat 4's line says 'Break even is $1,600 in bills' but nothing on screen shows it. Add it to the versus visual as a footer, e.g. 'Under $1,600 in bills, B wins'. That is the most useful number in the reel and a sound-off viewer never sees it.",
+      "Beat 1 hook '+$600 in a healthy year, -$400 in a big one' never says where the $50 comes from, and 'a big one' is vague. The playbook says to name the baseline. Try '$50 less a month. Up to $400 worse a year.' or keep the current hook and make the beat 1 line say 'Plan B is $50 a month cheaper. A big medical year can still cost you $400 more.' Also, the brief's formula is 22 but the lead hook is formula 13. Either lead with the formula 22 variant ($80 score) or update the brief.",
+      "Beat 5 action is weak and incomplete. 'Find monthly premium, x 12' skips the deductible, which is the whole point. Replace the checklist with: 'Open your plan page', 'Write premium x 12', 'Add the deductible', 'Compare the two totals'. Keep each item to 7 words or fewer.",
+      "Beat 6 puts two things in one beat: the rule and the send line. The rule 'up to $400 worse' only holds for this example, so it isn't a rule of thumb. Use a saveable rule with a number, such as 'Extra deductible bigger than yearly premium savings? Cheaper plan can lose.' Then put 'Send this to the friend who picks the cheapest plan' on screen as the CTA, not only in the voice line.",
+      "Caption says 'out-of-pocket max' without defining it, which breaks the playbook rule on jargon. Define it in a few words ('the most you'd pay in a year') or cut it to keep one idea. Beat 2's line is also heavy: three facts in one sentence. Split the 'Premium is your monthly price' definition from the 'B saves $600' result, or shorten the line to 'Plan B is $50 cheaper a month. Healthy year: it saves $600.'"
+    ]
+  },
+  "scheduled_at": "2026-12-16T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 56",
+  "beats": [
+    {
+      "line": "Plus $600 in a healthy year. Minus $400 in a big one.",
+      "text": "+$600 in a healthy year, ==-$400== in a big one",
+      "label": "myth or math",
+      "visual": {
+        "type": "flip",
+        "myth": "The cheaper plan always saves money",
+        "fact": "A $50 cheaper plan: ==-$400== in a big year",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Premium is your monthly price. Plan A is $400, B is $350. Healthy year? B saves $600.",
+      "text": "Healthy year: Plan B saves ==$600==",
+      "label": "healthy year",
+      "visual": {
+        "type": "receipt",
+        "title": "Premium = ==monthly== price",
+        "items": [
+          [
+            "Plan A: 12 x $400",
+            "[-$4,800]"
+          ],
+          [
+            "Plan B: 12 x $350",
+            "[-$4,200]"
+          ],
+          [
+            "Medical bills",
+            "$0"
+          ]
+        ],
+        "total": [
+          "Plan B saves",
+          "[+$600]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Deductible is what you pay first. A's is $1,000. B's is $2,000.",
+      "text": "Plan B asks ==$1,000== more first",
+      "label": "the catch",
+      "visual": {
+        "type": "bars",
+        "title": "Deductible: ==you pay first==",
+        "items": [
+          [
+            "Plan A",
+            "$1,000"
+          ],
+          [
+            "Plan B",
+            "$2,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Assuming the plan pays the rest after the deductible: a $5,000 bill costs A $5,800, B $6,200. Break even is $1,600 in bills.",
+      "text": "$5,000 bill: Plan B costs ==$400== more",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Plan A",
+          "value": "$5,800",
+          "note": "$4,800 + $1,000"
+        },
+        "right": {
+          "label": "Plan B",
+          "value": "$6,200",
+          "note": "$4,200 + $2,000"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your plan page. Multiply each premium by 12.",
+      "text": "Find your yearly premium",
+      "label": "do this today",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Open plan page",
+          "Find monthly premium",
+          "x 12 = yearly"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: $1,000 extra deductible minus $600 saved is up to $400 worse. Send this to the friend who picks the cheapest plan.",
+      "text": "Up to ==$400== worse in this example",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$400",
+        "label": "worst case: $1,000 extra deductible - $600 saved"
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "+$600 in a healthy year, ==-$400== in a big one",
+  "cover_sub": "same two plans, two very different years",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 45.368
+  }
+}

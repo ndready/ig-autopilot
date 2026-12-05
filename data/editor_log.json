@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Action mismatch: the brief's action is a $12 weekly auto-transfer named Dec 2027 gifts. The draft only gives an action in the 'paid monthly' beat, and that one is $50. Rewrite beat 4 or 5 so the main action is: 'Open your bank app, set a $12 weekly transfer, name it Dec 2027 gifts.' Keep the monthly $50 as a one-line side note with no second action.",
-      "Beat 1 line: 'Or $50 a payday.' This adds a second plan in the first five seconds, and $50 is only right if you're paid monthly. Cut it from beat 1 and say 'if you're paid monthly' when it appears in beat 5. That keeps one idea per beat.",
-      "Accuracy caveat: '$144 extra over a year' only holds if the $600 sits untouched for 12 months at 24% APR. Say that in the voice line: 'Leave $600 on a 24% APR card for a year and that's about $144 in interest.' Without it a careful viewer will say the math is wrong, since most people pay the balance down.",
-      "Stakes are modest ($12 a week, $144 interest). Lead with the yearly framing the playbook asks for, and use the $144 as the hook contrast: '$144 in interest, or $12 a week. Pick one.' Or name the cost of the card version next to the $624 saved, so the gap is visible: you pay $744 for the same gifts, or you save $624 first.",
-      "Beat 6 ('The rule: gift total / 52') repeats beats 1 and 4, and it uses a second 'count' visual. Replace it with a different, saveable rule with a number, like 'Gift total / 52, round up' on a checklist or table visual (goal, weekly amount, monthly amount for $300, $600, $900). That adds new info and variety."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Accuracy, interest figure: $144 is simple interest (24% of $600). A card at 24% APR compounds monthly, so a $600 balance left untouched for a year grows to about $761, roughly $161 in interest. Either say 'about $144 a year if the balance never grows' or use a clearly stated rule, e.g. 'Interest at 24% APR on $600 is about $144 over a year.' Drop 'about $744' as a precise card total, or change it to 'at least $744'.",
-      "Accuracy and clarity, the 'Pick one' comparison is apples to oranges. $144 is a one-year total and $12 is a weekly amount, and the saver still has to pay for this December's gifts. Hook rewrite: 'A $600 gift month costs $744 on a 24% card. Or $12 a week.' Also add one line that this plan is for next December, so the reader doesn't think it rescues this month.",
-      "Receipt visual contradicts the story. 'Cousin's candle [-$60]' is marked 'cut' but is still inside the $600 total, so the total should read $540 if the candle is cut. Either remove the 'cut' flag and keep $600, or drop the candle from the list and rebalance the six gifts to still total $600. The line 'Your cousin did not need that candle' is a good dry-humour line, so keep it and make the math match.",
-      "Beat 5 (tonight) holds two actions. 'Set a $12 weekly transfer named Dec 2027 gifts' and 'Paid monthly? Make it $50' are separate decisions, and the playbook says one action per beat. Cut the $50 branch from the voiceover and move it to the caption as 'Paid monthly? $50 a month gets you $600.' The checklist visual is already clean with its three items.",
-      "Visuals: the bars for $744 vs $624 will look almost identical, so the gap doesn't land. Switch that beat to a 'versus' or 'split' that shows $144 as the extra slice on top of $600, e.g. '$600 gifts + $144 interest'. The last beat has no visual, so add a big-number card ('$12 a week') so the closing frame isn't just text. Also differentiate the two bars beats (beats 3 and 5 of the visuals) by changing the rule beat into a small table."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "The bars slide breaks number consistency. Beat 4 says a 4% account pays '$40', but the bars show 'Better rate $36'. $36 is the extra over 0.39%, and nothing on screen says so. Use '4% account: $40' vs '$20 a week: $1,040', or label it 'Extra from a better rate: $36'. Pick one framing and use it in the line, the visual and the caption.",
-      "The $1,040 comparison mixes two things. $4 and $40 are interest earned. $1,040 is money you deposited ($20 x 52 weeks). Say so on screen: '$20 x 52 weeks = $1,040 saved'. Then change the weak hook alternative '$4 a year vs $1,040 a year. Same account' so it doesn't imply a rate earns $1,040.",
-      "There is no under-10-minute action for today, and the playbook asks for one. The last beat only says 'send this'. Replace 'Habit first, then shop rates' with 'Open your bank app and set a $20 weekly auto-transfer.' Keep the send line as the CTA, but give it one job. Right now the last beat holds the rule, the habit and the send prompt.",
-      "The setup is redundant, and one cue refers to something that doesn't exist. Beat 1 says 'Guess before I tell you' and beat 2 says 'Pick one'. Beat 2's on-screen text promises a 'countdown' that isn't in the video. Cut the 'guess' sentence from beat 1 and change beat 2's text to '$4, $40 or $400?'. Name the source plainly: 'the national average savings rate (FDIC)'. Don't leave 'FDIC' undefined.",
-      "The stakes are small: $4 vs $40 is a trivial gap. Add a bigger frame so the numbers feel real, such as '$10,000 at 0.39% is $39 a year' or '$20 a week is $1,040 a year, 26 times the interest'. Also fix the brief's $41 against the draft's $40. $41 assumes monthly compounding. If you use $40, say 'about $40' once so it matches the angle."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Hook: \"$1,000 at ==0.39%== for a year. Guess the interest.\" never says 0.39% is the average savings rate, so the baseline is missing. Try \"The average savings rate is ==0.39%==. Guess what $1,000 earns.\" (9 words). Keep the quiz framing.",
-      "Beat 5 line: \"That's 26 times the interest.\" This is ambiguous. $1,040 is 26x the $40 at 4% but 260x the $4 the viewer just learned. Write \"$1,040 saved. The 4% interest is $40.\" Or compare to $4 and say \"260 times\". Pick one, and make the bars and caption match.",
-      "Beat 6 packs a recap, an action and a send line into one beat, which breaks the one-action-per-beat rule. Cut the recap (\"So $1,000 at 0.39% earns about four dollars\"). Keep one action: \"Open your bank app and set a $20 weekly auto-transfer.\" Move the \"Send this to the friend who compares rates before saving\" line to the caption or a short final beat. The cta_line \"Follow for one money page a day\" is missing.",
-      "Beat 6 on-screen text says \"Set a $20 weekly transfer\" but the visual shows a big \"$4\". The sound-off viewer gets two messages. Swap the visual to a count of \"$1,040 a year\" with the label \"$20 a week\". Then the saveable rule has a number: \"$20 a week = $1,040 a year.\" Also add \"a year\" to the caption's $1,040 line.",
-      "Stakes and flow: $4 is the intended shock, but the payoff is only $1,040. Strengthen it by anchoring to a year or more, for example \"$1,040 a year, $5,200 in 5 years\" at $20 a week (no interest assumed). In the quiz, the distractor $40 is the same number as the 4% answer two beats later, which blurs the reveal. Use $14 or $400 instead. Beat 1 also has no visual. Show a $1,000 stack and a 0.39% tag there."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 7.3,
     "pass": false,
     "notes": [
@@ -3510,6 +3462,54 @@
       "Beat 4 packs in the hypothetical savings, the APR definition and the interest math, all in about 23 words. The '$140 saved' figure is arbitrary and never connects to the $68 plan. Write: 'No fund? Put $816 on a card at 24% APR (the yearly interest rate). One year of interest: about $196.' Then drop the $140 split. If you keep $676, add 'if you never pay it down' so the $162 is clearly a simplification.",
       "The closing rule 'Yearly total / 12 = monthly transfer' has no number, and the playbook wants a saveable rule with one. Use 'Yearly bills / 12 = your payday transfer. $816 / 12 = $68.' Beat 6 is also the third 'count' visual, after beats 1 and 4. Swap it for a checklist or a table of the three bills with their monthly slice ($50, $10, $8), which also matches the brief's 'notebook with a table'.",
       "Visuals only partly vary: count, receipt, quiz, count, split, count. Make beat 4 a versus or flip, such as 'Sinking fund $0 interest vs card $162 interest', and beat 6 a checklist. Check that the '[-$600]' bracket notation in the receipt items renders as intended and doesn't print literal brackets. The hook line 'Yearly bills hit for $816' is also slightly clunky. 'Three yearly bills. One $816 hit.' reads faster for a tired thumb."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Accuracy: 'Rule: extra deductible minus yearly savings is your worst case' is wrong as stated. The $400 only holds if both plans share the same coinsurance and the bill clears both deductibles. A bigger bill can cost more, and the real ceiling is the out-of-pocket max. Rewrite the beat 6 line as 'In a big-bill year, Plan B can cost $400 more, if everything else matches.' Change the on-screen text to 'Gap: $1,000 - $600 = $400' and the count label to 'extra cost if the bill clears both deductibles'. Add one line: 'Also compare each plan's out-of-pocket max.' Define that term in plain words.",
+      "Usefulness: the only action is 'send this', and nothing tells the reader what to do today. Add one under-10-minute action that names the screen: 'Open your plan comparison page and write down each plan's yearly premium and deductible.' Put it in its own beat or swap it with the send line. The last beat now carries both a rule and a send CTA, which breaks the one-action-per-beat rule.",
+      "Clarity: Plan A is never introduced by voice, because beat 2 jumps straight to 'plan B costs $50 less'. The versus visual then introduces new numbers ($1,000 vs $2,000) that blur with the '$1,000 higher' gap. Say it in the voice: 'Plan A has a $1,000 deductible. Plan B has $2,000.' Then the gap is obviously $1,000. Also define deductible in the first beat that uses it: 'the amount you pay before the plan pays'.",
+      "Hook and stakes: '$50 off a month can cost you $400 more' has no baseline. More than what, and over what period? Make it '$50 off a month can cost you $400 more this year', or lead with the yearly figure per the playbook: '$600 saved a year, $1,000 extra deductible.' $400 is a modest gap, so raise the stakes by showing a clear before/after, like '+$600 healthy year, -$400 big-bill year', in the cover. Drop the weak alternates ('If you pick health plans by price, watch this', 'Nobody tells you') from the hook bank.",
+      "Deadline and caption: the angle asked for a deadline check, but the reel never mentions open enrollment. The caption's 'it may not be Dec 15' is an unexplained assumed date. Replace it with 'Check when your enrollment window closes. Dates differ by plan.' If you keep it, say it in a beat so sound-off viewers get it. Beat 1 has no visual (visual: null). Give the cover a quick split of '$600 saved' against '$1,000 extra' so it reads in 1 second, and avoid using the count type twice."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 5 breaks the playbook rule of one action per beat. The line says 'Open your plan comparison page. Write down each plan's yearly premium and deductible. Also compare out-of-pocket max', and the checklist adds a fifth item about the deadline. Cut it to one action: 'Open your plan page and write each plan's yearly premium plus its deductible.' Move the out-of-pocket max and the enrollment date to the caption, or drop them. Make the on-screen text match, not 'Open the page. Write the numbers down.'",
+      "The ending has no saveable rule of thumb with a number. 'Gap: $1,000 - $600 = $400' only repeats the example. Close with a formula such as 'Extra deductible minus yearly savings = your risk. $1,000 - $600 = $400.' Alternatively use 'Premium x 12 + out-of-pocket max = the most a plan can cost you.' Put it on the final beat so people can screenshot it.",
+      "The hook and beat 1 state the $400 as certain: 'Save $600 a year, end up $400 behind'. It only happens in a year with $2,000 or more in bills. 'Big-bill year' is never defined. Fix the hook with a baseline, like the brief's 'a $50 cheaper plan can cost you $400 more in a big-bill year'. Define the term once, in beat 4: 'a big-bill year is $2,000+ in medical bills'. That also fixes the 'clears both deductibles' wording on the last slide.",
+      "The receipt in beat 3 splits the savings into 'Month 1', 'Months 2 to 6' and 'Months 7 to 12'. The math is right (5 x $50 = $250, 6 x $50 = $300), but the split is arbitrary and the brackets '[+$50]' look odd. A sound-off viewer wants one clean line: '12 months x $50 = $600'. Use the receipt for that, or switch the beat to a big_number-style count of $600.",
+      "The story is one-sided and never shows the healthy-year payoff. Add one line that gives the cheaper plan its due: 'Healthy year: Plan B wins by $600.' That makes the reel a fair comparison and not a scare. It also makes the compare more original, since 'cheap premium vs high deductible' is a common tip. Beats 1 and 6 also repeat each other. Use beat 6 for the rule, not a second showing of the $400."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "The math checks out. Yearly premiums are $4,800 and $4,200, so Plan B saves $600 in a healthy year. With a $5,000 bill, A totals $5,800 and B totals $6,200, a $400 gap. The problem is the assumptions. The voiceover and screen never say the plan pays 100% after the deductible, and the beat 4 line never says the $400 is the biggest gap. Add to beat 4: 'Assuming the plan pays the rest after the deductible.' Also mention that the plans break even at about $1,600 in bills. That makes the $2,000 'big-bill' line honest.",
+      "Hook: 'A $50 cheaper plan can cost ==$400== more' has no unit or baseline, which the playbook says to stop doing. $50 per month and $400 per year are not obviously comparable, and 'more than what?' is unclear. Rewrite as '$50 less a month can cost ==$400== more a year' or '+$600 in a healthy year, ==-$400== in a big one'. The second is clearer and shows both sides.",
+      "Beat 5 has two actions in one beat: 'Open your plan page. Write each yearly premium plus its deductible.' The playbook says one action per beat. Cut it to one action that names the screen: 'Open your plan page. Multiply each monthly premium by 12.' Move the deductible to the checklist or drop it. The checklist visual is also a near-copy of the line, so make the on-screen text shorter.",
+      "Beat 6 says 'That's your $400 gap', but beat 5 just told viewers to find their own numbers, so 'your' is wrong. Say 'In this example, the gap is $400.' The rule 'extra deductible minus yearly savings is your risk' is wordy and mislabeled, because it is the most you could lose, not the risk. Give a saveable rule with a number: 'Extra deductible $1,000 - savings $600 = up to $400 worse.' Make the send line specific too, such as 'Send this to the friend who always picks the lowest premium.'",
+      "Jargon and dates: 'premium' is never defined. Add 'premium, what you pay each month' in beat 2. The deadline note is only in the caption and reads oddly. The reel posts Dec 16, a day after the Dec 15 date it mentions. Say 'Check your own enrollment deadline. Many employer plans differ.' Better still, put it on screen in one short beat or in the caption without naming a past date. Beats 1 and 6 also repeat the hook line, so spend that space on the breakeven or the out-of-pocket max."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Math checks out: A is $4,800 + $1,000 = $5,800 and B is $4,200 + $2,000 = $6,200, so B is $400 worse. Break-even at $1,600 in bills is also right. Beat 4's line says 'Break even is $1,600 in bills' but nothing on screen shows it. Add it to the versus visual as a footer, e.g. 'Under $1,600 in bills, B wins'. That is the most useful number in the reel and a sound-off viewer never sees it.",
+      "Beat 1 hook '+$600 in a healthy year, -$400 in a big one' never says where the $50 comes from, and 'a big one' is vague. The playbook says to name the baseline. Try '$50 less a month. Up to $400 worse a year.' or keep the current hook and make the beat 1 line say 'Plan B is $50 a month cheaper. A big medical year can still cost you $400 more.' Also, the brief's formula is 22 but the lead hook is formula 13. Either lead with the formula 22 variant ($80 score) or update the brief.",
+      "Beat 5 action is weak and incomplete. 'Find monthly premium, x 12' skips the deductible, which is the whole point. Replace the checklist with: 'Open your plan page', 'Write premium x 12', 'Add the deductible', 'Compare the two totals'. Keep each item to 7 words or fewer.",
+      "Beat 6 puts two things in one beat: the rule and the send line. The rule 'up to $400 worse' only holds for this example, so it isn't a rule of thumb. Use a saveable rule with a number, such as 'Extra deductible bigger than yearly premium savings? Cheaper plan can lose.' Then put 'Send this to the friend who picks the cheapest plan' on screen as the CTA, not only in the voice line.",
+      "Caption says 'out-of-pocket max' without defining it, which breaks the playbook rule on jargon. Define it in a few words ('the most you'd pay in a year') or cut it to keep one idea. Beat 2's line is also heavy: three facts in one sentence. Split the 'Premium is your monthly price' definition from the 'B saves $600' result, or shorten the line to 'Plan B is $50 cheaper a month. Healthy year: it saves $600.'"
     ]
   }
 ]
