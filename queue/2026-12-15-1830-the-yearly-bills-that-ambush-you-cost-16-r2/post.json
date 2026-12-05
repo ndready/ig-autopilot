@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-15",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "notebook",
+  "hook_formula": 6,
+  "topic": "The yearly bills that ambush you cost $16 a week",
+  "angle": "Car insurance $600 + renewal $120 + annual fee $96 = $816. $816 / 52 = $16 a week. Make a tiny sinking fund and renewal day is a non-event. Notebook with a table.",
+  "hook": "Yearly bills hit for ==$816==. Guess the weekly cost.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Yearly bills hit for ==$816==. Guess the weekly cost.",
+      "score": 78
+    },
+    {
+      "formula": 13,
+      "text": "$816 of yearly bills ==shrinks== to one small number",
+      "score": 68
+    },
+    {
+      "formula": 19,
+      "text": "Do this before your next ==yearly== bill hits",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you yearly bills are a ==weekly== number",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If yearly bills ambush you, ==watch== this",
+      "score": 56
+    }
+  ],
+  "caption": "Yearly bills hit for $816. Guess the weekly cost.\nCar insurance $600, registration $120, card fee $96. Split by 12, that's a $68 auto-transfer on payday, so renewal day is a non-event. The weekly version is about $16.\nSend this to the friend who forgot the car insurance again.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 9,
+    "numbers": 18,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Two cadences muddy the one idea. The brief's promise is '$16 a week', but the action is a '$68 a month' transfer, and the weekly figure only appears in beat 3 and the caption. Pick the one the viewer acts on. Since your audience is paid monthly, lead with $68 a month in the hook and show $16 a week as the small reframe. Example hook: 'Three yearly bills cost $68 a month. Most people see $816.'",
+      "Beat 3 line 'Guess. $816 over 52 weeks is $15.69...' repeats the hook's 'Guess' after the viewer has already been asked, so it reads as a stall. Cut it to 'Answer: $816 / 52 is $15.69. Call it $16 a week.' The quiz visual is good because it pays off the hook's open loop.",
+      "Beat 4 packs in the hypothetical savings, the APR definition and the interest math, all in about 23 words. The '$140 saved' figure is arbitrary and never connects to the $68 plan. Write: 'No fund? Put $816 on a card at 24% APR (the yearly interest rate). One year of interest: about $196.' Then drop the $140 split. If you keep $676, add 'if you never pay it down' so the $162 is clearly a simplification.",
+      "The closing rule 'Yearly total / 12 = monthly transfer' has no number, and the playbook wants a saveable rule with one. Use 'Yearly bills / 12 = your payday transfer. $816 / 12 = $68.' Beat 6 is also the third 'count' visual, after beats 1 and 4. Swap it for a checklist or a table of the three bills with their monthly slice ($50, $10, $8), which also matches the brief's 'notebook with a table'.",
+      "Visuals only partly vary: count, receipt, quiz, count, split, count. Make beat 4 a versus or flip, such as 'Sinking fund $0 interest vs card $162 interest', and beat 6 a checklist. Check that the '[-$600]' bracket notation in the receipt items renders as intended and doesn't print literal brackets. The hook line 'Yearly bills hit for $816' is also slightly clunky. 'Three yearly bills. One $816 hit.' reads faster for a tired thumb."
+    ]
+  },
+  "scheduled_at": "2026-12-15T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 55",
+  "beats": [
+    {
+      "line": "Yearly bills hit for $816. Guess the weekly cost.",
+      "text": "Yearly bills hit for ==$816==. Guess the weekly cost.",
+      "label": "yearly bills",
+      "visual": {
+        "type": "count",
+        "number": "$816",
+        "label": "in ==yearly bills==, three of them"
+      },
+      "cta": false
+    },
+    {
+      "line": "Car insurance, $600. Registration, $120. Card fee, $96. Total: $816.",
+      "text": "Three bills, one ==$816== hit",
+      "label": "the ambush",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$816== ambush",
+        "items": [
+          [
+            "Car insurance",
+            "[-$600]"
+          ],
+          [
+            "Car registration",
+            "[-$120]"
+          ],
+          [
+            "Card annual fee",
+            "[-$96]"
+          ]
+        ],
+        "total": [
+          "Due this year",
+          "[-$816]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Guess. $816 over 52 weeks is $15.69. Call it $16 a week.",
+      "text": "$816 / 52 = ==$16== a week",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$816 over 52 weeks is?",
+        "options": [
+          "$6",
+          "$16",
+          "$26"
+        ],
+        "answer": "$16"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you've got $140 saved. The other $676 hits a card at 24% APR, the yearly interest rate. Carry it a year: about $162.",
+      "text": "$676 on a card costs ==$162==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$162",
+        "label": "a year in interest on ==$676== at 24% APR"
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid monthly? $816 divided by 12 is $68. Open your bank app and set a $68 auto-transfer for payday.",
+      "text": "Set a ==$68== auto-transfer",
+      "label": "the fix",
+      "visual": {
+        "type": "split",
+        "title": "$816 / 12 = ==$68== a month",
+        "items": [
+          [
+            "Car insurance",
+            "$50"
+          ],
+          [
+            "Registration",
+            "$10"
+          ],
+          [
+            "Card fee",
+            "$8"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: yearly total divided by 12 is your monthly transfer. Send this to the friend who forgot the car insurance again.",
+      "text": "Yearly total / 12 = ==monthly== transfer",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$68",
+        "label": "$816 / 12 a month. ==Yearly total== / 12"
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Yearly bills hit for ==$816==. Guess the weekly cost.",
+  "cover_sub": "most people guess wrong",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 51.576
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T20:30:00-05:00",
+    "status": "queued"
+  }
+}
