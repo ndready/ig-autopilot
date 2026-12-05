@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-11",
+  "time": "10:53",
+  "scheduled_at": "2026-12-11T10:53:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "Open your bank app. What was your lowest balance last month?\nA $40 low means a $60 surprise bill is a problem. A $400 low means it's a Tuesday.\nJust the number is fine.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "\"I check my balance ___ times\" has no $ figure, so it's vague. Ask for a real number: \"What was your lowest balance last month?\"",
+      "Add a worked contrast: a $40 low means a $60 surprise bill is a problem, and a $400 low means it's a Tuesday.",
+      "The first line should carry the action. Open with \"Open your bank app.\" so there's a task under 10 minutes."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "status": "queued",
+  "attempts": 0
+}

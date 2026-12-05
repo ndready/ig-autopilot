@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "time": "17:33",
+  "scheduled_at": "2026-12-11T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Three $25 payment plans are one $75 bill.\nEach one is a $100 coat you could have waited a week for.\nBuy-now-pay-later (splitting a price into 4 payments) feels small. Open your bank app and count your active plans. What's your number?",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "\"Can't pay today's price in cash? Wait a week.\" is a question the reader can shrug off. Open with the cost reveal: \"Three $25 payment plans are one $75 bill.\"",
+      "One $100 coat is a trivial stake. Stack three plans: 3 x $25 = $75 due each payment date, for $300 of stuff.",
+      "Buy-now-pay-later is never named or explained. Add \"(splitting a price into 4 payments)\"."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-11-1733-three-25-payment-plans-a.jpg",
+  "card": "Can't pay cash today? ==Wait== a week."
+}

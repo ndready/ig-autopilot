@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-11",
+  "time": "13:37",
+  "scheduled_at": "2026-12-11T13:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": 22,
+  "text": "When the Fed (the US central bank) moves rates a quarter point, a $6,000 card balance costs about $15 more a year.\nBut say your card charges 24% APR (yearly interest rate). That's $1,440 a year, or $120 a month.\nThe balance is the lever, not the headline.\nOpen your card app and find your APR.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "\"Myth: the Fed is why I'm broke.\" implies a personal claim and doesn't explain the Fed. Write \"When the Fed (the US central bank) moves rates a quarter point...\"",
+      "The $1.25 a month result is too small to feel. Add the bigger lever: say a $6,000 balance at 24% APR (yearly interest rate) costs $1,440 a year, or $120 a month.",
+      "The $6,000 balance has no stated rate, so it's hard to follow. Write \"Say your card charges 24%.\" to make it clearly hypothetical."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-11-1337-when-the-fed-the-us-cent.jpg",
+  "card": "Myth: the Fed broke you. Math: ==$1.25== a month."
+}
