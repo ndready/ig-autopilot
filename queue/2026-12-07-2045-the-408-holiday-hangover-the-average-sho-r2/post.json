@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-07",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "countup",
+  "hook_formula": "Cost reveal",
+  "topic": "The $408 holiday hangover: the average shopper expects to carry this m",
+  "angle": "Example: $408 of holiday debt, cleared by the end of February (about 12 weeks). $408 divided by 12 = $34 a week. At 20 weeks it's $20 a week. Table: 12 weeks [-$34 a week], 20 weeks [-$20 a week]. Habit: pick the end date first, then divide.",
+  "hook": "$408 holiday debt is ==$34== a week for 12 weeks",
+  "source": "daily-scan",
+  "why_now": "A survey found 44% of Americans expect holiday debt, averaging $408 per shopper (Omnisend, polled in August, covered by Money Under 30). Newsweek reports 67% of Gen Z expect holiday debt. Cyber Week is just over and the bills arrive in January.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Cost reveal",
+      "text": "$408 holiday debt is ==$34== a week for 12 weeks",
+      "score": 84
+    },
+    {
+      "formula": "Specific person",
+      "text": "Expecting ==$408== of holiday debt? Do this first",
+      "score": 74
+    },
+    {
+      "formula": "Myth flip",
+      "text": "Holiday debt isn't ==$408==. It's $34 a week",
+      "score": 76
+    },
+    {
+      "formula": "Mistake",
+      "text": "Paying off $408 ==whenever== is the mistake",
+      "score": 71
+    },
+    {
+      "formula": "If This, Then Watch",
+      "text": "Say your cards show ==$408== on Jan 1. Now what?",
+      "score": 70
+    }
+  ],
+  "caption": "$408 holiday debt is $34 a week for 12 weeks.\nOmnisend's survey says 44% of Americans expect holiday debt, about $408 each. Rule: pick the end date, then divide. $408 / 12 weeks = $34. At 20 weeks it's about $20. If your card charges 24% interest a year, add about $11 at 12 weeks or $19 at 20 weeks.\nSend this to the friend who says they'll deal with it in January.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.3,
+    "hook_words": 10,
+    "numbers": 16,
+    "humanizer": 93,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the plan doesn't clear the debt it describes. $34 x 12 = $408 only covers the principal, so the 24% interest you quote in beat 4 is left over. $20 x 20 = $400 also falls short of $408. Fix: say 'about $34' and add one plain line, 'add a few dollars for interest', or show the payment as $35 a week for 12 weeks and $22 for 20. Keep the numbers identical in the voice, the versus card, the receipt and the caption.",
+      "Accuracy: the 'about $11' and '$19' interest figures need a stated basis. Write 'at 24% APR (the yearly interest rate), roughly $11 over 12 weeks' once, and use the same phrase in the caption. Also check that '$408 holiday debt' reads as a hypothetical. The $408 is a survey average, not the reader's balance. Open with 'Say you're carrying $408' in the voice line.",
+      "Stakes: $408 and an $8 interest gap ($11 vs $19) won't make anyone feel much. Raise the stakes with a real cost: 'Skip the plan and the card is still $408 in March, plus about $8 a month in interest at 24%.' Or use the $34 weekly payment against a monthly figure ($34 x 4 = $136 a month) so the reader sees the size of the commitment.",
+      "Hook: the cover line is solid, but 'holiday debt' with a bare $34 is slightly abstract. Try 'Say $408 of holiday debt is gone by Feb 28. That's $34 a week.' It states the end date, which is the habit itself. Keep the 'Cost reveal' formula, and cut the unrelated 'If This, Then Watch' alternative.",
+      "Visual: beats 1 and 2 both use the `count` visual back to back. Swap beat 2 for `bars` (44% expect debt vs 56% don't) or a split. The receipt items show literal brackets ('[-$34 a week]'). Remove them and write '-$34 a week'. Beat 4's voice line is a number pile (20 weeks, $20, 24%, $11, $19). Trim it to: '12 weeks costs about $11 in interest. 20 weeks costs about $19.'"
+    ]
+  },
+  "scheduled_at": "2026-12-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 26",
+  "beats": [
+    {
+      "line": "$408 holiday debt is $34 a week for 12 weeks. Here's the math.",
+      "text": "$408 holiday debt is ==$34== a week for 12 weeks",
+      "label": "holiday hangover",
+      "visual": {
+        "type": "count",
+        "number": "$34",
+        "label": "a week: $408 over ==12 weeks=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Omnisend says 44% of Americans expect holiday debt, about $408 each. Santa won't cover it.",
+      "text": "==44%== expect holiday debt",
+      "label": "the survey",
+      "visual": {
+        "type": "count",
+        "number": "44%",
+        "label": "expect ==holiday debt==, averaging $408"
+      },
+      "cta": false
+    },
+    {
+      "line": "Pick the end date first. Say 12 weeks. Then divide: $408 over 12 weeks is $34.",
+      "text": "End date first, then ==divide==",
+      "label": "the habit",
+      "visual": {
+        "type": "flip",
+        "myth": "I'll pay it off whenever",
+        "fact": "End date first. $408 / 12 weeks = $34",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Twenty weeks is about $20. If your card charges 24% interest a year, that's about $11 over 12 weeks, $19 over 20.",
+      "text": "Slower costs ==more== interest",
+      "label": "the trade",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "12 weeks",
+          "value": "$34 a week",
+          "note": "about $11 interest at 24%"
+        },
+        "right": {
+          "label": "20 weeks",
+          "value": "$20 a week",
+          "note": "about $19 interest at 24%"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app. Set a $34 weekly card payment.",
+      "text": "Set the ==$34== payment",
+      "label": "one action",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Add a card payment",
+          "Set $34, every week"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: end date first, then divide. Send this to the friend who'll deal with it in January.",
+      "text": "$408 / 12 weeks = ==$34==",
+      "label": "remember",
+      "visual": {
+        "type": "receipt",
+        "title": "Pick the ==end date== first",
+        "items": [
+          [
+            "Debt",
+            "[-$408]"
+          ],
+          [
+            "12 weeks",
+            "[-$34 a week]"
+          ],
+          [
+            "20 weeks",
+            "[-$20 a week]"
+          ]
+        ],
+        "total": [
+          "The rule",
+          "$408 / 12 = $34"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "$408 holiday debt is ==$34== a week for 12 weeks",
+  "cover_sub": "your holiday debt, the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 39.608
+  }
+}
