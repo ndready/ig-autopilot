@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-07",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "Where a $3,000 paycheck goes",
+  "angle": "Say take-home is $3,000: rent $1,100, car $450, food $400, phone and internet $120, debt $150 leaves $780. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Where a ==$3,000== paycheck goes, line by line",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Where a ==$3,000== paycheck goes, line by line",
+      "score": 88
+    },
+    {
+      "formula": "13 Before And After",
+      "text": "$3,000 in, ==$780== left to spend. Here's where it went",
+      "score": 80
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Cutting lattes won't fix it. ==Rent== is the big line.",
+      "score": 74
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you take home ==$3,000==, watch where it goes",
+      "score": 70
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you what $3,000 a month ==really== covers",
+      "score": 66
+    }
+  ],
+  "caption": "Where a $3,000 paycheck goes, line by line.\nSay you take home $3,000 a month. Five costs take $2,220 and leave $780, about $180 a week.\nSend this to whoever asks where payday went.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 68,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 8,
+    "numbers": 37,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy is solid. $2,220 total, $780 left, $9,360 a year, $26,640 a year, about $180 a week and $50 x 20 = $1,000 all check out. The only soft spot is that '$780 left to spend' has to cover gas, clothes, fun and everything else not listed. Add one line on the math slide or table, such as 'covers gas, fun and everything else', so it doesn't read as free cash.",
+      "Slides 7 and 8 are both `versus`, back to back. The design rules forbid repeating a layout except `text`. Merge them into one slide, or turn slide 8 into a `math` or `big_number` slide: '$180 a week - $50 saved = $130 to spend'.",
+      "Slide 8 brings in a $50 weekly save out of nowhere, and the checklist never mentions it. This is the real payoff (first $1,000 in 20 weeks), but it is buried. Give it a clear label such as 'Move $50 a week and you've got $1,000 by May', and make the action 'Open your bank app and set a $50 weekly auto-transfer'. That is one action, it names the screen, and it takes under 10 minutes.",
+      "Checklist item 3, 'Subtract from take-home. Divide by 4.3.', packs two actions into one line, and 4.3 is never explained. Split it: 'Subtract them from take-home' and 'Divide what's left by 4.3 (weeks in a month)'. Or drop the 4.3 and use '÷ 4' for simplicity. The step still has to be clear enough for a sound-off viewer.",
+      "The hook and cover have no baseline: 'a $3,000 paycheck' doesn't say it's monthly take-home. Try 'Where $3,000 a month in take-home goes, line by line', or keep the cover as is and put 'monthly take-home' in the sub. Also, slides 3, 4 and 6 show the same numbers three times. Cut slide 6 or fold its '$180 a week' line into the table, and use the room for a stakes line such as 'Five costs take 74% of pay' with a saveable rule like 'Fixed costs over 75%? Start with rent or car.'"
+    ]
+  },
+  "scheduled_at": "2026-12-07T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 22",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Where a ==$3,000== paycheck goes, line by line",
+      "sub": "One month, shown like a receipt",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "The ==$2,220== that's gone first",
+      "body": "Say you take home $3,000 a month, after taxes. Five costs take $2,220 before you spend a dollar.",
+      "math": []
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The $3,000 receipt",
+      "rows": [
+        [
+          "Rent",
+          "[-$1,100]"
+        ],
+        [
+          "Car",
+          "[-$450]"
+        ],
+        [
+          "Food",
+          "[-$400]"
+        ],
+        [
+          "Phone and internet",
+          "[-$120]"
+        ],
+        [
+          "Debt payment",
+          "[-$150]"
+        ]
+      ],
+      "total": [
+        "Left to spend",
+        "[+$780]"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "==Rent== is about half of the $2,220",
+      "items": [
+        [
+          "Rent",
+          "$1,100"
+        ],
+        [
+          "Car",
+          "$450"
+        ],
+        [
+          "Food",
+          "$400"
+        ],
+        [
+          "Phone + debt",
+          "$270"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$9,360",
+      "title": "a year left to spend after ==5 costs==",
+      "body": "Five costs take $26,640 a year. $780 x 12 months = $9,360."
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "What's left to spend",
+      "body": "",
+      "math": [
+        "Take-home [+$3,000]",
+        "5 costs [-$2,220]",
+        "= $780 left a month",
+        "= $180 a week to spend"
+      ]
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "a month",
+        "value": "$780",
+        "note": "One lump. Easy to lose."
+      },
+      "right": {
+        "label": "a week",
+        "value": "$180",
+        "note": "$180 a week. Easy to see."
+      }
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "set aside",
+        "value": "$50",
+        "note": "$1,000 in 20 weeks"
+      },
+      "right": {
+        "label": "still yours",
+        "value": "$130",
+        "note": "a week, no guilt"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Open your bank app",
+        "Write your 5 biggest costs",
+        "Subtract from take-home. Divide by 4.3."
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever asks where payday went",
+      "body": "Left to spend = pay minus costs. Divide by 4.3 for your week. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel showing where a $3,000 monthly paycheck goes as a receipt: rent $1,100, car $450, food $400, phone and internet $120, debt $150. That leaves $780 a month, or $9,360 a year, about $180 a week. Setting aside $50 a week reaches $1,000 in 20 weeks and leaves $130 a week.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 3 (table)",
+      "msg": "text still overflows after shrinking: table"
+    },
+    {
+      "level": "error",
+      "at": "item 4 (bars)",
+      "msg": "text still overflows after shrinking: title"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T12:00:00-05:00",
+    "status": "queued"
+  }
+}
