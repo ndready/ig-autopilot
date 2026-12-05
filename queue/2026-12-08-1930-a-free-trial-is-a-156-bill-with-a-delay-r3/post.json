@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-08",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "checklist",
+  "hook_formula": 22,
+  "topic": "A free trial is a $156 bill with a delay",
+  "angle": "$12.99 a month forgotten = $156 a year ($155.88). Checklist: set a phone reminder 2 days before every trial ends, cancel the same day, screenshot the confirmation. | lead with: A forgotten $12.99 free trial is $156 a year",
+  "hook": "A forgotten $12.99-a-month trial is ==$156== a year",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r3",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A forgotten $12.99-a-month trial is ==$156== a year",
+      "score": 88
+    },
+    {
+      "formula": 2,
+      "text": "Stop letting $12.99-a-month trials bill you ==$156== a year",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you trials cost ==$156== a year",
+      "score": 74
+    },
+    {
+      "formula": 19,
+      "text": "Set this reminder or pay ==$156== a year",
+      "score": 71
+    },
+    {
+      "formula": 10,
+      "text": "If you've ==forgotten== a free trial, watch this",
+      "score": 66
+    }
+  ],
+  "caption": "A forgotten $12.99-a-month trial is $156 a year.\nTwelve charges of $12.99 is $155.88. Set a reminder two days before it ends, cancel the same day, and screenshot the confirmation.\nSend this to the friend with three streaming trials running.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 8,
+    "numbers": 9,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "The checklist is incomplete. The brief promises three steps (reminder 2 days before, cancel the same day, screenshot the confirmation), but the on-screen checklist has only 'Open your Clock app' and 'Reminder 2 days before'. Cancel and screenshot appear only in the caption, so a sound-off viewer never sees them. Change the items to: 'Reminder 2 days before it ends', 'Cancel the same day', 'Screenshot the confirmation'. Drop 'Open your Clock app', since it's just the how of step one. If that makes the beat two actions, split it into two beats, or keep the spoken line to the reminder and let the checklist show the full save-it list.",
+      "The receipt beat is a weak visual. Three identical rows ('Months 1-4 / 5-8 / 9-12 = -$51.96') are padding and a sound-off viewer learns nothing from them. Show something that proves the math, such as a 'Jan $12.99, Feb $12.99, Mar $12.99 ... Dec $12.99' strip, or rows of '$12.99 x 4 = $51.96' under a shared 'x 3' label. Better still, merge this beat into the count beat so $156 doesn't appear three times in the first 15 seconds.",
+      "The $156 figure repeats in beats 1, 2 and 5 (and in the hooks) with little new information. Use the space for the better stake: lead the stack beat with the $468 payoff, or move 'three trials = $39 a month' earlier. Also state the assumption once: '$468 if you forget three trials at $12.99 each'. The spoken line 'Forget three trials?' is fine, but the bars need a base label such as 'at $12.99 each, 12 months'.",
+      "The checklist closer is missing the step that makes the idea feel fresh and the pain concrete. The 'bill with a delay' line from the brief's hook is the strongest original phrase, yet it only appears buried in beat 1. Consider using 'A free trial is a $156 bill with a delay' as the on-screen hook, or at least the beat 1 text. 'Set a reminder' is the generic tip, so lean on the reframe. Say it plainly once: 'Free isn't free, it's a bill with a delay.'",
+      "The CTA beat does the job but is thin. 'Send this to the friend with three streaming trials running' names a person, but add a reason that makes them look smart: 'Send this to the friend who says they'll cancel it later.' Also add the account's standard close 'Follow for one money page a day' to the caption. The beat 6 text 'Reminder 2 days early, skip $156' is a good number-based rule, so keep it, and consider adding a visual (such as a single checkmark or the $156 crossed out) so the final frame isn't text-only."
+    ]
+  },
+  "scheduled_at": "2026-12-08T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 31",
+  "beats": [
+    {
+      "line": "A forgotten $12.99-a-month trial is $156 a year. It's a bill with a delay.",
+      "text": "A forgotten $12.99-a-month trial is ==$156== a year",
+      "label": "free trial math",
+      "visual": {
+        "type": "count",
+        "number": "$156",
+        "label": "a year from a ==$12.99== a month trial you forgot"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you forget for a full year. Twelve charges of $12.99 is $155.88. So, about $156.",
+      "text": "$12.99 x 12 = ==$155.88==",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "$12.99 x ==12== months",
+        "items": [
+          [
+            "Months 1-4",
+            "[-$51.96]"
+          ],
+          [
+            "Months 5-8",
+            "[-$51.96]"
+          ],
+          [
+            "Months 9-12",
+            "[-$51.96]"
+          ]
+        ],
+        "total": [
+          "A year",
+          "[-$155.88]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Forget three trials? About $468 a year. That's $39 a month for apps you don't open.",
+      "text": "Three trials, ==$468== a year",
+      "label": "the stack",
+      "visual": {
+        "type": "bars",
+        "title": "Forgotten trials, ==one year==",
+        "items": [
+          [
+            "One trial",
+            "$156"
+          ],
+          [
+            "Two trials",
+            "$312"
+          ],
+          [
+            "Three trials",
+            "$468"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your Clock app and set a reminder for every trial. Two days before it ends.",
+      "text": "Set the ==reminder== first",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Every free trial",
+        "items": [
+          "Open your Clock app",
+          "Reminder 2 days before"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Same trial. Forgot it: $156. Reminder set, trial cancelled in time: $0.",
+      "text": "Same trial, ==two== outcomes",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "forgot it",
+          "value": "$156",
+          "note": "12 charges of $12.99"
+        },
+        "right": {
+          "label": "reminder set",
+          "value": "$0",
+          "note": "cancelled before it ends"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Send this to the friend with three streaming trials running.",
+      "text": "Reminder ==2 days== early, skip $156",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "A forgotten $12.99-a-month trial is ==$156== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.315
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T21:30:00-05:00",
+    "status": "queued"
+  }
+}

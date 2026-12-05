@@ -49,3 +49,19 @@
 [autopilot] generate: editor 7 (best 7.2) -> rewrite: ["Slides 4, 5, 6 and 9 all show the same $400 -> $300 -> $1,200 comparison. Cut the 'table' slide (9) or the 'versus' slide (6), and use the freed slot for something new. For example, show the same 25% cut at $200 and $600 a month so readers can find their own number. Keep it labeled as an example, not a result. A table after the checklist also weakens the save slide and delays the CTA.", "Checklist: 'Open your bank app / Add up last month's takeout / Divide it by 4 / Set it as a monthly auto-transfer' packs four actions into one slide, and 'Divide it by 4' doesn't say what the result is. Rewrite it as: 'Open your bank app', 'Add up last month's takeout', 'Take 25% of it: that's your monthly save', 'Set that as an auto-transfer'. Or cut it to the one action 'Open your bank app and set a $100 monthly auto-transfer'."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-08-1200-the-small-habit-from-your-20s-math-a-vir-r3 (carousel, editor 7.2, hook #20 score 86, grade 5.5, gate pass)
+[autopilot] keeper: replaced 2026-12-08-1200-free-shipping-cost-you-23-today-r2 (editor 6.8 < 7.0) -> 2026-12-08-1200-the-small-habit-from-your-20s-math-a-vir-r3
+[autopilot] keeper: 2026-12-08-1930-bills-under-50-the-one-page-split-of-a-2-r2 still weak after 2 tries (editor 6.4 < 7.0); holding it and filling the slot from the bank
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Unstated assumption: beats 3 and 5 say the first charge lands on 'day eight' and 'cancelled before day 8'. That only holds for a 7-day trial, and the brief never says so. Fix: in beat 1 write 'Say a 7-day trial at $12.99 a month slips by.' Otherwise change beat 3 to 'The first charge lands when the trial ends.' and beat 5's note to 'cancelled before it ends'.", "Overclaim in the last beat: the visual 'kept for every trial you cancel on time' with $156. Most trials aren't $12.99, and the $156 only applies if you would have forgotten. Change the visual label to 'a year kept on one $12.99 trial you cancel on time'. Also change the beat 5 line 'Do it once, keep $156' to 'Do it each time. One $12.99 trial is $156 a year.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7.1) -> rewrite: ['Hook: "One $12.99 trial is a ==$156== bill with a delay" gives $156 no unit or baseline, which the playbook says to stop. The brief said to lead with "A forgotten $12.99 free trial is $156 a year". Use that, or "A forgotten $12.99 trial is a $156-a-year bill with a delay."', 'Beat 5 line: "Cancel the same day. Screenshot the confirmation. Do it each time." puts two actions in one beat, and it repeats the checklist already shown in beat 4. Give beat 5 one job, the payoff: "Reminder set, cancelled before it ends: $0. Forgotten: $156." Keep "screenshot" in the checklist beat only.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7.1) -> rewrite: ['Hook: "A forgotten $12.99 free trial is ==$156== a year" never says $12.99 is monthly, which the playbook\'s baseline-and-unit rule asks for. Write "A forgotten $12.99-a-month trial is ==$156== a year" (9 words). Make the same change in beat 1\'s visual label: "a year from a $12.99 a month trial you forgot".', 'Beat 3 line: "A month of groceries for apps you don\'t use." This is an unsupported claim, and $468 a year is only $39 a month. Cut it or replace it with a checkable fact, e.g. "That\'s $39 a month for apps you don\'t open." ($468 / 12 = $39, which also fits a dry line.)']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 41.3s
