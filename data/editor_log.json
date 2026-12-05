@@ -1,46 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Add the yearly total: $25 x 52 is $1,300.",
-      "'No explaining' is a good dry line. Keep it.",
-      "Rating needs a baseline. Say what the $25 is out of."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Math is correct ($4,800 x 3.6% = $173), but '3.6%' has no source. Make it 'Say prices rise 3.6%.'",
-      "No action. Add one for today.",
-      "Add a question so it earns replies."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Hook is a fill-in-the-blank. Ask the real question: what's left on payday?",
-      "$600 is easier to feel as $20 a day.",
-      "Keep the 3-word answer."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "'Before Dec 31' and 'if your plan year ends Dec 31' contradict. Pick the conditional.",
-      "'$220 could vanish' reads as fact. Make it 'Say you've got $220 left.'",
-      "Many plans allow carryover. Add 'unless your plan allows carryover.'"
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7.6,
     "pass": false,
     "notes": [
@@ -3480,6 +3440,54 @@
       "QUIZ FLAW: 'Which payment means zero interest?' has two right answers, because paying $1,000 also costs $0 interest. Reword the question to 'What's the least you can pay and owe zero interest?' and set the answer to $800. Then beats 2 and 3 are airtight, and the answer line should say 'The $1,000 works too, but you don't need to.'",
       "JARGON AND CLARITY: 'statement balance' is never explained, and APR is defined only in the caption. In beat 1 or 3, say in a few words what the statement is: 'Statement = what you owed on closing day. Swipes since then aren't on it.' Define APR on screen or drop it. The caveat 'if you paid last month's bill in full' is spoken but should also show as small on-screen text.",
       "STAKES AND SAVEABILITY: a yearly $150-ish cost is mild, and there's no rule of thumb with a number. Lead the hook and count beat with the yearly cost, e.g. '$765 left unpaid costs about $184 a year at 24%.' End on a numbered rule such as 'Pay $800, not $35' instead of 'Pay the statement, not the minimum.' The hook 'Nobody tells you...' is a vague unsourced claim, so use the stronger '$1,000 shows. Pay $800.' as the main hook."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Beat 1 reads like a title, not a hook. \"Bills under 50%: the one-page split of a $2,800 paycheck\" has no felt problem. Your own option 1 is stronger: \"A 30-line budget is wrong. ==3 lines== win.\" Use it as the beat 1 text. Cut the spoken line to \"Skip the 30-line budget. Three lines is enough for a $2,800 paycheck.\"",
+      "The close has two actions in one beat: \"Screenshot that. Send this to the friend starting their first job.\" This breaks the playbook rule of one action per beat. Split them, or keep only the send line. Better, add one under-10-minute action that names a screen: \"Open your bank app and set a $140 transfer to savings for the 1st.\" It must be consistent with the $560 line.",
+      "Line three says \"$560 a month for savings and debt... Your first $1,000 takes under two months.\" That only holds if all $560 goes to savings, and the draft never says so. Write \"If all $560 goes to savings, your first $1,000 lands in 2 months ($560 x 2 = $1,120).\" Also name a debt case, since the pillar is debt_basics, e.g. \"Or put $300 on a card and $260 in savings.\"",
+      "Beat 4's versus visual (monthly $840 vs weekly $194) compares the same money to itself. It isn't a real contrast, and the closing screen is plain text. Replace it with a visual that shows the idea, like a 3-row table (Bills $1,400 / Yours $840 / Future you $560) that totals $2,800. That gives the brief's save-worthy table. Also swap one of the two identical count visuals for a different type, such as bars or a checklist.",
+      "\"Take-home\" is never defined, and the 50/30/20 split is a very common tip. Add \"take-home, the amount that hits your bank\" on first use. Then add a fresh twist and one dry line, for example \"If bills are $1,700 of $2,800, that's 61%. Here's the first $300 to trim.\" The dry line could be \"Yes, three lines. No app required.\" Keep it hypothetical, not a made-up result."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Accuracy, beats 3 to 5 contradict each other. Beat 3 says bills are $1,700, but beat 4 still gives 'future you' $560, which only works if bills are $1,400. If bills are $1,700, only $1,100 is left. Fix: keep the reel on the clean $2,800 split. Move the $1,700 case to one line, like 'Bills at $1,700? You're at 61%. Trim $300 over time.' Don't reuse $560 after it.",
+      "Accuracy, beat 5: 'Set a $140 weekly savings transfer' doesn't match $560 a month. $140 x 52 / 12 is about $607 a month. Weekly also clashes with a monthly paycheck. Write 'Set a $560 auto-transfer for payday' (or $130 weekly), and make it the same figure as the 20% line.",
+      "Clarity, beat 4 versus card: 'all to savings $560' against 'saved a month $260', with '$300 a month to card' as a note, is hard to read sound-off. It also never says when the $1,000 lands on the $260 path (about 4 months). It introduces a card out of nowhere. Cut to one path: '$560 x 2 months = $1,120. Your first $1,000.' Or label the versus 'Card debt: $300 to card + $260 saved' and add 'first $1,000 in 4 months'.",
+      "Hook and stakes: '30-line budget is wrong' is a claim with no number the viewer can feel, and '30-line' is invented. Use a yearly figure the playbook asks for: 'Your $2,800 paycheck: $840 is yours. That's $10,080 a year.' Or lead with '$560 a month is $6,720 a year for future you.' Also match the brief hook by putting 'Bills under 50%' on the cover.",
+      "Originality and shareability: this is the 50/30/20 rule with no new angle, and 'Three lines. That's the page.' repeats beat 1. Give it a fresh twist, such as 'the 30% is yours, no guilt'. Add a dry line instead of the repeat. Name a specific friend: 'Send this to the friend who says they're broke by the 20th.' Add 'Follow for one money page a day' to the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Hook \"Bills under 50%. Then $840 is yours.\" gives $840 with no baseline, which the playbook says to stop. Name the paycheck in the hook: \"Bills under 50% of $2,800 leaves $840 that's yours.\" That's still 10 words or fewer if you cut \"Then\". The brief's hook, \"the one-page split of a $2,800 paycheck\", is also a title and not a hook.",
+      "The angle says 20% is \"future you and debt\", but the draft drops debt completely. The pillar is debt_basics, so add one line in beat 2 or 4: \"$560 is savings and debt payments. Card minimums come out of it first.\" Without that, beat 4's \"$560 clears your first $1,000 in two months\" is wrong for anyone who has debt.",
+      "Beat 4's action is \"set a $560 auto-transfer\", which only fits someone with exactly $2,800 take-home. Write \"20% of your take-home. On $2,800, that's $560.\" The on-screen text can stay \"Set a 20% auto-transfer ($560)\". Then the action works for every viewer, not just the example.",
+      "Beat 5 (the twist) comes after the do-this-tonight action and adds a second action: \"Trim $300 over time.\" \"Over time\" is vague and breaks the one-action-per-beat rule. Either move the twist before beat 4, or make it specific: \"Bills at $1,700? Cut $300 by March, or bank 20% anyway and fix bills later.\" Better still, cut the second action and keep it as a one-line caption note.",
+      "This is the 100th 50/30/20 post, so originality is low. Add a fresher angle or stake, e.g. \"$840 is $28 a day to spend on purpose\" ($840 / 30), or the yearly gap between a 61% bill load and a 50% one ($300 x 12 = $3,600 a year). Put that $3,600 in the hook or beat 5 so the stakes feel bigger than $300."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Hook and beat 1: \"Bills under 50% of $2,800 leaves $840 that's yours.\" is logically wrong. Bills under 50% leaves MORE than $1,400 for everything else. The $840 is the 30% slice, not what's left after bills. It's also a grammar mismatch (\"bills ... leaves\"). Rewrite: \"On $2,800, bills get $1,400. Here's the rest of the page.\" Or: \"$2,800 paycheck: $1,400 bills, $840 yours, $560 future you.\" Keep the number-first style, and make sure the hook doesn't contradict beat 2.",
+      "Beat 4 (twist) never shows where the $300 comes from, and the stakes are buried. Show the math: \"$1,700 bills - $1,400 = $300 over. $300 x 12 = $3,600 a year.\" Then say it comes out of your $840, leaving $540. Without that line the $3,600 floats free. Moving \"$3,600 a year\" into the hook or a bigger on-screen number would raise the stakes. Put the $540 on the versus card too.",
+      "Beat 5 and caption contradict the split. The split says $560 covers savings AND debt, and beat 2 says card minimums come first. Yet beat 5 sends the full 20% ($560) to a savings account, leaving nothing for the minimums. The caption's \"If your bills run high, still bank the 20% and fix bills later\" doesn't add up either: $1,700 + $560 leaves only $540 for you, not $840. It also drifts toward advice. Cut that sentence. Make the action: \"Auto-transfer $560 on payday after card minimums\", or pick a smaller number and name it.",
+      "Beat 5 stacks three checklist items under one action, and \"20% of take-home\" asks the reader to do math. Make it one beat, one action: \"Open your bank app. Set a $560 auto-transfer for payday.\" The checklist can stay, but cut it to two items. Define \"take-home\" once, in plain words (\"the pay that hits your account\").",
+      "Originality and visuals: 50/30/20 is the generic version of this tip, and the $28-a-day line is the only fresh angle. Lead with it, or make the $1,700 bills case the main story, since that's what most readers actually have. The split card is used in beats 2 and 6, and beat 2's on-screen text \"Three lines. That's the split.\" carries no number. Change beat 6 to a table or receipt card, and change beat 2's text to \"$1,400 / $840 / $560\"."
     ]
   }
 ]

@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-08",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "notebook",
+  "hook_formula": 22,
+  "topic": "Bills under 50%: the one-page split of a $2,800 paycheck",
+  "angle": "Example take-home $2,800. 50% bills = $1,400, 30% yours = $840, 20% future you and debt = $560. One rule of thumb to screenshot. Save-worthy table.",
+  "hook": "Bills under ==50%==. Then $840 is yours.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Bills under ==50%==. Then $840 is yours.",
+      "score": 80
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed ==$10,080== a year, guilt-free.",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke by the ==20th==, watch this.",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"I can't budget on $2,800.\" ==One page== says you can.",
+      "score": 69
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way: track ==everything==. Right way: 3 lines.",
+      "score": 66
+    }
+  ],
+  "caption": "Bills under 50%. Then $840 is yours.\nSay your take-home is $2,800: $1,400 for bills, $840 that's yours (that's $10,080 a year), $560 for future you. If bills run $1,700, that's 61%, so trim $300 over time.\nSend this to the friend who's broke by the 20th. Follow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 100,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 7,
+    "numbers": 17,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 4,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Hook \"Bills under 50%. Then $840 is yours.\" gives $840 with no baseline, which the playbook says to stop. Name the paycheck in the hook: \"Bills under 50% of $2,800 leaves $840 that's yours.\" That's still 10 words or fewer if you cut \"Then\". The brief's hook, \"the one-page split of a $2,800 paycheck\", is also a title and not a hook.",
+      "The angle says 20% is \"future you and debt\", but the draft drops debt completely. The pillar is debt_basics, so add one line in beat 2 or 4: \"$560 is savings and debt payments. Card minimums come out of it first.\" Without that, beat 4's \"$560 clears your first $1,000 in two months\" is wrong for anyone who has debt.",
+      "Beat 4's action is \"set a $560 auto-transfer\", which only fits someone with exactly $2,800 take-home. Write \"20% of your take-home. On $2,800, that's $560.\" The on-screen text can stay \"Set a 20% auto-transfer ($560)\". Then the action works for every viewer, not just the example.",
+      "Beat 5 (the twist) comes after the do-this-tonight action and adds a second action: \"Trim $300 over time.\" \"Over time\" is vague and breaks the one-action-per-beat rule. Either move the twist before beat 4, or make it specific: \"Bills at $1,700? Cut $300 by March, or bank 20% anyway and fix bills later.\" Better still, cut the second action and keep it as a one-line caption note.",
+      "This is the 100th 50/30/20 post, so originality is low. Add a fresher angle or stake, e.g. \"$840 is $28 a day to spend on purpose\" ($840 / 30), or the yearly gap between a 61% bill load and a 50% one ($300 x 12 = $3,600 a year). Put that $3,600 in the hook or beat 5 so the stakes feel bigger than $300."
+    ]
+  },
+  "scheduled_at": "2026-12-08T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 31",
+  "beats": [
+    {
+      "line": "Bills under 50 percent. Then $840 of your $2,800 paycheck is yours.",
+      "text": "Bills under ==50%==. Then $840 is yours.",
+      "label": "one page",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Bills get $1,400. Yours is $840. Future you gets $560. Three lines. Your spreadsheet can retire.",
+      "text": "Three lines. That's the split.",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,800== take-home",
+        "items": [
+          [
+            "Bills",
+            "$1,400"
+          ],
+          [
+            "Yours",
+            "$840"
+          ],
+          [
+            "Future you",
+            "$560"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That $840 is $10,080 a year. Spend it on purpose and it stops feeling like a leak.",
+      "text": "$840 a month is $10,080 a year",
+      "label": "no guilt",
+      "visual": {
+        "type": "count",
+        "number": "$10,080",
+        "label": "a year that's ==yours==, from $840 a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Future you's $560 clears your first $1,000 in two months. Tonight, open your bank app and set a $560 auto-transfer for payday.",
+      "text": "Set a $560 auto-transfer",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "$560 x 2 months = $1,120",
+        "items": [
+          "Open your bank app",
+          "Pick your savings account",
+          "Auto-transfer $560 on payday"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Bills at $1,700? You're at 61 percent. Trim $300 over time.",
+      "text": "Bills at $1,700 is 61%",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Bills at ==61%== of $2,800",
+        "items": [
+          [
+            "Rule: 50%",
+            "$1,400"
+          ],
+          [
+            "Your bills",
+            "$1,700"
+          ],
+          [
+            "To trim",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Bills under 50 percent, $840 yours. Send this to the friend who's broke by the 20th.",
+      "text": "Bills under ==50%==",
+      "label": "remember",
+      "visual": {
+        "type": "split",
+        "title": "The ==one-page== rule",
+        "items": [
+          [
+            "Bills",
+            "50%"
+          ],
+          [
+            "Yours",
+            "30%"
+          ],
+          [
+            "Future you",
+            "20%"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Bills under ==50%==",
+  "cover_sub": "the one-page split of $2,800",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 47.459
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T21:30:00-05:00",
+    "status": "queued"
+  }
+}
