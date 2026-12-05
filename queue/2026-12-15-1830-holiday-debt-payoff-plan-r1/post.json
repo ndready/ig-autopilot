@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-15",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "versus",
+  "hook_formula": 17,
+  "topic": "Holiday debt payoff plan",
+  "angle": "Example $1,223 owed: $102 a month over 12 months or $204 over 6, before interest; send to the friend who'll sort it in January. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Paying ==$116== instead of $218 costs $78 more",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Paying ==$116== instead of $218 costs $78 more",
+      "score": 86
+    },
+    {
+      "formula": 1,
+      "text": "$165 interest vs ==$87== on the same $1,223",
+      "score": 80
+    },
+    {
+      "formula": 22,
+      "text": "The ==lower== payment is the pricier plan",
+      "score": 76
+    },
+    {
+      "formula": 2,
+      "text": "Stop picking the ==lowest== payment on holiday debt",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you owe ==$1,223== after the holidays, watch this",
+      "score": 66
+    }
+  ],
+  "caption": "Paying $116 instead of $218 costs $78 more.\nExample: $1,223 owed at 24% APR. About $116 a month for 12 months pays back $1,388. About $218 for 6 months pays back $1,310.\nSend this to the friend sorting it in January.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 65,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 8,
+    "numbers": 15,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: 'Paying $116 instead of $218 costs $78 more' never says more of what. Write 'Paying $116 instead of $218 costs $78 more interest'. Cover on-screen text and caption need the same fix, so a sound-off viewer gets it in one second.",
+      "Last beat has too many jobs. The playbook says one action per beat. 'Rule: balance divided by 6, plus a bit. Open your card app, try it. Send this to the friend...' is a rule, an action and a send prompt. Split it: beat 5 gives the rule and the checklist, the final beat is only the send line.",
+      "'Balance / 6, plus a bit' is vague, and the specificity rules ban vague words. Your own numbers give the real rule: $1,223 / 6 = $204, and the true payment is $218, about 7% more. Write 'Balance / 6, plus 7%' and show '$204 + $14 = $218' in the checklist.",
+      "The $648 beat ('Still owed at halfway') is a near-repeat of the idea. It's a bit under what most viewers would guess ($1,223 / 2 = $612), but that's not shown. Either add the contrast ('not $612, because interest ate $36 of it') or cut it. Then spend the freed beat on a caveat: the fast plan only works if $218 fits your pay. If it doesn't, $116 beats missing payments. Add one calm line like that so it isn't read as pressure.",
+      "Stakes are modest ($78) and the 24% rate is an assumption. Open with 'If your card is 24% APR' in the first beat, and frame the gap against something felt, like 'That's $78 for the same $1,223'. Add 'before fees or new purchases' to the caption. Sharing: name a sharper reason, like 'Send this to the friend who says they'll just pay the minimum in January'."
+    ]
+  },
+  "scheduled_at": "2026-12-15T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 55",
+  "beats": [
+    {
+      "line": "Paying $116 instead of $218 costs $78 more. Same $1,223 holiday debt. Why?",
+      "text": "Paying $116 instead of $218 costs ==$78== more",
+      "label": "this or that",
+      "visual": {
+        "type": "count",
+        "number": "$1,223",
+        "label": "owed on a card at ==24% APR=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you owe $1,223 at 24% APR, the yearly rate. Twelve months: about $116 a month. Six months: about $218.",
+      "text": "Same debt, two speeds",
+      "label": "the split",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "12 months",
+          "value": "$116",
+          "note": "gentler a month"
+        },
+        "right": {
+          "label": "6 months",
+          "value": "$218",
+          "note": "heavier, over sooner"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Interest: about $165 on the slow plan, $87 on the fast.",
+      "text": "Interest, side by side",
+      "label": "add interest",
+      "visual": {
+        "type": "bars",
+        "title": "Interest at ==24% APR==",
+        "items": [
+          [
+            "12 months",
+            "$165"
+          ],
+          [
+            "6 months",
+            "$87"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "So the gentle plan pays back $1,388. The fast one, $1,310.",
+      "text": "Total paid on $1,223",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "Lower payment means cheaper plan",
+        "fact": "Slow plan: $1,388 total. Fast plan: $1,310.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Halfway through the slow plan, you'd still owe about $648.",
+      "text": "Still owed at halfway",
+      "label": "the catch",
+      "visual": {
+        "type": "count",
+        "number": "$648",
+        "label": "still owed after 6 payments of ==$116=="
+      },
+      "cta": false
+    },
+    {
+      "line": "The fast plan keeps the $78. Rule: balance divided by 6, plus a bit. Open your card app, try it. Send this to the friend sorting it in January.",
+      "text": "Balance / 6, plus a bit",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Try this in 10 minutes",
+        "items": [
+          "Open your card app",
+          "Balance / 6 = base payment",
+          "Add a bit for interest",
+          "Fits your pay? Set auto-pay"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Paying ==$116== instead of $218 costs $78 more",
+  "cover_sub": "same $1,223 debt at 24% APR",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 50.36
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T20:30:00-05:00",
+    "status": "queued"
+  }
+}
