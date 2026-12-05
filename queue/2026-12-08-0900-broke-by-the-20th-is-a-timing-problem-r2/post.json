@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-08",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "Broke by the 20th is a ==timing== problem",
+  "angle": "Paid on the 1st with $1,400 left to spend. That's $50 a day, or $350 a week. Spend $70 a day early and it's gone on day 20. Versus: $70 a day vs $50 a day.",
+  "hook": "Broke by the 20th is a ==timing== problem",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Broke by the 20th is a ==timing== problem",
+      "score": 84
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "Paid on the 1st, broke by the ==20th==? Watch",
+      "score": 76
+    },
+    {
+      "formula": "#17 Head To Head",
+      "text": "$70 a day vs $45 a day: the ==20th== math",
+      "score": 78
+    },
+    {
+      "formula": "Cost Reveal",
+      "text": "$70 a day empties $1,400 by ==day 20==",
+      "score": 82
+    },
+    {
+      "formula": "#12 The Objection",
+      "text": "\"I don't earn enough.\" It's the ==timing==",
+      "score": 71
+    }
+  ],
+  "caption": "Broke by the 20th is a timing problem.\nPaid on the 1st with $1,400 left after bills? About $45 a day covers all 31 days. $70 a day is gone on day 20.\nSend this to the friend who says payday feels like a month ago by the 15th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.1,
+    "hook_words": 8,
+    "numbers": 19,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"Broke by the 20th is a ==timing== problem\" has no number, and \"timing\" is a bit off, since the real cause is the daily pace. Your own option 4, \"$70 a day empties $1,400 by ==day 20==\", is more concrete and stops the thumb faster. Use it as the cover and keep the contrarian line as the beat 1 voiceover.",
+      "Beat 2 on-screen text, \"$25 more a day, 11 broke days\", gives away the twist from beat 3 before the viewer has the math. Change it to \"$25 more a day\" and let beat 3 land the 11 broke days. Also swap \"about $750 a month\" for \"$775 over 31 days\" ($25 x 31), or drop it. It's rounded from 30 days and doesn't match the 31-day frame used everywhere else.",
+      "Beat 5 puts three actions in one beat (open the app, find what's left, divide by 31). The playbook says one action per beat. Make the voiceover \"Open your bank app. Take what's left after bills. Divide by 31.\" the only thing in that beat, and make the checklist the one action: \"Divide by 31\". Also change the label \"do this tonight\" to match the checklist title \"Do this today\".",
+      "Stakes are modest at $500. Add a yearly framing in beat 3 or the caption: 11 broke days a month is 132 broke days a year ($70 a day against a $1,400 month). Write it as \"11 days x 12 months = 132\" so a sound-off viewer can follow it. Also add one dry line, like \"Day 21 is just you and a bank app.\"",
+      "Smaller consistency fixes: the caption's \"payday feels like a month ago by the 15th\" doesn't match the 20th used in the video, so say \"by the 20th\". Beats 3 and 4 both show the $70 plan running out (split, then bars), so the story is a little repetitive. Cut one, or have beat 4 show only Plan A's $900 against the $1,400 so the $500 gap is the one visual. The final beat's \"Cap = $1,400 / 31 = $45\" is rounded from $45.16, so add \"about\"."
+    ]
+  },
+  "scheduled_at": "2026-12-08T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "lime",
+  "page": "page 27",
+  "beats": [
+    {
+      "line": "Broke by the 20th is a timing problem. Say you've got $1,400 left after bills on the 1st.",
+      "text": "Broke by the 20th is a ==timing== problem",
+      "label": "paycheck math",
+      "visual": {
+        "type": "count",
+        "number": "$1,400",
+        "label": "left after bills on the ==1st=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Plan A: about $45 a day. Plan B: $70 a day. That's $25 more, about $750 a month.",
+      "text": "$25 more a day, 11 broke days",
+      "label": "this or that",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "plan A",
+          "value": "$45",
+          "note": "about $315 a week"
+        },
+        "right": {
+          "label": "plan B",
+          "value": "$70",
+          "note": "$25 more, about $750 monthly"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "At $70 a day, $1,400 lasts 20 days. Then 11 days at $0.",
+      "text": "Gone on ==day 20==",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "Your ==31== days at $70 a day",
+        "items": [
+          [
+            "Money days",
+            "20"
+          ],
+          [
+            "Broke days",
+            "11"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "By day 20, plan A spent $900. Plan B spent $1,400. That's $500 gone early.",
+      "text": "$500 gone early",
+      "label": "the gap",
+      "visual": {
+        "type": "bars",
+        "title": "Spent by ==day 20==",
+        "items": [
+          [
+            "Plan A, $45 a day",
+            "$900"
+          ],
+          [
+            "Plan B, $70 a day",
+            "$1,400"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app. Take what's left after rent and bills. Divide by 31.",
+      "text": "Cap = $1,400 / 31 = $45",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Open your bank app",
+          "Find what's left after bills",
+          "Divide it by 31"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's your cap, about $45. Same paycheck, different pace. Send this to the friend who's broke by the 20th.",
+      "text": "Same paycheck. Different pace.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$45",
+        "label": "a day keeps ==31 days== covered"
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Broke by the 20th",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.955
+  }
+}

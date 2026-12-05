@@ -1,46 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "The math is right, but the saving's yearly stakes are missing. Add '$500 a month is $6,000 a year.'",
-      "'Rate this split' is a good prompt, but put the split in line one so the thumb sees it.",
-      "Rent can run over 50% for many people. Add 'Adjust the halves to your life' so the split reads as an example."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "'Shows exactly where it fits in your plan' is vague. Say what the carousel contains.",
-      "Give the dinner a context number: $60 is a quarter of a $240 monthly fun budget.",
-      "Add a send line."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "$50 a week isn't $200 a month. It's about $217, so the two options aren't the same goal. Use $46 a week.",
-      "'Which one sticks for you?' is generic. Spell out both options in the post.",
-      "Cap option text so it's clear: '$200 on payday' vs 'About $46 every week'."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "'Myth: 1% extra interest is nothing' is a hook that makes the reader do the work. Lead with the result: '$300 a year.'",
-      "Say 'Say you have a $30,000 loan' so it's clearly hypothetical.",
-      "Add a 3-minute action: find the rate on your latest statement."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.2,
     "pass": false,
     "notes": [
@@ -3436,6 +3396,54 @@
       "The bars beat is muddy. 'Pay / 30 days $80' compares $2,400 over 30 days to $800 over 30 days, and the reader has to work out why. Relabel the bars 'Pay a day, before bills: $80' and 'Left after bills, a day: $27'. 'Safe limit' also sounds like advice. Use 'Real daily limit'.",
       "'$4,800 a year over' needs a plain-language anchor. You can't be over by $400 a month without a credit card or an overdraft. Say it: 'Spend $40 a day and you're $400 short each month. On a card, that's $4,800 a year.' It makes the stakes concrete and ties to the buy-now-pay-later pain.",
       "Visual variety slips at the end. Beats 5 and 6 both use the 'count' visual, and beat 1 has no visual. Put a split or checklist visual on the final beat, such as a 3-line rule card: 'Bills by date / Pay minus bills / Divide by 30'. Give the hook beat a visual too, like the receipt header or a calendar with the 1st and 20th marked. Also, the on-screen text '(Pay - bills) / 30' is hard to read as a rule. Write 'Left after bills ÷ 30 = your day'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Accuracy: $50 a day only lasts 28 days ($1,400 / $50), but the caption says it 'makes it last' and the brief is dated December (31 days). Fix: use $45 a day ($1,400 / 31 = about $45), or say '$50 a day lasts 28 days'. Change the week split to match, e.g. '$315 a week'. The day-20 math for $70 is right, so keep it.",
+      "Hook: 'Broke by the 20th is a ==timing== problem' has no number and the payoff is abstract. Your own alternative, '$70 a day empties $1,400 by ==day 20==', is more concrete and fits the playbook. Use it as the cover and keep the timing line as beat 2. Also fix the messy formula label 'timing (#10 if you, watch this)'.",
+      "Word clash: the hook says 'timing', but the payoff says 'pace' ('It's the pace, not your pay'; the bars say 'different pace'). Pick one word, preferably 'pace', and use it in the hook, the final beat and the caption.",
+      "Usefulness: the reel never gives a under-10-minute action. Replace the last line 'Left to spend divided by 4 is your week' with one step: 'Open your bank app, take what's left after bills, divide by 4, and set that as your weekly cap.' Also define 'left to spend' once, e.g. 'what's left after rent and bills'. The final beat also mixes a rule and a send prompt. Keep the rule on screen and make the send line the caption's only ask.",
+      "Stakes: '$20 more a day' feels small. Add the gap in dollars and days, e.g. '$20 extra a day = $600 gone in a 30-day month' or 'you're broke for the last 11 days'. Beat 3's 'feels close, right?' is filler. Use that line to show the gap instead. Beats 3 and 5 also repeat the same $70 vs $50 comparison, so merge them or make beat 5 show something new, like the 11 days with no money."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Accuracy: I checked the math and it holds. $70 x 20 = $1,400, $45 x 20 = $900, a $500 gap, and 31 - 20 = 11 broke days. The one soft spot is beat 2: 'Your $1,400 is $45 a day' is really $45.16, and $45 x 31 = $1,395. Write 'about $45 a day' so a careful viewer doesn't object.",
+      "Beat 6 puts four actions in one beat (open the app, find the number, divide, set the cap), which breaks the one-action-per-beat rule. Cut the checklist to 3 items and make the spoken line one action: 'Open your bank app, take what's left after bills, divide by 31.' Say the cap is the result, not a fourth step.",
+      "The rule on screen, 'Left after bills ÷ 31 = cap', hard-codes 31 days and uses a symbol that is hard to read at a glance. Write 'Left after bills / days in month = daily cap', or 'Cap = $1,400 / 31 = $45' so the example carries it. Also define 'left after bills' once in plain words (what's left after rent, utilities and minimum payments).",
+      "Stakes are mild. 'Only $25 more a day' undersells the gap, and beat 2's on-screen text '$45 a day or $70 a day' has no payoff. Reframe the $25 as '$25 a day is $750 a month' and make beat 2 text '$25 more a day, 11 broke days'. Cut 'only', since it minimises the exact point you're making.",
+      "Hook fit and flow: the brief's chosen hook was 'timing problem' and the draft switched to 'pace' without saying so. The hook labels also don't match the text ('#13 Before And After' is really a cost reveal). Beats 3 and 5 repeat 'day 20' and 'broke days'. Merge them to free one beat for a dry, calm line like 'Same paycheck. Different pace.' as the closing on-screen text, and add a named send target in the caption: 'Send this to the friend who says payday feels like a month ago by the 15th.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Hook: \"Broke by the 20th is a ==timing== problem\" has no number, and \"timing\" is a bit off, since the real cause is the daily pace. Your own option 4, \"$70 a day empties $1,400 by ==day 20==\", is more concrete and stops the thumb faster. Use it as the cover and keep the contrarian line as the beat 1 voiceover.",
+      "Beat 2 on-screen text, \"$25 more a day, 11 broke days\", gives away the twist from beat 3 before the viewer has the math. Change it to \"$25 more a day\" and let beat 3 land the 11 broke days. Also swap \"about $750 a month\" for \"$775 over 31 days\" ($25 x 31), or drop it. It's rounded from 30 days and doesn't match the 31-day frame used everywhere else.",
+      "Beat 5 puts three actions in one beat (open the app, find what's left, divide by 31). The playbook says one action per beat. Make the voiceover \"Open your bank app. Take what's left after bills. Divide by 31.\" the only thing in that beat, and make the checklist the one action: \"Divide by 31\". Also change the label \"do this tonight\" to match the checklist title \"Do this today\".",
+      "Stakes are modest at $500. Add a yearly framing in beat 3 or the caption: 11 broke days a month is 132 broke days a year ($70 a day against a $1,400 month). Write it as \"11 days x 12 months = 132\" so a sound-off viewer can follow it. Also add one dry line, like \"Day 21 is just you and a bank app.\"",
+      "Smaller consistency fixes: the caption's \"payday feels like a month ago by the 15th\" doesn't match the 20th used in the video, so say \"by the 20th\". Beats 3 and 4 both show the $70 plan running out (split, then bars), so the story is a little repetitive. Cut one, or have beat 4 show only Plan A's $900 against the $1,400 so the $500 gap is the one visual. The final beat's \"Cap = $1,400 / 31 = $45\" is rounded from $45.16, so add \"about\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Accuracy: '11 days x 12 months = 132 broke days a year' only works if every month has 31 days. Only 7 do, so the 132 figure is overstated. Use the math that holds for one month: '$70 x 20 days = $1,400. Then 11 broke days.' Keep the yearly stake honest: 'Do it every 31-day month and that's 11 broke days each time.' Or drop the 132 from the beat, the caption and the visual. Caption: change 'you hit 11 broke days a month, 132 a year' to 'you hit 11 broke days in a 31-day month.'",
+      "Specificity: the spending math never shows $70 x 20 on screen. Add a line like '$70 x 20 days = $1,400' to beat 1 or 3 so a sound-off viewer can check it. The playbook asks for units on every line. Beat 3's line 'At $70 a day, $1,400 lasts 20 days' should become '$1,400 / $70 = 20 days'.",
+      "Stakes: the biggest number is the 11 broke days, and it carries a shaky yearly total. Try a dollar or weekly stake instead: '$70 a day is $490 a week. You only have $350 a week.' That is a $140 weekly gap and it's accurate. It matches the brief's $350 a week and gives the video a real number to stand on.",
+      "Hypothetical framing and clarity: beat 1 states 'Paid on the 1st, $1,400 left after bills' as if it's the viewer's situation. Open with 'Say you're paid on the 1st and have $1,400 left after bills.' Also, the title 'timing problem' doesn't match the content, which is a pace problem. Either say 'It's a pace problem, not a timing problem' or move the 'timing' hook out of the main cover. Rename 'Plan A / Plan B' to '$45 a day' and '$70 a day' so the viewer doesn't have to hold the labels.",
+      "Visual and CTA: 3 of 6 beats are 'count' (beats 1, 4 and 6). Turn beat 4 into a 'bars' or 'table' visual, such as a 31-day strip where days 1-20 are filled and days 21-31 are empty. That shows the idea faster than a number. The last beat packs the $45 rule, the 'Same paycheck. Different pace.' line and the send CTA into one beat. Keep the rule on screen and make the send line the spoken CTA only. For the closing rule of thumb, add a saveable number: 'Left after bills / 31 = your daily number.'"
     ]
   }
 ]
