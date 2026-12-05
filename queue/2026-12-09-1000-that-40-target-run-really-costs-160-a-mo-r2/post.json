@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-09",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": "real_cost (brand), yearly cost",
+  "topic": "That $40 Target run really costs ==$160== a month",
+  "angle": "$40 a week x 4 = $160 a month, $2,080 a year. Receipt with items (snacks $12, candle $18, 'while I'm here' $10) and the one line that was a plan. Send to whoever says 'it's only $40'.",
+  "hook": "A $40 Target run every week is ==$2,080== a year.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 92,
+  "hooks": [
+    {
+      "formula": "real_cost (brand), yearly cost",
+      "text": "A $40 Target run every week is ==$2,080== a year.",
+      "score": 92
+    },
+    {
+      "formula": "The Receipt (#6)",
+      "text": "One $40 Target run, ==line== by line",
+      "score": 78
+    },
+    {
+      "formula": "not_x_its_y (brand)",
+      "text": "The Target run isn't the leak. ==$18== of it is",
+      "score": 76
+    },
+    {
+      "formula": "vs (brand), Head To Head (#17)",
+      "text": "$40 a week vs $22 a week: the ==$936== gap",
+      "score": 74
+    },
+    {
+      "formula": "Permission (#20)",
+      "text": "You're allowed a Target run. Plan the ==$10==",
+      "score": 72
+    }
+  ],
+  "caption": "A $40 Target run every week is $2,080 a year.\nThat's $40 x 52 trips, about $173 a month. Plan a $22 run (snacks plus a $10 treat) and it's $1,144 a year. The $936 saving is the candle, and you can keep it on its own list.\nSend this to whoever says 'it's only $40'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 10,
+    "numbers": 40,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 9,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 8,
+      "stakes": 7,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy, main flaw: the $936 'saving' doesn't hold up. The planned run is $12 + $10 = $22, which only beats $40 if the candle is never bought. But slide 7 says 'Keep it if you love it', and the final table shows 'Candle (own list) [-$0]'. If she still buys the candle, the $936 isn't saved. Fix: show the candle as its own line, for example 'Candle, 1 a month: $18 x 12 = $216'. Then the real gap is $2,080 - ($1,144 + $216) = $720. Retitle slide 7 'Plan the run, keep the candle, save $720'.",
+      "Accuracy and consistency: slide 3 says '$160 in 4 weeks' and slide 4 says 'About $173 a month'. The brief promised '$160 a month', so a sound-off viewer sees two different monthly numbers. Write '$160 every 4 weeks' on slide 3. On slide 4 either drop the monthly figure or write '$2,080 a year, about $173 a month (52 weeks / 12)'. Drop the same '$173 a month' line from the caption if it stays confusing.",
+      "One action per slide: checklist item 1, 'Open Notes. Type this week's list.', has two actions. Split it or cut it to 'Open Notes and type this week's list.' Slide 6's body, 'Pick a $10 treat before you walk in. Candle gets its own list.', also has two. Keep only 'Pick a $10 treat before you walk in.' and let the checklist carry the candle rule.",
+      "Slide 5 is the strongest visual, but the bars show what the plan was versus what it cost, and the 'Snacks (the plan)' label is muddy. Relabel it 'Snacks (on the list) $624' and 'While I'm here $520 (unplanned)'. That makes the $520 of impulse spend the clear villain. The final table repeats slide 2's format and mostly slide 7's numbers, so cut it or merge it into the CTA. Ten slides is not needed.",
+      "CTA body: 'Rule: pick the $10 treat first. Examples, not advice.' The disclaimer reads stiff in a calm-sibling voice. Replace it with a saveable rule with a number: 'Rule: decide $10 of the trip before you walk in.' Keep the 'Send this to whoever says it's only $40' line and the follow line."
+    ]
+  },
+  "scheduled_at": "2026-12-09T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 34",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "A $40 Target run every week is ==$2,080== a year.",
+      "sub": "Receipt inside. One line was a plan.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt",
+      "title": "One Target run, line by line",
+      "rows": [
+        [
+          "Snacks (on the list)",
+          "[-$12]"
+        ],
+        [
+          "Candle",
+          "[-$18]"
+        ],
+        [
+          "'While I'm here'",
+          "[-$10]"
+        ]
+      ],
+      "total": [
+        "Total",
+        "[-$40]"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "$40 feels small",
+      "body": "Say you go every Saturday. The receipt looks small. The year doesn't.",
+      "math": [
+        "4 Saturdays x $40",
+        "= [-$160] in 4 weeks"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$2,080",
+      "title": "a year at $40 a week",
+      "body": "$40 x 52 weeks. About $173 a month."
+    },
+    {
+      "template": "bars",
+      "title": "Where the ==$2,080== goes",
+      "items": [
+        [
+          "Snacks (the plan)",
+          "$624"
+        ],
+        [
+          "Candle",
+          "$936"
+        ],
+        [
+          "'While I'm here'",
+          "$520"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "plan",
+      "title": "Name the treat first",
+      "body": "Pick a $10 treat before you walk in. Candle gets its own list.",
+      "math": [
+        "Snacks [-$12]",
+        "Treat [-$10]",
+        "= [-$22] a trip"
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "The $936 saving is the candle",
+      "body": "Keep it if you love it.",
+      "left": {
+        "label": "autopilot",
+        "value": "$2,080",
+        "note": "52 trips at $40"
+      },
+      "right": {
+        "label": "planned",
+        "value": "$1,144",
+        "note": "52 at $22. $936 less"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this in 10 minutes",
+      "items": [
+        "Open Notes. Type this week's list.",
+        "Pick your $10 treat first",
+        "Candle goes on its own list"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The planned Target run",
+      "rows": [
+        [
+          "Snacks (on the list)",
+          "[-$12]"
+        ],
+        [
+          "Treat (picked first)",
+          "[-$10]"
+        ],
+        [
+          "Candle (own list)",
+          "[-$0]"
+        ]
+      ],
+      "total": [
+        "Total a trip",
+        "[-$22]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever says 'it's only $40'",
+      "body": "Rule: pick the $10 treat first. Examples, not advice. Follow for one money page a day."
+    }
+  ],
+  "alt_text": "Instagram carousel in the onepage.habits style. A receipt for a $40 Target run (snacks $12, candle $18, 'while I'm here' $10) adds up to $2,080 a year if you go every week, about $173 a month. A bar chart shows where the money goes. A planned $22 run (snacks plus a $10 treat) costs $1,144 a year, which is $936 less, and that saving is the candle. It ends with a 10-minute checklist, a screenshot-ready planned receipt and a send-this call to action.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T12:00:00-05:00",
+    "status": "queued"
+  }
+}

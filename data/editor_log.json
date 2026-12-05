@@ -1,46 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "$50 x 26 assumes biweekly pay. Our audience is mostly paid monthly. Show both.",
-      "'Myth: $50 is too small' is generic. Lead with the $1,300.",
-      "One action only; this one is fine."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "'Guilt usually means there's no plan' is an unsourced claim. Cut 'usually'.",
-      "Show the year: $40 a week is $2,080.",
-      "Add an action."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Hook is a blank. Make the $100 a yearly number: $100 a month is $1,200.",
-      "Keep 'One word is fine.'",
-      "Add a name to send it to."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Strong line buried at the end. Lead with '$200 a month sounds fine. $46 a week sounds like a choice.'",
-      "$200 / 4.33 is $46, correct. Say 'about'.",
-      "Add an action."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7.2,
     "pass": false,
     "notes": [
@@ -3492,6 +3452,54 @@
       "Slide 4 says 'grace period: extra weeks'. That's vague, and the playbook says to cut vague words. Write 'up to 2.5 months to spend it'. Add that employers usually offer one option or the other, or neither, so the reader knows to ask HR which applies. Also note that '$680' is a 2026 IRS maximum and plans can set a lower limit. Add a short note like 'Your plan's limit may be lower'.",
       "Slides 3 and 7 repeat the same $900 / $220 / $900 math as bars and then as a table. Replace one of them. Slide 7 could instead be a quick 'what's your case?' split with three scenarios: no carryover, a carryover limit, a grace period. Each would get a one-line result, so the deck has less repetition and more variety.",
       "Slide 2 is mostly a definition in small text, with a weak title ('Your FSA doesn't do \"later\"'). Move the one-line FSA definition up to the cover sub or shorten it to 'FSA = pre-tax health money from your paycheck'. Give the slide a stakes line instead, such as 'Unspent on Dec 31 can mean gone for good'. The caption also lacks the 'Follow for one money page a day' line and the dry-humour beat the voice calls for."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy, plan logic: the receipt is $12 snacks + $18 candle + $10 'while I'm here' = $40. The plan is $12 snacks + $10 treat line = $22. Slide 6 says 'Candle gets a $10 line', yet the checklist says 'Say no to \"while I'm here\"'. The $18 saved per trip only works if the candle is dropped and the $10 line replaces 'while I'm here'. Rewrite slide 6 as 'Snacks stay. Candle goes. One $10 treat line.' Make the checklist match: 'Set one $10 treat line'.",
+      "Accuracy, number mismatch: the hook says $160 a month, but $160 x 12 is $1,920, not $2,080. Slide 4 tries to explain with 'A year has 52 weeks, not 48. Four a month hides 4 trips.' That is two ideas and it muddles the big number. Cut the 48-week line. Use 'A year is 52 trips, not 48. That's $2,080.' Or lead the yearly math with '52 x $40 = $2,080' and leave the month figure as a shorthand.",
+      "Hook baseline: '$160 a month' only works if the trip is weekly, and the cover never says so. The playbook says to name the baseline. Try 'That weekly $40 Target run costs ==$160== a month' (9 words). Or lead with the yearly cost: 'A weekly $40 Target run is ==$2,080== a year'.",
+      "Redundancy and pacing: slides 7 (versus $1,144) and 9 (table $1,144, saved $936) repeat the same numbers, and there are two tables and two step slides. Merge them. Keep the versus slide and make the 'screenshot this' slide a single rule card, or drop it. Add a sharper payoff, such as '$936 saved = the candle, 52 times'.",
+      "Vague claim and one-action rule: 'Nobody tracks trips two through four' is an unsourced claim, so use 'Most of us only remember the first trip' or drop it. The checklist has four items, with 'Screenshot the receipt after' as a second action. Trim it to three: type the list, set the $10 treat line, skip 'while I'm here'. The CTA's 'Examples, not advice.' reads like a disclaimer, so swap in a rule with a number, like 'Rule: one $10 treat line per trip'."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Slide 6 and the $936 saving don't hold together. 'One $10 treat line takes the place of how \"while I'm here\"' swaps $10 for $10, so nothing is saved. The $936 comes only from dropping the $18 candle. Rewrite the slide as 'Snacks $12 + treat line $10 = $22 a trip. The candle waits for its own list.' Then say plainly that the saving is the candle.",
+      "The monthly and yearly figures disagree. 12 x $160 = $1,920, but slide 4 says $2,080, and 'The $160 a month is shorthand' will confuse a tired reader. Either call it '4 trips = $160' and drop 'a month' from the hook, or write '$40 x 52 = $2,080, about $173 a month'. Per the playbook, lead the hook with the yearly figure: 'A $40 Target run every week is $2,080 a year.'",
+      "Slide 3 says 'Most of us only remember the first trip.' That is an unsourced claim, which the playbook says to stop. Replace it with a dry line like 'Say you go every Saturday. The receipt looks small. The year doesn't.'",
+      "The plan sends two messages. Slide 6 and the checklist both say 'Set one $10 treat line' and 'Skip \"while I'm here\"', but the 'while I'm here' line is the $10 treat. Pick one: 'Rename \"while I'm here\" to a $10 treat line you choose before you walk in'. Also tell the reader the candle can stay if they want it, to keep the permission tone and avoid shaming.",
+      "The deck is repetitive in the back half. Slides 7 and 8 both show $936, and slide 4 already shows $2,080. Merge slides 7 and 8 into one versus slide with '$936 less' as the note. That frees a slide for a 10-minute action naming the screen, like 'Open Notes and type this week's Target list now'. The CTA also lacks the 'Follow for one money page a day' line."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Accuracy, main flaw: the $936 'saving' doesn't hold up. The planned run is $12 + $10 = $22, which only beats $40 if the candle is never bought. But slide 7 says 'Keep it if you love it', and the final table shows 'Candle (own list) [-$0]'. If she still buys the candle, the $936 isn't saved. Fix: show the candle as its own line, for example 'Candle, 1 a month: $18 x 12 = $216'. Then the real gap is $2,080 - ($1,144 + $216) = $720. Retitle slide 7 'Plan the run, keep the candle, save $720'.",
+      "Accuracy and consistency: slide 3 says '$160 in 4 weeks' and slide 4 says 'About $173 a month'. The brief promised '$160 a month', so a sound-off viewer sees two different monthly numbers. Write '$160 every 4 weeks' on slide 3. On slide 4 either drop the monthly figure or write '$2,080 a year, about $173 a month (52 weeks / 12)'. Drop the same '$173 a month' line from the caption if it stays confusing.",
+      "One action per slide: checklist item 1, 'Open Notes. Type this week's list.', has two actions. Split it or cut it to 'Open Notes and type this week's list.' Slide 6's body, 'Pick a $10 treat before you walk in. Candle gets its own list.', also has two. Keep only 'Pick a $10 treat before you walk in.' and let the checklist carry the candle rule.",
+      "Slide 5 is the strongest visual, but the bars show what the plan was versus what it cost, and the 'Snacks (the plan)' label is muddy. Relabel it 'Snacks (on the list) $624' and 'While I'm here $520 (unplanned)'. That makes the $520 of impulse spend the clear villain. The final table repeats slide 2's format and mostly slide 7's numbers, so cut it or merge it into the CTA. Ten slides is not needed.",
+      "CTA body: 'Rule: pick the $10 treat first. Examples, not advice.' The disclaimer reads stiff in a calm-sibling voice. Replace it with a saveable rule with a number: 'Rule: decide $10 of the trip before you walk in.' Keep the 'Send this to whoever says it's only $40' line and the follow line."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "The arithmetic checks out, but the story doesn't. The $720 saving comes only from cutting the candle from weekly to monthly ($936 - $216). The 'name a $10 treat' plan swaps an unplanned $10 for a planned $10 and saves $0. Either say so on the versus slide ('Candle weekly to monthly saves $720') or change the plan so it saves money, e.g. 'Treat: $5 cap, $22 becomes $17 a trip'. Then recompute every figure.",
+      "The versus title 'Plan the run, keep the candle, save $720' is misleading, because planning isn't what saves the money. Rewrite it as 'Cut the candle to monthly, save $720'. That also fits the playbook rule 'Cut 25%, not 100%'.",
+      "The bars slide shows 'While I'm here (unplanned) $520' as the leak, but the plan keeps that $10. Add a fourth 'treat' tag, or relabel the bar 'While I'm here ($10 a week)'. Also add 'Say every receipt looks the same' on slide 3 or 5. A $18 candle every week is an odd assumption and needs to be stated, or readers will dismiss the math.",
+      "The hook 'A $40 Target run every week is ==$2,080== a year' is 11 words, and the brief's limit is 10. Trim to 'A $40 Target run a week costs ==$2,080== a year' (10 words), or 'Weekly $40 Target runs cost ==$2,080== a year'. The unit and baseline are good.",
+      "Slides mix $160 'every 4 weeks', $173 a month and the brief's '$160 a month'. Pick one. Keep '$160 every 4 weeks' on slide 3 and drop '$173 a month' from the big slide, or call it '$160 to $173 a month'. Also, the checklist has three actions on one slide, which breaks the one-action rule. Cut it to one action that names the screen: 'Open Notes and type this week's Target list. Add one $10 treat line.'"
     ]
   }
 ]
