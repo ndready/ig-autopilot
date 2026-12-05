@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-11",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "A 3% raise vs 3.8% price growth",
+  "angle": "Say $3,000 a month of bills: 3.8% is +$114 a month, a 3% raise is +$90, so the gap is $24 a month, about $6 a week; label as an example, not a forecast.",
+  "pillar": "paycheck_math",
+  "score": 78,
+  "hook_formula": "Real cost reveal (brand: real_cost)",
+  "hook": "Your $90 a month raise meets a ==$114== price rise",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Nobody Tells You (#3)",
+      "text": "Nobody tells you a ==3% raise== can lose to prices",
+      "score": 78
+    },
+    {
+      "formula": "Contrarian Flip (#22)",
+      "text": "A ==3% raise== can still be a pay cut",
+      "score": 74
+    },
+    {
+      "formula": "Real cost reveal (brand: real_cost)",
+      "text": "Your $90 a month raise meets a ==$114== price rise",
+      "score": 84
+    },
+    {
+      "formula": "Head To Head (#17)",
+      "text": "3% raise vs 3.8% prices: the ==yearly== math",
+      "score": 76
+    },
+    {
+      "formula": "If This, Then Watch (#10)",
+      "text": "If you got a ==3% raise==, do this math first",
+      "score": 71
+    }
+  ],
+  "caption": "Your $90 a month raise meets a $114 price rise.\nSay you've got $3,000 a month of bills. A 3% raise adds $90, 3.8% higher prices add $114. The gap is $24 a month, about $6 a week, $288 a year. Example only, not a forecast.\nSend this to the friend who just got a 3% raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 10,
+    "numbers": 33,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy and clarity: the base for the raise is unclear. Slide 2 says 'you earn $3,000 and bills eat about the same'. The versus slide says '3% raise... on $3,000' and '3.8%... on $3,000 of bills'. The caption says '$3,000 a month of bills' and then applies the raise to it. Pick one setup and use it everywhere: 'Say you take home $3,000 a month and your bills are $3,000 too.' Then the raise is 3% of pay and the price rise is 3.8% of bills. The brief only gave $3,000 of bills, so this setup is an assumption. Say 'Example: $3,000 pay, $3,000 bills' on the cover sub and in the caption.",
+      "Unsourced claim: '3.8% higher prices' has no baseline. The playbook says to stop vague or unsourced claims. Change it to 'Say prices rise 3.8% over the year (an example rate, not a forecast)' on the versus slide and in the caption. Also rename the 3.8% on slide 2 or 3 as 'your bills', not 'prices', since it only applies to the $3,000 of bills. Otherwise a reader may think all their spending rises 3.8%.",
+      "Repetition and flow: slides 3, 4, 6 and 8 all show the same $90 / $114 / $24 numbers, and slide 8's table just repeats slide 6's math. The yearly $288 (slides 4 and 5) appears before the monthly $24 is derived (slide 6). Reorder to: versus, then the math slide ($114 - $90 = $24), then bars or the big $288. Cut or replace the table slide with something new. One option is the $1,080 raise vs $1,368 price rise as a yearly picture. The deck would be tighter at 7 or 8 slides.",
+      "Checklist breaks the one-action rule: 'Add up your monthly bills / Multiply by 3.8% / Compare to your raise / Set a $6 weekly transfer' is four actions, and the transfer has no reason attached. Make it 3 steps for the screen: 'Open your bank app, add up monthly bills', 'Multiply by 0.038', 'Subtract your raise in $'. Drop the transfer, or say why: 'Set a $6 weekly auto-transfer to cover the gap.'",
+      "CTA slide and caption: 'a raise should beat price growth' is advice-flavoured and has no number. Replace it with a saveable rule: 'Real raise = raise % minus price rise %. 3% - 3.8% = -0.8%.' Name the friend's trouble more specifically: 'Send this to the friend who just got a 3% raise and feels rich.' The caption also needs the account line 'Follow for one money page a day'. Stakes are modest at $288 a year. Lead with '$1,368 of price rises vs a $1,080 raise' on the big slide to make the gap feel bigger, and keep $6 a week as the relatable close."
+    ]
+  },
+  "scheduled_at": "2026-12-11T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 46",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your $90 a month raise meets a ==$114== price rise",
+      "sub": "Example math on $3,000 a month",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Prices don't wait for your raise",
+      "body": "Say you earn $3,000 a month and bills eat about the same."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "3% raise",
+        "value": "[+$90]",
+        "note": "a month, on $3,000"
+      },
+      "right": {
+        "label": "3.8% higher prices",
+        "value": "[-$114]",
+        "note": "a month on $3,000 of bills"
+      }
+    },
+    {
+      "template": "bars",
+      "title": "Same year, ==two== numbers",
+      "items": [
+        [
+          "Prices up",
+          "$1,368"
+        ],
+        [
+          "Raise",
+          "$1,080"
+        ],
+        [
+          "Gap",
+          "$288"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$288",
+      "title": "a year, about $6 a week",
+      "body": "That's the gap in this example. Not a forecast."
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "How the $24 gap adds up",
+      "math": [
+        "Prices 3.8% of $3,000 [-$114]",
+        "Raise 3% of $3,000 [+$90]",
+        "= [-$24] a month"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Add up your monthly bills",
+        "Multiply by 3.8%",
+        "Compare to your raise",
+        "Set a $6 weekly transfer"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Example: $3,000 a month",
+      "rows": [
+        [
+          "Prices up 3.8%",
+          "[-$114]"
+        ],
+        [
+          "Raise 3%",
+          "[+$90]"
+        ],
+        [
+          "Gap a month",
+          "[-$24]"
+        ]
+      ],
+      "total": [
+        "Gap a year",
+        "[-$288]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who just got a 3% raise",
+      "body": "Rule: a raise should beat price growth. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on a 3% raise versus 3.8% price growth, using $3,000 a month as an example. The raise adds $90 a month, prices add $114, so the gap is $24 a month, about $6 a week, $288 a year. Ends with a checklist and a summary table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T12:00:00-05:00",
+    "status": "queued"
+  }
+}

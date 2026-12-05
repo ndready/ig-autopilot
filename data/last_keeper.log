@@ -65,3 +65,25 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 6 lines, 41.3s
+[autopilot] generate: 2026-12-08-1930-a-free-trial-is-a-156-bill-with-a-delay-r3 (reel, editor 7.1, hook #22 score 88, grade 1.5, gate pass)
+[autopilot] keeper: replaced 2026-12-08-1930-bills-under-50-the-one-page-split-of-a-2-r2 (editor 6.4 < 7.0) -> 2026-12-08-1930-a-free-trial-is-a-156-bill-with-a-delay-r3
+[autopilot] llm[plan] ok
+[autopilot] plan: 4 posts, 3 accounts to engage
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Slides [2, 6, 8] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Accuracy and clarity: the base for the raise is unclear. Slide 2 says 'you earn $3,000 and bills eat about the same'. The versus slide says '3% raise... on $3,000' and '3.8%... on $3,000 of bills'. The caption says '$3,000 a month of bills' and then applies the raise to it. Pick one setup and use it everywhere: 'Say you take home $3,000 a month and your bills are $3,000 too.' Then the raise is 3% of pay and the price rise is 3.8% of bills. The brief only gave $3,000 of bills, so this setup is an assumption. Say 'Example: $3,000 pay, $3,000 bills' on the cover sub and in the caption.", "Unsourced claim: '3.8% higher prices' has no baseline. The playbook says to stop vague or unsourced claims. Change it to 'Say prices rise 3.8% over the year (an example rate, not a forecast)' on the versus slide and in the caption. Also rename the 3.8% on slide 2 or 3 as 'your bills', not 'prices', since it only applies to the $3,000 of bills. Otherwise a reader may think all their spending rises 3.8%."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.8) -> rewrite: ["Accuracy: the table rule 'Real raise = raise % minus bills %' only works when bills equal pay, which is true only in this example. Reword it to 'In this example, bills = pay, so 3% - 3.8% = -0.8%'. Add a caveat line: 'If bills are 60% of pay, your gap is smaller.' Also say once that the $3,000 is take-home, since raises are usually quoted on pre-tax pay.", "Stakes: the headline gap is $24 a month, or $288 a year (about $5.50 a week), and it's buried. Slide 5's big number is '$1,368', which is the bills figure, not the gap. Change it to number '$288', title 'a year you're behind', body '$114 x 12 = $1,368 in higher bills. $90 x 12 = $1,080 in raise.' Consider a 'in 5 years, $1,440' line if the example keeps compounding, labelled as an example."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.8) -> rewrite: ["Accuracy: the cover says '$3,000 a month of bills', but slide 4 says '$3,000 take-home, all bills', and slide 2 says raises are 'usually quoted before taxes'. Then $90 is treated as 3% of take-home. Fix the setup everywhere: 'Example: $3,000 a month pay, all of it goes to bills.' Add a short note on slide 2 or 4 that a pre-tax raise is smaller after tax, so the real gap is a bit wider.", "Accuracy: the table row '5 years -$1,440' is just $288 x 5. It quietly assumes prices rise 3.8% and you get a 3% raise every year, and it ignores compounding. Either label it 'if this repeats every year (example)' or drop the row. Also change the unclear total line 'Here, bills = pay: 3% - 3.8%' to 'Raise minus price rise: -0.8%'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
