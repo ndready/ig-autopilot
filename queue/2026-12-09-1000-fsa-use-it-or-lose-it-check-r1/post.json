@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-09",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": 19,
+  "topic": "FSA use-it-or-lose-it check",
+  "angle": "Show an example: $900 left with a $680 carryover loses $220, with no carryover loses $900, so ask HR which rule applies and spend on things you'd buy anyway. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "No carryover? Your FSA could lose ==$900== on Dec 31.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "No carryover? Your FSA could lose ==$900== on Dec 31.",
+      "score": 88
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If your plan year ends Dec 31, ==$900== can vanish.",
+      "score": 82
+    },
+    {
+      "formula": "13 Before And After",
+      "text": "$900 left, $680 carryover: ==$220== gone",
+      "score": 74
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your FSA isn't a savings account. ==$900== can vanish.",
+      "score": 72
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"I'll use it later.\" Your FSA says ==no==.",
+      "score": 66
+    }
+  ],
+  "caption": "No carryover? Your FSA could lose $900 on Dec 31.\nSay your plan year ends Dec 31 and you've got $900 left. With a $680 carryover, you lose $220. With none, you lose $900.\nSend this to the friend who says 'I'll spend it later.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 6.2,
+    "hook_words": 10,
+    "numbers": 17,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 5 (big number) shows '$220 to spend on things you'd buy anyway'. $220 is only the loss in the $680-carryover case. With no carryover the exposure is $900, and the cover leads with $900. Make the number match the story: '$900 / left to use by Dec 31 if you have no carryover', or show '$220 / over your carryover limit'. Don't mix them.",
+      "The rule 'Left minus limit = lost' is wrong when the balance is under the limit. $400 left with a $680 limit loses $0, not -$280. Rewrite it as 'Lost = what's left above your limit (never below $0)'. Add a row such as 'Left $400, limit $680: lost $0' so the rule holds up as a screenshot.",
+      "Slide 4 says 'grace period: extra weeks'. That's vague, and the playbook says to cut vague words. Write 'up to 2.5 months to spend it'. Add that employers usually offer one option or the other, or neither, so the reader knows to ask HR which applies. Also note that '$680' is a 2026 IRS maximum and plans can set a lower limit. Add a short note like 'Your plan's limit may be lower'.",
+      "Slides 3 and 7 repeat the same $900 / $220 / $900 math as bars and then as a table. Replace one of them. Slide 7 could instead be a quick 'what's your case?' split with three scenarios: no carryover, a carryover limit, a grace period. Each would get a one-line result, so the deck has less repetition and more variety.",
+      "Slide 2 is mostly a definition in small text, with a weak title ('Your FSA doesn't do \"later\"'). Move the one-line FSA definition up to the cover sub or shorten it to 'FSA = pre-tax health money from your paycheck'. Give the slide a stakes line instead, such as 'Unspent on Dec 31 can mean gone for good'. The caption also lacks the 'Follow for one money page a day' line and the dry-humour beat the voice calls for."
+    ]
+  },
+  "scheduled_at": "2026-12-09T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 34",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "No carryover? Your FSA could lose ==$900== on Dec 31.",
+      "sub": "If your plan year ends Dec 31",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Your FSA doesn't do 'later'",
+      "body": "FSA (flexible spending account): pre-tax paycheck money for health costs. Some plans carry over a set amount."
+    },
+    {
+      "template": "bars",
+      "title": "Same ==$900== left, two rules",
+      "items": [
+        [
+          "No carryover: lost",
+          "$900"
+        ],
+        [
+          "$680 carryover: lost",
+          "$220"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Some plans give a second chance",
+      "left": {
+        "label": "carryover",
+        "value": "$680",
+        "note": "keep up to a set amount"
+      },
+      "right": {
+        "label": "grace period",
+        "value": "extra weeks",
+        "note": "more time to spend it"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$220",
+      "title": "to spend on things you'd buy anyway",
+      "body": "Contacts, copays, sunscreen, a first-aid kit. Check your plan's list first."
+    },
+    {
+      "template": "checklist",
+      "title": "Do this in 10 minutes",
+      "items": [
+        "Open your FSA app",
+        "Find your plan year end date",
+        "Ask HR: carryover or grace period?",
+        "Check the eligible items list"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Left minus limit = ==lost==",
+      "rows": [
+        [
+          "Left on Dec 31",
+          "$900"
+        ],
+        [
+          "With $680 limit, lost",
+          "$220"
+        ],
+        [
+          "With $0 limit, lost",
+          "$900"
+        ]
+      ],
+      "total": [
+        "Rule",
+        "left - limit"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to your 'spend it later' friend",
+      "body": "Rule: leave no more than your carryover limit. No carryover means $0. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about checking your FSA (flexible spending account) before your plan year ends. Example: $900 left on Dec 31 loses $900 with no carryover, or $220 with a $680 carryover. Includes a bar chart, carryover vs grace period, things you'd buy anyway, a four-item checklist and a screenshot-able rule table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T12:00:00-05:00",
+    "status": "queued"
+  }
+}

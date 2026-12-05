@@ -1,26 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 7.6,
-    "pass": false,
-    "notes": [
-      "Math is right (25% of $400 is $100, $1,200 a year). Put the $400 baseline in line one.",
-      "Add an under-10-minute action naming the screen.",
-      "Add a send line."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "'Your $400' assumes the reader has it. Say 'Say $400 is set aside.'",
-      "'Checking, in my head' is a good dry option. Keep it.",
-      "Add why it matters: the money you can see is the money you don't spend."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.8,
     "pass": false,
     "notes": [
@@ -3488,6 +3468,30 @@
       "Beat 5 and caption contradict the split. The split says $560 covers savings AND debt, and beat 2 says card minimums come first. Yet beat 5 sends the full 20% ($560) to a savings account, leaving nothing for the minimums. The caption's \"If your bills run high, still bank the 20% and fix bills later\" doesn't add up either: $1,700 + $560 leaves only $540 for you, not $840. It also drifts toward advice. Cut that sentence. Make the action: \"Auto-transfer $560 on payday after card minimums\", or pick a smaller number and name it.",
       "Beat 5 stacks three checklist items under one action, and \"20% of take-home\" asks the reader to do math. Make it one beat, one action: \"Open your bank app. Set a $560 auto-transfer for payday.\" The checklist can stay, but cut it to two items. Define \"take-home\" once, in plain words (\"the pay that hits your account\").",
       "Originality and visuals: 50/30/20 is the generic version of this tip, and the $28-a-day line is the only fresh angle. Lead with it, or make the $1,700 bills case the main story, since that's what most readers actually have. The split card is used in beats 2 and 6, and beat 2's on-screen text \"Three lines. That's the split.\" carries no number. Change beat 6 to a table or receipt card, and change beat 2's text to \"$1,400 / $840 / $560\"."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the CTA says 'Aim for $0 left by your deadline.' That contradicts your own example, where a $680 carryover means you only lose the amount above $680. Replace it with a rule that has a number: 'Rule: leave no more than your carryover limit. No carryover means $0.' Keep 'Examples, not advice.'",
+      "Accuracy and clarity: 'carryover' is never defined, and FSA is never spelled out. In slide 2, write 'FSA (flexible spending account) is pre-tax paycheck money for health costs. Some plans let you carry over a set amount, like $680. Anything above that is gone.' Also add a short line that some plans offer a grace period instead of a carryover, so 'ask HR' is complete. Slide 7 could read 'Ask HR: carryover or grace period?'",
+      "Repetition: the same $900/$680/$220 appears on slides 3, 4, 5, 6 and 8, so the middle of the deck is five versions of one fact. Cut slide 6 (the split), which duplicates the bars and the math. Use that slot for something new, like a 'spend $220 on things you'd buy anyway' slide: 'Contacts, copays, sunscreen, a first-aid kit'. That is the payoff slide the arc is missing.",
+      "Hook and stakes: the hook leads with the smaller number ($220) and assumes everyone's plan year ends Dec 31. Playbook says to state the assumption and the baseline. Try 'No carryover? Your FSA could lose $900 on Dec 31.' Keep the $220 case for the math slide. Alternatively 'If your plan year ends Dec 31, $900 left can vanish.' Put the 'plan year ends Dec 31' condition in the cover sub as well.",
+      "Visual and layout: bars, split and table all show the same two-number comparison, and the table has no new information. Merge the table into one 'screenshot this' rule card: 'Left on Dec 31 minus carryover limit = lost'. Show it as a math layout with the $900 - $680 = $220 line highlighted, and drop the bracketed [+$900] / [-$680] markup unless the renderer needs it. Slide 5 reads '+$900' then '-$680', which looks like net money movement, not what's left."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Slide 5 (big number) shows '$220 to spend on things you'd buy anyway'. $220 is only the loss in the $680-carryover case. With no carryover the exposure is $900, and the cover leads with $900. Make the number match the story: '$900 / left to use by Dec 31 if you have no carryover', or show '$220 / over your carryover limit'. Don't mix them.",
+      "The rule 'Left minus limit = lost' is wrong when the balance is under the limit. $400 left with a $680 limit loses $0, not -$280. Rewrite it as 'Lost = what's left above your limit (never below $0)'. Add a row such as 'Left $400, limit $680: lost $0' so the rule holds up as a screenshot.",
+      "Slide 4 says 'grace period: extra weeks'. That's vague, and the playbook says to cut vague words. Write 'up to 2.5 months to spend it'. Add that employers usually offer one option or the other, or neither, so the reader knows to ask HR which applies. Also note that '$680' is a 2026 IRS maximum and plans can set a lower limit. Add a short note like 'Your plan's limit may be lower'.",
+      "Slides 3 and 7 repeat the same $900 / $220 / $900 math as bars and then as a table. Replace one of them. Slide 7 could instead be a quick 'what's your case?' split with three scenarios: no carryover, a carryover limit, a grace period. Each would get a one-line result, so the deck has less repetition and more variety.",
+      "Slide 2 is mostly a definition in small text, with a weak title ('Your FSA doesn't do \"later\"'). Move the one-line FSA definition up to the cover sub or shorten it to 'FSA = pre-tax health money from your paycheck'. Give the slide a stakes line instead, such as 'Unspent on Dec 31 can mean gone for good'. The caption also lacks the 'Follow for one money page a day' line and the dry-humour beat the voice calls for."
     ]
   }
 ]
