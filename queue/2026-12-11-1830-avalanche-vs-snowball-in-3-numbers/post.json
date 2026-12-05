@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Avalanche vs snowball in 3 numbers",
+  "angle": "Card A $400 at 15% costs $5 a month, Card B $2,000 at 25% costs $42; avalanche hits B first, snowball clears A for a quick win, just pick one and start.",
+  "pillar": "debt_basics",
+  "score": 66,
+  "hook_formula": 23,
+  "hook": "A $2,000 card at 25% costs ==$500== a year",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "A $2,000 card at 25% costs ==$500== a year",
+      "score": 78
+    },
+    {
+      "formula": 17,
+      "text": "Avalanche vs snowball in ==3 numbers==",
+      "score": 66
+    },
+    {
+      "formula": 2,
+      "text": "Stop guessing which card to ==pay== first",
+      "score": 54
+    },
+    {
+      "formula": 10,
+      "text": "If you've got two cards, ==watch== this",
+      "score": 52
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to pick the ==easy== card first",
+      "score": 50
+    }
+  ],
+  "caption": "A $2,000 card at 25% costs $500 a year.\nIf balances stay flat, card A costs $5 a month and card B $42, about $560 a year together. An extra $100 saves $2.08 a month on card B and $1.25 on card A. The gap is 83 cents, so pick one and start.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 9,
+    "numbers": 20,
+    "humanizer": 73,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "I checked the math and it holds: $2,000 x 25% = $500 a year ($41.67 a month), $400 x 15% = $60 a year ($5 a month), together $560 a year, and $100 saves $2.08 and $1.25 a month. The problem is the framing. The brief and the on-screen label promise 'three numbers', but the reel then shows $500, $5, $42, $560, $2.08, $1.25 and 83 cents. Pick the three ($5, $42, $560) and cut the rest, or retitle it.",
+      "Beat 4's twist is '$100 extra saves $2.08 vs $1.25, gap 83 cents'. That's honest and it's the point of the reel, but it feels tiny. Say the payoff out loud: 'Order saves you about 83 cents a month. Skipping a payment costs far more.' Or annualize it: a $100 extra payment each month on B vs A is roughly $10 a year apart. Then the close becomes 'pick the one you'll stick with'.",
+      "Beat 1 has no visual, so the cover/hook beat is plain text. Add a count or receipt visual like '$2,000 x 25% = $500 a year' so a sound-off viewer sees the math in one second. It also says '25%' with no name. Write 'at 25% interest'.",
+      "The action doesn't match the example. The math uses $100 extra, but the checklist says 'Set $25 extra autopay'. Either use $25 in the math ($0.52 saved on B, $0.31 on A) or tell them to set the extra amount they can spare. Also name the screen: 'Open your card app, tap Autopay, add $25 extra'.",
+      "The line 'Pay both minimums either way. Avalanche: extra goes to the highest interest rate. Snowball: the smallest balance' is a lot for one beat, and the reel never says why snowball can help. Add one dry line like 'Snowball is cheaper to feel good about' (the quick-win point), and keep the 'if balances stay flat' caveat visible. Also state that the $100 is a one-time extra payment, so 'saves a month' isn't misread."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 48",
+  "beats": [
+    {
+      "line": "A $2,000 card at 25% costs $500 a year.",
+      "text": "A $2,000 card at 25% costs ==$500== a year",
+      "label": "the setup",
+      "cta": false
+    },
+    {
+      "line": "Three numbers: $5, $42, $560. Card A costs $5 a month. Card B, $42. Together, $47, about $560 a year.",
+      "text": "$5 plus $42, about ==$560== a year",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Interest a month, if balances ==stay flat==",
+        "items": [
+          [
+            "Card A, $400 at 15%",
+            "[-$5]"
+          ],
+          [
+            "Card B, $2,000 at 25%",
+            "[-$42]"
+          ],
+          [
+            "Together, a month",
+            "[-$47]"
+          ]
+        ],
+        "total": [
+          "About a year",
+          "[-$560]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay both minimums either way. Avalanche: extra goes to the highest interest rate. Snowball: the smallest balance.",
+      "text": "Highest rate or ==smallest== balance",
+      "label": "two ways",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "avalanche",
+          "value": "card B",
+          "note": "highest interest rate first"
+        },
+        "right": {
+          "label": "snowball",
+          "value": "card A",
+          "note": "smallest balance, quick win"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Add $100. On card B, it saves $2.08 a month. On card A, $1.25. Gap: 83 cents.",
+      "text": "The gap is ==83 cents== a month",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Say you add ==$100== extra, saved a month",
+        "items": [
+          [
+            "Card B, 25%",
+            "$2.08"
+          ],
+          [
+            "Card A, 15%",
+            "$1.25"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your card app, pick one card, set a $25 extra autopay.",
+      "text": "Set a ==$25== extra autopay",
+      "label": "start here",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==tonight==",
+        "items": [
+          "Open your card app",
+          "Pick one card",
+          "Set $25 extra autopay"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$100 extra saves $2.08 on 25%, $1.25 on 15%. Just start. Send this to the friend stuck choosing, not paying.",
+      "text": "$100 extra saves ==$2.08==. Just start.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$2.08",
+        "label": "a month saved by ==$100== extra at 25%"
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "A $2,000 card at 25% costs ==$500== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 51.064
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}

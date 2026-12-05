@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Hook and beat 1 on-screen text: \"Owe $1,000 at 24%, save $1,000 at 4%: $200 gap\" gives the $200 no unit. The playbook says to stop doing that. Write \"...: a $200-a-year gap\", or cut to \"$1,000 owed at 24% costs $200 a year more than 4% earns\".",
-      "Beat 3 line: \"It's already on your card statement, just in small print.\" This is vague and not quite true, because a statement shows the interest charged, not the net gap. Replace it with a plain, true line: \"That's about $17 a month leaving your pocket. Your card statement shows the $20 side of it.\" The simpler fix is \"That's about $17 a month, gone quietly.\" Better still, merge beats 2 and 3, since the $17 count repeats the same math.",
-      "Beat 4 (\"$2,000 over ten years\") assumes simple interest and a flat balance, and that is never said. A card balance left alone compounds, so the real number would be bigger. Add the caveat in one short phrase: \"Same $1,000, no compounding: $2,000 in ten years.\" That keeps the figure honest and stops anyone from checking it and finding it off.",
-      "Beat 5 example splits the $1,000 in half ($500 saved, $500 to the card, $100 a year). The math is right, but it is a weak, fiddly story, and this audience has no emergency fund, so draining savings is risky. Show one clean contrast instead: \"Pay the full $1,000 and you stop $240 of interest, give up $40 of earnings, and net $200.\" Add a dry line such as \"Keep a small cushion first.\"",
-      "The final beat packs in two actions (open the card app, send this to a friend), a 4-item checklist, and \"20% gap x $1,000 = $200\", where \"20% gap\" is unexplained jargon. Cut it to one action: \"Open your card app and find the APR.\" Make the remembered rule numeric, e.g. \"Card rate minus savings rate, x balance = yearly cost\", and put the 'send this to the friend with a card balance and savings' line in the voiceover and caption only."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Hook: '24% card vs 4% savings: a $200-a-year gap' gives no baseline, so the viewer can't tell what the $200 is based on. The playbook says to name the base. Try 'A $1,000 card balance costs $240 a year. Savings pay $40.' Or keep the short version and put 'on $1,000' in the cover sub line.",
-      "Beat 5 has two actions: 'Open your card app and find the APR' and 'Send this to the friend...'. Keep one action beat. Move the send line to the caption or a final cta beat, and keep the spoken line to: 'Open your card app and find the APR. That's your yearly rate. Subtract your savings rate, then multiply by what you owe.'",
-      "Beat 4 says 'Pay off the full $1,000' and then 'Keep a small cushion first'. These contradict each other, and the first reads like advice. Reframe it as an example: 'Say you used $500 of savings on the card. That stops $120 of interest and gives up $20 of earnings. Net $100 a year, with $500 still saved.' This also teaches the cushion idea and adds a new number.",
-      "Beat 3 is labeled 'the twist' but is just $200 x 10. It's linear and repeats beat 2. Make it a real twist: 'Cards usually charge interest on interest, so the true bill runs higher than $240.' Or cut the beat and give the time to the cushion example. If you keep the bars, label the values '$200 a year gap' so the unit is clear on screen.",
-      "Beat 2's line, 'gone quietly', is the only dry touch. Add one calm joke, like 'That's a $17 monthly subscription you never signed up for.' The $17 a month framing is also a good relatable stake. Put it on screen, not only in the voice. The idea is a common money tip, so the sibling-tone angle or the monthly-subscription comparison needs to carry the originality."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Logic gap in beat 2 vs the fix: the bill is '$400, due Friday. You've got $220 left,' but $8 a week does nothing for Friday. The $220 is never used. Either reframe the story as 'Say the repair already happened. Next one is covered' or add one line: 'Friday's bill is a one-off. $8 a week is for the next one.' Otherwise 'a plan, not a crisis' sounds false for the bill on screen.",
-      "Hook is generic: 'watch this' is filler, and the number is missing. Use your 72-score formula 22 as the cover: 'A $400 repair is not a crisis. It's $8 a week.' It has the number, the contrast and a calm tone. If you keep a 'watch this' style hook, don't also repeat it word for word in the caption.",
-      "Stakes are thin. $8 a week feels trivial and $416 a year is small. Tie it to the first $1,000 pillar with one more line: 'Make it $20 a week and that's $1,040 in a year: car repair, vet bill, phone screen, all covered.' Show $1,040 on the count visual. $20 x 52 = $1,040 checks out.",
-      "Beat 5 stacks actions. The voice line says open, make a bucket, set a transfer, and the checklist adds a 4th item ('Pick payday as the day'). Playbook rule: one action per beat. Cut the line to 'Tonight, open your bank app and set an $8 weekly auto-transfer to a bucket called Car.' Trim the checklist to 3 items and fold 'payday' into the transfer step.",
-      "Last beat has no visual and no saveable rule with a number. Add a rule visual, e.g. 'Repair cost / 52 = your weekly number', with '$400 / 52 = $8' underneath. Also swap 'The fix is smaller than lunch' in beat 1 for a concrete line like 'The fix costs less than one lunch a week.' Both the cover and receipt use '[-$180]' bracket syntax, so check the renderer shows no stray brackets."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Accuracy, beat 4: \"Repair, vet bill, cracked screen. Covered.\" This is unsupported. $1,040 isn't shown to cover three bills, and 'Covered' is an overpromise. Write: \"$1,040 is a $400 repair plus $640 for the next surprise.\" The math is then on screen and the claim is safe.",
-      "Accuracy and clarity, beat 2: \"That bill's a one-off. $8 a week is for the next one.\" This muddles the idea. It also skips the caveat that matters: $8 a week doesn't pay for a repair that hits tomorrow. Write: \"This one you'll pay from savings or a card. The $8 a week is for the next one.\"",
-      "Specificity, beat 5 and checklist: audience is paid monthly, but \"Auto-send $8 a week, from payday\" mixes weekly and monthly. Pick one. Either \"Auto-send $35 a month ($400 / 12 = $33, rounded up)\" or \"$8 every Friday\". Also define the term in one phrase: \"a bucket called Car (a separate savings pot in your bank app)\".",
-      "Stakes: $8 a week feels trivial, and the $1,040 payoff is buried in beat 4. Lead with the year: hook or beat 1 as \"$400 repair? Save $8 a week and it's paid by next December.\" Then reuse $1,040 in the final beat. A name for the base ('based on a $400 brake job') also satisfies the unit and baseline rule.",
-      "Beat 1 on-screen text is 8 words and the claim \"Less than one lunch\" is unsourced. Cut to \"$400 repair = $8 a week\" (6 words) and change the line to \"About the price of one sandwich.\" Or drop it. Also use the strongest hook as chosen: the brief's \"watch this\" version scored lowest (65) and is generic filler. Keep the $8 version."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.8,
     "pass": false,
     "notes": [
@@ -3510,6 +3462,54 @@
       "Hook: '$28 lunches are $7,000 a year. Cut 20%.' has no baseline, and 'Cut 20%' of what is unclear. The playbook says to name the base. Try '$28 lunch, 5 days a week, is $7,000 a year.' Also say in beat 3 that 50 weeks means 2 weeks off. Right now 50 is an unexplained assumption.",
       "Actionability: beat 5 has two actions ('Open your calendar. Pick one packing day') and never says what to pack. Use one action: 'Open your calendar and mark one day Pack lunch.' Make the checklist visual a single step, or add a useful second item such as 'Buy $6 of groceries Sunday' only if it stays one beat.",
       "Visual and voice: beat 1 has no visual, so the cover is text only. Beats 3 and 6 both use the 'count' type, and beat 6 repeats the $1,100 already shown in beat 4. Make beat 3 a 'versus' or bars visual ($7,000 vs $5,900) and keep the final beat as a clean rule card. The brackets in receipt values like '[-$17]' look like stray markup, so check they render. Add one dry line, e.g. 'Lunch isn't the villain. The $4 delivery fee is auditioning for it.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the $440 is the difference between what the two cards cost in interest ($500 - $60). It isn't what avalanche saves you. Closing on '$440 a year gap between card B and card A' implies a payoff that doesn't exist. Change the last visual to '$500 a year, interest on card B if the balance sits' and say plainly that the real saving from avalanche is smaller. Also add 'if the balances stay flat' to the year math, since the $60 and $500 assume nothing gets paid down.",
+      "Hook: 'Avalanche vs snowball in 3 numbers' uses two jargon words a tired 25-year-old may not know, and '3 numbers' has no unit. Lead with the stake instead, for example 'Card B costs $500 a year. Card A, $60.' or the draft's own alternative 'Nobody tells you card B costs ==$500== a year'. Define the two methods in beat 1, before the payoff beats rely on them.",
+      "Beat 1 has `visual: null`, and its on-screen text just repeats the hook. A sound-off viewer sees only words. Show the two cards side by side, '$400 at 15%' and '$2,000 at 25%'. That also gives the numbers a baseline up front, which the playbook asks for.",
+      "The ending stacks actions and has no real do-today step. 'Pick one and start. ... Send this to the friend with two cards.' is two actions in one beat, and 'start' is vague. Use one beat for the action: 'Open your card app and check which card has the higher rate.' Then use a separate, specific send line: 'Send this to the friend who pays both cards the same amount.' Add a saveable rule with a number: 'Highest rate first saves the most. Smallest balance first feels the best.'",
+      "Visual variety and originality: beats 2 and 4 both use `versus`, so the layout repeats. Switch beat 2 to a receipt or split showing '$400 x 15% = $60 a year, $5 a month' and '$2,000 x 25% = $500 a year, $42 a month', with the units on every line. The topic is the standard avalanche vs snowball explainer. The fresh angle is that the cards' monthly interest is only $5 vs $42, so the method matters less than starting. Say that out loud, with a dry line such as 'The method matters less than the paying.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Hook: 'Nobody tells you card B costs $500 a year' is a vague claim, and the $500 has no baseline. Write 'A $2,000 card at 25% costs $500 a year.' The baseline fits in the hook, and the brief's 'in 3 numbers' promise should be paid off (say 'Three numbers: $5, $42, $560') or dropped.",
+      "Beat 4: 'Avalanche saves less than $500, though' is unsupported and confusing. Nothing in the draft shows what avalanche actually saves. Use a worked line: '$100 extra on card B saves $2.08 a month ($100 x 25% / 12). On card A, $1.25.' Then 'Gap: 83 cents a month. Pick one and start.' That makes the 'paying beats picking' twist land with a real number.",
+      "Beat 1 jams the hook and both definitions into one voice line, and 'rate' is never defined. Keep the hook alone on beat 1. Move the definitions to the versus beat: 'Avalanche: pay the highest yearly interest rate first. Snowball: pay the smallest balance first.' Also note that you pay the minimum on both cards either way. Right now that is missing.",
+      "Beat 5 action is weak and mismatched with the brief's 'just pick one and start'. 'Circle the higher one' is awkward in an app, and it only identifies a rate and never starts anything. Replace it with one action under 10 minutes: 'Open your card app, pick one card, set a $25 extra autopay.' Cut the other checklist items so there is only one action.",
+      "Beat 6: the rule has two ideas ('highest rate saves most, smallest feels best') and no number, and the on-screen text shows only half of it. Use one saveable rule with a number: 'Extra $100 saves $2.08 a month on 25%, $1.25 on 15%. Just start.' The 'friend who pays both cards the same' is also unclear. Use 'Send this to the friend who's stuck choosing a method instead of paying.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "I checked the math and it holds: $2,000 x 25% = $500 a year ($41.67 a month), $400 x 15% = $60 a year ($5 a month), together $560 a year, and $100 saves $2.08 and $1.25 a month. The problem is the framing. The brief and the on-screen label promise 'three numbers', but the reel then shows $500, $5, $42, $560, $2.08, $1.25 and 83 cents. Pick the three ($5, $42, $560) and cut the rest, or retitle it.",
+      "Beat 4's twist is '$100 extra saves $2.08 vs $1.25, gap 83 cents'. That's honest and it's the point of the reel, but it feels tiny. Say the payoff out loud: 'Order saves you about 83 cents a month. Skipping a payment costs far more.' Or annualize it: a $100 extra payment each month on B vs A is roughly $10 a year apart. Then the close becomes 'pick the one you'll stick with'.",
+      "Beat 1 has no visual, so the cover/hook beat is plain text. Add a count or receipt visual like '$2,000 x 25% = $500 a year' so a sound-off viewer sees the math in one second. It also says '25%' with no name. Write 'at 25% interest'.",
+      "The action doesn't match the example. The math uses $100 extra, but the checklist says 'Set $25 extra autopay'. Either use $25 in the math ($0.52 saved on B, $0.31 on A) or tell them to set the extra amount they can spare. Also name the screen: 'Open your card app, tap Autopay, add $25 extra'.",
+      "The line 'Pay both minimums either way. Avalanche: extra goes to the highest interest rate. Snowball: the smallest balance' is a lot for one beat, and the reel never says why snowball can help. Add one dry line like 'Snowball is cheaper to feel good about' (the quick-win point), and keep the 'if balances stay flat' caveat visible. Also state that the $100 is a one-time extra payment, so 'saves a month' isn't misread."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Beat 1 line ends with 'Which one do you pay first?' but only one card has been introduced. Write 'Say you've got two cards. One is $2,000 at 25%.' Then add the baseline to the hook: '$2,000 at 25% costs ==$500== a year if you only pay interest', or drop it from the screen and keep it in the voice line.",
+      "Interest rate is never defined. In beat 1 or 2 add one plain phrase: 'Interest is what the card charges you for carrying a balance.' Keep 'if balances stay flat' on the beat 1 on-screen text too, not just the bars title.",
+      "Beat 5 is inconsistent with the math. The twist uses a one-time $100, then the action says 'add $25 extra' on Autopay, which repeats, and never says which card. Pick one. Try 'Open your card app. Set a $25 monthly extra on card B.' Or, if you want snowball, say card A. Then make the checklist match that single action.",
+      "The last beat packs two actions: 'Pick one you'll stick with' and 'Send this to...'. Split it. Make the beat text a saveable rule with a number, like 'Pay the minimums, then add $25 to one card.' The send line goes in the caption or voice only, and should name a person: 'Send this to the friend who's been 'researching' payoff methods since October.' Beat 6 also has no visual. Add a simple versus or count so the sound-off viewer isn't left on text.",
+      "Stakes sag in the middle. The $10 a year gap is honest but small, and it makes the beat 4 hook feel like a letdown. Frame it as the point: 'Picking wrong costs $10 a year. Not picking costs $500.' This reuses your $500 number and pays off the opener. You could also show the monthly costs from the brief ($5 vs $42 a month) as the 3 numbers, because they feel more real on a monthly pay cycle."
     ]
   }
 ]

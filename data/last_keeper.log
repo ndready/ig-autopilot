@@ -100,3 +100,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 6 lines, 41.7s
+[autopilot] generate: 2026-12-11-1200-the-28-daily-lunch-myth-or-math (reel, editor 7.2, hook #22 score 82, grade 0.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.3 (best 5.3) -> rewrite: ["Accuracy: the $440 is the difference between what the two cards cost in interest ($500 - $60). It isn't what avalanche saves you. Closing on '$440 a year gap between card B and card A' implies a payoff that doesn't exist. Change the last visual to '$500 a year, interest on card B if the balance sits' and say plainly that the real saving from avalanche is smaller. Also add 'if the balances stay flat' to the year math, since the $60 and $500 assume nothing gets paid down.", "Hook: 'Avalanche vs snowball in 3 numbers' uses two jargon words a tired 25-year-old may not know, and '3 numbers' has no unit. Lead with the stake instead, for example 'Card B costs $500 a year. Card A, $60.' or the draft's own alternative 'Nobody tells you card B costs ==$500== a year'. Define the two methods in beat 1, before the payoff beats rely on them."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Hook: 'Nobody tells you card B costs $500 a year' is a vague claim, and the $500 has no baseline. Write 'A $2,000 card at 25% costs $500 a year.' The baseline fits in the hook, and the brief's 'in 3 numbers' promise should be paid off (say 'Three numbers: $5, $42, $560') or dropped.", "Beat 4: 'Avalanche saves less than $500, though' is unsupported and confusing. Nothing in the draft shows what avalanche actually saves. Use a worked line: '$100 extra on card B saves $2.08 a month ($100 x 25% / 12). On card A, $1.25.' Then 'Gap: 83 cents a month. Pick one and start.' That makes the 'paying beats picking' twist land with a real number."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["I checked the math and it holds: $2,000 x 25% = $500 a year ($41.67 a month), $400 x 15% = $60 a year ($5 a month), together $560 a year, and $100 saves $2.08 and $1.25 a month. The problem is the framing. The brief and the on-screen label promise 'three numbers', but the reel then shows $500, $5, $42, $560, $2.08, $1.25 and 83 cents. Pick the three ($5, $42, $560) and cut the rest, or retitle it.", "Beat 4's twist is '$100 extra saves $2.08 vs $1.25, gap 83 cents'. That's honest and it's the point of the reel, but it feels tiny. Say the payoff out loud: 'Order saves you about 83 cents a month. Skipping a payment costs far more.' Or annualize it: a $100 extra payment each month on B vs A is roughly $10 a year apart. Then the close becomes 'pick the one you'll stick with'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 51.1s
