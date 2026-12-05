@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-15",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": "split (brand: Split a {$amount} paycheck in {n} lines), reworked as a contrast",
+  "topic": "Split a $400 holiday budget in 4 lines. One notebook page that gives g",
+  "angle": "Say you've got $400 for the season. Gifts: 5 x $50 = [-$250]. Food and party: 1 x $75 = [-$75]. Travel: 1 x $50 = [-$50]. Surprise fund: [-$25]. The total is $400, and January stays untouched. Rule: when the lines are full, the answer to the next gift is 'next year'. Add a 10-minute action: open your bank app and write the four numbers in a notes app.",
+  "hook": "Your holiday budget fits on 4 lines. ==$400== total.",
+  "source": "daily-scan",
+  "why_now": "There are 3 weeks to Dec 25. The Conference Board puts average planned holiday spending at $1,049, up 5.9% from last year, with lower and middle income groups reporting smaller budgets. NerdWallet puts it at $2,525 and CreditFresh at $1,660, and the surveys count different things. The $400 is a hypothetical.",
+  "variant": "r2",
+  "hook_score": 87,
+  "hooks": [
+    {
+      "formula": "split (brand: Split a {$amount} paycheck in {n} lines), reworked as a contrast",
+      "text": "Your holiday budget fits on 4 lines. ==$400== total.",
+      "score": 87
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to say ==next year== to a gift",
+      "score": 76
+    },
+    {
+      "formula": "not_x_its_y (brand)",
+      "text": "Your gift list is ==not== why January hurts",
+      "score": 69
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop buying gifts before you ==count== the lines",
+      "score": 66
+    },
+    {
+      "formula": "23 The Statistic",
+      "text": "Planned holiday budgets average ==$1,049==. Yours?",
+      "score": 58
+    }
+  ],
+  "caption": "Your holiday budget fits on 4 lines. $400 total.\nSay you've got $400 for the season: gifts $250, food and party $75, travel $50, surprise fund $25. When the gift line is full, the answer is next year.\nWhat's your holiday number?\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 97,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.8,
+    "hook_words": 9,
+    "numbers": 38,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 2 contradicts the rest of the deck. \"say gifts creep from $250 to $400. That's $150 you'll see on the January statement\" makes $400 the gift total, but $400 is the whole budget everywhere else. Rewrite it with a different example: \"Say you plan 5 gifts at $50 = $250. Then 3 'quick' extras at $50 = $150. That's $150 you didn't plan, on the January statement.\" Or cut the slide and open with the stakes.",
+      "Stakes are low. $400 is a hypothetical, and the January cost is never shown. The brief's own data ($1,049 average planned spend, per the Conference Board) is unused. Add one big_number slide: \"$1,049: average planned holiday spend (Conference Board survey). Yours fits on 4 lines.\" Keep the source and the unit. Alternatively, make the creep cost concrete: \"$150 over on a card = $150 still owed in January.\"",
+      "The cover sub says \"January stays untouched\", which overpromises. A $400 plan doesn't protect January if the gifts go on a card. Change it to \"Pay it from this month's cash and January stays clear\", or soften it to \"Built so January doesn't get a bill\". The phrase also needs a line explaining how it holds.",
+      "The action slide has more than one action, against the playbook rule of one action per beat. \"Check your balance covers $400\" is an extra step that wasn't in the brief. Cut it. Make the checklist 3 items: \"Open your bank app\", \"Open your notes app\", \"Type the 4 numbers: 250, 75, 50, 25\". Also fix the notebook vs notes-app mismatch: the cover says \"One notebook page\" but the action is in a notes app. Say \"one page\" or \"notes page\".",
+      "The deck repeats itself and the layouts are close to each other. Slide 4 (math), slide 5 (bars) and slide 8 (table) all show the same four numbers. Make the table earn its place with a running total or a \"left\" column: Gifts $250 / $150 left, Food $75 / $75 left, Travel $50 / $25 left, Surprise $25 / $0 left. The slide 4 label \"line 1\" on a `step` template also hides that it's a math slide. Use `math` for it."
+    ]
+  },
+  "scheduled_at": "2026-12-15T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 54",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your holiday budget fits on 4 lines. ==$400== total.",
+      "sub": "One notebook page. January stays untouched.",
+      "kicker": "holiday math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Gifts ==creep== up in pieces",
+      "body": "Example: say gifts creep from $250 to $400. That's $150 you'll see on the January statement."
+    },
+    {
+      "template": "big",
+      "number": "$400",
+      "title": "Pick the total first",
+      "body": "Say you've got $400 for the season. Then fill four lines."
+    },
+    {
+      "template": "step",
+      "label": "line 1",
+      "title": "Gifts: 5 people x $50",
+      "body": "Name each person first.",
+      "math": [
+        "$400 budget [+$400]",
+        "5 gifts x $50 [-$250]",
+        "= $150 left"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "The other ==$150==, in 3 lines",
+      "items": [
+        [
+          "Food and party (1 x $75)",
+          "$75"
+        ],
+        [
+          "Travel (1 x $50)",
+          "$50"
+        ],
+        [
+          "Surprise fund",
+          "$25"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "kicker": "the rule",
+      "title": "A new gift shows up",
+      "left": {
+        "label": "Gift line full",
+        "value": "Next year",
+        "note": "$0 left on that line"
+      },
+      "right": {
+        "label": "Gift line has $50",
+        "value": "Buy it",
+        "note": "it fits the page"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight (10 minutes)",
+      "items": [
+        "Open your bank app",
+        "Check your balance covers $400",
+        "Open your notes app",
+        "Type the four numbers"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your ==$400== page. No fifth line.",
+      "rows": [
+        [
+          "Gifts (5 x $50)",
+          "[-$250]"
+        ],
+        [
+          "Food and party",
+          "[-$75]"
+        ],
+        [
+          "Travel",
+          "[-$50]"
+        ],
+        [
+          "Surprise fund",
+          "[-$25]"
+        ]
+      ],
+      "total": [
+        "Total",
+        "[-$400]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who buys gifts for everyone",
+      "body": "Four lines. $400. Nobody gets a fifth. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits showing a $400 holiday budget on four lines: gifts 5 x $50 = $250, food and party $75, travel $50 and surprise fund $25. It includes an example of $150 gift creep, a next-year rule, a 10-minute checklist and a screenshot-ready table totalling $400.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T12:00:00-05:00",
+    "status": "queued"
+  }
+}
