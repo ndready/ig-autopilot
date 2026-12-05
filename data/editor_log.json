@@ -1,46 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "$12 x 52 = $624 is correct. Say '$12 a week' in line two to avoid confusion.",
-      "Add a send line.",
-      "Question works; keep it easy to answer."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.8,
-    "pass": false,
-    "notes": [
-      "Math is right ($12 x 5 = $60, x 12 = $720), but say '$60 a month' so the step is visible.",
-      "The CTA is vague. Say what the carousel shows.",
-      "Add a named friend to send it to."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5,
-    "pass": false,
-    "notes": [
-      "No numbers at all. Show the pace: $25 a week is 40 weeks to $1,000.",
-      "'Feels hardest' is a vague, unsourced claim. Say 'can feel slow'.",
-      "Add an action."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "'Same money' only holds if pay-later has no fees. Say 'if there are no fees.'",
-      "Hook is just a price. Lead with the contrast: jacket today vs in 4 weeks.",
-      "Define 'pay later' in plain words."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.4,
     "pass": false,
     "notes": [
@@ -3472,6 +3432,54 @@
       "Clarity: the video swaps between a plan, a payment, 6 weeks, a month and a year, and 'a $40 plan' is ambiguous. Say once, early, 'each plan is 4 payments of $40, so $160 of stuff'. Then tell it in order: $120 per payday, $480 over 6 weeks, $240 a month, $3,120 a year. Beat 3's '$240 before rent' is a loose claim. Write 'two paydays x $120 = $240 a month' so a sound-off viewer can follow it.",
       "Beat 5 puts two actions in one beat ('Open your pay-later app. Write down what's due this month.'). It also contradicts itself: the receipt totals $360, which is the remaining payments over about 8 weeks, not this month. Cut to one action: 'Open the app. Add up the next 30 days.' Show an example that matches that, such as 'Due in 30 days: $240', or label the receipt 'All remaining payments'.",
       "The closing rule, 'Rule: $40 a payment, not $120', is arbitrary and reads like advice. Give a saveable rule with a number, such as 'Keep pay-later payments under 5% of take-home: $140 on $2,800.' Then use 'One plan is $1,040 a year, three is $3,120' as the payoff. Also add the 'Follow for one money page a day' line to the caption, and make beat 2's text show the result: '3 x 4 x $40 = $480'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy, quiz bug: 'Which payment means zero interest?' lists $800 statement and $1,000 current. Paying the $1,000 current balance also means zero interest, so the quiz and reveal have two right answers. Change the question to 'Smallest payment that means zero interest?' (answer: $800 statement) and say in the reveal line that $1,000 works too, it just pays early.",
+      "Accuracy, missing caveat: the caption says 'if last month's was paid too', but the voiced beats say 'Zero interest' flat, including the last beat. Add the one caveat that matters to beat 4 or 6: 'Zero interest, as long as last month's bill was paid in full.' Also the $200 of new spending can start costing interest once you carry a balance, so don't imply it's free if you pay only $50.",
+      "Hook: 'Nobody tells you which card balance to actually pay' is a vague, unsourced claim, and the playbook says to stop those. Lead with the contrast and the number instead: 'Your card shows $1,000. Pay $800.' That's 6 words, concrete, and fits the myth-flip pattern. The same fix applies to the beat 1 text.",
+      "Stakes and baseline: '$180 a year in interest' doesn't say what it's based on. Write '$750 left unpaid at 24% APR is $180 a year' on the count visual, and give the monthly figure too, so the viewer sees the $15 is a recurring bill. A line like 'That's $180 a year for one skipped payment' would also hit harder.",
+      "Two actions in the last beat: 'Pay the statement balance by the due date' plus 'Send this to the friend...' breaks the one-action-per-beat rule. Split them. Also add a under-10-minute action that names the screen, e.g. 'Open your card app, find 'Statement balance', set autopay to that.' That makes the reel usable today."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the $15 a month and $180 a year figures treat the $750 as frozen for 12 months and ignore the $200 of new swipes. Once you carry a balance, interest usually applies to the whole average daily balance (about $950 here), not just the $750. Either label it as a rough example ('Say you carry $750 at 24% APR: about $15 a month') or add 'about' on screen and in the voice line. The caption already says 'about'. The reel line doesn't.",
+      "Accuracy and consistency: the last beat says 'Pay $800, not $1,000', but beat 4 says $1,000 also works. Change it to 'Pay at least the $800 statement balance by the due date.' That is what the video actually proved.",
+      "Accuracy: the unused hook option 'Skip one card payment and pay $180 a year' contradicts the body. The $180 comes from paying $50 and leaving $750, not from skipping a payment. Delete it or rewrite it as 'Pay $50 on an $800 bill and it costs $180 a year.'",
+      "Clarity and playbook: the final beat has three actions (find Statement balance, set autopay, pay $800). Cut to one: 'Tonight, open your card app and set autopay to Statement balance.' Move the rule to the on-screen text with a number: 'Pay the statement, not today's total.' Also add a one-clause definition of 'statement balance' in beat 2 ('what you owed when the bill closed'), because the whole reel depends on that term.",
+      "Stakes: $180 a year is the biggest number, but it is buried in beat 5 and sounds small. Lead with it, e.g. 'Pay $50 on an $800 bill and it's about $180 a year' (playbook: yearly cost with its baseline). Beat 5 on-screen text 'is $15 a month adds up' is vague. Replace it with '$750 left = $180 a year'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Hook: \"Nobody tells you which card balance to actually pay.\" is the weakest of your five (score 68). It has no number and makes an unsourced claim. Lead with the draft's own #2, \"Your card shows $1,000. Pay $800.\", as the beat 1 text and line. It has a contrast and two numbers, and it opens the loop.",
+      "Accuracy: \"$180 a year\" is too tidy. Once you carry a balance, interest usually also builds on new swipes, and daily compounding pushes 24% APR a little above $180. Say \"at least $180 a year\" or \"about $180 a year, and that's the low end\" in the beat 5 line, the on-screen count and the caption. Also write \"if you paid last month's bill in full\" in the beat 4 line so the zero-interest rule is stated the same way everywhere.",
+      "Accuracy and clarity: beat 6 text \"Pay at least the $800 statement\" muddles the rule, because paying more than $800 is fine but paying less costs you interest. Replace it with the saveable rule \"Pay the statement, not the minimum.\" The on-screen \"24% APR\" in beat 5 is never defined in the reel. Change the label to \"a year on $750 at a 24% yearly rate\" to match the voiceover.",
+      "Playbook: beat 6 holds two actions, set autopay and send this to a friend. Keep the voiceover to the one under-10-minute action (\"Open your card app, set autopay to Statement balance\"). Move the send line to the caption or a short end tag. The caption's friend (\"just got their first credit card\") and the reel's friend (\"pays whatever the app shows\") should match. Use the second one in both places.",
+      "Stakes and pacing: $180 a year is modest, and beats 1 and 2 show the same $800/$200 split twice. Merge them into one beat and use the freed time to raise the stakes, for example \"$50 payment, $15 interest every month\" or \"$180 a year, about $1,800 over 10 years\". The beat 4 flip myth \"Only today's $1,000 is safe\" is a strawman nobody believes. Use the real myth: \"Paying the minimum keeps me safe.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "ACCURACY, the $180 figure: a $765 balance at 24% APR is about $15.30 interest a month, or $184 a year only if the balance never drops. With $35 monthly payments the balance shrinks, and year-one interest is about $156. 'At least $180 a year, and that's the low end' is wrong. Write: 'About $15 a month in interest. Roughly $150 in the first year, and you still owe about $500.' Update the count visual, caption and beat text to match.",
+      "ACCURACY, the 10-year claim: 'Ten years is at least $1,800' is false. $35 a month clears $765 in about 2.5 years. Cut the line. If you want a big number, use a fixed-balance framing instead: 'Carry $765 at 24% and it's about $184 a year in interest.' Don't call it a floor.",
+      "QUIZ FLAW: 'Which payment means zero interest?' has two right answers, because paying $1,000 also costs $0 interest. Reword the question to 'What's the least you can pay and owe zero interest?' and set the answer to $800. Then beats 2 and 3 are airtight, and the answer line should say 'The $1,000 works too, but you don't need to.'",
+      "JARGON AND CLARITY: 'statement balance' is never explained, and APR is defined only in the caption. In beat 1 or 3, say in a few words what the statement is: 'Statement = what you owed on closing day. Swipes since then aren't on it.' Define APR on screen or drop it. The caveat 'if you paid last month's bill in full' is spoken but should also show as small on-screen text.",
+      "STAKES AND SAVEABILITY: a yearly $150-ish cost is mild, and there's no rule of thumb with a number. Lead the hook and count beat with the yearly cost, e.g. '$765 left unpaid costs about $184 a year at 24%.' End on a numbered rule such as 'Pay $800, not $35' instead of 'Pay the statement, not the minimum.' The hook 'Nobody tells you...' is a vague unsourced claim, so use the stronger '$1,000 shows. Pay $800.' as the main hook."
     ]
   }
 ]

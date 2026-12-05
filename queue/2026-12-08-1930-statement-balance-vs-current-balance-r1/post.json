@@ -1,0 +1,202 @@
+{
+  "date": "2026-12-08",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "quiz",
+  "hook_formula": 22,
+  "topic": "Statement balance vs current balance",
+  "angle": "Pay the statement balance by the due date to avoid interest; the current balance is just today's total. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Your card shows $1,000. ==Pay== $800.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 75,
+  "hooks": [
+    {
+      "formula": 3,
+      "text": "Nobody tells you which card balance to ==actually== pay.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Your card shows $1,000. ==Pay== $800.",
+      "score": 75
+    },
+    {
+      "formula": 10,
+      "text": "If your card shows two balances, watch this.",
+      "score": 64
+    },
+    {
+      "formula": 17,
+      "text": "$800 vs $1,000: which card balance do you ==pay==?",
+      "score": 72
+    },
+    {
+      "formula": 13,
+      "text": "Pay $50 on an $800 bill: ==$180== a year.",
+      "score": 71
+    }
+  ],
+  "caption": "Nobody tells you which card balance to actually pay.\nSay your statement balance is $800. Pay it by the due date and it's $0 interest, if last bill was paid in full. Pay just $50 and carry $750 at a 24% yearly rate (APR), and it's about $180 a year.\nSend this to the friend who just got their first credit card.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.4,
+    "hook_words": 6,
+    "numbers": 12,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 5,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"Nobody tells you which card balance to actually pay.\" is the weakest of your five (score 68). It has no number and makes an unsourced claim. Lead with the draft's own #2, \"Your card shows $1,000. Pay $800.\", as the beat 1 text and line. It has a contrast and two numbers, and it opens the loop.",
+      "Accuracy: \"$180 a year\" is too tidy. Once you carry a balance, interest usually also builds on new swipes, and daily compounding pushes 24% APR a little above $180. Say \"at least $180 a year\" or \"about $180 a year, and that's the low end\" in the beat 5 line, the on-screen count and the caption. Also write \"if you paid last month's bill in full\" in the beat 4 line so the zero-interest rule is stated the same way everywhere.",
+      "Accuracy and clarity: beat 6 text \"Pay at least the $800 statement\" muddles the rule, because paying more than $800 is fine but paying less costs you interest. Replace it with the saveable rule \"Pay the statement, not the minimum.\" The on-screen \"24% APR\" in beat 5 is never defined in the reel. Change the label to \"a year on $750 at a 24% yearly rate\" to match the voiceover.",
+      "Playbook: beat 6 holds two actions, set autopay and send this to a friend. Keep the voiceover to the one under-10-minute action (\"Open your card app, set autopay to Statement balance\"). Move the send line to the caption or a short end tag. The caption's friend (\"just got their first credit card\") and the reel's friend (\"pays whatever the app shows\") should match. Use the second one in both places.",
+      "Stakes and pacing: $180 a year is modest, and beats 1 and 2 show the same $800/$200 split twice. Merge them into one beat and use the freed time to raise the stakes, for example \"$50 payment, $15 interest every month\" or \"$180 a year, about $1,800 over 10 years\". The beat 4 flip myth \"Only today's $1,000 is safe\" is a strawman nobody believes. Use the real myth: \"Paying the minimum keeps me safe.\""
+    ]
+  },
+  "scheduled_at": "2026-12-08T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 31",
+  "beats": [
+    {
+      "line": "Nobody tells you which card balance to actually pay. Guess low, it's about $180 a year.",
+      "text": "Nobody tells you which card balance to ==actually== pay.",
+      "label": "the setup",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$1,000== app balance",
+        "items": [
+          [
+            "Statement",
+            "$800"
+          ],
+          [
+            "New swipes",
+            "$200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The app says $1,000. Statement balance is $800, what you owed when the bill closed.",
+      "text": "Two balances, two ==different== jobs",
+      "label": "two numbers",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "app balance",
+          "value": "$1,000",
+          "note": "today's total"
+        },
+        "right": {
+          "label": "statement",
+          "value": "$800",
+          "note": "owed when bill closed"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Which payment means zero interest? $35 minimum, $800 statement, or $1,000?",
+      "text": "Which one is it?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Which payment means ==zero== interest?",
+        "options": [
+          "$35 minimum",
+          "$800 statement",
+          "$1,000 current"
+        ],
+        "answer": "$800 statement"
+      },
+      "cta": false
+    },
+    {
+      "line": "The $800 statement, by the due date. Zero interest, if last bill's paid in full.",
+      "text": "==$800== by the due date",
+      "label": "the answer",
+      "visual": {
+        "type": "flip",
+        "myth": "Only today's $1,000 is safe",
+        "fact": "Pay the $800 statement by the due date: $0 interest",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay $50, carry $750 at a 24% yearly rate: about $15 a month, about $180 a year.",
+      "text": "$750 left = ==$180== a year",
+      "label": "the catch",
+      "visual": {
+        "type": "count",
+        "number": "$180",
+        "label": "about, a year on ==$750== at 24% APR"
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your card app, set autopay to Statement balance. Send this to the friend who pays whatever the app shows.",
+      "text": "Pay at least the ==$800== statement",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your card app",
+          "Find autopay",
+          "Pick Statement balance"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Nobody tells you which card balance to ==actually== pay.",
+  "cover_sub": "most people pay the wrong one",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.931
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T21:30:00-05:00",
+    "status": "queued"
+  }
+}
