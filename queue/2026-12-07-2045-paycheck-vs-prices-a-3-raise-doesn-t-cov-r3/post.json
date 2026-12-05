@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-07",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "versus",
+  "hook_formula": "Cost reveal",
+  "topic": "Paycheck vs prices: a 3% raise doesn't cover 3.8% price growth",
+  "angle": "Say your bills and spending run $3,000 a month. Prices up 3.8% = +$114 a month, or $1,368 a year. A 3.0% raise on $3,000 of take-home = +$90 a month. The gap is $24 a month, or $288 a year. Close it with one line on your page, like $6 a week ($24 x 12 / 52 = $5.54, so about $6). The 3.0% and 3.8% come from two different measures, so label the post as an example, not a forecast. | lead with: Prices rise $1,368 a year, a 3% raise covers $1,080",
+  "hook": "On $3,000 a month, prices add ==$1,368== a year",
+  "source": "daily-scan",
+  "why_now": "The Dec 4 jobs report showed average hourly earnings up 0.2% for the month and 3.0% over the past year. October PCE inflation (the Fed's preferred price gauge) ran at 3.8% year over year. One outlet noted wage growth has trailed prices for eight months running. November CPI comes out Dec 10, so the topic stays hot through the weekend.",
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "Cost reveal",
+      "text": "On $3,000 a month, prices add ==$1,368== a year",
+      "score": 86
+    },
+    {
+      "formula": "Head To Head",
+      "text": "3% raise vs 3.8% prices: the ==$288== gap",
+      "score": 78
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "A 3% raise is ==not== a win this year",
+      "score": 72
+    },
+    {
+      "formula": "If This, Then Watch",
+      "text": "If you got a 3% raise, watch this ==first==",
+      "score": 66
+    },
+    {
+      "formula": "Negative Command",
+      "text": "Stop counting your raise before you count ==prices==",
+      "score": 61
+    }
+  ],
+  "caption": "On $3,000 a month, prices add $1,368 a year.\nA 3% raise covers $1,080, so you're $288 short. Trimming $6 a week closes it. Pay and prices come from two different measures, so this is an example, not a forecast.\nSend this to the friend who just got a 3% raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 9,
+    "numbers": 16,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 and the hook use '$3,000 a month' with no label. The brief treats $3,000 as both spending and take-home, and the draft never says so. The reel's label says 'say you spend', but the raise math needs $3,000 of take-home pay. Fix the line to: 'Say you take home $3,000 and spend all of it.' Then the 3% raise and the 3.8% price rise both visibly apply to the same number.",
+      "Hook: 'prices add $1,368 a year' reads as a fact about the viewer. It also hides the 3.8%, which is where the reveal comes from. Try: 'Prices up 3.8% on $3,000 a month is $1,368 a year.' It's still about 10 words, and it has a baseline, a rate and a yearly cost. If that's too long, put 'say' in front.",
+      "Beat 1's voiceover promises 'a 3% raise covers $1,080', but the screen only shows $1,368. A sound-off viewer doesn't get the contrast until beat 3. Add a small second line to the count visual, like '3% raise covers $1,080', or move the compare into beat 1.",
+      "Beat 4 ('Where the numbers come from') is a slow checklist in the middle of the reel, and 'average hourly earnings' and 'government price gauge' go unexplained. Shrink it to one line of on-screen text: 'Pay: avg hourly earnings, 3.0%. Prices: PCE, 3.8%'. Or give it one plain phrase: 'PCE is the Fed's price gauge.' Keep the 'example, not forecast' label, and put it in the caption too.",
+      "Beat 5 holds two actions: 'find one $6 a week spend' and 'Trim it.' Make it one action that names the screen: 'Open your bank app and cut one $6 weekly charge.' Also, $288 / 52 = $5.54, so show '$24 x 12 / 52 = $5.54, about $6' in the beat's text or in the caption. That makes the $6 trustworthy.",
+      "Beat 6 packs the rule and the send CTA into one beat, and the flip visual calls it '-0.8% real pay' with no explanation. Make the rule the on-screen text ('Raise % minus price % = real pay') and the send line short: 'Send this to the friend who just got a 3% raise and is celebrating.' Add one dry line somewhere, for example 'Your raise is real. So is the grocery bill.' The draft has none, and the voice calls for one.",
+      "Stakes are modest. $288 a year is the real gap, and $1,368 is the big number but it's not the loss. Keep $288 as the payoff, but state it as '$24 a month, $288 a year' so the gap lands as a concrete bill. The 'Contrarian Flip' alt hook ('not a win this year') overclaims and should be dropped."
+    ]
+  },
+  "scheduled_at": "2026-12-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 26",
+  "beats": [
+    {
+      "line": "On $3,000 a month, prices add $1,368 a year. A 3% raise covers $1,080.",
+      "text": "On $3,000 a month, prices add ==$1,368== a year",
+      "label": "say you spend",
+      "visual": {
+        "type": "count",
+        "number": "$1,368",
+        "label": "a year in higher prices on ==$3,000== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Prices up 3.8% cost $114 more a month. A 3% raise pays $90.",
+      "text": "+$114 costs, +$90 pay a month",
+      "label": "the monthly math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "prices +3.8%",
+          "value": "$114",
+          "note": "more in costs a month"
+        },
+        "right": {
+          "label": "raise +3%",
+          "value": "$90",
+          "note": "more in pay a month"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A year of it: $1,368 against $1,080. You're $288 short.",
+      "text": "A year of it: ==$288== short",
+      "label": "a year of it",
+      "visual": {
+        "type": "bars",
+        "title": "One year: prices vs raise, ==$288== apart",
+        "items": [
+          [
+            "Prices rise",
+            "$1,368"
+          ],
+          [
+            "Raise covers",
+            "$1,080"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay is average hourly earnings, up 3.0%. Prices are a government gauge, up 3.8%. Different measures, so it's an example.",
+      "text": "Two measures, so it's an example",
+      "label": "the sources",
+      "visual": {
+        "type": "checklist",
+        "title": "Where the ==numbers== come from",
+        "items": [
+          "Pay: average hourly earnings, 3.0%",
+          "Prices: government price gauge, 3.8%",
+          "Two measures, so: example only"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and find one $6 a week spend. Trim it. That closes the $288.",
+      "text": "Trim ==$6== a week from one line",
+      "label": "the fix",
+      "visual": {
+        "type": "count",
+        "number": "$6",
+        "label": "a week trimmed from one ==line==, like snacks or an app"
+      },
+      "cta": false
+    },
+    {
+      "line": "Raise percent minus price percent is your real pay. Send this to the friend who just got a 3% raise.",
+      "text": "Raise % minus price % = real pay",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "A 3% raise means I'm ahead",
+        "fact": "3% raise minus 3.8% prices = ==-0.8%== real pay",
+        "flip_at": 1.6
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "On $3,000 a month, prices add ==$1,368== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 47.032
+  }
+}

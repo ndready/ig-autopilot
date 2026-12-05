@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Slide 8 is the weakest. The title says '$50 a week = $1,000 in 20 weeks' but the table lists the same five bills as slide 5, so the visual doesn't show the title. It also adds a second idea (a savings goal) to a spending-breakdown post. Fix: make slide 8 a table or math slide that proves the title: 'Move $50 a week [-$50]', '20 weeks x $50 = $1,000', 'Still left: $780 - $217 = $563 a month'. Or cut the $1,000 claim and keep this post to one idea, the split.",
-      "The same breakdown appears three times (slide 3-4 math, slide 5 bars, slide 8 table). Cut the table. Use that slot for a compare or checklist, such as 'Fixed bills $1,550 vs everything else $1,450', or a 3-item 'Open your bank app and find these' checklist. The save slide should hold something new.",
-      "Slides 2, 3 and 4 all use the 'step' template back to back, and slide 7 uses it again. Slide 2 is really a text slide. Switch slide 2 to text, merge slides 3-4 into one math receipt, and use a different layout for each remaining slide so a sound-off viewer sees variety.",
-      "Slide 6 labels $780 'left to spend a month', but slide 7 then moves $217 of it into savings. Change the label to '$780 left after bills'. Slide 7's title 'In your bank app, set $50 weekly' is also missing the object: write 'Open your bank app. Set a $50 weekly auto-transfer.' For a monthly-paid reader, add 'or $217 on payday'.",
-      "Stakes and originality are soft. A 'where the money goes' breakdown is generic, and the $780 left doesn't hit hard. Lead with the yearly cost: '$1,550 a month on rent and car is $18,600 a year, out of $36,000.' That would make a stronger cover or slide 3 big number. The CTA also has no saveable number rule and no dry line. Replace 'Examples, not advice.' with a rule like 'Fixed bills over 50% of take-home? Check rent and car first.' and add 'Follow for one money page a day'."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Visual: slides 2 to 6 all use the `step` template, so the carousel looks like one repeated card. Change the layouts. Use `math` for slide 4. Use `compare` with `bars` on slide 3 or 4: Rent $1,100, Car $450, Food $400, Debt $150, Phone $120, Left $780. Use `big_number` for '$780 left' or '$18,600 a year'. Keep `checklist` or `table` for the save slide.",
-      "One idea per post is broken. The slides cover the yearly cost of rent and car, the $780 left, $180 a week, a $50 auto-transfer, and a 50% check. Pick one. Best option: 'Where $3,000 goes, and what's left ($780)', then one action. Cut slide 3 (the $180 a week detour) and fold the 50% check into the rule.",
-      "Slide 6 puts two actions in one slide: 'Set a $50 weekly auto-transfer' and 'Or $217 on payday'. Keep one. This audience is paid monthly, so use 'Set a $200 auto-transfer for the day after payday'. Then add the payoff the draft misses: '$50 a week is $2,600 a year' or '$1,000 in 20 weeks'. That links to the account promise.",
-      "The 50% rule is muddled. The table checks rent + car (52%), but the house rule is all bills / take-home under 50%. Here that's $2,220 / $3,000 = 74%. 'Over 50%? Check them first' and 'Check them first' don't say what to do. Pick one rule and one calculation. Either use 'All bills / take-home' with a $2,220 / $3,000 = 74% example, or drop the percentage and keep the receipt.",
-      "The cover and hook promise '$18,600 a year on rent and car', but the useful number is $780 left. Rent and car being the big costs isn't news, so the 'Not lattes' flip is weak and nothing in the post mentions lattes. Test the brief's receipt hook with the payoff: 'A $3,000 paycheck leaves $780. Here's the receipt.' Also drop 'the trick' on slide 6 (hack-adjacent) and call it 'one move'. Call slide 4 'five bills' only if food counts as one; 'five costs' is safer."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Hook: \"Steal this ==$50== a week plan. Three small swaps.\" is vague and has no payoff. \"Three small swaps\" tells a tired thumb nothing. Try \"Three $17 swaps. $1,000 in 20 weeks.\" That has a number, a time frame and a clear payoff, and it matches your own hook #2.",
-      "Number drift: the hook and caption say $50, but the swaps, the transfer and the year total use $51. \"Call it fifty\" then \"set a $51 transfer\" makes the viewer redo the math. Pick one. Either make the swaps $17 and say $51 everywhere, including the hook, or set the transfer at $50 so that 20 weeks x $50 = $1,000 exactly. The second is cleaner on screen.",
-      "Beats 3 and 4 spend two beats on one quiz, with the same question and options repeated and a guessable 10/20/40 spread. Merge them into one beat: show \"$51 x 20 weeks = $1,020\" as a math or growth visual. Use the freed beat for what the viewer will actually stumble on, such as when the first $1,000 lands. Say 20 weeks from today is late April. That date is checkable.",
-      "Swap realism: \"Pack one lunch\" saving $17 is a stretch, since a packed lunch still costs a few dollars. Say \"Pack one lunch: $15 out, $3 in\" and make the third swap a bit bigger, or let the swaps be $12, $17 and $22 and show the actual sum. The viewer will check the math. Also, the receipt shows each swap as a flat \"+$17\" with no baseline, which breaks the playbook rule of units on every line.",
-      "Visuals: beats 1 and 7 have no visual (visual: null), so the hook and the close are plain text for sound-off viewers. Give the hook beat a big-number or receipt visual, and give the last beat a \"$1,000 in 20 weeks\" count or growth visual. The stakes are also soft. $2,652 a year is the best number here, but it appears mid-reel as a twist. Put it in the caption's first line or the close as the saveable rule: \"$51 a week = $2,652 a year.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Accuracy: the math checks out ($14+$12+$24=$50, $50x20=$1,000, $50x52=$2,600, Dec 7 + 20 weeks = Apr 26). But 'Apr 26' and 'late May' only hold if the viewer starts on Dec 7. Playbook says no assumed dates. Change the versus visual to 'start today: 20 weeks' vs 'start in 4 weeks: 24 weeks', or 'Start Dec 7 and it lands Apr 26' with the start date named. Also cut 'A thousand by late April' from the final line.",
-      "Shareability: the closer says 'the friend who says it's only twenty dollars', but $20 never appears in the reel body, so the line feels random. Either set it up in beat 3 ('It's only $20' x 52 weeks = $1,040) or name a person the reel actually speaks to: 'Send this to the friend who's broke by the 20th.'",
-      "Beats 1 and 3 repeat each other. Beat 1 already says $1,000 in 20 weeks, and the flip then re-proves $50 x 20 = $1,000. Fold the myth flip into beat 1 and use the freed beat for a realism check, e.g. 'No rideshare habit? Swap a $6 coffee x 5 days = $30 instead.' That also widens who the reel fits.",
-      "Beat 2 is overloaded. The voice line packs three swaps and six numbers into one breath. Split it into one beat per swap, or trim the line to 'Delivery fee and tip: $14. Packed lunch: $12. Bus, not rideshare: $24.' so the receipt carries the detail. The $24 rideshare swap also assumes a habit many people in this audience don't have, so add a 'swap yours in' line.",
-      "Hook text: 'Three swaps. $1,000 in 20 weeks.' is clear but flat. Add the baseline and the unit: '3 swaps, $50 a week, $1,000 by spring.' Hook 3 ('$1,040 a year') needs 'a week' to show where the number comes from. The yearly-cost lead the playbook wants to test would be '$50 a week is $2,600 a year'."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.8,
     "pass": false,
@@ -3510,6 +3462,54 @@
       "Last beat: 'Rule: three $17 swaps is $51 a week. $1,020 by April 26 if you start today. Send this to the friend who says $17 is nothing.' This is three ideas in one beat. Cut the date from the voiceover. Make it 'Rule: $17 swaps, three a week, is $1,000 in 20 weeks. Send this to the friend who says $17 is nothing.' The 'if you start today' date also goes stale if the reel is watched later, so drop April 26 or write 'if you start Dec 7' on screen only.",
       "Receipt visual: every row reads '-$17' under 'cut' and the total reads '+$51'. A sound-off viewer sees minus signs and a plus total and gets confused. Show each row as '$17 saved' or '+$17', with the total as '+$51 a week'.",
       "Beat 5 asks for two things: open the app and set a transfer. It's one task, but the voice says 'Open your bank app. Set a $51 weekly auto-transfer.' and the checklist repeats it as three items. Trim the checklist to 'Open bank app' and 'Auto-transfer $51 weekly' so it isn't read as three actions. Also add a dry line to the 'twist' beat, such as 'Small, but it adds up' or 'The latte was never the villain', for the calm-sibling voice."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Usefulness: the reel never gives a screen-named action under 10 minutes. 'One page line closes it' is vague, and 'your page' is never explained. Replace beat 5's line with: 'Open your bank app. Set a $6 weekly auto-transfer to savings.' Or say plainly that you cut $6 a week from spending to cover the gap. Right now 'closes it' could mean earn, save or cut.",
+      "Hook and beat 1 baseline: 'Prices rise $1,368 a year' reads as a universal fact, and the $3,000 baseline appears only in the voiceover. Put it on screen in the hook or label. Try 'On $3,000 a month, prices cost you $1,368 more a year', or change the label from 'just an example' to 'example: $3,000 a month'. This also fits the playbook rule to name the baseline.",
+      "Redundancy: beats 3, 4 and 5 all say '$288 short' or '$288 gap', and the flip in beat 4 repeats the bars in beat 3. Cut or merge beat 4, since 'a raise can still be a pay cut' is a line, not a new idea. Use the freed beat for the action above, or for a short plain-words definition of where 3.0% and 3.8% come from ('wages' vs 'prices', two different measures), so the caveat shows up on screen and not only in the caption.",
+      "Beat 2 text '$114 up vs $90 up' is ambiguous for a sound-off viewer. Write '$114 more in costs vs $90 more in pay, per month'. In beat 3, label the bars items 'Prices cost +' and 'Raise pays +' so the viewer can tell which is the bad number. Also add units ('a year') to the first two bars.",
+      "Shareability and stakes: 'Send this to the friend celebrating a 3% raise' is specific but a bit smug. Soften it to 'Send this to the friend negotiating a raise. Ask for 4%.' Or lead the caption with the larger $1,368 figure and frame $288 as the yearly gap, with one dry line such as 'A raise is nice. A raise that's behind is a rounding error with a bow.' Also add one saveable rule with a number, like 'Raise % minus price % = your real pay change.' Calculations are correct: $114, $90, $24, $288 and $5.54 all check out."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Final beat: 'Send this to the friend negotiating a raise. Ask for 4%.' This is two actions in one beat, and 'Ask for 4%' is negotiation advice the brand avoids. It also doesn't follow from the math. Cut 'Ask for 4%'. Write: 'Send this to the friend who just got a 3% raise and thinks they're ahead.' Fix the caption the same way.",
+      "The setup is ambiguous. Beat 1 says 'On $3,000 a month' without saying that's both take-home pay and spending. The brief says to label it an example. Change the beat 1 line to: 'Say you take home $3,000 and spend all $3,000. Prices up 3.8% cost $1,368 more a year. A 3% raise adds $1,080.' Change the label to 'example, not a forecast'.",
+      "Jargon isn't defined. 'Average hourly earnings' and 'the Fed's price gauge' go unexplained, which the playbook says to stop. Write: 'Pay: what the average hourly wage rose over a year. Prices: the inflation number the Fed watches. Different measures, so this is an example.' On screen, 'Pay 3.0% vs prices 3.8%' beats 'two measures'. Also consider moving this beat to just before the CTA so it doesn't slow the math in the middle.",
+      "The last beat's on-screen text, '$6 a week covers the $288 gap', doesn't match its line, which is the rule 'raise % minus price % = real pay change'. The rule of thumb is also never shown with a number. Make the screen text the rule with the example: '3% - 3.8% = -0.8% real pay'. Then the $6 fix stays in beat 5 and the CTA beat carries one idea. Check the claim too: $6 x 52 = $312, so say 'about $6' rather than 'covers'.",
+      "The bars labels are clumsy: 'Prices cost + a year', 'Raise pays + a year', 'Gap you cover'. Use 'Prices: +$1,368', 'Raise: +$1,080', 'Gap: $288'. The checklist in beat 5 has three items (open app, set transfer, name it), which is more than one action per beat. Cut it to two items, or merge them into 'Set a $6 weekly auto-transfer in your bank app'. The line 'about $5.54 a week' is a math aside that crowds a spoken beat. Say it once, in the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Beat 1 on-screen text, 'Prices rise ==$1,368==. A 3% raise covers $1,080', drops 'a year' and the $3,000 baseline. A sound-off viewer can't tell what the numbers are based on. Write 'On $3,000 a month, prices rise ==$1,368== a year. A 3% raise covers $1,080.' Or put '$3,000 a month' in the label slot in place of 'example, not a forecast', and move that disclaimer to beat 5 and the caption.",
+      "The fix beat is muddled. 'A $6 weekly auto-transfer' moves money into savings, but the gap is higher costs against pay, so a transfer doesn't close it. Reframe it as a spending cut: 'Trim $6 a week from one line, like snacks or an app.' Or keep the transfer and say it 'sets aside the gap'. Also name the screen and the action: 'Open your bank app, set a $6 weekly transfer.' The beat should hold one action only.",
+      "Jargon and sourcing come too late and too vague. 'The Fed's inflation number' and 'average wage rise' are never defined. Beat 5 should read: 'Pay: average hourly earnings, up 3.0% in a year. Prices: the Fed's preferred inflation gauge, up 3.8%.' Say plainly that 'the Fed' is the US central bank, or drop the name and say 'a government price gauge'. Consider moving this beat up to follow the monthly math so the viewer trusts the numbers before the fix.",
+      "Beat 2 text, '$114 more costs vs $90 more pay', reads awkwardly. Use '+$114 costs, +$90 pay a month'. Beat 6 packs the rule and the send prompt together, and the rule is only approximate. Use 'About -0.8% real pay' or 'Raise % minus price % = real pay'. Keep the 'Send this to the friend...' line in the voiceover only, so the last screen carries one saveable rule.",
+      "Visuals: beats 1 and 6 have no visual, so the cover and the closing rule are text only. Give beat 1 a count or receipt visual, like '$1,368 vs $1,080' as a split. Beat 2 (versus) and beat 5 (versus) repeat the layout, so change beat 5 to a simple two-row table or checklist of sources. In the bars, the $288 gap sits beside two totals and mixes unlike things. Show the two totals as bars and the gap as the highlighted difference between them."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Beat 1 and the hook use '$3,000 a month' with no label. The brief treats $3,000 as both spending and take-home, and the draft never says so. The reel's label says 'say you spend', but the raise math needs $3,000 of take-home pay. Fix the line to: 'Say you take home $3,000 and spend all of it.' Then the 3% raise and the 3.8% price rise both visibly apply to the same number.",
+      "Hook: 'prices add $1,368 a year' reads as a fact about the viewer. It also hides the 3.8%, which is where the reveal comes from. Try: 'Prices up 3.8% on $3,000 a month is $1,368 a year.' It's still about 10 words, and it has a baseline, a rate and a yearly cost. If that's too long, put 'say' in front.",
+      "Beat 1's voiceover promises 'a 3% raise covers $1,080', but the screen only shows $1,368. A sound-off viewer doesn't get the contrast until beat 3. Add a small second line to the count visual, like '3% raise covers $1,080', or move the compare into beat 1.",
+      "Beat 4 ('Where the numbers come from') is a slow checklist in the middle of the reel, and 'average hourly earnings' and 'government price gauge' go unexplained. Shrink it to one line of on-screen text: 'Pay: avg hourly earnings, 3.0%. Prices: PCE, 3.8%'. Or give it one plain phrase: 'PCE is the Fed's price gauge.' Keep the 'example, not forecast' label, and put it in the caption too.",
+      "Beat 5 holds two actions: 'find one $6 a week spend' and 'Trim it.' Make it one action that names the screen: 'Open your bank app and cut one $6 weekly charge.' Also, $288 / 52 = $5.54, so show '$24 x 12 / 52 = $5.54, about $6' in the beat's text or in the caption. That makes the $6 trustworthy."
     ]
   }
 ]

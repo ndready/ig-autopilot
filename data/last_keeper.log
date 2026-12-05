@@ -17,3 +17,18 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-05 05:09:10.127249071 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 6 lines, 43.7s
+[autopilot] generate: 2026-12-07-1200-50-a-week-from-three-small-swaps-r1 (reel, editor 7.4, hook #13 score 86, grade 0.2, gate pass)
+[autopilot] keeper: replaced 2026-12-07-1200-50-a-week-from-three-small-swaps (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-07-1200-50-a-week-from-three-small-swaps-r1
+[autopilot] keeper: 2026-12-07-2045-the-408-holiday-hangover-the-average-sho-r2 still weak after 2 tries (editor 6.8 < 7.0); holding it and filling the slot from the bank
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Usefulness: the reel never gives a screen-named action under 10 minutes. 'One page line closes it' is vague, and 'your page' is never explained. Replace beat 5's line with: 'Open your bank app. Set a $6 weekly auto-transfer to savings.' Or say plainly that you cut $6 a week from spending to cover the gap. Right now 'closes it' could mean earn, save or cut.", "Hook and beat 1 baseline: 'Prices rise $1,368 a year' reads as a universal fact, and the $3,000 baseline appears only in the voiceover. Put it on screen in the hook or label. Try 'On $3,000 a month, prices cost you $1,368 more a year', or change the label from 'just an example' to 'example: $3,000 a month'. This also fits the playbook rule to name the baseline."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.6) -> rewrite: ["Final beat: 'Send this to the friend negotiating a raise. Ask for 4%.' This is two actions in one beat, and 'Ask for 4%' is negotiation advice the brand avoids. It also doesn't follow from the math. Cut 'Ask for 4%'. Write: 'Send this to the friend who just got a 3% raise and thinks they're ahead.' Fix the caption the same way.", "The setup is ambiguous. Beat 1 says 'On $3,000 a month' without saying that's both take-home pay and spending. The brief says to label it an example. Change the beat 1 line to: 'Say you take home $3,000 and spend all $3,000. Prices up 3.8% cost $1,368 more a year. A 3% raise adds $1,080.' Change the label to 'example, not a forecast'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Beat 1 on-screen text, 'Prices rise ==$1,368==. A 3% raise covers $1,080', drops 'a year' and the $3,000 baseline. A sound-off viewer can't tell what the numbers are based on. Write 'On $3,000 a month, prices rise ==$1,368== a year. A 3% raise covers $1,080.' Or put '$3,000 a month' in the label slot in place of 'example, not a forecast', and move that disclaimer to beat 5 and the caption.", "The fix beat is muddled. 'A $6 weekly auto-transfer' moves money into savings, but the gap is higher costs against pay, so a transfer doesn't close it. Reframe it as a spending cut: 'Trim $6 a week from one line, like snacks or an app.' Or keep the transfer and say it 'sets aside the gap'. Also name the screen and the action: 'Open your bank app, set a $6 weekly transfer.' The beat should hold one action only."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 47.0s
