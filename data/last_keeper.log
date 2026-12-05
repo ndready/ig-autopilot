@@ -115,3 +115,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 6 lines, 51.1s
+[autopilot] generate: 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers (reel, editor 6.8, hook #23 score 78, grade 1.4, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 57/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Hook 'Steal this ==$25== a week treat list' has no payoff and no baseline. Swap for a contrast with the yearly figure: 'Your $25 a week treats cost $1,300 a year. Plan them.' Or the myth flip: 'Cutting treats is wrong. Planning them works.' It fits the brief's guilt angle and is more specific.", "The line 'Bigger than you guessed, right?' is a question answerable with 'no', which the copywriting rules ban, and it's a vague claim about what the viewer guessed. Replace with a plain statement: 'Over fifty-two weeks, that's $1,300. Same treats, just added up.' The math line '$25 x 52 weeks' should also show '= $1,300' so a sound-off viewer sees the result."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Hook 'Steal this ==$25== a week treat list' has no payoff and no baseline. Swap for a contrast with the yearly figure: 'Your $25 a week treats cost $1,300 a year. Plan them.' Or the myth flip: 'Cutting treats is wrong. Planning them works.' It fits the brief's guilt angle and is more specific.", "The line 'Bigger than you guessed, right?' is a question answerable with 'no', which the copywriting rules ban, and it's a vague claim about what the viewer guessed. Replace with a plain statement: 'Over fifty-two weeks, that's $1,300. Same treats, just added up.' The math line '$25 x 52 weeks' should also show '= $1,300' so a sound-off viewer sees the result."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7.2) -> rewrite: ['Hook: \'"It\'s only $25 a week." That\'s $1,300 a year\' is 11 words and has no baseline. Write \'Coffee, takeout and a snack: $1,300 a year\' (8 words). It names the items and the yearly cost, so a sound-off viewer gets the point at once.', "Beat 1 line: 'Here's why that's good news' is a loop with no payoff for several beats, and the reveal only arrives at beat 4. Replace it with a concrete promise: 'Planned, it's $1,300 you can spend with zero guilt.' Then the reader knows the payoff early."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 6 lines, 32.1s

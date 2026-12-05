@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-11",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Pre-approved little treat list",
+  "angle": "Coffee out $8 + takeout $12 + movie snack $5 = $25 a week, $1,300 a year; when it's on the list, it's already paid for, with no guilt.",
+  "pillar": "guilt_free",
+  "score": 70,
+  "hook_formula": 9,
+  "hook": "Steal this ==$25== a week treat list",
+  "style": "checklist",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 9,
+      "text": "Steal this ==$25== a week treat list",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==$25== a week treat budget",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $25 a week is ==$1,300==",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Cutting treats is wrong. ==Planning== them works",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $25.\" It's ==$1,300== a year",
+      "score": 70
+    }
+  ],
+  "caption": "Steal this $25 a week treat list.\nCoffee out $8, takeout $12, movie snack $5. That's $1,300 a year, and when it's on the list, it's already paid for.\nSend this to the friend who apologizes for buying a coffee.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.8,
+    "hook_words": 7,
+    "numbers": 0,
+    "humanizer": 68,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Hook 'Steal this ==$25== a week treat list' has no payoff and no baseline. Swap for a contrast with the yearly figure: 'Your $25 a week treats cost $1,300 a year. Plan them.' Or the myth flip: 'Cutting treats is wrong. Planning them works.' It fits the brief's guilt angle and is more specific.",
+      "The line 'Bigger than you guessed, right?' is a question answerable with 'no', which the copywriting rules ban, and it's a vague claim about what the viewer guessed. Replace with a plain statement: 'Over fifty-two weeks, that's $1,300. Same treats, just added up.' The math line '$25 x 52 weeks' should also show '= $1,300' so a sound-off viewer sees the result.",
+      "Stakes feel soft because $1,300 is shown as a cost to feel bad about, while the post argues for no guilt. Reframe it as the amount you're giving yourself permission to spend: 'That's $1,300 a year you can spend with zero guilt.' Optionally compare it to the 'first $1,000' promise by saying 'Budget it first and the rest of your pay is still yours.' Do not invent results.",
+      "Beat 4 has two actions: 'Open your notes app' and 'type those three treats with their prices.' The checklist visual also adds a total line, so it's a fourth item. Cut to one action: 'Open your notes app and type 3 treats with prices.' Keep the total in the visual only if it's styled as the result. Add a number to the saveable rule, like 'Rule: pick $25 a week, spend it guilt-free.' Better still, name the 10-minute action on the screen.",
+      "The closing beat repeats the numbers but doesn't give a saveable rule. Change the on-screen text 'a week, $1,300 planned' to 'Plan the treat. Skip the guilt.' or 'Pre-pay your treats: $25 a week.' The CTA is good because it names the friend who apologizes for buying a coffee. Add a dry line mid-reel, such as 'Guilt is a fee you pay for no reason.' The playbook asks for one per post and none is present. Also the 'versus' visual shows $25 vs $25, which works but is visually flat. Make the left note 'feels like a slip' and the right 'already paid for' bigger than the number."
+    ]
+  },
+  "scheduled_at": "2026-12-11T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 50",
+  "beats": [
+    {
+      "line": "Steal this twenty-five dollar a week treat list. Three items, zero guilt.",
+      "text": "Steal this ==$25== a week treat list",
+      "label": "do this tonight",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Say your week has coffee out, eight dollars. Takeout, twelve. Movie snack, five. That's twenty-five.",
+      "text": "Three treats, one total",
+      "label": "example",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$25== treat week",
+        "items": [
+          [
+            "Coffee out",
+            "[-$8]"
+          ],
+          [
+            "Takeout",
+            "[-$12]"
+          ],
+          [
+            "Movie snack",
+            "[-$5]"
+          ]
+        ],
+        "total": [
+          "A week",
+          "[-$25]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Over fifty-two weeks, that's thirteen hundred dollars. Bigger than you guessed, right?",
+      "text": "$25 x 52 weeks",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "a year from ==$25== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Here's the move. Open your notes app and type those three treats with their prices.",
+      "text": "Write the list tonight",
+      "label": "the move",
+      "visual": {
+        "type": "checklist",
+        "title": "Your ==treat== list",
+        "items": [
+          "Coffee out: $8",
+          "Takeout: $12",
+          "Movie snack: $5",
+          "Total: $25 a week"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Same money, two feelings. A surprise spend feels like a mistake. A listed one's already paid for.",
+      "text": "Same $25, no guilt",
+      "label": "why it works",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no list",
+          "value": "$25",
+          "note": "feels like a slip"
+        },
+        "right": {
+          "label": "on the list",
+          "value": "$25",
+          "note": "already paid for"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Twenty-five a week, thirteen hundred a year, no guilt. Send this to the friend who apologizes for buying a coffee.",
+      "text": "==$25== a week, $1,300 planned",
+      "label": "remember",
+      "visual": null,
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Steal this ==$25== a week treat list",
+  "cover_sub": "the math in 30 seconds",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 32.141
+  }
+}
