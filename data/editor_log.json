@@ -4,46 +4,6 @@
     "overall": 6.9,
     "pass": false,
     "notes": [
-      "Scale it: six gifts at $25 is $150, at $100 is $600. That's a $450 gap.",
-      "'Only one shows up on a bill' is a good dry line. Keep it.",
-      "No action. Add one."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "'By the end of February, about 12 weeks' assumes today's date. Make it 'in 12 weeks'.",
-      "$408 / 12 is $34, which is correct. Show the line: '$408 / 12 weeks = $34 a week.'",
-      "Add a 5-minute action naming the screen."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.5,
-    "pass": false,
-    "notes": [
-      "'A $600 bonus lands' is generic. Anchor it to the first $1,000: $600 is 60% of it.",
-      "State whether the $600 is before or after tax.",
-      "Options are fine."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "'It's a subscription' is a good dry hook. Add numbers so it lands: five $50 gifts is $250.",
-      "$50 a month for 5 months makes the 'subscription' concrete.",
-      "Say 'before interest' so the math is honest."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
       "Good question, but 'I start feeling broke' reads as a personal claim. Make it 'you'.",
       "The $47 a day is a good number, but add a reaction: what happens when it runs out?",
       "Ask for the day number only."
@@ -3456,6 +3416,54 @@
       "Stakes: $17 on its own is trivial, and the $204 only shows up on slide 5. Pull it into the story earlier, for example a cover sub-line like 'The $23 add-on that turns into $204 a year'. The hook can stay at $17, but name the baseline ('if you padded one cart a month') so the yearly figure doesn't read as invented.",
       "Usefulness: the checklist is for the next checkout, not something to do in 10 minutes today. Add a one-screen action to the CTA or checklist, for example 'Open your last order email and check for an add-on you didn't need.' The CTA also holds two actions (send it, then pay the $6). Keep the send line only, and move 'Not on your list? Pay the $6' into the rule slide. 'Examples, not advice.' reads like a legal tag, so drop it or move it to the caption.",
       "Hook and checklist wording: 'cost you $17 today' assumes the reader padded a cart today, and it drifted from the brief's $23 (the $17 net is the more accurate figure). Try 'Free shipping can cost you $17 on a $12 cart'. In the checklist, 'Is it already on my list?' and 'Would I pay full price?' have opposite yes/no polarity, so 'No to both?' is confusing. Rewrite them both as yes/no questions that point the same way: 'On my list already?' and 'Would I buy it at full price?', then 'Not both yes? Pay the $6'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Usefulness: there's no action for today. Add an under-10-minute step that names the screen, e.g. 'Open your card app and find the APR. Write it down.' Put it before the send line.",
+      "Final beat has two actions: 'One way is to pay the card first' and 'Send this to the friend...'. Playbook says one action per beat. Cut the 'pay the card first' line, which is also close to advice and skips the emergency-fund tradeoff. Make the rule the on-screen text: 'Card at 24% costs 6x what savings at 4% earns.' Then send.",
+      "Accuracy and clarity: '$200 gap' is unexplained. It's the net cost of owing $1,000 while holding $1,000 saved ($240 - $40). Say so on the count beat: 'Hold both: -$240 + $40 = -$200 a year.' Also change 'about $240' to 'about $240 if you carry it all year' with no payments, because monthly compounding pushes it nearer $268.",
+      "Stakes and hook: the 6x hook has no unit or baseline, and $200 a year is mild. Use the hook the brief already chose, 'Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap', or write '$1,000 on a card costs $240 a year. In savings it earns $40.' Then add a stakes beat: '$200 a year is $1,000 over 5 years.' Make it clear that's simple math with no change in balance.",
+      "Pacing and consistency: 'Three, two, one.' is filler, so replace it with a line that shows the math, like '24% of $1,000 = $240'. The cover (beat 1) and last beat have no visual, so give beat 1 a split of '-$240' vs '+$40'. The versus values in brackets '[-$240]' and the stray '==' inside the count label should be cleaned up. The chosen hook (6x) also differs from the caption hook (the $200 gap), so make them match."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Hook: \"Owe $1,000 at 24%, save $1,000 at 4%: $200 gap\" has no unit or baseline, and it's dense for a tired thumb. Write \"Card at 24%, savings at 4%: you lose $200 a year\" so the yearly cost is in the hook and on the cover. Keep the same wording in beat 1 and the caption.",
+      "Accuracy and consistency: the $240 and $268 figures are both correct, but the net is only worked with $240 (-$240 + $40 = -$200). Pick one. Either say \"about $240 a year\" everywhere and drop $268 from the voiceover and caption, or add one beat showing the $268 version nets -$228. Mixing them leaves a sound-off viewer unsure which number is real.",
+      "Usefulness: the action is \"find your APR and write it down\", which doesn't solve anything. Replace it with a rule with a number that the math supports: \"If your card APR is higher than your savings rate, the card costs more than the savings earn.\" Then make the 10-minute action \"Open your card app, find the APR, and compare it to your savings rate.\" Don't tell them to pay off the card, and don't give advice beyond the example.",
+      "Redundancy: beat 1 (split card vs savings) and beat 2 (versus card vs savings) show the same -$240 / +$40 comparison, and beat 3 repeats the -$200 result. Merge beats 1 and 2. Use the freed beat for the missing insight: the $40 you earn doesn't cancel the $240 you pay, because the card rate is 6x higher. Open the loop early (\"the gap is bigger than it looks\") and pay it off in the last beat.",
+      "Clarity and jargon: \"Hold both: minus $240 plus $40\" and \"Simple math, balance unchanged\" are awkward. Write \"Say you carry $1,000 all year and pay nothing. That's $240 out and $40 in.\" and \"$200 a year x 5 years = $1,000, if the balance never changes.\" Define APR in beat 5 the first time it appears, as you already do. The last beat has no visual, so add a simple 6x bar pair (-$240 vs +$40) or a big \"6x\" count so the closing rule isn't text only."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Beat 2 line: \"Pay nothing all year.\" Card issuers require minimum payments, and skipping them brings late fees. Write \"Say you carry the $1,000 all year\" instead. Also add \"about\" before $240, because monthly compounding makes it closer to $270. The hook, caption and visuals should all say \"about $240\".",
+      "Usefulness: the only action is \"find your APR and compare it to savings\", and the viewer already knows the card rate is higher. Replace it with one action that changes something, such as \"Open your card app and check what $200 of your savings would take off the balance\". Add one calm line on keeping a small cushion so nobody drains their whole emergency fund.",
+      "Beat 5 packs three actions into one line (\"Open your card app, find yours, compare it\"). The playbook allows one action per beat. Cut the line to \"Open your card app. Find your APR.\" Put the compare step in the final rule.",
+      "Beat 6 rule: \"APR above savings rate? The card costs more than savings earn\" has no number, so it won't get saved. Write a rule like \"Card APR 24% vs savings 4%: the card costs 6x what savings earns. Pay it down first\". Also change \"Send this to whoever carries a balance\" to name a person and reason: \"Send this to the friend who says 'I'm saving, so I'm fine'.\"",
+      "Beat 1 line \"Bigger than it looks\" is filler. Use the slot to give the baseline: \"$1,000 owed at 24%, $1,000 saved at 4%.\" Beat 3's \"The catch\" is not a real twist. Reframe it as the myth flip that it is: \"Savings interest doesn't cancel card interest.\" Beat 4 adds nothing new beyond multiplying by 5. Say \"$1,000 over 5 years, the price of a flight and a laptop\" for more weight, or drop the 3-year bar."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook: \"Owe $1,000 at 24%, save $1,000 at 4%: $200 gap\" gives no unit or baseline, and the playbook says to stop that. A tired thumb can't tell what the gap is. Write \"Owe $1,000 at 24%, save $1,000 at 4%: lose $200 a year\". That's 11 words, so cut \"Owe\" and \"save\" or use the draft's own alt \"Saving at 4% loses to a 24% card\" as the on-screen cover.",
+      "Beat 5 split visual (\"To the card $200 / Your cushion $800\") is wrong and confusing. $200 is the yearly cost gap, not an amount to send to the card. It also clashes with the final beat's \"Pay it down first\". Replace it with a simple screen visual: a card app mock showing \"APR 24%\" and the line \"Find this number\". Delete the $200/$800 split.",
+      "Beat 5 holds three actions: open the app, find the APR, keep a cushion. The playbook says one action per beat. Keep only \"Open your card app and find the APR, the yearly interest rate. Takes 2 minutes.\" Drop \"Keep a cushion, though\", or move it to the caption as one calm caveat.",
+      "\"Pay it down first\" in the last beat reads as financial advice and contradicts the cushion line. Use a plain rule with a number instead, like \"Rule: a 24% card costs 6x what 4% savings earns.\" Also make beat 4 honest: \"Five years at this balance: $1,000\" is fine, but \"A flight and a laptop\" is vague, so use one concrete item like \"$1,000 is a month of rent\" or drop it. Note in the caption that the figures are simple interest, which is why they're rounded (\"about\").",
+      "\"Gap\" is used loosely. $240 out and $40 in is a $200 net loss, but the card and savings rates differ by $280 in cost versus earnings. Say \"net $200 lost a year\" in beat 2 and the count visual so the math reads line by line (\"-$240 card interest, +$40 savings interest, = -$200 a year\"). Also add the CTA \"Follow for one money page a day\" to the caption, which is missing."
     ]
   }
 ]

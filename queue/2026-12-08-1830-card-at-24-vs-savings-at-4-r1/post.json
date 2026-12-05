@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-08",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "versus",
+  "hook_formula": 17,
+  "topic": "Card at 24% vs savings at 4%",
+  "angle": "$1,000 owed at 24% costs about $240 a year while $1,000 saved at 4% earns $40, a $200 gap. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "$1,000 owed costs ==6x== what $1,000 saved earns",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "$1,000 owed costs ==6x== what $1,000 saved earns",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Saving $1,000 at 4% is ==not== the win you think",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you carry a card balance, ==watch== this",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your card out-earns your ==savings==",
+      "score": 61
+    },
+    {
+      "formula": 13,
+      "text": "Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap",
+      "score": 78
+    }
+  ],
+  "caption": "Owe $1,000 at 24%, save $1,000 at 4%: a $200 gap.\nThe card costs about $240 a year. The savings earn $40. Same $1,000, opposite direction.\nSend this to the friend who only pays the minimum.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.4,
+    "hook_words": 8,
+    "numbers": 16,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Usefulness: there's no action for today. Add an under-10-minute step that names the screen, e.g. 'Open your card app and find the APR. Write it down.' Put it before the send line.",
+      "Final beat has two actions: 'One way is to pay the card first' and 'Send this to the friend...'. Playbook says one action per beat. Cut the 'pay the card first' line, which is also close to advice and skips the emergency-fund tradeoff. Make the rule the on-screen text: 'Card at 24% costs 6x what savings at 4% earns.' Then send.",
+      "Accuracy and clarity: '$200 gap' is unexplained. It's the net cost of owing $1,000 while holding $1,000 saved ($240 - $40). Say so on the count beat: 'Hold both: -$240 + $40 = -$200 a year.' Also change 'about $240' to 'about $240 if you carry it all year' with no payments, because monthly compounding pushes it nearer $268.",
+      "Stakes and hook: the 6x hook has no unit or baseline, and $200 a year is mild. Use the hook the brief already chose, 'Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap', or write '$1,000 on a card costs $240 a year. In savings it earns $40.' Then add a stakes beat: '$200 a year is $1,000 over 5 years.' Make it clear that's simple math with no change in balance.",
+      "Pacing and consistency: 'Three, two, one.' is filler, so replace it with a line that shows the math, like '24% of $1,000 = $240'. The cover (beat 1) and last beat have no visual, so give beat 1 a split of '-$240' vs '+$40'. The versus values in brackets '[-$240]' and the stray '==' inside the count label should be cleaned up. The chosen hook (6x) also differs from the caption hook (the $200 gap), so make them match."
+    ]
+  },
+  "scheduled_at": "2026-12-08T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 30",
+  "beats": [
+    {
+      "line": "Owing $1,000 costs six times what saving $1,000 earns. Say the card's at 24%. What's that cost a year?",
+      "text": "$1,000 owed costs ==6x== what $1,000 saved earns",
+      "label": "this or that",
+      "cta": false
+    },
+    {
+      "line": "Pick one. $24, $240, or $2,400. Three, two, one.",
+      "text": "Card interest on $1,000 a year?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "A year of 24% on a $1,000 card balance?",
+        "options": [
+          "$24",
+          "$240",
+          "$2,400"
+        ],
+        "answer": "$240"
+      },
+      "cta": false
+    },
+    {
+      "line": "It's about $240. That's 24% APR, the yearly price of borrowing.",
+      "text": "About ==$240== a year",
+      "label": "the math",
+      "visual": {
+        "type": "reveal",
+        "question": "A year of 24% on a $1,000 card balance?",
+        "options": [
+          "$24",
+          "$240",
+          "$2,400"
+        ],
+        "answer": "$240"
+      },
+      "cta": false
+    },
+    {
+      "line": "Flip it. $1,000 in savings at 4% earns $40 a year. The card took $240.",
+      "text": "Card ==$240==, savings $40",
+      "label": "flip it",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "card at 24%",
+          "value": "[-$240]",
+          "note": "owed on $1,000 a year"
+        },
+        "right": {
+          "label": "savings at 4%",
+          "value": "[+$40]",
+          "note": "earned on $1,000 a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "You pay $240 and earn $40. That's a $200 gap, every year.",
+      "text": "A ==$200== gap",
+      "label": "the gap",
+      "visual": {
+        "type": "count",
+        "number": "$200",
+        "label": "a year gap on the same ==$1,000=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Savings can't outrun a 24% card. One way is to pay the card first. Send this to the friend who only pays the minimum.",
+      "text": "24% beats ==4%==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "$1,000 owed costs ==6x== what $1,000 saved earns",
+  "cover_sub": "most people guess the card wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.997
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T20:30:00-05:00",
+    "status": "queued"
+  }
+}
