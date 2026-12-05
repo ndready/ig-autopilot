@@ -76,7 +76,7 @@ T.step = (d, v) => ({
    <div class="hand acc" style="font-size:52px;margin-top:70px">${md(d.label || '')}</div>
    <div class="disp fit" data-name="title" data-min="52" style="font-size:88px;max-height:380px;margin-top:10px">${md(d.title)}</div>
    ${d.body ? `<div class="fit" data-name="body" style="font-size:44px;max-height:260px;margin-top:34px">${md(d.body)}</div>` : ''}
-   ${d.math ? `<div class="panel fit" data-name="math" style="margin-top:40px;padding:34px 40px;font:400 58px/1.3 'Patrick Hand',cursive;max-height:420px">${d.math.map((l) => l.startsWith('=') ? `<div style="border-top:6px double currentColor;margin-top:10px;padding-top:8px">${md(l)}</div>` : `<div>${md(l)}</div>`).join('')}</div>` : ''}
+   ${(d.math && d.math.length) ? `<div class="panel fit" data-name="math" style="margin-top:40px;padding:34px 40px;font:400 58px/1.3 'Patrick Hand',cursive;max-height:420px">${d.math.map((l) => l.startsWith('=') ? `<div style="border-top:6px double currentColor;margin-top:10px;padding-top:8px">${md(l)}</div>` : `<div>${md(l)}</div>`).join('')}</div>` : ''}
    <div style="flex:1"></div>
    ${foot(d, v, esc(d.right || 'swipe →'))}
   </div>`
