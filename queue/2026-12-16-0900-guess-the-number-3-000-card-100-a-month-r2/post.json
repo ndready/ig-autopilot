@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-16",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "quiz",
+  "hook_formula": 13,
+  "topic": "Guess the number: $3,000 card, $100 a month",
+  "angle": "At an example 24% APR, $100 a month takes about 46 months and about $1,630 in interest. Quiz options: 2, 4, 6 years. Reveal, then the math on one extra $25 a month.",
+  "hook": "==$3,000== card, $100 a month. Guess how long.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "==$3,000== card, $100 a month. Guess how long.",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a $3,000 card takes ==46 months==",
+      "score": 72
+    },
+    {
+      "formula": 12,
+      "text": "\"$100 a month is plenty.\" Here's the ==math==",
+      "score": 71
+    },
+    {
+      "formula": 10,
+      "text": "Paying $100 a month on $3,000? ==Watch== this",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "$100 a month isn't ==progress== on $3,000",
+      "score": 66
+    }
+  ],
+  "caption": "$3,000 card, $100 a month. Guess how long.\nAt an example 24% APR with no new purchases, that's about 46 months and $1,630 in interest. An extra $25 a month saves about $500.\nSend this to the friend who never checks their card rate.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 8,
+    "numbers": 11,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.8,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 9,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy checks out. At 24% APR (2% a month), $100 a month takes about 46.3 months and about $1,627 in interest. $125 a month takes about 33 months and about $1,128 in interest. $1,630 minus $1,130 is $500, and 46 minus 33 is 13 months. Every figure is consistent across hook, beats and caption. One tweak: the 46th payment doesn't quite finish the debt (a small 47th payment is left). Say 'about 46 months' in the reveal line instead of the flat 'That's 46 months.'",
+      "The last beat has three actions plus a send prompt: 'Open your card app, find the APR, and set an extra $25 a month. Send this to the friend...'. The playbook says one action per beat. Cut it to 'Open your card app and set an extra $25 a month.' Move the send line to the caption, or keep it as a short separate line. Drop 'find the APR' because opening the app already covers it.",
+      "The closing text 'Extra $25 saves ==$500== on $3,000 card' is clunky and has no saveable rule of thumb with a number. Try 'Pay 25% more, finish 13 months sooner.' Both numbers are true here ($25 on top of $100), and it gives viewers a rule to save.",
+      "Originality is the weak spot. 'Minimum payment takes forever' is a familiar angle. Make it fresher in the line at the twist: '$1,630 of it is interest. That's over half of what you borrowed.' Convert it to a concrete comparison, for example '$1,630 in interest is about $35 a month for nearly four years.' Also add the total paid ($4,630) as one extra line on the bars visual so the cost feels bigger.",
+      "Beat 2's voiceover packs in too much: 'Say it's 24% APR, the yearly interest rate. No new purchases, rate stays put. Two years, four, or six?' Trim to 'Say it's 24% APR, the yearly interest rate, and no new purchases. Two years, four, or six?' Also drop the unused hook 'isn't progress' from the pool: $100 a month is progress, so it reads as inaccurate and shaming. 'Nobody tells you' is also an unsourced claim."
+    ]
+  },
+  "scheduled_at": "2026-12-16T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 56",
+  "beats": [
+    {
+      "line": "$3,000 on a card. $100 a month. Guess how long.",
+      "text": "==$3,000== card, $100 a month. Guess how long.",
+      "label": "guess first",
+      "visual": {
+        "type": "count",
+        "number": "$3,000",
+        "label": "card at ==24% APR==, $100 a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say it's 24% APR, the yearly interest rate. No new purchases, rate stays put. Two years, four, or six?",
+      "text": "How long to pay it off?",
+      "label": "your guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$3,000 at 24% APR, $100 a month. How long?",
+        "options": [
+          "About 2 years",
+          "About 4 years",
+          "About 6 years"
+        ],
+        "answer": "About 4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "About four years. That's 46 months.",
+      "text": "==46 months== to pay it off",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "$3,000 at 24% APR, $100 a month. How long?",
+        "options": [
+          "About 2 years",
+          "About 4 years",
+          "About 6 years"
+        ],
+        "answer": "About 4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "And $1,630 of it is interest. That's over half of what you borrowed.",
+      "text": "==$1,630== in interest",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Your ==$3,000== card at $100 a month",
+        "items": [
+          [
+            "You borrowed",
+            "$3,000"
+          ],
+          [
+            "Interest on top",
+            "$1,630"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Add $25. That's $125 a month. Done in 33 months.",
+      "text": "$100 + $25 = $125 a month",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$100 a month",
+          "value": "46 months",
+          "note": "$1,630 interest"
+        },
+        "right": {
+          "label": "$125 a month",
+          "value": "33 months",
+          "note": "$1,130 interest"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That saves about $500 and 13 months. Open your card app, find the APR, and set an extra $25 a month. Send this to the friend who never checks their card rate.",
+      "text": "Extra $25 saves ==$500== on $3,000 card",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$500",
+        "label": "saved on a ==$3,000== card, 13 months sooner"
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "==$3,000== card, $100 a month. Guess how long.",
+  "cover_sub": "most people guess wrong",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 36.429
+  }
+}
