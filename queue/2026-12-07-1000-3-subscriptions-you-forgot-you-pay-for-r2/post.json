@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-07",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "3 subscriptions you ==forgot== you pay for",
+  "angle": "$9.99 + $14.99 + $7.99 = $32.97 a month, about $396 a year. Receipt check with 2 items struck out. Action: scroll your last statement for 3 minutes.",
+  "hook": "2 forgotten charges cost you ==$276== a year",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "2 forgotten charges cost you ==$276== a year",
+      "score": 90
+    },
+    {
+      "formula": "real_cost (brand formula)",
+      "text": "That $14.99 plan really costs ==$180== a year",
+      "score": 80
+    },
+    {
+      "formula": "#22 Contrarian Flip",
+      "text": "Cutting lattes won't fix it. ==Forgotten== charges might",
+      "score": 71
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "Broke by the 20th? Check these ==3== charges",
+      "score": 68
+    },
+    {
+      "formula": "#20 Permission",
+      "text": "You're allowed to ==cancel== what you stopped using",
+      "score": 66
+    }
+  ],
+  "caption": "2 forgotten charges cost you $276 a year.\nSay your statement shows $14.99, $7.99 and $9.99 a month. Cancel the two you forgot and $276 a year stays with you.\nSend this to the friend who says \"it's only $10\".\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 8,
+    "numbers": 40,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy check: every figure holds up. $14.99 + $7.99 + $9.99 = $32.97. Times 12 is $395.64, shown as $396. Cancelling 2 saves $22.98 x 12 = $275.76, shown as $276. $22.98 x 60 = $1,378.80, shown as $1,379. The only gap is slide 7: $9.99 x 12 is $119.88, so write '= about $120 a year' to stay exact.",
+      "Slide 4 bars: the label 'Cancel 2: $120' reads as if cancelling costs $120. Change it to 'Keep 1, cancel 2: $120' and 'Keep all 3: $396' so a sound-off viewer sees what each bar means.",
+      "The action stops at spotting charges. Slide 8 never tells the reader to cancel. Add a fourth item, 'Cancel one you forgot', or change the last item to 'Scroll, then cancel one repeat'. Keep it to one action per item. The 3-minute scroll is the real task, so cut any extra.",
+      "The cover hook has no baseline. Write '2 forgotten charges cost you ==$276== a year' as '2 forgotten plans, ==$276== a year' and let the sub carry '$22.98 a month, 12 months'. That follows the playbook rule of naming what the yearly figure is based on. Also, slide 6 repeats the 'same amount, same date' idea from slide 2. Cut it, or merge it into the checklist as 'Look for the same amount on the same date'.",
+      "The caption ends with 'Send this...' but has no follow line. Add 'Follow for one money page a day.' Also drop 'Examples, not advice.' from the CTA body. It sounds like a legal disclaimer, so use 'Rule: unused for 30 days, cancel it or say why you're keeping it.' The angle is a common subscription-audit tip. Make it fresher by leading with the 5-year $1,379 figure or the 'it's only $10' line to lift stakes."
+    ]
+  },
+  "scheduled_at": "2026-12-07T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 22",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "2 forgotten charges cost you ==$276== a year",
+      "sub": "Say your statement has 3. You use 1.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "table",
+      "kicker": "receipt check",
+      "title": "Say your statement shows this",
+      "rows": [
+        [
+          "Streaming, forgot",
+          "[-$14.99]"
+        ],
+        [
+          "Fitness app, forgot",
+          "[-$7.99]"
+        ],
+        [
+          "Cloud storage, used",
+          "[-$9.99]"
+        ]
+      ],
+      "total": [
+        "Total a month",
+        "[-$32.97]"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "$32.97 is ==1.2%== of a $2,800 paycheck",
+      "body": "Say you take home $2,800. Too small to notice. Times 12, it isn't.",
+      "math": [
+        "$32.97 / $2,800",
+        "= 1.2% of your pay"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Same statement, ==one year==",
+      "items": [
+        [
+          "Keep all 3",
+          "$396"
+        ],
+        [
+          "Cancel 2",
+          "$120"
+        ]
+      ],
+      "body": "The gap is $276 a year."
+    },
+    {
+      "template": "big",
+      "number": "$1,379",
+      "title": "in 5 years from cancelling 2. $22.98 x 60 months. Cash kept, not invested."
+    },
+    {
+      "template": "table",
+      "kicker": "spot the pattern",
+      "title": "Same amount, same date",
+      "rows": [
+        [
+          "Oct 3, streaming",
+          "[-$14.99]"
+        ],
+        [
+          "Nov 3, streaming",
+          "[-$14.99]"
+        ],
+        [
+          "Dec 3, streaming",
+          "[-$14.99]"
+        ]
+      ],
+      "total": [
+        "Repeats every month",
+        "12 times a year"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "keep or cut",
+      "title": "Used it last week? Keep it",
+      "body": "Say cloud storage got used last week. The other two didn't.",
+      "math": [
+        "$9.99 x 12 months",
+        "= [-$120] a year, on purpose"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight, 3 minutes",
+      "items": [
+        "Open your bank app",
+        "Set a 3-minute timer",
+        "Scroll for same-amount repeats"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says \"it's only $10\"",
+      "body": "Rule: unused for 30 days, cancel or justify it. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits in receipt style. A statement lists three subscriptions: streaming $14.99, a fitness app $7.99 and cloud storage $9.99, totaling $32.97 a month, which is 1.2% of a $2,800 paycheck. Two of them are forgotten. A bar chart compares $396 a year for keeping all three with $120 a year after cancelling two, a gap of $276. A big number shows $1,379 cash kept over 5 years. Further slides show a repeating charge on the 3rd of each month, a keep-or-cut example, a 3-minute checklist for tonight, and a send prompt.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T12:00:00-05:00",
+    "status": "queued"
+  }
+}
