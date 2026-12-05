@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-15",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "quiz",
+  "hook_formula": 23,
+  "topic": "Rent as a share of take-home",
+  "angle": "Guess before you swipe: $1,200 / $2,800 = 43%, $1,600 left to spend; the action is dividing your own rent by take-home. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Rent $1,200, take-home $2,800 a month. Guess the ==percent==.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "Rent $1,200, take-home $2,800 a month. Guess the ==percent==.",
+      "score": 88
+    },
+    {
+      "formula": "real_cost (brand hook)",
+      "text": "That $1,200 a month rent really costs ==$14,400== a year",
+      "score": 80
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Take home $2,800 a month? Check your ==rent== share",
+      "score": 72
+    },
+    {
+      "formula": "vs (brand hook)",
+      "text": "Rent vs take-home: the ==percent== math",
+      "score": 66
+    },
+    {
+      "formula": "not_x_its_y (brand hook)",
+      "text": "Your latte is ==not== why you're broke. Rent is",
+      "score": 62
+    }
+  ],
+  "caption": "Rent $1,200, take-home $2,800 a month. Guess the percent.\nIt's 43%. That leaves $1,600 a month after rent, and the rent adds up to $14,400 a year.\nOpen your bank app and divide your rent by take-home tonight.\nSend this to the friend who just signed a lease.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 9,
+    "numbers": 34,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 9,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 2 math line '= Pick, then swipe' gets the highlighted result style but isn't a result. Make it a plain prompt like 'Pick one, then swipe'. Also move the right answer off the last option (C) so it doesn't read as the 'final' choice. Try A: 43%, B: 25%, C: 60%.",
+      "Slide 6 'Rent at $840 saves $4,320 a year' is the weakest slide. An $840 rent is a different apartment, so it reads as a fantasy and drifts from the one action (divide your own rent). The labels 'example' and 'hypothetical' are vague. Replace it with a yearly-cost reveal that uses the same numbers, such as bars of $14,400 rent vs $19,200 left to spend a year ($1,600 x 12). Or keep the versus but label the sides 'Your rent: 43%' and 'Rule of thumb: 30% = $840'.",
+      "Stakes are mostly one year ($14,400). The reader is left feeling 'rent is rent'. Add a line that frames the $1,600 left: 'That $1,600 covers food, phone, transport and any savings.' Or show 5 years: $72,000 on rent. Both use only the same inputs and add no new claims.",
+      "Slide 7 table thresholds (30% / 50%) are stated as fact with no source. Write 'Common rule of thumb: 30%' as the body, and label rows 'Under 30%: more room to save', '30-50%: tight', 'Over 50%: very little left'. The 'tight' row would then match the example's 43%.",
+      "Slide 8 packs three steps, and 'Write down the percent' is a second action. Cut to one beat: 'Open your bank app. Divide rent by take-home.' Also fix slide 3's 'Rent gets paid before you do'. It's a fun line but a little fuzzy. 'Rent gets its cut first' is cleaner. The caption also lacks the standard 'Follow for one money page a day' line."
+    ]
+  },
+  "scheduled_at": "2026-12-15T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 54",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Rent $1,200, take-home $2,800 a month. Guess the ==percent==.",
+      "sub": "Guess before you swipe. Answer on slide 3.",
+      "kicker": "rent math"
+    },
+    {
+      "template": "step",
+      "label": "your guess",
+      "title": "What ==percent== is rent?",
+      "body": "Rent $1,200 a month. Take-home $2,800 a month.",
+      "math": [
+        "A: 25%",
+        "B: 60%",
+        "C: 43%",
+        "= Pick, then swipe"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "43%",
+      "title": "Rent takes ==43%== of take-home",
+      "body": "Answer: C. $1,200 / $2,800 = 0.43. Rent gets paid before you do. Rude, but true."
+    },
+    {
+      "template": "split",
+      "title": "Your ==$2,800== a month, split",
+      "body": "Take-home is pay after taxes.",
+      "items": [
+        [
+          "Rent",
+          "$1,200"
+        ],
+        [
+          "Left to spend",
+          "$1,600"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$14,400",
+      "title": "That rent costs ==$14,400== a year",
+      "body": "12 x $1,200 a month. Out of $33,600 take-home a year."
+    },
+    {
+      "template": "versus",
+      "title": "Rent at $840 saves ==$4,320== a year",
+      "left": {
+        "label": "example",
+        "value": "$1,200 a month",
+        "note": "43% of take-home"
+      },
+      "right": {
+        "label": "hypothetical",
+        "value": "$840 a month",
+        "note": "30%. $360 less a month"
+      }
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Rent share",
+      "body": "Rule of thumb, not advice.",
+      "rows": [
+        [
+          "Under 30%",
+          "room to save"
+        ],
+        [
+          "30-50%",
+          "tight"
+        ],
+        [
+          "Over 50%",
+          "little left"
+        ]
+      ],
+      "total": [
+        "Example: 43%",
+        "$1,600 left"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Open your bank app",
+        "Divide rent by take-home",
+        "Write down the percent"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who just signed a lease.",
+      "body": "Your percent is one divide away. Examples, not advice."
+    }
+  ],
+  "alt_text": "Nine-slide carousel from onepage.habits. A quiz asks what percent $1,200 monthly rent is of $2,800 monthly take-home, with options A 25%, B 60% and C 43%. The answer is C, 43%, from $1,200 divided by $2,800. A split shows $2,800 a month as $1,200 rent and $1,600 left to spend. A big number shows $14,400 a year in rent. A versus slide compares a $1,200 rent with a hypothetical $840 rent, a $4,320 a year gap. A table gives a rule of thumb: under 30% room to save, 30-50% tight, over 50% little left, with the example at 43% and $1,600 left. A three-item checklist and a send-this closing slide end the deck.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 6 (versus)",
+      "msg": "text still overflows after shrinking: value"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T12:00:00-05:00",
+    "status": "queued"
+  }
+}
