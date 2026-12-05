@@ -1,41 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Hook \"$200 a month back? Save $47 a week.\" is ambiguous. \"Back\" can read as getting $200 back. Use the brief's clearer contrast: \"$0 to $200 a month? That's ==$47== a week.\" Keep $47 in the hook only if the cover or slide 4 explains the round-up. Otherwise use $46 everywhere, so hook, rule and brief all match.",
-      "Slide 6 \"Paid monthly? Move $200 on payday. Or go weekly...\" puts two actions on one slide, which the playbook bans. It also undercuts the $47 weekly number the whole post is built on. Cut the monthly option. Replace the body with one line: \"Paid monthly? Your bank can still move $47 every Friday.\"",
-      "Slide 5 \"$2,800 vs $2,600 left to spend\" is a trivial subtraction and doesn't add a new idea. Replace it with a stakes line. For example: \"$200 a month is 7% of a $2,800 take-home\" ($200 / $2,800 = 7.1%). Or remove it, since slides 2, 3 and 9 already repeat the $2,400.",
-      "Slide 2 (\"$2,400 a year\") and slide 3 (the same $200 x 12 = $2,400) say the same thing. Merge them, or turn slide 2 into a felt-problem line such as \"First bill lands, and your account is $200 lighter.\" Also say what the loan is (\"student loan payment\") and what \"paused\" means in one plain phrase. Cut the filler \"Example only.\" body on slide 3 and keep one disclaimer, on the CTA.",
-      "Visuals are monotone. Eight of ten slides use the same `step` template, and slides 3, 4 and 7 are all stacked math lines. Convert slide 2 to `big_number` ($2,400, \"a year at $200 a month\"). Make slide 5 a `bars` compare, for example $200 monthly vs $188 in 4 weeks vs $235 in 5 weeks. Make slide 8 a `checklist`. Also, the table shows the money you set aside in red negatives (\"[-$47]\", \"[-$2,444]\"). Savings shouldn't look like a cost, so use the neutral or accent style there."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "Accuracy: slide 6 says '= Bill is $200, so it evens out', but the math doesn't show that. $46 x 52 is $2,392, which is $8 short of $2,400, and a 4-week month leaves you $16 short ($184 vs $200). Fix: round up to $47 ($47 x 52 = $2,444), or change the last line to '= Short $16 in 4-week months, extra $30 in 5-week months'. Then say plainly that the extra pays for the short months.",
-      "Visual: slides 2-7 all use the same 'step' template, so it reads as a wall of similar text cards. Swap in varied layouts. Make slide 2 a big_number ('$200 a month') and slide 4 a math slide. Show slide 6 as a bars comparison ($184 / $200 / $230). Cut slide 5 to a single line on slide 4 or turn it into a big_number ('7% of pay').",
-      "Stakes: the cover leads with $46 a week, which feels trivial. The $2,400 a year doesn't appear until slide 3, and the caption doesn't lead with it either. Rewrite the cover sub to something like 'A $200 payment is $2,400 a year.' Better still, make slide 2 a big_number '$2,400 a year' with the label 'from a $200 monthly payment'.",
-      "Clarity: slide 5 (7% of take-home) and slide 6 (4 vs 5-week months) add a second and third idea to a one-idea post. Cut slide 5 or merge it into slide 3. Cut slide 6 to one line: 'Some months have 5 Fridays. Your $46 x 5 = $230 covers the gap.' Also fix 'Paused means you owed $0 for a while' to 'Paused means you didn't have to pay for a while.' The wording is currently loose.",
-      "Shareability and saves: there's no numbered rule of thumb to save. Add a line to the table or CTA slide such as 'Rule: monthly bill x 12 / 52 = weekly amount'. The caption ends on the send line, so add a 3-word question, 'What's your number?', and the line 'Follow for one money page a day.' Also reconcile 'every Friday' with the brief's 'set it aside on payday': pick one, and say the amount is a hypothetical example."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Beats 4 and 5 are the same question and options shown twice (quiz, then reveal). The loop is fine, but the second beat's voice line adds nothing new. Make beat 5 pay off with new info, for example: 'Yes, $14,400. That's a used car, in payments you never see coming.' Or cut beat 4 and use the time for the real-life check in the next note.",
-      "Final beat has two actions: 'multiply the payment by the months' and 'Send this to the friend...'. The playbook says one action per beat. Move the send line to its own beat or the caption, and make the on-screen action concrete and under 10 minutes: 'Open the dealer quote, find the monthly payment and the number of months, multiply them.'",
-      "The rule of thumb is not saveable. 'Multiply payment by months' is a task, not a numbered rule. End on one with a number, like 'Payment x months = what you really pay. $450 x 72 = $32,400.' Put that on the last screen instead of repeating $14,400.",
-      "Missing the one caveat that matters. $32,400 vs $18,000 is payments only, with no interest, down payment or insurance, and it assumes both loans run 72 months. Add a short line such as 'Same 72-month loan, interest not counted' under the bars, and say 'in payments' in the voice line. Also add one dry line to match the voice, e.g. 'The shiny one has great cupholders. They cost $14,400.' Replace the vague 'Bigger than it looks.'",
-      "Originality is middling: 'payment x months' is a common car tip. Sharpen it with a fresh angle tied to a paycheck, for example '$200 a month is $2,400 a year, 6 weeks of take-home on $2,800 a month' or '$14,400 is a full emergency fund x 14'. Visuals: beats 1 and 7 have no visual. Give the cover a big '$2,400' count or a versus split, and give the last beat a checklist or receipt card so a sound-off viewer sees the rule."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.8,
     "pass": false,
@@ -3510,6 +3474,42 @@
       "Slide 6 has an unclear assumption: 'Assumes this raise stays the same for 10 years.' What it actually assumes is that you save $23 every week, with no interest. Rewrite it as 'Saving $23 every week, no interest added.' That is the plain and honest version, and it avoids any investing implication.",
       "Slide 2 is muddled and slightly off-voice. 'Raises don't vanish. They just get delivered.' is a cute line, but a tired reader may not get the pun. The 'where it goes' receipt (2 orders x $20 + 1 coffee $6) reads like a made-up fact about the reader. Reframe it as hypothetical: 'Say it drifts into 2 delivery orders ($40) and a coffee ($6).' Then drop the 'delivered' pun or explain it in 5 words.",
       "Slides 2, 3 and 4 spend three beats before the split, which is the actual idea. Slide 3 (big $46) repeats the cover and slide 4 explains it. Merge 2 and 3, or move the 'math' slide up to slide 3, so the split lands by slide 4. Use the freed slide for a stakes visual, such as '$11,960 in 10 years' as a big_number, instead of burying it in bars."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Audience mismatch: the niche profile says readers are paid monthly, but every number assumes 26 biweekly paychecks. Add one line on the 'big' slide or the table: 'Paid monthly? $50 x 12 = $600 a year. Make it $100 and it's $1,200.' Otherwise half the audience can't use the math.",
+      "Slide 6 (versus, '$25 a week' vs '$1,300 a year') adds a new unit. $25 a week does equal $1,300 a year, but the reader just learned '$50 a paycheck', so the slide reads as two different amounts. Also, 'a week vs a year' isn't a real contrast and 'feels doable' is filler. Replace it with a real contrast, e.g. left 'Save what's left: $0 most months', right 'Move $50 first: $1,300 by next December'. Or cut it to avoid repeating the bars slide.",
+      "The $1,300 math appears on three slides (big number, math, table), and the table is mostly the same math again. Cut the table or turn it into the count-up the brief asks for: milestone rows with real dates, e.g. 'Jan 15: $50', 'Jun 25: $650', 'Dec 31: $1,300', and delete the duplicate 'math' slide. Right now the count-up style isn't visible until slide 8.",
+      "Checklist breaks the one-action-per-item rule. 'Pick a separate savings account' and 'Set $50 auto-transfer' are two jobs, and 'Done. Skip the spreadsheet.' is not an action. Use: 'Open your bank app', 'Choose a savings account', 'Set $50 to move on payday', and finish with a rule line such as 'Rule: move it first, spend the rest'. Also say 'a savings account separate from checking' once, in plain words.",
+      "Stakes and hook: $50 is small, and the yearly figure is hidden until slide 3. Test the cover as '$50 a payday is $1,300 a year' (the playbook's yearly-cost lead) with the sub 'One transfer. Five minutes. No spreadsheet.' Also label the alt hook 'Saving $25 a week is not small' correctly (it's per week, not 'per_day'), and swap the clunky 'Examples, not advice.' on the CTA for a dry line like 'Future you won't ask where it went.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Cover hook: 'The $1,300 a year you'll never miss' gives no baseline, which the playbook says to stop doing, and 'never miss' is an absolute claim. Use the brief's stronger line, or 'Move ==$50== every payday. That's $1,300 a year.' The sub then becomes 'One automatic transfer. Five minutes. No spreadsheet.' The $50 is the concrete, dry-humour-friendly detail, so show it on the cover.",
+      "The audience is paid monthly, but the headline math (slide 3) is the biweekly 26-paycheck version. The monthly case is squeezed into the body: 'Paid monthly? $50 x 12 = $600 a year. Make it $100: $1,200.' That line carries three numbers and two scenarios. Keep slide 3 to '$1,300 / a year from $50 on 26 biweekly paydays'. Give the monthly reader their own line or slide, e.g. '$100 x 12 paydays = $1,200 a year'. Cut the '$50 x 12 = $600' line so there is one number per line.",
+      "Slide 2 (label 'why') mixes the reason with an action: 'Move $50 on payday morning, into a savings account separate from checking.' It also leaves the slide text-heavy. Keep the title 'Money you can see gets spent' and make the body one dry line, e.g. 'If it's in checking, it's already gone by the 20th.' Save the action for the checklist so each slide has one job.",
+      "Slides 4 and 7 (bars, then table) both show the same growth of $50 per payday toward $1,300, and the checklist sits between them. Keep the table (it's the screenshot slide, and the dates check out if Jan 15 is a Friday payday). Replace the bars with something new, like '20 paychecks = your first $1,000'. That's already in your hook list and is the more original angle. Also change the table title to 'If your payday is Jan 15, every other Friday' so the date isn't assumed. The '[+$50]' bracket format looks like placeholder text, so confirm it renders as a clean count-up.",
+      "Checklist, versus and CTA: the last checklist item, 'Rule: move first, spend the rest', is not a tickable action. Replace it with 'Name it: First $1,000' and move the rule to the CTA body, e.g. 'Rule: pay yourself first, even $50.' In the versus slide, '$0' for 'Save what's left' is an absolute, so label it 'Often $0' or use a hypothetical, e.g. 'Say $0 is left by the 20th'. The CTA and caption are missing the account line, so add 'Follow for one money page a day.' Drop 'Examples, not advice.' from the CTA body, since it reads awkwardly and the caption can carry it if needed."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Math checks out. $50 x 26 = $1,300, 20 x $50 = $1,000 (40 weeks), $100 x 12 = $1,200, and every table row is right (Jan 15 is a Friday in 2027, and the 6th, 13th, 20th and 26th paydays land on Mar 26, Jul 2, Oct 8 and Dec 31). Keep the numbers as they are. Table fix: drop the square brackets in '[+$50]' and write '$50', '$300', '$650', '$1,000', '$1,300'. Add 'in 2027' to the table title so the dates aren't assumed.",
+      "'Biweekly' is jargon, and many readers think it means twice a month. On the big-number slide, change '$50 on 26 biweekly paydays' to '$50 every two weeks = 26 paydays'. The cover has no baseline either. Change its sub to 'One automatic transfer every two weeks. Five minutes.' That way a sound-off viewer knows what 'every payday' means.",
+      "Your audience is paid monthly, but the main example is biweekly and monthly is a late afterthought on slide 6. Make that slide a real version for them: '$50 x 12 paydays = $600' and '$100 x 12 = $1,200'. Say which is which instead of quietly raising the ask from $50 to $100. Move it up to slide 4 or 5 so monthly readers don't feel it's not for them.",
+      "The arc is off and slides repeat. Slide 5 ('$1,000 is 20 paychecks') repeats slide 3's big-number idea and the table's $1,000 row. Cut slide 5, or merge it into the table. Then put the table ('screenshot this') before the checklist, so the checklist is the last save slide before the CTA. That is cleaner than checklist, then table, then CTA.",
+      "Slide 2 makes soft, unsourced claims: 'Money you can see gets spent' and 'already gone by the 20th'. Make it hypothetical and dry: 'Say you get paid $1,400 and have $0 left by the 20th.' It's also a better hook for the versus slide's '$0'. In the versus slide, 'Say $0 is left' is a strawman, so write a real figure like 'Say $38 is left'."
     ]
   }
 ]

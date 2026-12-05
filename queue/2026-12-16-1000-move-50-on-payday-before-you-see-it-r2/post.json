@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-16",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": 18,
+  "topic": "Move $50 on payday, before you see it",
+  "angle": "$50 x 26 biweekly paychecks = $1,300 a year. Set up one automatic transfer for payday morning. Takes 5 minutes, no spreadsheet. Count-up on the yearly total.",
+  "hook": "The $1,300 a year you'll never ==miss==",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "The $1,300 a year you'll never ==miss==",
+      "score": 86
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"$50 won't matter.\" It's ==$1,300== a year",
+      "score": 82
+    },
+    {
+      "formula": "weeks_not_years",
+      "text": "Your first ==$1,000== takes 20 paychecks, not 20 years",
+      "score": 78
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop saving what's left. Move ==$50== first",
+      "score": 76
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Budgeting isn't the fix. One ==$50== transfer is",
+      "score": 72
+    }
+  ],
+  "caption": "The $1,300 a year you'll never miss.\n$50 on each of 26 biweekly paydays, moved by one automatic transfer. Paid monthly, $50 x 12 is $600 a year. Five minutes, no spreadsheet.\nSend this to the friend who's broke by the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.3,
+    "hook_words": 7,
+    "numbers": 36,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 8,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Cover hook: 'The $1,300 a year you'll never miss' gives no baseline, which the playbook says to stop doing, and 'never miss' is an absolute claim. Use the brief's stronger line, or 'Move ==$50== every payday. That's $1,300 a year.' The sub then becomes 'One automatic transfer. Five minutes. No spreadsheet.' The $50 is the concrete, dry-humour-friendly detail, so show it on the cover.",
+      "The audience is paid monthly, but the headline math (slide 3) is the biweekly 26-paycheck version. The monthly case is squeezed into the body: 'Paid monthly? $50 x 12 = $600 a year. Make it $100: $1,200.' That line carries three numbers and two scenarios. Keep slide 3 to '$1,300 / a year from $50 on 26 biweekly paydays'. Give the monthly reader their own line or slide, e.g. '$100 x 12 paydays = $1,200 a year'. Cut the '$50 x 12 = $600' line so there is one number per line.",
+      "Slide 2 (label 'why') mixes the reason with an action: 'Move $50 on payday morning, into a savings account separate from checking.' It also leaves the slide text-heavy. Keep the title 'Money you can see gets spent' and make the body one dry line, e.g. 'If it's in checking, it's already gone by the 20th.' Save the action for the checklist so each slide has one job.",
+      "Slides 4 and 7 (bars, then table) both show the same growth of $50 per payday toward $1,300, and the checklist sits between them. Keep the table (it's the screenshot slide, and the dates check out if Jan 15 is a Friday payday). Replace the bars with something new, like '20 paychecks = your first $1,000'. That's already in your hook list and is the more original angle. Also change the table title to 'If your payday is Jan 15, every other Friday' so the date isn't assumed. The '[+$50]' bracket format looks like placeholder text, so confirm it renders as a clean count-up.",
+      "Checklist, versus and CTA: the last checklist item, 'Rule: move first, spend the rest', is not a tickable action. Replace it with 'Name it: First $1,000' and move the rule to the CTA body, e.g. 'Rule: pay yourself first, even $50.' In the versus slide, '$0' for 'Save what's left' is an absolute, so label it 'Often $0' or use a hypothetical, e.g. 'Say $0 is left by the 20th'. The CTA and caption are missing the account line, so add 'Follow for one money page a day.' Drop 'Examples, not advice.' from the CTA body, since it reads awkwardly and the caption can carry it if needed."
+    ]
+  },
+  "scheduled_at": "2026-12-16T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "lime",
+  "page": "page 57",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "The $1,300 a year you'll never ==miss==",
+      "sub": "One transfer. Five minutes. No spreadsheet.",
+      "kicker": "payday habit"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Money you can see gets spent",
+      "body": "Move $50 on payday morning, into a savings account separate from checking. Out of sight, still yours.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$1,300",
+      "title": "a year from $50 every payday",
+      "body": "26 biweekly paychecks. Paid monthly? $50 x 12 = $600 a year. Make it $100: $1,200."
+    },
+    {
+      "template": "bars",
+      "title": "10 years of ==$50== paydays, no interest added",
+      "items": [
+        [
+          "1 year",
+          "$1,300"
+        ],
+        [
+          "5 years",
+          "$6,500"
+        ],
+        [
+          "10 years",
+          "$13,000"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Two ways to save",
+      "left": {
+        "label": "Save what's left",
+        "value": "$0",
+        "note": "If it's gone by the 20th"
+      },
+      "right": {
+        "label": "Move $50 first",
+        "value": "$1,300",
+        "note": "In savings by next December"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this today",
+      "items": [
+        "Open your bank app",
+        "Pick a savings account",
+        "Set $50 to move on payday",
+        "Rule: move first, spend the rest"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "$50 every other Friday from Jan 15",
+      "rows": [
+        [
+          "Jan 15",
+          "[+$50]"
+        ],
+        [
+          "Mar 26",
+          "[+$300]"
+        ],
+        [
+          "Jul 2",
+          "[+$650]"
+        ],
+        [
+          "Oct 8",
+          "[+$1,000]"
+        ]
+      ],
+      "total": [
+        "Dec 31",
+        "[+$1,300]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's broke by the 20th",
+      "body": "Future you won't ask where it went. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits: moving $50 to a separate savings account on every payday adds up to $1,300 a year if you're paid every two weeks, or $600 if you're paid monthly. Slides show the big yearly number, a bar chart of 1, 5 and 10 years ($1,300, $6,500, $13,000), a save-what's-left vs move-$50-first comparison, a four-line checklist and a dated table that climbs from $50 on Jan 15 to $1,300 on Dec 31.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T12:00:00-05:00",
+    "status": "queued"
+  }
+}
