@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-09",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "versus",
+  "hook_formula": 20,
+  "topic": "Cost per wear",
+  "angle": "A $120 jacket worn 4 times is $30 a wear, a $40 jacket worn 40 times is $1 a wear. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "You're allowed the $120 jacket. Do the ==per-wear== math.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed the $120 jacket. Do the ==per-wear== math.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"Cheap is smarter.\" Not if you ==wear== it 4 times",
+      "score": 76
+    },
+    {
+      "formula": 22,
+      "text": "A $40 jacket can cost ==$10== a wear",
+      "score": 78
+    },
+    {
+      "formula": 17,
+      "text": "$120 jacket vs $40 jacket: the ==wear== math",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop judging the price tag. Count the ==wears==",
+      "score": 68
+    }
+  ],
+  "caption": "You're allowed the $120 jacket. Do the per-wear math.\nWorn 40 times, it's $3 a wear. Ten $40 jackets worn 4 times each cost $400 for the same 40 wears.\nRule: price divided by wears. Pick your own number, like $3 or less.\nSend this to the friend who says cheap is always smarter.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 9,
+    "numbers": 14,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out ($120/40 = $3, $40/4 = $10, 10 x $40 = $400, $400 - $120 = $280), and numbers match across beats and caption. The comparison is rigged, though: the $120 jacket gets 40 wears and the $40 one gets 4. Add the fair case so it isn't just 'expensive wins'. For example: 'A $40 jacket worn 40 times is $1 a wear. Wears decide it, not price.' That is the brief's own angle and it's stronger.",
+      "Beat 2 line 'Worn 40 times, a $120 jacket is $3 a wear' skips the working. Per the playbook, show a unit on every line: '$120 / 40 wears = $3 a wear' and '$40 / 4 wears = $10 a wear'. Put those on screen in the versus card instead of just '$3 a wear'. Also define 'per wear' in plain words the first time: 'price divided by times you wear it'.",
+      "Beat 3 stakes: 'Buy a $40 jacket every year... Ten years is $400' is a contrived scenario, and the $120 jacket lasting 10 years at only 4 wears a year is odd. Use a more felt number. For example: 'Three $40 jackets you wear twice each is $120 for 6 wears, or $20 a wear.' Or state the 10-year assumption out loud.",
+      "Beat 5 stacks three actions: 'Open your photos app. Find your last jacket. Count the wears.' Playbook says one action per beat. Cut to one, such as 'Pick the last jacket you bought. Guess its wears.' Photos also won't show every wear, so counting from them is shaky. 'Guilt isn't a wear' in beat 4 is a cute line but muddy. Replace it with a plain dry line like 'A jacket in the closet is $40 doing nothing.' Also cut 'Cheap ones sit in the closet' as an unsupported claim.",
+      "Beat 6 has two asks: the rule, 'pick your own number', and the send. Keep one rule with a number: 'Price / wears. Aim under $3.' Then the send line, naming who and why: 'Send this to the friend who says cheap is smarter.' Visuals: beats 3 and 6 both use 'count', so swap beat 6 to a receipt or table showing $120/40 = $3 and $40/4 = $10, or use a flip. That gives the sound-off viewer more variety."
+    ]
+  },
+  "scheduled_at": "2026-12-09T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 36",
+  "beats": [
+    {
+      "line": "You're allowed the $120 jacket. Do the per-wear math.",
+      "text": "You're allowed the $120 jacket. Do the ==per-wear== math.",
+      "label": "permission",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "jacket A",
+          "value": "$120",
+          "note": "price tag"
+        },
+        "right": {
+          "label": "jacket B",
+          "value": "$40",
+          "note": "price tag"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Worn 40 times, a $120 jacket is $3 a wear. Worn 4 times, a $40 jacket is $10.",
+      "text": "$3 a wear vs $10 a wear",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$120 jacket",
+          "value": "$3 a wear",
+          "note": "worn 40 times"
+        },
+        "right": {
+          "label": "$40 jacket",
+          "value": "$10 a wear",
+          "note": "worn 4 times"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Buy a $40 jacket every year, worn 4 times each. Ten years is $400 for 40 wears.",
+      "text": "$400 for ==40== wears",
+      "label": "the stakes",
+      "visual": {
+        "type": "count",
+        "number": "$400",
+        "label": "for 40 wears: one $40 jacket a year for ==10== years"
+      },
+      "cta": false
+    },
+    {
+      "line": "One $120 jacket covers those 40 wears. Cheap ones sit in the closet. Guilt isn't a wear.",
+      "text": "Same ==40== wears, $280 less",
+      "label": "same wears",
+      "visual": {
+        "type": "bars",
+        "title": "Same ==40== wears",
+        "items": [
+          [
+            "Ten $40 jackets",
+            "$400"
+          ],
+          [
+            "One $120 jacket",
+            "$120"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your photos app. Find your last jacket. Count the wears.",
+      "text": "Count your last jacket's ==wears==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your photos app",
+          "Find your last jacket",
+          "Count the wears"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: price divided by wears. Pick your own number, like $3 or less. Send this to your cheap-is-smarter friend.",
+      "text": "Rule: price divided by ==wears==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$3",
+        "label": "a wear or less: price divided by ==wears==, your own number"
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "You're allowed the $120 jacket. Do the ==per-wear== math.",
+  "cover_sub": "the per-wear math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 36.579
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T20:30:00-05:00",
+    "status": "queued"
+  }
+}
