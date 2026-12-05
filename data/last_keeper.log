@@ -87,3 +87,16 @@
 [autopilot] llm[carousel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-11-1000-a-3-raise-vs-3-8-price-growth (carousel, editor 6.8, hook #Real cost reveal (brand: real_cost) score 84, grade 4.2, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ['Hook: "Cut 20%." is vague. 20% of what? Write "$28 lunches cost $7,000 a year. Pack one day: keep $1,400." That gives the baseline and the payoff in the first line. Keep the unit in the hook too, e.g. "$28 lunches, 5 days a week, are $7,000 a year."', 'Units: the count visual says "$28 x 5 x 50" and the versus notes say "$28 x 5 x 50" and "$28 x 4 x 50" with no units. Write "$28 x 5 days x 50 weeks" and "$28 x 4 days x 50 weeks" so a sound-off viewer can follow. Say once why it\'s 50 weeks ("minus 2 weeks off").']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.1 (best 7.2) -> rewrite: ['Accuracy, beat 3: "$28, five days, 50 weeks, minus two weeks off. That\'s $7,000." Read literally, that means 48 weeks, and 48 weeks gives $6,720. The 50 weeks already counts the two weeks off. Write: "$28 x 5 days x 50 weeks (52 minus 2 off) = $7,000." Then the sound-off math matches the caption.', 'Beats 3 and 4 repeat each other. Both land on $1,400 ("Each weekday is $1,400", then "Pack one day, keep $1,400"). The split visual is also five identical $1,400 rows, so it shows nothing new. Merge them. Show the $7,000 as 5 days at $1,400 each, with one row highlighted as the packed day. That gives the twist more weight and frees a beat.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Accuracy: '$1,400 back' and 'Pack one day a week and you keep $1,400' ignore what the packed lunch costs. Say 'skip one $28 lunch a week = $1,400' and add the net, e.g. 'pack a $6 lunch and you keep about $1,100'. Use the same number in the beat, visual and caption.", "Beat 3 on-screen text '$28 x 5 x 50 weeks = $7,000' has no units on two terms. Write '$28 x 5 days x 50 weeks = $7,000' so a sound-off viewer can follow, as the playbook asks."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 41.7s

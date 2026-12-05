@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-11",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "The $28 daily lunch, myth or math",
+  "angle": "$28 x 5 x 50 = $7,000 a year, but packing one day a week saves $1,400 (20%), so plan for it instead of cutting it all.",
+  "pillar": "spending_traps",
+  "score": 78,
+  "hook_formula": 22,
+  "hook": "$28 lunches, 5 days a week: ==$7,000== a year",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "$28 lunches, 5 days a week: ==$7,000== a year",
+      "score": 82
+    },
+    {
+      "formula": 12,
+      "text": "\"Buying lunch is why I'm broke.\" Check the ==math==.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "Buy lunch 5 days vs 4: the ==$1,400== gap",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If you buy $28 lunches, that's ==$7,000== a year",
+      "score": 71
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to buy ==lunch==. Here's the math",
+      "score": 66
+    }
+  ],
+  "caption": "$28 lunches, 5 days a week, are $7,000 a year.\nThe tip alone is $750. Pack one day a week and you keep $1,400. Cut 20%, not 100%.\nSend this to the friend who says 'it's just lunch'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.3,
+    "hook_words": 9,
+    "numbers": 17,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: '$1,400 back' and 'Pack one day a week and you keep $1,400' ignore what the packed lunch costs. Say 'skip one $28 lunch a week = $1,400' and add the net, e.g. 'pack a $6 lunch and you keep about $1,100'. Use the same number in the beat, visual and caption.",
+      "Beat 3 on-screen text '$28 x 5 x 50 weeks = $7,000' has no units on two terms. Write '$28 x 5 days x 50 weeks = $7,000' so a sound-off viewer can follow, as the playbook asks.",
+      "Beat 3 split visual shows five identical $1,400 rows. That's a lot of screen for one fact and it doesn't show the multiplication. Either switch to a receipt-style line-by-line (28 x 5 = $140 a week, x 50 = $7,000) or show four rows at $1,400 and the 'pack it' row highlighted in the accent colour.",
+      "Beat 2 adds a second idea. 'The $3 tip is $750 a year' pulls toward delivery fees, while the post is about planning for lunch. Cut the tip line or fold it into the math, and replace 'A delivery desk lunch' with 'A delivery lunch at your desk'. Also give the baseline on screen: '$3 x 5 days x 50 weeks'.",
+      "Beat 5 checklist has three steps, and the playbook wants one action per beat. Keep 'Open your calendar. Pick one packing day.' and drop 'Name it pack lunch'. The caption also lacks the 'Follow for one money page a day' line that the final CTA beat should carry."
+    ]
+  },
+  "scheduled_at": "2026-12-11T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 47",
+  "beats": [
+    {
+      "line": "$28 lunches, five days a week, add up to $7,000 a year. Where does the $28 go?",
+      "text": "$28 lunches, 5 days a week: ==$7,000== a year",
+      "label": "myth or math",
+      "visual": {
+        "type": "count",
+        "number": "$7,000",
+        "label": "a year of ==$28== lunches, 5 days a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "A delivery desk lunch: bowl, drink, fee, tip. That's $28. The tip alone is $750 a year.",
+      "text": "The ==$3== tip is $750 a year",
+      "label": "delivery lunch",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$28== delivery lunch",
+        "items": [
+          [
+            "Bowl",
+            "[-$17]"
+          ],
+          [
+            "Drink",
+            "[-$4]"
+          ],
+          [
+            "Delivery fee",
+            "[-$4]"
+          ],
+          [
+            "Tip",
+            "[-$3]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$28]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$28 times 5 days times 50 weeks is $7,000. That's 52 weeks minus 2 off. Each weekday is $1,400.",
+      "text": "$28 x 5 x 50 weeks = ==$7,000==",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$7,000== lunch year",
+        "items": [
+          [
+            "Mon",
+            "$1,400"
+          ],
+          [
+            "Tue",
+            "$1,400"
+          ],
+          [
+            "Wed",
+            "$1,400"
+          ],
+          [
+            "Thu",
+            "$1,400"
+          ],
+          [
+            "Fri: pack it",
+            "$1,400"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Buy four days and spend $5,600. That's $467 a month, and you still eat out.",
+      "text": "Buy 4 days: ==$5,600== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "You have to quit lunch out",
+        "fact": "Buy 4 days: ==$5,600== a year, $467 a month",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your calendar and pick your packing day.",
+      "text": "Pick your ==packing day==",
+      "label": "do this",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Open your calendar",
+          "Pick one packing day",
+          "Name it 'pack lunch'"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Cut 20%, not 100%. That's $1,400 back. Send this to the friend who says it's just lunch.",
+      "text": "Cut 20%, not 100%",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,400",
+        "label": "back a year. ==Cut 20%==, not 100%"
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "$28 lunches, 5 days a week: ==$7,000== a year",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.677
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T14:00:00-05:00",
+    "status": "queued"
+  }
+}
