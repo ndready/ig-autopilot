@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-13",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "A rent hike as a yearly and weekly number",
+  "angle": "A $100 monthly rent rise is $100 x 12 = $1,200 a year, about $23 a week; paid monthly, plan it on payday; action: open your bank app and move $23 a week from wants.",
+  "pillar": "paycheck_math",
+  "score": 80,
+  "hook_formula": 22,
+  "hook": "Rent went up $100. ==Payday== didn't",
+  "style": "countup",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Rent went up $100. ==Payday== didn't",
+      "score": 82
+    },
+    {
+      "formula": 13,
+      "text": "A $100 rent hike is ==$1,200== a year",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $100.\" That's ==$1,200== a year",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a $100 hike is ==$1,200==",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to be ==mad== about $1,200 a year",
+      "score": 60
+    }
+  ],
+  "caption": "Rent went up $100. Payday didn't.\nThat's $1,200 a year, about $23 a week. Paid monthly? Pick $100 of wants to trim and move it on payday.\nSend this to the friend whose landlord just emailed.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.3,
+    "hook_words": 6,
+    "numbers": 14,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "The math checks out: $100 x 12 = $1,200, $1,200 / 52 = $23.08 a week, 5 years = $6,000, and $2,800 - $1,200 - $100 = $1,500. No numbers to fix. The problem is that the brief's action ('move $23 a week from wants') never appears. Beat 5 says 'Pick $100 of wants to trim' and leaves out the $23. Either use the weekly number in the action or explain how it connects, e.g. 'Paid monthly? Set $100 aside on payday. That's the $23 a week.'",
+      "The weekly number is only spoken in beat 2 and the caption. It is not on screen, so a sound-off viewer never sees it. Change the beat 2 text from '$100 x 12 = $1,200' to '$100 x 12 = $1,200 a year' and add a second count line or label such as 'about $23 a week'. Keep one number per line.",
+      "Beat 4's line is too long to follow: 'Say you take home $2,800. Rent was $1,200, so you had $1,600 before other bills. Now it's $1,500.' The $1,600 is never shown, and the receipt starts from $2,800. Shorten to 'Say you take home $2,800. Rent was $1,200. Add the $100 hike. You're left with $1,500 before other bills.' That matches the receipt line by line.",
+      "The visuals repeat and the opening has none. Beats 2 and 3 are both 'count', and beat 6's 'versus' ($100 times 12 = $1,200) restates beat 2. Give beat 1 a visual, such as a 'flip' from $1,200 to $1,300 rent against a flat $2,800 payday. Make beat 3 a different type, like growth bars for 1, 3 and 5 years ($1,200, $3,600, $6,000). Then use beat 6 for a plain rule card, 'Monthly hike x 12 = yearly cost', without a second number comparison.",
+      "Beat 5 stacks three steps with a timing in one beat (open the app, pick $100, move it on payday). The playbook says one action per beat. Make the beat's single action 'Open your bank app and pick $100 of wants to trim.' Move 'move it on payday' to the caption. Also change 'Trim $100 of wants' to 'Find $100 of wants to cut', which is clearer for a reader with no budget set up.",
+      "The angle is familiar: multiply a monthly cost by 12. The five-year twist helps, but it assumes rent never rises again. Add the caveat in the voice line ('if it doesn't rise again') so the number stays honest. The 'friend whose landlord just emailed' send line is good. Keep it, and consider moving it to beat 5 so it isn't buried under the rule card."
+    ]
+  },
+  "scheduled_at": "2026-12-13T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 60",
+  "beats": [
+    {
+      "line": "Rent went up $100. Payday didn't. What's that cost you in a year?",
+      "text": "Rent went up $100. ==Payday== didn't",
+      "label": "the hike",
+      "cta": false
+    },
+    {
+      "line": "$100 times 12 months is $1,200. That's about $23 a week.",
+      "text": "$100 x 12 = $1,200",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,200",
+        "label": "a year from ==$100== more rent a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Stay five years at the new rent? That's $6,000 extra.",
+      "text": "Five years: $6,000",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$6,000",
+        "label": "extra rent over ==5 years== of the $100 hike"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you take home $2,800. Rent was $1,200, so you had $1,600 before other bills. Now it's $1,500.",
+      "text": "$100 gone from every payday",
+      "label": "your payday",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$2,800== payday",
+        "items": [
+          [
+            "Take-home",
+            "+$2,800"
+          ],
+          [
+            "Old rent",
+            "-$1,200"
+          ],
+          [
+            "The hike",
+            "-$100"
+          ]
+        ],
+        "total": [
+          "Left before other bills",
+          "$1,500"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid monthly? Open your bank app. Pick $100 of wants to trim. Then move it on payday.",
+      "text": "Trim $100 of wants",
+      "label": "do this today",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Open your bank app",
+          "Pick $100 of wants to trim",
+          "Move it on payday"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Monthly hike times 12 is the yearly cost. Your $100 is $1,200. Send this to the friend whose landlord just emailed.",
+      "text": "Monthly hike x 12 = yearly cost",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "monthly hike",
+          "value": "$100",
+          "note": "times 12"
+        },
+        "right": {
+          "label": "yearly cost",
+          "value": "$1,200",
+          "note": "the real number"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Rent went up $100. ==Payday== didn't",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.205
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T20:30:00-05:00",
+    "status": "queued"
+  }
+}

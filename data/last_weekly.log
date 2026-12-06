@@ -45,3 +45,16 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-06 13:15:06.512563560 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 6 lines, 36.6s
+[autopilot] generate: 2026-12-13-1200-permission-to-enjoy-money-the-15-your-pa (reel, editor 7.4, hook #20 score 86, grade 1.4, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Hook and beat 1: 'A $100 rent hike is ==$1,200== a year' never says the $100 is monthly. A sound-off viewer has to guess. Write 'Rent up $100 a month is ==$1,200== a year' (8 words) and use the same wording in beat 1 and the caption.", "Two actions and two timings: beat 4 says plan $100 on payday, then beat 5 says move $23 a week. That breaks the one-action-per-beat rule, and a monthly-paid reader won't know which to do. Pick one. Since the audience is paid monthly, make the action 'On payday, move $100 from wants to rent', and keep the $23 weekly figure only as the 'feel it' number in beat 3."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.9) -> rewrite: ['Beat 1 line: "One number makes it feel smaller." It\'s backwards, because $1,200 feels bigger than $100. Write "$100 sounds small. Over a year, it isn\'t." Then the $23 a week in beat 3 can be the part that makes it manageable.', 'The brief\'s action was "move $23 a week from wants", but the draft switches to "$100 on payday" and never uses the $23. Pick one action. Since the audience is paid monthly, keep $100 on payday and say $23 a week is the same money. Don\'t give two numbers to move.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Action is muddled. Beat 5 says 'schedule $100 for payday', but the extra rent is already part of the bill, so the viewer doesn't know where the $100 goes. The brief's action was to find the money in wants. Rewrite: 'Open your bank app. Find $100 of wants you can cut this month.' Use the checklist items 'Open your bank app', 'Pick $100 of wants to trim', 'Move it on payday'. Right now the checklist and the voiceover don't match.", "Two framings compete in the final beats: $100 on payday and $23 a week. This breaks the playbook rule of one action or timing per beat. The audience is paid monthly, so keep $100 on payday in the beat. Move '$23 a week' to the caption, or drop 'Same money as $23 a week'. Also, 4 x $23 is $92, not $100, which could confuse a sound-off viewer. Say 'about $23 a week' only where the $1,200 is shown."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 40.2s
