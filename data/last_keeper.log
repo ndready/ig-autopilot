@@ -19,3 +19,20 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-06 05:09:57.620930451 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 6 lines, 40.2s
+[autopilot] generate: 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r4 (reel, editor 7.2, hook #Cost reveal score 86, grade 0.0, gate pass)
+[autopilot] keeper: replaced 2026-12-07-2045-paycheck-vs-prices-a-3-raise-doesn-t-cov-r3 (editor 6.8 < 7.0) -> 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r4
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Slides [8] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Stakes: $24 a month and $6 a week feel small, and the cover never shows the yearly total. Lead with the year, as the playbook suggests: 'A 3% raise on $3,000 a month is $1,080 a year. Prices take $1,368.' The $288 gap is the real hook. Also cut the 'Weekly feels doable' slide, which is filler and a fifth restatement of the same numbers. Replace it with a 5-year line ('$288 x 5 = $1,440 short, if the gap held') labelled as an example.", "Accuracy: slide 3 calls the raise '3% of $3,000 take-home'. A raise is usually a gross-pay figure, and taxes shrink the take-home part. Add one dry line: 'Taxes make your real raise smaller, so the gap is usually wider.' Also, '$288 ÷ 52 = about $6' is really $5.54. Write 'about $5.50 a week' or use '$6' only in the transfer step with 'round up'. Keep one figure everywhere."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Slide 4 body: 'Taxes make your real raise smaller, so the gap is usually wider.' This is an unsourced claim and it repeats its own title. It also clashes with the example, because $3,000 is treated as spendable money. Replace the slide with a real visual, such as a 'what if prices rise 5%' bars slide ($150 vs $90, so $60 short a month). Or cut it and drop the tax claim.", "Slides 2, 3 and 7 show the same numbers three times (math, then bars, then table). Cut the table slide, or turn it into the save slide with a rule of thumb that has a number: 'Raise % must beat price %. $3,000 x 0.8% gap = $24 a month.' The playbook asks for one saveable rule, and this deck has none."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Slide 4 body: 'Taxes make your real raise smaller, so the gap is usually wider.' This is an unsourced claim and it repeats its own title. It also clashes with the example, because $3,000 is treated as spendable money. Replace the slide with a real visual, such as a 'what if prices rise 5%' bars slide ($150 vs $90, so $60 short a month). Or cut it and drop the tax claim.", "Slides 2, 3 and 7 show the same numbers three times (math, then bars, then table). Cut the table slide, or turn it into the save slide with a rule of thumb that has a number: 'Raise % must beat price %. $3,000 x 0.8% gap = $24 a month.' The playbook asks for one saveable rule, and this deck has none."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-11",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": "real_cost (brand) + yearly stakes",
+  "topic": "A 3% raise vs 3.8% price growth",
+  "angle": "Say $3,000 a month of bills: 3.8% is +$114 a month, a 3% raise is +$90, so the gap is $24 a month, about $6 a week; label as an example, not a forecast. (rewrite: previous version was weak: editor 6.8 < 7.0)",
+  "hook": "A 3% raise falls ==$288== a year behind 3.8% prices",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 91,
+  "hooks": [
+    {
+      "formula": "real_cost (brand) + yearly stakes",
+      "text": "A 3% raise falls ==$288== a year behind 3.8% prices",
+      "score": 91
+    },
+    {
+      "formula": "vs (brand) / Head To Head #17",
+      "text": "$1,080 raise vs ==$1,368== price rise: the year math",
+      "score": 80
+    },
+    {
+      "formula": "The Objection #12",
+      "text": "\"I got a raise.\" Prices got ==one== too",
+      "score": 77
+    },
+    {
+      "formula": "Nobody Tells You #3",
+      "text": "Nobody tells you a 3% raise can ==fall behind==",
+      "score": 72
+    },
+    {
+      "formula": "Contrarian Flip #22",
+      "text": "A 3% raise isn't ==more== money at 3.8% prices",
+      "score": 67
+    }
+  ],
+  "caption": "A 3% raise falls $288 a year behind 3.8% prices.\nSay you spend $3,000 a month and prices rise 3.8% a year (inflation). The raise adds $90, prices add $114. Congrats on the raise. Prices got one too. Just an example, not a forecast.\nTonight, open your bank app, find last month's total spending and take 3.8% of it. Then see if your raise is bigger. It takes 10 minutes.\nSend this to the friend who just got a 3% raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 10,
+    "numbers": 48,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy and clarity: the example mixes up pay and spending. Slide 2 says 'you spend $3,000 a month' but computes the raise as '$3,000 x 3% = +$90', which only works if pay is also $3,000. Fix: state both on slide 2, e.g. 'Say you take home $3,000 and spend all of it', then 'Raise: $3,000 x 3% = +$90' and 'Prices: $3,000 x 3.8% = -$114'. Add a short caveat that a real raise is smaller after tax.",
+      "Hook: '$288 a year' has no baseline, which the playbook says to avoid, and the cover sub doesn't supply one. Rewrite the cover as 'On $3,000 a month, a 3% raise falls ==$288== behind' with sub 'Say prices rise 3.8% a year (inflation)'. That's under 10 words and names what the number is based on.",
+      "Checklist slide: it packs several actions into one list ('Find last month's total spending', 'Find 3.8% of it', 'Is your monthly raise bigger?') and never tells the reader to work out their own raise in dollars. Cut it to 3 steps: '1. Open your bank app', '2. Note last month's spending: $____', '3. Multiply by 0.038, then compare to your raise in $'. Make the caption's action match: one action, not three.",
+      "Versus slide: '$24 x 60 months = $1,440' assumes a flat $24 gap for 5 years, and 'A $1,000 fund plus $440' is a muddled comparison. Show the units ('$24 x 60 months'), label it 'if the gap stayed the same, simplified', and drop the fund framing or make it the single line 'More than your first $1,000'. The gap would really grow as prices compound.",
+      "Table slide: 'Raise % must beat price %' repeats the point, and rows like '$2,000 x 0.8%' are hard to read sound-off. Replace it with a one-line saveable rule such as 'Gap = 0.8% of spending. $1,000 a month = $8'. Also drop the repeated 'Congrats on the raise. Prices got one too.' from either the CTA or the caption. Keep it once, where the dry joke lands best."
+    ]
+  },
+  "scheduled_at": "2026-12-11T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 46",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "A 3% raise falls ==$288== a year behind 3.8% prices",
+      "sub": "Say prices rise 3.8% a year (inflation)",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "example math",
+      "title": "Say you spend ==$3,000== a month",
+      "math": [
+        "3% raise: $3,000 x 3% = [+$90]",
+        "3.8% prices: $3,000 x 3.8% = [-$114]",
+        "= [-$24] a month"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$288",
+      "title": "a year behind: $1,368 in price rises minus $1,080 in raise"
+    },
+    {
+      "template": "bars",
+      "title": "What if prices rise ==5%== instead?",
+      "body": "At 5%, you're $60 short a month.",
+      "items": [
+        [
+          "Raise, 3%",
+          "$90"
+        ],
+        [
+          "Prices, 3.8%",
+          "$114"
+        ],
+        [
+          "Prices, 5%",
+          "$150"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "a month",
+        "value": "$24",
+        "note": "Easy to shrug off"
+      },
+      "right": {
+        "label": "5 years",
+        "value": "$1,440",
+        "note": "A $1,000 fund plus $440"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight (10 minutes)",
+      "items": [
+        "Open your bank app",
+        "Find last month's total spending",
+        "Find 3.8% of it ($3,000 = $114)",
+        "Is your monthly raise bigger?"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Raise % must ==beat== price %",
+      "rows": [
+        [
+          "$2,000 x 0.8%",
+          "[-$16]"
+        ],
+        [
+          "$3,000 x 0.8%",
+          "[-$24]"
+        ],
+        [
+          "$4,000 x 0.8%",
+          "[-$32]"
+        ]
+      ],
+      "total": [
+        "Gap = 3.8% - 3%",
+        "0.8%"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who just got a 3% raise",
+      "body": "Congrats on the raise. Prices got one too. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on a 3% raise versus prices rising 3.8% a year (inflation), using an example of $3,000 a month in spending. The raise adds $90 a month and prices add $114, so the gap is $24 a month and $288 a year ($1,368 in price rises minus $1,080 in raise). A bars chart shows that if prices rose 5%, you would be $60 short a month. A versus slide compares $24 a month with $1,440 over 5 years if the gap held, which is a $1,000 emergency fund plus $440. A 4-step checklist for tonight and a screenshot table give the rule that the raise percent must beat the price percent.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T12:00:00-05:00",
+    "status": "queued"
+  }
+}
