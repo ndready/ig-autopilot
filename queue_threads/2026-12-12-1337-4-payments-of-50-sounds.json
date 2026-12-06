@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "time": "13:37",
+  "scheduled_at": "2026-12-12T13:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "\"4 payments of $50\" sounds small. It's $200.\nSay you've got 3 of those open, all started the same day, paid every 2 weeks. That's $150 leaving your account every 2 weeks for 6 weeks. $600 total.\nOpen your pay-later app and write down each due date.\nSend this to the friend who says \"it's only $50.\"",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "\"Three of those\" is ambiguous. Write \"Say you've got 3 of those open, all started the same day.\"",
+      "\"$150 every 2 weeks. $600 total\" doesn't say over how long. Write \"for 6 weeks.\"",
+      "Pay-in-4 plans are assumed to run every 2 weeks. State that once: \"paid every 2 weeks.\""
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-12-1337-4-payments-of-50-sounds.jpg",
+  "card": "4 payments of $50, three times: ==$600== total"
+}

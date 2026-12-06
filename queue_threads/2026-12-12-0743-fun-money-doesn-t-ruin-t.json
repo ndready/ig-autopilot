@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "time": "07:43",
+  "scheduled_at": "2026-12-12T07:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "Fun money doesn't ruin the plan. It costs 3 weeks.\nSave $60 a week: $1,000 in 17 weeks.\nSave $50 and spend $10 a week on fun: 20 weeks. That's $200 of fun.\nSend this to the friend who thinks fun money means failing.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The $10 a week of fun is implied but never stated. Write \"Save $50 and spend $10 a week on fun: 20 weeks.\"",
+      "Add the other side of the trade: \"That's $200 of fun over 20 weeks.\" It makes the 3 weeks feel worth it.",
+      "\"Worth 3 weeks?\" is a bait closer and doesn't give people a number to answer with. Ask something they can answer in 3 words, or give a send line."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-12-0743-fun-money-doesn-t-ruin-t.jpg",
+  "card": "Fun money costs ==3 weeks==, not the plan"
+}

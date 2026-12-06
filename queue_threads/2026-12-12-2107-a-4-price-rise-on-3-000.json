@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-12",
+  "time": "21:07",
+  "scheduled_at": "2026-12-12T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "A 4% price rise on $3,000 of monthly bills costs you $1,440 a year.\nThat's $120 more a month.\nRule: set aside $40 a month for every $1,000 of bills, since 4% of $1,000 is $40.\nOpen your bank app and add up your monthly bills.\nSend this to the friend who says \"it's only 4%.\"",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The hook is a setup, not a payoff. Lead with the yearly cost: \"A 4% price rise on $3,000 of monthly bills costs you $1,440 a year.\"",
+      "The rule only works for 4%. Say so: \"since 4% of $1,000 is $40.\"",
+      "No action today. Add: \"Open your bank app and add up your monthly bills.\""
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-12-2107-a-4-price-rise-on-3-000.jpg",
+  "card": "4% price creep on $3,000 of bills: [-$1,440] a year"
+}

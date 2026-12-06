@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-12",
+  "time": "14:43",
+  "scheduled_at": "2026-12-12T14:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "Say you owe $1,000 on a card at 24% APR (the yearly interest rate) and have $1,000 saved at 4%.\nIf both sit for a year, the card costs about $240. The savings earn about $40. That's a $200 gap.\nWhat would you do first?",
+  "topic_tag": "Personal Finance",
+  "poll": [
+    "Pay off the card",
+    "Keep the savings"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "24% is never defined. Write \"24% APR (the yearly interest rate)\" the first time.",
+      "The math ($240 vs $40) assumes both balances sit for a year. Add \"if the balances sit for a year.\"",
+      "The poll is too lopsided and no one will pick \"Build the savings.\" Add a real third option, \"Split it half and half.\""
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-12-1443-say-you-owe-1-000-on-a-c.jpg",
+  "card": "Owe $1,000 at 24% vs save at 4%: ==$200== gap"
+}
