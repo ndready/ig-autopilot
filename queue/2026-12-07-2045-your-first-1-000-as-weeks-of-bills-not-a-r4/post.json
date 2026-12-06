@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-07",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "countup",
+  "hook_formula": "Cost reveal",
+  "topic": "Your first $1,000 as weeks of bills, not a vague 'emergency fund'",
+  "angle": "Say your bare-bones month is $2,000 (rent, food, transport, phone). That's $2,000 x 12 / 52 = about $462 a week. $1,000 covers about 2 weeks. Saving $50 a week gets you to $1,000 in 20 weeks. Hook: 'Your first ==$1,000== takes 20 weeks, not 20 years'. Keep the tone calm, not scary. | lead with: $1,000 covers about 2 weeks of bills, 20 weeks at $50 | lead with: $1,000 covers about 2 weeks of bills, 20 weeks at $50",
+  "hook": "Your first ==$1,000== buys 2 weeks of bills",
+  "source": "daily-scan",
+  "why_now": "The Dec 4 jobs report showed payrolls down 6,000 in November, with September and October revised down by a combined 78,000 jobs. Over the previous 12 months, payroll growth averaged 67,000 a month. Hiring is slow, so a small cushion is a live topic. The next jobs report is Jan 8, 2027.",
+  "variant": "r4",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "Cost reveal",
+      "text": "Your first ==$1,000== buys 2 weeks of bills",
+      "score": 86
+    },
+    {
+      "formula": "Number promise",
+      "text": "Your first ==$1,000== takes 20 weeks, not 20 years",
+      "score": 80
+    },
+    {
+      "formula": "Specific person",
+      "text": "Spend $2,000 a month? That's ==$462== a week",
+      "score": 78
+    },
+    {
+      "formula": "Myth flip",
+      "text": "'Emergency fund' is ==not== a number. Weeks are",
+      "score": 72
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to start with ==$50== a week",
+      "score": 68
+    }
+  ],
+  "caption": "Your first $1,000 buys 2 weeks of bills.\nExample: a $2,000 bare-bones month is about $462 a week. At $50 a week, $1,000 takes 20 weeks.\nSend this to the friend who says they'll save when they earn more.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.0,
+    "hook_words": 8,
+    "numbers": 16,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Hook has no baseline. 'Your first $1,000 buys 2 weeks of bills' only works if the viewer knows it's a $2,000 month, and the playbook says to name the base. Try 'On $2,000 a month, $1,000 buys 2 weeks' (8 words). Keep the beat 1 visual as 'a $2,000 month' so a sound-off viewer gets it.",
+      "Beat 2 on-screen text '$24,000 / 52 = $462 a week' skips a step and doesn't match the receipt, which shows monthly items. Use '$2,000 x 12 = $24,000' for the receipt total line, then '$24,000 / 52 weeks = $462 a week'. Put only one step on screen per beat, or split it into two short beats. Also check that the '[-$1,000]' bracket format is what the renderer expects.",
+      "Beat 6 packs three things: the rule, a restated total, and the send line. 'Rule: 2 weeks first, then 4' also brings in a new idea (a 4-week goal) that is never explained. Replace it with a rule built on the example: 'Rule: $50 a week = 1 week of bills every 9 weeks' (462 / 50 is about 9). Or use 'Rule: bills x 2 = your first goal'. Keep the 'friend who says they'll save when they earn more' line, it's good.",
+      "Stakes are soft. $1,000 against $924 reads as small and a bit deflating. Add a date payoff in beat 4: 'Start this week, done by end of April' (20 weeks from Dec 7 is Apr 26). That makes the finish line concrete. Use the hook's '20 weeks, not 20 years' on a text overlay, but it's rhetoric, so keep it out of the math.",
+      "Rounding is slightly inconsistent. Two weeks at $462 is $924, but the exact figure is $923. Either say 'about $924' or 'about $925, $75 to spare' in beat 3's line and text. The callout 'no panic' is the right calm tone, so keep it. Also add the account CTA 'Follow for one money page a day' to the caption, since it's missing."
+    ]
+  },
+  "scheduled_at": "2026-12-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 26",
+  "beats": [
+    {
+      "line": "Your first $1,000 buys about two weeks of bills.",
+      "text": "Your first ==$1,000== buys 2 weeks of bills",
+      "label": "the setup",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "buys ==2 weeks== of bills"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say your bare-bones month is $2,000. That's $24,000 a year. Divide by 52 weeks: $462 a week.",
+      "text": "$24,000 / 52 = ==$462== a week",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$2,000== bare-bones month",
+        "items": [
+          [
+            "Rent",
+            "[-$1,000]"
+          ],
+          [
+            "Food",
+            "[-$500]"
+          ],
+          [
+            "Transport",
+            "[-$350]"
+          ],
+          [
+            "Phone",
+            "[-$150]"
+          ]
+        ],
+        "total": [
+          "Month",
+          "[-$2,000]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Two weeks of bills is $924. Your $1,000 covers it. $76 to spare, no panic.",
+      "text": "$1,000 covers it, ==$76== to spare",
+      "label": "the gap",
+      "visual": {
+        "type": "bars",
+        "title": "Your ==$1,000== vs your bills",
+        "items": [
+          [
+            "1 week of bills",
+            "$462"
+          ],
+          [
+            "2 weeks of bills",
+            "$924"
+          ],
+          [
+            "Your $1,000",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Save $50 a week. $50 times 20 weeks is $1,000. That's 20 weeks, not 20 years.",
+      "text": "$50 x 20 weeks = ==$1,000==",
+      "label": "the wait",
+      "visual": {
+        "type": "growth",
+        "title": "==$50== a week",
+        "items": [
+          [
+            "wk 0",
+            "$0"
+          ],
+          [
+            "wk 5",
+            "$250"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 20",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app and set a $50 weekly transfer.",
+      "text": "Set the ==$50== transfer tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Under 10 minutes",
+        "items": [
+          "Open your bank app",
+          "Set a $50 weekly transfer",
+          "Done. Close the app."
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,000 is two weeks of bills. Rule: two weeks first, then four. Send this to the friend who says they'll save when they earn more.",
+      "text": "Rule: ==2 weeks== first, then 4",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "= ==2 weeks== of bills. 20 weeks at $50"
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your first ==$1,000== buys 2 weeks of bills",
+  "cover_sub": "the math in 30 seconds",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.205
+  }
+}

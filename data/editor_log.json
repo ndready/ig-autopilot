@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Stakes are the weakest part. A $29-a-wear gap on one jacket is too small to feel. Add a yearly total in beat 2 or 3, e.g. 'Five $120 buys worn 4 times each is $600 for 20 wears. That's $30 a wear.' Or compare '3 $40 jackets that die after 10 wears = $120 for 30 wears = $4'. That gives the reader a bigger number than $4.",
-      "Beat 5 has two actions in one line: 'open your cart' and 'divide one price by your honest wears'. The playbook says one action per beat. Cut it to one, e.g. 'Open your cart. Pick one item. Write its price / wears on your notes app.' Also 'honest wears' is undefined. Say 'Count how many times you wore your last jacket this winter, then use that number.'",
-      "The final beat stacks a rule, the $4 recap and the send CTA, so it runs long. Cut the recap sentence: 'Rule: under $5 a wear feels fair. Send this to the friend with the tags still on.' Also 'My rule' reads like a personal claim. Use 'Rule of thumb: under $5 a wear is fair' so it's clearly an example, not advice.",
-      "Beat 4's 'a tie' twist is the freshest idea but is buried and slightly confusing: it compares a $120 jacket at 30 wears with a $40 jacket at 10 wears. Make it the point: 'Cheap isn't cheaper if you wear it 10 times.' Then show both at $4 with a clearer label such as '$40 x 10 wears' vs '$120 x 30 wears'. Beat 3 mostly repeats beat 2 (more wears, lower cost), so merge or shorten it.",
-      "Beat 2's on-screen text 'Two jackets, two price tags' is vague for a sound-off viewer. Replace it with the result, e.g. '$30 a wear vs $1 a wear'. The hook is fine and the permission angle is on-voice, but 'the $120 jacket' has no baseline. Consider 'A $120 jacket can cost $4 a wear. Here's the math.' to lead with the number."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Accuracy: the setup doesn't work as written. 'Say your balance is $3' then a $4 coffee. Many banks decline or charge only when the transaction posts negative, and the line 'The bank says yes, then adds a $35 overdraft fee' needs the caveat that this only applies if you've opted in to overdraft coverage for debit purchases. Add one plain line: 'If you've opted in to overdraft coverage, the bank approves it.' Also add 'Say your bank charges $35' to the second beat so the fee isn't assumed. This is the biggest fix, since the whole post depends on it.",
-      "Accuracy: the cost math. '$4 coffee costs $39' counts the coffee plus the fee, so it's right. But 'Fee: almost 9x the coffee' is fine ($35/$4 = 8.75), while the $420 line says 'once a month' and the visual repeats it. Keep that. The problem is the hook and cover, which state '$39' as a flat fact. Make it hypothetical in the hook: 'A $4 coffee can cost $39.' Also the receipt row 'Bank says yes [-$0]' is filler. Replace it with 'Balance after: -$1' so the viewer sees why the fee fired.",
-      "Stakes and the yearly number: '$420 a year' is the best figure but it comes in beat 4 and is built on 'once a month', which is an assumption with no baseline. Lead with it in the hook: 'One overdrawn coffee a month is $420 a year.' Per the playbook, lead with the yearly cost and name what it's based on ($35 fee x 12). This also fixes the hook's weak 'Here's how.' tail, which is filler.",
-      "Clarity and playbook: 'overdraft fee' is never defined for a sound-off viewer. Add one plain phrase on the first use, e.g. 'an overdraft fee is what the bank charges when you spend money you don't have.' Also beat 5 puts four actions in one beat (open app, find alerts, pick low-balance, set $50). That breaks the 'one action per beat' rule. Cut the line to 'Open your bank app and set a $50 low-balance alert', and shorten the checklist to the same 3 steps.",
-      "Shareability and ending: the last beat text 'Set the alert at $50' repeats beat 5, and the line 'an alert at $50 beats a $39 coffee' isn't a saveable rule. Replace it with a rule of thumb with a number, like 'Alert at one week of coffee money, not zero', or 'Set the alert at $50, the fee is $35.' Name the friend's reason more sharply: 'Send this to the friend who says it's only $4 and checks their balance on payday.' Also check whether the alert at $50 is enough: it only helps if the balance is above the fee, so say why $50 (it's above one $35 fee)."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Accuracy: the hook says 'One overdrawn coffee a month is $420 a year', but each overdrawn coffee costs $39 by your own receipt. That's $468 a year, and $420 is only the fees. Change the hook to 'One overdraft fee a month is ==$420== a year.' Or keep the coffee and use '$39 x 12 = $468'. Then make the hook, beat 4 math, count visual and caption all match.",
-      "Clarity: beat 2's line packs three ideas into one sentence (the $3 balance, defining the fee, the opt-in rule). Split it. Beat 2: 'Say you've got $3 and buy a $4 coffee.' Beat 3: 'If you've opted in to overdraft coverage, your bank approves it and charges a $35 fee.' This follows the playbook's one-idea-per-beat rule and defines the term plainly.",
-      "Visual: beats 1 and 6 have `visual: null`, so the opening and the closing rule are text only. Give beat 1 a quick receipt or count visual, like '$4 coffee' flipping to '$39'. Give beat 6 a rule card reading 'Alert above one fee: $50 > $35'. The beat 2 receipt items use '[-$4]' bracket markup. Check the renderer handles it so the brackets don't show on screen.",
-      "Specificity and logic: 'That's above one $35 fee, so you're warned in time' is vague about what the alert does. Write 'The alert pings you when your balance drops under $50, before a $4 coffee can push you under $0.' Also add a line that the $35 fee is an example and the reader should check their own bank's fee. That fits the 'Say your bank charges' framing and the playbook's rule on unsourced claims.",
-      "Shareability and voice: the final beat stacks a recap, a rule and a send line, which is two actions in one beat. Cut the recap ('So that $4 coffee cost $39') and let the on-screen rule do that job. Keep the send line, which is good. The draft has no dry-humour line, so add one in beat 3, such as 'The coffee was $4. The bank's opinion of it was $35.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Beat 6 rule 'Alert above the fee' has no sound logic. Why must the alert sit above $35? Replace the line and on-screen text with a rule that has a number and a reason: 'Alert at one fee plus a buffer: $35 + $15 = $50.' Then the $50 in the checklist makes sense.",
-      "'Overdraft' is never defined, and the playbook says to define jargon on first use. In beat 2 add a plain phrase: 'Overdraft means spending more than you have.' Keep it short so the beat still holds one idea.",
-      "Beat 4 has two actions: 'Fees vary, so check yours' plus the math. Keep the beat on the math ('$39 x 12 = $468'). Move 'check your fee' into the beat 6 versus note, which already says 'example, check yours', or into the caption. Also trim the caption to one action: it currently says 'Check your own bank's fee, then set a $50 alert'.",
-      "The $468 a year figure rests on 'once a month', and the baseline is easy to miss. Say it in the line: 'One overdraft a month is $39 x 12 = $468 a year.' Put '12 months' on screen so a sound-off viewer can follow the math. This also lifts the stakes, since $468 is the only number that really lands.",
-      "Visuals repeat: beats 1 and 4 are both 'count', and beats 2 and 6 are both 'versus'. Make beat 6 a different layout, for example a flip or table: 'Alert at $50: you get a warning. No alert: you get a $35 fee.' The receipt formatting in beat 3 shows odd bracket markup ('[-$4]', '[-$39]'). Check the renderer shows clean '-$4' and '-$39'."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 7.2,
     "pass": false,
     "notes": [
@@ -3510,6 +3462,54 @@
       "Don't invent which price rises ate it. Say the carousel lines it up against them, which is all we know.",
       "Add a send line: \"Send it to the friend who got a raise and still feels broke.\"",
       "\"Swipe for the line by line\" is clunky. Use \"line by line\" once, in the carousel description."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your first $1,000 takes 20 weeks, not 20 years'. The 20 weeks has no baseline, and 'not 20 years' is an unsourced straw man. The playbook says to name what the number is based on. Try: 'Your first ==$1,000== is 20 weeks at $50. It buys 2 weeks of bills.' If that's too long: '$50 a week is ==$1,000== in 20 weeks'. Drop the '20 years' contrast.",
+      "Clarity: the reel mixes two numbers that sound alike, 20 weeks to save and 2 weeks of coverage. The last beat blurs them: 'Twenty weeks of $50 covers two weeks of bills'. Rewrite it as one line: 'Save $50 a week. In 20 weeks you've got $1,000. That's 2 weeks of rent, food, transport and phone.' Make 'weeks of bills' the single idea. Beat 1's 'Here's what it buys' sets that up, so pay it off right there.",
+      "Playbook: one action per beat. Beat 5 says 'set a $50 weekly transfer. Name it two weeks', and the checklist has three items. Cut to one action: 'Open your bank app and set a $50 weekly transfer.' Put the naming in the caption as an optional tip, or drop it. Shorten the checklist to 2 items at most.",
+      "Stakes and saveable rule: the number is small and nothing yet gives a rule to keep. Add '$50 a week is $2,600 a year' to the growth beat so the habit feels bigger. Close with a rule with a number: 'Weekly bills = monthly bills x 12 / 52' or 'Aim for 2 weeks first, then 4'. The slow-hiring angle is also unused. One calm, dry line would use it, like 'Jobs reports are slow. Your cushion doesn't have to be.' Don't cite specific job numbers unless you source them on screen.",
+      "Visual and shareability: beat 1 has visual null, so the cover is only text. Use a count or bars visual with '$1,000 = 2 weeks'. The 'split' for rent/food/transport/phone is really a list, so make it a receipt or a proportional split. The send line, 'the friend who thinks small saving doesn't count', is generic. Name a more specific person and reason, like 'Send this to the friend who says they'll start saving when they earn more.' Also replace 'Not scary' with a dry line, since it currently reads as reassurance."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Beat 3 line: 'Jobs reports are slow. Your cushion doesn't have to be.' is muddled. Reports aren't slow, hiring is, and the line has no number. Cut it. Replace it with 'Lose a paycheck and $1,000 gets you to about the 15th.' Only use that if you name the pay schedule. Otherwise use a plain line: '$1,000 is 2 weeks. $2,000 is 4. Both start with $50.'",
+      "Beat 3 repeats beat 1 ('$1,000 covers about 2 weeks'), so there's no real twist. Make the twist the gap: 'You need $924 for 2 weeks. You're $76 over, so you're covered.' Or show the 20-week wait here as the payoff to the hook's open loop. Right now the 20 weeks only appears in beat 4.",
+      "Beat 2 jumps from '$2,000 a month' to '$462 a week' with no step for a sound-off viewer. Add the math to the receipt total or the line: '$2,000 x 12 = $24,000. $24,000 / 52 = $462 a week.' The playbook asks for units on every line.",
+      "Beat 4 packs in two ideas, '$1,000 in 20 weeks' and '$2,600 in a year'. The caption also adds 'Optional tip: name the transfer two weeks', a second action. Keep one idea per beat: 20 weeks in beat 4, and drop the $2,600 or move it to the caption as the stakes line. Delete the optional tip, or make it the only action and drop the 'set a $50 transfer' line.",
+      "Beat 6 visual says '2 weeks of bills, saved at $50 a week', which reads as if 2 weeks of savings takes one week. Change it to a rule with a number: '$1,000 = 2 weeks. 20 weeks at $50.' Also tighten the spoken line. 'Rule: 2 weeks of bills first, then 4' is the rule. 'Send this to the friend who says they'll save when they earn more' is the CTA. Split them across two sentences so the rule lands."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Hook has no baseline. 'Your first $1,000 buys 2 weeks of bills' only works if the viewer knows it's a $2,000 month, and the playbook says to name the base. Try 'On $2,000 a month, $1,000 buys 2 weeks' (8 words). Keep the beat 1 visual as 'a $2,000 month' so a sound-off viewer gets it.",
+      "Beat 2 on-screen text '$24,000 / 52 = $462 a week' skips a step and doesn't match the receipt, which shows monthly items. Use '$2,000 x 12 = $24,000' for the receipt total line, then '$24,000 / 52 weeks = $462 a week'. Put only one step on screen per beat, or split it into two short beats. Also check that the '[-$1,000]' bracket format is what the renderer expects.",
+      "Beat 6 packs three things: the rule, a restated total, and the send line. 'Rule: 2 weeks first, then 4' also brings in a new idea (a 4-week goal) that is never explained. Replace it with a rule built on the example: 'Rule: $50 a week = 1 week of bills every 9 weeks' (462 / 50 is about 9). Or use 'Rule: bills x 2 = your first goal'. Keep the 'friend who says they'll save when they earn more' line, it's good.",
+      "Stakes are soft. $1,000 against $924 reads as small and a bit deflating. Add a date payoff in beat 4: 'Start this week, done by end of April' (20 weeks from Dec 7 is Apr 26). That makes the finish line concrete. Use the hook's '20 weeks, not 20 years' on a text overlay, but it's rhetoric, so keep it out of the math.",
+      "Rounding is slightly inconsistent. Two weeks at $462 is $924, but the exact figure is $923. Either say 'about $924' or 'about $925, $75 to spare' in beat 3's line and text. The callout 'no panic' is the right calm tone, so keep it. Also add the account CTA 'Follow for one money page a day' to the caption, since it's missing."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Accuracy: two weeks is shown as $925, but 2 x $462 = $924, and exact math ($461.54 x 2) gives $923. Pick one. Write 'Two weeks = 2 x $462 = $924' and 'about $75 to spare', so the line and the on-screen math agree.",
+      "Reader can't act on their own number. The only action is a $50 auto-save, and the rule 'save two weeks of bills' only fits a $2,000 month. Add one line, 'Your bills x 12, divided by 52 = your week', and change the final rule to 'Goal: 2 weeks of bills, saved $50 a week'. Keep one action per beat.",
+      "Beat 5 line 'done by end of April' assumes a start date. Say 'Start this week and you're there by late April'. Also, '20 years' in 'not 20 years' is an unsupported contrast. Write 'Your first $1,000 takes 20 weeks at $50' or 'about 5 months, not someday'.",
+      "Stakes are modest and the 'why now' is unused. Add one calm line on what $1,000 does: 'It covers rent and food for 2 weeks if a paycheck pauses.' Keep it dry and not scary, with no jobs-report stats unless you can source them on screen.",
+      "Visuals: 3 of 6 beats use the 'count' type (beats 1, 3, 6), and beat 1 and beat 3 are back to back in feel. Change beat 3 to a 'split' or 'versus' visual ($24,000 year over 52 weeks). Change beat 6 to a 'checklist' (1. Add your bills 2. x12 / 52 3. $50 auto-transfer). The growth chart skips week 15, so add 'wk 15 $750' to even it out."
     ]
   }
 ]
