@@ -1,39 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 4.1,
-    "pass": false,
-    "notes": [
-      "'Where does your money leak the most?' has no number and no baseline. Add '$60 a month on delivery is $720 a year.'",
-      "Two options leave out most people. Add 'Something else'.",
-      "Give both options a yearly cost so the vote feels like math, not trivia.",
-      "The poll invites replies, but nothing here is worth saving."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "'Say you've got $400 for the season' is vague ('the season') and a setup. Lead with 'Four lines make a $400 holiday budget.'",
-      "The math is right ($250 + $75 + $50 + $25 = $400). Keep the lines.",
-      "Add a send line: 'Send this to the friend who forgets travel costs.'",
-      "The $400 holiday framing repeats across the batch. Space these posts out."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.5,
-    "pass": false,
-    "notes": [
-      "Say what buy now, pay later is in plain words on first use.",
-      "'Cash flow just got $60 smaller for a while' is vague. Write 'You owe $60 every two weeks, for 6 weeks.'",
-      "Show the creep: two orders is $120 every two weeks. That's the real stakes.",
-      "Add an action: 'Open your bank app and add up what's due in the next 30 days.'"
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.5,
     "pass": false,
     "notes": [
@@ -3527,6 +3494,42 @@
       "No action today. Add: \"Open your bank app and add up your monthly bills.\"",
       "No send line. Add: \"Send this to the friend who says 'it's only 4%.'\"",
       "The math is right ($3,000 x 4% = $120; x 12 = $1,440; $40 x 3 = $120). Keep it."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook timing is muddled: 'Do this before January: $1,285 is already due'. Is it due before January or in January? A tired thumb won't work it out. Try 'January's bills: $1,285 due before groceries' or 'Rent + pay-in-four + card: $1,285 in January'. Name the three things so the number has a baseline.",
+      "Slides 3, 4 and 8 show the same $1,285 and the same three items (big number, split, table). The checklist on slide 7 repeats them too. Cut the 'big' slide, or merge it into the split. Use the freed slot for a real new beat, such as the 'forgotten small bill' point, or a line showing what pay-in-four looks like with dates (e.g. 4 payments, 2 weeks apart).",
+      "'$150 pay-in-four' is ambiguous. Is it $150 total or each payment? Is the whole amount due in January? Slide 2 says 'each part has its own date' but never ties that to $150. Write 'Say you owe $37.50 x 4 payments. $150 total, all due this month' or make it 'one $150 payment due Jan 5', so the sum is fully traceable.",
+      "The checklist drifts from the one action. Slide 7 has five items, three of them 'add rent' and 'add card minimum', plus a total. The brief's one action is 'open your BNPL app and list every due date'. Make the checklist about finding due dates: 'Open your BNPL app', 'Write each due date', 'Check your card's minimum', 'Add rent', 'Add it up'. Keep the CTA as the single action. The caption should also say it, because right now it only has 'Send this'.",
+      "'Send this to your BNPL buddy' is vague and no reason is given. Use the playbook pattern: 'Send this to the friend who says \"it's only four payments of $37\"'. Also 'due before groceries' is a fuzzy anchor, since groceries aren't a bill. Use 'due before you've bought a single grocery' once, or just 'due in January'. Stakes are modest too. Add one line that leaves the $1,285 as a share of pay: '$1,285 is 54% of a $2,400 paycheck' (1,285 / 2,400 = 53.5%, so say 'over half')."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the math checks out ($150 + $1,100 + $35 = $1,285, and $2,400 - $1,285 = $1,115). But the CTA and caption say \"four payments of $37\" while slide 3 shows $37.50, and 4 x $37 is $148. Change both to \"four payments of $37.50\", or use a round example like 4 x $40 = $160 and update every total.",
+      "Slide 5 says \"Left over $1,115\", which makes it sound like free money. Change the label to \"Left before groceries\" (or \"Left for groceries, power, phone\"). That matches the brief and keeps the stakes honest.",
+      "Slide 5 title \"Over half of a $2,400 paycheck\" doesn't say how often you're paid. The audience is paid monthly, so write \"Over half of a $2,400 monthly paycheck\". In the caption, add \"Paid monthly? Do this before the 1st\" so the reader knows it applies to them.",
+      "Slides 5 and 7 repeat the same three bills and the same total, so the deck feels padded. Cut slide 5 down to one big_number, \"53% of pay is gone before groceries\" ($1,285 of $2,400), and keep the table as the screenshot slide. Or drop slide 5 and put the \"over half\" line on the table slide.",
+      "Checklist: \"Add rent\" and \"Add it all up\" are two jobs in an odd order, and the card minimum comes before rent. Reorder to: Open your BNPL app / Write each due date / Add your rent date / Add your card minimum date / Total the month. Also swap the cover's undefined \"pay-in-four\" for a plainer cue, or keep the cover sub as \"pay-in-four = buy now, pay later in 4 parts\", so a cold viewer isn't lost before slide 2."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Slide 5 contradicts the table. The title says '$1,285 of a $2,400 monthly paycheck is due on day 1', but the table shows the pay-in-four running Jan 5 to 26 and the card minimum due Jan 20. Only rent is due Jan 1. Rewrite as '$1,285 of your $2,400 paycheck is due in January' and keep the body '$1,115 left before groceries, power and phone.' The math is correct (1,100 + 150 + 35 = 1,285; 2,400 - 1,285 = 1,115). Only the 'day 1' timing is wrong.",
+      "Slide 6 is the weakest. 'Miss one $37.50 date and you're guessing what comes next' is vague and repeats the caption. Replace it with something concrete and true, such as 'Four dates, four chances to miss one. Your app's late-fee rules are in its settings.' Or cut the slide and put the pay-in-four dates on one visual. Avoid inventing specific fees.",
+      "The cover leans on jargon. 'Rent, pay-in-four, card: $1,285 due in January' works for people who know the term, and the sub defines it only in small text. Make the sub plainer, e.g. 'Paid monthly? Check your pay-in-four dates', so the paid-monthly audience gets the first read. Also confirm the sub is 10 words or fewer and not a formula-style '=' line.",
+      "Slides 2 and 6 are both text-heavy 'step' slides. The playbook wants sound-off visuals and varied layouts. Turn slide 2 into a tiny visual, e.g. '$150 -> 4 x $37.50' with a one-line definition. Trim slide 6's body to under 15 words or replace it with a calendar-style split of Jan 1 / 5 / 12 / 19 / 20 / 26.",
+      "Stakes and the closing are soft. $1,285 out of $2,400 is 54%, so say it on the big-number slide: 'More than half your paycheck is spoken for before groceries.' The cta slide and caption also drop the account's line, so add 'Follow for one money page a day' to the caption. Keep a single action: 'Open your BNPL app and list every due date.' The checklist's five items all serve that one task, so that is fine."
     ]
   }
 ]

@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-13",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "January pile-up checklist: list every payment due after the holidays",
+  "angle": "Define BNPL (pay-in-four) first, then say $150 pay-in-four + $1,100 rent + $35 card minimum = $1,285 due before groceries; one action: open your BNPL app and list every due date.",
+  "pillar": "debt_basics",
+  "score": 76,
+  "hook_formula": 6,
+  "hook": "Rent, pay-in-four, card: ==$1,285== due in January",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 83,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Rent, pay-in-four, card: ==$1,285== due in January",
+      "score": 83
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Paid monthly? ==$1,285== is due in January",
+      "score": 73
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you pay-in-four has ==4== due dates",
+      "score": 71
+    },
+    {
+      "formula": "bnpl (brand formula)",
+      "text": "Pay-in-four is ==not== one bill. It's four",
+      "score": 69
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Rent isn't January's problem. ==Pay-in-four== is",
+      "score": 66
+    }
+  ],
+  "caption": "Rent, pay-in-four, card: $1,285 due in January.\nExample: $1,100 rent, $150 in BNPL (buy now, pay later) payments and a $35 card minimum. That's over half of a $2,400 paycheck.\nOpen your BNPL app and list every due date. Then send this to the friend who says \"it's only four payments of $37\".\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.2,
+    "hook_words": 7,
+    "numbers": 32,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the math checks out ($150 + $1,100 + $35 = $1,285, and $2,400 - $1,285 = $1,115). But the CTA and caption say \"four payments of $37\" while slide 3 shows $37.50, and 4 x $37 is $148. Change both to \"four payments of $37.50\", or use a round example like 4 x $40 = $160 and update every total.",
+      "Slide 5 says \"Left over $1,115\", which makes it sound like free money. Change the label to \"Left before groceries\" (or \"Left for groceries, power, phone\"). That matches the brief and keeps the stakes honest.",
+      "Slide 5 title \"Over half of a $2,400 paycheck\" doesn't say how often you're paid. The audience is paid monthly, so write \"Over half of a $2,400 monthly paycheck\". In the caption, add \"Paid monthly? Do this before the 1st\" so the reader knows it applies to them.",
+      "Slides 5 and 7 repeat the same three bills and the same total, so the deck feels padded. Cut slide 5 down to one big_number, \"53% of pay is gone before groceries\" ($1,285 of $2,400), and keep the table as the screenshot slide. Or drop slide 5 and put the \"over half\" line on the table slide.",
+      "Checklist: \"Add rent\" and \"Add it all up\" are two jobs in an odd order, and the card minimum comes before rent. Reorder to: Open your BNPL app / Write each due date / Add your rent date / Add your card minimum date / Total the month. Also swap the cover's undefined \"pay-in-four\" for a plainer cue, or keep the cover sub as \"pay-in-four = buy now, pay later in 4 parts\", so a cold viewer isn't lost before slide 2.",
+      "Stakes are the weakest score: $1,285 is a one-month number. Add one line of consequence to slide 4 or the caption without inventing facts, such as \"Miss one $37.50 date and you're guessing what comes next. Know the dates first.\" Or show it as a share of pay: \"1 of every 2 dollars is spoken for on day 1.\""
+    ]
+  },
+  "scheduled_at": "2026-12-13T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 58",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Rent, pay-in-four, card: ==$1,285== due in January",
+      "sub": "One example month, three bills",
+      "kicker": "january pile-up"
+    },
+    {
+      "template": "step",
+      "label": "first, the word",
+      "title": "BNPL means ==pay-in-four==",
+      "body": "BNPL is short for buy now, pay later. You split one price into 4 payments. Each payment has its own date.",
+      "math": []
+    },
+    {
+      "template": "split",
+      "title": "Example: 4 x $37.50 = ==$150==",
+      "items": [
+        [
+          "Jan 5",
+          "$37.50"
+        ],
+        [
+          "Jan 12",
+          "$37.50"
+        ],
+        [
+          "Jan 19",
+          "$37.50"
+        ],
+        [
+          "Jan 26",
+          "$37.50"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Which one gets ==forgotten==?",
+      "left": {
+        "label": "rent",
+        "value": "$1,100",
+        "note": "1 due date. Hard to miss."
+      },
+      "right": {
+        "label": "pay-in-four",
+        "value": "$150",
+        "note": "4 due dates. Easy to miss."
+      }
+    },
+    {
+      "template": "split",
+      "title": "Over ==half== of a $2,400 paycheck",
+      "items": [
+        [
+          "Rent",
+          "$1,100"
+        ],
+        [
+          "Pay-in-four",
+          "$150"
+        ],
+        [
+          "Card minimum",
+          "$35"
+        ],
+        [
+          "Left over",
+          "$1,115"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "One list, ==10 minutes==",
+      "items": [
+        "Open your BNPL app",
+        "Write down each due date",
+        "Check your card minimum",
+        "Add rent",
+        "Add it all up"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "January due list (example)",
+      "rows": [
+        [
+          "Rent, Jan 1",
+          "[-$1,100]"
+        ],
+        [
+          "Pay-in-four, Jan 5 to 26",
+          "[-$150]"
+        ],
+        [
+          "Card minimum, Jan 20",
+          "[-$35]"
+        ]
+      ],
+      "total": [
+        "Due in January",
+        "[-$1,285]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says \"it's only four payments of $37\"",
+      "body": "Open your BNPL app and list every due date. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about a January bill pile-up. BNPL means buy now, pay later, paid in 4 parts. In one example month, $1,100 rent, $150 in pay-in-four payments (4 x $37.50) and a $35 card minimum add up to $1,285 due in January, over half of a $2,400 paycheck. A checklist says to open your BNPL app and write down each due date, and a table with example dates sums it up to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T12:00:00-05:00",
+    "status": "queued"
+  }
+}
