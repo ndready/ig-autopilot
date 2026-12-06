@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-11",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "checklist",
+  "hook_formula": 22,
+  "topic": "Pre-approved little treat list",
+  "angle": "Coffee out $8 + takeout $12 + movie snack $5 = $25 a week, $1,300 a year; when it's on the list, it's already paid for, with no guilt. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "Your treats cost ==$1,300== a year. Plan them.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your treats cost ==$1,300== a year. Plan them.",
+      "score": 88
+    },
+    {
+      "formula": 9,
+      "text": "Steal this ==$25== a week treat list",
+      "score": 80
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed ==$25== a week for treats",
+      "score": 78
+    },
+    {
+      "formula": 13,
+      "text": "==$1,300== a year of treats, zero guilt",
+      "score": 76
+    },
+    {
+      "formula": 6,
+      "text": "Every ==$25== treat, line by line",
+      "score": 70
+    }
+  ],
+  "caption": "Your treats cost $1,300 a year. Plan them.\n$25 a week covers coffee out $8, takeout $12 and a movie snack $5. Set it aside first and it's $1,300 you can spend with no guilt.\nSend this to the friend who says every treat is only $8.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 8,
+    "numbers": 13,
+    "humanizer": 82,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy/clarity: the versus beat shows $1,300 on both sides, so it shows no gap, and 'The latte was never the problem. The surprise was.' is an unproven claim. Change the left note to 'spent without noticing' and the right to 'set aside first', and drop the latte line. Or write 'Same $1,300. One feels fine, one feels like a leak.'",
+      "Accuracy: '$25 x 52 = $1,300' is correct. But the line 'More than a first $1,000' pushes a comparison the screen never shows. Either put it on screen ('$1,300 is past your first $1,000') or cut it. Also say 'a week of treats' once and don't mix 'a week' and 'weekly' in the same beat.",
+      "One action per beat: the checklist beat holds four items and the voice line says 'write three treats, price them, and set a $25 weekly auto-transfer'. Cut it to two actions: 'Write 3 treats, price them. Total: $25.' Move the auto-transfer into the final beat or the caption as the single under-10-minute action: 'Open your bank app and set a $25 weekly auto-transfer.' Also fix the text 'One list, 10 minutes' to match.",
+      "Hook: the winning draft hook ('Your treats cost $1,300 a year. Plan them.') is 9 words, but '$1,300' has no baseline until beat 2. Use the playbook pattern: 'Treats at $25 a week are $1,300 a year.' Also, the brief hook ('Steal this $25 a week treat list') is weaker because 'steal' promises a list the reel doesn't give. Keep the yearly-cost hook.",
+      "Originality/shareability: the 'plan your treats' angle is common. Add a dry line and one fresh number. For example: 'Guilt is a bill you pay with no receipt.' The send line is good, but name the reason: 'Send this to the friend who says every treat is only $8. Show them $8 x 3 x 52.' Check that the math still holds. $25 is already the full weekly total, so use '$25 x 52' only."
+    ]
+  },
+  "scheduled_at": "2026-12-11T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 50",
+  "beats": [
+    {
+      "line": "Your treats cost $1,300 a year. That's $25 a week on coffee, takeout and snacks.",
+      "text": "Your treats cost ==$1,300== a year. Plan them.",
+      "label": "tonight's page",
+      "cta": false
+    },
+    {
+      "line": "Coffee out, $8. Takeout, $12. Movie snack, $5. That's $25 a week.",
+      "text": "$8 + $12 + $5 = ==$25==",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$25== week of treats",
+        "items": [
+          [
+            "Coffee out",
+            "[-$8]"
+          ],
+          [
+            "Takeout",
+            "[-$12]"
+          ],
+          [
+            "Movie snack",
+            "[-$5]"
+          ]
+        ],
+        "total": [
+          "A week",
+          "[-$25]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Times 52 weeks is $1,300 a year. More than a first $1,000.",
+      "text": "$25 x 52 = ==$1,300==",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "a year from ==$25== x 52 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "The latte was never the problem. The surprise was. Move $25 into a separate spot each week.",
+      "text": "Same money, ==planned==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "off the list",
+          "value": "$1,300",
+          "note": "spent by surprise"
+        },
+        "right": {
+          "label": "on the list",
+          "value": "$1,300",
+          "note": "set aside, then spent"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, write three treats, price them, and set a $25 weekly auto-transfer in your bank app.",
+      "text": "One list, ==10 minutes==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Write 3 treats",
+          "Price each one",
+          "Total them: $25 a week",
+          "Set a $25 weekly auto-transfer"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Planned, $1,300 feels different. Send this to the friend who says every treat is only $8.",
+      "text": "Plan treats, ==don't== cut them",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Your treats cost ==$1,300== a year. Plan them.",
+  "cover_sub": "the math in 30 seconds",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 38.819
+  }
+}

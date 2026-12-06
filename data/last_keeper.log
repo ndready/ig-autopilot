@@ -52,3 +52,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 5 lines, 40.1s
+[autopilot] generate: 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers-r1 (reel, editor 6.8, hook #23 score 85, grade 0.6, gate pass)
+[autopilot] keeper: replaced 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers (editor 6.8 < 7.0) -> 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Accuracy, the 'versus' beat: 'off the list' and 'on the list' both show $1,300, and the note 'guilt with every latte' puts guilt on the same money. The twist is fine, but 'already paid for' is not true unless the reader sets the money aside. Change the right note to 'set aside, then spent' and add one line in the voice-over: 'Move $25 into a separate spot each week.' That turns the claim into a real action.", "Accuracy and the one-action rule: 'Open your notes app' tells the reader to list treats, but the whole idea is a pre-paid treat budget. The checklist never says to move the money. Replace the 4-item checklist with: 'Write 3 treats', 'Price each one', 'Total them: $25 a week', 'Set a $25 weekly auto-transfer'. Playbook: end with an under-10-minute action that names the screen. Keep it to one action per beat, so cut 'Open your notes app'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Accuracy/clarity: the versus beat shows $1,300 on both sides, so it shows no gap, and 'The latte was never the problem. The surprise was.' is an unproven claim. Change the left note to 'spent without noticing' and the right to 'set aside first', and drop the latte line. Or write 'Same $1,300. One feels fine, one feels like a leak.'", "Accuracy: '$25 x 52 = $1,300' is correct. But the line 'More than a first $1,000' pushes a comparison the screen never shows. Either put it on screen ('$1,300 is past your first $1,000') or cut it. Also say 'a week of treats' once and don't mix 'a week' and 'weekly' in the same beat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 7.2) -> rewrite: ["Beat 5 text says 'Two steps, ==one page==' but the checklist beneath it has three items. Change the text to 'Three steps, ==one page==', or cut 'Total: $25 a week' as an item and keep two steps.", "Beat 5 line 'Write 3 treats and price them. Total: $25.' tells the reader their total will be $25. Their own treats will cost something different. Write: 'Tonight, write 3 treats and price each one. Say they add up to $25.' That keeps the framing hypothetical."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 38.8s
