@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-12",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "$0 to $1,000 in 50 weeks at $20 a week, no app",
+  "angle": "$20 x 50 weeks = $1,000, moved the day you're paid; open your bank app and set a $20 weekly auto-transfer in under 10 minutes.",
+  "pillar": "first_1000",
+  "score": 75,
+  "hook_formula": 13,
+  "hook": "$20 a week = ==$1,000== by week 50.",
+  "style": "notebook",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "$20 a week = ==$1,000== by week 50.",
+      "score": 85
+    },
+    {
+      "formula": 10,
+      "text": "Broke by the 20th? Start with ==$20== a week.",
+      "score": 76
+    },
+    {
+      "formula": 2,
+      "text": "Stop saving what's left. Move ==$20== first.",
+      "score": 73
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes isn't it. ==$20== a week is.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==$20== a week is enough.",
+      "score": 66
+    }
+  ],
+  "caption": "$20 a week = $1,000 by week 50.\nA full year of $20 weeks is $1,040, your first $1,000 plus a $40 cushion. Paid monthly? $20 a week is about $87 a month, so set $87 for payday instead.\nSend this to the friend waiting for a raise to start saving.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 18,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Originality: $20 x 50 weeks is the classic 52-week challenge in new clothes. Sharpen it with the 'move it first' twist. Make beat 3 the hook's open loop, for example 'Same $20. $200 apart.' Or add a line on why a weekly $20 beats a monthly $87 for someone paid monthly.",
+      "Beat 1 line says 'No budgeting app', but beat 5 says 'open your bank app', and the brief hook says 'No app.' A sound-off viewer may think that's a contradiction. Change beat 1 to 'No budgeting app, just your bank's auto-transfer', or use 'No spreadsheet' in the hook.",
+      "Pay-cycle gap: the audience is paid monthly and often broke before payday, but the reel only talks about a weekly transfer. The $87 a month fix is in the caption only. Put one short line in beat 5, such as 'Paid monthly? Set $87 on payday instead', as a plain-text note. Keep the checklist to one action: weekly $20.",
+      "Beat 3 is the hardest to follow. 'Say 10 weeks leave nothing. That's $800.' doesn't show the math. Write '40 weeks x $20 = $800' and then '50 weeks x $20 = $1,000'. The bar label 'What's left (10 empty weeks)' is too long for the screen, so shorten it to 'Saved what's left' with a '40 weeks' note.",
+      "Stakes: $1,000 is the promise, but the felt gap is the $600 repair. Tie the ending back to it: 'Week 30 is $600. Your repair fund.' ($20 x 30 = $600). That pays off beat 2 and makes the rule memorable. The 'Ten minutes, tops' line should read 'Under 10 minutes' to match the checklist title."
+    ]
+  },
+  "scheduled_at": "2026-12-12T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 54",
+  "beats": [
+    {
+      "line": "$20 a week is $1,000 by week 50. No budgeting app.",
+      "text": "$20 a week = ==$1,000== by week 50.",
+      "label": "the goal",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "from ==$20== x 50 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say a $600 car repair hits. Saved nothing? Crisis. Saved $600? A shrug.",
+      "text": "Same repair, two very different weeks",
+      "label": "the stakes",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "saved nothing",
+          "value": "$0",
+          "note": "$600 repair = crisis"
+        },
+        "right": {
+          "label": "saved $600",
+          "value": "$600",
+          "note": "same repair = a shrug"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Save $20 from what's left. Say 10 weeks leave nothing. That's $800. Move it first: $1,000. Same $20.",
+      "text": "Same $20, ==$200== apart",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Same ==$20==, 50 weeks",
+        "items": [
+          [
+            "What's left (10 empty weeks)",
+            "$800"
+          ],
+          [
+            "Moved first",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep going all 52 weeks and it's $1,040. Your first $1,000, plus a $40 cushion.",
+      "text": "A full year is ==$1,040==",
+      "label": "the year",
+      "visual": {
+        "type": "growth",
+        "title": "==$20== a week, saved",
+        "items": [
+          [
+            "wk 13",
+            "$260"
+          ],
+          [
+            "wk 26",
+            "$520"
+          ],
+          [
+            "wk 39",
+            "$780"
+          ],
+          [
+            "wk 52",
+            "$1,040"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your bank app. Set a $20 weekly auto-transfer to savings. Ten minutes, tops.",
+      "text": "Set it up tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Under ==10 minutes==",
+        "items": [
+          "Open your bank app",
+          "New auto-transfer: $20",
+          "Weekly, to savings"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: $20 a week, $1,000 by week 50. Send this to the friend waiting for a raise to start saving.",
+      "text": "Rule: $20 a week = ==$1,000==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "in 50 weeks from ==$20== a week"
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "$20 a week = ==$1,000== by week 50.",
+  "cover_sub": "No budgeting app. The math in 30 seconds.",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 41.699
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T20:30:00-05:00",
+    "status": "queued"
+  }
+}
