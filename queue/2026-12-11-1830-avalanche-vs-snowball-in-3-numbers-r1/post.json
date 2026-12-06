@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "versus",
+  "hook_formula": 23,
+  "topic": "Avalanche vs snowball in 3 numbers",
+  "angle": "Card A $400 at 15% costs $5 a month, Card B $2,000 at 25% costs $42; avalanche hits B first, snowball clears A for a quick win, just pick one and start. (rewrite: previous version was weak: editor 6.8 < 7.0)",
+  "hook": "$2,000 card at 25%: ==$500== a year in interest",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "$2,000 card at 25%: ==$500== a year in interest",
+      "score": 85
+    },
+    {
+      "formula": 17,
+      "text": "Avalanche vs snowball: only one ==saves== more",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If you owe on ==two cards==, watch this",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Paying the smallest card first can cost ==more==",
+      "score": 71
+    },
+    {
+      "formula": 12,
+      "text": "\"Pay the small card first.\" Not ==always==",
+      "score": 68
+    }
+  ],
+  "caption": "$2,000 at 25% costs $500 a year in interest.\nIf nothing's paid down, that's about $42 a month on Card B and $5 on Card A. Each extra $100 on the 25% card skips about $25 a year in interest.\nSend this to the friend with two cards who always pays the small one first.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 9,
+    "numbers": 13,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the math checks out ($2,000 x 25% = $500, $400 x 15% = $60, about $42 and $5 a month, $100 x 25% = $25). But 'costs $500 a year' is only exact as simple interest. Card interest compounds, so the real figure is a bit higher. Write 'about $500 a year' in the hook and beat 1 so the claim holds.",
+      "Accuracy/usefulness: 'Gap under 3 points? Quick win.' is an invented threshold with no explanation, and nobody knows what 'quick win' refers to. It also contradicts the example, where the gap is 10 points, so the rule says avalanche while the brief says 'just pick one'. Replace with one plain rule: 'Rates 10 points apart, like 15% and 25%? Start with the higher one. Rates close? Start with the smaller balance.'",
+      "Clarity: beat 3 holds three ideas in one line (avalanche, snowball, $100 extra skips $25). Cut the line to 'Avalanche: highest rate first. Snowball: smallest balance first.' and keep the dry 'Interest doesn't care which feels better.' The $25 then sits only on the visual. Also show the other side, '$100 on Card A skips $15 a year', so the comparison is fair and the real gap ($10 a year) is honest.",
+      "Clarity: 'rate' and 'interest' are used without defining APR. Add one phrase in beat 1 or 2, such as '25% is the yearly rate the card charges you'. Beat 5 also has two actions ('pick the one you'll stick with' and 'send this'). Keep only the send line and move 'pick the one you'll stick with' to the caption.",
+      "Shareability/originality: this is the standard avalanche vs snowball explainer. Make the send reason sharper: 'Send this to the friend who pays the $400 card first because it feels good.' The flip beat's myth ('The small card always goes first') is a strawman. Use a real quote, like 'Pay the smallest card first.' Not always.",
+      "Action for today: the checklist step 'Card app: write both rates' is good. Name the screen and the time instead: 'Open your card app and write both rates down. 2 minutes.' Make the last checklist line match the final beat text word for word so the rule is saveable."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 48",
+  "beats": [
+    {
+      "line": "A $2,000 card at 25% costs $500 a year in interest if nothing's paid down. Which first?",
+      "text": "$2,000 card at 25%: ==$500== a year in interest",
+      "label": "debt math",
+      "visual": {
+        "type": "count",
+        "number": "$500",
+        "label": "a year on ==$2,000== at 25%, if nothing's paid down"
+      },
+      "cta": false
+    },
+    {
+      "line": "Card A: $400 at 15%. Card B: $2,000 at 25%. Interest a month: A $5, B $42.",
+      "text": "$5 vs ==$42== a month",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "Interest a ==month==, nothing paid down",
+        "items": [
+          [
+            "Card A: $400 at 15%",
+            "$5"
+          ],
+          [
+            "Card B: $2,000 at 25%",
+            "$42"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Avalanche pays B first. Snowball clears A, a quick win. Extra $100 on B skips $25 a year. Interest doesn't care which feels better.",
+      "text": "Rate first or ==size== first?",
+      "label": "two ways",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "avalanche",
+          "value": "Card B first",
+          "note": "$100 extra skips $25 a year"
+        },
+        "right": {
+          "label": "snowball",
+          "value": "Card A first",
+          "note": "gone fast, quick win"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your card app and write both rates. Gap under 3 points? Quick win.",
+      "text": "Know both ==rates==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Two rates, one ==rule==",
+        "items": [
+          "Card app: write both rates",
+          "Gap under 3 points? Quick win",
+          "Big gap? Lean avalanche"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Card B: $500 a year. Pick the one you'll stick with. Send this to the friend who always pays the small card first.",
+      "text": "Big gap, ==avalanche==. Small gap, snowball.",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "The small card always goes first",
+        "fact": "Card B costs $500 a year. Card A, $60.",
+        "flip_at": 1.6
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "$2,000 card at 25%: ==$500== a year in interest",
+  "cover_sub": "two cards, three numbers",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.089
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}

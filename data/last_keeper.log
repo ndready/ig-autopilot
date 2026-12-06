@@ -36,3 +36,19 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-11-1000-a-3-raise-vs-3-8-price-growth-r1 (carousel, editor 6.7, hook #real_cost (brand) + yearly stakes score 91, grade 1.1, gate pass)
+[autopilot] keeper: replaced 2026-12-11-1000-a-3-raise-vs-3-8-price-growth (editor 6.8 < 7.0) -> 2026-12-11-1000-a-3-raise-vs-3-8-price-growth-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Beat 1 line: "Two cards, $100 extra a month. Which one first?" The $100 is set up and never used. Either use it in beat 4 ("$100 extra clears the $400 card in about 4 months, minimums aside") or cut it. As written, the "about four months" claim looks invented.', 'Beat 4 and the caption never say what the two methods are. Define them in plain words the first time: "Avalanche: highest rate first. Snowball: smallest balance first." Right now a new reader has to guess which is which.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Accuracy: the $440 is the difference between what the two cards cost to hold. It is not what avalanche saves over snowball. Avalanche only saves the rate gap (10 points) on whatever extra money you point at B instead of A. Fix: either drop 'Know your $440' and 'the interest gap is $440 a year' as the payoff, or add a worked extra-payment line. Example: 'Put an extra $100 a month on B instead of A and you skip about $10 a month of interest ($100 x 10% / 12 = $0.83 a month, per $100 of extra payment)'. Check the math before you use any version of this.", "Accuracy: '$42 a month' times 12 is $504, not the $500 in the hook. Add 'about' once: 'about $42 a month, about $500 a year'. Also say once that this is simple yearly interest and ignores monthly compounding and minimum payments. For example: 'Rough math, if the balance never moves.' The hook shouldn't be longer, so put the caveat in beat 2 or the caption."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6.7) -> rewrite: ["ACCURACY ERROR in beat 3 and the caption. '$100 extra on B skips about $10 a year' is wrong. $100 at 25% is $25 a year. Even $100 at Card A's 15% is $15, so $10 matches neither card. Fix beat 3's note to '$100 extra skips $25 a year'. Fix the caption to 'Each extra $100 on the 25% card skips about $25 a year in interest.' Also swap the line in beat 3 to match.", "The hook has no baseline. '$500 a year' is only true if the balance never moves, and that caveat appears only in beat 2. Write 'A $2,000 card at 25% costs ==$500== a year in interest'. Or add a short on-screen tag 'if you pay nothing down' in beat 1."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 5 lines, 40.1s
