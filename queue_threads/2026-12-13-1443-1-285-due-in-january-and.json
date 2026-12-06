@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-13",
+  "time": "14:43",
+  "scheduled_at": "2026-12-13T14:43:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "$1,285 due in January, and it's three bills.\n\n$1,100 rent + $85 pay-in-four plan + $100 card payment = $1,285.\n\nToday's carousel puts it on one page. Send it to the friend with three 'buy now, pay later' plans open.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'BNPL buddy' uses jargon with no plain-words definition. Write 'the friend with three buy now, pay later plans open.'",
+      "The opening line is long and has no number. Lead with '$1,285 due in January.'",
+      "$1,285 has no breakdown, so the reader can't check it. Show '$1,100 rent + $85 plan + $100 card = $1,285.'"
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-13-1000-january-pile-up-checklist-list-every-pay/slide_01.jpg"
+}

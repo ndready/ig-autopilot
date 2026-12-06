@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "time": "17:33",
+  "scheduled_at": "2026-12-13T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "$1,000 isn't too small to matter.\n\nIf your bills run $2,000 a month, it covers about 2 weeks of them. That's a late paycheck without reaching for a card.\n\nOpen your bank app and see how many weeks of bills your balance covers.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Math holds: $2,000 a month is about $460 a week, so $1,000 covers about 2 weeks. But 'only 2 weeks' undercuts the myth you're flipping.",
+      "Reframe the payoff: 2 weeks of bills is the gap between a late paycheck and a card swipe.",
+      "'Myth: / Math:' reads like a template. Say it like a person."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-1733-1-000-isn-t-too-small-to.jpg",
+  "card": "$1,000 is ==not== small: 2 weeks of bills covered"
+}

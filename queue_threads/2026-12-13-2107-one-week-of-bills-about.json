@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "time": "21:07",
+  "scheduled_at": "2026-12-13T21:07:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "One week of bills: about $460.\n\nThat's if yours run $2,000 a month. In 10 weeks, $50 a week is $500, enough to cover it.\n\nOpen your bank app and add up last month's bills. What's your number?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "$2,000 x 12 / 52 is about $462, so '$460' is fine. But $50 x 10 weeks is $500, not $460. Show 'In 10 weeks, $50 a week is $500.'",
+      "The hook is long and starts with a unit, not a claim. Shorten to 'One week of bills: about $460.'",
+      "Put the assumption second: 'That's if yours run $2,000 a month.'"
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-2107-one-week-of-bills-about.jpg",
+  "card": "One week of bills: [-$460]. ==10 weeks== at $50"
+}

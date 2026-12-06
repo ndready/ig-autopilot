@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-13",
+  "time": "07:13",
+  "scheduled_at": "2026-12-13T07:13:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "Rent went up $100. Payday didn't.\n\nOn $2,800 a month, that's $1,200 a year gone from the same check.\n\nOpen your bank app and pick one spending line to cut by $100 a month.\n\nSend this to a friend whose lease renews soon.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Math is right: $100 x 12 = $1,200. But 'That's $1,200 more a year' sounds like income went up. Write 'That's $1,200 a year gone from the same check.'",
+      "Weak action: 'subtract the new rent' from what? Say 'Open your bank app and pick one spending line to cut by $100.'",
+      "Open with the contrast hook that works for us: 'Rent went up $100. Payday didn't.'"
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-0713-rent-went-up-100-payday.jpg",
+  "card": "Rent [-$100]. Payday ==$0==. That's [-$1,200] a year"
+}

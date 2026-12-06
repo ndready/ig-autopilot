@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-13",
+  "time": "13:37",
+  "scheduled_at": "2026-12-13T13:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": 17,
+  "text": "$50 a week or $200 a month?\n\n$50 x 52 weeks = $2,600 a year. $200 x 12 months = $2,400. The weekly one saves $200 more, if you keep it up.\n\nWhich would you actually stick with? Pick one and set it in your bank app today.",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "$50 every Friday",
+    "$200 on payday"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "$50 x 52 = $2,600 and $200 x 12 = $2,400 are both right, but the totals differ so the comparison isn't like for like. Frame it as 'weekly vs monthly', with the $200 gap named.",
+      "Our audience is paid monthly, so a Friday transfer is a mismatch. Mention it or lead with the monthly option.",
+      "Add a small action: 'Pick one and set it up in your bank app today.'"
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-13-1337-50-a-week-or-200-a-month.jpg",
+  "card": "$50 every ==Friday== or $200 on payday?"
+}
