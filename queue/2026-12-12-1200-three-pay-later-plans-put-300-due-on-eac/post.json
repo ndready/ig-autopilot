@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-12",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Three pay-later plans put $300 due on each date",
+  "angle": "Say a $400 coat is 4 payments of $100, and three of those plans are $300 per date, or 15% of a $2,000 monthly paycheck; rule: if you can't pay today's price in cash, wait a week.",
+  "pillar": "debt_basics",
+  "score": 76,
+  "hook_formula": 6,
+  "hook": "Three $100 pay-later plans mean ==$300== due every two weeks",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Three $100 pay-later plans mean ==$300== due every two weeks",
+      "score": 80
+    },
+    {
+      "formula": 2,
+      "text": "Stop tapping ==pay in 4== if you can't pay cash",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you've got ==three== pay-later plans, watch this",
+      "score": 70
+    },
+    {
+      "formula": 19,
+      "text": "Do this before your next ==pay in 4== tap",
+      "score": 66
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==wait== a week to buy it",
+      "score": 61
+    }
+  ],
+  "caption": "Three $100 pay-later plans mean $300 due every two weeks.\nSay a coat, boots and a gift set are $400 each, paid in 4. That's $1,200 in six weeks, or 60% of a $2,000 monthly paycheck. Rule: can't pay cash today? Wait a week.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 10,
+    "numbers": 14,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy and clarity: beat 4 says '$1,200 in six weeks. That's 60% of a month's pay.' That compares six weeks of payments to one month of pay, and it sits right after beat 3's '$600 a month is 30%'. Two percentages in a row blur the point. Either cut the 60% and write 'Four dates x $300 = $1,200. Same as your three $400 buys', or compare against six weeks of pay ($3,000, so 40%). Then keep the same figure in the caption.",
+      "Hook: 'Three $100 pay-later plans mean $300 due every two weeks' is simple addition. A tired thumb has no reason to stop. Lead with the felt stakes, e.g. 'Three pay-later plans quietly take $600 of your $2,000 a month.' Or keep the receipt idea: '3 coats, 12 payments, ==$300== due every two weeks.' Also drop 'pay in 4' from the hook options, or define it first.",
+      "Beat 1 ('Three $100 pay-later plans...') has visual null, so the first second is plain text. Show a mini receipt or a count of '3 x $100 = $300' on the cover beat so a sound-off viewer sees the idea at once.",
+      "Beat 6 mixes the rule, the $1,200 recap and the send CTA, and it has no visual. That is two actions in one beat, which the playbook says to stop. Split it: put the rule 'Can't pay cash? Wait a week' on a big-text or checklist-style card, and put the 'Send this to the friend with three plans' CTA in the caption or a final short beat. The beat 1 line already covered the $300 recap, so drop the repeated '$1,200 in six weeks'.",
+      "Beat 3 line, 'Two dates a month is $600': biweekly payments land on 2 or 3 dates a month depending on the calendar. Add 'about' or say 'two dates in a month'. Also, beats 3 (split) and 4 (bars) are both proportion visuals. Make beat 4 a count or timeline of the four dates ($300, $300, $300, $300) to add variety and show 'six weeks'.",
+      "The rule 'wait a week' has a number but no mechanism. Add a plain reason or one line of how, e.g. 'Wait a week. Still want it? Move $100 into savings first.' That keeps it a single, saveable action rather than a vague pause."
+    ]
+  },
+  "scheduled_at": "2026-12-12T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 53",
+  "beats": [
+    {
+      "line": "Three $100 pay-later plans mean $300 due every two weeks.",
+      "text": "Three $100 pay-later plans mean ==$300== due every two weeks",
+      "label": "receipt check",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Pay in 4 means four equal payments, two weeks apart. Coat, boots, gift set: $400 each, $100 a date.",
+      "text": "Three $400 buys, $300 a date",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Pay in 4, ==one date==",
+        "items": [
+          [
+            "Coat $400, 1 of 4",
+            "[-$100]"
+          ],
+          [
+            "Boots $400, 1 of 4",
+            "[-$100]"
+          ],
+          [
+            "Gift set $400, 1 of 4",
+            "[-$100]"
+          ]
+        ],
+        "total": [
+          "Due each date",
+          "[-$300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$300 a date is 15% of a $2,000 monthly paycheck. Two dates a month is $600, or 30%.",
+      "text": "$600 a month is ==30%== of pay",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,000== monthly paycheck",
+        "items": [
+          [
+            "Pay-later dates",
+            "$600"
+          ],
+          [
+            "Everything else",
+            "$1,400"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Four dates of $300 is $1,200 in six weeks. That's 60% of a month's pay.",
+      "text": "4 dates x $300 = ==$1,200==",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Six weeks of ==pay later==",
+        "items": [
+          [
+            "Pay-later total",
+            "$1,200"
+          ],
+          [
+            "One month's pay",
+            "$2,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open your pay-later app and write down the next due date and amount.",
+      "text": "Open the app. ==Write== it down.",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your pay-later app",
+          "Find the next due date",
+          "Write down the amount"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,200 in six weeks. Can't pay cash? Wait a week. Send this to the friend with three plans.",
+      "text": "Can't pay cash? ==Wait== a week",
+      "label": "remember",
+      "visual": null,
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Three $100 pay-later plans mean ==$300== due every two weeks",
+  "cover_sub": "the math in 30 seconds",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 39.139
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T14:00:00-05:00",
+    "status": "queued"
+  }
+}
