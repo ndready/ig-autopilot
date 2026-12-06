@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-13",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Permission to enjoy money: the $15 your parents called a waste",
+  "angle": "Say you've got $85 left this week: $15 treat plus $70 saved is $1,050 in 15 weeks, so planned fun doesn't break the plan (hypothetical); action: open your bank app and set a $70 transfer.",
+  "pillar": "guilt_free",
+  "score": 78,
+  "hook_formula": 20,
+  "hook": "Allowed: a ==$15== treat every week",
+  "style": "versus",
+  "source": "reddit",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Allowed: a ==$15== treat every week",
+      "score": 86
+    },
+    {
+      "formula": 17,
+      "text": "Treat vs no treat: ==3 weeks== apart",
+      "score": 76
+    },
+    {
+      "formula": 22,
+      "text": "Skipping the treat isn't the plan. ==Planning== it is",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"A $15 weekly treat is a ==waste==.\" Check the math",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If $15 a week makes you ==guilty==, watch this",
+      "score": 66
+    }
+  ],
+  "caption": "Allowed: a $15 treat every week.\nSay you've got $85 left each week. $15 treat plus $70 saved is $1,050 in 15 weeks, and $3,640 a year. Hypothetical numbers.\nPaid monthly? Set about $303 on payday instead.\nSend this to the friend who says $15 is a waste.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 6,
+    "numbers": 13,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 9
+    },
+    "notes": [
+      "Hook \"Allowed: a ==$15== treat every week\" is calm and clear but has no tension. The brief's parents angle is what makes it feel personal, and it only shows up in the voiceover. Try \"Your parents called $15 a waste. It's 3 weeks.\" That puts the contrast and the open loop on the cover. Keep the parents line on screen for the first beat.",
+      "Stakes are soft. The treat's own cost is never stated as a yearly figure. Add a line like \"$15 a week is $780 a year\" so the reader feels what they're being 'allowed'. The payoff then becomes: $780 on the treat, and you still save $3,640 in the same year.",
+      "Beat 3 voiceover has two numbers and two timeframes: \"$70 a week is $1,050 in 15 weeks. Keep going: $3,640 a year\". The playbook says one idea per beat. Cut \"Keep going: $3,640 a year\" here and save it for the final beat, so it lands as the payoff.",
+      "Beat 4 line \"Keep it: 15.\" has no unit, so a sound-off or half-listening viewer may not follow it. Write \"Keep it: 15 weeks.\" Also, $85 x 12 is $1,020, so say \"about 12 weeks\" or \"$1,000 in 12 weeks\" with a note that it's rounded.",
+      "Beat 5 \"Guilt rarely keeps anyone on a budget\" is an unsupported claim, and \"Every dollar gets a job\" (beat 2) is a stock phrase. Replace the first with a plain example, for instance \"Say you skip it for 3 weeks, then blow $60 on a bad Saturday. A planned $15 beats that.\" Replace the second with \"$85 left. Split it first.\" Also, the audience is paid monthly. Move \"Paid monthly? Set about $303 on payday\" from the caption into the last beat's checklist, so the one action fits how they actually get paid.",
+      "The word \"hypothetical\" appears only in the caption. Put a small label like \"Example: $85 left\" on the split visual so a sound-off viewer knows these aren't your results."
+    ]
+  },
+  "scheduled_at": "2026-12-13T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 59",
+  "beats": [
+    {
+      "line": "You're allowed a $15 treat every week. The one your parents called a waste.",
+      "text": "Allowed: a ==$15== treat every week",
+      "label": "permission",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$15== treat, every week",
+        "items": [
+          [
+            "Iced coffee",
+            "[-$6]"
+          ],
+          [
+            "Pastry",
+            "[-$4]"
+          ],
+          [
+            "Fries and a shake",
+            "[-$5]"
+          ]
+        ],
+        "total": [
+          "Per week",
+          "[-$15]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you've got $85 left each week. $15 is the treat. $70 goes to savings.",
+      "text": "Every dollar gets a job",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$85== left each week",
+        "items": [
+          [
+            "Treat",
+            "$15"
+          ],
+          [
+            "Savings",
+            "$70"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$70 a week is $1,050 in 15 weeks. Keep going: $3,640 a year, treat included.",
+      "text": "$1,050 saved, treat included",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,050",
+        "label": "saved at ==$70== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Skip the treat: $1,000 in 12 weeks. Keep it: 15. Three weeks is the whole cost.",
+      "text": "The treat costs 3 weeks",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no treat",
+          "value": "12 weeks",
+          "note": "$85 a week, no fun"
+        },
+        "right": {
+          "label": "$15 treat",
+          "value": "15 weeks",
+          "note": "$70 a week, plus fun"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Guilt rarely keeps anyone on a budget. A treat you planned does.",
+      "text": "Planned fun keeps you on track",
+      "label": "myth check",
+      "visual": {
+        "type": "flip",
+        "myth": "Guilt keeps you on budget",
+        "fact": "A planned treat keeps you on it",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and set a $70 weekly transfer. That's $3,640 a year, treat included.",
+      "text": "$3,640 a year, treat included",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Open your bank app",
+          "Set a $70 weekly transfer",
+          "Spend the $15, guilt-free"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Allowed: a ==$15== treat every week",
+  "cover_sub": "the math in 30 seconds",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 36.557
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T14:00:00-05:00",
+    "status": "queued"
+  }
+}

@@ -31,3 +31,17 @@
 [autopilot] generate: editor 7.3 (best 7.3) -> rewrite: ['Accuracy: the math checks out ($150 + $1,100 + $35 = $1,285, and $2,400 - $1,285 = $1,115). But the CTA and caption say "four payments of $37" while slide 3 shows $37.50, and 4 x $37 is $148. Change both to "four payments of $37.50", or use a round example like 4 x $40 = $160 and update every total.', 'Slide 5 says "Left over $1,115", which makes it sound like free money. Change the label to "Left before groceries" (or "Left for groceries, power, phone"). That matches the brief and keeps the stakes honest.']
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-13-1000-january-pile-up-checklist-list-every-pay (carousel, editor 7.3, hook #6 score 83, grade 2.2, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.3 (best 7.3) -> rewrite: ["Weekly vs one-time is unclear. The hook and beat 1 voice line say 'Say you've got $85 left' with no timing, and 'this week' only shows up in the beat 2 visual. A sound-off viewer may read the $15 as a one-off. Change the line to 'Say you've got $85 left each week.' Then make the cover read 'Allowed: a $15 treat every week' or add a small 'per week' tag.", "Stakes are soft. '3 weeks' is a small gap. Add a baseline the reader can feel, e.g. in beat 3 or the caption: '$70 a week is $3,640 a year, treat included.' Check that 52 x $70 = $3,640 before using it. Keep it as a hypothetical."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.4 (best 7.4) -> rewrite: ['Hook "Allowed: a ==$15== treat every week" is calm and clear but has no tension. The brief\'s parents angle is what makes it feel personal, and it only shows up in the voiceover. Try "Your parents called $15 a waste. It\'s 3 weeks." That puts the contrast and the open loop on the cover. Keep the parents line on screen for the first beat.', 'Stakes are soft. The treat\'s own cost is never stated as a yearly figure. Add a line like "$15 a week is $780 a year" so the reader feels what they\'re being \'allowed\'. The payoff then becomes: $780 on the treat, and you still save $3,640 in the same year.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 7.4) -> rewrite: ["Accuracy, the '3 weeks' claim: the draft compares $1,000 in 12 weeks at $85 a week (really $1,020) with $1,050 in 15 weeks at $70 a week. Those are different targets. At $1,050 the no-treat route takes 13 weeks, so the gap is 2 weeks, not 3. Pick one goal and use it everywhere. For a $1,000 goal: '$85 a week = 12 weeks. $70 a week = 15 weeks (14.3, rounded up).' Then change the count beat to '$1,000 saved in 15 weeks' and drop the $1,050.", "Hook, 'Your parents called $15 a waste. It's 3 weeks.': a tired thumb can't tell what 'It's 3 weeks' means, because there's no unit or baseline. Try 'Your parents' $15 treat costs you 3 weeks. Worth it?' Or, to keep the hook concrete and clear, use 'The $15 your parents called a waste costs 3 weeks.' Then pay it off in beat 4."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[0;93m2026-12-06 13:15:06.512563560 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 6 lines, 36.6s
