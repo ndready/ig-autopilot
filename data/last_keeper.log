@@ -116,3 +116,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 6 lines, 41.7s
+[autopilot] generate: 2026-12-12-1830-0-to-1-000-in-50-weeks-at-20-a-week-no-a (reel, editor 7.4, hook #13 score 85, grade 0.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (1): ['Hook needs a number or a contrast (but/not/never/nobody/stop/instead...).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: '47%, up 13 points' has no baseline or date. Beat 3 should say 'up 13 points from the year before' only if the source says so. Name the survey year in the caption and beat 2 ('A 2025 LendingTree survey') or drop the 'up 13' claim. Also 'BNPL users paid late' needs 'at least once' so the 47% isn't read as 47% of all payments.", "Stakes: the $75 across three plans is small and never tied to a cost of paying late. Add one line with a real consequence, such as 'Miss one $30 payment and a $7 late fee is 23% of it.' Only use a fee figure you can source, or word it as hypothetical ('Say a plan charges a $7 late fee'). Otherwise the number feels trivial."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.6) -> rewrite: ["Accuracy/specificity: '47% paid late at least once' has no time window or survey year. Name them in beat 2, the reveal and the caption (for example 'in the past year, LendingTree 2024'), but only if the brief's source supports it. If it doesn't, cut the window and say 'in one LendingTree survey'. Also bring back the brief's '+13 points' in the reveal beat: '47% paid late, up 13 points'. It's the surprising gap and it's missing.", "Stakes: a $7 fee on $30 ('23 percent extra') feels trivial and the percent is confusing. Show what the slip costs over time, for example 'Say $7 a fee on 3 late plans a month: $21 a month, $252 a year', and put that total on the receipt and in the caption. Keep it labelled as an example."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.6) -> rewrite: ["Hook 'Nobody plans to pay late. Guess how many did.' has no number on screen and 'did' is vague. Write 'Guess how many ==pay-later== users paid late: 20%, 35% or 47%?' so the cover shows the quiz and a sound-off viewer gets the stakes in one second.", "Beat 2 says 'up 13 points' with no baseline or timeframe, which the playbook says to stop doing. Add the year and what it's up from, e.g. 'up from 34% the year before'. Also check the 47% and 13-point figures against the actual LendingTree release and name its year in the caption. If you can't confirm them, soften the claim."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 34.2s

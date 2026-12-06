@@ -1,51 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "No number anywhere. Add 'Say your app wants 15 minutes a day. That's 105 minutes a week.'",
-      "'attention you don't have on a Tuesday night' is a nice line. Keep it.",
-      "No action. Add 'Open the app and cut it down to 3 categories: bills, saving, fun.'",
-      "'Budgeting apps don't fail...' is a blanket claim. Frame it as 'Say yours wants...' to stay hypothetical.",
-      "Add a send line: 'the friend who quit their app in week 2.'"
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Lead with the yearly total: '$200 a month is $2,400 a year.' Right now it's missing.",
-      "'$46 every week' is about $2,392 a year, so keep the 'about'. Don't call the two plans exactly equal.",
-      "No action. Add 'Open your bank app and set up the one you'd stick with.'",
-      "'Same goal. Which one sticks?' is fine. 'Same goal, different rhythm' reads more naturally."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 4.4,
-    "pass": false,
-    "notes": [
-      "'Budgeting apps. How did it go?' has no number or stake. Add 'Say a budgeting app costs $10 a month. That's $120 a year.'",
-      "Only two options. Add 'Never tried one' so everyone can vote.",
-      "Add one small action: 'Check your card statement for it.'",
-      "This is a good audience-pain poll (people tried apps and quit), so keep the topic."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "'One extra point of interest' is jargon. Write 'One extra percent costs $300 a year on $30,000.'",
-      "$300 is only the first-year figure, since the balance shrinks as you pay. Say 'about $300 in year one.'",
-      "Define 'rate' the first time: 'your interest rate (the % you pay to borrow).'",
-      "Add a send line: 'the friend who never checks the rate.'"
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.1,
     "pass": false,
     "notes": [
@@ -3518,6 +3473,54 @@
       "Pay-cycle gap: the audience is paid monthly and often broke before payday, but the reel only talks about a weekly transfer. The $87 a month fix is in the caption only. Put one short line in beat 5, such as 'Paid monthly? Set $87 on payday instead', as a plain-text note. Keep the checklist to one action: weekly $20.",
       "Beat 3 is the hardest to follow. 'Say 10 weeks leave nothing. That's $800.' doesn't show the math. Write '40 weeks x $20 = $800' and then '50 weeks x $20 = $1,000'. The bar label 'What's left (10 empty weeks)' is too long for the screen, so shorten it to 'Saved what's left' with a '40 weeks' note.",
       "Stakes: $1,000 is the promise, but the felt gap is the $600 repair. Tie the ending back to it: 'Week 30 is $600. Your repair fund.' ($20 x 30 = $600). That pays off beat 2 and makes the rule memorable. The 'Ten minutes, tops' line should read 'Under 10 minutes' to match the checklist title."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: '47%, up 13 points' has no baseline or date. Beat 3 should say 'up 13 points from the year before' only if the source says so. Name the survey year in the caption and beat 2 ('A 2025 LendingTree survey') or drop the 'up 13' claim. Also 'BNPL users paid late' needs 'at least once' so the 47% isn't read as 47% of all payments.",
+      "Stakes: the $75 across three plans is small and never tied to a cost of paying late. Add one line with a real consequence, such as 'Miss one $30 payment and a $7 late fee is 23% of it.' Only use a fee figure you can source, or word it as hypothetical ('Say a plan charges a $7 late fee'). Otherwise the number feels trivial.",
+      "Specificity: the receipt scene lists three plans but gives no due dates, even though the line says 'different due dates'. Show them, e.g. 'Jacket plan, $20, due the 3rd', 'Boots plan, $30, due the 12th', 'Gift plan, $25, due the 21st'. A sound-off viewer then sees why memory fails.",
+      "Playbook: the habit beat stacks three actions in the checklist (open each app, list every due date, write each amount) and the voice line adds 'Ten minutes'. Cut to one action. Voice: 'Tonight, open your BNPL apps and list every due date on one page.' Checklist: 'Open each app' / 'Copy date + amount'. Name the screen as the playbook asks.",
+      "Hook and shareability: 'Guess: 20%, 35% or 47% paid BNPL late' is fine, but 'BNPL' is jargon on the cover and is only defined in beat 2. Try 'Guess: how many pay-later users paid late? 20, 35 or 47%'. The send line is good. Add a saveable rule with a number, such as 'Rule: every due date on one page, checked on the 1st and 15th.' Also consider a 3-word comment prompt in the caption: 'Which did you guess?'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Accuracy/specificity: '47% paid late at least once' has no time window or survey year. Name them in beat 2, the reveal and the caption (for example 'in the past year, LendingTree 2024'), but only if the brief's source supports it. If it doesn't, cut the window and say 'in one LendingTree survey'. Also bring back the brief's '+13 points' in the reveal beat: '47% paid late, up 13 points'. It's the surprising gap and it's missing.",
+      "Stakes: a $7 fee on $30 ('23 percent extra') feels trivial and the percent is confusing. Show what the slip costs over time, for example 'Say $7 a fee on 3 late plans a month: $21 a month, $252 a year', and put that total on the receipt and in the caption. Keep it labelled as an example.",
+      "One action per beat: the habit is split between 'list every due date tonight', 'check on the 1st and 15th' and the brief's 'night before payday'. Pick one. Use the brief's: 'The night before payday, open each app and list every due date on one page.' Then change the rule beat to a numeric rule like 'Rule: 3 apps, 3 dates, 1 page, night before payday', and drop the '1st and 15th' text.",
+      "Beats 1 and 2 repeat the same question, so the first 8 seconds are slow. Merge them: beat 1 is the hook plus the quiz visual, and beat 2 goes straight to the 47% reveal. Beat 1 currently has no visual and is text only. Also trim beat 4's voiceover, which crams three dates, a fee and a percent into one line. Say only the dates and amounts that show on the receipt: 'Jacket $20 on the 3rd. Boots $30 on the 12th. Gift $25 on the 21st.' The spoken line currently names only the boots' amount.",
+      "Voice and shareability: the draft has no dry-humour line and the send line is generic. Add one calm line, such as 'Your memory is not a payment system.' Make the send line specific: 'Send this to the friend who says \"I never miss a payment\" with three pay-later apps.' Define 'buy-now-pay-later' once in plain words ('split a purchase into payments') in beat 2."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Hook 'Nobody plans to pay late. Guess how many did.' has no number on screen and 'did' is vague. Write 'Guess how many ==pay-later== users paid late: 20%, 35% or 47%?' so the cover shows the quiz and a sound-off viewer gets the stakes in one second.",
+      "Beat 2 says 'up 13 points' with no baseline or timeframe, which the playbook says to stop doing. Add the year and what it's up from, e.g. 'up from 34% the year before'. Also check the 47% and 13-point figures against the actual LendingTree release and name its year in the caption. If you can't confirm them, soften the claim.",
+      "Beats 3 and 4 are both receipt visuals back to back, which breaks the 'no same layout twice in a row' rule. Make beat 4 a big_number or count ('$252 a year') and keep the receipt for the due dates. Also, 'One month [-$21]' sits inside the items list, so move it out and let the total be '$252 a year'.",
+      "The $252 stakes are modest and rest on a stretch: a $7 fee on all three plans every month. Say 'Say you're late on all 3 once a month' on screen and in the voice line. Or reframe around the $75 of installments you could miss each month. Don't imply that late fees are typical.",
+      "The final beat does two jobs, a rule and a send line, and the rule is oddly specific: 'Rule: 3 apps, 3 dates, 1 page'. Change the rule to something people can reuse, like 'List every due date the night before payday'. Start the habit beat with a under-10-minute action that names the screen: 'Tonight, open each pay-later app and write down the due date'. Simplify the send line to 'Send this to the friend with three pay-later apps who says \"I never miss a payment\"'. Add the 'Follow for one money page a day' line to the caption, which is missing."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Accuracy: 'up from thirty-four in 2022' adds a year the brief doesn't give. 47 minus 13 is 34, so the numbers agree, but the year and the survey's time frame are unverified. Either confirm the year against the LendingTree release or write 'up 13 points from the last survey'. Keep the caption and the voice line identical.",
+      "Hook and baseline: '20%, 35% or 47%?' doesn't say 47% of what. Beat 2 should read 'of pay-later users paid late at least once' (add the period only if the survey states one). Playbook: no hook number without a unit or baseline.",
+      "One action per beat: beat 5 says 'Tonight, open each app, write down the date'. The final beat then says 'night before payday: list every date', and also asks for a send. That's two timings and two actions. Make beat 5 the one-time setup ('Tonight: write every due date on one page') and the final beat the rule ('Night before payday, check that page'). Move the 'send this to the friend...' line to the caption or a short separate cta beat.",
+      "Visual mismatch: the last beat's text is 'Night before payday: list every due date' but the visual is a 47% count, which repeats beat 2 and a count layout already used in beat 4. Swap it for a simple 'Payday - 1 night: list every due date' checklist or a calendar-style visual. A sound-off viewer should see the rule, not the stat again.",
+      "Stakes: $252 a year assumes all three plans are late every month, which is the worst case, and the fee varies by lender. Keep the 'example' label. Consider adding a line like 'Even one $7 fee a month is $84 a year' so the number feels realistic, not extreme. 'Memory's no payment system' is a good dry line, so keep it."
     ]
   }
 ]

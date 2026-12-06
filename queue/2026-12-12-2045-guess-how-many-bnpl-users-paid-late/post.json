@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-12",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Guess how many BNPL users paid late",
+  "angle": "Quiz with options 20%, 35% and 47%; reveal 47%, up 13 points per a LendingTree survey, then one habit: list every installment date the night before payday.",
+  "pillar": "debt_basics",
+  "score": 74,
+  "hook_formula": 23,
+  "hook": "==Pay-later== users paid late: 20%, 35% or 47%?",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "==Pay-later== users paid late: 20%, 35% or 47%?",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"I never miss a payment.\" Check the ==math==",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you've got ==3== pay-later plans, watch this",
+      "score": 70
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone with ==3== pay-later apps",
+      "score": 64
+    },
+    {
+      "formula": 2,
+      "text": "Stop trusting your memory for ==due dates==",
+      "score": 58
+    }
+  ],
+  "caption": "Pay-later users paid late: 20%, 35% or 47%?\nA LendingTree survey found 47% paid late, up from 34% in 2022. Say you're late on all 3 plans once a month with a $7 fee each: $252 a year. Fees vary, so that's an example. One habit: list every due date the night before payday.\nSend this to the friend with three pay-later apps who says \"I never miss.\"\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: 'up from thirty-four in 2022' adds a year the brief doesn't give. 47 minus 13 is 34, so the numbers agree, but the year and the survey's time frame are unverified. Either confirm the year against the LendingTree release or write 'up 13 points from the last survey'. Keep the caption and the voice line identical.",
+      "Hook and baseline: '20%, 35% or 47%?' doesn't say 47% of what. Beat 2 should read 'of pay-later users paid late at least once' (add the period only if the survey states one). Playbook: no hook number without a unit or baseline.",
+      "One action per beat: beat 5 says 'Tonight, open each app, write down the date'. The final beat then says 'night before payday: list every date', and also asks for a send. That's two timings and two actions. Make beat 5 the one-time setup ('Tonight: write every due date on one page') and the final beat the rule ('Night before payday, check that page'). Move the 'send this to the friend...' line to the caption or a short separate cta beat.",
+      "Visual mismatch: the last beat's text is 'Night before payday: list every due date' but the visual is a 47% count, which repeats beat 2 and a count layout already used in beat 4. Swap it for a simple 'Payday - 1 night: list every due date' checklist or a calendar-style visual. A sound-off viewer should see the rule, not the stat again.",
+      "Stakes: $252 a year assumes all three plans are late every month, which is the worst case, and the fee varies by lender. Keep the 'example' label. Consider adding a line like 'Even one $7 fee a month is $84 a year' so the number feels realistic, not extreme. 'Memory's no payment system' is a good dry line, so keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-12T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "lime",
+  "page": "page 56",
+  "beats": [
+    {
+      "line": "Guess how many pay-later users paid late. Twenty, thirty-five, or forty-seven percent?",
+      "text": "==Pay-later== users paid late: 20%, 35% or 47%?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "How many pay-later users paid late?",
+        "options": [
+          "20%",
+          "35%",
+          "47%"
+        ],
+        "answer": "47%"
+      },
+      "cta": false
+    },
+    {
+      "line": "Forty-seven percent, says a LendingTree survey. Up from thirty-four in 2022.",
+      "text": "==47%== paid late, up from 34%",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "How many pay-later users paid late?",
+        "options": [
+          "20%",
+          "35%",
+          "47%"
+        ],
+        "answer": "47%"
+      },
+      "cta": false
+    },
+    {
+      "line": "Jacket, twenty on the 3rd. Boots, thirty on the 12th. Gift, twenty-five on the 21st. Memory's no payment system.",
+      "text": "Three plans, three due dates",
+      "label": "the scene",
+      "visual": {
+        "type": "receipt",
+        "title": "Three ==plans==, three due dates",
+        "items": [
+          [
+            "Jacket, due the 3rd",
+            "[-$20]"
+          ],
+          [
+            "Boots, due the 12th",
+            "[-$30]"
+          ],
+          [
+            "Gift, due the 21st",
+            "[-$25]"
+          ]
+        ],
+        "total": [
+          "Due this month",
+          "[-$75]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say you're late on all three, once a month. Seven dollars each. That's two hundred fifty-two a year.",
+      "text": "Say you're late on all 3 monthly",
+      "label": "the cost",
+      "visual": {
+        "type": "count",
+        "number": "$252",
+        "label": "a year at ==$7== a fee, all 3 late monthly (example)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open each pay-later app. Write down the due date.",
+      "text": "Tonight: open each app, write dates",
+      "label": "the habit",
+      "visual": {
+        "type": "checklist",
+        "title": "Tonight, ==10 minutes==",
+        "items": [
+          "Open each pay-later app",
+          "Find the next due date",
+          "Write it on one page"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "List every due date the night before payday. Send this to the friend with three pay-later apps who says 'I never miss.'",
+      "text": "Night before payday: list every due date",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "47%",
+        "label": "of pay-later users paid ==late=="
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "==Pay-later== users paid late: 20%, 35% or 47%?",
+  "cover_sub": "most people guess wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 34.232
+  }
+}
