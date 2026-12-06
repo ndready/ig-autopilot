@@ -81,7 +81,7 @@
     ]
   },
   "scheduled_at": "2026-12-05T20:45:00-05:00",
-  "status": "queued",
+  "status": "published",
   "attempts": 0,
   "design": "onepage.habits",
   "ground": "paper",
@@ -228,5 +228,12 @@
   "voice": {
     "voice": "af_heart",
     "duration": 48.452
+  },
+  "trial_fallback": "17841411891304923/media: Application does not have permission for this action (code 10)",
+  "published": {
+    "id": "18116928938606551",
+    "permalink": "https://www.instagram.com/reel/DglvM4LzAG-/",
+    "trial": false,
+    "at": "2026-12-05T21:04:34.763225-05:00"
   }
 }
