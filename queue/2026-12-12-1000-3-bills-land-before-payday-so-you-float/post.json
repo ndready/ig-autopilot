@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-12",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "3 bills land before payday, so you float $270 for 12 days",
+  "angle": "Say you're paid on the 15th and phone $120, internet $90 and insurance $60 are due on the 3rd to 12th, so list them and move the dates after payday tonight.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": 3,
+  "hook": "Nobody tells you ==$270== of bills land before payday",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==$270== of bills land before payday",
+      "score": 86
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Broke by the 20th? Your ==due dates== are the problem.",
+      "score": 72
+    },
+    {
+      "formula": "19 The Deadline",
+      "text": "Do this tonight or pay ==$270== early again next month",
+      "score": 70
+    },
+    {
+      "formula": "7 Wrong Way, Right Way",
+      "text": "Wrong: bills before payday. Right: bills ==after== it.",
+      "score": 66
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"I overspend.\" No, your ==bills== are early.",
+      "score": 62
+    }
+  ],
+  "caption": "Nobody tells you $270 of bills land before payday.\nSay you're paid on the 15th. Phone $120, internet $90 and insurance $60 are due by the 12th. That's $270 out early, every month. Move the dates after payday.\nSend this to the friend who gets paid on the 15th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 7.3,
+    "hook_words": 9,
+    "numbers": 38,
+    "humanizer": 89,
+    "fails": [
+      "Reading level is grade 7.3; rewrite in shorter sentences and plainer words (grade 6 or lower)."
+    ]
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 5 big number: \"$3,240 of bills paid early every year\" / \"Same bills, bad timing.\" The $270 is a timing shift, not an extra cost, so $3,240 reads like money lost. Say what it really is: \"$270 a month comes out before your pay lands. That's $3,240 a year of your cushion going to bills early.\" Or re-label it \"$270 less cushion every month.\" Don't let the number imply a fee.",
+      "Slide 4: \"Your first bill hits 12 days before payday\" and the brief's \"float $270 for 12 days\" don't match. Only the phone ($120) is 12 days early. Internet is 7 days early and insurance 3. Write: \"Phone lands 12 days early, internet 7, insurance 3.\" That's more accurate and more vivid. Also define \"early\" once: \"before the paycheck that covers it.\"",
+      "Slide 7 checklist order is wrong. \"Ask each to move its date\" comes before \"Pick a day after payday.\" Reorder: 1 Open your bank app, 2 List bills due before the 15th, 3 Pick a day 2 days after payday, 4 Ask each to move it. Add the one caveat that matters, either on slide 8 or in the caption: \"Some providers charge a fee or won't move a date. Ask first.\"",
+      "Slides 3, 4 and 8 all list the same three bills with the same numbers, so the deck feels padded. Cut the bars slide or turn slide 4 into a single line that adds them up, or make slide 4 a timeline of days early (12, 7, 3). Slide 2 is text only and repeats the cover. Merge it into the bars slide so the visuals vary and the deck is tighter.",
+      "Cover and caption: the sub \"Say you're paid on the 15th.\" doesn't say who it's for, and the hook has no baseline. Try sub \"For anyone paid monthly on the 15th\" and test the playbook's yearly-cost hook: \"$270 of bills hit before payday. That's $3,240 a year.\" The caption also needs the standard close, \"Follow for one money page a day,\" and an easy 3-word comment prompt such as \"What day are you paid?\""
+    ]
+  },
+  "scheduled_at": "2026-12-12T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 52",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Nobody tells you ==$270== of bills land before payday",
+      "sub": "Say you're paid on the 15th.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Bills don't wait for payday",
+      "body": "Say you're paid on the 15th. Three bills are due on the 3rd, 8th and 12th."
+    },
+    {
+      "template": "bars",
+      "title": "Bills due ==before== the 15th",
+      "items": [
+        [
+          "Phone, 3rd",
+          "$120"
+        ],
+        [
+          "Internet, 8th",
+          "$90"
+        ],
+        [
+          "Insurance, 12th",
+          "$60"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "You pay $270 early",
+      "body": "Your first bill hits 12 days before payday.",
+      "math": [
+        "Phone [-$120]",
+        "Internet [-$90]",
+        "Insurance [-$60]",
+        "= [-$270] before the 15th"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$3,240",
+      "title": "of bills paid early every year",
+      "body": "$270 x 12 months. Same bills, bad timing."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "today",
+        "value": "$270",
+        "note": "out before payday"
+      },
+      "right": {
+        "label": "if moved",
+        "value": "$0",
+        "note": "all due after payday"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Open your bank app",
+        "List bills due before the 15th",
+        "Ask each to move its date",
+        "Pick a day after payday"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Move the dates after payday",
+      "rows": [
+        [
+          "Phone: 3rd to 17th",
+          "[-$120]"
+        ],
+        [
+          "Internet: 8th to 17th",
+          "[-$90]"
+        ],
+        [
+          "Insurance: 12th to 17th",
+          "[-$60]"
+        ]
+      ],
+      "total": [
+        "Due after payday",
+        "[-$270]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who gets paid on the 15th",
+      "body": "Rule: pick a due date 2 days after payday. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel for onepage.habits. Example: phone $120, internet $90 and insurance $60 are due on the 3rd, 8th and 12th, before a payday on the 15th. That's $270 paid early each month, or $3,240 a year. Slides show a bar chart, a today vs moved comparison, a do-this-tonight checklist to ask for new due dates, and a table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T12:00:00-05:00",
+    "status": "queued"
+  }
+}
