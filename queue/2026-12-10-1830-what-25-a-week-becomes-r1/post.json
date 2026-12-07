@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-10",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "growth",
+  "hook_formula": "Named scene + one number",
+  "topic": "What $25 a week becomes",
+  "angle": "Say $25 a week: $1,300 a year, $6,500 in 5 years with no interest counted. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Your $25 Friday order is ==$1,300== a year.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "Named scene + one number",
+      "text": "Your $25 Friday order is ==$1,300== a year.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission / belief flip",
+      "text": "Saving $25 a week feels ==pointless==. That's the trap.",
+      "score": 80
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "==$25 a week== isn't small. Forty Fridays says so.",
+      "score": 70
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for anyone who says ==it's only $25==.",
+      "score": 66
+    },
+    {
+      "formula": "13 Before And After",
+      "text": "$0 to ==$1,000== in 40 weeks on $25 a week.",
+      "score": 62
+    }
+  ],
+  "caption": "Your $25 Friday order is $1,300 a year.\nMove that $25 to savings first, every week, and you hit your first $1,000 in 40 weeks. Five years is $6,500, before any interest. Takeout's fine.\nSend this to the friend who says it's only $25.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.3,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 74,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Too many numbers for one idea. The reel carries $1,300, $1,000 and $6,500, and the brief wanted one number that matters. Pick $1,300 a year as the single hero. Drop the $325/$650 checkpoints from the growth visual and cut the 40-week and 5-year beat, or reduce it to one line.",
+      "Beat 1 and beat 2 both land on $1,300, so the reel repeats itself. Make beat 2 the turn instead: show the $1,300 as 52 Fridays stacking up, or put the Friday order and the Friday transfer side by side. Move the versus visual up and let the math line be the payoff.",
+      "The ending doesn't loop back to the hook. 'Forty Fridays is your first thousand. Five years is sixty-five hundred.' leaves the Friday order behind. Close on the hook's scene, for example: 'Same Friday. Same $25. Your first thousand by October.' The on-screen rule can then be 'Pay savings first.' The 'Wk 40 = $1,000' point still works as a quick stat.",
+      "Stakes and bite are mild. $1,300 a year is real but not startling, and $6,500 only shows up at the end. Either put one bigger frame on the cover, like '$6,500 in 5 years', or sharpen the claim. Try 'It's not just $25. It's a $1,300 habit.' This is also a bland-correct lesson, so add a line a viewer could push back on.",
+      "'Takeout's fine. Just send twenty-five to savings first' and 'Same $25' read as if the reader both orders food and saves, which is $50. Be clear where the $25 comes from. Say 'Order less, or move the $25 first.' The caption 'Send this to the friend who says it's only $25' is the overused send template. Use a more specific line, or a 3-word comment question like 'What's your Friday?'"
+    ]
+  },
+  "scheduled_at": "2026-12-10T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 42",
+  "beats": [
+    {
+      "line": "Your twenty-five dollar Friday order costs thirteen hundred a year.",
+      "text": "Your $25 Friday order is ==$1,300== a year.",
+      "label": "the Friday order",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "a year of ==$25== Fridays"
+      },
+      "cta": false
+    },
+    {
+      "line": "Twenty-five times fifty-two. That's thirteen hundred dollars.",
+      "text": "$25 x 52 = ==$1,300==",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "$25 a week, ==no interest==",
+        "items": [
+          [
+            "Wk 13",
+            "$325"
+          ],
+          [
+            "Wk 26",
+            "$650"
+          ],
+          [
+            "Wk 40",
+            "$1,000"
+          ],
+          [
+            "Wk 52",
+            "$1,300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Takeout's fine. Just send twenty-five to savings first. Every week.",
+      "text": "Same $25. ==Your== call.",
+      "label": "the choice",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Friday order",
+          "value": "$25",
+          "note": "gone by Saturday"
+        },
+        "right": {
+          "label": "Friday transfer",
+          "value": "$25",
+          "note": "adds up to $1,300"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Forty Fridays is your first thousand. Five years is sixty-five hundred.",
+      "text": "$1,000 in ==40 Fridays==",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Not ==pointless==",
+        "items": [
+          [
+            "40 weeks",
+            "$1,000"
+          ],
+          [
+            "5 years",
+            "$6,500"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "what it becomes",
+  "cover_text": "Your $25 Friday order is ==$1,300== a year.",
+  "cover_sub": "bigger than you'd guess",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.739
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T20:30:00-05:00",
+    "status": "queued"
+  }
+}
