@@ -83,7 +83,7 @@
     ]
   },
   "scheduled_at": "2026-12-10T09:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -145,5 +145,6 @@
     "voice": "af_heart",
     "duration": 19.323
   },
-  "regen_tries": 2
+  "regen_tries": 2,
+  "cancelled_reason": "replaced (topic too small)"
 }
