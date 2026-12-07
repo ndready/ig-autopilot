@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-09",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "Fed rate move vs the APR you already pay",
+  "angle": "Work $5,000 at 20% APR: a quarter-point rise adds $12.50 a year, the 20% already costs $1,000, so aim your first spare $100 at the card. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Your card charges ==$83== a month. The Fed adds $1.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your card charges ==$83== a month. The Fed adds $1.",
+      "score": 86
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your ==card== costs more than the Fed",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==ignore== the Fed headline.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If you carry a balance, ==skip== the Fed news",
+      "score": 68
+    },
+    {
+      "formula": 17,
+      "text": "Fed hike vs your 20% card: the ==monthly== math",
+      "score": 66
+    }
+  ],
+  "caption": "Your card charges $83 a month. A Fed hike adds $1.\nOn a $5,000 balance at 20%, a small hike adds $12.50 a year. The interest already costs about $1,000 if the balance sits all year. $100 moved to the card on payday saves about $20 a year.\nSend this to the friend who's watching rate news but carrying a balance.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 10,
+    "numbers": 6,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your card charges $83 a month. The Fed adds $1.' names a thing they own, but it's a bare number contrast with no feeling, and 'the Fed' makes a tired thumb do a beat of translation. Lead with the reader's side, e.g. 'The Fed headline isn't what's costing you.' Then show $83 vs $1 on screen. Or keep the A-vs-B but make it feel personal: 'Your card costs you $83 a month. The Fed hike? $1.'",
+      "Stakes: $83 and $1 are small numbers, and the real punch is the yearly $1,000 and the 80x gap, which only show up in beat 3. Move '$1,000 a year' into the first beat, or make '80x' the hook number. One number should carry the reel, and right now it's $83, $1, $12.50, $1,000, 80x, $100 and $20.",
+      "Clarity: the reel mixes monthly ($83, $1) and yearly ($12.50, $1,000) units, and never says the hike is a quarter-point. Pick one unit. Either use yearly throughout ($1,000 vs $12.50) or monthly throughout ($83 vs $1). Add 'a quarter-point hike' once so the $12.50 and $1 aren't unexplained.",
+      "Structure: beats 1, 2 and 3 all make the same $83-vs-$1 comparison. Cut or merge beat 2 (receipt) and beat 3 (versus), or change what beat 2 shows. Beat 2's line, 'That's the interest line, if the balance sits.', is vague. Try: 'Look for the line called interest charged. That's the real number.' The ending also doesn't loop back to the hook. Close on 'The Fed adds $1. Your card adds $83.' or similar.",
+      "Beat 4 voiceover is too long (about 18 words, with action, saving and CTA together) and will push the reel past 18 seconds. Trim to 'Put $100 on the card at payday. That's $20 a year back. Send it to your rate-news friend.' Also make the on-screen rule shorter and sound-off friendly: 'Spare $100? Card first.' The $20 figure is correct ($100 x 20%), so keep it.",
+      "Talkability: it's correct but bland. Take a clearer side, e.g. 'Rate news is a distraction if you carry a balance.' Also hedge once, in the caption, that this only applies to people carrying a balance, so the bold line can't be read as advice for everyone."
+    ]
+  },
+  "scheduled_at": "2026-12-09T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 33",
+  "beats": [
+    {
+      "line": "Your card charges $83 a month. A Fed hike adds $1.",
+      "text": "Your card charges ==$83== a month. The Fed adds $1.",
+      "label": "the headline",
+      "visual": {
+        "type": "flip",
+        "myth": "The Fed hike headline",
+        "fact": "Your card statement: $83 a month",
+        "flip_at": 1.0
+      },
+      "cta": false
+    },
+    {
+      "line": "That's the interest line, if the balance sits.",
+      "text": "The line called ==interest charged==",
+      "label": "your statement",
+      "visual": {
+        "type": "receipt",
+        "title": "Your card ==statement==",
+        "items": [
+          [
+            "Balance carried",
+            "$5,000"
+          ],
+          [
+            "APR",
+            "20%"
+          ],
+          [
+            "Interest charged",
+            "[-$83]"
+          ],
+          [
+            "Fed hike adds",
+            "[-$1]"
+          ]
+        ],
+        "total": [
+          "Next month",
+          "[-$84]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A year is $1,000 versus $12.50. Eighty times bigger.",
+      "text": "==80x== bigger, if it sits",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Fed hike",
+          "value": "$12.50",
+          "note": "extra cost, a year"
+        },
+        "right": {
+          "label": "Your 20% APR",
+          "value": "$1,000",
+          "note": "80x more, if balance sits"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Move $100 to the card on payday. It saves about $20 a year. Send it to your rate-news friend.",
+      "text": "==$100== to the card, not the Fed",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "On payday",
+        "items": [
+          "Move $100 to the card",
+          "Saves about $20 interest a year",
+          "Ignore the rate headline"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your card vs the Fed",
+  "cover_sub": "most people guess wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.853
+  }
+}
