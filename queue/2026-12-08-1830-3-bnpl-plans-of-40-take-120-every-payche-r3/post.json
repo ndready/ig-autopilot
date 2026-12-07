@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-08",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": "Named scene + one number",
+  "topic": "3 BNPL plans of $40 take $120 every paycheck",
+  "angle": "3 plans x 4 payments x $40 = $480 owed. Every 2 weeks, $120 leaves before you see it, for 6 weeks. Receipt of the 3 plans with a total. Send to your BNPL buddy. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Three tiny BNPL plans just cost you ==$480==.",
+  "source": "evergreen",
+  "variant": "r3",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Named scene + one number",
+      "text": "Three tiny BNPL plans just cost you ==$480==.",
+      "score": 84
+    },
+    {
+      "formula": "Permission / belief flip",
+      "text": "Paying $40 four times isn't ==small==.",
+      "score": 78
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "BNPL doesn't feel like ==debt==. That's the trick.",
+      "score": 76
+    },
+    {
+      "formula": "Identity call-out",
+      "text": "If you've got 3 BNPL plans, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "Specific number",
+      "text": "$120 leaves every paycheck before you ==see== it.",
+      "score": 70
+    }
+  ],
+  "caption": "Three tiny BNPL plans just cost you $480.\nThree plans, four payments of $40 each. That's $120 gone every two weeks, for six weeks.\nSend this to your BNPL buddy.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 3,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: \"Three tiny BNPL plans just cost you $480\" is misleading. $480 is the price of the sneakers, jacket and gift, not an extra cost, so BNPL didn't add anything. Say what the money does: \"Three BNPL plans. $120 leaves every payday.\" or \"You owe $480 and it doesn't feel like it.\" Also fix \"gone\", which implies you got nothing for it. Use \"owed\" or \"already spoken for\".",
+      "Hook: it opens on a statement that's slightly wrong, and \"tiny\" is the only feeling in it. The better angle is the quiet truth from your own alt hooks: \"BNPL doesn't feel like debt. That's the trick.\" It takes the reader's side, needs no math and is more arguable. Put $480 in the visual, not the hook. If you keep the number, use \"Three $40 payments feel small. Together they're $480.\"",
+      "Number chain: the draft uses $40, $160, $120 and $480 across four beats. Beat 2's \"$160 each\" adds a number that doesn't help. Cut it. Keep $120 per paycheck as the felt number and $480 as the total. Beat 2 text could read \"3 plans x $40 = $120 a paycheck\".",
+      "Usefulness: the reel names the problem and gives no action. The last beat should end on a rule to remember, e.g. \"Add up your BNPL before payday\" or \"Count plans, not payments\". Replace the \"tiny plans, $480 gone\" repeat. Then keep a send CTA that names who: \"Send to the friend who says it's only $40.\"",
+      "Visual: beat 1 has no visual, so the cold open is text only and the weakest frame. Show the receipt in beat 1 with the total stamping in, or a split of $40 x 3 vs the $120 that leaves. Also remove the stray brackets in the receipt values (\"[-$160]\") so they render clean. Keep the bars, since the cumulative climb is good. Consider showing the 6-week limit as a payday calendar so the stakes land: $120 leaves on 4 paydays in a row."
+    ]
+  },
+  "scheduled_at": "2026-12-08T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 30",
+  "beats": [
+    {
+      "line": "Three tiny BNPL plans just cost you $480.",
+      "text": "Three tiny BNPL plans just cost you ==$480==.",
+      "label": "the tiny part",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Sneakers, a jacket, a gift. Four payments of $40 each.",
+      "text": "Three plans, ==$160== each",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Three ==$40== plans",
+        "items": [
+          [
+            "Sneakers x 4",
+            "[-$160]"
+          ],
+          [
+            "Jacket x 4",
+            "[-$160]"
+          ],
+          [
+            "Gift x 4",
+            "[-$160]"
+          ]
+        ],
+        "total": [
+          "Total owed",
+          "[-$480]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Every two weeks, $120 leaves before you see it.",
+      "text": "==$120== gone every 2 weeks",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Gone in ==6 weeks==",
+        "items": [
+          [
+            "Today",
+            "$120"
+          ],
+          [
+            "Week 2",
+            "$240"
+          ],
+          [
+            "Week 4",
+            "$360"
+          ],
+          [
+            "Week 6",
+            "$480"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Three tiny plans. $480 gone in six weeks. Send this to your BNPL buddy.",
+      "text": "Tiny plans, ==$480== gone",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$480",
+        "label": "from three ==tiny== plans"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Three tiny BNPL plans just cost you ==$480==.",
+  "cover_sub": "most people guess low",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.765
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T20:30:00-05:00",
+    "status": "queued"
+  }
+}

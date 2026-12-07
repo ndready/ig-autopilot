@@ -1,18 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Hook 'Autopay by Dec 31 saves $112 on $30,000' gives $112 no time baseline, which the playbook says to stop doing. A tired thumb also can't tell whether it's one year or ten. Write 'Autopay by Dec 31 saves $112 on a $30,000 loan' only if the unit is clear, or better: 'Autopay by Dec 31: $75 a year back on $30,000.' $75 a year is the cleaner, checkable figure. Use $112 only in the 18-month beat.",
-      "Stakes are weak. $75 a year ($6.25 a month) is trivial next to a $30,000 balance. Lead with the framing the brief already gives: 'Every 1 point of interest on $30,000 is $300 a year,' then show the 0.25 autopay cut as one quarter of that. Or frame the $112 as 'about $112 for ten minutes of work.' Right now the big-number visual is small and the reader may feel 'so what.'",
-      "Accuracy and sourcing. (a) The 0.25-point discount isn't in the brief's facts, so verify it against the source before publishing and label 6.00% to 5.75% as 'say.' (b) $75 x 1.5 is $112.50, so the bar, hook and caption should read 'about $110' or '$113,' not a flat $112. (c) Beat 1 and the hook state $112 as a sure saving, but it assumes a January start and a balance that doesn't shrink. Put 'about' and 'if it starts in January' in the on-screen text too, not only in the spoken line.",
-      "Eligibility and disclaimer come too late. 'Examples, not advice' and 'eligibility depends on your loan' are required by the brief, but eligibility only appears in beat 5 and the disclaimer in the last beat. The caption has neither 'examples, not advice' nor the exclusions. Add 'Examples, not advice. Older loans and loans in default aren't eligible' to the caption. In beat 5, add the default exclusion to 'Only federal Direct Loans from July 2012 on qualify.' Also change the checklist item 'Direct Loans (federal), Jul 2012+' to 'Direct Loans first paid out Jul 1, 2012 or later.'",
-      "Beat 4 breaks the one-action-per-beat rule. The line says 'open your servicer login and turn on autopay' while the checklist shows 4 steps. Spoken: 'Step one: find your servicer login. Check your loan type, then turn autopay on.' Also, the opening and closing visuals are the same 'count $112' card, so the reel ends where it started. Make the last visual the calendar action, for example a checklist or flip 'Dec 31 / 11:59 p.m. ET' with 'Set a calendar reminder now,' and keep the 'Send this to the friend...' line in the voice-over."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.2,
     "pass": false,
     "notes": [
@@ -3591,6 +3579,18 @@
       "Slides 3 (versus) and 4 (bars) mostly repeat each other: $1,456 and $7,280 appear on both. Make the bars slide earn its place by changing what it shows, e.g. bars of 'weekly line' ($28 / $84 / $140), or merge them and give the space to the felt scene. Right now it's the same idea shown twice.",
       "The $7,280 figure assumes 52 full work weeks, with no holidays or PTO. Add a small label such as 'if you buy lunch out every workday, all year', or call it 'up to $7,280'. Otherwise someone will argue the math in the comments and miss the point.",
       "Slide 2 ('The group chat says lunch?') and slide 5 ('Neither number is the problem') are both text-style step slides, so two of the eight slides are talk with no visual. Turn slide 5 into a flip or compare visual, e.g. 'unplanned lunch = guilt' next to 'planned lunch = treat'. Also the caption closer 'How many lunches a week?' is good, but the hook is repeated word for word as the caption's first line. Open the caption with a new line, such as 'Nobody's telling you to stop eating lunch.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: \"Three tiny BNPL plans just cost you $480\" is misleading. $480 is the price of the sneakers, jacket and gift, not an extra cost, so BNPL didn't add anything. Say what the money does: \"Three BNPL plans. $120 leaves every payday.\" or \"You owe $480 and it doesn't feel like it.\" Also fix \"gone\", which implies you got nothing for it. Use \"owed\" or \"already spoken for\".",
+      "Hook: it opens on a statement that's slightly wrong, and \"tiny\" is the only feeling in it. The better angle is the quiet truth from your own alt hooks: \"BNPL doesn't feel like debt. That's the trick.\" It takes the reader's side, needs no math and is more arguable. Put $480 in the visual, not the hook. If you keep the number, use \"Three $40 payments feel small. Together they're $480.\"",
+      "Number chain: the draft uses $40, $160, $120 and $480 across four beats. Beat 2's \"$160 each\" adds a number that doesn't help. Cut it. Keep $120 per paycheck as the felt number and $480 as the total. Beat 2 text could read \"3 plans x $40 = $120 a paycheck\".",
+      "Usefulness: the reel names the problem and gives no action. The last beat should end on a rule to remember, e.g. \"Add up your BNPL before payday\" or \"Count plans, not payments\". Replace the \"tiny plans, $480 gone\" repeat. Then keep a send CTA that names who: \"Send to the friend who says it's only $40.\"",
+      "Visual: beat 1 has no visual, so the cold open is text only and the weakest frame. Show the receipt in beat 1 with the total stamping in, or a split of $40 x 3 vs the $120 that leaves. Also remove the stray brackets in the receipt values (\"[-$160]\") so they render clean. Keep the bars, since the cumulative climb is good. Consider showing the 6-week limit as a payday calendar so the stakes land: $120 leaves on 4 paydays in a row."
     ]
   }
 ]
