@@ -82,7 +82,7 @@
     ]
   },
   "scheduled_at": "2026-12-11T18:30:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 2,
@@ -184,5 +184,6 @@
     "scheduled_at": "2026-12-11T20:30:00-05:00",
     "status": "queued"
   },
-  "regen_tries": 1
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (editor 6.8 < 7.0)"
 }

@@ -1,0 +1,216 @@
+{
+  "date": "2026-12-12",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "checklist",
+  "hook_formula": 10,
+  "topic": "3 bills land before payday, so you float $270 for 12 days",
+  "angle": "Say you're paid on the 15th and phone $120, internet $90 and insurance $60 are due on the 3rd to 12th, so list them and move the dates after payday tonight. (rewrite: previous version was weak: gate: Reading level is grade 7.3; rewrite in shorter sentences and plainer words (grade 6 or lower).)",
+  "hook": "Paid on the 15th? ==$270== of bills hit first",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Paid on the 15th? ==$270== of bills hit first",
+      "score": 84
+    },
+    {
+      "formula": "Timing (brand: timing)",
+      "text": "Broke by the 12th is a ==timing== problem",
+      "score": 76
+    },
+    {
+      "formula": "Contrarian Flip (#22)",
+      "text": "Your bills aren't too big. Their ==dates== are wrong",
+      "score": 72
+    },
+    {
+      "formula": "Negative Command (#2)",
+      "text": "Stop paying bills ==12 days== before payday",
+      "score": 68
+    },
+    {
+      "formula": "Nobody Tells You (#3)",
+      "text": "Nobody tells you ==$270== of bills land before payday",
+      "score": 64
+    }
+  ],
+  "caption": "Paid on the 15th? $270 of bills hit first.\nSay you're paid on the 15th. Phone $120, internet $90 and insurance $60 are due on the 3rd, 8th and 12th. That's 12 months x $270 = $3,240 a year paid on last month's money. Open your bank app tonight and move the dates after payday. Can't move one? Leave it and move the other two.\nSend this to the friend who's broke before payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 95,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.1,
+    "hook_words": 9,
+    "numbers": 30,
+    "humanizer": 96,
+    "fails": [
+      "Slides [7] have more than 30 words; max 25 per slide."
+    ]
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy and stakes: the caption says '12 months x $270 = $3,240 a year paid on last month's money'. The math is right, but it reads like a yearly cost, and moving dates doesn't save $3,240. It only shifts timing. Replace it with a plain line like: 'That's $270 you have to hold back, in the leanest 12 days of your month. Move the dates and that hold-back is $0.' Delete the $3,240 line, or label it 'timing, not a cost'.",
+      "Clarity: the post never says why moving the dates helps. Slides 2 and 4 repeat 'last month's money', which is vague. On slide 4, replace 'It's spent on last month's money.' with 'So $270 of your $2,800 is gone before the new pay lands.' Then on slide 8 add one line: 'Same bills. They just come out of the new paycheck.'",
+      "Redundancy: slides 5 (split) and 6 (bars) show the same three bills, and slide 8 (table) repeats the checklist. Merge split and bars into one slide, with bars labelled '$120 · due 3rd' and so on. Use the freed slot for a worked 'before/after' compare of days broke before payday, for example 12 days of $270 held back vs 0. Keep either the checklist or the table as the action slide, not both.",
+      "Precision: the topic says 'float $270 for 12 days', but only the phone bill lands 12 days early. Internet is 7 days and insurance is 3. Make the big-number slide '$270 due in the 12 days before payday' so it matches the bars. Cover, caption and slide 3 should all use that same wording.",
+      "Checklist: 'Can't move one? Leave it, move the rest.' is 8 words, over the 7-word cap. It also adds a second action to a one-action post. Cut it to 'Can't move one? Skip it.' Change 'Save it. Repeat for all 3.' to 'Repeat for all 3 bills.' Also fix the odd math format 'Take-home [+$2,800]' to '$2,800 take-home', '- $270 due before payday', '= almost 10% gone early' (270/2,800 = 9.6%)."
+    ]
+  },
+  "scheduled_at": "2026-12-12T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 52",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Paid on the 15th? ==$270== of bills hit first",
+      "sub": "Check your due dates tonight",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Bills don't wait for payday",
+      "body": "Say you're paid on the 15th. Three bills are due before that. You pay them with last month's money."
+    },
+    {
+      "template": "big",
+      "number": "$270",
+      "title": "of bills due before a 15th payday"
+    },
+    {
+      "template": "step",
+      "label": "what it feels like",
+      "title": "Say you take home $2,800",
+      "body": "It's spent on last month's money.",
+      "math": [
+        "Take-home [+$2,800]",
+        "Due before payday [-$270]",
+        "= almost 10% of your pay"
+      ]
+    },
+    {
+      "template": "split",
+      "title": "Where the ==$270== goes",
+      "items": [
+        [
+          "Phone, due 3rd",
+          "$120"
+        ],
+        [
+          "Internet, due 8th",
+          "$90"
+        ],
+        [
+          "Insurance, due 12th",
+          "$60"
+        ]
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Days each bill lands ==early==",
+      "unit": "days",
+      "items": [
+        [
+          "Phone",
+          12
+        ],
+        [
+          "Internet",
+          7
+        ],
+        [
+          "Insurance",
+          3
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight, 10 minutes",
+      "items": [
+        "Open your bank or bill app",
+        "List each bill's due date",
+        "Pick a date after the 15th",
+        "Save it. Repeat for all 3.",
+        "Can't move one? Leave it, move the rest."
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Move these 3 dates",
+      "rows": [
+        [
+          "Phone",
+          "3rd to 18th"
+        ],
+        [
+          "Internet",
+          "8th to 20th"
+        ],
+        [
+          "Insurance",
+          "12th to 22nd"
+        ]
+      ],
+      "total": [
+        "Paid before payday",
+        "$0"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's broke before payday",
+      "body": "One page. One habit. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel for onepage.habits about three bills (phone $120 due the 3rd, internet $90 due the 8th, insurance $60 due the 12th) that add up to $270 and land 12, 7 and 3 days before a payday on the 15th. It includes a worked example on a $2,800 take-home, a tonight checklist and a table of new due dates.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T12:00:00-05:00",
+    "status": "queued"
+  }
+}

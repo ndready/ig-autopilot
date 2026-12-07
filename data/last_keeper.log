@@ -35,3 +35,21 @@
 [autopilot] llm[reel] ok
 [0;93m2026-12-07 05:13:16.966968573 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 6 lines, 37.8s
+[autopilot] generate: 2026-12-11-1830-the-small-habit-from-your-20s-math-a-vir-r2 (reel, editor 7.1, hook #22 score 80, grade 1.1, gate pass)
+[autopilot] keeper: replaced 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers-r1 (editor 6.8 < 7.0) -> 2026-12-11-1830-the-small-habit-from-your-20s-math-a-vir-r2
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-12 gate failed (1): ['Reading level is grade 6.7; rewrite in shorter sentences and plainer words (grade 6 or lower).']
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-12 gate failed (1): ['Reading level is grade 7.4; rewrite in shorter sentences and plainer words (grade 6 or lower).']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Accuracy: the versus slide says '12 days early' and the topic says you 'float $270 for 12 days'. Only the phone bill is 12 days early. Internet is 7 days early (8th to 15th) and insurance is 3 days early (12th to 15th). Change the versus value to 'up to 12 days early', or add a note: 'phone 12 days, internet 7, insurance 3'.", "Stakes: the bars slide ('Same 3 bills, one year', $3,240) shows what the bills cost anyway. Moving the dates doesn't save that money, so the yearly total reads as a loss that doesn't exist. Reframe the slide around the real problem, for example: 'You're short $270 for up to 12 days every month. That's 12 months in a row.' Or show the bill-by-bill gap in days instead of yearly dollars. Also fix the caption line '$3,240 a year, paid early', which has the same flaw."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Slides 4, 5, 6 and 8 (split, bars, versus, table) show the same three bills again and again. Cut the versus slide. Its 'up to 12 days early' vs '0 days early' repeats the bars slide. Use the freed slot for one new idea, such as the worked 'what it feels like' math in the next note.", "Stakes are weak. $270 for 12 days feels small. After the big-number slide, add a math slide with a hypothetical: '$2,800 take-home. $270 leaves before payday. That's 10% of your pay, spent on last month's money.' (270/2,800 = 9.6%, so say 'almost 10%'.) Optionally add '12 months x $270 = $3,240 a year floated' in the caption."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Accuracy and stakes: the caption says '12 months x $270 = $3,240 a year paid on last month's money'. The math is right, but it reads like a yearly cost, and moving dates doesn't save $3,240. It only shifts timing. Replace it with a plain line like: 'That's $270 you have to hold back, in the leanest 12 days of your month. Move the dates and that hold-back is $0.' Delete the $3,240 line, or label it 'timing, not a cost'.", "Clarity: the post never says why moving the dates helps. Slides 2 and 4 repeat 'last month's money', which is vague. On slide 4, replace 'It's spent on last month's money.' with 'So $270 of your $2,800 is gone before the new pay lands.' Then on slide 8 add one line: 'Same bills. They just come out of the new paycheck.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
