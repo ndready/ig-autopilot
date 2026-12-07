@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-09",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": "Named scene + one number",
+  "topic": "That $40 Target run really costs ==$160== a month",
+  "angle": "$40 a week x 4 = $160 a month, $2,080 a year. Receipt with items (snacks $12, candle $18, 'while I'm here' $10) and the one line that was a plan. Send to whoever says 'it's only $40'. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "You went in for one thing. You spent ==$40==.",
+  "source": "evergreen",
+  "variant": "r3",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "Named scene + one number",
+      "text": "You went in for one thing. You spent ==$40==.",
+      "score": 90
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "Your Target run isn't the problem. ==While I'm here== is.",
+      "score": 84
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "Nobody budgets for the ==while I'm here== aisle.",
+      "score": 79
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed a Target run. Just ==plan== the treat.",
+      "score": 76
+    },
+    {
+      "formula": "Real cost (brand)",
+      "text": "One Target run a week. ==$2,080== a year.",
+      "score": 70
+    }
+  ],
+  "caption": "You went in for one thing. You spent $40.\nA weekly $40 Target run is $160 every four weeks and $2,080 a year. With a list and one $10 treat, it's $1,144, so $936 stays with you.\nSend this to whoever says 'it's only $40'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 96,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.9,
+    "hook_words": 9,
+    "numbers": 28,
+    "humanizer": 99,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 8,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Cover stakes are low. 'You spent $40' is a trivial number, and the $2,080 payoff doesn't show until slide 4. Keep the scene but put the big number in the cover sub, e.g. sub: 'That's $2,080 a year.' Or use the brief's hook, 'One Target run a week. ==$2,080== a year.', as the cover.",
+      "Slide 4 body is a chain of math: '$160 every four weeks, 13 times a year. $40 x 52 = $2,080.' Cut it to the one payoff line, '$40 x 52 = $2,080', and let the giant number do the work. The '13 times' detail adds a number nobody needs.",
+      "Slides 5 and 7 repeat the same $22 run. The versus slide already shows '$12 list + $10 treat = $22 x 52'. Merge the rule into the checklist, or replace slide 7 with a different visual, such as a $936 big_number reframed as 'what stays with you', so the arc keeps moving.",
+      "Slide 3 ('It's not willpower. It's no list.') is mostly text and has an empty math field. Add a visual: show the receipt with the $12 line ticked and the $28 of unplanned items struck or highlighted. Also mark the candle as unplanned in the table (e.g. 'Candle (not on list)') so the $28 on slide 3 adds up on screen.",
+      "The rule line 'Rule: $12 list + $10 treat = $22 run' only works for this one receipt, so it isn't a saveable rule. Make it portable: 'Rule: one list, one $10 treat.' Then end the CTA on a single ask. 'Send this to whoever says it's only $40' is enough, so drop 'What's your number?' or move it to the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-09T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 34",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You went in for one thing. You spent ==$40==.",
+      "sub": "It's never just one thing.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt",
+      "title": "One Target run (an example)",
+      "rows": [
+        [
+          "Snacks (the plan)",
+          "[-$12]"
+        ],
+        [
+          "Candle",
+          "[-$18]"
+        ],
+        [
+          "Socks (while I'm here)",
+          "[-$10]"
+        ]
+      ],
+      "total": [
+        "One run",
+        "[-$40]"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the catch",
+      "title": "It's not willpower. It's no ==list==.",
+      "body": "Only the snacks were on the list. The other $28 just showed up.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$2,080",
+      "title": "a year of 'it's only $40' runs",
+      "body": "$160 every four weeks, 13 times a year. $40 x 52 = $2,080."
+    },
+    {
+      "template": "versus",
+      "kicker": "==$936== back a year",
+      "left": {
+        "label": "Autopilot run",
+        "value": "$2,080",
+        "note": "per year, no list, no limit"
+      },
+      "right": {
+        "label": "$12 list + $10 treat",
+        "value": "$1,144",
+        "note": "$22 x 52 a year"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Before your next run",
+      "items": [
+        "Write the list in your notes",
+        "Grab a basket, leave the cart",
+        "Set one $10 treat limit"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the rule",
+      "title": "Rule: ==$12 list== + $10 treat = $22 run",
+      "body": "Keep the treat. Lose the surprise.",
+      "math": [
+        "List [-$12]",
+        "One treat [-$10]",
+        "= $22 a run"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever says 'it's only $40'",
+      "body": "Swap in your own receipt. What's your number?"
+    }
+  ],
+  "alt_text": "Carousel on a weekly $40 Target run. The example receipt shows snacks $12 (the plan), a candle $18 and socks $10 (while I'm here), for $40 total. At $160 every four weeks, that's $2,080 a year. A run with a $12 list and one $10 treat is $22 a week, or $1,144 a year, which leaves $936 back. A checklist and a rule close it out.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T12:00:00-05:00",
+    "status": "queued"
+  }
+}
