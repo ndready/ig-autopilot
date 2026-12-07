@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-09",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "countup",
+  "hook_formula": 19,
+  "topic": "Next Christmas costs $17 a week. Start the jar in January.",
+  "angle": "One survey's average planned Christmas spend is $891. $891 / 52 weeks = $17 a week. Set up a $17 weekly transfer on payday so December stops being a surprise. Paid monthly? That's about $74 on payday ($891 / 12). This is an example, not your number. | lead with: An $891 Christmas is $17 a week if you start now",
+  "hook": "December ambushed you again. Next year: about ==$17== a week.",
+  "source": "daily-scan",
+  "why_now": "A CreditFresh survey of 1,000 US adults, published Dec 3, says people expect to spend an average of $1,660 extra across Halloween, Thanksgiving and Christmas, with $891 of it on Christmas. It was syndicated widely this week. The Farm Bureau says a Thanksgiving dinner for 10 is up 6% to $58.63.",
+  "variant": "r4",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "December ambushed you again. Next year: about ==$17== a week.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "December isn't expensive. ==Surprise== is.",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If December wrecked your account, ==read this==.",
+      "score": 71
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you Christmas is a ==weekly== bill.",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==plan== Christmas in January.",
+      "score": 64
+    }
+  ],
+  "caption": "December ambushed you again. Next year, it's about $17 a week.\nAn example, not your number: one CreditFresh survey says the average planned Christmas spend is $891. $891 / 52 = about $17.\nSend this to the friend who'll figure out gifts in December.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 96,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 10,
+    "numbers": 5,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Last beat is overloaded. 'December isn't expensive. Surprise is. Send this to the friend who'll figure out gifts in December.' is about 20 words, so the reel runs long and the on-screen rule gets lost. Voice only 'December isn't expensive. Surprise is.' and move the send line to the caption or a short on-screen tag: 'Send to the 'I'll figure it out in December' friend.'",
+      "No action is voiced. The brief's action (a transfer on payday) only shows up as a formula. Add a short line before the CTA: 'Set a $17 transfer on payday.' That gives the reader something to do today.",
+      "Our audience is paid monthly, but beat 3 says 'a week from payday' and the draft drops the brief's $74 figure. Change the right-hand versus card to 'a month, on payday: $74' ($891 / 12), or add '$17 a week, or $74 on payday if you're paid monthly' to the caption. Otherwise the weekly transfer doesn't match how they're paid.",
+      "Hook beat has no visual (null) and repeats its voice line word for word on screen. It reads fine, but make the first frame carry the idea: show a big '$17 / week' with '$891 in December' crossed out or struck beneath it. Also consider moving the belief flip 'December isn't expensive. Surprise is.' (score 76) up into the hook, because it takes the reader's side and invites a reply.",
+      "Soften or fix the 'ouch' repeats ('one hit, ouch', 'less ouch', 'no ambush', 'ambushed'). Keep one. Also say 'about $17' consistently: the growth card uses $891/52 = $17.13, so 'Apr $223' won't match a $17 x 13 = $221 check. Either label it 'about' or use rounder figures."
+    ]
+  },
+  "scheduled_at": "2026-12-09T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 36",
+  "beats": [
+    {
+      "line": "December ambushed you again. Next year, it's about $17 a week.",
+      "text": "December ambushed you again. Next year: about ==$17== a week.",
+      "label": "next year",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "One survey: people plan to spend $891 on Christmas.",
+      "text": "The average Christmas plan",
+      "label": "the average",
+      "visual": {
+        "type": "count",
+        "number": "$891",
+        "label": "average planned ==Christmas== spend, one survey"
+      },
+      "cta": false
+    },
+    {
+      "line": "$891 over 52 weeks is about $17. Same money, no ambush.",
+      "text": "Same money, less ouch",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "all in December",
+          "value": "$891",
+          "note": "one hit, ouch"
+        },
+        "right": {
+          "label": "a week from payday",
+          "value": "$17",
+          "note": "same money, barely notice"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "December isn't expensive. Surprise is. Send this to the friend who'll figure out gifts in December.",
+      "text": "Gift budget / 52 = weekly transfer",
+      "label": "remember",
+      "visual": {
+        "type": "growth",
+        "title": "A ==$17== a week jar, started in January",
+        "items": [
+          [
+            "Jan",
+            "$0"
+          ],
+          [
+            "Apr",
+            "$223"
+          ],
+          [
+            "Jul",
+            "$446"
+          ],
+          [
+            "Oct",
+            "$668"
+          ],
+          [
+            "Dec",
+            "$891"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "December ambushed you again. Next year: about ==$17== a week.",
+  "cover_sub": "most people start too late",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 21.115
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T20:30:00-05:00",
+    "status": "queued"
+  }
+}
