@@ -1,53 +1,5 @@
 [
   {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "The $12 is a monthly figure and feels small. Add the yearly cost: '$12 a month is about $144 a year.' That's the stakes number the playbook asks for.",
-      "Hook is weak: 'Say $100 is left this month.' Lead with the card cost: 'A $600 card balance costs about $144 a year in interest.'",
-      "'And $0 saved.' is a fragment and reads as clutter. Fold it into one setup sentence.",
-      "State the baseline for the interest: 'if the balance stays put at 24% APR'. This avoids a vague or unsupported number.",
-      "Add a 'no wrong answer' line to keep it a poll and not advice. Keep the options as they are; both are under 25 characters."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.1,
-    "pass": false,
-    "notes": [
-      "Hook: 'Small money win this week: ___.' is a generic fill-in-the-blank that a tired thumb scrolls past. Open with the number: '$5 a week is $260 a year.'",
-      "The math is correct ($5 x 52 = $260) but buried in line 3. Move it to line 1 and tie it to the goal: $260 is 26% of a first $1,000.",
-      "No action for today. Add: 'Open your bank app and set a $5 weekly auto-transfer.'",
-      "'What's yours?' is vague. Use a 3-word answer prompt with a number: 'What's your weekly number?'",
-      "Not shareable as written. Give it a rule of thumb the reader can save, like 'Start small enough that you won't cancel it.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 5.7,
-    "pass": false,
-    "notes": [
-      "Accuracy and stakes: the reel never says how much autopay cuts the rate, yet the whole math is built on a full point ($300 a year). 'Autopay can trim your rate' followed by '$300 a year' implies autopay saves $300, which is misleading. Add one beat that states the actual cut from the source. I believe it's 0.25 percentage point, which is about $75 a year on $30,000, but confirm that against the source before publishing. Then show 'one point = $300, so the autopay cut = $75'. The stake is smaller and honest. Add the 2-year or 10-year total, since the cut runs through June 30, 2028.",
-      "Hook: 'Your student loan has a Dec 31 deadline' is vague and could be read as any student loan, including private ones, which aren't eligible. It also gives no payoff. Try 'Federal loans: sign up for autopay by Dec 31' (8 words), or lead with the dollar result once it's confirmed, like 'Autopay by Dec 31 cuts $75 a year on $30,000'. Keep the deadline plus a number.",
-      "Beats 2 and 3 are the same quiz asked twice, and the second one just reveals the answer. The reveal wastes a beat and adds no new information. Merge them. Use the freed beat for a math visual: '$30,000 x 1% = $300 a year', '$300 / 12 = $25 a month', then the real autopay cut. Also, 'Thirty, three hundred, or three thousand?' is easy to guess and spoken as a wall of numbers. Cut the options from the voice line.",
-      "Jargon and playbook misses: 'servicer' and 'rate point' are never defined. Say 'servicer (the company you pay)' and 'one point (1% of the balance)'. Beat 4 packs four actions into one beat, and the last beat adds 'calendar it' plus 'send this'. Split them: put the checklist on screen with one short voice line, and give the closing a single action. The saveable rule needs a number, for example 'One point on $30,000 = $300 a year' on screen, not 'Calendar the deadline today'.",
-      "Brief compliance and polish: the caption leaves out 'examples, not advice', which the brief requires. Add it. 'Later closes Dec 31' reads awkwardly, so use 'Sign-up closes Dec 31, 11:59 p.m. ET'. Make the send line specific: 'Send this to the friend who says their loans are on autopay already.' The first beat has no visual, so give the cover a big '$300' or a calendar-style 'DEC 31' graphic that reads in one second."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 5.7,
-    "pass": false,
-    "notes": [
-      "Hook: 'Federal loans: autopay by Dec 31' reads like a notice and never says what the reader gets. Put the payoff in line one, for example 'Autopay by Dec 31 saves $112 on $30,000.' Name the base ('on a $30,000 balance') and keep it under 10 words. Open the beat 1 visual with the $ figure, with the deadline as the support line.",
-      "Clarity and accuracy: 'Autopay takes 0.25 percent off your rate' is ambiguous. It could mean 0.25% of the rate or 0.25 percentage points. Say 'drops your interest rate by 0.25 points, say 6.00% to 5.75%', and define 'interest rate' in a few words. The brief never states the 0.25 figure, so confirm it against the official source before publishing. Also define 'Direct Loans' in one phrase in the checklist beat.",
-      "The receipt in beat 3 doesn't add up. It shows '-$300', '+$75', '+$6', then a total of '+$75'. The $300 one-point detour is a second idea and muddies the stakes. Cut it, or show it only as the 'whole point' reference. Use three clean lines: '$30,000 x 0.25% = $75 a year', '$75 / 12 = $6.25 a month', and a total of $75 a year. $6 is also a rounded $6.25, so $6 x 12 = $72 doesn't match the $75. Use $6.25.",
-      "Stakes: $75 a year, or $6 a month, feels trivial, and the $300 figure is not what autopay saves. Lead with the bigger honest number, '$112 through June 2028', and frame the effort ('ten minutes, about $112'). Drop the 'From January' assumption and write 'if you enroll by Dec 31 and it starts in January'. Add the year to the deadline, 'Dec 31, 2026', in the caption too.",
-      "Beat 5 packs four actions into one beat while the voice says only step one, which breaks the one-action-per-beat rule. Voice just 'Open your servicer login and turn on autopay' and let the checklist show the rest. Add the saveable rule of thumb from the brief, such as 'Put Dec 31 in your calendar today', as the final text. The CTA 'friend who says their loans are already on autopay' targets someone who's done. Name the friend who has federal loans and keeps saying 'I'll set it up later'."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.4,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "Option C '28 weeks' in the quiz reappears on the versus slide as the answer to a different scenario (keep 1, pack 2). That muddies the one idea. Change the quiz wrong answers to 12 and 30 weeks, or make the versus slide show something else, such as 'keep 1 lunch out: $1,872 a year'.",
       "Slides 4 and 7 repeat the same math ($54 x 52 = $2,808, $1,000 / $54). The table slide adds nothing new. Replace it with a different slide that earns a save. Example: a big_number 'About $150 a month' with the line 'Set it on payday. Your first $1,000 by summer.' Or cut it and keep the carousel at 7 slides.",
       "Several numbers are loose. The $150 payday transfer never gets tied to $36 a week (about $156 a month), and the 28 weeks assumes packed lunches cost $0 while the note says 'minus what packed lunches cost'. Write 'Move $150 on payday (about $36 a week)', and pick one framing, ignoring packed-lunch cost or adding a figure such as '$6 each'."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Slides 4, 5 and 8 show the same numbers three times (versus, bars, table). The table adds nothing the bars don't. Cut the table, or make it the screenshot slide with a different job, such as a 'your number' fill-in. Then drop a slide so the carousel stays tight.",
+      "Math slide: 'Lunches a week x 5' and '= -$7,280' quietly assume the five-a-week case, which muddles the formula. Write it as '$28 per lunch', 'x lunches a week (yours: __)', 'x 52 weeks', '= your yearly lunch bill'. Or keep the worked example but label it: 'Example: 5 a week'.",
+      "The checklist never gives the reader a number to act on. 'Set a weekly line' is vague. Replace it with 'Pick 1, 2 or 3 lunches. Set a $28, $56 or $84 weekly line.' Then close with one action: 'Set the line before Monday.'",
+      "Cover sub 'see the yearly number first' is filler. The playbook says to use no sub or a 3-5 word tension line. Try 'most people guess low' or drop it. Also highlight '$28 lunch' instead of 'Pick' so the eye lands on the thing they own.",
+      "The angle says 'neither makes or breaks you alone', which is the bold, side-taking line. It appears nowhere on the slides. Put it on slide 2 in place of 'Guilt is loud. The math is quiet.', e.g. 'One lunch won't wreck you. Neither will five. Not knowing might.' The CTA 'friend who buys lunch every day' could read as a dig. Make it kinder: 'the friend who feels guilty every time they order lunch'. End the caption on a 3-word comment prompt, such as 'How many a week?', to invite replies."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Cover sub 'most people guess low' is an unsupported claim, and we have no data on it. Replace it with a tension line we can stand behind, such as 'once a week or every day?' or drop the sub line. The playbook allows a cover with no sub.",
+      "Slide 2 body 'Not knowing the number ==might==.' is a hedge, and highlighting 'might' stresses the weakest word. Write 'Not knowing the number is what gets you.' and highlight 'number'. The title 'One lunch won't wreck you. Neither will five.' is a bold claim that sits awkwardly next to the $7,280 total on the next slide. Soften it to 'One lunch won't wreck you. Not knowing the number might.' or cut 'Neither will five'.",
+      "Slide 4 (big, $5,824) repeats the versus slide right before it, so it adds almost nothing. Either merge the gap into the versus slide, or make the big slide the felt payoff, for example '$5,824 = the gap between one lunch and five' with a body line like 'That's a flight and a rent payment.' Only use a comparison you're sure of. Otherwise cut the slide and keep the carousel tighter.",
+      "Talkability is the weakest area. The post takes the reader's side but never says anything arguable. Add one bold stance, for example 'Skipping lunch to save $28 is a worse deal than cutting a $15 subscription you forgot.' Check that the numbers hold before using it. Give the caption a push-back line, not only 'How many a week?'.",
+      "The CTA 'Send this to the friend who feels guilty every time they order lunch' is the same send template as our other posts, so vary it or use it only every other post. The 'Examples, not advice.' line sounds legalistic for an older-sibling voice. Cut it, and end with 'Follow for one money page a day' plus 'Screenshot the table and fill in your number.' Slide 5 has an empty body and a math block with no unit on the '52 weeks' line, so write 'x 52 weeks a year' to match the other lines."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Slide 6 ('Cancel the forgotten $15 sub first') starts a second idea. The post is about picking a lunch number, and a made-up $15 subscription only adds a trivial $180 after you've shown $7,280. Cut it, or replace it with a lunch-related turn such as 'Neither number is the problem. Not picking one is.' That is the angle's real payoff.",
+      "Slides 3, 4 and 5 show the same comparison three times: versus ($1,456 vs $7,280), bars (1/3/5 lunches), then big number ($5,824). Keep versus, then either bars or big, not both. Use the freed slot for a different visual, such as the 'neither breaks you alone' flip, or a quick quiz ('How many lunches did you buy last week?').",
+      "The caption ends with 'Disagree? Tell me why.' That asks for an essay, and it's tied to the weak subscription hot take. Replace it with a question answerable in three words that fits the cover: 'How many lunches a week?' Drop the hot-take paragraph if slide 6 goes.",
+      "Shareability is thin. The cta only says to screenshot the table. Add a named send line: 'Send this to the friend who says lunch out is basically free.' Keep the screenshot prompt as the save hook. Don't use the same CTA on every post.",
+      "Cover 'You're allowed a $28 lunch. Pick how often.' takes the reader's side and has no math, which is good. But 'Pick how often' is soft, and the sub 'once a week or every day?' only half-repeats it. Try the sub '$1,456 or $7,280 a year' as an A-vs-B tension line, or drop the sub entirely per the playbook. Also use the viral O'Leary moment lightly (for example 'Gen Z lunch debate') only if it fits the voice. Right now the timely angle is invisible, so the topic feels like the 100th lunch-cost post."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "Cover sub '$1,456 or $7,280 a year' hands over the payoff and puts a second number pair under a hook that already works. The playbook says to try a 3-5 word tension line or no sub. Write 'most people guess wrong' or drop the sub, and keep the numbers for slide 3.",
+      "Slide 7 table hardcodes '$28 a lunch', but the post is about 'your own lunch habit'. Someone who spends $14 or $19 can't use it. Change the rows to 'Lunches a week: __', 'Cost per lunch: $__', 'Cost a week: $__', 'x 52 weeks: $__ a year'. This also lets the post work for people who aren't on the $28 trend.",
+      "Slides 3 (versus) and 4 (bars) mostly repeat each other: $1,456 and $7,280 appear on both. Make the bars slide earn its place by changing what it shows, e.g. bars of 'weekly line' ($28 / $84 / $140), or merge them and give the space to the felt scene. Right now it's the same idea shown twice.",
+      "The $7,280 figure assumes 52 full work weeks, with no holidays or PTO. Add a small label such as 'if you buy lunch out every workday, all year', or call it 'up to $7,280'. Otherwise someone will argue the math in the comments and miss the point.",
+      "Slide 2 ('The group chat says lunch?') and slide 5 ('Neither number is the problem') are both text-style step slides, so two of the eight slides are talk with no visual. Turn slide 5 into a flip or compare visual, e.g. 'unplanned lunch = guilt' next to 'planned lunch = treat'. Also the caption closer 'How many lunches a week?' is good, but the hook is repeated word for word as the caption's first line. Open the caption with a new line, such as 'Nobody's telling you to stop eating lunch.'"
     ]
   }
 ]

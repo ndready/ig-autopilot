@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "carousel",
+  "trial": null,
+  "pillar": "spending_traps",
+  "style": "versus",
+  "hook_formula": 20,
+  "topic": "The $28 lunch debate: do the real math on your own lunch habit.",
+  "angle": "A $28 lunch once a week is 52 x $28 = $1,456 a year. Five days a week is 260 x $28 = $7,280 a year. Neither makes or breaks you alone. Pick the number you can live with and give it a weekly line, like a $28 treat that fits the plan. No guilt, no investment claims. | lead with: A weekly $28 lunch is $1,456 a year, daily is $7,280",
+  "hook": "You're ==allowed== a $28 lunch. Just know the number.",
+  "source": "daily-scan",
+  "why_now": "Kevin O'Leary's $28-lunch comments about Gen Z are circulating again, and a story published today covers the backlash. His Nov 15 'Surrounded' debate with 20 Gen Z workers also went viral. One clip drew more than 15M impressions on X.",
+  "variant": "r5",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're ==allowed== a $28 lunch. Just know the number.",
+      "score": 90
+    },
+    {
+      "formula": "Belief flip",
+      "text": "Lunch guilt isn't a ==budget==.",
+      "score": 82
+    },
+    {
+      "formula": "Contrarian flip",
+      "text": "Skipping lunch isn't the fix. Not ==picking== a number is.",
+      "score": 78
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Lunch out every workday costs ==$7,280== a year.",
+      "score": 76
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "Once a week or every day? $1,456 vs ==$7,280==.",
+      "score": 72
+    }
+  ],
+  "caption": "You're allowed a $28 lunch. Just know the number.\nOnce a week is $1,456 a year. Every workday is $7,280. Neither breaks you alone, but a number you picked beats a guess.\nHow many lunches a week?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 9,
+    "numbers": 22,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Cover sub '$1,456 or $7,280 a year' hands over the payoff and puts a second number pair under a hook that already works. The playbook says to try a 3-5 word tension line or no sub. Write 'most people guess wrong' or drop the sub, and keep the numbers for slide 3.",
+      "Slide 7 table hardcodes '$28 a lunch', but the post is about 'your own lunch habit'. Someone who spends $14 or $19 can't use it. Change the rows to 'Lunches a week: __', 'Cost per lunch: $__', 'Cost a week: $__', 'x 52 weeks: $__ a year'. This also lets the post work for people who aren't on the $28 trend.",
+      "Slides 3 (versus) and 4 (bars) mostly repeat each other: $1,456 and $7,280 appear on both. Make the bars slide earn its place by changing what it shows, e.g. bars of 'weekly line' ($28 / $84 / $140), or merge them and give the space to the felt scene. Right now it's the same idea shown twice.",
+      "The $7,280 figure assumes 52 full work weeks, with no holidays or PTO. Add a small label such as 'if you buy lunch out every workday, all year', or call it 'up to $7,280'. Otherwise someone will argue the math in the comments and miss the point.",
+      "Slide 2 ('The group chat says lunch?') and slide 5 ('Neither number is the problem') are both text-style step slides, so two of the eight slides are talk with no visual. Turn slide 5 into a flip or compare visual, e.g. 'unplanned lunch = guilt' next to 'planned lunch = treat'. Also the caption closer 'How many lunches a week?' is good, but the hook is repeated word for word as the caption's first line. Open the caption with a new line, such as 'Nobody's telling you to stop eating lunch.'"
+    ]
+  },
+  "scheduled_at": "2026-12-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 28",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You're ==allowed== a $28 lunch. Just know the number.",
+      "sub": "$1,456 or $7,280 a year",
+      "kicker": "the $28 lunch debate"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "The group chat says 'lunch?'",
+      "body": "You say yes without checking. One lunch is fine. Not knowing the ==number== is the problem."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "once a week",
+        "value": "$1,456",
+        "note": "$28 a week. Easy to plan for."
+      },
+      "right": {
+        "label": "every workday",
+        "value": "$7,280",
+        "note": "$140 a week. Feels different."
+      }
+    },
+    {
+      "template": "bars",
+      "title": "Same lunch, ==one year==",
+      "items": [
+        [
+          "1 a week",
+          "$1,456"
+        ],
+        [
+          "3 a week",
+          "$4,368"
+        ],
+        [
+          "5 a week",
+          "$7,280"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the turn",
+      "title": "Neither number is the ==problem==.",
+      "body": "Not picking one is. A planned lunch feels like a treat. An unplanned one feels like guilt."
+    },
+    {
+      "template": "checklist",
+      "title": "Give lunch a ==weekly== line",
+      "items": [
+        "Count last week's lunches",
+        "Pick 1, 3 or 5 a week",
+        "Weekly line: $28, $84 or $140",
+        "Spend it, guilt-free"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your lunch number",
+      "rows": [
+        [
+          "Lunches a week",
+          "__"
+        ],
+        [
+          "x $28 a lunch",
+          "$__ a week"
+        ],
+        [
+          "x 52 weeks a year",
+          "$__ a year"
+        ]
+      ],
+      "total": [
+        "Your lunch bill",
+        "$__ a year"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says lunch out is basically free.",
+      "body": "Screenshot the table to keep your number. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about the $28 lunch debate. It compares one lunch a week ($1,456 a year) with every workday ($7,280 a year), shows one, three and five lunches a week as bars ($1,456, $4,368, $7,280), says neither number is the problem and not picking one is, gives a checklist for setting a weekly lunch line of $28, $84 or $140, and ends with a fill-in table for your own yearly lunch bill.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}
