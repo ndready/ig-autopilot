@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-08",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "notebook",
+  "hook_formula": 14,
+  "topic": "3.8% inflation in plain dollars: what your monthly spend quietly becom",
+  "angle": "Say you spend $3,000 a month. At 3.8%, the same life costs $3,114, which is $114 more a month and $1,368 a year. So the question for your next raise or payday plan is whether it beats $114 a month. Show the one-line check on a notepad. | lead with: 3.8% inflation on $3,000 a month is $1,368 a year",
+  "hook": "Your same paycheck buys ==$114== less every month.",
+  "source": "daily-scan",
+  "why_now": "Moneywise cites 3.8% inflation in its Cyber Monday coverage. The November CPI report is due Dec 10, the day after the Fed decision. Holiday budgets are tight, and the BNPL record shows it.",
+  "variant": "r5",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Your same paycheck buys ==$114== less every month.",
+      "score": 80
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're not ==imagining== it. Everything costs more.",
+      "score": 74
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "A flat paycheck isn't ==flat==. Prices moved.",
+      "score": 70
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop calling a 2% raise ==enough==.",
+      "score": 69
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If your pay hasn't moved, ==watch== this.",
+      "score": 66
+    }
+  ],
+  "caption": "Your same paycheck buys $114 less every month.\nExample: at 3.8% inflation a year (the figure Moneywise cites), a $3,000 month becomes $3,114. That's $1,368 a year, so a raise under $114 a month doesn't keep up. It's an average, so your own prices will differ, and November CPI lands Dec 10.\nSend this to whoever just got a 2% raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 8,
+    "numbers": 8,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 5,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: 'Your same paycheck buys $114 less every month' is wrong two ways. $114 is how much MORE the same life costs, not how much less the paycheck buys. At 3.8%, $3,000 buys about $110 less than before. And the gap doesn't hit every month from day one, because it builds up over the year. Rewrite the hook as 'Your same life will cost $114 more a month.' Use that wording in the hook, beat 1, the flip card and the caption.",
+      "Accuracy: '$114 a month = $1,368 a year' assumes prices jump 3.8% on day one. Prices rise gradually, so the real extra over the next 12 months is closer to half of that. Frame it honestly: 'By this time next year, the same life costs $114 more a month. That's $1,368 a year at that level.' Add 'if prices keep rising at 3.8%' to the caption, since this is an average and a projection.",
+      "Beat 4 packs in two ideas: the raise test and 'CPI lands December 10'. The CPI date makes the reel feel like news and blurs the one idea. Cut it from the voiceover and keep it in the caption only. Make the line 'If your raise is under $114 a month, you're losing ground.' The on-screen text 'Raise needs to beat 3.8%' mixes a % and a $ test. Use '$114 a month is your number.'",
+      "Talkability and originality: the draft is correct but flat, and 'inflation hits your wallet' is the hundredth version of this tip. The bolder line is already in your alternates: 'Stop calling a 2% raise enough.' Try making the bars beat the turn: a 2% raise adds $60, the gap is $114, so you're $54 behind. That is a 'no way' moment and gives the caption a stance. 'Send this to whoever just got a 2% raise' is a good named target, so keep it.",
+      "Polish: the label 'sound familiar?' is weak, so use something like 'it's not in your head'. Beat 3 puts a mini-equation inside the count label ('$3,000 x 3.8% = $114 a month'). Drop it, since the number $1,368 should stand alone and big. Keep the visuals as they are (flip, versus, count, bars). They vary well and the reel reads with sound off. Keep it to about 15 seconds."
+    ]
+  },
+  "scheduled_at": "2026-12-08T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 31",
+  "beats": [
+    {
+      "line": "Your same paycheck buys $114 less every month.",
+      "text": "Your same paycheck buys ==$114== less every month.",
+      "label": "sound familiar?",
+      "visual": {
+        "type": "flip",
+        "myth": "Same paycheck, same life.",
+        "fact": "Same paycheck, ==less== life.",
+        "flip_at": 1.4
+      },
+      "cta": false
+    },
+    {
+      "line": "You spend $3,000 a month, about what you take home. At 3.8% a year, that's $3,114.",
+      "text": "$3,000 becomes ==$3,114==",
+      "label": "the example",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "now",
+          "value": "$3,000",
+          "note": "spend, about take-home"
+        },
+        "right": {
+          "label": "a year later",
+          "value": "$3,114",
+          "note": "same life at 3.8%"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $114 more a month. Over a year, $1,368.",
+      "text": "$114 a month = ==$1,368== a year",
+      "label": "the stakes",
+      "visual": {
+        "type": "count",
+        "number": "$1,368",
+        "label": "a year, from $3,000 x 3.8% = ==$114== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "A raise under $114 a month doesn't keep up. CPI lands December 10.",
+      "text": "Raise needs to ==beat== 3.8%",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "A ==2% raise== vs the gap",
+        "items": [
+          [
+            "2% raise",
+            "$60"
+          ],
+          [
+            "Price gap",
+            "$114"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Your same paycheck buys ==$114== less every month.",
+  "cover_sub": "check your next raise",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 23.483
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T21:30:00-05:00",
+    "status": "queued"
+  }
+}
