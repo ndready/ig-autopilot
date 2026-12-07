@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-07",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "countup",
+  "hook_formula": "Cost reveal",
+  "topic": "Your first $1,000 as weeks of bills, not a vague 'emergency fund'",
+  "angle": "Say your bare-bones month is $2,000 (rent, food, transport, phone). That's $2,000 x 12 / 52 = about $462 a week. $1,000 covers about 2 weeks. Saving $50 a week gets you to $1,000 in 20 weeks. Hook: 'Your first ==$1,000== takes 20 weeks, not 20 years'. Keep the tone calm, not scary. | lead with: $1,000 covers about 2 weeks of bills, 20 weeks at $50 | lead with: $1,000 covers about 2 weeks of bills, 20 weeks at $50 (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Your first ==$1,000== buys 2 weeks of bills",
+  "source": "daily-scan",
+  "variant": "r5",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "Cost reveal",
+      "text": "Your first ==$1,000== buys 2 weeks of bills",
+      "score": 82
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "It's not your fault $1,000 feels ==pointless==",
+      "score": 76
+    },
+    {
+      "formula": "Belief flip",
+      "text": "Saving $50 a week isn't ==pointless==",
+      "score": 72
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "$1,000 sounds big until you ==price== it in weeks",
+      "score": 70
+    },
+    {
+      "formula": "Identity call-out",
+      "text": "Broke by the 20th? Aim for ==two weeks== of bills.",
+      "score": 74
+    }
+  ],
+  "caption": "Your first $1,000 buys 2 weeks of bills.\nSay your bare-bones month is $2,000. That's about $462 a week ($2,000 x 12 / 52). Save $50 a week (about $200 a payday) and $1,000 is 20 weeks out. Swap in your own number.\nSend this to the friend who says saving $50 a week is pointless.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.4,
+    "hook_words": 8,
+    "numbers": 7,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Hook \"Your first $1,000 buys 2 weeks of bills\" is clear but reads as a fact, not a feeling. Try the 'Broke by the 20th?' angle or a not-your-fault line. For example: \"$1,000 isn't pointless. It's two weeks of rent and food.\" That takes the reader's side and keeps one number.",
+      "Beat 4 line \"Nobody says $1,000 is two weeks. That's why it feels pointless.\" is a vague, unsupported claim and it's the weakest line. Replace it with the rule to remember, plus one action: \"Rule: first goal is two weeks of bills. Set a $50 transfer for Friday.\" The flip visual's myth/fact text can stay.",
+      "Beat 2 opens with \"Say your bare-bones month is $2,000.\" That 'Say...' setup is the bot-like template the playbook says to stop. Write \"A bare-bones month is rent, food, phone, transport. Call it $2,000.\" Also change the on-screen text \"Bare-bones month: $462 a week\" to \"$2,000 a month = $462 a week\". As written, the month and the week blur together.",
+      "Caption says \"about $200 a payday\", but our audience is paid monthly. $50 a week is about $217 a month, so $200 is off and inconsistent with the 20-week math. Write \"about $217 a month\" or drop the payday line. Keep the other numbers: $462, 2 weeks, 20 weeks, $50.",
+      "The caption ends with \"Send this to the friend who says...\". Check that the recent posts didn't use the same send CTA, since the playbook flags it as overused. If they did, swap it for a 3-word comment question like \"What's your weekly number?\" That invites replies better than a send prompt, and the reel needs more reply bait.",
+      "The formula \"$2,000 x 12 / 52\" is a chain of math, and it shows up on screen in the versus note and in the caption. Keep it only in the caption and make the on-screen note \"$2,000 / 4.3 weeks\" or just \"about\". Check the total length too: about 48 spoken words runs near 20 seconds. Trim beat 4 to land at 15-18 seconds."
+    ]
+  },
+  "scheduled_at": "2026-12-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 26",
+  "beats": [
+    {
+      "line": "Your first $1,000 buys two weeks of bills.",
+      "text": "Your first ==$1,000== buys 2 weeks of bills",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "buys ==2 weeks== of bills"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say your bare-bones month is $2,000. That's about $462 a week.",
+      "text": "Bare-bones month: ==$462== a week",
+      "label": "swap in yours",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "a month",
+          "value": "$2,000",
+          "note": "rent, food, phone, transport"
+        },
+        "right": {
+          "label": "a week",
+          "value": "$462",
+          "note": "$2,000 x 12 / 52"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Save $50 a week. That's $1,000 in 20 weeks.",
+      "text": "==20 weeks== to $1,000",
+      "label": "the climb",
+      "visual": {
+        "type": "growth",
+        "title": "==20 weeks== at $50 a week",
+        "items": [
+          [
+            "wk 5",
+            "$250"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 15",
+            "$750"
+          ],
+          [
+            "wk 20",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Nobody says $1,000 is two weeks. That's why it feels pointless. Goal: two weeks of bills.",
+      "text": "$1,000 = ==2 weeks== of bills",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "$1,000 is too small to matter",
+        "fact": "$1,000 = 2 weeks of bills covered",
+        "flip_at": 1.6
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your first $1,000 buys 2 weeks of bills",
+  "cover_sub": "nobody tells you this",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.216
+  }
+}

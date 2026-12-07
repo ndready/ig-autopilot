@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "'Open your bank app, find your best $10, and tell us' mixes two actions and an odd one for a fun question. Cut the bank app.",
-      "'The best $10 I spent this month was ___' uses 'I' on a brand account. Switch to 'you'.",
-      "$480 a year of guilt-free fun is the real hook. Lead with it.",
-      "The 'permission to enjoy money' angle is on-brand. Keep the calm tone."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "The hook opens on jargon. Lead with the gap: 'Doubling a $100 card payment saves about $1,000.'",
-      "Months are given but not interest. Add 'about $1,600 vs $600 in interest', since that gap is the stakes.",
-      "The poll is obvious as written. Naming the $1,000 saved makes it a real tradeoff.",
-      "APR is defined, which is good. Keep it, but after the hook."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Two actions: 'Pick the end date first, then open your bank app and set the weekly payment.' Keep one.",
-      "The math ignores card interest. Say 'ignoring interest' so it's accurate.",
-      "Hook 'Say you've got $480 on the cards' is vague. Try '$480 of holiday card debt is $40 a week.'",
-      "No rule to save. Name the 12-week and 20-week options as the rule."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "'Rate this plan 1 to 10?' is a bait closer and can't be answered in 3 words. Use 'What's your Friday number?'",
-      "'Set a $40 transfer for this Friday' sounds one-off. Write 'a $40 weekly transfer starting this Friday.'",
-      "No send line. Cut the closing question or add a friend to send it to.",
-      "The math is correct: $40 x 25 = $1,000, and 25 Fridays is under 6 months."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7.6,
     "pass": false,
     "notes": [
@@ -3562,6 +3518,54 @@
       "Stakes are thin for the number shown. $1,200 is the payoff, but the big, surprising number ($400 a month is $4,800 a year) never appears on screen; it's only in the brief. Change the receipt total to ['Total', '-$400 a month'] and have beat 3 read '$100 x 12 = $1,200' with 'of your $4,800 a year'. Or end on '$1,000 in 10 months'. One bigger number lands harder than a safe one.",
       "Talkability is middling. 'You don't have to quit' is kind but predictable, and the 'Send this to the friend who says it's just takeout' caption line is a templated CTA. Make the closing beat a stance people can argue with, like 'Takeout isn't why you're broke. Not tracking it is.' For the caption, try a 3-word comment prompt ('What's your number?') instead of the send line, since a send CTA should only run every other post.",
       "Beat 1 has no visual, and it's the cover frame. For a sound-off viewer, show a versus visual: 'Quit takeout' crossed out against 'Cut a quarter' with '$1,200' large. Beats 2 to 4 (receipt, count, checklist) already vary well. The checklist has 3 items plus the voiceover. Keep it under 18 seconds by trimming the voiceover in beat 4 to 'Cut a quarter. Keep the dinners.' and letting the checklist carry the action."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Hook 'Your first $1,000 buys 2 weeks of bills' is a flat fact. It opens on a number and gives no feeling, and 'only 2 weeks' can read as deflating. Open on the felt scene and keep the number second: 'Broke by the 20th? Two weeks of bills is the goal.' Or take the reader's side: 'An emergency fund isn't vague. It's 2 weeks of rent and food.'",
+      "Beat 4 says 'Twenty weeks, not twenty years', but no beat ever mentions twenty years. The contrast only existed in the discarded hook, so it lands from nowhere. Either cut it or pay it off. Suggested line: 'Twenty weeks from now, you're two weeks ahead of a bad month.' Put the rule on screen: 'Goal: 2 weeks of bills'.",
+      "Beat 2 puts '$2,000 x 12 / 52' on screen, a chain of math that a sound-off viewer won't parse in 2 seconds. Drop the note from the right card and show only '$2,000 a month' vs '$462 a week'. Say the formula in the caption if you need it.",
+      "Beats 3 and 4 both say '$50 a week for 20 weeks', so the payoff repeats the climb instead of looping back to the hook. Make the final beat the rule to remember ('Goal: 2 weeks of bills') and echo the hook's '$1,000'. This also makes it tighter, closer to 10-14s.",
+      "The caption has no reason to save, send or reply, and 'Examples, not a vague emergency fund.' is a garbled line. Replace it with a 3-word comment prompt ('What's your bare-bones month?') or a named send ('Send this to the friend who says they'll save later'). Add one action for today: 'Set a $50 transfer for payday'. Keep the follow line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the caption says 'Set a $50 transfer for payday', but the math is $50 a WEEK and this audience is paid monthly. A $50 payday transfer is $600 a year, not $1,000 in 20 weeks. Write 'Set a $200 transfer for payday' (about $50 a week), or 'Move $50 every Friday'. Keep the unit the same in the hook, beats and caption.",
+      "Hook: 'Your emergency fund isn't vague. It's 2 weeks of bills.' No tired scroller thinks their fund is 'vague', and it calls $1,000 the whole emergency fund, which overclaims. Name the scene and the feeling first: 'Broke by the 20th? $1,000 buys you 2 weeks.' Or keep the brief's plainer 'Your first $1,000 buys 2 weeks of bills.' Either puts the $1,000 on screen in the first second.",
+      "Beat 4 and the caption: 'It's two weeks ahead of a bad month' is fuzzy and repeats the 'isn't vague' line. End on the rule and loop back to the hook: 'First goal: 2 weeks of bills' with '$1,000 = 2 weeks' on screen. Also say 'Say your bare-bones month is $2,000' in beat 2, so viewers know it's their number to swap in, not a universal fact.",
+      "Talkability and shares: there's no side to take and nobody to send it to. Add a line that takes their side, such as 'Nobody tells you $1,000 is only 2 weeks. That's why it feels pointless.' Pick a send target: 'Send to the friend who says saving $50 is pointless.' Change the comment question to something answerable in 3 words: 'Your bare-bones month?' is fine, but add 'Under or over $2,000?'.",
+      "Visual: beats 1 and 4 both use the 'count' layout, and beat 3's growth items are small. Make beat 4 a different visual, such as a simple 2-weeks-of-bills bar or a flip ($1,000 -> 2 weeks). Keep the 20-week climb as the only 'growth' beat, and cut text on screen to under 7 words per beat."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Hook \"Your first $1,000 buys 2 weeks of bills\" is clear but reads as a fact, not a feeling. Try the 'Broke by the 20th?' angle or a not-your-fault line. For example: \"$1,000 isn't pointless. It's two weeks of rent and food.\" That takes the reader's side and keeps one number.",
+      "Beat 4 line \"Nobody says $1,000 is two weeks. That's why it feels pointless.\" is a vague, unsupported claim and it's the weakest line. Replace it with the rule to remember, plus one action: \"Rule: first goal is two weeks of bills. Set a $50 transfer for Friday.\" The flip visual's myth/fact text can stay.",
+      "Beat 2 opens with \"Say your bare-bones month is $2,000.\" That 'Say...' setup is the bot-like template the playbook says to stop. Write \"A bare-bones month is rent, food, phone, transport. Call it $2,000.\" Also change the on-screen text \"Bare-bones month: $462 a week\" to \"$2,000 a month = $462 a week\". As written, the month and the week blur together.",
+      "Caption says \"about $200 a payday\", but our audience is paid monthly. $50 a week is about $217 a month, so $200 is off and inconsistent with the 20-week math. Write \"about $217 a month\" or drop the payday line. Keep the other numbers: $462, 2 weeks, 20 weeks, $50.",
+      "The caption ends with \"Send this to the friend who says...\". Check that the recent posts didn't use the same send CTA, since the playbook flags it as overused. If they did, swap it for a 3-word comment question like \"What's your weekly number?\" That invites replies better than a send prompt, and the reel needs more reply bait."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Hook: \"$1,000 isn't ==pointless==. It's two weeks of rent and food.\" is 11 words, and nobody said it was pointless. Name the feeling the reader actually has. Try: \"Broke before payday? Your first goal is two weeks of bills.\" Or keep it short: \"$1,000 is two weeks of your life covered.\"",
+      "Accuracy and consistency: the hook and beat 1 say \"rent and food\", but the $2,000 bare-bones month also includes phone and transport. Say \"two weeks of bills\" everywhere, as beat 4 already does. The math itself checks out: $2,000 x 12 / 52 = $462, $50 x 20 = $1,000, and $50 a week is about $217 a month.",
+      "Stakes: the number feels small. The brief's best line, \"20 weeks, not 20 years\", got dropped. Put the contrast into the payoff, for example beat 3 text: \"$50 a week. ==20 weeks==. Not 20 years.\" That gives a clear time-gap contradiction in one line.",
+      "Beat 1 shows the same sentence three times (line, text, visual label), so the screen repeats what the voice says. Make the count visual do the work: show $1,000 counting up to a \"2 weeks of bills\" tag, and cut the on-screen text to 4-5 words. Beat 2 is a heavy line to speak: \"Rent, food, phone, transport: $2,000 a month. About $462 a week.\" Trim it to \"$2,000 a month is about $462 a week.\" so the reel stays near 15 seconds.",
+      "Beat 4 packs a rule and an action into one line, which breaks the one-action rule: \"Rule: first goal is two weeks of bills. Set a $50 transfer for Friday.\" Make the flip the payoff and keep only the action: \"Set a $50 transfer for Friday.\" Also add a sendable or arguable hook to the caption. The \"What's your weekly number?\" question is fine, but \"Who in your group chat says $1,000 is too small to matter?\" would earn more replies and sends."
     ]
   }
 ]
