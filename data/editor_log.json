@@ -1,27 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "$160 over 4 weeks is a trivial number. Show the yearly total: $40 x 52 = $2,080.",
-      "'How do you keep it from leaking?' doesn't match the options well. 'Debit card' is not a leak-proofing method. Use 'Separate account' instead.",
-      "Add an action under 10 minutes, like opening a second account in the bank app."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "'Then rate the plan: 1 to 10?' is a bait-style closer and a second ask. Replace with 'What would you name yours?'",
-      "Hook starts with the math but has no payoff for the reader. Try '$20 a week is $1,040 a year in a 'just in case' fund.'",
-      "Add a send line, like 'Send this to the friend who always says 'I'll figure it out.'",
-      "The action is good but should end with the transfer: name the account and set $20 a week."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7.6,
     "pass": false,
     "notes": [
@@ -3581,6 +3560,30 @@
       "Redundancy: beats 3 and 4 both say '$40 per $1,000'. The bars slide is just a linear 1x, 2x, 3x scale, so it teaches nothing new. Merge them into one rule beat. Use the freed time to loop back to the hook, for example a final beat 'Not bad with money. Just priced in.' with the rule underneath.",
       "Checklist: 'Call it price creep money' is filler, and 'Add up your bills' with no example is vague. Use 'Add up your monthly bills ($3,000)', 'Multiply by 4% ($120)', 'Move $120 to savings on payday'. That ties back to the one number and gives a concrete action.",
       "Shareability: 'Send this to whoever just got a 3% raise' is too loose. Name a person: 'Send this to the friend who says their raise should have fixed it.' Also check the hook text against the brief's lead (4% on $3,000 is $1,440). The cover feeling is good but abstract. Putting '$1,440' into the first beat's supporting text, not only beat 2, would raise the stakes in the first second."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Hook: \"It's only a little more.\" That's ==$600== a year. The brief's version had \"$50 more\", and the draft dropped it. Now the $600 has no anchor, so the viewer has to guess what \"a little more\" means. Write: \"It's only $50 more.\" That's $600 a year. Two numbers, but they work as a clean A-vs-B contrast and need no math to understand.",
+      "Accuracy and consistency: beat 1 says \"a little more\", beat 2 jumps to $85 vs $35, and the $50 first appears only in the last beat's label. The viewer can't connect $600 to $85 and $35 without subtracting. Show \"$50 more\" on screen in beat 2 (e.g. a gap tag between the two cards) so the hook, the versus and the count all use the same $50 and $600.",
+      "Beat 3 repeats the same math with different numbers. \"$1,020 against $420\" adds two new numbers (the yearly totals) on the way to the same $600 that was already in the hook. That is a chain of numbers and it dilutes the one number that matters. Cut the bars to monthly $85 vs $35 and let the final count land $600, or keep the yearly bars but drop the beat-4 recap line. Also fix \"Same phone, one year\" so it doesn't just restate the line.",
+      "Talkability and shareability: the ending \"Check your own bill\" is correct but bland. No one is named and nothing invites a reply. Add the person and the push: \"Send this to the friend who never checks their phone bill.\" Or add a 3-word comment question, such as \"What's your bill?\". Use only one of them. The caption's \"Worth a look at your own bill\" is soft, so make the action specific: \"Open last month's bill. Find the number.\"",
+      "Originality: the phone-bill-vs-cheaper-plan angle is a very common money tip. To make it fresher, name a scene (\"the plan you set up in 2021 and never looked at again\") and take the reader's side, since carriers count on you not looking. Swap \"your plan, a month, on autopilot\" for a feeling line like \"You haven't checked since you signed up.\" Keep the hook as a contradiction, not a lesson."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook: \"It's only $50 more.\" That's $600 a year. is decent (quoted excuse plus one number), but it has no scene. Name the thing: \"\\\"It's only $50 more\\\" is how your phone bill hit $85.\" It then feels like the reader's own bill, and the $600 can land in beat 3 as the payoff.",
+      "Accuracy: the angle says \"a similar plan is $35\" but nothing backs up the gap. \"Same basics\" is a vague claim, and the draft implies the reader is overpaying $50 a month. Reword the note to \"if a similar plan costs $35\" or \"if yours is $85 and a basic plan is $35\". It also contradicts itself: the hook frames \"$50 more\" as the excuse, but beat 2 says you \"haven't looked since you signed up\". Those are two different stories, so pick one.",
+      "Visual: beat 1 (visual: null) and beat 4 (visual: null) are plain text, and beat 3 is just a count-up of the $600 that beat 1 already said. That's two screens of the same number. Replace beat 4 with a visual, such as a checklist or a monthly-to-yearly flip ($50/mo -> $600/yr). Cut beat 3's repeat by showing something new, like \"$600 = 3 months of the $200 you keep saying you can't save\", or drop it and keep 3 beats.",
+      "Talkability and shareability: \"Send this to the friend who never checks their phone bill\" is the same send-CTA pattern the playbook flags as botlike. Use a stance that invites a reply instead, e.g. \"Your phone bill isn't a bill. It's a subscription you forgot.\" For a caption question, try \"What's your phone bill?\", which can be answered in 3 words.",
+      "Voice and line quality: \"Carriers count on you not looking\" is a mildly conspiratorial claim with nothing to support it, and \"Fifty times twelve\" is a math lesson spoken aloud. Swap in one calm line that takes the reader's side: \"Nobody tells you when a cheaper plan exists. That's not your fault.\" Then show $50 x 12 = $600 once on screen, on the payoff beat."
     ]
   }
 ]

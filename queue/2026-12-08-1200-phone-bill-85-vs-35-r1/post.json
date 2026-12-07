@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "showdown",
+  "hook_formula": 12,
+  "topic": "Phone bill $85 vs $35",
+  "angle": "Say your plan is $85 and a similar one is $35: $50 x 12 is $600 a year, so check your own bill. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "\"It's only $50 more.\" That's ==$600== a year.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"It's only $50 more.\" That's ==$600== a year.",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes isn't it. Your ==phone bill== might be.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your phone plan ==creeps== up.",
+      "score": 68
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==never checks== their phone bill.",
+      "score": 66
+    },
+    {
+      "formula": 17,
+      "text": "$85 vs $35: the ==phone bill== math",
+      "score": 71
+    }
+  ],
+  "caption": "\"It's only $50 more.\" That's $600 a year.\nExample: an $85 plan vs a similar $35 one. That $50 gap, times 12, is $600. Open last month's bill and find the number.\nSend this to the friend who never checks their phone bill.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 8,
+    "numbers": 2,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Hook: \"It's only $50 more.\" That's $600 a year. is decent (quoted excuse plus one number), but it has no scene. Name the thing: \"\\\"It's only $50 more\\\" is how your phone bill hit $85.\" It then feels like the reader's own bill, and the $600 can land in beat 3 as the payoff.",
+      "Accuracy: the angle says \"a similar plan is $35\" but nothing backs up the gap. \"Same basics\" is a vague claim, and the draft implies the reader is overpaying $50 a month. Reword the note to \"if a similar plan costs $35\" or \"if yours is $85 and a basic plan is $35\". It also contradicts itself: the hook frames \"$50 more\" as the excuse, but beat 2 says you \"haven't looked since you signed up\". Those are two different stories, so pick one.",
+      "Visual: beat 1 (visual: null) and beat 4 (visual: null) are plain text, and beat 3 is just a count-up of the $600 that beat 1 already said. That's two screens of the same number. Replace beat 4 with a visual, such as a checklist or a monthly-to-yearly flip ($50/mo -> $600/yr). Cut beat 3's repeat by showing something new, like \"$600 = 3 months of the $200 you keep saying you can't save\", or drop it and keep 3 beats.",
+      "Talkability and shareability: \"Send this to the friend who never checks their phone bill\" is the same send-CTA pattern the playbook flags as botlike. Use a stance that invites a reply instead, e.g. \"Your phone bill isn't a bill. It's a subscription you forgot.\" For a caption question, try \"What's your phone bill?\", which can be answered in 3 words.",
+      "Voice and line quality: \"Carriers count on you not looking\" is a mildly conspiratorial claim with nothing to support it, and \"Fifty times twelve\" is a math lesson spoken aloud. Swap in one calm line that takes the reader's side: \"Nobody tells you when a cheaper plan exists. That's not your fault.\" Then show $50 x 12 = $600 once on screen, on the payoff beat.",
+      "Final beat text \"Check the bill once a year\" is a fair rule to remember, but the action is vague. Make it concrete: \"Compare your plan every January\", or one step for today: \"Find your plan price. Search the same data on one other carrier.\" That gives the reader something to do now, not just a reminder."
+    ]
+  },
+  "scheduled_at": "2026-12-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 28",
+  "beats": [
+    {
+      "line": "It's only fifty more. That's six hundred a year.",
+      "text": "\"It's only $50 more.\" That's ==$600== a year.",
+      "label": "the excuse",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "You haven't looked since you signed up. Yours is $85. Theirs is $35.",
+      "text": "The ==$50== gap",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your plan",
+          "value": "$85",
+          "note": "$50 more, every month"
+        },
+        "right": {
+          "label": "similar plan",
+          "value": "$35",
+          "note": "same basics"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Carriers count on you not looking. Fifty times twelve.",
+      "text": "Carriers ==count== on this",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$600",
+        "label": "a year, from ==$50== x 12 months"
+      },
+      "cta": false
+    },
+    {
+      "line": "\"Only fifty\" is six hundred. Send this to the friend who never checks their phone bill.",
+      "text": "Check the bill ==once a year==",
+      "label": "remember",
+      "visual": null,
+      "cta": true
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "\"It's only $50 more.\" That's ==$600== a year.",
+  "cover_sub": "most people never check",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.101
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}
