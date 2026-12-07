@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-09",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "receipt",
+  "hook_formula": "Negative Command",
+  "topic": "The easiest savings rule I know: move $25 the day you're paid.",
+  "angle": "lead with: $25 the day you're paid is $1,300 a year | lead with: $25 the day you're paid is $1,300 a year | lead with: $25 the day you're paid is $1,300 a year",
+  "hook": "Stop waiting until you can save ==big==.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Negative Command",
+      "text": "Stop waiting until you can save ==big==.",
+      "score": 84
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "Waiting to save big is ==not== a plan.",
+      "score": 78
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to save ==small==, not never.",
+      "score": 72
+    },
+    {
+      "formula": "The Superlative",
+      "text": "The easiest savings rule I've ever ==used==.",
+      "score": 66
+    },
+    {
+      "formula": "The Objection",
+      "text": "\"$25 is too small.\" It's ==not==.",
+      "score": 70
+    }
+  ],
+  "caption": "Stop waiting until you can save big.\n$25 every Friday is your first $1,000 by week 40, and $1,300 by the end of the year.\nSend this to the friend who says $25 won't matter.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 7,
+    "numbers": 7,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 4,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Hook: \"Stop waiting until you can save big.\" is a bossy command with no scene and no number. It doesn't take the reader's side, and the brief asked for Permission. Use the draft's own Permission option, \"You're allowed to save small, not never.\", or a not-your-fault version such as \"Saving $25 isn't pointless. Waiting is.\" Either one tells the tired reader they're not wrong.",
+      "Payday mismatch: the brief says \"the day you're paid\", but the reel switches to \"every Friday\". Our audience is paid monthly, and $25 a month is only $300 a year. Choose one version. Either keep the weekly $25 and say so plainly (\"$25 every Friday\" is fine), or keep payday and change the math to match. Don't mix the two in the caption and the voiceover.",
+      "Receipt visual: the line items and total show \"[-$25]\" and \"[-$100]\", so savings look like money spent. Change them to \"+$25\" and \"+$100\", or label the rows \"Saved\", and drop the stray brackets. Add the line \"$25 x 4 = $100\" if it fits, so the screen can be read with the sound off.",
+      "Beats 1 and 4 are text only, and the reel doesn't loop back to the hook. Beat 4 is also long: \"$25 a week is $1,300 a year. Waiting is the problem. Send this to the friend who says $25 won't matter.\" Cut it to \"$25 x 52 = $1,300.\" with a count or growth visual. Then close on the hook's idea (\"Small beats never.\") and a short send line. This keeps it inside 10-18 seconds.",
+      "Beat 3 gives both \"week 40 = $1,000\" and \"$1,300 a year\", and beat 4 repeats $1,300. Keep one number as the star: either $1,000 by week 40, which fits the \"first $1,000\" promise, or $1,300 a year. Make the other a small label. \"Waiting is the problem\" also edges toward shaming. Try \"Small still counts.\" For originality, \"$25 a week\" is a very common tip, so add one named scene, such as the Friday coffee or the Target run, to make it feel fresh."
+    ]
+  },
+  "scheduled_at": "2026-12-09T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 36",
+  "beats": [
+    {
+      "line": "Stop waiting until you can save big.",
+      "text": "Stop waiting until you can save ==big==.",
+      "label": "the rule",
+      "cta": false
+    },
+    {
+      "line": "Move $25 every Friday, before you can spend it.",
+      "text": "$25 every ==Friday==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$25== Friday move",
+        "items": [
+          [
+            "Friday 1",
+            "[-$25]"
+          ],
+          [
+            "Friday 2",
+            "[-$25]"
+          ],
+          [
+            "Friday 3",
+            "[-$25]"
+          ],
+          [
+            "Friday 4",
+            "[-$25]"
+          ]
+        ],
+        "total": [
+          "Four Fridays",
+          "[-$100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Week 40 is your first $1,000. A full year is $1,300.",
+      "text": "$1,000 by ==week 40==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "by ==week 40== at $25 a Friday"
+      },
+      "cta": false
+    },
+    {
+      "line": "$25 a week is $1,300 a year. Waiting is the problem. Send this to the friend who says $25 won't matter.",
+      "text": "$25 a week = ==$1,300==",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Stop waiting until you can save big",
+  "cover_sub": "most people wait",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 20.219
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T20:30:00-05:00",
+    "status": "queued"
+  }
+}
