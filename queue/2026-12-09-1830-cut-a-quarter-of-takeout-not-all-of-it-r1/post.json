@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-09",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "receipt",
+  "hook_formula": "Permission",
+  "topic": "Cut a quarter of takeout, not all of it",
+  "angle": "If one commenter's $400 a month on eating out drops by a quarter, that's $100 a month and $1,200 a year, your first $1,000 with no spreadsheet. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "You're allowed to keep ==takeout==.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "Permission",
+      "text": "You're allowed to keep ==takeout==.",
+      "score": 82
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "Quitting takeout is a ==bad== plan.",
+      "score": 76
+    },
+    {
+      "formula": "If This, Then Watch",
+      "text": "If takeout makes you feel ==guilty==, watch this.",
+      "score": 66
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you ==takeout== isn't the problem.",
+      "score": 64
+    },
+    {
+      "formula": "The Callout",
+      "text": "This is for everyone who ==orders in== on Fridays.",
+      "score": 58
+    }
+  ],
+  "caption": "You're allowed to keep takeout.\nIf your $400 month loses one $100 late-night run and that $100 moves to savings on payday, it's $1,200 a year. No spreadsheet.\nSend this to the friend who thinks saving means no takeout.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 96,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 5,
+    "numbers": 6,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 has no visual, only the hook text. Show the $400 takeout month (a receipt or a split) on the first frame so a sound-off viewer sees the idea and the number straight away. As it stands it's a text-only opener, then two receipts.",
+      "Beats 2 and 4 are both receipts with the same three line items. Change the last beat to something different, such as a simple 'versus' (Before: $400 a month / After: $300 + $100 moved) or a big count-up to $1,200. Two near-identical receipts feels repetitive in 15 seconds.",
+      "The beat 4 receipt mixes units. The line items are monthly ($140, $160, $100, +$100) but the total reads 'A year +$1,200', so the sum doesn't visibly add up. Either label the rows 'per month' and the total '$100 a month' with '= $1,200 a year' underneath, or drop the line items and show only 'Moved to savings $100 x 12 = $1,200'.",
+      "The beat 2 line 'Your $400 takeout month can lose one late-night run. That's $100.' is correct but flat. A bolder version takes the reader's side: 'Keep the Friday order. Lose the 1 a.m. one. That's $100.' It names a scene they own, and it gives commenters something to argue with ('mine's all lunches').",
+      "The hook is a safe permission opener. The $1,200 stakes only appear in beat 3, so the loop back to the hook is weak. Try 'You're allowed to keep takeout. Mostly.' or end the last beat on the hook phrase, e.g. 'Takeout stays. Your first $1,000 doesn't wait.' Also add a 3-word comment prompt to the caption, like 'What's your takeout number?', since the send CTA is the only engagement ask."
+    ]
+  },
+  "scheduled_at": "2026-12-09T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 36",
+  "beats": [
+    {
+      "line": "You're allowed to keep takeout.",
+      "text": "You're allowed to keep ==takeout==.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "Your $400 takeout month can lose one late-night run. That's $100.",
+      "text": "One run goes. ==$100== moves.",
+      "label": "the cut",
+      "visual": {
+        "type": "receipt",
+        "title": "A ==$400== takeout month",
+        "items": [
+          [
+            "Weekend delivery",
+            "[-$140]"
+          ],
+          [
+            "Work lunches",
+            "[-$160]"
+          ],
+          [
+            "Late-night run",
+            "[-$100]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Now",
+          "[-$300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That $100 is $1,200 a year. Your first $1,000 lands in month ten.",
+      "text": "First ==$1,000== in ten months",
+      "label": "the twist",
+      "visual": {
+        "type": "growth",
+        "title": "==$100== saved a month, no interest",
+        "items": [
+          [
+            "Mo 3",
+            "$300"
+          ],
+          [
+            "Mo 6",
+            "$600"
+          ],
+          [
+            "Mo 10",
+            "$1,000"
+          ],
+          [
+            "Mo 12",
+            "$1,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Takeout stays. $1,200 a year moves.",
+      "text": "Takeout stays. ==$1,200== a year moves.",
+      "label": "remember",
+      "visual": {
+        "type": "receipt",
+        "title": "Takeout stays. ==$1,200== a year moves",
+        "items": [
+          [
+            "Weekend delivery",
+            "[-$140]"
+          ],
+          [
+            "Work lunches",
+            "[-$160]"
+          ],
+          [
+            "Late-night run",
+            "[-$100]",
+            "cut"
+          ],
+          [
+            "Moved to savings",
+            "[+$100]"
+          ]
+        ],
+        "total": [
+          "A year",
+          "[+$1,200]"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "You're allowed to keep takeout",
+  "cover_sub": "",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.317
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T20:30:00-05:00",
+    "status": "queued"
+  }
+}
