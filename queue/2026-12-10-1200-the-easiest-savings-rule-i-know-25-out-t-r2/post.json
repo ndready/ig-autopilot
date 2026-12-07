@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-10",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "quiz",
+  "hook_formula": 20,
+  "topic": "The easiest savings rule I know: $25 out the day you're paid.",
+  "angle": "lead with: $25 out on payday is $1,300 a year",
+  "hook": "Being broke before ==payday== isn't a character flaw.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Being broke before ==payday== isn't a character flaw.",
+      "score": 82
+    },
+    {
+      "formula": "26 The Superlative",
+      "text": "The ==easiest== savings rule I know: $25 a Friday.",
+      "score": 72
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Saving your first $1,000 isn't about a ==raise==.",
+      "score": 74
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop waiting for a ==raise== to start saving.",
+      "score": 66
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for anyone who ==dreads== checking their balance.",
+      "score": 62
+    }
+  ],
+  "caption": "Being broke before payday isn't a character flaw.\n$25 every Friday is $1,300 in a year. Your first $1,000 is just 40 Fridays. Future you is already grateful.\nSend this to whoever says $25 won't matter.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.6,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 78,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Payday vs Friday mismatch. The brief and angle say '$25 out on payday', but the draft switches to 'every Friday' so that $25 x 52 = $1,300 works. Our audience is paid monthly. Payday is 12 times a year, so $25 on payday is $300, and the closing line 'Payday stops feeling empty' no longer matches the Friday math. Pick one. Either say 'every Friday' and drop the payday framing, or keep payday and use the real number, e.g. '$25 on payday, $300 a year. $25 a week, $1,300.' The first option is cleaner for a reel.",
+      "Beat 4 crams three ideas into one line: 'Your first thousand isn't about a raise. It's forty Fridays. Payday stops feeling empty. Send this to whoever says twenty-five won't matter.' That is the raise claim, the 40 Fridays, the feeling and the CTA. Cut it to the payoff and the send: 'Forty Fridays is your first $1,000. Send this to whoever says $25 won't matter.' Drop the raise line, which is already one of the rejected hook options.",
+      "Two numbers compete for the end of the reel. The post should have one number that matters, $1,300. Beat 4 introduces $1,000 and 40 Fridays on top of it. Keep $1,300 as the hero and make the loop-back about the feeling. For example, the final on-screen text could be '$1,300 by next December', and the 40 Fridays idea stays in the caption.",
+      "Beats 2 and 3 are the same quiz question shown twice (quiz, then reveal). The viewer gets the answer 2-3 seconds later, so it feels padded. The quiz also asks for mental math that most viewers will skip. Merge them into one beat, or make beat 2 a clearer A-vs-B contrast such as 'Skip it: $0. Move it: $1,300.' Use the freed time to give beat 4 room to breathe. Keep the total at 12-16 seconds.",
+      "The tone slips at the end. 'Future you is already grateful' in the caption is a stock phrase and a mild AI tell. Replace it with something dry and specific: 'It's the cost of two Target runs a month, and you'll barely feel it.' The send CTA is good because it names who to send it to. The hook is a strong permission opener, so keep it. The angle is still a common tip, so a sharper hook could be a named scene, such as 'The $25 you won't miss is $1,300 by December.'"
+    ]
+  },
+  "scheduled_at": "2026-12-10T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 41",
+  "beats": [
+    {
+      "line": "Being broke before payday isn't a character flaw.",
+      "text": "Being broke before payday isn't a ==character flaw==.",
+      "label": "first, this",
+      "cta": false
+    },
+    {
+      "line": "Twenty-five dollars every Friday. After a year?",
+      "text": "$25 every Friday for a year?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$25 every Friday, for a year?",
+        "options": [
+          "$650",
+          "$1,300",
+          "$2,600"
+        ],
+        "answer": "$1,300"
+      },
+      "cta": false
+    },
+    {
+      "line": "Thirteen hundred dollars. That's fifty-two Fridays of twenty-five.",
+      "text": "$25 x 52 = ==$1,300==",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "$25 every Friday, for a year?",
+        "options": [
+          "$650",
+          "$1,300",
+          "$2,600"
+        ],
+        "answer": "$1,300"
+      },
+      "cta": false
+    },
+    {
+      "line": "Your first thousand isn't about a raise. It's forty Fridays. Payday stops feeling empty. Send this to whoever says twenty-five won't matter.",
+      "text": "Payday stops feeling ==empty==.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "is 40 Fridays of ==$25=="
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Being broke before payday isn't a character flaw.",
+  "cover_sub": "most people guess wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.128
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T14:00:00-05:00",
+    "status": "queued"
+  }
+}
