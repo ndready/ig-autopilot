@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-08",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "countup",
+  "hook_formula": 20,
+  "topic": "Prices are up about 4% and raises are up 3%. Here's what that gap cost",
+  "angle": "Example: $3,000 a month in bills at 4% more is $120 more a month, or $1,440 a year. Then show a rule of thumb: for every $1,000 a month of bills, set aside about $40 a month for price creep. | lead with: 4% price creep on $3,000 of bills is $1,440 a year | lead with: 4% price creep on $3,000 of bills is $1,440 a year",
+  "hook": "You're not bad with money. ==Prices== got faster.",
+  "source": "daily-scan",
+  "why_now": "The November jobs report on Dec 4 showed average hourly earnings up 3% over the year, the slowest since May 2021, against inflation near 4%. November CPI comes out Dec 10.",
+  "variant": "r4",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're not bad with money. ==Prices== got faster.",
+      "score": 88
+    },
+    {
+      "formula": 22,
+      "text": "Your raise isn't the problem. ==Prices== got faster.",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a ==3% raise== can still feel like a pay cut.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you just got a ==3% raise==, watch this.",
+      "score": 68
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone whose ==raise== felt like nothing.",
+      "score": 64
+    }
+  ],
+  "caption": "A 3% raise can still feel like a pay cut.\nAverage pay is up about 3% over the year and prices are up near 4%. On $3,000 a month of bills, 4% is $1,440 a year. Your raise covers most of it, so think of $40 per $1,000 as a cushion.\nSend this to whoever just got a 3% raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 8,
+    "numbers": 7,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the caption says 'Your raise covers most of it, so think of $40 per $1,000 as a cushion.' Nothing in the reel supports that. Whether a 3% raise covers 4% price creep depends on income versus bills, and it undercuts the $1,440 stakes. Cut the sentence. Write instead: 'The gap is small per month. Over a year it adds up, so give it a line in your budget.'",
+      "Framing mismatch: the topic is the gap between 4% prices and 3% raises, but beat 1 shows 3% vs 4% and beat 2 then uses the full 4% ($1,440). The gap itself is only 1 point. Either relabel beat 2 as 'what 4% price creep costs' and drop the raise comparison, or add a line saying the raise offsets about three quarters of it. As written, a viewer who does the math will think the number is overstated.",
+      "Redundancy: beats 3 and 4 both say '$40 per $1,000'. The bars slide is just a linear 1x, 2x, 3x scale, so it teaches nothing new. Merge them into one rule beat. Use the freed time to loop back to the hook, for example a final beat 'Not bad with money. Just priced in.' with the rule underneath.",
+      "Checklist: 'Call it price creep money' is filler, and 'Add up your bills' with no example is vague. Use 'Add up your monthly bills ($3,000)', 'Multiply by 4% ($120)', 'Move $120 to savings on payday'. That ties back to the one number and gives a concrete action.",
+      "Shareability: 'Send this to whoever just got a 3% raise' is too loose. Name a person: 'Send this to the friend who says their raise should have fixed it.' Also check the hook text against the brief's lead (4% on $3,000 is $1,440). The cover feeling is good but abstract. Putting '$1,440' into the first beat's supporting text, not only beat 2, would raise the stakes in the first second."
+    ]
+  },
+  "scheduled_at": "2026-12-08T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 27",
+  "beats": [
+    {
+      "line": "You're not bad with money. Prices just got faster.",
+      "text": "You're not bad with money. ==Prices== got faster.",
+      "label": "the feeling",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your raise",
+          "value": "3%",
+          "note": "average pay, past year"
+        },
+        "right": {
+          "label": "prices",
+          "value": "4%",
+          "note": "up about that much"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Prices are up about 4%. On $3,000 of bills, that's $1,440 more a year.",
+      "text": "==$1,440== more a year",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,440",
+        "label": "more a year from ==4%== on $3,000 a month of bills"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule of thumb: set aside $40 a month for every $1,000 of bills.",
+      "text": "==$40== a month per $1,000",
+      "label": "the rule",
+      "visual": {
+        "type": "bars",
+        "title": "==$40== a month per $1,000 of bills",
+        "items": [
+          [
+            "$1,000 of bills",
+            "$40"
+          ],
+          [
+            "$2,000 of bills",
+            "$80"
+          ],
+          [
+            "$3,000 of bills",
+            "$120"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Add up your bills. Set aside $40 per $1,000.",
+      "text": "Set aside ==$40== per $1,000",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Add up your bills",
+          "Set aside $40 per $1,000",
+          "Call it price creep money"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "You're not bad with money. ==Prices== got faster.",
+  "cover_sub": "",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.131
+  }
+}
