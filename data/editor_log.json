@@ -1,54 +1,6 @@
 [
   {
     "kind": "carousel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Slide 8 math fails. 'Left after bills [+$220]' followed by four rows of '[-$150]' means the reader can't cover even payment 2 ($220 - $150 = $70, then $150 is due). The title also doesn't say what the $220 covers. Rebuild it as a hypothetical timeline, e.g. title 'Say you've got $220 left each paycheck', rows 'Paycheck 1: $220 - $150 = $70 left'. Or drop the $220 and show 'Hold $150 each due date' with total [-$600]. The $220 can't sit next to a $600 total without that framing.",
-      "The timing conflicts with the brief and the audience. Brief: hold $50 from each of the next 4 paychecks. Draft: 'then $50 every 2 weeks', with checkout, week 2, week 4, week 6. Your reader is paid monthly, so due dates every 2 weeks don't line up with paydays. Pick one and say it once: 'Payment 1 today, then 3 more, usually every 2 weeks. Check your plan's dates.' Then tell them to match each due date to a paycheck.",
-      "The rule on slide 7 is wrong as written. 'gifts x $50 = what you owe each time' only works for $200 gifts. Say 'Rule: each $200 gift = $50 due, 4 times. Three gifts = $150 each time.' Replace 'Hold $50 per gift for each due date' with 'Each $200 gift needs $50 set aside per due date'. Then the rule is saveable and correct.",
-      "Slides 5, 6 and 7 are all 'step' in a row, and 6 and 7 are text-heavy with no visual. That breaks the no-repeat-layout rule and the visual rhythm. Turn slide 5 into 'bars' ($200 vs $600) and slide 7 into a 'checklist' or 'math' layout: '$200 gift / 4 = $50', '3 gifts x $50 = $150', '= $150 each due date'. Keep slide 6 as one plain 'text' slide. Slide 6 also asks for two things (write the dates, mark 4 dates), and it uses 'payday page' without explaining it. Say 'your payday page (a note listing what's due before next pay)'.",
-      "The CTA is weak and the action is buried. 'Examples, not advice.' wastes the body line. Use 'Open your notes app and write the 4 due dates before you tap pay later. Takes 5 minutes.' Also make slide 2 matter to the reader: '$1.10B' is a big number with no personal link. Add 'up 6% from last year' or tie it to 'so more 4-payment plans are starting this week'. Cut the cover sub to the one unit-bearing claim, 'Three $200 gifts on pay later = 12 payments, $600 total.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Accuracy: the math checks out ($32.97 x 12 = $395.64, about $396; $22.98 x 12 = about $276; $9.99 x 12 = about $120). The wording on the 'the cut' slide is the problem. 'Keep the one you used this month' contradicts the fixed math, which always keeps streaming. Rewrite the body as 'Say you only used the streaming plan.' Change the last math line to '= $22.98 a month saved, about $276 a year'. As written, a reader can take $22.98 as what they still pay.",
-      "Redundancy: slides 5, 6 and 8 all say the same thing (strike 2, keep about $120). Cut one. The simplest fix is to drop the 'the cut' math and let the versus slide carry the result. Then use the freed slot for the stakes line below, or make the final table the only screenshot slide.",
-      "Stakes: $396 is fine, but it lands harder next to the audience's goal. Add a line to the big-number slide body: 'That's 40% of a first $1,000.' ($396 / $1,000 = 39.6%.) Plain arithmetic, not a promise, and it ties to the account's promise.",
-      "Checklist breaks the one-action-per-slide rule. 'Open your bank app / Scroll last month's statement: 3 minutes / Circle charges you forgot / Rule: unused 30 days, pause it' mixes steps with a rule. Make it 3 steps: 'Open your bank app', 'Scroll last month for 3 minutes', 'Circle any charge you forgot'. Move 'Rule: unused 30 days, pause it' to the cta body, where it already sits, so it appears once.",
-      "Copy and visuals: slide 2 says 'Your bank pays them quietly'. Banks charge, they don't pay, so write 'They get charged quietly, every month.' The brief promised a receipt with 2 items struck out, but the table rows only show brackets. Mark the fitness and cloud rows as struck through on the table slides so a sound-off viewer sees it. The caption also needs the account line 'Follow for one money page a day' and the 3-minute statement action."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Framing contradiction: the cover says '3 subscriptions you forgot you pay for', but the receipt (slides 3 and 7) treats streaming as in use and only 2 as forgotten. Change the cover sub to 'Small charges add up. 2 of these 3 go unused.' Change the slide 3 title from '3 forgotten charges, one month' to '3 small charges, one month'. Then the story is 3 charges, 2 forgotten, and every slide agrees.",
-      "Cover hook 'That $33 a month really costs ==$396== a year' has filler ('really') and rounds $32.97 to $33 with no baseline. Try '3 small charges cost ==$396== a year' (7 words, a number and a unit) and keep the $32.97 math on slide 3. The brief's 'forgot' hook is also fine if you fix the contradiction above.",
-      "The stakes stop at $396. Slide 4 already ties it to a first $1,000 (40%), which is good. Add one line of plain arithmetic, such as '$396 x 5 years = $1,980', so the number feels bigger. Keep it as an example, not a promise. Also consider a stronger slide 4 label like '40% of your first $1,000 is hiding in 3 apps'.",
-      "The CTA slide holds two ideas: the send prompt and a new rule ('unused for 30 days, pause it'). The playbook says one action per slide. Move the rule to its own saveable line with a number, e.g. slide 6 or the caption: 'Rule: unused 30 days, cancel it.' Keep the CTA as just 'Send this to the friend who pays for 3 apps and uses 1.' Also drop 'pause' if you mean cancel, so the slide 7 math ('struck out') matches.",
-      "The checklist has 3 steps, but the under-10-minute action in the brief is one thing: 'scroll your last statement for 3 minutes'. Tighten it to: 'Open your bank app', 'Scroll last month, 3 minutes', 'Cancel one charge you forgot'. 'Circle' doesn't work in a bank app. Also, slide 7's '+$180' and '+$96' signs on struck-out items read oddly. Label them 'saved a year' so a sound-off viewer follows without the title."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Accuracy: the cover says '3 small charges cost $396 a year' and the caption says '2 of them go unused'. But the streaming plan is marked 'used', so the real waste is $276 ($180 + $96), not $396. Either rewrite the hook around the waste ('2 forgotten apps cost $276 a year') or make all 3 unused. Right now the headline overstates the loss.",
-      "Accuracy and stakes: the 'never cancelled' slide and the caption's '$1,980 over 5 years' count the streaming plan, which the reader keeps. Use the unused pair: $276 x 5 = $1,380. That is the true 'if nothing changes' number, and it keeps the receipt, big number and caption consistent.",
-      "Slide 4 title: '40% of a first $1,000 hides in 3 apps' is clunky and only roughly right (396/1,000 = 39.6%). Write 'That's 40% of a first $1,000' or use the $276 version ('More than a quarter of a first $1,000'). Name the base: $1,000 savings goal.",
-      "Repetition: slides 4, 5 and 6 all restate the same $396 in three layouts, and 'table' and 'step' each appear twice. Merge the big number and bars slides, or swap bars for a before/after that shows something new (a $23-a-month cancel, a 5-year growth bar). Cut one slide to keep the arc tight at 8-9.",
-      "Slide 2 body: 'Here's an example statement.' is filler and 'Small charges are easy to miss' is a vague claim. Write something like 'Each one is under $15, so none of them feels like a bill.' Slide 7 'Rule' math shows only the fitness app. Show the rule as 'Unused 30 days = cancel' with one line of math, or add the storage line so it matches the checklist. Also keep one action per slide: the checklist item 'Cancel one charge you forgot' and the 3-minute scroll are two jobs, so lead with the scroll and make cancelling the last step."
-    ]
-  },
-  {
-    "kind": "carousel",
     "overall": 7.1,
     "pass": false,
     "notes": [
@@ -3591,6 +3543,54 @@
       "Beats 3 and 4 clash. Beat 3 says $1,000 is \"less than half\" of $2,190, then beat 4 says \"move half\", and the viewer has to do the math to link them. Write the twist as \"Half of it covers your first $1,000\" and show $1,095 against $1,000. Then beat 4 is just \"$3 a day, first $1,000 in a year.\" That's one idea, with no extra arithmetic.",
       "The reel never loops back to the hook. It ends on a savings instruction instead of echoing \"$6\". Make the last on-screen rule \"$3 a day = your first $1,000\", or return to the vending machine with \"Same machine. Half the swipe.\" Also trim the beat 4 voice line (14 words) so the whole reel stays near 15 seconds.",
       "The latte-factor idea is the 100th version of this tip, and the playbook already says cutting small treats isn't the fix. Add a fresh, dry-humour twist so it doesn't read as generic. For example, \"You'd never pay $2,190 for a vending machine. You just do it in $3 bites.\" Also drop \"Comment it.\" from the caption, since \"What's your $6?\" already asks. A send line, e.g. \"Send this to the friend who says it's only $3\", would give the post a reason to be shared."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook 'Free trials aren't free. They're a $156 bill.' is clean and reads in one second, but it is a generic belief-flip with a bare number. Start with the feeling or scene instead: 'That free trial you forgot? It's still charging you.' Then land $156 in beat 2. Or take the reader's side: 'Free trials are designed so you'll forget.'",
+      "Accuracy: the hook says '$156' while the caption says '$155.88'. The brief allows it, but one number should be used everywhere. Use '$156' in the caption body and drop '$155.88', or write 'about $156' on screen. Also, 'a free trial is a $156 bill' is only true if you forget to cancel. Add the caveat: 'Forget one, and it's a $156 bill.' Avoid the blanket claim.",
+      "Stakes are low. $156 a year is small and the draft reads as one trial. Brief said 'bigger stakes' but nothing was raised. Make the scene plural and cumulative, e.g. 'Three forgotten trials is $468 a year' (3 x $156 = $468), and use that as the big count in beat 2. Or keep $156 and compare it with something the reader owns: 'That's a month of groceries for a service you never opened.' Keep to one number.",
+      "Talkability is flat and the CTA is generic. 'Save this for your next trial' gives no one to send to and nothing to argue with. Replace the last line with something bold and personal: 'If you've paid for an app you never opened, you're not lazy. They counted on it.' For the caption, end with a 3-word question: 'Which trial got you?'",
+      "Beat 2's on-screen text 'a $12.99 forgotten adds up' is vague and duplicates the count visual. Cut it or change it to a scene: 'The app you never opened'. Beat 4 repeats '$156' a third time. Close on the rule instead: 'Reminder. Cancel. Screenshot.' Also, 'Do that, and the $156 bill never shows up' reads like a guarantee. Soften to 'Do that, and you skip the bill'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Stakes: $156 is a modest number, and $468 in beat 2 is the stronger one. Keep $156 as the hook, but make beat 2 the payoff with the scene named: 'Three forgotten trials. $468 a year for apps you never opened.' Put it on screen as the biggest element.",
+      "Beat 4 repeats the checklist from beat 3. 'Do the three steps, and free stays free' and the on-screen 'Reminder. Cancel. Screenshot.' say the same thing twice. Use the last beat to loop back to the hook: 'Free stays free. $156 stays yours.' That makes the rule memorable and closes the loop.",
+      "The flip visual is weak. 'Trial ends, card gets charged' isn't a myth anyone believes, so the flip shows nothing. Use a real belief: myth 'I'll remember to cancel', fact 'Day 8, you're charged $12.99'. That also makes the line 'You're not lazy' land.",
+      "'They counted on you forgetting' is an unsupported claim about companies, and '$0 charged' reads like a guarantee. Soften to 'Trials are built to be forgotten' and 'Reminder, cancel, screenshot: no surprise charge'. Also tell viewers to check that the plan actually ended, because cancelling can cut access early.",
+      "Talkability and shares: the caption ends with 'Which trial got you?', which is fine, but nothing invites a send. Add a named target, e.g. 'Send this to the friend with 4 streaming apps', or a 3-word comment prompt like 'Name your trial.' The hook also doesn't take the reader's side. Consider 'Free trials aren't free. They're a $156 bill with a delay.' That is closer to the brief's angle and a bit bolder."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy: the receipt says 'Day 8, charged' and 'A year of $12.99 [-$156]', but the brief gives $155.88. Rounding to $156 is fine if the receipt says '~$156', or if you show '12 x $12.99 = $155.88'. As written, one charge plus 'every month after' doesn't add up to a year (a year is 12 charges, with the first on day 8). Add '12 months' to the total label: 'Twelve charges, $12.99 each'.",
+      "Accuracy: beat 2 says '$468 a year from 3 forgotten trials'. $12.99 x 3 x 12 = $467.64, which is fine. But the draft never says all three cost $12.99. Fix: 'Three forgotten $12.99 trials: $468 a year'. Otherwise the reader assumes it's a different price and the numbers feel disconnected.",
+      "Hook: 'Free trials are a $156 bill with a delay' is clean, but it's a claim with no feeling and no named scene. The brief's own hook ('A forgotten $12.99-a-month trial is $156 a year') uses two numbers and needs math. Try a scene or identity opener: 'That free trial you forgot? $156 a year.' It names a thing they did, is understood instantly, and carries one number.",
+      "Reel length and structure: the narration runs about 40+ words across 4 beats, and the checklist has 4 items plus a 4-line receipt. That's likely over 18 seconds and dense for sound-off. Cut the checklist to 3 items by dropping 'Check when access really ends', which is also a new idea. Drop 'Free stays free' from the final line.",
+      "Talkability: it's correct but bland, and the CTA 'Send this to the friend with 4 streaming apps' is the generic template. The 'You're not lazy' take-the-reader's-side line is the best part, so move it up. Swap the final beat's flip for something arguable: 'Free trials are built to be forgotten. That's the business model.' Or end the caption with a 3-word question: 'How many trials?'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Beat 2 voiceover, \"You're not lazy. Trials are built to be forgotten. Three at $12.99 is $468 a year.\", breaks the one-number rule. It adds a second idea and a new figure, $468, right after the $156 hook, and it's too long for a 10-18s reel. Cut it to \"You're not lazy. Trials are built to be forgotten.\" Keep the $468 on screen only if you want the bigger stake. Better still, drop it from the reel and leave it in the caption.",
+      "The talkability is polite but bland. After \"You're not lazy\", add a stance people can argue with or relate to, such as \"Free trials only work if you forget.\" The caption's \"How many trials?\" is a good 3-word question. Make it more specific: \"How many trials are you paying for right now?\"",
+      "The voiceover and the checklist disagree. Beat 3 says \"Cancel today. Set a reminder anyway. Screenshot it.\", but the screen says \"Cancel the day you sign up. Reminder 2 days before it ends. Screenshot the confirmation.\" Make the voice match the screen: \"Cancel the day you sign up. Set a reminder anyway. Screenshot it.\" Add one caveat in the caption, since some trials end the moment you cancel: \"Most trials let you cancel and keep access till the end date. Check yours.\"",
+      "\"Trials are built to be forgotten\" is stated as fact. Soften it to \"Trials count on you forgetting\", or use the safer, more relatable \"Nobody remembers day 8.\" That also fits the receipt visual on screen.",
+      "The final beat is text only, with no visual, so it's the weakest frame for a sound-off viewer and it repeats the checklist item. Loop back to the hook with a visual: a count or receipt showing $0 charged, ending on \"$156 stays yours\". Or cut the beat and end on the checklist with that line as the on-screen rule."
     ]
   }
 ]

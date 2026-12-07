@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-08",
+  "time": "19:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "checklist",
+  "hook_formula": 14,
+  "topic": "A free trial is a $156 bill with a delay",
+  "angle": "$12.99 a month forgotten = $156 a year ($155.88). Checklist: set a phone reminder 2 days before every trial ends, cancel the same day, screenshot the confirmation. | lead with: A forgotten $12.99 free trial is $156 a year (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "That free trial you forgot? ==$156== a year.",
+  "source": "evergreen",
+  "variant": "r4",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "That free trial you forgot? ==$156== a year.",
+      "score": 88
+    },
+    {
+      "formula": 22,
+      "text": "Free trials aren't free. They're a ==bill== with a delay.",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a free trial has a ==price== tag",
+      "score": 70
+    },
+    {
+      "formula": 2,
+      "text": "Stop trusting yourself to ==remember== the cancel date",
+      "score": 68
+    },
+    {
+      "formula": 19,
+      "text": "Do this before your next ==free trial== starts",
+      "score": 66
+    }
+  ],
+  "caption": "That free trial you forgot? $156 a year.\nTwelve charges of $12.99 is $155.88. Three forgotten trials is about $468. Cancel the day you sign up, and keep the screenshot.\nHow many trials?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 2 voiceover, \"You're not lazy. Trials are built to be forgotten. Three at $12.99 is $468 a year.\", breaks the one-number rule. It adds a second idea and a new figure, $468, right after the $156 hook, and it's too long for a 10-18s reel. Cut it to \"You're not lazy. Trials are built to be forgotten.\" Keep the $468 on screen only if you want the bigger stake. Better still, drop it from the reel and leave it in the caption.",
+      "The talkability is polite but bland. After \"You're not lazy\", add a stance people can argue with or relate to, such as \"Free trials only work if you forget.\" The caption's \"How many trials?\" is a good 3-word question. Make it more specific: \"How many trials are you paying for right now?\"",
+      "The voiceover and the checklist disagree. Beat 3 says \"Cancel today. Set a reminder anyway. Screenshot it.\", but the screen says \"Cancel the day you sign up. Reminder 2 days before it ends. Screenshot the confirmation.\" Make the voice match the screen: \"Cancel the day you sign up. Set a reminder anyway. Screenshot it.\" Add one caveat in the caption, since some trials end the moment you cancel: \"Most trials let you cancel and keep access till the end date. Check yours.\"",
+      "\"Trials are built to be forgotten\" is stated as fact. Soften it to \"Trials count on you forgetting\", or use the safer, more relatable \"Nobody remembers day 8.\" That also fits the receipt visual on screen.",
+      "The final beat is text only, with no visual, so it's the weakest frame for a sound-off viewer and it repeats the checklist item. Loop back to the hook with a visual: a count or receipt showing $0 charged, ending on \"$156 stays yours\". Or cut the beat and end on the checklist with that line as the on-screen rule.",
+      "Shareability is thin because the reel never says who to send it to. Add a caption send line that names someone, e.g. \"Send this to the friend who 'will cancel tomorrow'.\" Don't use it if the last post already used a send CTA. The receipt's \"11 more months\" plus \"Day 8\" is slightly fuzzy as a 'year'. A caption line like \"if you forget for a year\" fixes it."
+    ]
+  },
+  "scheduled_at": "2026-12-08T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 31",
+  "beats": [
+    {
+      "line": "That free trial you forgot? It's $156 a year.",
+      "text": "That free trial you forgot? ==$156== a year.",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$12.99== you forgot",
+        "items": [
+          [
+            "Free trial, 7 days",
+            "$0"
+          ],
+          [
+            "Day 8, charged",
+            "[-$12.99]"
+          ],
+          [
+            "11 more months",
+            "[-$142.89]"
+          ]
+        ],
+        "total": [
+          "Twelve charges, $12.99 each",
+          "[-$155.88]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You're not lazy. Trials are built to be forgotten. Three at $12.99 is $468 a year.",
+      "text": "Built to be forgotten",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$468",
+        "label": "a year from ==3== forgotten $12.99 trials"
+      },
+      "cta": false
+    },
+    {
+      "line": "Cancel today. Set a reminder anyway. Screenshot it.",
+      "text": "Do it tonight",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Before any ==trial== starts",
+        "items": [
+          "Cancel the day you sign up",
+          "Reminder 2 days before it ends",
+          "Screenshot the confirmation"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Cancel the day you sign up. That's how $156 stays yours.",
+      "text": "Cancel the day you sign up",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "That free trial you forgot? ==$156== a year.",
+  "cover_sub": "you probably have one",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.792
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T21:30:00-05:00",
+    "status": "queued"
+  }
+}
