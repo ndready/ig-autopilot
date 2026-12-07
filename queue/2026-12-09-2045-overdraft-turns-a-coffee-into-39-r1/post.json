@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-09",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 18,
+  "topic": "Overdraft turns a coffee into $39",
+  "angle": "Say your bank charges a $35 overdraft fee: a $4 coffee costs $39, so set a low-balance alert. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Broke before payday? That $4 coffee just cost ==$39==.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "Broke before payday? That $4 coffee just cost ==$39==.",
+      "score": 88
+    },
+    {
+      "formula": 22,
+      "text": "Your coffee isn't the problem. The ==$35== fee is.",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a ==$4== coffee can cost $39.",
+      "score": 71
+    },
+    {
+      "formula": 14,
+      "text": "For everyone who checks their balance ==one eye closed==.",
+      "score": 67
+    },
+    {
+      "formula": 8,
+      "text": "Banks make money when you're ==broke==.",
+      "score": 66
+    }
+  ],
+  "caption": "Broke before payday? That $4 coffee just cost $39.\nExample: $3 in the account, a $4 coffee, and a $35 overdraft fee on top. A low-balance alert at $50 keeps the coffee at $4. Fees vary, and some banks charge less or just decline the card.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 9,
+    "numbers": 0,
+    "humanizer": 70,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 repeats the receipt. The bars show $4 vs $39 right after the receipt showed $4 + $35 = $39, and the flip in beat 1 showed it before that. The same number appears three times. Replace the bars with something new, such as a stake that scales: '$35 fee x 6 a year = $210' or 'Fees cost U.S. households $___ a year' (only if you can source it). If you keep the bars, use the real contrast, $4 coffee vs $35 fee, and say 'nearly nine times' on screen. Right now that line is only spoken.",
+      "The fix is thin and slightly off. 'Alert at $50' is arbitrary, and someone who is 'broke before payday' may sit under $50 all month, so the alert would fire constantly. Change it to 'Alert at $25, the day before rent hits' or 'Alert when you drop under your weekly spend'. Add one how-to step, e.g. 'Bank app > Alerts > Low balance'. That makes it doable tonight.",
+      "The beat 4 checklist wastes its slot. 'Coffee stays $4' is not an action, it's a repeat of the line. Make the three items real steps: 'Open alerts in your bank app', 'Set low-balance at $25', 'Turn off overdraft on your debit card (if you can)'. Last item only if accurate for most US banks. That gives people a save-worthy slide.",
+      "Accuracy and overclaim: 'Coffee stays $4' and 'A low-balance alert keeps the coffee at $4' promise too much. An alert warns you, but it doesn't block the charge. Say 'An alert gives you time to move $20 in first.' The caption caveat about fees varying and banks declining is good, so keep it. Also make clear on screen that the $35 only hits if overdraft coverage is on.",
+      "Talkability and originality are middling. Overdraft fees are a well-worn tip. Take the reader's side more boldly in the last beat or caption, e.g. 'A $35 fee for being $1 short isn't a mistake, it's their business model.' Close with a stance or 3-word question, e.g. 'Ever paid one?'. The send CTA ('the friend living at three dollars') names a person, which is good, but use it only if the last few posts didn't."
+    ]
+  },
+  "scheduled_at": "2026-12-09T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 38",
+  "beats": [
+    {
+      "line": "Broke before payday? That four dollar coffee just cost thirty-nine.",
+      "text": "Broke before payday? That $4 coffee just cost ==$39==.",
+      "label": "receipt check",
+      "visual": {
+        "type": "flip",
+        "myth": "The coffee cost $4",
+        "fact": "It really cost ==$39==",
+        "flip_at": 1.2
+      },
+      "cta": false
+    },
+    {
+      "line": "You've got three dollars. The coffee's four. The bank adds thirty-five.",
+      "text": "$3 balance. $4 coffee. ==$39==.",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$4== coffee",
+        "items": [
+          [
+            "Balance before",
+            "$3"
+          ],
+          [
+            "Coffee",
+            "[-$4]"
+          ],
+          [
+            "Overdraft fee",
+            "[-$35]"
+          ]
+        ],
+        "total": [
+          "Coffee + fee",
+          "[-$39]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The fee's nearly nine times the coffee.",
+      "text": "The fee was the real price",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Same ==coffee==",
+        "items": [
+          [
+            "The coffee",
+            "$4"
+          ],
+          [
+            "With the fee",
+            "$39"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Set an alert at fifty. The coffee stays four. Send this to the friend living at three dollars.",
+      "text": "Alert at $50. Coffee stays $4.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Beat the fee ==tonight==",
+        "items": [
+          "Low-balance alert on",
+          "Set it at $50",
+          "Coffee stays $4"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Broke before payday? That $4 coffee just cost ==$39==.",
+  "cover_sub": "it's not the coffee",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.355
+  }
+}

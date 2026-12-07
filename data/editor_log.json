@@ -1,54 +1,6 @@
 [
   {
     "kind": "carousel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Stakes: $720 a year is fine, but the payoff is buried. Tie the $432 back to the account promise. On the table or CTA slide, add a line like '$432 back = almost half your first $1,000'. Move that to the payoff slide so it lands harder than the $720 cost.",
-      "Repetition: $720 appears on the cover, big, versus, math, bars and table slides. The big, versus and math slides all say the same thing. Cut the 'versus' slide (monthly vs yearly) and use the slot for the missing how-to: 'Search your bank app for charges that repeat monthly. Check the last 3 months.' Finding the forgotten ones is the hard part, and the draft skips it.",
-      "One action per slide: the checklist item 'Open your bank app, list them' is two actions. Write 'Open your bank app' as step one and 'Write down every repeat charge' as step two. Also make the checklist work for any reader, not just five at $12: 'Add up the monthly total' and 'Cancel anything you wouldn't miss'. Keep the $12 example for the math slide.",
-      "Redundant end slides: the checklist and the table back to back both restate the math. Drop the table, or turn it into the payoff slide: '$720 now, $288 after, $432 back'. Right now both slides are 'do this' lists with the same figures, which weakens the screenshot-and-save slide.",
-      "Voice and CTA: there's no dry-humour line and no 'Follow for one money page a day' anywhere. Add one calm line, e.g. slide 2: 'Nobody remembers signing up. The card does.' Add the follow line to the caption and the CTA body. Also fix the cover sub 'Add them up before you swipe', which is vague. Use 'Five charges. One honest total.' Strip the literal [-$12] bracket markup if the renderer doesn't convert it."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Slide 8 title: \"$432 back is almost half your first $1,000\". $432 is 43%, so \"almost half\" oversells it. Write \"$432 a year back is 43% of your first $1,000\", or \"$432 back. Add one more cancel and you're past half.\"",
-      "Slides 5, 6 and 8 all show the same $720 vs $288 comparison (bars, math, table). Cut or merge one. Replace the table with a different payoff: \"$432 a year back = $36 a month, so about 12 months to reach $432\" or a 3-year view of $1,296. That also raises the stakes.",
-      "The \"keep the two you'd miss\" step lives only in the math slide. Add it to the checklist as its own item, \"Circle the 2 you'd miss\", so the sequence is list, total, choose, cancel. Right now the checklist skips the choose step.",
-      "Slide 4 body gives two actions in one beat: \"Search your bank app for charges that repeat monthly. Check the last 3 months.\" Keep one: \"Search your bank app for charges that repeat monthly.\" Also slide 2's \"Nobody remembers signing up. The card does.\" is a vague claim. Swap it for hypothetical framing and one dry line, like \"Say you've got five $12 plans. Your card remembers. You don't.\"",
-      "There's no saveable rule with a number. Add one to the CTA or checklist slide, like \"Rule: cancel anything you haven't used in 30 days.\" The angle is also the generic subscription audit, so a fresher hook would help. Try naming the $12 charges you'd forget, like a cloud storage plan, a free-trial app, or a streaming service you only use on one show."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Cover sub and caption list only three items: \"Cloud storage, a dead free trial, one show.\" Slide 4 lists five (adds Music app and Fitness app). Make the sub and caption match, e.g. \"Cloud, music, fitness, a dead trial, one show.\" Every item should be the same on the cover, the list and the caption.",
-      "\"Five $12 plans you forgot\" clashes with \"keep the two you'd miss\". You wouldn't miss something you forgot. Change the hook to \"Five $12 plans, $720 a year. Most go unused.\" Drop the \"most go unused\" part if you can't back it. A safer version is \"Five $12 plans cost $720 a year. Which two would you miss?\"",
-      "The CTA gives two jobs: \"Send this to whoever just said 'it's only $12'\" plus a new rule, \"cancel anything you haven't used in 30 days\". That rule also contradicts the \"keep the two you'd miss\" test used all through the deck. Pick one rule. Use \"Keep 2, cancel 3: $432 a year back\" and delete \"Examples, not advice.\" It sounds like a disclaimer and breaks the calm-sibling voice.",
-      "The stakes are modest and the $720 appears three times: cover, big number, split title. Make slide 3 do something new. Show the 5-year total for the same plans ($3,600), or reframe the $432 saved as a concrete item. Then the table's 3-year $1,296 builds on it instead of repeating it. Also cut \"That $12 free trial really costs $144\" from the hook list. It's weak and its math is easy to misread.",
-      "Slide 5 (\"Find the repeat charges\") is plain text with an empty math array, so a sound-off viewer gets nothing to see. Turn it into a steps layout with 3 short steps: \"Open your bank app\", \"Search 'subscription' or 'monthly'\", \"Screenshot every repeat\". Also fix checklist item 2, \"Add them up, then x 12\", which holds two actions. Split it, or use \"Total them: $__ x 12\"."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Caption error: 'That's $17 more than paying the fee, and $276 a year if you do it monthly'. $276 is the total spent on filler (12 x $23). The extra cost is $204 (12 x $17), which is what slide 7's body says. Rewrite as: 'That's $17 more than paying the fee, or $204 extra a year if you do it monthly (an example).'",
-      "The hook says it 'cost you $23', but slide 6 says the real extra is $17, because you skip the $6 fee. A sharp reader will catch the gap. Either keep the hook and make slide 4 land the reveal ('$23 filler, $6 fee skipped, $17 net loss'), or switch to the yearly angle: 'Dodging a $6 fee costs $204 a year'. That one is also bigger and more consistent.",
-      "Slide 7's bars compare 'Fees dodged $72' with 'Filler bought $276'. The viewer has to subtract to get $204. Make the bar values $72 saved vs $276 spent, and put '$204 extra' as a big callout line. Better still, give slide 7 its own big_number '$204' so the stakes land in 1 second.",
-      "Slides 5, 6 and 9 all repeat the same $18 vs $35 vs $17 comparison, and the slide 3 receipt and slide 9 table are the same layout. Cut slide 9, or turn it into a new idea: the break-even rule 'If the add-on costs more than the $6 fee, pay the fee'. That would also make the save slide more useful.",
-      "There is no under-10-minute action that names a screen, which the playbook asks for. Change the checklist's generic items ('Check the filler: $23') to: 'Open your cart and find the shipping fee', 'Subtract the fee from the add-on price', 'Add-on costs more than the fee? Pay the fee', 'Only add things already on your list'. Use that last item to cover the case where you needed the item anyway."
-    ]
-  },
-  {
-    "kind": "carousel",
     "overall": 6.6,
     "pass": false,
     "notes": [
@@ -3591,6 +3543,54 @@
       "Beats 3 and 4 both land on $74 and 'monthly'. The final text 'Christmas is a monthly bill: $74' repeats what the versus slide just showed. Make beat 4 the one rule to remember, e.g. 'Start the jar in January', and keep $74 only in the checklist. Also cut the 'Or' in 'Or $74 a month from January'. Write 'Or $74 on payday, from January.'",
       "Shareability is weak because nothing names a person to send it to. Add a caption line like 'Send this to the friend who says December came out of nowhere.' Don't overuse it, but this topic suits a send. The comment question 'What's your Christmas number?' is good, so keep it.",
       "The $891 is one survey's average and it isn't the viewer's number. The caption says so, but the screen only says 'one survey'. Add a small label on the count visual, 'example, not your number', so a sound-off viewer doesn't take $891 as advice. The caption also gives $17 a week and $74 a month. Keep $74 on screen as the single number, since the audience is paid monthly, and leave the weekly figure in the caption only."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: '$468 a year' counts the coffee too, but the coffee was already a normal purchase. The real cost is the fee: $35 x 12 = $420. Change the count visual to '$420' with the label 'in fees a year if it happens monthly', and change the line to 'Once a month, that's four hundred twenty dollars a year in fees.' Update the caption to match.",
+      "Accuracy: the draft states that the bank charges $35 and will let a $4 coffee go through a $3 balance. Many banks decline the purchase or charge less. Add one caveat in the caption or on beat 2, for example 'Typical overdraft fee: $35. Check yours.' Say it plainly and keep it as an example, not a fact about every bank.",
+      "Talkability: it's a correct lesson but nobody has a reason to argue or reply. Add a stance or a 3-word comment prompt. For example, change the last beat to 'Your bank profits when you're broke. Set the alert.' Or end the caption with 'What's your bank's fee?'",
+      "Shareability and originality: overdraft fees are a familiar tip, and no one is named as the person to send it to. Add a send line to the caption, such as 'Send to the friend who checks their balance with one eye closed.' You wrote that angle as hook #4 and then didn't use it. That scene is fresher than the 'cost you $39' angle, so consider using it as the hook.",
+      "Hook and visual: 'Here's how.' is filler, and beat 1 has no visual, so the first second is just text. Cut it to 'This $4 coffee cost ==$39==.' and show a mini receipt or a '$4' flipping to '$39' on screen from frame one. Beat 2's on-screen text ('The coffee was the cheap part') also repeats what the receipt already shows, so shorten it or drop it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy: the receipt shows 'Balance before $3', coffee -$4, fee -$35, and the total is 'Coffee + fee -$39'. That's right as a cost. But the line 'a $4 coffee cost $39' is really 'a $4 coffee that overdrafts costs $39'. Fix: make beat 1 line 'This $4 coffee cost $39 because my balance was $3' is not allowed (no made-up personal results), so use 'When your balance is $3, a $4 coffee costs $39.' That keeps the condition attached.",
+      "Accuracy/clarity: beat 3 says 'Once a month, that's $420 a year' but $35 x 12 = $420 counts only the fees, not the coffees. It's fine, but the on-screen label '$420 in fees' needs the math shown once. Add one line: '$35 x 12 = $420'. Also the caption says 'Typical fee, just an example', so keep 'typical' in the beat 3 text too. Some banks charge $0 or decline the card, so don't imply it's universal.",
+      "Hook: 'This $4 coffee cost $39.' is a decent contradiction, but 'This' points at nothing sound-off and the feeling comes late. Try 'Your $4 coffee can cost $39.' or lead with the feeling: 'Broke before payday? That coffee costs $39.' Two numbers are OK here as an A-vs-B contrast, so keep both.",
+      "Talkability/voice: 'Your bank profits when you're broke' is the boldest line but it's buried in the last beat's voiceover and isn't on screen. Put a stance on screen, such as 'Overdraft fees punish being broke', and make the caption question easier to answer. 'What's your bank's fee?' is OK, but 'What's your bank's fee? $0, $25 or $35?' gets 3-word replies.",
+      "Shareability/CTA: 'Send this to the friend who checks their balance with one eye closed' is the same send-to-friend template the playbook says reads like a bot, and the line comes from a rejected hook, not the beat. Replace it with a save-based rule such as 'Save this: alert at $50, not $0.' Also the reel's 'Check yours' appears twice in the same short reel, so cut one."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Hook: \"Broke before payday? A $4 coffee can cost $39.\" The feeling comes first, which is good, but it's a question a stranger can answer \"no\" to, and \"can cost\" is soft. Try a statement: \"Broke before payday? That $4 coffee just cost $39.\" Or take the reader's side: \"Your coffee isn't the problem. The $35 fee is.\"",
+      "Stakes: the $420 beat depends on \"if it hits monthly\", which most readers won't believe about themselves. Stay with the one contrast that does land, $4 vs $39. Alternatively, state the $420 plainly as \"3 overdrafts = $105 for $12 of coffee\", or cut the beat and give the reel more room. Right now the stakes number carries a caveat and a multiplication on the same screen.",
+      "Beat 2 on-screen text, \"Typical fee, not every bank\", is a disclaimer used as the headline. The receipt visual carries the beat, so make the text the payoff: \"$3 balance. $4 coffee. $39.\" Move the caveat into the caption, where it already sits.",
+      "Shareability: \"Save this\" is the only reason given to share. Name who it's for, e.g. \"Send this to the friend who lives at $3 before payday.\" A line this specific would work better than a generic save prompt. Don't use it two posts in a row.",
+      "Length and loop: the voiceover runs about 50 words, which is around 20 seconds and over the 10-18s target. Trim beat 4 from \"Overdraft fees punish being broke. Alert at fifty, and the coffee stays four. Save this.\" to \"Set an alert at $50. The coffee stays $4.\" That also loops back to the hook. Also give beat 1 an actual visual, such as a receipt stamp or a $4 to $39 flip, instead of text alone."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Beat 3 repeats the receipt. The bars show $4 vs $39 right after the receipt showed $4 + $35 = $39, and the flip in beat 1 showed it before that. The same number appears three times. Replace the bars with something new, such as a stake that scales: '$35 fee x 6 a year = $210' or 'Fees cost U.S. households $___ a year' (only if you can source it). If you keep the bars, use the real contrast, $4 coffee vs $35 fee, and say 'nearly nine times' on screen. Right now that line is only spoken.",
+      "The fix is thin and slightly off. 'Alert at $50' is arbitrary, and someone who is 'broke before payday' may sit under $50 all month, so the alert would fire constantly. Change it to 'Alert at $25, the day before rent hits' or 'Alert when you drop under your weekly spend'. Add one how-to step, e.g. 'Bank app > Alerts > Low balance'. That makes it doable tonight.",
+      "The beat 4 checklist wastes its slot. 'Coffee stays $4' is not an action, it's a repeat of the line. Make the three items real steps: 'Open alerts in your bank app', 'Set low-balance at $25', 'Turn off overdraft on your debit card (if you can)'. Last item only if accurate for most US banks. That gives people a save-worthy slide.",
+      "Accuracy and overclaim: 'Coffee stays $4' and 'A low-balance alert keeps the coffee at $4' promise too much. An alert warns you, but it doesn't block the charge. Say 'An alert gives you time to move $20 in first.' The caption caveat about fees varying and banks declining is good, so keep it. Also make clear on screen that the $35 only hits if overdraft coverage is on.",
+      "Talkability and originality are middling. Overdraft fees are a well-worn tip. Take the reader's side more boldly in the last beat or caption, e.g. 'A $35 fee for being $1 short isn't a mistake, it's their business model.' Close with a stance or 3-word question, e.g. 'Ever paid one?'. The send CTA ('the friend living at three dollars') names a person, which is good, but use it only if the last few posts didn't."
     ]
   }
 ]
