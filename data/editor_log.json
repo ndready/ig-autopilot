@@ -1,54 +1,6 @@
 [
   {
     "kind": "carousel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Table slide: '$2,000 raise, after tax [+$780]' reads as if $780 is the after-tax raise. The $780 is the saved half, and half of $1,600 is $800. Relabel the columns ('Raise / Saved in a year') and use the same rounding as the $3,000 row. Either round the weekly amount down and say so, or show $800, $1,200 and $2,000.",
-      "The $3,000 row uses a 20% tax rate. The $2,000 and $5,000 rows quietly do the same, and the $5,000 row ($1,976) doesn't say so. Add 'at 20% example tax' to the table title or kicker so the numbers can be checked.",
-      "Cover sub: 'Half of it is $11,960 in 10 years.' 'It' is vague, and it assumes the raise lasts 10 years. Write '$23 a week saved is $11,960 in 10 years.' That matches the bars slide and the caption.",
-      "Slide 2: 'disappears into $6 coffees and delivery fees. You'd never see it.' This is a loose claim, and the $6 coffee has no tie to the $46. Make it countable and dry: 'Say $46 a week becomes 2 delivery orders and a $6 coffee. Gone by Friday.' Or cut it and let the big number do the work.",
-      "Slides 6 and 8 both show the same savings growth, so the table repeats the bars. Swap the table for one new angle, such as a 'what $23 buys you' comparison or the first-month action. Alternatively, add a line like 'No interest counted, so real savings could be a bit higher' to the bars slide. Keep one saveable rule with a number, such as 'Save half of the after-tax raise'."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "Pay cadence mismatch: the audience is paid monthly, but every action is weekly. The checklist says 'Do this on payday' and then 'Set a $23 weekly auto-transfer'. Either add a monthly version ('$100 a month, about $1,200 a year') or change the first item to 'Open your bank app' and drop 'payday'. The weekly figure works as the hook, but the action should match how they get paid.",
-      "The cover's strongest stake is buried. The $11,960 over 10 years sits in small sub text, while the hook only gives $46 a week. Make the sub '$1,196 a year, $11,960 in 10 years' or lead the cover with the yearly total. Stakes are still modest, so the 10-year figure needs to be the visual payoff.",
-      "Slide 7 breaks the one-action-per-slide rule. The checklist has four items, and 'Spend the other $23, guilt-free' is a permission line, not a task. Cut it to 3 steps: 'Open your bank app', 'Set a $23 weekly transfer', 'Name it future you'. Move the spend-it permission to the split slide or the CTA.",
-      "Slides 6 and 8 both show the same $23 growth, as bars and then as a table, so one is redundant. Keep the bars. Make slide 8 a different payoff, such as 'Week 44: your first $1,000', or merge it into a single big_number slide. That also pays off the 'first $1,000' promise more clearly.",
-      "Slide 6's 'No interest counted, so real savings could be a bit higher' is a hedge and implies returns. Change it to 'Same raise every year, no interest counted' or 'Assumes this raise stays the same for 10 years', which states the assumption plainly. Also define 'after tax' once, e.g. 'after an example 20% tax', on slide 2 or 3, since the cover and big slide use the phrase before the math appears."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Hook and cover mix pre-tax and after-tax numbers. 'A $3,000 raise is $46 a week' is wrong as written, because $3,000 / 52 is $57.69. Only the $2,400 after-tax figure gives $46. Change the hook to 'A $3,000 raise is ==$46== a week after tax. Split it.' or 'A $3,000 raise nets $46 a week. Split it.' Add the same 'after tax' wording to the caption's first line.",
-      "The checklist action breaks the numbers. The whole post runs on $23 a week, but the checklist says 'Set a $100 monthly transfer'. That is $1,200 a year, not $1,196, and it shifts the cadence mid-post. Write 'Set a $23 weekly auto-transfer' and name the screen: 'Open your bank app > Transfers'. The table can keep '$100 a month' as an 'about' line.",
-      "Slide 6 has an unclear assumption: 'Assumes this raise stays the same for 10 years.' What it actually assumes is that you save $23 every week, with no interest. Rewrite it as 'Saving $23 every week, no interest added.' That is the plain and honest version, and it avoids any investing implication.",
-      "Slide 2 is muddled and slightly off-voice. 'Raises don't vanish. They just get delivered.' is a cute line, but a tired reader may not get the pun. The 'where it goes' receipt (2 orders x $20 + 1 coffee $6) reads like a made-up fact about the reader. Reframe it as hypothetical: 'Say it drifts into 2 delivery orders ($40) and a coffee ($6).' Then drop the 'delivered' pun or explain it in 5 words.",
-      "Slides 2, 3 and 4 spend three beats before the split, which is the actual idea. Slide 3 (big $46) repeats the cover and slide 4 explains it. Merge 2 and 3, or move the 'math' slide up to slide 3, so the split lands by slide 4. Use the freed slide for a stakes visual, such as '$11,960 in 10 years' as a big_number, instead of burying it in bars."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Audience mismatch: the niche profile says readers are paid monthly, but every number assumes 26 biweekly paychecks. Add one line on the 'big' slide or the table: 'Paid monthly? $50 x 12 = $600 a year. Make it $100 and it's $1,200.' Otherwise half the audience can't use the math.",
-      "Slide 6 (versus, '$25 a week' vs '$1,300 a year') adds a new unit. $25 a week does equal $1,300 a year, but the reader just learned '$50 a paycheck', so the slide reads as two different amounts. Also, 'a week vs a year' isn't a real contrast and 'feels doable' is filler. Replace it with a real contrast, e.g. left 'Save what's left: $0 most months', right 'Move $50 first: $1,300 by next December'. Or cut it to avoid repeating the bars slide.",
-      "The $1,300 math appears on three slides (big number, math, table), and the table is mostly the same math again. Cut the table or turn it into the count-up the brief asks for: milestone rows with real dates, e.g. 'Jan 15: $50', 'Jun 25: $650', 'Dec 31: $1,300', and delete the duplicate 'math' slide. Right now the count-up style isn't visible until slide 8.",
-      "Checklist breaks the one-action-per-item rule. 'Pick a separate savings account' and 'Set $50 auto-transfer' are two jobs, and 'Done. Skip the spreadsheet.' is not an action. Use: 'Open your bank app', 'Choose a savings account', 'Set $50 to move on payday', and finish with a rule line such as 'Rule: move it first, spend the rest'. Also say 'a savings account separate from checking' once, in plain words.",
-      "Stakes and hook: $50 is small, and the yearly figure is hidden until slide 3. Test the cover as '$50 a payday is $1,300 a year' (the playbook's yearly-cost lead) with the sub 'One transfer. Five minutes. No spreadsheet.' Also label the alt hook 'Saving $25 a week is not small' correctly (it's per week, not 'per_day'), and swap the clunky 'Examples, not advice.' on the CTA for a dry line like 'Future you won't ask where it went.'"
-    ]
-  },
-  {
-    "kind": "carousel",
     "overall": 7.4,
     "pass": false,
     "notes": [
@@ -3591,6 +3543,54 @@
       "Beat 4 (voice): 'Fifty work weeks of Wednesdays is $1,150 back. The other four lunches stay.' is long for a 10-18 second reel and it makes the viewer do the math ($23 x 50). Cut it to 'One packed day: $1,150 back.' Put the one-line math ($23 x 50 = $1,150) on screen as the payoff, in the math-line style the playbook allows.",
       "The last beat doesn't loop back to the hook. It ends on $1,150 and never returns to $7,000. Finish on a contrast, e.g. 'Still $5,850 of lunches. Zero guilt.' That is $7,000 - $1,150, and the 'plan it, don't quit it' stance gets proven. The beat label 'remember' should carry a rule such as 'Plan the lunch. Don't ban it.'",
       "Beats 3 and 4 both show $28 vs $5, so the visual repeats the point. Make beat 3 the 'pack day' versus and make beat 4 a single big number, or a week grid with one ticked day and a '$1,150' count. A checklist of five lines with four identical '$28 lunch' items is a mildly dull wall of text."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Hook 'When rent eats 55%, a 15% rule is ==rough==.' is vague and half-math. 'Rough' says nothing, and the reader has to relate two percentages. Your own draft has a better one: 'You're not bad at saving. Your ==rent== is huge.' It has no numbers, it takes the reader's side, and it fits the 'not your fault' test in the playbook. Use it as beat 1, then put 55% on screen as the proof.",
+      "Beat 1 has no visual. The cover frame is plain text, which is weak for a sound-off viewer. Add a visual such as a 'count' showing 55% big with 'of $2,400 gone to rent' small. The viewer then sees the problem in one second.",
+      "Stakes are small. '$28 a week' feels trivial, and it's the final payoff. Use the number tied to the promise: '$120 a month is $1,440 in a year.' Change the last beat to '==$1,440== by next December' (the math is $120 x 12). Keep $28 as the supporting line only. Right now $360, $720, $120, $960 and $28 are too many numbers.",
+      "No clear action for today. 'Start with 5%' is advice, but the reader doesn't know what to do. Change the end of beat 4 to 'Set a $28 transfer for payday', and replace 'Save this for payday' with a save line that names who: 'Save this for the friend whose rent is half their check.' That also fixes shareability, which is currently generic.",
+      "Beat 4 repeats beat 3. '$28 a week' appears in both the line and the text, so the loop back to the hook is missing. Close with the opening feeling: 'Your rent isn't the failure. Skipping the start is.' Or a rule: 'Rent at 55%? Start at 5%.' Also add one caveat in the caption: 'Most guides say keep rent under 50%, so 55% is a squeeze, not your fault.' That gives people something to agree with or argue about in the comments. Math is all correct: 55% of $2,400 is $1,320, 15% is $360, $720 left, 5% is $120, $960 left."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy, final beat: 'Set a $28 transfer for payday.' Your audience is paid monthly, and the caption and visual say $120 a month. A $28 payday transfer doesn't match the plan. Change it to 'Set a $120 transfer for payday' and keep '$28 a week' only as the small-feeling comparison in beat 3.",
+      "Accuracy, caption: 'Most guides say keep rent under 50%' is an unsupported claim. The usual rent rule people quote is about 30%, and 50% in 50/30/20 covers all needs, not just rent. Cut it. Write 'Rent at 55% of your check is a squeeze, and it's not your fault.' Don't cite a rule you can't back up.",
+      "Beat 4 is too crammed for 18 seconds: '$1,440 by next December. Rent isn't the failure. Skipping the start is. Set a $120 transfer for payday.' That's four sentences and three ideas. Drop 'Skipping the start is', which also edges toward blame. Use: 'Rent isn't the failure. $120 on payday is a start.' Make the on-screen text the rule to remember ('Start at 5%') instead of repeating the number.",
+      "Beat 2 and the versus note: '$720 for everything else' is the real payoff, but the voice line stacks three numbers ('$1,320 of $2,400... $720'). Let the split visual carry $1,320 and $360. Say only: 'A 15% rule leaves $720 for everything else.' Also change 'too big at 55% rent' to a feeling, e.g. 'feels impossible', rather than a verdict.",
+      "Stakes and share hook: $1,440 is okay, but tie it to the account promise: '$120 a month is your first $1,000 by September.' That gives a milestone people can picture. Make the send CTA specific, e.g. 'Send this to the friend whose rent is half their check', and drop 'Save this' so it isn't doing two jobs. The caption's first line repeats the hook, so use that space for a 3-word question like 'What's your rent percent?'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Beat 4 repeats beat 3. Beat 3's text is '$28 a week to start' and beat 4's text is 'Start at 5%'. The last beat should be the rule to remember and loop back to the hook. Change beat 4's text to 'Rent isn't the failure' (or 'Bills first. $120 second.') and keep the $1,000 count visual.",
+      "Beat 4's line holds three ideas: the September goal, 'rent isn't the failure' and '$120 on payday'. Cut it to 'Rent isn't the failure. $120 on payday is a start.' Move the September goal into the visual or the caption.",
+      "'Your first $1,000 by September' depends on when the reader starts. $120 x 9 months is $1,080, so it only works from January. Say 'about 9 months' or '$120 x 9 = $1,080', and use the same wording in the visual and the caption.",
+      "The post never shows what the 5% start leaves them. $2,400 - $1,320 - $120 = $960, against $720 under the 15% rule. A beat 3 versus of '$720 left' against '$960 left' would make the point in one glance and replace the weaker 'feels impossible' note. It would also raise the stakes, which are low at $28 a week. Show '$1,440 a year' on the final count too.",
+      "No action for today. All four beats have cta:false. Make the last on-screen line or the caption say 'Set a $120 transfer for payday' (or '$28 a week if you're paid weekly'). Right now the caption only says 'send this' and 'what's your rent percent?'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Beat 1 hook 'Rent takes 55%. Now someone says save 15%.' has two bare percentages and a vague 'someone'. A tired thumb has to work out the clash. Lead with the felt scene and one number, e.g. 'Rent eats your check. Then they say save 15%.' Put 55% on screen as the big count and keep 15% in the voice.",
+      "Beat 2 shows '$720' as the headline, but the viewer doesn't know what it's for. Change the on-screen text to '==$720== left for everything else' or '==$720== for food, gas, life'. That makes the squeeze felt, and it's the real payoff of the hook.",
+      "Beat 4 is the weakest beat. The line says 'Rent isn't the failure' while the visual shows '$1,440 a year. Past $1,000 in 9 months'. That is three numbers (1,440, 1,000, 9 months) and a different idea from the voice. Cut to one number. Use '==$1,000== by month 9' as the visual, and close with the rule to remember, e.g. 'Start at 5%. Not at someone else's 15%.' That also loops back to the hook.",
+      "Beat 3 puts '$960' as the headline, which makes the win sound like 'what you keep'. The habit is the $120 saving. Show the versus as 15% = $360 saved against 5% = $120 saved, with '$960 left' in the note. The numbers stay the same and the action becomes the focus. Don't say '$28 a week' in the voice AND the caption. Pick the one you want and drop the other.",
+      "Caption gives two actions ('$120 transfer for payday, or $28 a week if you're paid weekly') plus a math chain ('$120 x 9 = $1,080'). Keep one action: 'Set a $120 transfer for payday.' Drop the 9-month math from the caption, since it's already on screen. 'A 15% rule is advice for people with cheaper rent' is a good bold stance. Make it sharper and more personal: 'A 15% rule assumes cheaper rent than yours.'"
     ]
   }
 ]

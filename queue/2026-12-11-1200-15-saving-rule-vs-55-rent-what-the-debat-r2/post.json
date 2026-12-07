@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-11",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "breakdown",
+  "hook_formula": "named scene + contrast",
+  "topic": "15% saving rule vs 55% rent: what the debate math looks like on a real",
+  "angle": "Say your monthly take-home is $2,400. Rent at 55% = $1,320. A 15% savings rule = $360. That leaves $2,400 - $1,320 - $360 = $720 for everything else. Show a starter version: 5% = $120 a month, or about $28 a week. Hook: 'A 15% rule is ==not== simple at 55% rent'. Keep it cash savings only, with no investing talk. | lead with: At 55% rent on $2,400, a 15% rule leaves $720 | lead with: At 55% rent on $2,400, a 15% rule leaves $720 | lead with: At 55% rent on $2,400, a 15% rule leaves $720",
+  "hook": "Rent takes ==55%==. Now someone says save 15%.",
+  "source": "daily-scan",
+  "why_now": "A Jubilee debate between Kevin O'Leary and 20 Gen Z workers is still being covered. A participant described spending 55% of income on rent, and O'Leary pitched saving 15% of each paycheck. Fortune's story is from Nov 27, so it's a week old but still circulating. Skip O'Leary's stock-market advice entirely.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "named scene + contrast",
+      "text": "Rent takes ==55%==. Now someone says save 15%.",
+      "score": 84
+    },
+    {
+      "formula": "not-your-fault flip",
+      "text": "A 15% savings rule wasn't built for ==55% rent==.",
+      "score": 76
+    },
+    {
+      "formula": "quiet truth",
+      "text": "Saving ==$28== a week still counts.",
+      "score": 70
+    },
+    {
+      "formula": "identity call-out",
+      "text": "If rent takes most of your check, ==read this==.",
+      "score": 68
+    },
+    {
+      "formula": "permission",
+      "text": "Rent isn't the ==failure==. The rule is.",
+      "score": 72
+    }
+  ],
+  "caption": "Rent takes 55%. Now someone says save 15%.\nOn $2,400, a 15% rule leaves $720. A 5% start is $120 a month, $1,440 a year, and $120 x 9 = $1,080. Set a $120 transfer for payday, or $28 a week if you're paid weekly.\nA 15% rule is advice for people with cheaper rent. What's your rent percent?\nSend this to the friend whose rent is half their check.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 8,
+    "numbers": 10,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 6,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 hook 'Rent takes 55%. Now someone says save 15%.' has two bare percentages and a vague 'someone'. A tired thumb has to work out the clash. Lead with the felt scene and one number, e.g. 'Rent eats your check. Then they say save 15%.' Put 55% on screen as the big count and keep 15% in the voice.",
+      "Beat 2 shows '$720' as the headline, but the viewer doesn't know what it's for. Change the on-screen text to '==$720== left for everything else' or '==$720== for food, gas, life'. That makes the squeeze felt, and it's the real payoff of the hook.",
+      "Beat 4 is the weakest beat. The line says 'Rent isn't the failure' while the visual shows '$1,440 a year. Past $1,000 in 9 months'. That is three numbers (1,440, 1,000, 9 months) and a different idea from the voice. Cut to one number. Use '==$1,000== by month 9' as the visual, and close with the rule to remember, e.g. 'Start at 5%. Not at someone else's 15%.' That also loops back to the hook.",
+      "Beat 3 puts '$960' as the headline, which makes the win sound like 'what you keep'. The habit is the $120 saving. Show the versus as 15% = $360 saved against 5% = $120 saved, with '$960 left' in the note. The numbers stay the same and the action becomes the focus. Don't say '$28 a week' in the voice AND the caption. Pick the one you want and drop the other.",
+      "Caption gives two actions ('$120 transfer for payday, or $28 a week if you're paid weekly') plus a math chain ('$120 x 9 = $1,080'). Keep one action: 'Set a $120 transfer for payday.' Drop the 9-month math from the caption, since it's already on screen. 'A 15% rule is advice for people with cheaper rent' is a good bold stance. Make it sharper and more personal: 'A 15% rule assumes cheaper rent than yours.'"
+    ]
+  },
+  "scheduled_at": "2026-12-11T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 47",
+  "beats": [
+    {
+      "line": "Rent takes 55%. Now someone says save 15%.",
+      "text": "Rent takes ==55%==. Now someone says save 15%.",
+      "label": "the squeeze",
+      "visual": {
+        "type": "count",
+        "number": "55%",
+        "label": "of your ==$2,400== goes to rent"
+      },
+      "cta": false
+    },
+    {
+      "line": "On $2,400, a 15% rule leaves $720. It's advice for cheaper rent.",
+      "text": "A 15% rule leaves ==$720==",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,400== paycheck",
+        "items": [
+          [
+            "Rent",
+            "$1,320"
+          ],
+          [
+            "15% rule",
+            "$360"
+          ],
+          [
+            "Everything else",
+            "$720"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Try 5% instead. $120 a month, about $28 a week. You keep $960.",
+      "text": "5% leaves you ==$960==",
+      "label": "start small",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "15% rule",
+          "value": "$720",
+          "note": "left after saving $360"
+        },
+        "right": {
+          "label": "5% start",
+          "value": "$960",
+          "note": "left after saving $120"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent isn't the failure. $120 on payday is a start.",
+      "text": "Rent isn't the ==failure==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,440",
+        "label": "a year. Past ==$1,000== in 9 months"
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Rent takes ==55%==. Now someone says save 15%.",
+  "cover_sub": "built for cheaper rent",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 23.248
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T14:00:00-05:00",
+    "status": "queued"
+  }
+}
