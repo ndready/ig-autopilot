@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-09",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "breakdown",
+  "hook_formula": 20,
+  "topic": "“crazy that $5 a day on takeout turned into $1,825 this year huh”",
+  "angle": "lead with: $5 a day on takeout is $1,825 a year",
+  "hook": "You're allowed takeout. It's ==$2,184== a year.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed takeout. It's ==$2,184== a year.",
+      "score": 86
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Takeout isn't the problem. The ==delivery fee== is.",
+      "score": 74
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you what ==3 orders== a week add up to.",
+      "score": 70
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone who says ==\"it's only $14\"==.",
+      "score": 66
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you order takeout on payday, ==watch this==.",
+      "score": 62
+    }
+  ],
+  "caption": "You're allowed takeout. It's just $2,184 a year.\nA $14 order, three times a week is your first $1,000 twice. Match each order with a $5 move to savings.\nSend this to the friend who says it's only $14.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 7,
+    "numbers": 6,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy gap: the payoff says '$2,184 = your first $1,000, twice', but the fix only moves $5 per order. That saves $5 x 156 = $780 a year, not $2,184. Either change the last beat to 'Match each order with $5. That's $780 by next December', or reframe the twist as 'that's what it costs, not what you must save'. As written, the rule doesn't deliver the promise.",
+      "Brief mismatch: the brief says to lead with '$5 a day on takeout is $1,825 a year'. The draft swapped in a $14 x 3 x 52 example and never uses $1,825. The math is correct (14 x 3 x 52 = 2,184), but a $5-a-day framing is simpler. 'You're allowed takeout. It's $5 a day.' needs no math at all. Use the brief's number or say why you dropped it.",
+      "Hook line 'You're allowed takeout. It's just $2,184 a year.': the voiced line says 'just' but the on-screen text doesn't. 'Just' undercuts the stakes and sounds sarcastic. Drop it from the voice line and the caption so voice, screen and caption match. The hook's feeling is good. The $2,184 arrives with no context until beat 2, which is fine as curiosity.",
+      "Last beat voice line is about 20 words: 'Takeout's fine. Match each order with $5 for future you. Send this to the friend who says it's only $14.' That's too much for the final 3-4 seconds. Cut to 'Takeout's fine. Match each order with $5.' and put the send prompt on screen or in the caption only. End by looping to the hook, e.g. 'Still allowed. Now it's paying you back.'",
+      "Originality is the weak point: takeout cost math is a well-worn money-content topic. The 'first $1,000, twice' tie to our promise is the fresh bit. Move it earlier, into beat 2, and keep the $14 x 3 x 52 line on screen only for a second. Beats 2 and 3 are both number-heavy and could be tightened into one."
+    ]
+  },
+  "scheduled_at": "2026-12-09T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 35",
+  "beats": [
+    {
+      "line": "You're allowed takeout. It's just $2,184 a year.",
+      "text": "You're allowed takeout. It's ==$2,184== a year.",
+      "label": "permission",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$14== delivery order",
+        "items": [
+          [
+            "Burrito bowl",
+            "[-$10]"
+          ],
+          [
+            "Delivery fee",
+            "[-$2]"
+          ],
+          [
+            "Tip",
+            "[-$2]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$14]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A $14 order, three times a week.",
+      "text": "$14 x 3 x 52 weeks",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$2,184",
+        "label": "a year from ==$14== x 3 a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "That's your first $1,000, twice, with $184 to spare.",
+      "text": "Your first $1,000, ==twice==",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,184==",
+        "items": [
+          [
+            "First $1,000",
+            "$1,000"
+          ],
+          [
+            "Second $1,000",
+            "$1,000"
+          ],
+          [
+            "Left over",
+            "$184"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Takeout's fine. Match each order with $5 for future you. Send this to the friend who says it's only $14.",
+      "text": "Match every order with ==$5==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "The rule",
+        "items": [
+          "Order the takeout",
+          "Move $5 to savings",
+          "Every single time"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "You're allowed takeout",
+  "cover_sub": "most people guess wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.28
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T14:00:00-05:00",
+    "status": "queued"
+  }
+}
