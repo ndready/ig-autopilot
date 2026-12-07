@@ -1,52 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "It's on voice and good for 'permission to enjoy money', but it has no number. Add a cap: 'one thing under $50'.",
-      "'completely worth it' is vague. The $50 cap gives people something concrete to name.",
-      "Add a reason to engage: 'Spending on purpose isn't the problem.'",
-      "There's no action. Add 'Scroll your bank app for 2 minutes and find it.'"
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "The math is right: $1,000 / $25 = 40 weeks. Add 'about 9 months' so it's easier to picture.",
-      "'The balance is slow. The habit is the fast part.' is abstract. Replace it with '$25 x 40 = $1,000, no spreadsheet.'",
-      "There's no send line. Add 'Send this to the friend who says they'll start when they earn more.'",
-      "The auto-transfer action is good. Keep it as the single action."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "Poll options skip the long end. \"Under 2 weeks\" and \"About a month\" leave out anyone with more runway. Add a third option like \"3 months+\".",
-      "\"how long would $1,000 last you?\" has no baseline. Write \"Say your bills and food run $2,000 a month\" so the answer means something.",
-      "Show the math: $2,000 a month is about $67 a day, so $1,000 lasts about 15 days. That gives the poll a reference point.",
-      "Nothing to do today. Close with \"Open your bank app and add up last month's bills and food.\"",
-      "No send line. Add one only if the post stays short."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "The math is right: 4 x $30 = $120 and $30 x 4 weeks = $120. But the stakes are one $120 jacket. Add what happens when three plans overlap: \"Three of these at once is $90 due per round.\"",
-      "Say what the saver gets. Add \"nothing owed\" to the save side so the contrast is concrete.",
-      "\"Same money, if there are no fees\" is a good honest caveat. Keep it.",
-      "Nothing to act on. A poll can skip an action, but a one-line send prompt would help shares.",
-      "The hook \"Same $120 jacket.\" is soft. It works better once the stakes line is in."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.4,
     "pass": false,
     "notes": [
@@ -3545,6 +3499,54 @@
       "The hook is long and starts with a unit, not a claim. Shorten to 'One week of bills: about $460.'",
       "Put the assumption second: 'That's if yours run $2,000 a month.'",
       "End with a 3-word question ('What's your number?'), as our playbook suggests."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Slide 8 (table) repeats the weekly, monthly, yearly and half figures already shown on slides 3, 5 and 6. Cut it, or merge it into the checklist as the 'screenshot this' slide. That gives 8 slides with no repeated numbers, and the new room can hold the $1,000 payoff.",
+      "The post has two ideas: check your number, and plan for half. Slides 6 and 7 also give two actions (set $200 aside, find your number). Keep the brief's idea, 'check your number'. Move 'plan for half' to one line on the payoff slide and the caption. Put the checklist before the trick so the last action is clear.",
+      "Slide 6 math skips a step: '[-$400] now, [-$200] plan, = [+$2,400] kept'. A sound-off viewer can't see where $2,400 comes from. Write: '$400 - $200 = $200 saved a month', then '$200 x 12 months = $2,400 kept'. Also say what 'plan for half' means: 'Order half as much. Move $200 to savings on payday.'",
+      "The caption's 'first $1,000 in 5 months' ($200 x 5) is the best payoff, and it appears nowhere in the slides. Add it as a big_number or math slide: '$200 x 5 months = $1,000'. This ties the post to the account promise and the bars slide, so the bars comparison pays off.",
+      "The versus slide has weak copy: 'feels like a blur' and 'about, and easier to see'. $92 x 4 = $368, not $400, so 'about' invites doubt. Replace the notes with '$400 / 4.3 weeks' and 'one dinner out a week, plus lunches', or drop the slide. Add one baseline to the stakes, such as 'On $3,000 take-home, $400 is 13% of pay', because $4,800 means more once you know what it is a share of. The CTA body 'Your number may differ' is also weak. Try 'Follow for one money page a day.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Slide 5 (versus, weekly view): the note 'one dinner out a week, plus lunches' is vague, and it doesn't match slide 2's math of 20 orders x $20. $93 a week is about 4.6 orders, not one dinner. Cut this slide or change the note to '$400 / 4.3 weeks = about $93 a week'. Better still, replace it with a slide that adds something new, such as a Say-you-take-home-$3,000 bar showing $400 as 13% of pay.",
+      "Slide 3 (big number) only repeats the cover's $4,800, so the reader gets the same reveal twice. Make the big number new, such as '13%' with the label 'of a $3,000 paycheck goes to takeout', and move the $400 x 12 = $4,800 line into slide 2's math. The first three slides then each carry a new fact.",
+      "Slide 7 math: '$400 - $200 = [+$200] a month' mislabels what's left as a gain. Write '$200 moved to savings each month' on one line, then '5 months x $200 = $1,000'. The caption says 'each payday', so add a monthly-pay line to match: 'Paid monthly? Move $200 on payday.' Use the same wording in the caption.",
+      "The post has two actions, 'check your own number' and 'plan for half'. The playbook says one action per post. Make the table the single action, and name the screen on slide 6: 'Open your bank app, search 'food', last 30 days'. The 'plan for half' slide should read as the example, not a second task. The table also asks for 'Share of your take-home' without a take-home row, so add 'Monthly take-home $____'.",
+      "The idea is the familiar 'small spend adds up' takeout tip, so originality is low. Sharpen it with the permission angle from your own hook options: 'Keep takeout. Cap it at $200.' Also fix slide 4 so the comparison isn't hollow: 'Takeout for 1 year: $4,800' against 'Your first $1,000: 2.5 months of takeout' (4.8 months of takeout covers $1,000 ... check: $1,000 / $400 = 2.5 months), which makes the bars personal."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.6,
+    "pass": false,
+    "notes": [
+      "The post carries three ideas: check your number, cap takeout at $200, and move $200 on payday. The brief is 'Check your own number.' Make the check-your-number table the one action. Keep the $200 cap as a single example slide and move the 'move $200 on payday' step (slide 6) to the caption, per the one-action rule.",
+      "Slide 4 bars compare 1 year ($4,800) against 2.5 months ($1,000), so the time spans differ and the picture is hard to read with sound off. Use three bars on one scale: '1 month $400', '2.5 months $1,000', '12 months $4,800'. Then the title 'Your first $1,000 is 2.5 months of takeout' is visible at a glance.",
+      "Slides 4, 5 and 6 each restate the $200 cap or the 2.5-month fact, and the cover sub already says 'Keep takeout. Cap it at $200.' That spends the slide 5 payoff on the cover. Change the cover sub to 'Check yours in 2 minutes.' so it matches the brief, and let slide 5 deliver the cap as the reveal.",
+      "Slides 7 and 8 (checklist, then table) are redundant, because both walk through the same four steps. Merge them into one 'screenshot this' table slide with a one-line instruction ('Bank app > search food > last 30 days'). The freed slide can show a 10-year line, '$4,800 x 10 = $48,000', to raise the stakes. Label it 'at this pace, no interest' so it stays plain arithmetic.",
+      "The takeout-is-expensive angle is common. The fresh part is '$1,000 = 2.5 months of takeout', so make it the slide 3 big number instead of '13%'. Keep the 13% as one body line. Also add a unit to the 13% headline: '13% of a $3,000 paycheck goes to takeout', not 'is takeout'. The checklist's 'Search food' may miss orders labeled as delivery apps, so write 'Search your delivery apps and 'food''."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "The deck carries three ideas: the yearly cost, a $200 cap, and the $1,000 goal. The playbook says one idea per post. Make the yearly cost and 'check your number' the spine. Fold the $1,000 comparison into one slide and keep the cap as a single follow-up slide.",
+      "Slides 3 and 4 say the same thing: 2.5 months = $1,000. The bars slide also mixes time labels with dollars, and the $400 bar will be a sliver next to $4,800. Cut slide 4, or change it to a receipt-style split like '20 orders x $20 = $400 / 240 orders x $20 = $4,800'. That adds a new visual instead of repeating the number.",
+      "Slide 2 (step, 'Example: small orders add up') restates the cover math, so the viewer gets $4,800 twice before anything new. Merge it into the cover payoff, or start it from the reader's side: 'Say you've got $3,000 take-home. $400 is 13% of it.' Then the 13% line from slide 3 moves up and slide 3 stays purely about the $1,000.",
+      "The caption adds '$1,000 in 5 months' (cap at $200, set the other $200 aside on payday). No slide shows it. Put it on slide 5 as a one-line result under the right column: '$200 saved x 5 months = $1,000'. That also gives the paid-monthly line a home on screen. Right now the deck sells the cap without showing the payoff.",
+      "The caption gives three actions: check your number, cap at $200, set aside on payday. The playbook says one action per post. Make the caption's single action 'Open your bank app and add up delivery apps for the last 30 days', and move the cap to a soft example. Also rewrite the CTA body, 'Your $20 might be $12 or $35', which is confusing. Try 'Your average order may differ. Use your real one.' Then add the missing line 'Follow for one money page a day.'"
     ]
   }
 ]

@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-11",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": "real_cost (yearly stakes)",
+  "topic": "$400 a month on takeout is $4,800 a year. Check your own number.",
+  "angle": "lead with: $400 a month on takeout is $4,800 a year",
+  "hook": "$400 a month on takeout is ==$4,800== a year",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 91,
+  "hooks": [
+    {
+      "formula": "real_cost (yearly stakes)",
+      "text": "$400 a month on takeout is ==$4,800== a year",
+      "score": 91
+    },
+    {
+      "formula": "permission",
+      "text": "Keep takeout. Cap it at ==$200==.",
+      "score": 80
+    },
+    {
+      "formula": "not_x_its_y",
+      "text": "One $20 order is ==not== the problem. $4,800 is.",
+      "score": 78
+    },
+    {
+      "formula": "weeks_not_years (reframed)",
+      "text": "Your first $1,000 is ==2.5 months== of takeout",
+      "score": 74
+    },
+    {
+      "formula": "vs (head to head)",
+      "text": "Takeout vs your first $1,000: the ==yearly== math",
+      "score": 69
+    }
+  ],
+  "caption": "$400 a month on takeout is $4,800 a year.\nSay you take home $3,000: that's about 13%. Keep takeout, cap it at $200 and the year drops to $2,400.\nPaid monthly? Move $200 on payday. Your first $1,000 takes 5 months.\nSend this to whoever just said 'it's only $20'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.1,
+    "hook_words": 9,
+    "numbers": 41,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.6,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 8,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "The post carries three ideas: check your number, cap takeout at $200, and move $200 on payday. The brief is 'Check your own number.' Make the check-your-number table the one action. Keep the $200 cap as a single example slide and move the 'move $200 on payday' step (slide 6) to the caption, per the one-action rule.",
+      "Slide 4 bars compare 1 year ($4,800) against 2.5 months ($1,000), so the time spans differ and the picture is hard to read with sound off. Use three bars on one scale: '1 month $400', '2.5 months $1,000', '12 months $4,800'. Then the title 'Your first $1,000 is 2.5 months of takeout' is visible at a glance.",
+      "Slides 4, 5 and 6 each restate the $200 cap or the 2.5-month fact, and the cover sub already says 'Keep takeout. Cap it at $200.' That spends the slide 5 payoff on the cover. Change the cover sub to 'Check yours in 2 minutes.' so it matches the brief, and let slide 5 deliver the cap as the reveal.",
+      "Slides 7 and 8 (checklist, then table) are redundant, because both walk through the same four steps. Merge them into one 'screenshot this' table slide with a one-line instruction ('Bank app > search food > last 30 days'). The freed slide can show a 10-year line, '$4,800 x 10 = $48,000', to raise the stakes. Label it 'at this pace, no interest' so it stays plain arithmetic.",
+      "The takeout-is-expensive angle is common. The fresh part is '$1,000 = 2.5 months of takeout', so make it the slide 3 big number instead of '13%'. Keep the 13% as one body line. Also add a unit to the 13% headline: '13% of a $3,000 paycheck goes to takeout', not 'is takeout'. The checklist's 'Search food' may miss orders labeled as delivery apps, so write 'Search your delivery apps and 'food''."
+    ]
+  },
+  "scheduled_at": "2026-12-11T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "cobalt",
+  "page": "page 46",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "$400 a month on takeout is ==$4,800== a year",
+      "sub": "Keep takeout. Cap it at $200.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Small orders ==add up==",
+      "body": "Say 20 orders a month.",
+      "math": [
+        "20 x [-$20] = [-$400]",
+        "$400 x 12 months",
+        "= [-$4,800] a year"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "13%",
+      "title": "of a $3,000 monthly paycheck is ==takeout==",
+      "body": "Example: $400 / $3,000 = about 13%."
+    },
+    {
+      "template": "bars",
+      "title": "Your first $1,000 is ==2.5 months== of takeout",
+      "items": [
+        [
+          "Takeout for 1 year",
+          "$4,800"
+        ],
+        [
+          "Takeout for 2.5 months",
+          "$1,000"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Keep takeout. Cap it at ==$200==",
+      "left": {
+        "label": "now",
+        "value": "$400",
+        "note": "20 orders, $4,800 a year"
+      },
+      "right": {
+        "label": "capped",
+        "value": "$200",
+        "note": "10 orders, $2,400 a year"
+      }
+    },
+    {
+      "template": "step",
+      "label": "example",
+      "title": "The other ==$200==",
+      "body": "Paid monthly? Move $200 on payday.",
+      "math": [
+        "$200 moved to savings each month",
+        "5 months x $200",
+        "= [+$1,000]"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Find your ==number==",
+      "items": [
+        "Open your bank app",
+        "Search 'food', last 30 days",
+        "Add up the orders",
+        "Fill in the table"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your takeout ==number==",
+      "rows": [
+        [
+          "Monthly take-home",
+          "$____"
+        ],
+        [
+          "Takeout, last 30 days",
+          "$____"
+        ],
+        [
+          "Share of take-home",
+          "___%"
+        ]
+      ],
+      "total": [
+        "x 12 = yearly takeout",
+        "$____"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever just said 'it's only $20'",
+      "body": "Examples, not advice. Your $20 might be $12 or $35."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits. Cover: $400 a month on takeout is $4,800 a year. Slide 2 shows the math: 20 orders at $20 is $400 a month, times 12 months is $4,800 a year. Slide 3: $400 is about 13% of a $3,000 monthly paycheck. A bar chart shows a year of takeout is $4,800 and 2.5 months of takeout is $1,000. A comparison shows capping takeout at $200 a month cuts the year to $2,400. Moving the other $200 to savings each month reaches $1,000 in 5 months. A checklist walks through your bank app, and a fill-in table helps you find your own yearly takeout number.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T12:00:00-05:00",
+    "status": "queued"
+  }
+}

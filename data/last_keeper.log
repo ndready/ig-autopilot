@@ -1,141 +1,20 @@
-[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 4657 chars), retrying with 12000
 [autopilot] llm[daily-scan] ok
-[autopilot] keeper: daily scan +7 ideas
+[autopilot] keeper: daily scan +8 ideas
 [autopilot] llm[rescore] ok
-[autopilot] keeper: rescored 72 ideas
-[autopilot] llm[format-trends] ok
-[autopilot] keeper: 2026-12-07-2045-paycheck-vs-prices-a-3-raise-doesn-t-cov-r3 still weak after 2 tries (editor 6.8 < 7.0); holding it and filling the slot from the bank
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Hook: 'Your first $1,000 takes 20 weeks, not 20 years'. The 20 weeks has no baseline, and 'not 20 years' is an unsourced straw man. The playbook says to name what the number is based on. Try: 'Your first ==$1,000== is 20 weeks at $50. It buys 2 weeks of bills.' If that's too long: '$50 a week is ==$1,000== in 20 weeks'. Drop the '20 years' contrast.", "Clarity: the reel mixes two numbers that sound alike, 20 weeks to save and 2 weeks of coverage. The last beat blurs them: 'Twenty weeks of $50 covers two weeks of bills'. Rewrite it as one line: 'Save $50 a week. In 20 weeks you've got $1,000. That's 2 weeks of rent, food, transport and phone.' Make 'weeks of bills' the single idea. Beat 1's 'Here's what it buys' sets that up, so pay it off right there."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 7 (best 7) -> rewrite: ["Beat 3 line: 'Jobs reports are slow. Your cushion doesn't have to be.' is muddled. Reports aren't slow, hiring is, and the line has no number. Cut it. Replace it with 'Lose a paycheck and $1,000 gets you to about the 15th.' Only use that if you name the pay schedule. Otherwise use a plain line: '$1,000 is 2 weeks. $2,000 is 4. Both start with $50.'", "Beat 3 repeats beat 1 ('$1,000 covers about 2 weeks'), so there's no real twist. Make the twist the gap: 'You need $924 for 2 weeks. You're $76 over, so you're covered.' Or show the 20-week wait here as the payoff to the hook's open loop. Right now the 20 weeks only appears in beat 4."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Hook has no baseline. 'Your first $1,000 buys 2 weeks of bills' only works if the viewer knows it's a $2,000 month, and the playbook says to name the base. Try 'On $2,000 a month, $1,000 buys 2 weeks' (8 words). Keep the beat 1 visual as 'a $2,000 month' so a sound-off viewer gets it.", "Beat 2 on-screen text '$24,000 / 52 = $462 a week' skips a step and doesn't match the receipt, which shows monthly items. Use '$2,000 x 12 = $24,000' for the receipt total line, then '$24,000 / 52 weeks = $462 a week'. Put only one step on screen per beat, or split it into two short beats. Also check that the '[-$1,000]' bracket format is what the renderer expects."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[0;93m2026-12-06 05:09:57.620930451 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] voice: 6 lines, 40.2s
-[autopilot] generate: 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r4 (reel, editor 7.2, hook #Cost reveal score 86, grade 0.0, gate pass)
-[autopilot] keeper: replaced 2026-12-07-2045-paycheck-vs-prices-a-3-raise-doesn-t-cov-r3 (editor 6.8 < 7.0) -> 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r4
+[autopilot] keeper: rescored 80 ideas
 [autopilot] llm[carousel] ok
-[autopilot] generate: 2026-12-11 gate failed (1): ['Slides [8] have more than 30 words; max 25 per slide.']
+[autopilot] generate: 2026-12-11 gate failed (2): ['Reading level is grade 7.1; rewrite in shorter sentences and plainer words (grade 6 or lower).', 'Slides [6] have more than 30 words; max 25 per slide.']
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Stakes: $24 a month and $6 a week feel small, and the cover never shows the yearly total. Lead with the year, as the playbook suggests: 'A 3% raise on $3,000 a month is $1,080 a year. Prices take $1,368.' The $288 gap is the real hook. Also cut the 'Weekly feels doable' slide, which is filler and a fifth restatement of the same numbers. Replace it with a 5-year line ('$288 x 5 = $1,440 short, if the gap held') labelled as an example.", "Accuracy: slide 3 calls the raise '3% of $3,000 take-home'. A raise is usually a gross-pay figure, and taxes shrink the take-home part. Add one dry line: 'Taxes make your real raise smaller, so the gap is usually wider.' Also, '$288 ÷ 52 = about $6' is really $5.54. Write 'about $5.50 a week' or use '$6' only in the transfer step with 'round up'. Keep one figure everywhere."]
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Slide 8 (table) repeats the weekly, monthly, yearly and half figures already shown on slides 3, 5 and 6. Cut it, or merge it into the checklist as the 'screenshot this' slide. That gives 8 slides with no repeated numbers, and the new room can hold the $1,000 payoff.", "The post has two ideas: check your number, and plan for half. Slides 6 and 7 also give two actions (set $200 aside, find your number). Keep the brief's idea, 'check your number'. Move 'plan for half' to one line on the payoff slide and the caption. Put the checklist before the trick so the last action is clear."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Slide 4 body: 'Taxes make your real raise smaller, so the gap is usually wider.' This is an unsourced claim and it repeats its own title. It also clashes with the example, because $3,000 is treated as spendable money. Replace the slide with a real visual, such as a 'what if prices rise 5%' bars slide ($150 vs $90, so $60 short a month). Or cut it and drop the tax claim.", "Slides 2, 3 and 7 show the same numbers three times (math, then bars, then table). Cut the table slide, or turn it into the save slide with a rule of thumb that has a number: 'Raise % must beat price %. $3,000 x 0.8% gap = $24 a month.' The playbook asks for one saveable rule, and this deck has none."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Slide 4 body: 'Taxes make your real raise smaller, so the gap is usually wider.' This is an unsourced claim and it repeats its own title. It also clashes with the example, because $3,000 is treated as spendable money. Replace the slide with a real visual, such as a 'what if prices rise 5%' bars slide ($150 vs $90, so $60 short a month). Or cut it and drop the tax claim.", "Slides 2, 3 and 7 show the same numbers three times (math, then bars, then table). Cut the table slide, or turn it into the save slide with a rule of thumb that has a number: 'Raise % must beat price %. $3,000 x 0.8% gap = $24 a month.' The playbook asks for one saveable rule, and this deck has none."]
+[autopilot] generate: editor 7 (best 7.1) -> rewrite: ["Slide 5 (versus, weekly view): the note 'one dinner out a week, plus lunches' is vague, and it doesn't match slide 2's math of 20 orders x $20. $93 a week is about 4.6 orders, not one dinner. Cut this slide or change the note to '$400 / 4.3 weeks = about $93 a week'. Better still, replace it with a slide that adds something new, such as a Say-you-take-home-$3,000 bar showing $400 as 13% of pay.", "Slide 3 (big number) only repeats the cover's $4,800, so the reader gets the same reveal twice. Make the big number new, such as '13%' with the label 'of a $3,000 paycheck goes to takeout', and move the $400 x 12 = $4,800 line into slide 2's math. The first three slides then each carry a new fact."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
-[autopilot] generate: 2026-12-11-1000-a-3-raise-vs-3-8-price-growth-r1 (carousel, editor 6.7, hook #real_cost (brand) + yearly stakes score 91, grade 1.1, gate pass)
-[autopilot] keeper: replaced 2026-12-11-1000-a-3-raise-vs-3-8-price-growth (editor 6.8 < 7.0) -> 2026-12-11-1000-a-3-raise-vs-3-8-price-growth-r1
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Beat 1 line: "Two cards, $100 extra a month. Which one first?" The $100 is set up and never used. Either use it in beat 4 ("$100 extra clears the $400 card in about 4 months, minimums aside") or cut it. As written, the "about four months" claim looks invented.', 'Beat 4 and the caption never say what the two methods are. Define them in plain words the first time: "Avalanche: highest rate first. Snowball: smallest balance first." Right now a new reader has to guess which is which.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Accuracy: the $440 is the difference between what the two cards cost to hold. It is not what avalanche saves over snowball. Avalanche only saves the rate gap (10 points) on whatever extra money you point at B instead of A. Fix: either drop 'Know your $440' and 'the interest gap is $440 a year' as the payoff, or add a worked extra-payment line. Example: 'Put an extra $100 a month on B instead of A and you skip about $10 a month of interest ($100 x 10% / 12 = $0.83 a month, per $100 of extra payment)'. Check the math before you use any version of this.", "Accuracy: '$42 a month' times 12 is $504, not the $500 in the hook. Add 'about' once: 'about $42 a month, about $500 a year'. Also say once that this is simple yearly interest and ignores monthly compounding and minimum payments. For example: 'Rough math, if the balance never moves.' The hook shouldn't be longer, so put the caveat in beat 2 or the caption."]
-[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6 (best 6.7) -> rewrite: ["ACCURACY ERROR in beat 3 and the caption. '$100 extra on B skips about $10 a year' is wrong. $100 at 25% is $25 a year. Even $100 at Card A's 15% is $15, so $10 matches neither card. Fix beat 3's note to '$100 extra skips $25 a year'. Fix the caption to 'Each extra $100 on the 25% card skips about $25 a year in interest.' Also swap the line in beat 3 to match.", "The hook has no baseline. '$500 a year' is only true if the balance never moves, and that caveat appears only in beat 2. Write 'A $2,000 card at 25% costs ==$500== a year in interest'. Or add a short on-screen tag 'if you pay nothing down' in beat 1."]
-[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 5 lines, 40.1s
-[autopilot] generate: 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers-r1 (reel, editor 6.8, hook #23 score 85, grade 0.6, gate pass)
-[autopilot] keeper: replaced 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers (editor 6.8 < 7.0) -> 2026-12-11-1830-avalanche-vs-snowball-in-3-numbers-r1
-[autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-11 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."]
-[autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-11 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Accuracy, the 'versus' beat: 'off the list' and 'on the list' both show $1,300, and the note 'guilt with every latte' puts guilt on the same money. The twist is fine, but 'already paid for' is not true unless the reader sets the money aside. Change the right note to 'set aside, then spent' and add one line in the voice-over: 'Move $25 into a separate spot each week.' That turns the claim into a real action.", "Accuracy and the one-action rule: 'Open your notes app' tells the reader to list treats, but the whole idea is a pre-paid treat budget. The checklist never says to move the money. Replace the 4-item checklist with: 'Write 3 treats', 'Price each one', 'Total them: $25 a week', 'Set a $25 weekly auto-transfer'. Playbook: end with an under-10-minute action that names the screen. Keep it to one action per beat, so cut 'Open your notes app'."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Accuracy/clarity: the versus beat shows $1,300 on both sides, so it shows no gap, and 'The latte was never the problem. The surprise was.' is an unproven claim. Change the left note to 'spent without noticing' and the right to 'set aside first', and drop the latte line. Or write 'Same $1,300. One feels fine, one feels like a leak.'", "Accuracy: '$25 x 52 = $1,300' is correct. But the line 'More than a first $1,000' pushes a comparison the screen never shows. Either put it on screen ('$1,300 is past your first $1,000') or cut it. Also say 'a week of treats' once and don't mix 'a week' and 'weekly' in the same beat."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.8 (best 7.2) -> rewrite: ["Beat 5 text says 'Two steps, ==one page==' but the checklist beneath it has three items. Change the text to 'Three steps, ==one page==', or cut 'Total: $25 a week' as an item and keep two steps.", "Beat 5 line 'Write 3 treats and price them. Total: $25.' tells the reader their total will be $25. Their own treats will cost something different. Write: 'Tonight, write 3 treats and price each one. Say they add up to $25.' That keeps the framing hypothetical."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 6 lines, 38.8s
-[autopilot] generate: 2026-12-11-2045-pre-approved-little-treat-list-r1 (reel, editor 7.2, hook #22 score 88, grade 1.3, gate pass)
-[autopilot] keeper: replaced 2026-12-11-2045-pre-approved-little-treat-list (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-11-2045-pre-approved-little-treat-list-r1
-[autopilot] llm[plan] ok
-[autopilot] plan: 4 posts, 3 accounts to engage
+[autopilot] generate: editor 7.6 (best 7.6) -> rewrite: ["The post carries three ideas: check your number, cap takeout at $200, and move $200 on payday. The brief is 'Check your own number.' Make the check-your-number table the one action. Keep the $200 cap as a single example slide and move the 'move $200 on payday' step (slide 6) to the caption, per the one-action rule.", "Slide 4 bars compare 1 year ($4,800) against 2.5 months ($1,000), so the time spans differ and the picture is hard to read with sound off. Use three bars on one scale: '1 month $400', '2.5 months $1,000', '12 months $4,800'. Then the title 'Your first $1,000 is 2.5 months of takeout' is visible at a glance."]
 [autopilot] llm[carousel] ok
-[autopilot] generate: 2026-12-12 gate failed (2): ['Reading level is grade 6.8; rewrite in shorter sentences and plainer words (grade 6 or lower).', 'Slides [4] have more than 30 words; max 25 per slide.']
-[autopilot] llm[carousel] ok
-[autopilot] generate: 2026-12-12 gate failed (1): ['Reading level is grade 7.3; rewrite in shorter sentences and plainer words (grade 6 or lower).']
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 7 (best 7) -> rewrite: ['Slide 5 big number: "$3,240 of bills paid early every year" / "Same bills, bad timing." The $270 is a timing shift, not an extra cost, so $3,240 reads like money lost. Say what it really is: "$270 a month comes out before your pay lands. That\'s $3,240 a year of your cushion going to bills early." Or re-label it "$270 less cushion every month." Don\'t let the number imply a fee.', 'Slide 4: "Your first bill hits 12 days before payday" and the brief\'s "float $270 for 12 days" don\'t match. Only the phone ($120) is 12 days early. Internet is 7 days early and insurance 3. Write: "Phone lands 12 days early, internet 7, insurance 3." That\'s more accurate and more vivid. Also define "early" once: "before the paycheck that covers it."']
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.4 (best 7) -> rewrite: ['Accuracy, cover and slide 3: "That\'s $3,240 a year" and "$3,240 a year of cushion going to bills early" overstate the problem. $270 x 12 is the total of the three bills, which you\'d pay anyway. The real cost is a $270 float for 3 to 12 days each month. Rewrite the cover as "$270 of bills hit before payday. Every month." Or keep the yearly number only if it\'s framed honestly: "You front $270 a month, 12 months a year." Don\'t call it a yearly cost.', 'Slide 3 "less cushion every month" plus "Early means before the paycheck that covers it" is muddy. Replace the body with plain math: "Say you\'ve got $400 in checking on the 2nd. The phone bill takes $120 on the 3rd, so you\'re at $280 with 12 days to go." Label it as a hypothetical. It shows the felt problem and drops the weak \'cushion\' idea.']
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.6 (best 7) -> rewrite: ["Slide 3 math is incomplete and misleading. '= $280 left for 12 days' only subtracts the phone bill, while the two other bills hit on the 8th and 12th. Show all three: '$400 on the 2nd', '- $120 phone (3rd)', '- $90 internet (8th)', '- $60 insurance (12th)', '= $130 left for groceries and gas until the 15th'. That $130 is the felt problem and the real stake. Also retitle it 'Your balance by the 12th'.", "Stakes are weak. $270 that you eventually pay anyway doesn't feel costly. Make the pain the $130 low point, or use a computed total such as '$270 a month is $3,240 a year of bills paid before you're paid' ($270 x 12). Put that number on slide 5 instead of '$0 floated'."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: 2026-12-12-1000-3-bills-land-before-payday-so-you-float (carousel, editor 7, hook #3 score 86, grade 7.3, gate FLAGGED 1)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy and stakes: beat 3 compares one $300 date to a whole $2,000 monthly paycheck (15%). Pay-in-4 plans usually bill every 2 weeks, so $300 lands twice a month, which is $600 or 30%. Fix the line to something like 'Say all three bill every 2 weeks. That's $600 a month, 30% of a $2,000 paycheck.' Show it as the count visual with '$600' and '30%'. Update the hook, caption and closing beat to match. If you keep 15%, say 'on one date' every time so it isn't read as the monthly hit.", "Usefulness: the draft has a rule but no under-10-minute action. Add one that names the screen, e.g. 'Open your pay-later app and add up what's due this month.' Make it the final action beat, in place of the recap in beat 6. Keep it to one action."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy and clarity: the hook says '$600 a month' before the video says the plans bill every 2 weeks. Without that, three $100 plans reads as $300. Either put the assumption in the hook ('Three $100 pay-later plans bill $300 every 2 weeks') or move 'every 2 weeks' into beat 1. The brief's hook ('$300 due each date') is the safer base.", "Accuracy: the draft changed the brief's 15% ($300 of $2,000) to 30% ($600 of $2,000). The 30% is only right if two bills land each month. Say 'two bills a month' on screen, and add a baseline to the $600 ('2 dates x $300 = $600'). A month can have 2 or 3 biweekly dates, so say 'about'. Also say 'a $2,000 monthly paycheck', because 'paycheck' alone could mean biweekly."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.6) -> rewrite: ["Hook 'Three $100 pay-later plans put $300 due each date' is just 3 x $100, and it has no baseline. Name the cadence and the cost: 'Three $100 pay-later plans mean $300 due every two weeks.' Or lead with the total: 'Three $400 buys on pay in 4 is $1,200 in six weeks.'", "Beat 2 never says the boots and gift set are $400 each, yet beat 4 totals $1,200 as if they were. Fix the line to 'Three $400 buys: coat, boots, gift set. Each is 4 payments of $100.' Add the same prices to the receipt items, e.g. 'Coat $400, 1 of 4'. Define 'pay in 4' once in plain words: 'four equal payments, one today, one every two weeks.'"]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 6 lines, 39.1s
-[autopilot] generate: 2026-12-12-1200-three-pay-later-plans-put-300-due-on-eac (reel, editor 6.8, hook #6 score 80, grade 0.9, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Hook '$0 to $1,000 in 50 weeks. No app.' is clean but has no baseline for the $20. Try 'Save $1,000 in 50 weeks. Start with $20.' or lead with the cost-of-waiting contrast. Per the playbook, name what the number is based on in the first beat, e.g. '$20 a week. That's $1,000 by next December.'", "Stakes are thin: $1,000 over 50 weeks is the whole promise, and it's the 100th 'save $20 a week' post. Add a stake line in beat 3: 'A surprise $600 car repair is a crisis at $0, a shrug at $1,000.' Hypothetical framing, not a made-up result."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.8) -> rewrite: ["Accuracy and clarity: beat 3 mixes a monthly paycheck ($2,800, $2,790 gone by the 28th) with a weekly $20 transfer, and 'move $20 on payday' doesn't match a weekly schedule. Your audience is paid monthly. Either say 'Pick the weekday you get paid and move $20 that morning', or switch the whole post to the monthly equivalent (about $87 a month). Don't leave both.", "'Two weeks to spare' is never explained. A sound-off viewer won't know it means a year has 52 weeks. Write 'A year has 52 weeks. You'd finish 2 weeks early.' once in beat 2, and keep the 'Spare weeks left: 2' receipt row only if that explanation is there."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Beat 3 ('the twist') compares $10 a week with $20 a week. The gap comes from saving twice as much, not from moving the money first, so 'move it first' looks like it doubles your savings. Compare the same $20: 'Save what's left' might leave $0 some weeks, so it's maybe $0 to $600 in 50 weeks. Move it first and it's a flat $1,000. Or label the versus card 'what's left, $10' vs 'moved first, $20' and say outright that the amounts differ.", "Hook and beat 1: 'No app' clashes with the later 'Open your bank app'. A viewer will notice. Change it to 'No budgeting app.' The hook also lacks the baseline the playbook asks for. Try '$20 a week is $1,000 in 50 weeks. No budgeting app.' (11 words, so trim it: '$20 a week = $1,000 by week 50. No budgeting app.')."]
-[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 6 lines, 41.7s
-[autopilot] generate: 2026-12-12-1830-0-to-1-000-in-50-weeks-at-20-a-week-no-a (reel, editor 7.4, hook #13 score 85, grade 0.9, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-12 gate failed (1): ['Hook needs a number or a contrast (but/not/never/nobody/stop/instead...).']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: '47%, up 13 points' has no baseline or date. Beat 3 should say 'up 13 points from the year before' only if the source says so. Name the survey year in the caption and beat 2 ('A 2025 LendingTree survey') or drop the 'up 13' claim. Also 'BNPL users paid late' needs 'at least once' so the 47% isn't read as 47% of all payments.", "Stakes: the $75 across three plans is small and never tied to a cost of paying late. Add one line with a real consequence, such as 'Miss one $30 payment and a $7 late fee is 23% of it.' Only use a fee figure you can source, or word it as hypothetical ('Say a plan charges a $7 late fee'). Otherwise the number feels trivial."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.1 (best 6.6) -> rewrite: ["Accuracy/specificity: '47% paid late at least once' has no time window or survey year. Name them in beat 2, the reveal and the caption (for example 'in the past year, LendingTree 2024'), but only if the brief's source supports it. If it doesn't, cut the window and say 'in one LendingTree survey'. Also bring back the brief's '+13 points' in the reveal beat: '47% paid late, up 13 points'. It's the surprising gap and it's missing.", "Stakes: a $7 fee on $30 ('23 percent extra') feels trivial and the percent is confusing. Show what the slip costs over time, for example 'Say $7 a fee on 3 late plans a month: $21 a month, $252 a year', and put that total on the receipt and in the caption. Keep it labelled as an example."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.4 (best 6.6) -> rewrite: ["Hook 'Nobody plans to pay late. Guess how many did.' has no number on screen and 'did' is vague. Write 'Guess how many ==pay-later== users paid late: 20%, 35% or 47%?' so the cover shows the quiz and a sound-off viewer gets the stakes in one second.", "Beat 2 says 'up 13 points' with no baseline or timeframe, which the playbook says to stop doing. Add the year and what it's up from, e.g. 'up from 34% the year before'. Also check the 47% and 13-point figures against the actual LendingTree release and name its year in the caption. If you can't confirm them, soften the claim."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 6 lines, 34.2s
-[autopilot] generate: 2026-12-12-2045-guess-how-many-bnpl-users-paid-late (reel, editor 6.8, hook #23 score 78, grade 2.6, gate pass)
-[autopilot] llm[threads] ok
-[autopilot] llm[editor-threads] ok
-[autopilot] editor: threads reviewed 7, rewrote 7
-[autopilot] threads: 7 posts queued
-[autopilot] keeper: {"at": "2026-12-06T00:02:39.604301-05:00", "fresh_ideas": 72, "filled_ig": 4, "filled_threads": 7, "replaced": [{"post": "2026-12-07-2045-paycheck-vs-prices-a-3-raise-doesn-t-cov-r3", "why": "editor 6.8 < 7.0", "new": "2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r4"}, {"post": "2026-12-11-1000-a-3-raise-vs-3-8-price-growth", "why": "editor 6.8 < 7.0", "new": "2026-12-11-1000-a-3-raise-vs-3-8-price-growth-r1"}, {"post": "2026-12-11-1830-avalanche-vs-snowball-in-3-numbers", "why": "editor 6.8 < 7.0", "new": "2026-12-11-1830-avalanche-vs-snowball-in-3-numbers-r1"}, {"post": "2026-12-
