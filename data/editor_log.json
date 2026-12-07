@@ -1,53 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Hook 'What your first $1,000 actually covers' is a label, not a tension. It has no contrast and no cost. Try the stronger option from your own bank: 'One bad month costs $1,000. Are you ready?' is a yes/no question, so skip that. Write 'One bad month can cost exactly $1,000.' It has a number, a contrast and an open loop for the receipt.",
-      "Accuracy: the checklist line 'Wait 20 weeks' is a passive step, and it puts a second action in the same beat. The playbook says one action per beat. Change the checklist to a single action: 'Open your bank app', 'Set $50 a week, auto', 'Name it Bad Month Fund'. Keep '20 weeks' in the math beat only.",
-      "Accuracy: the 'with cushion' side says '$0, nothing to pay back'. That is true, but it ignores the cushion being used up. Change the note to 'fund covers it, then refill' and the value to '$0 on a card'. Otherwise the viewer thinks the problem disappears.",
-      "Specificity gap: the reel never says why $1,000, or what the $50 a week is based on. Add one dry line in beat 5: 'Say you've got $200 left after bills each month. $50 a week is $200 a month, so it fits.' Add this so the viewer sees where the money comes from. It is hypothetical framing, which the playbook approves. Also say 'about 5 months' next to '20 weeks' for people who think in months.",
-      "Stakes and ending: the closing line 'So your first $1,000 covers one bad month' repeats the hook and wastes the final beat. End on a saveable rule of thumb with a number, like 'Rule: save one bad month first, about $1,000'. Make the last on-screen text that rule, not the math restated. Also, 'Send this to the friend with no emergency fund' is generic. Name the reason: 'Send this to the friend who says \"it'll be fine\" about their car.' The caption has the same weakness. Fix it there too."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Stakes are the weak spot. $1,000 is the whole receipt, but the draft never says what happens without it. In the 'Cushion vs card' beat, replace the vague note 'goes on a card' with a figure. For example: '$1,000 on a card at 25% APR (the yearly interest rate) costs about $250 a year if you only make minimums.' Check the math and define APR in one plain phrase. Otherwise use the dry line 'Now it's $1,000 plus interest.'",
-      "Math mismatch. '$200 left after bills each month' is not '$50 a week'. $200 a month is about $46 a week, and $50 a week is about $217 a month. Fix it by starting from the weekly figure: 'Say you've got $50 a week to spare. That's $1,000 in 20 weeks, about 5 months.' Or use '$200 a month, 5 months' and drop the weekly math. Pick one unit and use it in the line, the visual and the caption.",
-      "Hook and rule disagree. The hook says 'exactly $1,000' and the rule says 'about $1,000'. 'Exactly' also sounds staged. Change the hook to 'One bad month can cost $1,000' and the rule to 'Rule: save one bad month first, $1,000.' The brief's own hook ('What your first $1,000 actually covers') is clearer on the payoff. Consider 'Your first $1,000 covers one bad month' as the cover text.",
-      "Two actions in the last beat. The playbook says one action per beat. Beat 5 packs open the app, set $50 a week and name it. Beat 6 packs the rule and the send prompt. Make beat 5 one action: 'Open your bank app and set a $50 weekly auto-transfer.' Keep the naming step as a small checklist item or cut it. Let beat 6 carry only the rule, with the 'send to the friend who says the car's fine' line on screen as a short tag.",
-      "Visuals: beats 1 and 6 are text only, and the 'versus' beat carries a lot of small text. Give beat 1 a visual, such as a '$1,000' count-up or a blank receipt that fills in. On the versus, cut the notes to 2-3 words each ('on a card' / 'fund pays it'). The caption should also end with the cta_line 'Follow for one money page a day' after the send line."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Hook: 'What your first $1,000 actually covers' is clear but flat. It has no contrast and no cost. Try 'One bad month costs $1,000. Here's the receipt.' or 'Car, vet, phone: one bad month, $1,000.' The same 'what it covers' line is repeated in the caption and beat 1 text, so the opener adds nothing new.",
-      "Beat 3 math is loose: 'At 25% APR... about $250 a year if it sits. Now it's $1,250.' 'Now' implies it happens instantly. Write 'Say your card charges 25% APR. Leave the $1,000 for a year and you owe about $1,250.' Say it's a hypothetical rate, since the 25% is not sourced. The caption should carry the $250 figure too, so the numbers match everywhere.",
-      "Versus visual is confusing. Both sides cost $1,000, so '$1,000 vs $1,250' reads like the fund is just a cheaper option. Show the gap instead: left 'no cushion: +$250 interest in a year', right 'with cushion: $0 interest'. Or keep the totals and change the right note to 'fund pays it, $0 interest'.",
-      "Beat 5 breaks the one-action rule. The line says open the app and set a transfer, and the checklist adds a third step, 'Name it Bad Month Fund'. Cut the naming step or fold it into the transfer step. Also say which screen to use, e.g. 'Open Transfers, set $50 weekly.' The line must match the checklist.",
-      "Visuals: the first and last beats are both a static 'count' of $1,000. Swap beat 1 for a quick flip or split, like '$1,000 = 3 surprises', so the cover shows the idea. Check that the receipt items render without the literal brackets ('[-$400]'). The final rule text 'Save one bad month first' needs a number to be saveable. Try 'One bad month = $1,000. $50 a week gets you there.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "Accuracy, beat 3: 'Leave the $1,000 for a year and you owe about $1,250' only works as simple interest with no payments. Card interest compounds monthly, so 25% APR is closer to $1,282. Either write 'at least $250 in interest' or 'about $280', and change the versus card, on-screen text and caption to match. 'No cushion costs $250 extra' states it as fact, so make it 'Could cost $250+ extra'.",
-      "Accuracy and framing, beats 1 and 6: 'One bad month costs $1,000' reads as a universal fact. The brief's angle is a hypothetical. Change the hook to 'Say one bad month hits $1,000. Here's the receipt.' or 'A bad month can cost $1,000'. That also fits the playbook's hypothetical framing. Use the same wording in the caption and the final beat.",
-      "Clarity, beat 3: the line packs three ideas (no cushion goes on a card, what APR means, the yearly math) into one voiceover beat. The playbook says one idea per beat. Cut it to: 'No cushion? It goes on a card. At 25% APR, that's $250 in interest if you carry it a year.' Keep 'APR' defined, but shorter, e.g. 'APR is the yearly interest rate.'",
-      "Rule of thumb, beat 6: 'Rule: one bad month is $1,000' isn't something a reader can reuse. Replace it with a saveable rule with a number, such as 'First goal: $1,000. That's $50 a week for 20 weeks.' Change the on-screen text to match. It also fixes the weak 'Bad month = $1,000. $50 a week.' text.",
-      "Stakes and hook: $1,000 against a $1,000 bill isn't a big gap. Strengthen the cost reveal by showing what the bad month does without a cushion, e.g. 'then $250 in card interest on top, $1,250 total'. Also the draft hook differs from the brief's formula 20 and hook line. That's fine because it's stronger, but check it isn't the same hook pattern as yesterday's post. The final beat also leaves out the account's 'Follow for one money page a day' line, so add it to the caption."
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 6.6,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "The quiz is too easy. $1,000 / $25 = 40, and people will see that fast, so the reveal doesn't feel earned. Swap the question for something with a surprise, such as 'How much is $25 a week in one year?' with options $900 / $1,300 / $2,500. The answer, $1,300, is a number people underestimate.",
       "The last beat's spoken line runs about 19 words and has two ideas (spent vs moved, then the send CTA). Cut it to 'Spent, it's gone by Saturday. Moved, it stacks.' and let the caption carry 'Send this to the friend who says it's only $25.' The draft also repeats that CTA in the caption, so say it once. Reels over 18 seconds lose viewers.",
       "Beat 1 is text only, with no visual, while the other beats get quiz, reveal and versus. A sound-off viewer sees a plain line at second 0. Add a simple visual, such as a bank balance ticking down to $12 before payday, so the feeling is shown, not just said. The hook is a safe permission line close to our existing 'not your fault' openers. Add a specific scene ('$14 left, six days to payday') for a fresher angle and a hint of dry humour."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "The opener is the right call. 'Broke by the 20th? It's your pace.' names the feeling first with one number, and it beats the brief hook ('$70 vs $50 a day on $1,400'), which has three numbers and needs math. Keep beat 1 as the hook. 'Pace' is slightly abstract, so consider 'Broke by the 20th? Blame the daily number.' and test it against the current line.",
+      "Beats 2 and 3 show the same data twice: the versus card (day 20 vs day 28) and then the bars (20 days vs 28 days). Make beat 3 show something new. For example, a calendar strip of 28 days with days 21-28 greyed out for the $70 spender, captioned 'Day 21 to 28: you're on rice.' That adds the felt stakes and removes the repeat.",
+      "The last beat doesn't give a rule to remember. The on-screen text 'Pace, not pay' is a slogan, and the visual repeats '8 days'. Replace it with a saveable formula: 'Left to spend / days to payday = your daily number', with $1,400 / 28 = $50 as the one math line. That makes the reel useful today and gives people something to save.",
+      "Stakes are soft. '8 more days' is okay, but the line 'Eight more days for $20 less a day' is a trade-off and not a punch. Lead with the felt cost: 'That's 8 days of groceries you don't have.' Or reframe it as '$20 a day is the gap between day 20 and payday.' Say one number, not a chain.",
+      "The CTA is good. 'Seventy or fifty?' is answerable in 3 words and the caption matches it. Make it bolder by putting the reader's side in the line: 'Most people guess $50 and spend $70. Which are you?' Also put the question on screen in beat 4, since right now only the voice says it and sound-off viewers miss it. Beat 1 also has no visual; consider a quick calendar with day 20 crossed out so it reads without sound."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Beat 1 is a feeling-first hook, which is right, but 'Blame the daily number' is abstract. A tired thumb won't know what the daily number is. Try 'Broke by the 20th? Your pace is the problem.' or 'Broke by the 20th? You spent too fast, not too much.' Both match the 'pace problem' topic and take the reader's side.",
+      "Beat 4 voiceover is garbled: 'Left to spend over days to payday. $1,400 over 28 is $50. Which are you?' Rewrite it as 'Rule: left to spend divided by days to payday. $1,400 over 28 days is $50. Which are you?' The on-screen text for the last beat should also be the rule to remember, not the question. Use 'Left to spend ÷ days to payday' as the text and keep the question in the count label.",
+      "The numbers are right ($70 x 20 = $1,400, $50 x 28 = $1,400, 8 days x $70 = $560), but 'day 20' (of the 28-day window) and 'broke by the 20th' (of the month) are blurred together. Say 'day 20 of 28' once, or make the payday the 28th so both match. Otherwise a sharp viewer will ask whether the 20th is a date or a day count.",
+      "Stakes are modest: $560 is a number people feel, but the strongest image is 'eight days of rice'. Make the split visual lead with 'Last 8 days: $0' or '8 days on rice' as the big number, with $560 as the support line. Don't open the split with the covered $1,400.",
+      "Shareability is weak: there's no named person and no reason to send it. Change the caption to 'Send this to the friend who's always broke by the 20th.' Alternatively use it as the one send CTA, and keep the 3-word '50 or 70?' comment as the on-screen ask. Don't stack both."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Beat 1 / cover: 'Broke by the 20th? Your pace is the problem.' opens on a question and leans toward blaming the reader. 'Pace' is also abstract until beat 2. Take their side instead: \"You're not bad with money. Your pace is.\" (your own 80-scorer), or \"Broke by the 20th isn't a pay problem. It's a pace problem.\" That keeps the feeling first and has no numbers.",
+      "Beat 3 has a logic gap. The split says 'Last 8 days: $0 left' but the line says 'Eight days of rice'. Rice costs money, so $0 contradicts it. Fix the line to \"Eight days with nothing left.\" Alternatively keep rice and say 'pantry rice'. The beat also mostly repeats beat 2, so give it a new fact. Example: \"That $20 extra a day costs you the last 8 days of the month.\" That is one number and a bigger felt stake.",
+      "Stakes are modest. $1,400 and 8 days are fine, but the gap isn't shocking. Put one sharper number on screen in beat 3 or 4, such as '$20 a day = 8 broke days'. Say it as a single figure and not as a chain of math.",
+      "Beat 4 crams three things into one line: the rule, the $1,400 over 28 days math, and the question. That is about 18 spoken words. Cut the voice line to \"Left to spend, divided by days to payday. That's your number. Which are you?\" The on-screen text, 'Left to spend ÷ days to payday', is then the one rule to save. Drop the '$1,400 over 28 days is $50' recap, because beat 2 already shows it.",
+      "Caption: 'Send this to the friend who's always broke by the 20th' is the exact template the playbook flags as bot-like. It also repeats line one word for word. Replace it with a save or comment CTA, for example \"Save this for payday. What's your daily number?\", or a stance such as \"A monthly budget without a daily number is a guess.\" Add one do-today action too: \"Divide your left-to-spend by days to payday tonight.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Beat 1 has no visual, only text. The brief's strongest asset is the $70 vs $50 contrast, and it doesn't appear until beat 2. Open on a split screen: '$70 a day' vs '$50 a day' over the same $1,400, with 'You're not bad with money. Your pace is.' as the line. The feeling and the number then land in the same second.",
+      "'Your pace is' is a little abstract for a tired thumb. 'Pace' only makes sense once the numbers show up. Try 'Broke by the 20th? It's your daily pace, not your pay.' Alternatively keep the line and put '$70 a day = broke on day 20' on screen beneath it.",
+      "Beat 3 repeats beat 2. Both say '8 days' and 'extra $20 a day'. Cut the repetition and make beat 3 the real twist: '$20 a day is $560 over the month' as one big number, or 'You'd feel fine until day 20'. Then the reel is three tight beats and the stakes feel bigger.",
+      "The ending has too many asks: 'Which are you?', the 3-item checklist 'Do this tonight', 'Save this', and 'tell me your daily number'. Pick two. Make the on-screen rule 'Left to spend ÷ days to payday', cut the checklist to one line, and make the comment prompt answerable in 3 words: '$70 or $50?'. Change the caption's 'tell me your daily number' to match.",
+      "Shareability is weak because no one is named. Add a send line like 'Send this to the friend who's fine until the 20th.' Use it only if it wasn't used on the last post."
     ]
   }
 ]

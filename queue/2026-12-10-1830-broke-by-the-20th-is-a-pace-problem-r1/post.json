@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-10",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook_formula": 20,
+  "topic": "Broke by the 20th is a pace problem",
+  "angle": "Example $1,400 left to spend: $70 a day runs out on day 20, $50 a day lasts 28 days; ask which one they are in 3 words. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "You're not bad with money. Your ==pace== is.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're not bad with money. Your ==pace== is.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Broke by the 20th isn't a ==pay== problem.",
+      "score": 80
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke by the 20th, ==read this==.",
+      "score": 71
+    },
+    {
+      "formula": 17,
+      "text": "$70 vs $50 a day: only one ==lasts==",
+      "score": 70
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone broke by the ==20th==.",
+      "score": 66
+    }
+  ],
+  "caption": "You're not bad with money. Your pace is.\nOn $1,400 left to spend, $70 a day runs out on day 20. $50 a day lasts to payday. That extra $20 a day is 8 broke days.\nDivide your left to spend by days to payday tonight. Save this for payday, then tell me your daily number.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 has no visual, only text. The brief's strongest asset is the $70 vs $50 contrast, and it doesn't appear until beat 2. Open on a split screen: '$70 a day' vs '$50 a day' over the same $1,400, with 'You're not bad with money. Your pace is.' as the line. The feeling and the number then land in the same second.",
+      "'Your pace is' is a little abstract for a tired thumb. 'Pace' only makes sense once the numbers show up. Try 'Broke by the 20th? It's your daily pace, not your pay.' Alternatively keep the line and put '$70 a day = broke on day 20' on screen beneath it.",
+      "Beat 3 repeats beat 2. Both say '8 days' and 'extra $20 a day'. Cut the repetition and make beat 3 the real twist: '$20 a day is $560 over the month' as one big number, or 'You'd feel fine until day 20'. Then the reel is three tight beats and the stakes feel bigger.",
+      "The ending has too many asks: 'Which are you?', the 3-item checklist 'Do this tonight', 'Save this', and 'tell me your daily number'. Pick two. Make the on-screen rule 'Left to spend ÷ days to payday', cut the checklist to one line, and make the comment prompt answerable in 3 words: '$70 or $50?'. Change the caption's 'tell me your daily number' to match.",
+      "Shareability is weak because no one is named. Add a send line like 'Send this to the friend who's fine until the 20th.' Use it only if it wasn't used on the last post.",
+      "The 28-day cycle is unexplained. 'Lasts to payday' is only true if payday is day 28. Say 'lasts 28 days' on the right card, or note '28 days to payday' once so the math is airtight for someone with a 30-day month.",
+      "Beat 4's voiceover is about 14 words and carries both the formula and the question. Split it: the formula in the voice, 'Which are you?' as a short on-screen prompt. That keeps the reel inside 10-18 seconds."
+    ]
+  },
+  "scheduled_at": "2026-12-10T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 42",
+  "beats": [
+    {
+      "line": "You're not bad with money. Your pace is.",
+      "text": "You're not bad with money. Your ==pace== is.",
+      "label": "broke by the 20th",
+      "cta": false
+    },
+    {
+      "line": "Same $1,400. Seventy a day is gone by day 20. Fifty lasts.",
+      "text": "$70 a day runs out first",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$70 a day",
+          "value": "day 20",
+          "note": "broke 8 days early"
+        },
+        "right": {
+          "label": "$50 a day",
+          "value": "day 28",
+          "note": "lasts to payday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That extra $20 a day costs you the last 8 days.",
+      "text": "$20 a day = 8 broke days",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "8 days",
+        "label": "with nothing left, from ==$20== extra a day"
+      },
+      "cta": false
+    },
+    {
+      "line": "Left to spend, divided by days to payday. That's your number. Which are you?",
+      "text": "Left to spend ÷ days to payday",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Find your left to spend",
+          "Count the days to payday",
+          "Divide. That's your number"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "You're not bad with money.",
+  "cover_sub": "it's your pace",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.717
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T20:30:00-05:00",
+    "status": "queued"
+  }
+}
