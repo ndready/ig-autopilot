@@ -1,51 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "The hook is a list of numbers. Start with the payoff: 'If you take home $2,800, $1,120 is yours to spend.'",
-      "Show the subtraction as a math block. Include the percent: $1,400 bills is 50%.",
-      "The action has three verbs: open, add up, subtract. Cut to 'Open your bank app and add up your bills.'",
-      "Add a send line for the friend who feels guilty about spending."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "'Payday: $2,800 lands.' is a scene, not a hook. Add the tension: '$1,400 is already spoken for.'",
-      "There's no action for today. Add 'Open your bank app and look at what's left first.'",
-      "The poll-style question is fine as a 3-word answer. Keep 'One word is fine.'",
-      "Add a send line."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.5,
-    "pass": false,
-    "notes": [
-      "Shareability is low. Add 'Send this to the friend with a 15-row budget spreadsheet.'",
-      "Add the percents: $1,400 (50%), $560 (20%), $840 (30%). They sum to $2,800, so the math holds.",
-      "'Future you' and 'yours' are good dry labels. Keep them.",
-      "Originality is middling. Stakes would be stronger with a yearly figure: $560 x 12 = $6,720 for future you."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Hook: 'Say you get a $3,000 yearly raise' is flat. Lead with the surprising gap instead: 'A $3,000 raise is only $46 a week after tax.'",
-      "Show the math line by line, as the playbook asks: '$3,000 - $600 tax = $2,400' and '$2,400 / 52 weeks = $46'. Right now the reader has to trust the result.",
-      "'Where to put it before it vanishes' gives no action today. Add one under-10-minute step that names the screen: 'Open your bank app and set a $46 weekly auto-transfer.'",
-      "No send prompt. Close with 'Send this to the friend who just got a raise.'",
-      "Say 'about 20%' once and label it as an example. Real tax rates vary, so keep the 'Say...' framing."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.6,
     "pass": false,
     "notes": [
@@ -3588,6 +3543,54 @@
       "Beat 2 voice line is a number chain: 'Picture $2,800 a month. Rent takes $1,200. That's 43%, and $1,600 is left after rent.' Four numbers in one breath is the pattern the playbook says to stop. Cut it to 'Rent takes $1,200 of your $2,800. That's 43%.' and let the split visual show the $1,600.",
       "The reel competes between three numbers (43%, $1,600, $14,400) and never picks one. The hook promises 'you're not bad with money', and nothing loops back to it. Make 43% the one big number. Move $14,400 into the caption or drop beat 3, or make it the payoff: 'That's $14,400 a year. That's the bill, not you.' Then the last beat closes the hook.",
       "Beat 3 ('$14,400 a year on rent') shows the amount but not the problem. It reads as a stat, not a stake, and it is the same rent figure restated. Merge it into beat 2, or turn it into a contrast against the hook: 'Not bad with money. Just $14,400 of rent.' A 3-beat reel at about 12 seconds would hold better than 4 flat beats."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy and consistency: every figure checks out ($54 a week, 18.5 weeks, $2,808, $1,872, $936, 28 weeks). The story does not hold together, though. The cover says 'You're allowed lunch out', slide 4 says 'Skip 3 lunches', and the checklist says 'Keep the lunch you love / Pack the other two / $36 transfer', which is 28 weeks, not 19. Fix slide 4 to 'Put your 3 lunches in savings instead. Weeks to $1,000?' and word slide 5 as 'if all $54 goes to you'. Then make the checklist the realistic version: 'Keep 1 lunch, pack 2: $36 a week, 28 weeks'.",
+      "Reveal order is backwards. Slide 5 (big '19 weeks') gives away the answer, so slide 6 ('It's B.') lands flat. Swap the order to quiz, then 'It's B.' with the math, then the big '19 weeks' as the payoff. Or merge slides 5 and 6 and cut one slide.",
+      "The cover doesn't say what to guess. 'Now guess the number' is vague, and the sub 'guess before you swipe' adds nothing. Try the hook 'You're allowed lunch out. Guess what it costs you.' with the sub 'A, B or C? Answer on slide 4'. Or drop the sub, as the playbook suggests, or use a 3-5 word tension line like 'most people guess wrong'.",
+      "Slides 7, 8 and 9 repeat each other. The bars show yearly cost, the checklist shows the plan, and the table restates 19 vs 28 weeks and $1,872 again. Cut the table, or turn it into the one 'screenshot this' slide and delete the bars. The $2,808 a year is your biggest stake, so show it as a big_number moment ('$2,808 a year, 3 lunches') instead of burying it in bars.",
+      "Caption and CTA: the quiz never asks for a reply. Add a 3-word comment prompt such as 'Did you say A, B or C?' to the caption, before the follow line. The slide 10 send CTA ('whoever says it's only $18') is good and names who to send it to. Remove the stray '[-$54]' and '[+$1,872]' bracket tokens from the visible text if the renderer doesn't style them, because they read like typos."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Cover mismatch: 'Guess what it ==costs== you' implies a dollar guess, but the quiz on slide 4 asks for weeks to $1,000. The sub 'A, B or C?' also points to options the reader hasn't seen yet. Fix: cover 'You're allowed lunch out. How fast could it become $1,000?' with sub 'Guess before you swipe'. Or lead with the strongest number: 'Three $18 lunches a week cost you $2,808 a year.'",
+      "The cover has no number and no clear scene, so a tired thumb has nothing concrete to react to. 'Guess what it costs you' asks for effort before it gives a reason. Try the named-scene pattern: 'Your Tuesday lunch costs $936 a year.' You already have this in the hook bank, and it's easy to get in one second.",
+      "The quiz gets spoiled and muddled. Slide 3 shows $2,808 a year before the guess, so a reader can work out $54 a week and 19 weeks. Also, 'C: 28 weeks' is a wrong answer on slide 4, then becomes the right answer for 'keep 1, pack 2' on slide 6. Fix: move the $2,808 big number to after the reveal, and change the wrong options to 12 and 35 weeks so 28 isn't reused.",
+      "Slides 6, 7 and 8 all repeat the 19-vs-28-week result, and slide 8 is a pure recap. That's three slides of the same idea, and it breaks 'one idea per post'. Cut the table slide, or turn it into the one 'screenshot this' rule: 'Weekly lunch money x 52 = yearly cost'. Put the yearly $1,872 from the pack-2 plan in the versus note instead.",
+      "Accuracy caveat: 'keep 1, pack 2 = $36 a week saved' treats packed lunches as free. Add 'before groceries' to the note, or say 'about $36'. 'The honest version' also implies the all-3-saved version was dishonest, which is a mild guilt tone. Rename it 'the realistic version'. The caption's closing 'Did you say A, B or C?' is fine as a 3-word comment prompt. Drop the stiff 'Examples, not advice.' from the cta body, or move it to the caption."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: the math checks out. $54 x 52 = $2,808, $1,000/$54 is about 19, and $36 x 52 = $1,872 with about 28 weeks. The flaw is that 'saved instead' assumes a packed lunch costs $0. Slide 5 says 'before groceries' on one side only, and that phrase is vague. Rewrite the note as 'about $1,872 a year, minus what packed lunches cost' and add a one-line caveat on slide 2 or 5 ('packed lunch isn't free, so expect a bit longer').",
+      "Audience mismatch: 'Move about $36 every payday week' doesn't fit readers who are paid monthly. Write 'Move $150 on payday' ($36 x 52 / 12 is about $156) and say 'about 7 months' next to the 28 weeks. A monthly number is easier to act on today.",
+      "The slide 3 reveal is clunky: 'It's ==B==. That's $54 a week, and $1,000 / $54 is about 19.' Make the reveal one clean beat: big '19 weeks', title 'It's B. Under 5 months.' Leave the division for the table slide, so the payoff doesn't need math.",
+      "Quiz layout: slide 2 puts the A/B/C options in math lines and ends on '= Pick one, then swipe', which reads like a worksheet. Use a real 3-option quiz visual with big A, B and C tiles and a short title such as '3 lunches at $18, saved. Weeks to $1,000?'. Also move the 'Guess before you swipe' tension onto the cover so the quiz is clear in one second.",
+      "Talkability: the whole post is correct but gentle, so there's no stance to argue with. Make the cover or the slide 4 headline bolder, e.g. 'Lunch out isn't why you're broke. Not planning for it is.' Change the CTA from 'Send this...' to a 3-word comment question ('A, B or C?') or keep the send CTA, but vary it from recent posts. The caption also repeats the cover line, so give it new information such as the $2,808 yearly figure."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The cover promises a quiz ('Guess before you swipe', kicker 'guess the number') but the headline is a contrarian claim with no number. 'Lunch out isn't why you're broke. Not planning is.' then sets up a different idea. Pick one. Option A: cover 'Guess: 3 lunches out, saved instead?' with sub 'Most people guess wrong'. Option B: keep the permission hook and drop the quiz framing.",
+      "The message contradicts itself. The cover says lunch isn't why you're broke, then slides 3 and 4 say lunch costs $2,808 a year. Soften the cover to 'You're allowed lunch out. Just plan for it.' (your own 82-score hook), which matches the no-guilt angle and takes the reader's side.",
+      "Option C '28 weeks' in the quiz reappears on the versus slide as the answer to a different scenario (keep 1, pack 2). That muddies the one idea. Change the quiz wrong answers to 12 and 30 weeks, or make the versus slide show something else, such as 'keep 1 lunch out: $1,872 a year'.",
+      "Slides 4 and 7 repeat the same math ($54 x 52 = $2,808, $1,000 / $54). The table slide adds nothing new. Replace it with a different slide that earns a save. Example: a big_number 'About $150 a month' with the line 'Set it on payday. Your first $1,000 by summer.' Or cut it and keep the carousel at 7 slides.",
+      "Several numbers are loose. The $150 payday transfer never gets tied to $36 a week (about $156 a month), and the 28 weeks assumes packed lunches cost $0 while the note says 'minus what packed lunches cost'. Write 'Move $150 on payday (about $36 a week)', and pick one framing, ignoring packed-lunch cost or adding a figure such as '$6 each'."
     ]
   }
 ]
