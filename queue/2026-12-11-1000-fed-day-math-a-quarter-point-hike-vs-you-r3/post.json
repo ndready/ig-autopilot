@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-11",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "myth",
+  "hook_formula": "Not-your-fault flip (feeling-first)",
+  "topic": "Fed day math: a quarter-point hike vs your card's APR",
+  "angle": "APR means the yearly interest rate a card charges. Say you carry a $2,000 card balance at a 24% APR (example rate, label it as such). A 0.25-point Fed hike adds about $5 a year ($2,000 x 0.25%). The 24% itself costs about $480 a year ($2,000 x 24%). Fed day moves it $5. Your APR is the $480 line. Rule of thumb: 'Pay down the balance first, it beats watching the Fed.' | lead with: Fed day moves a $2,000 balance $5, your 24% APR costs $480 | lead with: Fed day moves a $2,000 balance $5, your 24% APR costs $480 | lead with: Fed day moves a $2,000 balance $5, your 24% APR costs $480",
+  "hook": "The Fed isn't why your card hurts. Your ==APR== is.",
+  "source": "daily-scan",
+  "why_now": "The Fed decides Dec 9, and markets expect a quarter-point rate hike. Many outlets are running 'what it means for your money' pieces this week. The 24% rate is a hypothetical, not a quoted market figure.",
+  "variant": "r3",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "Not-your-fault flip (feeling-first)",
+      "text": "The Fed isn't why your card hurts. Your ==APR== is.",
+      "score": 90
+    },
+    {
+      "formula": "Permission (feeling-first)",
+      "text": "You're allowed to ==ignore== the Fed news.",
+      "score": 80
+    },
+    {
+      "formula": "Quiet truth (feeling-first)",
+      "text": "Fed news won't ==fix== your card balance.",
+      "score": 74
+    },
+    {
+      "formula": "Named scene + A-vs-B numbers",
+      "text": "The Fed adds $5. Your APR costs ==$480==.",
+      "score": 79
+    },
+    {
+      "formula": "Contrarian flip",
+      "text": "Stop watching the Fed. ==Pay== the card.",
+      "score": 76
+    }
+  ],
+  "caption": "The Fed isn't why your card hurts. Your APR is.\nExample: a $2,000 balance at a made-up 24% APR. This week's quarter-point hike adds about $5 a year. The 24% itself costs about $480.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.2,
+    "hook_words": 10,
+    "numbers": 20,
+    "humanizer": 94,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the caption says 'This week's quarter-point hike adds about $5 a year' and the cover kicker says 'fed hike week'. The brief says only that markets expect a hike. Change the caption to 'A quarter-point hike would add about $5 a year' and the kicker to 'fed day math'. Then the post is true whichever way the decision went.",
+      "Slide 2 ('Rate headlines make you feel behind. You're not.' plus 'Most people watch the wrong number...') is a text slide using the step template with an empty math array. It adds no new idea and makes an unsupported claim about 'most people'. Cut it, or turn it into a one-line flip: 'Fed day: +$5. Your APR: $480.' Then the $5 and $480 reach the reader by slide 2, not slide 4.",
+      "The table slide adds a third number and a new idea ('Pay $500 off', $120 saved). The post stops being 'one number that matters'. The signs are confusing too: '[-$500]' next to '[-$480]' and '[-$360]' reads like three costs, and the reader has to subtract to find $120. Rewrite the rows as 'Interest at $2,000: $480', 'Interest at $1,500: $360', total 'Saved a year: $120'. Or drop the table and end on the bars.",
+      "Slides 3, 4 and 5 show the same two numbers three times (big $5, math $480, bars $5 vs $480). Merge them: keep the big $5, then the math slide for $480, then the bars as the payoff. Use the freed slot for the save-worthy rule from the brief, 'Pay down the balance first, it beats watching the Fed', as a big text or checklist title. Right now that rule appears nowhere.",
+      "Polish: the checklist item 'Pay the highest-APR card first' assumes several cards. The reader in the example has one, so make it 'Find your APR. Pay above the minimum.' Also change the CTA body 'Your APR matters more than the Fed' to something with a stance, like 'The Fed can't touch your $480. You can.' The cover sub 'APR = what your card charges a year' is fine, but 'yearly interest rate' is plainer."
+    ]
+  },
+  "scheduled_at": "2026-12-11T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 46",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "The Fed isn't why your card hurts. Your ==APR== is.",
+      "sub": "APR = what your card charges a year",
+      "kicker": "fed hike week"
+    },
+    {
+      "template": "step",
+      "label": "myth",
+      "title": "Rate headlines make you feel ==behind==. You're not.",
+      "body": "Most people watch the wrong number. Your APR is the one that actually bills you.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$5",
+      "title": "What a 0.25-point Fed hike adds a year",
+      "body": "Example: $2,000 balance x 0.25% = $5."
+    },
+    {
+      "template": "step",
+      "label": "your card",
+      "title": "Your APR is the ==real== line",
+      "body": "Example rate, not a quote.",
+      "math": [
+        "Balance $2,000",
+        "x 24% APR (example)",
+        "= [-$480] a year"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Same $2,000, ==two== numbers",
+      "items": [
+        [
+          "Fed hike (0.25%)",
+          "$5"
+        ],
+        [
+          "Your APR (24%)",
+          "$480"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this on ==payday==",
+      "items": [
+        "Find your card's APR",
+        "Pay the highest-APR card first",
+        "Pay above the minimum",
+        "Mute Fed news for a week"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Pay $500 off on ==payday==",
+      "rows": [
+        [
+          "Paid off on payday",
+          "[-$500]"
+        ],
+        [
+          "Yearly interest at $2,000",
+          "[-$480]"
+        ],
+        [
+          "Yearly interest at $1,500",
+          "[-$360]"
+        ]
+      ],
+      "total": [
+        "Saved a year",
+        "[+$120]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who carries a card balance",
+      "body": "Your APR matters more than the Fed. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits. A 0.25-point Fed hike adds about $5 a year to a $2,000 card balance, while an example 24% APR costs about $480 a year. Slides show a big number, a bar comparison, a payday checklist and a table: paying $500 off saves about $120 a year in interest.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T12:00:00-05:00",
+    "status": "queued"
+  }
+}

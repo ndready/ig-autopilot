@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "Two cadences muddy the one idea. The brief's promise is '$16 a week', but the action is a '$68 a month' transfer, and the weekly figure only appears in beat 3 and the caption. Pick the one the viewer acts on. Since your audience is paid monthly, lead with $68 a month in the hook and show $16 a week as the small reframe. Example hook: 'Three yearly bills cost $68 a month. Most people see $816.'",
-      "Beat 3 line 'Guess. $816 over 52 weeks is $15.69...' repeats the hook's 'Guess' after the viewer has already been asked, so it reads as a stall. Cut it to 'Answer: $816 / 52 is $15.69. Call it $16 a week.' The quiz visual is good because it pays off the hook's open loop.",
-      "Beat 4 packs in the hypothetical savings, the APR definition and the interest math, all in about 23 words. The '$140 saved' figure is arbitrary and never connects to the $68 plan. Write: 'No fund? Put $816 on a card at 24% APR (the yearly interest rate). One year of interest: about $196.' Then drop the $140 split. If you keep $676, add 'if you never pay it down' so the $162 is clearly a simplification.",
-      "The closing rule 'Yearly total / 12 = monthly transfer' has no number, and the playbook wants a saveable rule with one. Use 'Yearly bills / 12 = your payday transfer. $816 / 12 = $68.' Beat 6 is also the third 'count' visual, after beats 1 and 4. Swap it for a checklist or a table of the three bills with their monthly slice ($50, $10, $8), which also matches the brief's 'notebook with a table'.",
-      "Visuals only partly vary: count, receipt, quiz, count, split, count. Make beat 4 a versus or flip, such as 'Sinking fund $0 interest vs card $162 interest', and beat 6 a checklist. Check that the '[-$600]' bracket notation in the receipt items renders as intended and doesn't print literal brackets. The hook line 'Yearly bills hit for $816' is also slightly clunky. 'Three yearly bills. One $816 hit.' reads faster for a tired thumb."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "Accuracy: 'Rule: extra deductible minus yearly savings is your worst case' is wrong as stated. The $400 only holds if both plans share the same coinsurance and the bill clears both deductibles. A bigger bill can cost more, and the real ceiling is the out-of-pocket max. Rewrite the beat 6 line as 'In a big-bill year, Plan B can cost $400 more, if everything else matches.' Change the on-screen text to 'Gap: $1,000 - $600 = $400' and the count label to 'extra cost if the bill clears both deductibles'. Add one line: 'Also compare each plan's out-of-pocket max.' Define that term in plain words.",
-      "Usefulness: the only action is 'send this', and nothing tells the reader what to do today. Add one under-10-minute action that names the screen: 'Open your plan comparison page and write down each plan's yearly premium and deductible.' Put it in its own beat or swap it with the send line. The last beat now carries both a rule and a send CTA, which breaks the one-action-per-beat rule.",
-      "Clarity: Plan A is never introduced by voice, because beat 2 jumps straight to 'plan B costs $50 less'. The versus visual then introduces new numbers ($1,000 vs $2,000) that blur with the '$1,000 higher' gap. Say it in the voice: 'Plan A has a $1,000 deductible. Plan B has $2,000.' Then the gap is obviously $1,000. Also define deductible in the first beat that uses it: 'the amount you pay before the plan pays'.",
-      "Hook and stakes: '$50 off a month can cost you $400 more' has no baseline. More than what, and over what period? Make it '$50 off a month can cost you $400 more this year', or lead with the yearly figure per the playbook: '$600 saved a year, $1,000 extra deductible.' $400 is a modest gap, so raise the stakes by showing a clear before/after, like '+$600 healthy year, -$400 big-bill year', in the cover. Drop the weak alternates ('If you pick health plans by price, watch this', 'Nobody tells you') from the hook bank.",
-      "Deadline and caption: the angle asked for a deadline check, but the reel never mentions open enrollment. The caption's 'it may not be Dec 15' is an unexplained assumed date. Replace it with 'Check when your enrollment window closes. Dates differ by plan.' If you keep it, say it in a beat so sound-off viewers get it. Beat 1 has no visual (visual: null). Give the cover a quick split of '$600 saved' against '$1,000 extra' so it reads in 1 second, and avoid using the count type twice."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Beat 5 breaks the playbook rule of one action per beat. The line says 'Open your plan comparison page. Write down each plan's yearly premium and deductible. Also compare out-of-pocket max', and the checklist adds a fifth item about the deadline. Cut it to one action: 'Open your plan page and write each plan's yearly premium plus its deductible.' Move the out-of-pocket max and the enrollment date to the caption, or drop them. Make the on-screen text match, not 'Open the page. Write the numbers down.'",
-      "The ending has no saveable rule of thumb with a number. 'Gap: $1,000 - $600 = $400' only repeats the example. Close with a formula such as 'Extra deductible minus yearly savings = your risk. $1,000 - $600 = $400.' Alternatively use 'Premium x 12 + out-of-pocket max = the most a plan can cost you.' Put it on the final beat so people can screenshot it.",
-      "The hook and beat 1 state the $400 as certain: 'Save $600 a year, end up $400 behind'. It only happens in a year with $2,000 or more in bills. 'Big-bill year' is never defined. Fix the hook with a baseline, like the brief's 'a $50 cheaper plan can cost you $400 more in a big-bill year'. Define the term once, in beat 4: 'a big-bill year is $2,000+ in medical bills'. That also fixes the 'clears both deductibles' wording on the last slide.",
-      "The receipt in beat 3 splits the savings into 'Month 1', 'Months 2 to 6' and 'Months 7 to 12'. The math is right (5 x $50 = $250, 6 x $50 = $300), but the split is arbitrary and the brackets '[+$50]' look odd. A sound-off viewer wants one clean line: '12 months x $50 = $600'. Use the receipt for that, or switch the beat to a big_number-style count of $600.",
-      "The story is one-sided and never shows the healthy-year payoff. Add one line that gives the cheaper plan its due: 'Healthy year: Plan B wins by $600.' That makes the reel a fair comparison and not a scare. It also makes the compare more original, since 'cheap premium vs high deductible' is a common tip. Beats 1 and 6 also repeat each other. Use beat 6 for the rule, not a second showing of the $400."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "The math checks out. Yearly premiums are $4,800 and $4,200, so Plan B saves $600 in a healthy year. With a $5,000 bill, A totals $5,800 and B totals $6,200, a $400 gap. The problem is the assumptions. The voiceover and screen never say the plan pays 100% after the deductible, and the beat 4 line never says the $400 is the biggest gap. Add to beat 4: 'Assuming the plan pays the rest after the deductible.' Also mention that the plans break even at about $1,600 in bills. That makes the $2,000 'big-bill' line honest.",
-      "Hook: 'A $50 cheaper plan can cost ==$400== more' has no unit or baseline, which the playbook says to stop doing. $50 per month and $400 per year are not obviously comparable, and 'more than what?' is unclear. Rewrite as '$50 less a month can cost ==$400== more a year' or '+$600 in a healthy year, ==-$400== in a big one'. The second is clearer and shows both sides.",
-      "Beat 5 has two actions in one beat: 'Open your plan page. Write each yearly premium plus its deductible.' The playbook says one action per beat. Cut it to one action that names the screen: 'Open your plan page. Multiply each monthly premium by 12.' Move the deductible to the checklist or drop it. The checklist visual is also a near-copy of the line, so make the on-screen text shorter.",
-      "Beat 6 says 'That's your $400 gap', but beat 5 just told viewers to find their own numbers, so 'your' is wrong. Say 'In this example, the gap is $400.' The rule 'extra deductible minus yearly savings is your risk' is wordy and mislabeled, because it is the most you could lose, not the risk. Give a saveable rule with a number: 'Extra deductible $1,000 - savings $600 = up to $400 worse.' Make the send line specific too, such as 'Send this to the friend who always picks the lowest premium.'",
-      "Jargon and dates: 'premium' is never defined. Add 'premium, what you pay each month' in beat 2. The deadline note is only in the caption and reads oddly. The reel posts Dec 16, a day after the Dec 15 date it mentions. Say 'Check your own enrollment deadline. Many employer plans differ.' Better still, put it on screen in one short beat or in the caption without naming a past date. Beats 1 and 6 also repeat the hook line, so spend that space on the breakeven or the out-of-pocket max."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 7,
     "pass": false,
     "notes": [
@@ -3591,6 +3543,54 @@
       "The quiz is too easy and the reveal repeats it. 1,000 / 20 is easy to guess, and beats 2 and 3 show the same question and options. Merge them into one quiz beat with a countdown and the answer snapping in. Use the freed beat for a concrete action line on screen, such as 'Set one $20 auto-transfer today'. Right now no beat tells the viewer what to do.",
       "Hook is solid, but it only says what you're allowed to skip, with no number or stake. Consider 'You don't need an app to save $1,000.' It is still permission, and it puts the one number in the first second. The current line is fine if you want the cleaner feeling-first opener.",
       "Caption: '(my math...)' reads like a disclaimer and weakens the calm-sibling voice. Cut it, or write 'Miss a week? Add a week.' Also the send line 'Send this to the friend who keeps saying they'll start after they pick an app' is good and specific, but check it hasn't been used on the last few posts. Add a 3-word comment prompt such as 'Weekly or monthly?' to drive replies."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy, table total: 'APR minus Fed [-$475]' is wrong. $480 minus $5 is a meaningless figure here, and the two rows above it sum to $485, not $475. The hike makes the same card cost $485 a year instead of $480. Replace the total with 'Yearly cost after the hike | [-$485]', or drop the total. Better still, make the last line 'Hike adds $5. APR costs $480.'",
+      "Redundancy: the 'bars' slide and the 'table' slide show the same $5 vs $480 contrast. Cut the table, or change it to a different payoff such as '$500 paid off saves $120 a year'. That would free a slide for a reader-side beat, like the guilt of watching the balance.",
+      "Number creep: the 'versus' slide brings in $500 and $120, a third and fourth number, after the post has already made its point. It is also an odd pairing: 'Fed hike $5 more' next to 'Pay $500 off $120 less'. Keep one idea. Either label it 'Pay $500 off: saves $120 a year (24% x $500)' as the payoff slide, or cut it. Don't mix it into a Fed-vs-you versus layout.",
+      "Timing and jargon: the Fed met Dec 9 and this posts Dec 11, so 'Fed day' reads as stale. Use 'Fed hike week' or 'This week's Fed news'. 'APR' appears on the cover but is only defined on slide 4. Put 'APR = what your card charges you a year' in the cover sub or on slide 2, so a stranger gets it in one second. Cover sub 'most people watch the wrong number' is good and follows the playbook.",
+      "Talkability and slide 2: the 'myth' slide is text-only and bland ('Headlines make it sound like your balance just got scarier'). Take the reader's side with something like 'Rate headlines make you feel behind. You're not.' Also make the checklist items concrete: 'Pick one card' becomes 'Pay the highest-APR card first', and 'Skip the rate headlines' becomes 'Mute the Fed news for a week'. The CTA is fine, but add a stance people can argue with, e.g. 'Your APR matters more than the Fed.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Accuracy: the caption says 'This week's quarter-point hike adds about $5 a year' and the cover kicker says 'fed hike week'. The brief says only that markets expect a hike. Change the caption to 'A quarter-point hike would add about $5 a year' and the kicker to 'fed day math'. Then the post is true whichever way the decision went.",
+      "Slide 2 ('Rate headlines make you feel behind. You're not.' plus 'Most people watch the wrong number...') is a text slide using the step template with an empty math array. It adds no new idea and makes an unsupported claim about 'most people'. Cut it, or turn it into a one-line flip: 'Fed day: +$5. Your APR: $480.' Then the $5 and $480 reach the reader by slide 2, not slide 4.",
+      "The table slide adds a third number and a new idea ('Pay $500 off', $120 saved). The post stops being 'one number that matters'. The signs are confusing too: '[-$500]' next to '[-$480]' and '[-$360]' reads like three costs, and the reader has to subtract to find $120. Rewrite the rows as 'Interest at $2,000: $480', 'Interest at $1,500: $360', total 'Saved a year: $120'. Or drop the table and end on the bars.",
+      "Slides 3, 4 and 5 show the same two numbers three times (big $5, math $480, bars $5 vs $480). Merge them: keep the big $5, then the math slide for $480, then the bars as the payoff. Use the freed slot for the save-worthy rule from the brief, 'Pay down the balance first, it beats watching the Fed', as a big text or checklist title. Right now that rule appears nowhere.",
+      "Polish: the checklist item 'Pay the highest-APR card first' assumes several cards. The reader in the example has one, so make it 'Find your APR. Pay above the minimum.' Also change the CTA body 'Your APR matters more than the Fed' to something with a stance, like 'The Fed can't touch your $480. You can.' The cover sub 'APR = what your card charges a year' is fine, but 'yearly interest rate' is plainer."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Timing is stale. The brief says the Fed decides Dec 9 and this posts Dec 11, but the kicker says 'fed day math' and slide 2 says 'Fed day means your card got pricey.' Change the kicker to 'this week's Fed news' and slide 2 to 'The Fed hiked. Your card got pricey.' Change the caption's 'A quarter-point hike would add' to 'This week's quarter-point hike adds'.",
+      "The cover claim is too absolute. 'The Fed isn't why your card hurts' is wrong, because card APRs are mostly variable and track the Fed's rate, and a commenter will say so. Keep the feeling but soften it: 'The Fed isn't why your card hurts. Your APR is' becomes 'The Fed's hike isn't what hurts your card. Your APR is.' Or use the Permission hook 'You're allowed to ignore the Fed news.' It's safer, still feeling-first, and invites replies.",
+      "Slide 2's math line 'x 0.25-point hike' is sloppy, because you can't multiply $2,000 by a 'point.' Write '$2,000 balance', 'x 0.25% hike', '= $5 more a year'. The '[-$5]' sign also reads as a loss of $5, which muddles the myth. Use '+$5' or just '$5'.",
+      "Slides 5 and 7 repeat each other. Both show $500 paid down saving $120 a year, and the table adds only the $1,500 line. Cut the table, or replace it with the real payoff: 'Fed hike: +$5. Paying down $500: -$120.' Also move the bars (slide 4) directly after the big $480, or merge them. The $5 vs $480 gap is the whole post and shouldn't be shown twice.",
+      "Jargon makes it harder to read. 'Fed', 'APR' and 'point' are all in the first two slides. Define APR once on the cover and use plain words after. Make the checklist concrete: 'Pay above the minimum' becomes 'Pay $50 over the minimum', and 'Find your APR' becomes 'Find your APR on the statement.' Keep 'Examples, not advice' but drop 'Pay down the balance first' as a command and frame it as the rule of thumb."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Cover: \"You're allowed to ignore the Fed news.\" is feeling-first, but the Fed isn't something a tired 24-year-old owns or does, and the $480 stakes are missing. Try \"The Fed won't touch your card bill. ==Your APR== will.\" Or use the A-vs-B hook already in the draft: \"The Fed adds $5. Your APR costs ==$480==.\" That is the strongest and matches the brief's lead-with line. Put it on the cover and move the permission line to the sub.",
+      "Slide 2 contradicts itself. It is labeled \"myth\" but the title \"The Fed hiked. Your card got ==pricey==.\" reads as a fact, and the math below says $5. Change the title to the myth in quotes, e.g. \"\\\"The Fed hike just wrecked my card.\\\"\" and add the verdict \"It added $5.\" Also, \"The Fed hiked\" states an outcome as fact. The brief only says a hike was expected. Write \"A quarter-point hike\" and keep the 24% labeled as an example rate.",
+      "Slide 5 ($40 a month) is the weakest slide. It shrinks the stakes from $480 a year to a small monthly figure and repeats slide 3. Replace it with a big_number of \"$480\" and the label \"a year, at an example 24% APR\", or cut it. Then the cover, bars and big number all reinforce one number.",
+      "Slide 7's table mixes units and compares unlike things. \"Fed hike: $5 more\" is a cost on $2,000, while \"Pay down $500: $120 less\" is a yearly saving. The \"wins by $115\" total is a bland result. Label the rows \"interest a year\" and make the total line the rule of thumb: \"Pay the balance first. It beats watching the Fed.\" The checklist and table also overlap, so you could drop one.",
+      "There is no reason to send this and no named person. Add a send line in the caption or on the CTA slide, such as \"Send this to the friend who checks rate news but not their card statement.\" Keep the comment prompt \"What's your APR?\", but end the caption with the follow line \"Follow for one money page a day\". The caption's first line also just repeats the cover, so lead with the $5 vs $480 contrast instead."
     ]
   }
 ]
