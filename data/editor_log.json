@@ -1,42 +1,6 @@
 [
   {
     "kind": "carousel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Cover hook: \"3 BNPL plans mean 4 payments of ==$105==\" reads as if 3 plans cause 4 payments, and BNPL isn't defined until slide 2. Write \"Three small plans. One ==$105== bill, four times.\" or \"3 'small' plans = ==$105== due every 2 weeks.\" Both are plain, have a unit, and avoid the acronym.",
-      "The $420 and $105 figures repeat on the cover, slide 3, slide 4, slide 5 and slide 6. Slide 4 (bars) mostly repeats the slide 3 table, and slide 6 repeats slide 5. Cut the bars slide or turn it into a timeline of the four due dates (week 0, 2, 4, 6) with $105 each. That shows the stack without restating the sum.",
-      "Slide 2 body packs three ideas (a BNPL definition, a pay-in-four definition, an Adobe stat) into one text block, which is a wall of text for a sound-off viewer. Keep one idea: \"Pay-in-four = 4 equal payments. Three plans = three bills at once.\" Move the Adobe stat to a one-line label or the caption, and say \"Adobe reported a record $1.10B online on Cyber Monday.\"",
-      "Slide 5 states \"every 2 weeks, starting day 1\" and \"By week 6\" as fact, while slides 3 and the caption hedge. Change it to \"Say they land every 2 weeks: day 1, week 2, week 4, week 6.\" That keeps the \"check your app\" caveat and shows the timeline. Also soften \"payments that felt small\" to avoid implying what the reader feels.",
-      "The rule of thumb has no number, and the playbook wants a saveable rule with one. The CTA says \"Rule: add up every plan's next payment before you add another. Examples, not advice.\" Replace it with something like \"Rule: next payment x plans left = what you owe. $105 x 4 = $420.\" Drop the stray \"Examples, not advice.\" or move it to the caption. The cta slide is also the only place the friend is named, so keep that line and make the checklist item \"Open each app's payments screen\" the single action for today."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Cover: 'Your $0 payment returns at $200. Save $46 a week.' The $200 has no unit or baseline, and '$0 payment' is never explained. Write: 'Paused loan payment back at $200 a month? Save $46 a week.' That's 11 words, so trim it, e.g. 'Paused loan back at $200 a month? Save $46 a week.'",
-      "The purpose of saving is muddled. If the payment is $0 now, the reader wonders what the $46 a week is for, and week 22 is framed as 'your first $1,000'. Say it on slide 2 or 6: 'Practice the $200 payment now. The $46 a week builds a cushion before the bill returns.' Then tie the $1,012 to that cushion.",
-      "Stakes are soft. $2,400 a year is the only big number, and it is buried on slide 3. Lead with it in the cover sub: '$2,400 a year is coming back. Here's the weekly number.' You could also add a 2-year line ($4,800) on the big-number slide.",
-      "Slides 4 (math), 5 (versus), 6 (bars) and 8 (table) all restate $200 / $46 / $2,400. Slide 8 repeats slide 4 almost line for line. Cut the table or swap it for something new, such as 'If your payment is $350: $350 x 12 / 52 = $81 a week', so the saveable rule works for the reader's own number.",
-      "The checklist has four actions, and the playbook says one action per slide. Keep 'Set a $46 weekly transfer' as the single action and name the screen: 'Open your bank app, set a $46 weekly auto-transfer.' Also change the CTA's 'restarts soon' to a concrete time like 'restarts in January', or drop it, since 'soon' is vague."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Accuracy, timing: slide 6 says 'A ==$1,012== cushion is ready before the bill returns', but 22 weeks of saving can't finish before a January restart. Today is Dec 6, so you'd have about 4 weeks and $184 saved. Rewrite to 'By the time it restarts, you'll have $184 set aside, and the bill won't surprise you.' Or drop the claim and show the 22-week bar as 'where it's headed'.",
-      "The versus slide ('no practice $0 saved' vs 'practice now $1,012') uses 'practice' without explaining it, and the $1,012 only exists after 22 weeks. Change it to 'Waiting: $0 saved, first payment hits cold' vs 'Start today: $46 a week, $184 by Jan 1'. That's honest and still shows a gap.",
-      "Slides 5 and 6 repeat the same $46 x 22 weeks idea in two visuals. Merge them. Keep the bars slide and cut the versus slide, or turn versus into a different point, like a $0 budget line vs a $200 budget line. That frees a slide for one plain line saying what the $46 is for: a head start so the $200 doesn't feel like a pay cut.",
-      "Assumed date and jargon: 'restarts in January' appears on slides 2, 6, 9 and in the caption, and the loan type is never named. Write 'if your payment restarts in January' once, and name the case ('student loan on pause, forbearance or deferment') in one plain phrase. In the CTA, use 'Send this to the friend whose paused loan payment is about to restart' so it doesn't depend on a month.",
-      "Cover and slide 4 polish: the cover hook is 10 words, which is fine. But slide 4's '[-$2,400]' bracket notation and 'x 12 months' don't read cleanly on screen. Use the lines '$200 a month x 12 = $2,400 a year', '$2,400 / 52 weeks', '= about $46 a week'. Also note on the table slide that the figures are rounded, e.g. '$350 = $80.77, rounds to $81'."
-    ]
-  },
-  {
-    "kind": "carousel",
     "overall": 7,
     "pass": false,
     "notes": [
@@ -3591,6 +3555,42 @@
       "Accuracy: beat 1 and beat 2 present the rise as certain ('will cost', 'By next year, that life costs $3,114'). The caption correctly says 'if prices keep rising'. Match the voiceover: 'At 3.8%, that same month costs $3,114 a year from now.' Also name the source on screen or drop the 3.8% claim, since the caption's 'figure Moneywise cites' never appears in the video.",
       "Beat 4 is overloaded. The line has two sentences and three numbers ($60, $54, $114), and the bars add the same three again, so a sound-off viewer has to do math. Cut the voice to one idea: 'A 2% raise adds $60. Prices added $114. You're $54 behind.' Show the bars as just two items (raise $60 vs gap $114), with $54 as the result. Keep it to about 16 seconds.",
       "Talkability and originality are weak. It reads like a correct explainer, and nothing invites a reply or a send. End with a stance people can argue with: 'A 2% raise is a pay cut.' Add a 3-word comment prompt: 'What's your number?' The caption's send line is fine, but the hook, beat 1 and the closing beat all repeat the same $114 line, so give the last beat a new rule to save: 'Your raise has to beat 3.8%.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook: 'A $400 repair isn't a ==crisis==. It's $8 a week.' is clean and the math is light, but it only names a thing (a repair), not the feeling. Try: 'A surprise repair only wrecks you if it's a surprise.' Or lead with the scene: 'The car makes a noise. Your stomach drops.' Then drop the $8 as the relief. Feeling first, number second.",
+      "Talkability: the take is correct but bland, so nobody has a reason to reply. Add a stance people can argue with, like 'Emergencies aren't emergencies. They're bills with no due date.' Then end the caption with a 3-word question: 'What's your repair?'",
+      "Stakes: $8 a week is trivial and the whole beat is built around how small it is. Make the gap the number that matters. For example, 'No pot means $400 on a card at 24% APR.' Or show the pot as $416 a year, so the reader sees one clear sum. Pick one, not a chain of $400 / 52 / $8.",
+      "Beat 2 visual: the versus is the right idea, but the right-side note '$400 / 52, barely felt' puts a calculation on screen and nearly duplicates the headline. Cut the note to 'barely felt'. Also use 'a week' as the label, or 'every payday' if the viewer is paid monthly. The audience is paid monthly, so $8 a week doesn't match how they actually move money. Consider '$35 a month' with a monthly transfer on payday.",
+      "Beat 3 and 4 are redundant and the checklist is generic. Beat 3 'Do this tonight' reads as a worksheet header. Change the on-screen text to the action itself, 'Set a $35 payday transfer'. Merge beat 4 into the loop-back: end on 'Crisis or $8 a week?' so the final frame echoes the hook. Keep 3-4 beats and 10-18 seconds."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Stakes are still small, and the brief asked for bigger stakes. $400 vs $35 never feels heavy. Add one number that shows the cost of the surprise, like 'the repair you put on a card for 6 months', or reframe the repair as a 'first $1,000' step: '3 surprise repairs a year = $1,200. Same $100 a month fixes all of them.' Use that only if it is framed as an example, not a statistic.",
+      "Accuracy and consistency: the beats say '$35 a month', the checklist says '$35 every payday', and the caption rule says '1/12 each payday'. These only match if the reader is paid monthly. Pick one unit. Write 'every payday (once a month)' once, or use 'a month' everywhere. Also note $400/12 is about $33, so say 'about $35' or 'round up to $35' so the math is visibly honest.",
+      "The brief's angle was $8 a week and the draft switched to $35 a month without saying why. The switch is fine, since the audience is paid monthly. But then drop 'a week' framing entirely and add one math line as the payoff: '$35 x 12 = $420'. It shows the plan covers the $400 and leaves a little extra.",
+      "Beat 1 has visual null and the hook line is just text repeated on screen. That's a weak sound-off opener. Put a visual on it, such as a mechanic's estimate receipt reading '$400' with a 'due: today' stamp, then flip to 'due: no date' in beat 2. A phone-notification style card also works. Then the 'surprise' idea is shown, not just said.",
+      "Beats 2, 3 and 4 all say '$35'. Beat 4 ('Crisis or $35 a month?') repeats beat 2 and adds nothing. Make the last beat the rule to remember, e.g. 'Repair bill / 12 = your payday number', so it works as the save line. Add a named send target to the caption: 'Send to the friend whose car just made a noise.' Use it because this post has no send hook yet."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 3 is a math lesson, not an action. The voiceover 'Round $33 up to $35. Times 12 is $420.' and the checklist items '$400 / 12 is about $33' and '$35 x 12 = $420' are calculations. Make every checklist item something to do: 'Open a pot called car', 'Set $35 to move on payday', 'Name it: next repair'. Keep the math to one line on the earlier versus beat.",
+      "The number story wobbles: $400, then $33, then $35, then $420, then $1,200, then $100. The reader needs one number to keep, and the brief's clean version was $8 a week. Pick one unit. Either use '$35 a month' throughout and drop the $33 and $420 rounding steps, or return to '$8 a week'. Cut '$35 x 12 = $420' entirely. It proves nothing.",
+      "The last beat's 'Three repairs like that is $1,200' is an invented assumption, and $100 a month feels heavier than the $35 flip it follows. It also shifts the idea away from 'one repair becomes a plan'. Either cut it or reframe it as a calm closer: 'Same repair. $35 a month instead of a gut punch.' The final beat's on-screen rule should be short: 'Bill / 12 = monthly number'.",
+      "The voiceover for beat 4 ('Three repairs like that is $1,200, or $100 a month. Bill divided by 12, and the call is just a bill.') runs about 20 words. With the other beats, the reel will likely go past 18 seconds. Trim it to one sentence that loops back to the hook, for example: 'It's just a bill with no date. Give it one.' That returns to the opening scene and ends on a stance people can argue with.",
+      "Talkability is thin. 'Your stomach drops' is relatable but doesn't take a side. Add a line that gives permission or pushes back, such as 'A repair isn't an emergency. It's a bill with no date.' That was your 78-score hook and it's the boldest line in the draft, so use it as the turn in beat 2 or in the final beat. The caption's send CTA ('the friend whose car just made a noise') is good and specific. Keep it."
     ]
   }
 ]

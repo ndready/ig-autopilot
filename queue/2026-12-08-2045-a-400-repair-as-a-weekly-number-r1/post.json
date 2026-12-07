@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-08",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "checklist",
+  "hook_formula": 14,
+  "topic": "A $400 repair as a weekly number",
+  "angle": "Say a surprise repair is $400: $400 / 52 is about $8 a week, so it becomes a plan, not a crisis. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Mechanic says $400. Your ==stomach== drops.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Mechanic says $400. Your ==stomach== drops.",
+      "score": 86
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "A repair isn't an emergency. It's a ==bill== with no date.",
+      "score": 78
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you repairs are just ==bills== with no date.",
+      "score": 74
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==not panic== about a car repair.",
+      "score": 72
+    },
+    {
+      "formula": "13 Before And After",
+      "text": "$400 panic to ==$35== a month. Same repair.",
+      "score": 70
+    }
+  ],
+  "caption": "Mechanic says $400. Your stomach drops.\nExample: a $400 repair is about $35 a month when you save ahead. Three repairs like that is $1,200 a year, or $100 a month.\nRule: repair bill / 12 = your monthly number.\nSend this to the friend whose car just made a noise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 6,
+    "numbers": 9,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 5,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 is a math lesson, not an action. The voiceover 'Round $33 up to $35. Times 12 is $420.' and the checklist items '$400 / 12 is about $33' and '$35 x 12 = $420' are calculations. Make every checklist item something to do: 'Open a pot called car', 'Set $35 to move on payday', 'Name it: next repair'. Keep the math to one line on the earlier versus beat.",
+      "The number story wobbles: $400, then $33, then $35, then $420, then $1,200, then $100. The reader needs one number to keep, and the brief's clean version was $8 a week. Pick one unit. Either use '$35 a month' throughout and drop the $33 and $420 rounding steps, or return to '$8 a week'. Cut '$35 x 12 = $420' entirely. It proves nothing.",
+      "The last beat's 'Three repairs like that is $1,200' is an invented assumption, and $100 a month feels heavier than the $35 flip it follows. It also shifts the idea away from 'one repair becomes a plan'. Either cut it or reframe it as a calm closer: 'Same repair. $35 a month instead of a gut punch.' The final beat's on-screen rule should be short: 'Bill / 12 = monthly number'.",
+      "The voiceover for beat 4 ('Three repairs like that is $1,200, or $100 a month. Bill divided by 12, and the call is just a bill.') runs about 20 words. With the other beats, the reel will likely go past 18 seconds. Trim it to one sentence that loops back to the hook, for example: 'It's just a bill with no date. Give it one.' That returns to the opening scene and ends on a stance people can argue with.",
+      "Talkability is thin. 'Your stomach drops' is relatable but doesn't take a side. Add a line that gives permission or pushes back, such as 'A repair isn't an emergency. It's a bill with no date.' That was your 78-score hook and it's the boldest line in the draft, so use it as the turn in beat 2 or in the final beat. The caption's send CTA ('the friend whose car just made a noise') is good and specific. Keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-08T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 32",
+  "beats": [
+    {
+      "line": "The mechanic says $400. Your stomach drops.",
+      "text": "Mechanic says $400. Your ==stomach== drops.",
+      "label": "the call",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==estimate==",
+        "items": [
+          [
+            "Brake pads",
+            "[-$180]"
+          ],
+          [
+            "Rotors",
+            "[-$140]"
+          ],
+          [
+            "Labor",
+            "[-$80]"
+          ]
+        ],
+        "total": [
+          "Due today",
+          "[-$400]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Saved ahead, it's about $35 a month.",
+      "text": "$400 today vs ==$35== a month",
+      "label": "the flip",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "surprise",
+          "value": "$400",
+          "note": "due today"
+        },
+        "right": {
+          "label": "planned",
+          "value": "$35",
+          "note": "a month, no due date"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Round $33 up to $35. Times 12 is $420.",
+      "text": "Give the bill a ==pot==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==tonight==",
+        "items": [
+          "Open a pot called 'car'",
+          "$400 / 12 is about $33",
+          "Round up to $35 a month",
+          "$35 x 12 = $420"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Three repairs like that is $1,200, or $100 a month. Bill divided by 12, and the call is just a bill.",
+      "text": "Bill / 12 = your ==monthly number==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,200",
+        "label": "3 repairs a year, ==$100== a month"
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Mechanic says $400. Your stomach drops.",
+  "cover_sub": "",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 20.112
+  }
+}
