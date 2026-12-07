@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "Slide 2 math line '= Pick, then swipe' gets the highlighted result style but isn't a result. Make it a plain prompt like 'Pick one, then swipe'. Also move the right answer off the last option (C) so it doesn't read as the 'final' choice. Try A: 43%, B: 25%, C: 60%.",
-      "Slide 6 'Rent at $840 saves $4,320 a year' is the weakest slide. An $840 rent is a different apartment, so it reads as a fantasy and drifts from the one action (divide your own rent). The labels 'example' and 'hypothetical' are vague. Replace it with a yearly-cost reveal that uses the same numbers, such as bars of $14,400 rent vs $19,200 left to spend a year ($1,600 x 12). Or keep the versus but label the sides 'Your rent: 43%' and 'Rule of thumb: 30% = $840'.",
-      "Stakes are mostly one year ($14,400). The reader is left feeling 'rent is rent'. Add a line that frames the $1,600 left: 'That $1,600 covers food, phone, transport and any savings.' Or show 5 years: $72,000 on rent. Both use only the same inputs and add no new claims.",
-      "Slide 7 table thresholds (30% / 50%) are stated as fact with no source. Write 'Common rule of thumb: 30%' as the body, and label rows 'Under 30%: more room to save', '30-50%: tight', 'Over 50%: very little left'. The 'tight' row would then match the example's 43%.",
-      "Slide 8 packs three steps, and 'Write down the percent' is a second action. Cut to one beat: 'Open your bank app. Divide rent by take-home.' Also fix slide 3's 'Rent gets paid before you do'. It's a fun line but a little fuzzy. 'Rent gets its cut first' is cleaner. The caption also lacks the standard 'Follow for one money page a day' line."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Stakes are weak. $400 split four ways has no consequence attached. Slide 2 says 'You only see the total in January' but gives no number. Replace its body with a hypothetical framed with a baseline, e.g. 'Say gifts creep from $250 to $400. That's $150 you'll see on the January statement.' Keep it labeled as an example.",
-      "The split slide (4) and the table slide (8) show the same four numbers. Cut one. Use the freed slot to work lines 2-4 (food 1 x $75, travel 1 x $50, surprise $25) or to add a 'how the rule plays out' example. Right now only line 1 gets a worked math slide.",
-      "The versus slide muddles the rule. 'Gift line full: $0 left, say next year' sits against 'surprise fund $25, one small extra', which implies the surprise fund covers the next gift. Make it a clear contrast: left 'Gift line full' = 'Next year', right 'Gift line has $50' = 'Buy it'. Or drop the right side and use a single big 'Next year' slide.",
-      "The checklist has a vague step: 'Confirm you can spare $400'. Confirm how? Replace it with 'Check your balance covers $400' or cut it. Keep the rest to one action each: open bank app, open notes app, type four numbers. The table slide titled 'Full lines mean next year' shows only the budget, so retitle it 'Your $400 page' or add a rule line with a number under it, like 'Rule: 4 lines, 1 total, no 5th line'.",
-      "The caption and CTA are thin. Add a 3-word comment prompt ('What's your holiday number?'), because the playbook says to test it. Add the follow line 'Follow for one money page a day'. On the last slide, replace the stiff 'Examples, not advice.' with a dry, calm line like 'Four lines. $400. Nobody gets a fifth.' The hook is clear but a label. For a sharper contrast, try 'Your holiday budget fits on 4 lines. $400 total.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Slide 2 contradicts the rest of the deck. \"say gifts creep from $250 to $400. That's $150 you'll see on the January statement\" makes $400 the gift total, but $400 is the whole budget everywhere else. Rewrite it with a different example: \"Say you plan 5 gifts at $50 = $250. Then 3 'quick' extras at $50 = $150. That's $150 you didn't plan, on the January statement.\" Or cut the slide and open with the stakes.",
-      "Stakes are low. $400 is a hypothetical, and the January cost is never shown. The brief's own data ($1,049 average planned spend, per the Conference Board) is unused. Add one big_number slide: \"$1,049: average planned holiday spend (Conference Board survey). Yours fits on 4 lines.\" Keep the source and the unit. Alternatively, make the creep cost concrete: \"$150 over on a card = $150 still owed in January.\"",
-      "The cover sub says \"January stays untouched\", which overpromises. A $400 plan doesn't protect January if the gifts go on a card. Change it to \"Pay it from this month's cash and January stays clear\", or soften it to \"Built so January doesn't get a bill\". The phrase also needs a line explaining how it holds.",
-      "The action slide has more than one action, against the playbook rule of one action per beat. \"Check your balance covers $400\" is an extra step that wasn't in the brief. Cut it. Make the checklist 3 items: \"Open your bank app\", \"Open your notes app\", \"Type the 4 numbers: 250, 75, 50, 25\". Also fix the notebook vs notes-app mismatch: the cover says \"One notebook page\" but the action is in a notes app. Say \"one page\" or \"notes page\".",
-      "The deck repeats itself and the layouts are close to each other. Slide 4 (math), slide 5 (bars) and slide 8 (table) all show the same four numbers. Make the table earn its place with a running total or a \"left\" column: Gifts $250 / $150 left, Food $75 / $75 left, Travel $50 / $25 left, Surprise $25 / $0 left. The slide 4 label \"line 1\" on a `step` template also hides that it's a math slide. Use `math` for it."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Slide 3 math is muddled. '5 gifts x $50 [-$250]' and '2 extras x $50 [-$100]' sum to $350, but the result line says '= $100 unplanned'. The $250 line doesn't feed the result. Rewrite as: '$400 planned', '+ 2 extra gifts x $50 = $100', '= $500 on the card in January'. That ties the extras to the January bill and makes the stakes visible.",
-      "Stakes are soft. $400 is small and the January bill is only implied. Put the cost in the hook or sub: 'Split a $400 holiday budget in 4 lines' with sub 'Skip it and 2 extra gifts is $100 on a card in January'. Slide 3 could also name the card cost, for example 'at 25% APR, a $100 balance costs about $25 a year', with APR defined as 'yearly card interest'. Only do this if you're confident in the figure, so no invented numbers.",
-      "The checklist slide has two apps and no purpose for the first. 'Open your bank app / Open your notes app / Type 250, 75, 50, 25' breaks the one-action-per-slide rule, and the bare numbers have no labels. Use: 'Open your notes app', 'Type: Gifts 250, Food 75', 'Travel 50, Surprise 25'. Or make step 1 'Check your bank app shows $400 free', so the bank app has a job.",
-      "The split slide (slide 4) and the table slide (slide 8) show the same four lines, so the second adds nothing. Cut the table, or make it the saveable rule slide with a number, such as 'Line full = next year. Spent $400, owed $0.' Right now the carousel has no numeric rule of thumb to save. The versus slide is close but needs a number, for example 'Gift line at $250? Next gift waits till next year.'",
-      "Check the closing and versus copy. 'Nobody gets a fifth' is ambiguous, because the plan already has 5 gifts. Write 'Nobody gets a fifth line.' In the versus slide, '$50 left / Buy it' doesn't match the plan, since the lines have $0 spare. Say where the $50 came from ('$50 left in Surprise fund?') or drop it. On slide 2, add 'surveys count different things' or 'planned, not actual' so $400 vs $1,049 isn't read as a like-for-like gap."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 5.8,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "Beats 3 and 4 both land on $1,440 (growth chart, then count card), so the payoff repeats itself. Either cut the growth visual to 2 rows ($144 a year vs $1,440 in 10 years) or make beat 4 the action beat with a checklist visual ('Open app / Find 'fee' / Ask to waive'). That gives 4 beats with 4 different jobs.",
       "Beat 1 has no visual, only text. The hook beat is the one that has to hold a sound-off thumb. Add a visual, such as a bank notification card reading 'Monthly maintenance fee -$12' with a hand-tapped 'only $12' or a quick receipt flash, so the first second shows the idea instead of just stating it.",
       "The angle is common (a small fee adds up) and $1,440 over 10 years is only a moderate number. Sharpen it with a 'quiet truth' line such as 'You've probably paid this fee since you opened the account.' Alternatively, lead with the 10-year figure as the one big number and keep $144 only on the receipt. The send CTA is fine on a reel, but make it more specific: 'Send this to the friend who says \"it's only $12.\"'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 4.9,
+    "pass": false,
+    "notes": [
+      "Accuracy and audience mismatch: the hook says 'before payday' (once a month for this audience), but beat 2 says 'Do it every week' to reach $1,300. One $25 move on payday is $300 a year. Fix it by saying 'Move $25 every Friday' and dropping 'payday' from the math. Or keep payday and use '$25 x 12 = $300', then pick a bigger number. As written, the hook and the math describe two different habits.",
+      "Clarity: 'Move $25 before payday' doesn't make sense in one second, because you can't move money you haven't been paid yet. 'Or it's gone' is also vague: gone is the $25, or the whole paycheck? Use the playbook pattern: 'Move $25 the day you get paid.' Better still, open on the feeling: 'Willpower isn't why you're broke by the 20th.' That's your own hook #5, and it's the belief-flip that already works for us. Score it higher than the current hook.",
+      "Two numbers in the hook ($25 and the 20th) that aren't an A-vs-B contrast, and the tone is a warning, not the calm older sibling. Feeling first, then the number: 'Broke by the 20th isn't a discipline problem.' Then give the $25 fix in beat 2.",
+      "One idea per post is broken: beat 2 gives $1,300 a year and beat 3 gives $1,000 in 40 weeks, so two numbers compete. The 'twist' beat isn't a twist. Choose one. Since the audience's promise is 'first $1,000', keep '$25 a week = first $1,000 in 40 weeks' and cut $1,300. Or keep $1,300 and cut the bars. Also the 20th is never paid off in the later beats, so the loop doesn't close. Last beat: 'Broke on the 20th? Pay yourself first.'",
+      "Visual and talkability: beats 1 and 4 are text only, with no visual. Give beat 1 a payday-to-the-20th balance visual (a balance bar draining to $0 on the 20th, or a before/after split). Make beat 4 a single big count or checklist, not a repeat of beat 2. The idea is generic 'pay yourself first', and nothing invites a reply. Add a stance or 3-word question in the caption ('What's your number?') and name who should get it: 'Send to the friend who's broke by the 20th.' Cut the caption line that just repeats the hook."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Payday and Friday don't match. The brief says 'move $25 before payday', and the hook is about being broke by the 20th, which signals a monthly paycheck. The reel then says 'every Friday' and 'Before you can spend it', but a Friday transfer isn't before anything unless Friday is payday. Pick one rhythm. Option A: '$25 the day you get paid' with a $300 yearly total. Option B: weekly, with 'Move $25 when your paycheck lands'. Don't mix them.",
+      "The brief's angle was '$25 moved before payday is $1,300 a year'. The draft drops it for '$1,000 in 40 weeks'. $1,300 is bigger and is one number the viewer can hold. Change the last line to 'Do it every week and it's $1,300 by next December. Broke on the 20th? Pay yourself first.' Change the count visual to $1,300 and the label to 'a year, from $25 a week'. Keep $25 x 52 = $1,300 on screen as the payoff math line.",
+      "Beat 3 is weak. Two bars ($250 and $500) show nothing a viewer couldn't guess, and 'It adds up quietly' is vague. Use three bars (10 weeks $250, 26 weeks $650, 52 weeks $1,300) so the growth is visible, and make the text '$1,300 by December'. Alternatively, cut this beat and merge it into the count beat. The reel should read as hook, turn, payoff in 3 beats and about 12 to 15 seconds.",
+      "Beat 1's versus visual says 'Full' for payday, which is vague. Use a real number such as '$2,800' against '$0' so the contrast hits without reading. Also, 'where'd it go?' is good, so keep that voice. In the checklist, 'Same day, every week' repeats the title 'Every Friday'. Replace it with something that gives a reason, such as 'Out of sight, can't be spent'.",
+      "The caption has two asks and a muddled one. 'What's your number?' doesn't say which number, so it won't get a three-word answer. Use 'What day do you get paid?' or drop it. Keep the send line, because it names who, but put it on its own line and don't also ask a question. 'Pay yourself first' is the most generic line in money content. The 'not lazy, it's timing' angle is the fresh part, so end on that instead: 'It was never your willpower. It was your timing.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Accuracy: the audience is paid monthly, but the fix is '$25 every week when your money lands.' A monthly payday only gives 12 transfers, which is $300 a year, not $1,300. Pick one. Either write 'every Friday, move $25' and drop the payday framing, or keep payday and use a monthly number, e.g. '$100 on payday = $1,200 a year'.",
+      "Accuracy: 'by December' appears in beat 2 and the line in beat 3, but the reel is dated Dec 10 and 52 weeks from now is next December. Change both to 'in 52 weeks' or 'a year from now'. The caption's 'by next December' is the right wording.",
+      "Clarity: the beat 2 voice line packs in four numbers ('$25', 'ten weeks, $250', 'half a year, $650'), and the bars repeat them. Cut the voice to: 'Move $25 the day money lands. Every week.' Let the bars show 10, 26 and 52 weeks on screen.",
+      "Redundancy: beat 3 says $1,300 again, as the beat 2 headline and the beat 3 count. Make beat 2 the mechanic (versus or flip: 'left at the end' vs 'moved first') and keep $1,300 for beat 3 only, so each beat shows a different idea. It also loops back to the hook better.",
+      "Talkability and originality: 'pay yourself first' is the 100th version of this tip. Make the first beat bolder and more personal. For example, say 'You're not bad with money. You just save last.' Replace the ending 'Send this to the friend who's broke by the 20th' with a 3-word question ('What's your date?') or an arguable stance. It also needs the follow CTA somewhere, since this is a traffic-first account."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "The draft doesn't follow the brief. The brief is 'before payday' and 'gone by the 20th', but the reel says 'every Friday' and never mentions the 20th. Our audience is paid monthly, so a weekly Friday transfer feels off. Either set it as 'Every payday, move $25 first' and use the monthly number ($300 a year), or keep weekly and say 'Set a $25 transfer every Friday'. If you keep $1,300, name the weekly rhythm in the hook.",
+      "Beat 1 ('You're not bad with money. You save last.') is a good feeling-first, no-math hook, but it's the generic 'you're not bad with money' line. Add a scene to make it ours: 'Broke by the 20th? You save last.' That ties it to the brief and gives a named moment people recognise.",
+      "Beat 3 line 'By week ten, you'll feel it' is vague and unproven, since $250 isn't life-changing. Replace it with a milestone the audience cares about: 'By week 40, that's your first $1,000.' That matches the account promise and is a stronger payoff than the 10-week bar.",
+      "Beat 4's voiceover is about 22 words, with the CTA, and the whole reel is around 46 words. That's likely over 18 seconds. Cut to 'That's $1,300 a year. You weren't bad with money. You were last in line.' and keep the CTA to a short on-screen line or the caption.",
+      "Beat 4 shows the number twice: the text '$25 x 52 = $1,300' and the count visual '$1,300'. Pick one focal point. Use the count visual with the label '$25 a week', and drop the math line from the text, or the other way round."
     ]
   }
 ]

@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-10",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": 20,
+  "topic": "Move $25 before payday or it'll be gone by the 20th.",
+  "angle": "lead with: $25 moved before payday is $1,300 a year | lead with: $25 moved before payday is $1,300 a year | lead with: $25 moved before payday is $1,300 a year",
+  "hook": "You're not bad with money. You ==save last==.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're not bad with money. You ==save last==.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Willpower isn't why you're broke by the ==20th==.",
+      "score": 80
+    },
+    {
+      "formula": 12,
+      "text": "\"I'm bad with money.\" Your ==order== is.",
+      "score": 74
+    },
+    {
+      "formula": 2,
+      "text": "Stop saving what's ==left== at the end.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke by the 20th, ==read this==.",
+      "score": 68
+    }
+  ],
+  "caption": "You're not bad with money. You just save last.\n$25 moved every Friday, before you can spend it, is $1,300 a year from now. Same paycheck, different order.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.3,
+    "hook_words": 8,
+    "numbers": 2,
+    "humanizer": 72,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The draft doesn't follow the brief. The brief is 'before payday' and 'gone by the 20th', but the reel says 'every Friday' and never mentions the 20th. Our audience is paid monthly, so a weekly Friday transfer feels off. Either set it as 'Every payday, move $25 first' and use the monthly number ($300 a year), or keep weekly and say 'Set a $25 transfer every Friday'. If you keep $1,300, name the weekly rhythm in the hook.",
+      "Beat 1 ('You're not bad with money. You save last.') is a good feeling-first, no-math hook, but it's the generic 'you're not bad with money' line. Add a scene to make it ours: 'Broke by the 20th? You save last.' That ties it to the brief and gives a named moment people recognise.",
+      "Beat 3 line 'By week ten, you'll feel it' is vague and unproven, since $250 isn't life-changing. Replace it with a milestone the audience cares about: 'By week 40, that's your first $1,000.' That matches the account promise and is a stronger payoff than the 10-week bar.",
+      "Beat 4's voiceover is about 22 words, with the CTA, and the whole reel is around 46 words. That's likely over 18 seconds. Cut to 'That's $1,300 a year. You weren't bad with money. You were last in line.' and keep the CTA to a short on-screen line or the caption.",
+      "Beat 4 shows the number twice: the text '$25 x 52 = $1,300' and the count visual '$1,300'. Pick one focal point. Use the count visual with the label '$25 a week', and drop the math line from the text, or the other way round.",
+      "Beat 1 has no visual, so it's text only. Open on something that shows the idea, like a split showing 'save first' against 'save last' or a bank balance dropping toward the 20th. Also the same 'You're not bad with money. You save last.' appears in the hook, the voiceover, the caption and the closing, so cut one repeat.",
+      "For talkability, end on a stance people can argue with. Example: 'Saving what's left isn't saving.' Or add a 3-word caption question ('What's your number?') so people have something to answer."
+    ]
+  },
+  "scheduled_at": "2026-12-10T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 44",
+  "beats": [
+    {
+      "line": "You're not bad with money. You just save last.",
+      "text": "You're not bad with money. You ==save last==.",
+      "label": "not your fault",
+      "cta": false
+    },
+    {
+      "line": "Every Friday, move $25 first.",
+      "text": "Move it ==first==, not last",
+      "label": "the switch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "save last",
+          "value": "leftovers",
+          "note": "the 20th: where'd it go?"
+        },
+        "right": {
+          "label": "save first",
+          "value": "$25",
+          "note": "moved every Friday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Watch it stack. By week ten, you'll feel it.",
+      "text": "It stacks up ==quietly==",
+      "label": "it stacks",
+      "visual": {
+        "type": "bars",
+        "title": "$25 every ==Friday==",
+        "items": [
+          [
+            "10 weeks",
+            "$250"
+          ],
+          [
+            "26 weeks",
+            "$650"
+          ],
+          [
+            "52 weeks",
+            "$1,300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A year from now, that's $1,300. You weren't bad with money. You were last in line. Follow for one money page a day.",
+      "text": "$25 x 52 = ==$1,300==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "a year, from ==$25== a week"
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "You save last",
+  "cover_sub": "most people blame themselves",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.397
+  }
+}
