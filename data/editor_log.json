@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "Accuracy: the $102 and $204 payments are interest-free splits (1,223/12 and 1,223/6). The $165 and $87 interest figures come from a 24% APR amortized loan, where the payments would be about $116 and $218. A $102 payment at 24% would take about 14 months, not 12. Fix beat 4 and the flip fact: 'At 24% APR the payments are about $116 vs $218. The slower plan costs $78 more in interest.' Or keep $102/$204 and label the interest as 'rough', but don't present both as the same plan.",
-      "Accuracy/clarity: the flip fact 'Lower payment means cheaper plan' vs '$102 a month costs $78 more than $204' reads as if $102 is the price tag. Write 'Paying slower costs $78 more in interest'. Also change the hook '$102 vs $204 a month: one costs $78 more' to 'Paying $102 instead of $204 costs $78 more' so the $78 is clearly interest.",
-      "Hook: '$1,223 holiday debt is $102 a month for a year' is a statement with no tension, and the number has no baseline. Lead with the gap instead: 'The $102 payment costs $78 more than $204'. Or open with the cost of the slow plan: '$165 interest vs $87 on the same $1,223'. Name 24% APR on the cover frame.",
-      "Stakes: $78 is small, so the post feels like a minor tip. Add the full cost beside it: '$1,388 total vs $1,310' (using 24% APR). Show that debt left in the 12-month plan is still being paid next December. Show total paid, not just the difference.",
-      "Usefulness: the post ends on 'Pay the most you can keep up', which is not an action for today, and the rule has no number. Replace the last beat with a 10-minute action: 'Open your card app, divide your balance by 6, and see if that fits your budget.' Rule: 'Balance / 6 = your 6-month payment.' Also avoid assuming a start date: 'done by June' and 'next December' only work if you start in January, so write 'six months from your first payment'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Hook: 'Paying $116 instead of $218 costs $78 more' never says more of what. Write 'Paying $116 instead of $218 costs $78 more interest'. Cover on-screen text and caption need the same fix, so a sound-off viewer gets it in one second.",
-      "Last beat has too many jobs. The playbook says one action per beat. 'Rule: balance divided by 6, plus a bit. Open your card app, try it. Send this to the friend...' is a rule, an action and a send prompt. Split it: beat 5 gives the rule and the checklist, the final beat is only the send line.",
-      "'Balance / 6, plus a bit' is vague, and the specificity rules ban vague words. Your own numbers give the real rule: $1,223 / 6 = $204, and the true payment is $218, about 7% more. Write 'Balance / 6, plus 7%' and show '$204 + $14 = $218' in the checklist.",
-      "The $648 beat ('Still owed at halfway') is a near-repeat of the idea. It's a bit under what most viewers would guess ($1,223 / 2 = $612), but that's not shown. Either add the contrast ('not $612, because interest ate $36 of it') or cut it. Then spend the freed beat on a caveat: the fast plan only works if $218 fits your pay. If it doesn't, $116 beats missing payments. Add one calm line like that so it isn't read as pressure.",
-      "Stakes are modest ($78) and the 24% rate is an assumption. Open with 'If your card is 24% APR' in the first beat, and frame the gap against something felt, like 'That's $78 for the same $1,223'. Add 'before fees or new purchases' to the caption. Sharing: name a sharper reason, like 'Send this to the friend who says they'll just pay the minimum in January'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Math check: at 24% APR, $1,223 over 12 months is $115.65 a month and about $165 interest. Over 6 months it's $218.34 a month and about $87 interest. The $78 gap is right. The problem is rounding: $116 x 12 = $1,392 and $218 x 6 = $1,308, but the caption says $1,388 and $1,310. A viewer who multiplies will think it's wrong. Write 'about $1,390' and 'about $1,310', or add 'rounded'.",
-      "Beat 5 rule: 'balance divided by 6, plus 7%' only works for a 24% APR over 6 months. At 18% or 29% it's off, and the voiceover never says so. Add 'At 24% APR:' to the rule line and the beat text, or call it a rough check. The last checklist item, 'Doesn't fit? Use 12 months', is a second action in the same beat. Cut it or move it to beat 4.",
-      "Hook: 'Paying $116 instead of $218 costs $78 more interest' puts two payments and a gap in one line, and the reader has to work out the direction. Try 'The lower card payment costs you $78 more.' Or lead with the bigger contrast: '$165 interest or $87. Same $1,223 debt.' Put the year-length baseline in the hook ('over a year') so the $78 has a base.",
-      "Stakes: $78 is the whole payoff and it feels small. Show it as a ratio. In beat 3, change 'Lower payment, pricier plan' to 'Slow plan: $165 interest. Fast plan: $87. Nearly double.' Use the bars slide for that. Make the closing count '$165 vs $87' rather than only '$78'.",
-      "Beat 4 versus is confusing: the left says '$218 fits' and the right says '$218 doesn't fit' with a $116 value. Change it to left 'Pay fits: $218, done in 6 months' and right 'Doesn't fit: $116, still on time'. Change 'beats missing payments' to 'beats a missed payment' so it doesn't sound like advice."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Hook and beat 1: '$165 interest over a year, or $87?' hides that $87 is the interest over 6 months. A sound-off viewer will read it as two yearly figures. Write: '$1,223 at 24% APR: $165 interest over 12 months, $87 over 6'. Say 'over 6 months' on screen.",
-      "Beat 5 'the rule' is overloaded. The spoken line does three sums and the checklist's first item, 'Open your card app', doesn't connect to them. Cut the line to: 'Rough check: balance / 6, plus 7%.' Then make the checklist: 'Find your APR in your card app' (the one action), '$1,223 / 6 = $204', '+7% = $218'. That is one action, and it sits under 10 minutes.",
-      "The 7% rule only holds near 24% APR over 6 months (the real figure is about 7.0%), but the on-screen text '+7%' sits next to a reader's own card with a different APR. Add 'only at 24%' to the checklist title, or tell them to swap in their own rate. Otherwise the saveable rule can mislead.",
-      "The closing beat should be the one rule to remember, per the design rules. It currently repeats the $165 vs $87 count. End on a numbered rule, e.g. 'Pay what fits. Faster saves $78 here.' Keep the 'Send this to the friend...' line spoken. Also show the gap ($165 - $87 = $78) as the big number. It's the strongest stake in the reel and appears only in an unused hook.",
-      "The visuals repeat: two versus beats and two count beats. Beat 4 ('the catch') could be a short steps or flip visual: 'Fits $218? Pick 6 months. Doesn't? Pay $116 on time.' The 'nearly double' bars slide is good. Add '$78 saved' as a label on it to raise the stakes."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.6,
     "pass": false,
     "notes": [
@@ -3591,6 +3543,54 @@
       "Beat 3 line 'By week ten, you'll feel it' is vague and unproven, since $250 isn't life-changing. Replace it with a milestone the audience cares about: 'By week 40, that's your first $1,000.' That matches the account promise and is a stronger payoff than the 10-week bar.",
       "Beat 4's voiceover is about 22 words, with the CTA, and the whole reel is around 46 words. That's likely over 18 seconds. Cut to 'That's $1,300 a year. You weren't bad with money. You were last in line.' and keep the CTA to a short on-screen line or the caption.",
       "Beat 4 shows the number twice: the text '$25 x 52 = $1,300' and the count visual '$1,300'. Pick one focal point. Use the count visual with the label '$25 a week', and drop the math line from the text, or the other way round."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "The message contradicts itself. The hook says lunches are 'hiding your first thousand', which implies skipping them. The close says 'Plan for lunch, don't skip it' and gives no action. Pick one idea: 'You can keep lunch and still get to $1,000.'",
+      "Stakes are weak. '$54 a week' and '19 weeks' don't hit hard. Use one yearly number instead: 'One $18 lunch a week is $936 a year.' ($18 x 52 = $936.) That is almost your first $1,000 from one lunch. Make it the payoff and the count visual, and keep the quiz as the setup.",
+      "There is nothing to do today. Replace beat 4 line 'Plan for lunch, don't skip it.' with a concrete step, e.g. 'Pick one lunch a week. Move $18 to savings on payday.' Then make the on-screen text a rule: 'One lunch a week = $936'. 'Plan for lunch. Keep lunch.' is a slogan, not a rule to save.",
+      "The cover beat has visual: null, so the first second is plain text. Give it a visual, such as three receipts or lunch tickets stacking at $18 each, so a sound-off viewer sees the cost. Beats 2 and 3 both show the same quiz card, so the reveal needs to look different, e.g. 19 highlighted with the other options dropped.",
+      "The caption has no reason to reply or send. Replace the generic close with a question answerable in 3 words ('What's your lunch number?') or a named send: 'Send this to the friend who says lunch is only $18.' Also add a touch of dry humour in the voiceover. The current script is correct but flat, e.g. 'Eighteen bucks each. Doesn't feel like much. Neither does a thousand, until it's yours.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "The draft drops the brief's idea. The brief was 3 lunches x $18 = $54 a week, about 19 weeks to $1,000, with a quiz on 12, 19 or 28 weeks. The draft shrinks it to one lunch and $936 a year. That is a smaller number and no longer reaches $1,000. Restore the 3-lunch math: 'Three $18 lunches a week. How many weeks to $1,000?' with options '12 weeks', '19 weeks', '28 weeks'. The reveal is '$54 a week = 19 weeks', so the receipt beat sets up the quiz.",
+      "The hook promises more than the body delivers. 'You don't have to skip lunch for your first $1,000' is followed by a plan that saves $936, which is not $1,000. Either use the 19-week answer, or make the hook match: 'One lunch a week is almost $1,000 a year.' Whichever you pick, make the hook, reveal and caption agree.",
+      "Beats 2 and 3 are the same screen twice. The quiz and reveal share the same question and options, and beat 4 repeats $936 a third time. That is a 4-beat reel with one idea shown three times. Make beat 3 a different visual, such as a growth bar from $0 to $1,000 with a '19 wks' marker, and make beat 4 the rule rather than a repeat.",
+      "The last beat text 'One lunch a week = $936' is a restatement, not a rule to remember. Use something like 'Plan the lunch money. Don't guess it.' or 'Move $18 on payday.' The voiceover 'Swap just one lunch' and 'Pick one... Keep the other two' also blurs swap versus skip. Say plainly what happens to that lunch, for example 'Pack it once a week.'",
+      "Talkability is weak because the reel takes no side. The reader gets a correct tip but nothing to argue with or tag. Add a stance or a 3-word reply prompt such as 'Which lunch goes?' or 'Your lunch number?'. The send CTA 'friend who says lunch is only $18' is fine, but it also appears as an unused hook option, so keep it only if the previous post didn't use a send CTA. The line 'doing overtime' is cute filler, so cut it and let the number land."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your work lunches hit ==$1,000== faster than you think' is a generic 'faster than you think' claim. It names a thing they do but no feeling. Try a quiz-first or contradiction opener: 'Three lunches a week is not a small habit.' or 'Lunch isn't $18. It's ==$2,808== a year.' Keep one number only.",
+      "Stakes: 19 weeks to $1,000 isn't a shock, and the payoff beat just confirms the quiz answer. Add the bigger single number on the reveal: '$54 x 52 = $2,808 a year'. Put it in beat 3 so the viewer gets a 'no way' moment. 19 weeks can stay as the quiz answer.",
+      "Beats 1 and 2 repeat each other. The receipt already shows three $18 lunches, then the quiz asks the same thing in words. Cut the line 'Three eighteen-dollar lunches a week. How many weeks to a thousand?' down to 'How many weeks to $1,000?' Let the receipt carry the setup. That frees 2 to 3 seconds and keeps the whole reel near 15 seconds.",
+      "Framing is unclear: is the $1,000 spent or saved? The growth visual 'Lunch money, ==$54== a week' doesn't say. Make it 'Spent on lunch' on the growth beat, then say in the last line 'Plan for it, then save the same $54 once.' Otherwise the reel doesn't tie back to the first-$1,000 promise.",
+      "Ending: 'Comment your lunch number' is ambiguous (price per lunch? lunches per week?). The voiceover also stacks a plan instruction and a question. Pick one: 'What's your lunch number?' becomes 'How many lunches a week? Comment a number.' That's a 3-word answer. Add a send hook only if it names who, e.g. 'Send to the friend who says it's only $18.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Beat 1 hook \"You're allowed to buy lunch. Know the ==number==.\" is warm, but \"the number\" is vague and gives no reason to stay. The brief's quiz hook is lost. Try \"Three lunches a week isn't a small habit.\" with the $54 receipt under it. That is a belief flip, the quiz follows naturally, and it reads without math.",
+      "The reveal beat carries two ideas: 19 weeks and $2,808 a year. The on-screen text \"$54 x 52 = $2,808\" doesn't answer the quiz the viewer just took. Make the reveal text \"19 weeks\" big, with $1,026 as the one support line. Drop the yearly figure from this beat, or give it only to the caption. One number per beat.",
+      "The ending flips from spending to saving without setting it up. The growth visual is titled \"Spent on lunch\", but the voice says \"save the same $54 a week\". Retitle it \"Saved instead, $54 a week\", or cut it to wk 0 $0 and wk 19 $1,026. Then the payoff loops back to the quiz: the same 19 weeks, pointed the other way.",
+      "The last line \"Know the number, then save it\" is a soft rule and an instruction, so it's weak for saves and talk. Make the remember text a rule people can argue with or screenshot, like \"Lunch out is allowed. Pay yourself $54 first.\" That takes the reader's side and gives them one action for today.",
+      "The caption CTA \"Send this to the friend who says it's only $18\" is fine, but the caption repeats the whole math ($54, 19 weeks, $2,808). Cut it to the hook line, one example line with $54 and 19 weeks, and the send line. Add a 3-word comment prompt such as \"What's your lunch?\" to pull replies, since the quiz alone doesn't ask for one."
     ]
   }
 ]

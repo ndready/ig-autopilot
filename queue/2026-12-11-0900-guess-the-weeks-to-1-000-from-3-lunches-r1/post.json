@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-11",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "quiz",
+  "hook_formula": 20,
+  "topic": "Guess the weeks to $1,000 from 3 lunches",
+  "angle": "3 lunches x $18 = $54 a week, so about 19 weeks to $1,000; quiz options 12, 19, 28 weeks, then reveal and the plan-for-it angle. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "You're allowed to buy lunch. Know the ==number==.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to buy lunch. Know the ==number==.",
+      "score": 88
+    },
+    {
+      "formula": 22,
+      "text": "Three lunches a week isn't a ==small== habit.",
+      "score": 80
+    },
+    {
+      "formula": 13,
+      "text": "$0 to $1,000 on 3 lunches: guess the ==weeks==",
+      "score": 76
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who says lunch is ==only $18==",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what lunch costs a ==year==",
+      "score": 69
+    }
+  ],
+  "caption": "You're allowed to buy lunch. Know the number.\nExample: three $18 lunches a week is $54. That passes $1,000 in 19 weeks and adds up to $2,808 a year.\nSend this to the friend who says it's only $18.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 2,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 hook \"You're allowed to buy lunch. Know the ==number==.\" is warm, but \"the number\" is vague and gives no reason to stay. The brief's quiz hook is lost. Try \"Three lunches a week isn't a small habit.\" with the $54 receipt under it. That is a belief flip, the quiz follows naturally, and it reads without math.",
+      "The reveal beat carries two ideas: 19 weeks and $2,808 a year. The on-screen text \"$54 x 52 = $2,808\" doesn't answer the quiz the viewer just took. Make the reveal text \"19 weeks\" big, with $1,026 as the one support line. Drop the yearly figure from this beat, or give it only to the caption. One number per beat.",
+      "The ending flips from spending to saving without setting it up. The growth visual is titled \"Spent on lunch\", but the voice says \"save the same $54 a week\". Retitle it \"Saved instead, $54 a week\", or cut it to wk 0 $0 and wk 19 $1,026. Then the payoff loops back to the quiz: the same 19 weeks, pointed the other way.",
+      "The last line \"Know the number, then save it\" is a soft rule and an instruction, so it's weak for saves and talk. Make the remember text a rule people can argue with or screenshot, like \"Lunch out is allowed. Pay yourself $54 first.\" That takes the reader's side and gives them one action for today.",
+      "The caption CTA \"Send this to the friend who says it's only $18\" is fine, but the caption repeats the whole math ($54, 19 weeks, $2,808). Cut it to the hook line, one example line with $54 and 19 weeks, and the send line. Add a 3-word comment prompt such as \"What's your lunch?\" to pull replies, since the quiz alone doesn't ask for one."
+    ]
+  },
+  "scheduled_at": "2026-12-11T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 45",
+  "beats": [
+    {
+      "line": "You're allowed to buy lunch. Know the number.",
+      "text": "You're allowed to buy lunch. Know the ==number==.",
+      "label": "the lunches",
+      "visual": {
+        "type": "receipt",
+        "title": "Three ==$18== lunches",
+        "items": [
+          [
+            "Mon lunch",
+            "[-$18]"
+          ],
+          [
+            "Wed lunch",
+            "[-$18]"
+          ],
+          [
+            "Fri lunch",
+            "[-$18]"
+          ]
+        ],
+        "total": [
+          "A week",
+          "[-$54]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "How many weeks until lunch adds up to a thousand?",
+      "text": "How many weeks?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Weeks until lunch adds up to $1,000?",
+        "options": [
+          "12 weeks",
+          "19 weeks",
+          "28 weeks"
+        ],
+        "answer": "19 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Nineteen weeks. In a year, that's $2,808.",
+      "text": "$54 x 52 = $2,808",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "Weeks until lunch adds up to $1,000?",
+        "options": [
+          "12 weeks",
+          "19 weeks",
+          "28 weeks"
+        ],
+        "answer": "19 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Buy the lunch. Know the number. Then save the same $54 a week.",
+      "text": "Know the ==number==, then save it",
+      "label": "remember",
+      "visual": {
+        "type": "growth",
+        "title": "Spent on ==lunch==, $54 a week",
+        "items": [
+          [
+            "wk 0",
+            "$0"
+          ],
+          [
+            "wk 19",
+            "$1,026"
+          ],
+          [
+            "wk 52",
+            "$2,808"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "You're allowed to buy lunch. Know the ==number==.",
+  "cover_sub": "most people guess wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.008
+  }
+}
