@@ -53,3 +53,17 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-12-1000-3-bills-land-before-payday-so-you-float-r1 (carousel, editor 7, hook #10 score 84, grade 4.1, gate FLAGGED 1)
+[autopilot] keeper: replaced 2026-12-12-1000-3-bills-land-before-payday-so-you-float (gate: Reading level is grade 7.3; rewrite in shorter sentences and plainer words (grade 6 or lower).) -> 2026-12-12-1000-3-bills-land-before-payday-so-you-float-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['Usefulness: the reel ends on a rule but gives no action for today. Add a beat before the close, such as "Open your pay-later app and add up what\'s due this month." The playbook wants one action under 10 minutes that names the screen. Move the \'wait a week\' rule to the caption if the beat gets crowded.', 'Rule logic: "Can\'t pay today\'s price in cash? Wait a week." Waiting a week doesn\'t create the cash. Write "Can\'t pay $400 in cash today? Wait until you can." or "Save $100 first, then buy." Keep it to one rule and make the on-screen text match.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Accuracy, beat 4: "About $600 a month, 30% of your pay" doesn\'t match the example. A 4-payment plan takes the first $100 at checkout, then one every two weeks. Each plan is paid on days 0, 14, 28 and 42. So the first 4 weeks hold three $300 dates, or $900 (45% of $2,000), not $600. Rewrite as: "Four $300 dates in 6 weeks. $1,200 total." Or keep "$600" only as "two dates = $600, 30% of pay" and drop "a month".', 'Clarity, beat 4: "It\'s $1,200 of stuff, half paid within weeks" is vague and muddled. Replace with "Total: 3 coats x $400 = $1,200. Paid in 6 weeks." The bars also mix one date ($300), two dates ($600) and total owed ($1,200), which aren\'t comparable. Use bars of Today $300, Week 2 $300, Week 4 $300, Week 6 $300, so a sound-off viewer sees the pile-up on the timeline.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Stakes: the biggest number is the weakest. '15% of pay on one date' sounds small. A $2,000 monthly paycheck is hit by 3 dates in 4 weeks (today, week 2, week 4), so $900, or 45% of pay. Use that in beat 3 and the caption: 'Three plans take $900 of a $2,000 paycheck in 4 weeks.' It is the same math but feels real, and it fits the paid-monthly audience.", "Clarity: 'Buy now, pay in 4' is never explained, and the playbook says to define BNPL in plain words. Rewrite beat 2 as: 'Pay in 4 splits a price into 4 payments, one every two weeks. Say a $400 coat is 4 x $100.' Then 'Add two more, same plan' becomes 'Add $400 sneakers and $400 headphones.' The receipt then shows what each plan costs in total, and the $400 in the final rule has a source."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 39.3s

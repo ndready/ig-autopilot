@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-12",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "Three pay-later plans put $300 due on each date",
+  "angle": "Say a $400 coat is 4 payments of $100, and three of those plans are $300 per date, or 15% of a $2,000 monthly paycheck; rule: if you can't pay today's price in cash, wait a week. (rewrite: previous version was weak: editor 6.8 < 7.0)",
+  "hook": "Three $100 payments, one date: ==$300== gone",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Three $100 payments, one date: ==$300== gone",
+      "score": 85
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $100.\" Three plans is ==$900== in 4 weeks",
+      "score": 80
+    },
+    {
+      "formula": 10,
+      "text": "Paid monthly on $2,000? Three plans take ==45%==",
+      "score": 77
+    },
+    {
+      "formula": 22,
+      "text": "$100 a payment isn't small. Three is ==$300==",
+      "score": 75
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you pay-later plans ==stack==",
+      "score": 66
+    }
+  ],
+  "caption": "Three $100 payments, one date: $300 gone.\nThree pay-later plans take $900 of a $2,000 paycheck in 4 weeks, and $1,200 in six. Can't pay today's price in cash? Wait a week.\nSend this to the friend who says it's only $100.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 7,
+    "numbers": 15,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 6.5,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7.5,
+      "stakes": 7.5,
+      "accuracy": 7.5,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 5 adds a rule nothing in the reel supports. \"Over $200 one date? Pause plans\" has no source, and it competes with the closing rule \"Can't pay cash? Wait a week.\" That is two rules and two actions. Cut the $200 item. Make the checklist 'Open your pay-later app', 'List each due date and amount', 'Add up the first date'. Move any threshold to the caption.",
+      "Beat 1 says \"Three $100 payments, one date\" before the viewer knows they are three separate plans. Sound-off, that reads like one purchase split in three. Change the on-screen text to \"Three plans. ==$300== due today\", or put 'three plans' in the count label: \"due today from 3 separate plans\".",
+      "The jump from beat 2 (today only) to beat 3 (\"Today, week 2 and week 4\") loses a sound-off viewer. The split label \"Pay-later dates $900\" doesn't say these are three due dates. Rename it \"Pay-later payments, first 4 weeks\". Add 'every 2 weeks' to the beat 2 label or text so the stacking is seen before it is said.",
+      "The hook says \"$300 gone\", but the money isn't gone. It buys three items that total $1,200. The 45% in beat 3 is the real shock and is buried in the middle. Try \"Three $100 plans take ==45%== of a $2,000 paycheck\", or at least say \"$300 due\" instead of \"gone\". The brief's own hook said \"due every two weeks\", which is clearer.",
+      "State the assumptions once. Say \"$2,000 take-home\" instead of \"paycheck\", and say all three plans start the same day. Add one caption line that 45% is the first four weeks and the week-6 $300 lands on next month's pay. Then the 45% claim holds up when a viewer checks it."
+    ]
+  },
+  "scheduled_at": "2026-12-12T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 53",
+  "beats": [
+    {
+      "line": "Three $100 payments, one date. That's $300 gone.",
+      "text": "Three $100 payments, one date: ==$300== gone",
+      "label": "pay later",
+      "visual": {
+        "type": "count",
+        "number": "$300",
+        "label": "due on ==one== date from 3 payments of $100"
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay in 4 means four payments, two weeks apart. Say a coat, sneakers and headphones, $400 each.",
+      "text": "Three plans, ==one== date",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Three ==pay-in-4== plans",
+        "items": [
+          [
+            "Coat, payment 1 of 4",
+            "[-$100]"
+          ],
+          [
+            "Sneakers, payment 1 of 4",
+            "[-$100]"
+          ],
+          [
+            "Headphones, payment 1 of 4",
+            "[-$100]"
+          ]
+        ],
+        "total": [
+          "Due today",
+          "[-$300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You're paid monthly. Today, week 2 and week 4 all come due: $900, or 45% of $2,000.",
+      "text": "==45%== of your paycheck",
+      "label": "paid monthly",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,000== paycheck",
+        "items": [
+          [
+            "Pay-later dates",
+            "$900"
+          ],
+          [
+            "Everything else",
+            "$1,100"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Week 6 brings the last $300. Total: $1,200 in six weeks.",
+      "text": "$1,200 out in ==6 weeks==",
+      "label": "the six weeks",
+      "visual": {
+        "type": "bars",
+        "title": "Money out, ==six weeks==",
+        "items": [
+          [
+            "Today",
+            "$300"
+          ],
+          [
+            "Week 2",
+            "$600"
+          ],
+          [
+            "Week 4",
+            "$900"
+          ],
+          [
+            "Week 6",
+            "$1,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your pay-later app. List each due date and amount. Over $200 on one date? Pause new plans.",
+      "text": "Open the app. ==List== the dates",
+      "label": "try this",
+      "visual": {
+        "type": "checklist",
+        "title": "Your ==10-minute== check",
+        "items": [
+          "Open your pay-later app",
+          "List each due date, amount",
+          "Over $200 one date? Pause plans"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Three plans took $900 in four weeks. Can't pay cash today? Wait a week. Send this to whoever says it's only $100.",
+      "text": "Can't pay cash? ==Wait== a week",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "It's only $100",
+        "fact": "It's $900 of $2,000 in 4 weeks",
+        "flip_at": 1.6
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Three $100 payments, one date: ==$300== gone",
+  "cover_sub": "the pay-later math in 30 seconds",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 39.309
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T14:00:00-05:00",
+    "status": "queued"
+  }
+}
