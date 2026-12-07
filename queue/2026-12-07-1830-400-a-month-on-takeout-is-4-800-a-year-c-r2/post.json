@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": "Quiet truth",
+  "topic": "$400 a month on takeout is $4,800 a year. Check your own number.",
+  "angle": "lead with: $400 a month on takeout is $4,800 a year",
+  "hook": "Takeout never feels like ==$4,800==.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "Quiet truth",
+      "text": "Takeout never feels like ==$4,800==.",
+      "score": 86
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "Takeout isn't the problem. ==Nobody tracks it==.",
+      "score": 80
+    },
+    {
+      "formula": "Contrarian Flip (22)",
+      "text": "It's not one big dinner. It's ==three small orders==.",
+      "score": 76
+    },
+    {
+      "formula": "Permission (20)",
+      "text": "You're allowed to order in. Know the ==number==.",
+      "score": 68
+    },
+    {
+      "formula": "Identity call-out",
+      "text": "Broke by the 20th? Check your ==takeout== first.",
+      "score": 65
+    }
+  ],
+  "caption": "Takeout never feels like $4,800.\nExample: about $400 a month is roughly $92 a week. Times 52, that's nearly five first $1,000s.\nSend this to whoever says delivery is only $15.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 5,
+    "numbers": 5,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 8,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the final versus beat shows $92 x 52 = $4,800, but 92 x 52 is $4,784. A sharp viewer will check. Change the right-side label to 'x 52, about a year' and the value to '~$4,800', or say 'about' on screen and in the voiceover ('About $4,800'). Keep the same wording in beats 1, 3 and 4.",
+      "Consistency: the brief and the hook's source number is '$400 a month', but $400 never appears on screen. People see takeout on their card statement monthly, not weekly. In beat 2, add a small line under the receipt total, such as 'about $400 a month', so the $92 week visibly connects to the $4,800 year.",
+      "Talkability: 'Takeout never feels like $4,800' is true but neutral, and nobody has to take a side. Add a stance in the last beat. For example, replace 'It never feels like $4,800. Multiply your week by 52. What's yours?' with 'Takeout isn't the villain. Not knowing the number is. What's your week?' That gives people something to agree with out loud, and it matches the 'not your fault' angle the playbook wants us to test.",
+      "Hook: it's clean and has one number, but it's abstract. Naming a scene makes it land faster. Try 'Friday delivery never feels like $4,800.' or keep the current line and put the named scene in the on-screen label. Also, 'Takeout isn't the problem. Nobody tracks it.' (the alt hook) is bolder if you want more replies.",
+      "Usefulness and originality: 'multiply your week by 52' is the 100th version of the latte-math tip, and the only action is arithmetic. Give one easier action, like 'Search your card app for DoorDash, then multiply last month by 12.' The beat 3 comparison to 'nearly five first $1,000s' is the fresh part. Lead with it more strongly, for example 'One year of takeout = 5 first $1,000s'. The caption's send CTA ('whoever says delivery is only $15') is good, but don't use a send CTA two posts in a row."
+    ]
+  },
+  "scheduled_at": "2026-12-07T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 24",
+  "beats": [
+    {
+      "line": "Takeout never feels like $4,800.",
+      "text": "Takeout never feels like ==$4,800==.",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$4,800",
+        "label": "a year, from about ==$92== a week (example)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Three orders and fees. About $92 a week.",
+      "text": "Three orders, ==$92== a week",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "One ==week== of takeout (example)",
+        "items": [
+          [
+            "Tuesday lunch",
+            "[-$18]"
+          ],
+          [
+            "Friday delivery",
+            "[-$34]"
+          ],
+          [
+            "Sunday pizza",
+            "[-$26]"
+          ],
+          [
+            "Fees and tip",
+            "[-$14]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$92]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One year of it covers nearly five first $1,000 goals.",
+      "text": "Nearly ==5== first $1,000s",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "One ==year== of takeout",
+        "items": [
+          [
+            "Takeout, a year",
+            "$4,800"
+          ],
+          [
+            "First $1,000 goal",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "It never feels like $4,800. Multiply your week by 52. What's yours?",
+      "text": "Your week x 52 = ==your year==",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your week",
+          "value": "$92",
+          "note": "feels small"
+        },
+        "right": {
+          "label": "x 52, a year",
+          "value": "$4,800",
+          "note": "doesn't feel small"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Takeout never feels like $4,800",
+  "cover_sub": "most people guess low",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.229
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T20:30:00-05:00",
+    "status": "queued"
+  }
+}
