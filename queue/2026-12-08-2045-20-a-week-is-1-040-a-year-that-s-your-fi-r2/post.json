@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-08",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "checklist",
+  "hook_formula": 22,
+  "topic": "$20 a week is $1,040 a year. That's your first $1,000.",
+  "angle": "lead with: $20 a week is $1,040 a year, your first $1,000 | lead with: $20 a week is $1,040 a year, your first $1,000 | lead with: $20 a week is $1,040 a year, your first $1,000",
+  "hook": "Saving plans don't fail because you're ==lazy==.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Saving plans don't fail because you're ==lazy==.",
+      "score": 88
+    },
+    {
+      "formula": "Named scene + one number (brand pattern)",
+      "text": "One ==takeout order== a week is your first $1,000.",
+      "score": 80
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone who tried saving and ==quit==.",
+      "score": 78
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to start with ==$20==.",
+      "score": 74
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you're broke by the 20th, ==watch this==.",
+      "score": 68
+    }
+  ],
+  "caption": "One takeout order a week is your first $1,000.\n$20 every Friday gets you to $1,000 by week 50. That's about $87 a month if you're paid monthly. No spreadsheet.\nSend this to the friend who says $20 won't matter.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.9,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"Saving plans don't fail because you're lazy.\" It's a clean, number-free 'not your fault' opener that a tired thumb gets in one second. But it's close to the \"Budgeting apps don't fail because you're lazy\" line we already ran, so it risks reading as a copy. Make it more specific: \"Saving $200 a month didn't fail because you're lazy.\" Or use hook #2 (\"One takeout order a week is your first $1,000.\") as the lead. It has a named scene and one number, and it matches the brief's promise.",
+      "The $1,000 payoff is only in the last beat. Beat 1 has no number, so the viewer waits 12+ seconds for the reason to stay. Put the number in the on-screen text of the flip beat: \"The plan was too big. $20 a week isn't. That's $1,000.\" Then the last beat loops back to it.",
+      "Beat 2: \"Match it every Friday\" is ambiguous. Is the viewer meant to keep ordering takeout and also save, or to skip the order? Say it outright: \"Order the takeout. Then send the same $20 to savings.\" That gives permission without guilt, which is on-voice and more arguable in the comments.",
+      "Beat 3 and the caption don't fit the audience. They're paid monthly and are being told to send money on Fridays, so the caption's \"$87 a month\" lands as a second, different number. Pick one framing. Either keep the Friday habit and cut \"$87 a month\" from the caption, or say \"Auto-send $20 each Friday, or $87 on payday.\" Also change the spoken line \"Name it first thousand\" to \"Name it first $1,000\" so it matches the checklist item.",
+      "Math checks out ($20 x 50 = $1,000, $20 x 52 = $1,040, $87 is about $86.67). But the brief's own number, $1,040 a year, never appears. Week 50 is the more honest milestone, so keep it. The last-beat growth chart could end on \"wk 52: $1,040\" so the on-screen text matches the topic. The caption's CTA is the usual 'send this to the friend who...'. Rotate it with a stance or a 3-word question such as \"What's your $20?\""
+    ]
+  },
+  "scheduled_at": "2026-12-08T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 32",
+  "beats": [
+    {
+      "line": "Saving plans don't fail because you're lazy.",
+      "text": "Saving plans don't fail because you're ==lazy==",
+      "label": "not your fault",
+      "visual": {
+        "type": "flip",
+        "myth": "You quit saving because you're lazy",
+        "fact": "The plan was too big. $20 isn't.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "One takeout order is about $20. Match it every Friday.",
+      "text": "Match the order. Same ==$20==.",
+      "label": "the match",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "takeout",
+          "value": "$20",
+          "note": "gone by Sunday"
+        },
+        "right": {
+          "label": "savings",
+          "value": "$20",
+          "note": "still there next week"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Open a second account. Auto-send $20 on Fridays. Name it first thousand.",
+      "text": "Set it once. Forget it.",
+      "label": "the setup",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open a second account",
+          "Auto-send $20 every Friday",
+          "Name it first $1,000"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$20 a week hits $1,000 by week 50. Not lazy. Quit-proof.",
+      "text": "$20 a week. ==Quit-proof==.",
+      "label": "remember",
+      "visual": {
+        "type": "growth",
+        "title": "$20 a week, saved ==every Friday==",
+        "items": [
+          [
+            "wk 10",
+            "$200"
+          ],
+          [
+            "wk 25",
+            "$500"
+          ],
+          [
+            "wk 40",
+            "$800"
+          ],
+          [
+            "wk 50",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "You're not ==lazy==",
+  "cover_sub": "it's the plan, not you",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.125
+  }
+}

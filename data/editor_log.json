@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Weekly vs monthly pay mismatch: the audience is paid monthly, but slide 8 says 'Set a $46 weekly transfer' while the angle says 'set it aside on payday'. Change the item to 'Set a $200 transfer for payday' and keep $46 as the 'how it feels' number. Or say 'a $46 weekly auto-transfer, if your bank allows it'. Pick one action.",
-      "Bars slide is confusing. '22 weeks = $1,012' is never explained, and the body 'The rest is where it's headed' is vague filler. Make 22 weeks the payoff: title 'Your first $1,000 in 22 weeks', body 'At $46 a week, $1,012 by week 22.' That ties to the account promise and adds the stakes the deck lacks.",
-      "Slide 3 says '$4,800 over 2 years'. Nothing in the deck says the payment lasts 2 years, so it's an invented baseline. Use only '$2,400 a year at $200 a month' or write 'If it runs 2 years, $4,800'. Make the slide number a single clear figure.",
-      "Jargon and logic gap on slide 2. 'forbearance or deferment' is undefined and the body is dense. Write: 'Say your student loan is paused. No payments for now. When it restarts, it's $200 a month.' Slide 7 should also say what the saved money is for, e.g. 'Practice living on $200 less, and build a cushion.' As written, a reader could think they'll pay the loan and also keep saving.",
-      "Table slide: the '[+$23]' brackets look like stray markup and may render literally, so drop them or confirm the renderer uses them. The math is correct ($350 gives $80.77, rounds to $81). The 'screenshot this' idea is a good save slide, but add the one-line formula rule near the top, 'Monthly x 12 / 52 = weekly'. Consider moving the table before the checklist so the action is the last thing before the CTA."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Cover: '==$1,560== is.' has no unit or baseline, which the playbook says to stop. Write 'Your latte isn't the leak. ==$1,560 a year== is.' and put '2 delivery orders a week' in the sub instead of 'The myth, flipped, with real math'. The cover also uses formula 22 while the brief asked for 13. Either swap the hook or accept the drift.",
-      "Slide 6 (bars) undercuts the myth. It shows the latte at $520 a year after the cover says it isn't the leak. Label it 'Say a $5 latte, 2 a week' (that price isn't in the brief) and add one dry line such as 'The latte's a leak too. Just a third the size.' Better still, show the gap: $1,560 is 3x the latte.",
-      "Structure: slide 3 (split) and slide 8 (table) show the same $6/$4/$5 data, and slides 4 and 5 both land on $1,560. The save-worthy table also comes after the checklist, which is a weak ending. Cut slide 8, or replace slide 3 with the table and move it before the math. Then use the spare slide for a payoff: '$1,560 is more than your first $1,000.' That ties to the account promise and raises the stakes.",
-      "Checklist: 'Try pickup once this week' is a second action, and it leans toward advice. The playbook wants one action per slide. Keep 'Open your order history', 'Add up fees on 3 orders' and 'Multiply by orders per week', and add a final item for the result such as 'Write the yearly number down'. Move pickup to the caption or drop it.",
-      "Math slide and CTA: '$15 x 2 orders [-$30] a week' reads badly with no equals sign. Write '$15 x 2 orders = $30 a week', then 'x 52 weeks', then '= $1,560 a year'. The CTA stacks two things ('Examples, not advice' plus the rule), and the rule has no number. Use a rule like 'Fees of $15 an order, twice a week, cost $1,560 a year.' The caption should also repeat the saveable rule and end with 'Follow for one money page a day', and add a 3-word question such as 'What's your fee total?'."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Accuracy: the tip is counted as a fee. The table shows $6 + $4 + $5, but the rule says 'fees of $15 an order' and the bars say 'Delivery fees ... $1,560'. The brief says not to shame the tip, so label it honestly. Use 'extras on top of the food' or '$10 fees + $5 tip = $15'. Apply the same wording on the table total, the bars label, the CTA rule and the caption.",
-      "Myth contradiction: the cover says 'Your latte isn't the leak', but slide 5 says 'The latte's a leak too.' The brief says the latte is $0 of the problem. Change slide 5 to 'A $5 latte twice a week is $520 a year. Real, but a third of the extras.' Or change the cover to 'Your latte isn't the biggest leak.' Pick one stance and keep it everywhere.",
-      "Usefulness: the post only diagnoses. Add one fix with its math, for example 'Skip one order a week: $15 x 52 = $780 a year back.' Put it in the 'big' slide body or as a step before the checklist. Keep the checklist to the single 10-minute action: 'Open your delivery app, add up the last 3 orders' extras'. Right now it chains 4 actions, which breaks the one-action-per-slide rule.",
-      "Hook: '$1,560 a year is.' is a dangling number with no baseline, which the playbook says to stop. The cover sub carries the baseline, but the hook alone is weaker than the brief's 'Delivery fees are.' Try 'Your latte isn't the leak. Delivery fees are.' with the sub '$15 extra x 2 orders a week = $1,560 a year'. That puts the unit and base on the cover.",
-      "CTA and rule: 'Rule to keep: fees of $15 an order, twice a week, cost $1,560 a year. Examples, not advice.' is a recap, not a saveable rule, and the disclaimer reads clunky. Replace with a portable formula like 'Extras per order x orders a week x 52 = your yearly number.' Name the friend more specifically: 'Send this to the friend who skips lattes but orders in twice a week.' Cut the disclaimer from the slide."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.7,
-    "pass": false,
-    "notes": [
-      "Accuracy is fine. $6+$4+$5 = $15, x2 = $30, x52 = $1,560. The split ($624 + $520 + $416) sums to $1,560, and $15 x 52 = $780. Keep every figure as is.",
-      "The myth flip is asserted, not shown. Slide 2 says the latte is '$0 in this math', but a skeptic will ask what the latte costs. Add one line: 'A $5 latte, 3 times a week, is $780 a year. Real, but it's half of this.' Then the flip is honest and the claim is stronger. Without it, 'the latte is $0' reads as a gotcha.",
-      "Slide 9 repeats slide 4. Both show $15 x 2 x 52 = $1,560, and both are screenshot-style tables. Replace slide 9 with a rule of thumb that has a number, like 'Rule: extras per order x 104 = your year'. Or turn it into a compare with your own numbers. It should be the save slide, not a second pass of the math.",
-      "Slide 2 is a text-only 'step' slide and breaks the sound-off rule. Make it a compare or versus visual: 'Latte $0 of the extras' against 'Checkout extras $15 per order'. Also, slides 2, 4 and 7 all use 'step', which makes the middle of the deck look samey. Make slide 7 a before/after bars slide: $1,560 against $780.",
-      "The ending has two competing actions. Slide 7 says 'skip one order a week' and slide 8 says 'add up 3 orders'. Make the 10-minute action the clear final step: 'Open your delivery app, find your last 3 orders, add up the extras.' Move 'skip one order' into the payoff line. Also change 'Tonight' to 'Today' to match the brief."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.6,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "The last beat's 'Three repairs like that is $1,200' is an invented assumption, and $100 a month feels heavier than the $35 flip it follows. It also shifts the idea away from 'one repair becomes a plan'. Either cut it or reframe it as a calm closer: 'Same repair. $35 a month instead of a gut punch.' The final beat's on-screen rule should be short: 'Bill / 12 = monthly number'.",
       "The voiceover for beat 4 ('Three repairs like that is $1,200, or $100 a month. Bill divided by 12, and the call is just a bill.') runs about 20 words. With the other beats, the reel will likely go past 18 seconds. Trim it to one sentence that loops back to the hook, for example: 'It's just a bill with no date. Give it one.' That returns to the opening scene and ends on a stance people can argue with.",
       "Talkability is thin. 'Your stomach drops' is relatable but doesn't take a side. Add a line that gives permission or pushes back, such as 'A repair isn't an emergency. It's a bill with no date.' That was your 78-score hook and it's the boldest line in the draft, so use it as the turn in beat 2 or in the final beat. The caption's send CTA ('the friend whose car just made a noise') is good and specific. Keep it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Beat 1 (\"This is for everyone who tried saving and quit\") is a clear feeling-first callout with no math, which is good. It's also generic and never loops back. Take the reader's side so the payoff can close the loop. Try \"Saving plans don't fail because you're lazy.\" Then end on \"$20 a week. Quit-proof.\" The playbook says to test 'not your fault' openers this week.",
+      "Beat 1 has visual null, so it's plain text, and the last beat is null too. That leaves two of four beats showing anything, and the opening frame is the weakest for a sound-off viewer. Give the cover a visual: a 'quit' flip, or a $0 to $1,000 count-up starting. Make the last beat a growth bar or progress meter that reaches $1,000 at week 50, not a text card.",
+      "The beat 2 line says \"$20 a week. That's $1,040 a year\" and the last beat says \"First $1,000 by week 50\". That is two totals for one idea, so the viewer has to work out which number matters. Pick one hero number. Show $1,040 once on the count visual. Say \"week 50\" aloud only if you cut the $1,040 line. Or simply say \"$20 a week is $1,000 by Christmas.\" Keep the math line $20 x 52 = $1,040 only if it's the payoff.",
+      "Beat 3's on-screen text \"Three steps. Five minutes.\" repeats the checklist beneath it and adds nothing. Replace it with a payoff or reassurance line such as \"Set it once. Forget it.\" The checklist is useful and saveable.",
+      "The CTA says \"Save this for payday\" but beat 3 says \"Tonight\", which is mixed timing. Also, your audience is paid monthly and the plan is a weekly transfer. Either say \"every Friday\" or add \"about $87 a month if you're paid monthly\". For talkability and shares, end the caption with a 3-word question (\"What's your number?\") or name who to send it to (\"Send to the friend who says $20 won't matter\"). The caption currently just repeats the hook, so cut that line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Hook: \"Saving plans don't fail because you're lazy.\" It's a clean, number-free 'not your fault' opener that a tired thumb gets in one second. But it's close to the \"Budgeting apps don't fail because you're lazy\" line we already ran, so it risks reading as a copy. Make it more specific: \"Saving $200 a month didn't fail because you're lazy.\" Or use hook #2 (\"One takeout order a week is your first $1,000.\") as the lead. It has a named scene and one number, and it matches the brief's promise.",
+      "The $1,000 payoff is only in the last beat. Beat 1 has no number, so the viewer waits 12+ seconds for the reason to stay. Put the number in the on-screen text of the flip beat: \"The plan was too big. $20 a week isn't. That's $1,000.\" Then the last beat loops back to it.",
+      "Beat 2: \"Match it every Friday\" is ambiguous. Is the viewer meant to keep ordering takeout and also save, or to skip the order? Say it outright: \"Order the takeout. Then send the same $20 to savings.\" That gives permission without guilt, which is on-voice and more arguable in the comments.",
+      "Beat 3 and the caption don't fit the audience. They're paid monthly and are being told to send money on Fridays, so the caption's \"$87 a month\" lands as a second, different number. Pick one framing. Either keep the Friday habit and cut \"$87 a month\" from the caption, or say \"Auto-send $20 each Friday, or $87 on payday.\" Also change the spoken line \"Name it first thousand\" to \"Name it first $1,000\" so it matches the checklist item.",
+      "Math checks out ($20 x 50 = $1,000, $20 x 52 = $1,040, $87 is about $86.67). But the brief's own number, $1,040 a year, never appears. Week 50 is the more honest milestone, so keep it. The last-beat growth chart could end on \"wk 52: $1,040\" so the on-screen text matches the topic. The caption's CTA is the usual 'send this to the friend who...'. Rotate it with a stance or a 3-word question such as \"What's your $20?\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Mixed message between beats 1 and 2. 'One takeout order a week is your first $1,000' reads as 'cut takeout and you'll get $1,000'. Beat 2 then says 'Order it.' Fix the hook so the permission is built in: 'You can keep takeout and still save $1,000.' The same hook can still carry the number. Or keep the current hook and make beat 2 say 'Not cutting it. Matching it.' so the flip lands as a payoff, not a reversal.",
+      "Beat 1 has no visual. For a sound-off viewer, show a receipt or card with 'Takeout $20' and a second card 'Savings +$20', or a simple 'x 52' count. Right now the first second is only text, and the $20 isn't on screen until beat 2. Put the $20 in the hook beat so 'one order' makes sense instantly.",
+      "Beat 4 line, 'Same $20, every week: $1,040 a year. Your first $1,000 lands by week 50.', stacks four numbers (20, 1,040, 1,000, 50). Cut it to one payoff: 'Week 50. You hit $1,000.' The growth visual already shows $1,040 and the weekly steps. Make the last on-screen text the rule, 'Match your takeout, hit $1,000', which loops back to the hook better than '$20 a week = $1,040'.",
+      "Beat 3 voiceover, 'Tonight: second account, auto-send $20 every Friday, name it first $1,000.', is too long to speak in about 3 seconds and just repeats the checklist. Say 'Do this tonight. Three taps.' and let the checklist carry the items. That keeps the reel near 12-15 seconds.",
+      "Shareability and talkability are thin. The caption's 'What's your $20?' is fine, but nothing says who to send it to. Add one line aimed at a person: 'Send this to the friend who says they can't save because of takeout.' Or end on a stance people can argue with: 'You don't need to give up takeout to save.' 'Takeout's about $20' is also an assumption. Phrase it as an example ('Say your order's $20') so a $35 orderer doesn't feel wrong."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Beats 1 and 2 say the same thing (keep takeout, match it). The 'twist' adds nothing new. Cut the flip or make it the real turn: 'Takeout isn't why you're broke. Having no transfer is.' Or merge the two beats and spend the time on the payoff.",
+      "Hook 'Keep Friday takeout. Add a $20 transfer.' is clear, but it opens with an instruction instead of a feeling. Try opening on the guilt: 'You don't have to give up Friday takeout.' Then land the $20 on the same beat. This also fits the 'not your fault / permission' test the playbook wants us to run.",
+      "Beat 1 versus shows $20 against $20, so the two sides look identical. The 'you keep this' and 'goes to savings' notes carry the meaning, but the proportional contrast is lost. Show it as a 'takeout' card with a tick and a matching 'savings' card, or make the second side the yearly total ($1,040) so the eye sees a payoff.",
+      "Beat 3 line 'Do this tonight. Three taps.' is slightly off. 'Open a second account' isn't a tap, and 'Name it first $1,000' is a label, not an action. Write 'Do this tonight. Three small steps.' and shorten the items to 'Open a savings account', 'Auto-send $20 every Friday', 'Name it first $1,000'. The on-screen text 'Set it once tonight' is good.",
+      "The payoff line 'Week 50. You hit $1,000. Takeout included.' is vague. 'Takeout included' should say 'and you still ordered every Friday'. The growth visual is accurate and strong. The final text could be the rule: '$20 a week = $1,000 by week 50', so it loops back to the hook. The caption's 'Send this to the friend who says takeout is why they can't save' is a stock send-line. Use it only if the last post didn't, or swap in a 3-word comment question like 'What's your Friday number?'"
     ]
   }
 ]
