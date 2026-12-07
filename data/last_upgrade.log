@@ -1,13 +1,18 @@
-[autopilot] upgrade: 2026-12-05-1000-3-subscriptions-you-forgot-you-pay-for-r3
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Accuracy: the math checks out ($32.97 x 12 = $395.64, about $396; $22.98 x 12 = about $276; $9.99 x 12 = about $120). The wording on the 'the cut' slide is the problem. 'Keep the one you used this month' contradicts the fixed math, which always keeps streaming. Rewrite the body as 'Say you only used the streaming plan.' Change the last math line to '= $22.98 a month saved, about $276 a year'. As written, a reader can take $22.98 as what they still pay.", "Redundancy: slides 5, 6 and 8 all say the same thing (strike 2, keep about $120). Cut one. The simplest fix is to drop the 'the cut' math and let the versus slide carry the result. Then use the freed slot for the stakes line below, or make the final table the only screenshot slide."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.7 (best 7.1) -> rewrite: ["Framing contradiction: the cover says '3 subscriptions you forgot you pay for', but the receipt (slides 3 and 7) treats streaming as in use and only 2 as forgotten. Change the cover sub to 'Small charges add up. 2 of these 3 go unused.' Change the slide 3 title from '3 forgotten charges, one month' to '3 small charges, one month'. Then the story is 3 charges, 2 forgotten, and every slide agrees.", "Cover hook 'That $33 a month really costs ==$396== a year' has filler ('really') and rounds $32.97 to $33 with no baseline. Try '3 small charges cost ==$396== a year' (7 words, a number and a unit) and keep the $32.97 math on slide 3. The brief's 'forgot' hook is also fine if you fix the contradiction above."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.8 (best 7.1) -> rewrite: ["Accuracy: the cover says '3 small charges cost $396 a year' and the caption says '2 of them go unused'. But the streaming plan is marked 'used', so the real waste is $276 ($180 + $96), not $396. Either rewrite the hook around the waste ('2 forgotten apps cost $276 a year') or make all 3 unused. Right now the headline overstates the loss.", "Accuracy and stakes: the 'never cancelled' slide and the caption's '$1,980 over 5 years' count the streaming plan, which the reader keeps. Use the unused pair: $276 x 5 = $1,380. That is the true 'if nothing changes' number, and it keeps the receipt, big number and caption consistent."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
+[autopilot] upgrade: 2026-12-07-1830-24-hour-rule-on-impulse-buys
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-07 gate failed (1): ["Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-07 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 62/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Accuracy: the versus beat says 'wait a day' = $0 and the last line says 'Skip both... twelve hundred dollars back'. That contradicts beat 3 ('Still want it? Buy it, guilt-free'). A 24-hour wait doesn't save the full $1,200, only whatever you stop wanting. Fix the hook, beat 1 and the caption so they read 'if you skip both' or 'if the urge passes', not 'costs you $1,200'.", "Versus beat: the right side reads '$0 / until you still want it', which is misleading and doesn't match the left. Change it to left 'buy on impulse: $1,200 a year' and right 'wait a day: keep what you stop wanting'. Or add a stated assumption, e.g. 'skip both: $1,200 kept'. Don't claim $0 as an outcome."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["The versus visual in beat 4 is broken. Both sides show $1,200 ('buy both $1,200 spent' and 'skip both $1,200 kept'), so there is no contrast and a sound-off viewer sees two identical numbers. Make it a real A-vs-B: left 'buy both' = '$0 saved', right 'wait 24 hours' = '$1,200 kept'. Or drop the versus and use a bigger count-up of $1,200 to close the loop.", "Accuracy: 'Skip both, keep twelve hundred' implies the 24-hour rule always cancels both buys. The draft only hedges that in the versus note ('if the urge passes'), and the spoken line and on-screen text don't carry it. Say it plainly in the line: 'If the urge passes on both, that's $1,200.' Also soften 'The cart is built to win at 11pm' (a claim stated as fact, and it appears in the caption). Try 'The cart is easiest to say yes to at 11pm.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Beat 4 spoken line: 'If the urge passes both times, that's twelve hundred.' This blurs the logic. The $1,200 only exists if you skip both buys. Write: 'Skip both and that's $1,200 still in your account.' It also keeps the claim honest, since waiting doesn't guarantee the urge passes.", "Versus visual: 'buy both: $0 saved' against 'wait 24 hours: $1,200 kept'. The units don't match (saved vs kept), and $0 is a weak foil. Use 'buy both: -$1,200 gone' against 'skip both: $1,200 kept', or label it 'if the urge passes'. A clean A-vs-B is what holds viewers."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[0;93m2026-12-07 21:05:28.433482425 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 16.2s

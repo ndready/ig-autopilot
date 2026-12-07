@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-07",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": 12,
+  "topic": "24-hour rule on impulse buys",
+  "angle": "Say you skip 2 impulse buys of $50 a month: 2 x $50 x 12 is $1,200 a year, so wait 24 hours first. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "'It's only ==$50==,' says the 11pm cart",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "'It's only ==$50==,' says the 11pm cart",
+      "score": 80
+    },
+    {
+      "formula": 2,
+      "text": "Stop trusting the ==11pm== cart",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==wait== before you buy",
+      "score": 66
+    },
+    {
+      "formula": 13,
+      "text": "Two $50 carts a month cost you ==$1,200== a year",
+      "score": 64
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone with an ==11pm== cart",
+      "score": 62
+    }
+  ],
+  "caption": "'It's only $50,' says the cart at 11pm.\nTwo $50 impulse buys a month is $1,200 a year. If the urge passes both times, that's an emergency fund, started.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 7,
+    "numbers": 2,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 4 spoken line: 'If the urge passes both times, that's twelve hundred.' This blurs the logic. The $1,200 only exists if you skip both buys. Write: 'Skip both and that's $1,200 still in your account.' It also keeps the claim honest, since waiting doesn't guarantee the urge passes.",
+      "Versus visual: 'buy both: $0 saved' against 'wait 24 hours: $1,200 kept'. The units don't match (saved vs kept), and $0 is a weak foil. Use 'buy both: -$1,200 gone' against 'skip both: $1,200 kept', or label it 'if the urge passes'. A clean A-vs-B is what holds viewers.",
+      "Beats 3 and 4 both use the on-screen text 'Wait 24 hours'. Change the beat 4 text to a different rule people will save, e.g. 'Sleep on it. Keep $1,200.' That also loops back to the hook better than repeating beat 3.",
+      "Beat 2 line: 'Twice a month is twelve hundred a year. An emergency fund, started.' The math needs a beat to land and the 'twice a month' setup is easy to miss at speed. Say 'Two $50 carts a month. That's $1,200 a year.' and let the count visual tick up from $50 to $1,200 in sync with the voice. The stakes are the strongest part of this reel, so show them growing.",
+      "Beat 1 label 'sound familiar?' is filler and the angle is the 100th 'wait before you buy' tip. Make the label a stance that takes the reader's side, e.g. 'the 11pm you isn't the real you.' That gives people something to agree with out loud and makes the send CTA ('whoever says it's only fifty') feel earned."
+    ]
+  },
+  "scheduled_at": "2026-12-07T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 24",
+  "beats": [
+    {
+      "line": "It's only fifty. Says the 11pm cart.",
+      "text": "'It's only ==$50==,' says the 11pm cart",
+      "label": "sound familiar?",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==11:04 pm== cart",
+        "items": [
+          [
+            "Hoodie",
+            "[-$29]"
+          ],
+          [
+            "Phone case",
+            "[-$12]"
+          ],
+          [
+            "Candle set",
+            "[-$9]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$50]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twice a month is twelve hundred a year. An emergency fund, started.",
+      "text": "A ==$1,200== habit",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,200",
+        "label": "a year from ==2== $50 buys a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Write it down. Wait 24 hours. Still want it? Buy it.",
+      "text": "Wait ==24 hours==",
+      "label": "the fix",
+      "visual": {
+        "type": "checklist",
+        "title": "The ==24-hour== rule",
+        "items": [
+          "Write it down",
+          "Wait 24 hours",
+          "Still want it? Buy it"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "If the urge passes both times, that's twelve hundred. Send this to whoever says it's only fifty.",
+      "text": "Wait ==24 hours==",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "buy both",
+          "value": "$0 saved",
+          "note": "it's only $50, twice"
+        },
+        "right": {
+          "label": "wait 24 hours",
+          "value": "$1,200 kept",
+          "note": "if the urge passes both"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "'It's only ==$50==,' says 11pm",
+  "cover_sub": "it's never just once",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.208
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T20:30:00-05:00",
+    "status": "queued"
+  }
+}
