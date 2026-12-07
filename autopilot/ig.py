@@ -28,7 +28,7 @@ class IG:
         self.calls = []  # dry-run record
 
     # ---------- transport ----------
-    def _req(self, method, path, **params):
+    def _req(self, method, path, _retry=True, **params):
         if DRY:
             self.calls.append((method, path, params))
             return _fake(method, path, params)
@@ -38,6 +38,8 @@ class IG:
             r = requests.request(method, url, params=params if method == "GET" else None,
                                  data=params if method != "GET" else None, timeout=60)
             if r.status_code >= 500:
+                if not _retry:  # a publish call may have gone through: never send it twice
+                    raise IGError(f"{path}: server error {r.status_code} (not retried)")
                 time.sleep(5 * (attempt + 1))
                 continue
             j = r.json()
@@ -59,12 +61,46 @@ class IG:
                 raise IGError(f"container {container}: timed out")
             time.sleep(0 if DRY else 8)
 
-    def _publish(self, container):
+    def _publish(self, container, caption=None):
         self._wait(container)
-        res = self._req("POST", f"{self.user}/media_publish", creation_id=container)
+        try:
+            res = self._req("POST", f"{self.user}/media_publish", _retry=False, creation_id=container)
+        except IGError as e:
+            # 2026-12-06: media_publish answered "request limit reached" although the post went live, and the
+            # retry posted the same carousel 3 times. Ask the container whether it was published before failing.
+            try:
+                st = self._req("GET", container, fields="status_code").get("status_code")
+            except IGError:
+                st = None
+            found = self.find_published(caption) if (st == "PUBLISHED" and caption) else None
+            if found:
+                log(f"ig: media_publish errored ({e}) but the post is live: {found.get('permalink')}")
+                return found
+            if st == "PUBLISHED":
+                raise IGError(f"{e} [container already PUBLISHED; not retrying]") from e
+            raise
         mid = res["id"]
-        info = self._req("GET", mid, fields="permalink")
+        try:
+            info = self._req("GET", mid, fields="permalink")
+        except IGError:  # the post is live; a missing permalink must not trigger a re-post
+            info = {}
         return {"id": mid, "permalink": info.get("permalink")}
+
+    def find_published(self, caption, since=None):
+        """Our own recent post with this caption (published, maybe by an attempt that reported an error)."""
+        if not caption or DRY:
+            return None
+        key = " ".join(caption.split())[:120]
+        try:
+            media = self.my_media(12)
+        except IGError:
+            return None
+        for m in media:
+            if since and (m.get("timestamp") or "") < since:
+                continue
+            if " ".join((m.get("caption") or "").split())[:120] == key:
+                return {"id": m["id"], "permalink": m.get("permalink")}
+        return None
 
     # ---------- publishing ----------
     def publish_carousel(self, image_urls, caption):
@@ -74,11 +110,11 @@ class IG:
         for k in kids:
             self._wait(k)
         c = self._req("POST", f"{self.user}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
-        return self._publish(c)
+        return self._publish(c, caption)
 
     def publish_image(self, image_url, caption):
         c = self._req("POST", f"{self.user}/media", image_url=image_url, caption=caption)["id"]
-        return self._publish(c)
+        return self._publish(c, caption)
 
     def reel_container(self, video_url, caption, cover_url=None, trial=False):
         """Create (but do not publish) a reel container. trial=True: shown to non-followers first and
@@ -92,7 +128,7 @@ class IG:
 
     def publish_reel(self, video_url, caption, cover_url=None, trial=False):
         c = self.reel_container(video_url, caption, cover_url, trial)
-        res = self._publish(c)
+        res = self._publish(c, caption)
         res["trial"] = trial
         return res
 

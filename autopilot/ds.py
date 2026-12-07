@@ -341,6 +341,21 @@ def reel_voiced(post, out_dir, timing, wav, ground, page_label):
     reel_cover(post.get("cover_text") or beats[0].get("text", ""), post.get("cover_sub") or "", ground, cover,
                kicker=post.get("series") or "")
     frames = [(cover, 0.0)]
+    # the hook beat must not be a frozen frame (viewers leave at ~2.7s): slow punch-in on the cover until beat 2
+    hook_end = timing["beats"][1]["start"] if len(timing.get("beats") or []) > 1 else total
+    try:
+        im = Image.open(cover).convert("RGB")
+        W, H = im.size
+        steps = max(1, min(45, int(hook_end / 0.08)))
+        for k in range(1, steps):
+            sc = 1 + 0.07 * _ease(k / steps)
+            cw, ch = int(W / sc), int(H / sc)
+            x0, y0 = (W - cw) // 2, (H - ch) // 2
+            hp = out / f"hz_{k:03d}.jpg"
+            im.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.LANCZOS).save(hp, "JPEG", quality=90)
+            frames.append((hp, round(k * hook_end / steps, 3)))
+    except Exception as e:  # never block a reel over motion
+        print(f"[ds] hook punch-in skipped: {e}")
     # colour cut on every beat: each beat gets its own ground, never the same as the one before
     seq, prev = [], ground
     for k in range(len(beats)):

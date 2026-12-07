@@ -1,4 +1,4 @@
-"""One-off quality upgrade of the queue (2026-12-04: owner asked for more compelling content).
+"""One-off quality upgrade of the queue (2026-12-04: more compelling content; 2026-12-08: feeling-first, short reels).
 
 Instagram: every queued reel/carousel more than 2h out is rebuilt with the new brief (visual in every beat,
 colour cut per beat, stakes, curiosity gap, novelty check, stricter editor). A post whose topic repeats an
@@ -10,7 +10,7 @@ from datetime import timedelta
 from . import gitsync, keeper, pipeline, quality
 from .config import DATA, log, now, read_json, write_json
 
-TAG = "quality-upgrade-2026-12-04"
+TAG = "scroll-stop-2026-12-08"  # previous: quality-upgrade-2026-12-04
 
 
 def _new_bar(p):

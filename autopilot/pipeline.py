@@ -2,7 +2,7 @@
 import json
 import statistics
 import subprocess
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from . import ds, fixtures, llm, render
@@ -181,9 +181,12 @@ def plan(cfg, start=None, research=True):
         f"Plan the week starting {start}. The formats and times are FIXED by these slots:\n{json.dumps(slots)}\n\n"
         f"STEP 1 - IDEAS. Collect about {min(40, max(24, 2 * len(slots)))} candidate ideas from these 5 sources and score each out of 100:\n"
         "  demand (0-30: outlier multiple or seasonal heat or how often real people ask it), "
-        "sendability (0-30: would someone DM this to a specific friend?), "
-        "math (0-20: has a concrete calculation with example numbers someone can copy today), "
+        "feel (0-30: hits a feeling the audience already has - guilt, 'I'm bad with money', broke by the 20th, the app "
+        "they quit - or a scene they recognise, so a stranger stops in 1 second), "
+        "sendability (0-20: would someone DM this to a specific friend or reply 'this is me'?), "
         "pillar fit (0-20: sits squarely in one content pillar and the 'one page, one habit' positioning). "
+        "Demand is 0-30 as above; total out of 100 (cap at 100). A concrete number helps but is not the point: our data "
+        "(2026-12-08) shows feeling-first posts win and calculation-first posts get 0-3 views. "
         "Then SUBTRACT up to 30 for low stakes (a trivial $5-$20 payoff with no yearly/lifetime total or surprising gap) "
         "and up to 30 for sameness (the same sub-theme as a recent post, e.g. another 'daily spending number').\n"
         "  Ideas that win in US money content right now: the real yearly/lifetime cost of a normal habit (car payment, "
@@ -214,7 +217,7 @@ def plan(cfg, start=None, research=True):
         f"Learnings from the last audit:\n{learn or '(none yet)'}\n"
         f"Accounts you may pick for engagement (ONLY these handles): {pool}\n\n"
         "Keep every string short (idea and angle: one sentence each). "
-        "Return JSON: {\"ideas\": [{\"idea\", \"source\" (outlier|seasonal|reddit|remix), \"score\", \"demand\", \"sendability\", \"math\", \"fit\"}], "
+        "Return JSON: {\"ideas\": [{\"idea\", \"source\" (outlier|seasonal|reddit|remix), \"score\", \"demand\", \"feel\", \"sendability\", \"fit\"}], "
         "\"posts\": [{\"date\", \"time\", \"format\", \"topic\", \"angle\", \"pillar\", \"score\", "
         "\"hook_formula\" (int), \"hook\", \"style\", \"source\"}], \"engage\": [{\"username\", \"role\" (reach|peer|buyer), \"why\"}], "
         "\"notes\"}. One post per slot, same order."
@@ -245,8 +248,9 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
         return llm.run(cfg, "carousel", [brand, ("format-library", []), ("ig-carousel", []), ("copywriting", []), ("creative-design", []), HOOKS],
                        "Produce this Instagram carousel from the weekly plan, using the onepage.habits design system templates "
                        "and the carousel `style` in the brief (format-library skill; default notebook).\n" + brief +
-                       "\nGenerate 5 cover hooks (different formulas from the brand skill), score them, put the best on the cover "
-                       "(max 10 words, a number or a contradiction, a curiosity gap the slides close, ==highlight== the one key word). "
+                       "\nGenerate 5 cover hooks (different formulas from the brand skill, at least 2 feeling-first ones), score them, put "
+                       "the best on the cover (max 10 words, understood in ONE second without math, a feeling, scene or contradiction "
+                       "first, max 2 numbers, a curiosity gap the slides close, ==highlight== the one key word). "
                        "8-10 slides. SHOW, don't tell: at least 4 slides are visual templates, and never two `step` slides in a row. "
                        "Templates: `cover` (first), `bars` (2-4 bars: items [[label, \"$1,560\"], ...] for a gap between choices), "
                        "`big` (one huge `number` + `title`: the yearly/10-year/lifetime total), `split` (items that add up to a whole: "
@@ -266,30 +270,34 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
                    "Produce this reel from the weekly plan. It is a FACELESS VOICED reel in the onepage.habits design system: a calm "
                    "voice reads each beat's `line`; the screen SHOWS each beat as a moving visual (sound-off viewers read the screen "
                    "only), with a small hand-written `label`. Every beat cuts to a new colour, so the screen keeps changing.\n" + brief +
-                   "\nWhat makes people stop, watch to the end and send it:\n"
-                   "- STAKES: turn the small number into the one that hurts or delights: the yearly, 10-year or lifetime total, or "
-                   "the gap between two choices. '$8 a day' is weak; '$2,920 a year, $40,000 by 40 if invested' is strong.\n"
-                   "- A CURIOSITY GAP in the first 2 seconds that only the last beats close (a question, a 'most people get this "
-                   "wrong', a surprising number). Never give the answer in the hook.\n"
+                   "\nOUR DATA (2026-12-08): viewers leave our reels at a median 2.7 seconds. The first second decides everything, and "
+                   "a hook that needs math to understand loses them. Short beats long.\n"
+                   "What makes people stop, watch to the end and send it:\n"
+                   "- FEELING FIRST: the hook names a feeling they already have (guilt, 'I'm bad with money', broke by the 20th) or a "
+                   "thing they own or do (gym card, the Target run, the card statement), plus at most ONE number. Max 2 numbers, "
+                   "and 2 only as a direct A-vs-B contrast. Never a chain like '$40 a month, 5 visits a year: $96 a visit'.\n"
+                   "- STAKES in one number: the yearly or lifetime total, or the gap between two choices, said once and shown big.\n"
+                   "- A CURIOSITY GAP in the first second that the last beat closes.\n"
                    "- One concrete scene people recognise (the Target run, the 3rd streaming app, the car payment, the friend's "
                    "wedding), not abstract advice.\n"
                    "- A twist or reveal in the second half (the number is bigger than they guessed, the 'cheap' option costs more).\n"
-                   "\nRules: 5-6 beats. Voice-over 70-95 words in total (30-38 seconds; short sentences). Beat 1: `line` opens with the hook; `text` "
-                   "is the hook itself (max 10 words, number or contradiction, ==highlight== the key word) and becomes the reel cover. "
-                   "EVERY middle beat gets a `visual` (at most one plain headline beat in the middle), using at least 2 different "
-                   "visual types from the format-library schema: receipt, quiz + reveal, versus, flip, count, checklist, bars, split, "
-                   "growth. Pick the visual that SHOWS that beat's idea (two choices -> versus or bars; where money goes -> split or "
+                   "\nRules: 3-4 beats. Voice-over 25-48 words in total (10-18 seconds; short sentences). Beat 1: `line` IS the hook "
+                   "(max 12 spoken words, one breath, no setup); `text` is the hook itself (max 10 words, feeling/scene/contradiction "
+                   "first, max 2 numbers, ==highlight== the key word) and becomes the reel cover. "
+                   "EVERY middle beat gets a `visual` from the format-library schema: receipt, quiz + reveal, versus, flip, count, "
+                   "checklist, bars, split, growth. Pick the visual that SHOWS that beat's idea (two choices -> versus or bars; where money goes -> split or "
                    "receipt; money over time -> growth or count; a number people misjudge -> quiz then reveal). `text` (max 7 words) "
                    "is a fallback headline. `label` is short and hand-written ('the math', 'the twist', 'guess'), never repeats the text. "
-                   "Last beat: pay off the hook with the payoff number, label 'remember', then ONE call to action that fits the post "
-                   "(rotate: 'save this for payday', 'comment the word X', 'send it to the friend who...', 'follow for part 2'). "
+                   "Last beat: pay off the hook with the payoff number in one short sentence that loops back to the hook, label "
+                   "'remember', then at most ONE short call to action that fits the post (rotate: 'save this for payday', "
+                   "'comment your number', 'send it to the friend who...', 'follow for part 2'; often none is best). "
                    "`line` has NO markup. Every number on screen must match the voice-over and the math must be right. "
                    "`series`: the style's series name from the format-library (e.g. 'receipt check', 'guess the number'). "
                    "Plain words, grade 6, contractions. Caption (no hashtags, no disclaimer, the system adds them): hook line, 1-2 "
                    f"lines of context with the payoff number, one CTA (default: {cta})." + rules +
                    "\nReturn JSON: {\"style\", \"series\", \"hooks\": [{\"formula\", \"text\", \"score\"}] (5 hooks, different formulas), "
                    "\"beats\": [{\"line\", \"text\", \"label\", \"visual\", \"cta\" (bool)}], \"cover_text\", "
-                   "\"cover_sub\" (<=8 words, a promise like 'the math in 30 seconds' or 'most people guess wrong'), \"caption\"}",
+                   "\"cover_sub\" (optional, <=5 words of tension like 'most people guess wrong', or empty; never 'the math in 30 seconds'), \"caption\"}",
                    fixture=lambda: fixtures.reel(spec))
 
 
@@ -303,7 +311,8 @@ def _template_for(date_str):
     return min(render.TEMPLATES, key=lambda t: (t == last, counts[t], render.TEMPLATES.index(t)))
 
 
-BAR = 2  # content standard version: 2 = visual beats/slides, stakes, novelty, strict editor (2026-12-04)
+BAR = 3  # content standard version: 2 = visual beats/slides, stakes, novelty, strict editor (2026-12-04);
+#           3 = feeling-first hooks (max 2 numbers), 3-4 beat reels of 10-18s, scroll-stop + talkability editor (2026-12-08)
 
 
 def generate(cfg, plan_obj, only=None):
@@ -395,7 +404,7 @@ def generate(cfg, plan_obj, only=None):
             post["beats"] = out["beats"]
             post["series"] = out.get("series") or ""
             post["cover_text"] = out.get("cover_text") or out["beats"][0]["text"]
-            post["cover_sub"] = out.get("cover_sub") or "the math in 30 seconds"
+            post["cover_sub"] = out.get("cover_sub") or ""
             post["files"], post["cover"], post["voice"] = _render_reel(cfg, post, d)
             cover_title = post["cover_text"]
         if cfg["schedule"].get("daily_story") and not post.get("trial"):
@@ -636,6 +645,17 @@ def publish(cfg, ig: IG):
             if kind == "post":
                 if feed_done:
                     continue  # max one feed post per run
+                if p.get("attempts", 0) > 0:  # an earlier attempt may have gone live despite the error
+                    since = (datetime.fromisoformat(p["scheduled_at"]) - timedelta(minutes=5)).astimezone(
+                        timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+                    live = ig.find_published(p["caption"], since=since)
+                    if live:
+                        p.update(status="published", published={**live, "at": now(cfg).isoformat(), "recovered": True})
+                        p.pop("error", None)
+                        log(f"publish: {p['_dir'].name} was already live ({live.get('permalink')}), not posting again")
+                        done.append(f"{kind}:{p['_dir'].name}")
+                        _save(p)
+                        continue
                 if p["format"] == "carousel":
                     res = ig.publish_carousel([url(f) for f in p["files"]], p["caption"])
                 else:

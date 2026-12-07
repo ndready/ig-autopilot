@@ -6,6 +6,7 @@ and writes reports/daily-YYYY-MM-DD.md plus a short summary for the phone notifi
 """
 import json
 import math
+import statistics
 from datetime import date, datetime, timedelta
 
 from . import llm, pipeline, pipeline_threads
@@ -99,7 +100,8 @@ def build(cfg, data):
         posts.append({"channel": "Instagram", "format": p["format"] + (" (trial)" if p.get("trial") else ""), "style": p.get("style"),
                       "hook": p.get("hook"), "link": pub.get("permalink"), "views": m.get("views") or m.get("reach"),
                       "likes": m.get("like_count"), "comments": m.get("comments_count"), "shares": m.get("shares"),
-                      "saves": m.get("saved"), "follows": m.get("follows"), "editor": (p.get("editor") or {}).get("overall")})
+                      "saves": m.get("saved"), "follows": m.get("follows"), "editor": (p.get("editor") or {}).get("overall"),
+                      "watch_s": _secs(m.get("ig_reels_avg_watch_time")), "length_s": _secs((p.get("voice") or {}).get("duration"), ms=False)})
         st = p.get("story") or {}
         if st.get("status") == "published" and w0 <= datetime.fromisoformat(st["published"]["at"]) <= w1:
             posts.append({"channel": "Instagram", "format": "story", "hook": p.get("hook"), "link": None})
@@ -153,8 +155,13 @@ def build(cfg, data):
     def tot(rows, key, days=7):
         cut = (t - timedelta(days=days)).strftime("%Y-%m-%d")
         return sum((r.get(key) or 0) for r in rows if (r.get("timestamp") or "") >= cut)
+    cut7 = (t - timedelta(days=7)).strftime("%Y-%m-%d")
+    watch = [_secs(r.get("ig_reels_avg_watch_time")) for r in data["ig_rows"]
+             if r.get("media_product_type") == "REELS" and (r.get("timestamp") or "") >= cut7
+             and r.get("ig_reels_avg_watch_time") and (r.get("views") or 0) > 0]
     week = {"Instagram": {"views": tot(data["ig_rows"], "views"), "shares": tot(data["ig_rows"], "shares"), "saves": tot(data["ig_rows"], "saved"),
-                          "follows": tot(data["ig_rows"], "follows")},
+                          "follows": tot(data["ig_rows"], "follows"),
+                          "watch_median_s": round(statistics.median(watch), 1) if watch else None, "reels_with_watch": len(watch)},
             "Threads": {"views": tot(data["th_rows"], "views"), "replies": tot(data["th_rows"], "replies"), "reposts": tot(data["th_rows"], "reposts")}}
 
     # pipeline health
@@ -168,6 +175,16 @@ def build(cfg, data):
               "selftest": {"at": st.get("at"), "ok": st.get("ok")}}
     return {"date": today.isoformat(), "generated": t.isoformat(), "posts": posts, "planned": planned, "goals": goals,
             "facebook": {"followers": fol["Facebook"], "name": (data["fb"] or {}).get("name")}, "week": week, "health": health}
+
+
+def _secs(v, ms=True):
+    """Milliseconds (Instagram's ig_reels_avg_watch_time) or seconds -> seconds with one decimal."""
+    if v is None:
+        return None
+    try:
+        return round(float(v) / (1000 if ms else 1), 1)
+    except (TypeError, ValueError):
+        return None
 
 
 def _n(v):
@@ -190,15 +207,19 @@ def render_md(cfg, rep):
     L += [f"| Facebook (phụ) | {_n(rep['facebook']['followers'])} | | | | | | |", ""]
     L += ["## Đã đăng 24 giờ qua", "",
           f"Instagram {pub.get('Instagram', 0)}/{rep['planned']['Instagram']} bài theo lịch (+{pub.get('story', 0)} story) · Threads {pub.get('Threads', 0)}/{rep['planned']['Threads']} · Facebook {pub.get('Facebook', 0)} reel", "",
-          "| Kênh | Format | Nội dung | Xem | Thích | Bình luận | Chia sẻ | Lưu | Điểm biên tập |", "|---|---|---|---|---|---|---|---|---|"]
+          "| Kênh | Format | Nội dung | Xem | Xem TB (giây) | Thích | Bình luận | Chia sẻ | Lưu | Điểm biên tập |", "|---|---|---|---|---|---|---|---|---|---|"]
     for p in rep["posts"]:
         hook = (p.get("hook") or "").replace("|", "/").replace("==", "")[:60]
         link = f"[{hook}]({p['link']})" if p.get("link") else hook
-        L.append(f"| {p['channel']} | {p.get('format')} | {link} | {_n(p.get('views'))} | {_n(p.get('likes'))} | {_n(p.get('comments'))} | "
+        ws = p.get("watch_s")
+        wcell = "—" if ws is None else (f"{ws}/{p['length_s']}" if p.get("length_s") else f"{ws}")
+        L.append(f"| {p['channel']} | {p.get('format')} | {link} | {_n(p.get('views'))} | {wcell} | {_n(p.get('likes'))} | {_n(p.get('comments'))} | "
                  f"{_n(p.get('shares'))} | {_n(p.get('saves'))} | {_n(p.get('editor'))} |")
     w = rep["week"]
     L += ["", "## 7 ngày gần nhất", "",
           f"- Instagram: {_n(w['Instagram']['views'])} lượt xem · {_n(w['Instagram']['shares'])} chia sẻ · {_n(w['Instagram']['saves'])} lưu · {_n(w['Instagram']['follows'])} follow từ bài",
+          f"- Reel: thời gian xem trung bình (trung vị) {_n(w['Instagram'].get('watch_median_s'))} giây trên {_n(w['Instagram'].get('reels_with_watch'))} reel "
+          "(mục tiêu > 5 giây; dưới 3 giây là người xem lướt qua ngay ở hook)",
           f"- Threads: {_n(w['Threads']['views'])} lượt xem · {_n(w['Threads']['replies'])} trả lời · {_n(w['Threads']['reposts'])} repost", ""]
     h = rep["health"]
     L += ["## Sức khỏe hệ thống", "",
@@ -215,7 +236,8 @@ def review(cfg, rep):
     res = llm.run(cfg, "daily-review", [("onepage-brand", []), ("format-library", [])],
                   "Bạn là trưởng nhóm tăng trưởng của onepage.habits. Dựa trên số liệu hôm nay dưới đây, viết 3-5 gạch đầu dòng "
                   "BẰNG TIẾNG VIỆT, ngắn, cụ thể: (1) tiến độ so với mục tiêu 1M của IG và Threads, nói thẳng nếu đang chậm; "
-                  "(2) bài/format nào hiệu quả nhất và vì sao (dựa trên chia sẻ, lưu, trả lời, không phải lượt thích); "
+                  "(2) bài/format nào hiệu quả nhất và vì sao (reel: xét thời gian xem trung bình `watch_s` trước, mục tiêu > 5 giây; "
+                  "Threads: xét trả lời và lượt xem; sau đó chia sẻ, lưu; không dựa vào lượt thích); "
                   "(3) bài nào kém và rút ra gì; (4) hệ thống sẽ đổi gì ngày mai (format, giờ, chủ đề). Với tài khoản mới và ít "
                   "dữ liệu, nói rõ đó là tín hiệu sớm. Không bịa số.\n"
                   f"Số liệu: {json.dumps({k: rep[k] for k in ('goals', 'posts', 'planned', 'week', 'health')}, ensure_ascii=False, default=str)[:12000]}\n"
@@ -235,8 +257,10 @@ def run(cfg, ig, th):
     path = REPORTS / f"daily-{rep['date']}.md"
     path.write_text(md, encoding="utf-8")
     g = rep["goals"]
+    wm = rep["week"]["Instagram"].get("watch_median_s")
     summary = (f"onepage.habits {rep['date']}: IG {_n(g['Instagram']['now'])} follower ({_n(g['Instagram']['pct_of_target'])}% mục tiêu hôm nay), "
-               f"Threads {_n(g['Threads']['now'])} ({_n(g['Threads']['pct_of_target'])}%). Đăng {len(rep['posts'])} bài. {push}")[:400]
+               f"Threads {_n(g['Threads']['now'])} ({_n(g['Threads']['pct_of_target'])}%). Đăng {len(rep['posts'])} bài."
+               + (f" Reel xem TB {wm}s." if wm is not None else "") + f" {push}")[:400]
     write_json(DATA / "daily_summary.json", {"date": rep["date"], "summary": summary, "report": f"reports/{path.name}", "data": rep})
     log(f"daily: {path.name} - {summary}")
     return path

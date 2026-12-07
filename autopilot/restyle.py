@@ -63,7 +63,7 @@ def run(cfg):
             else:
                 for b in p["beats"]:
                     b["line"] = ds.plain(b.get("line", ""))
-                p.setdefault("cover_sub", "the math in 30 seconds")
+                p.setdefault("cover_sub", "")
                 p["files"], p["cover"], p["voice"] = pipeline._render_reel(cfg, p, d)
                 cover_title = p.get("cover_text") or p["beats"][0].get("text")
             p["caption"], p["hashtags"] = ds.caption(p.get("caption", ""), None, pipeline._last_hashtags(cfg))

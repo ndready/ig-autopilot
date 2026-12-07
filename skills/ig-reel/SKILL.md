@@ -32,9 +32,10 @@ HOOKS                                                      score
 Shipping #5: specific ratio, the body can prove it on screen.
 ```
 
-**2. Script on the winner.** Write beats with timestamps. Target 15-30
-seconds, 4-7 beats. Each beat = spoken line + on-screen text (max 8 words) +
-visual note.
+**2. Script on the winner.** Write beats with timestamps. Target 10-18
+seconds, 3-4 beats (our reels lose viewers at a median 2.7 seconds, so short
+and punchy beats long and thorough). Each beat = spoken line + on-screen text
+(max 8 words) + visual note. Beat 1 is the hook only: one breath, no setup.
 
 ```
 SCRIPT  18s, 5 beats                                   REEL READY
@@ -58,6 +59,8 @@ thumbnail size.
 ## Rules
 
 - One idea per reel. Two ideas = two reels; say so.
+- Hook: feeling, scene or contradiction first, understood in one second
+  without math; max 2 numbers (2 only as an A-vs-B contrast).
 - Numbers over adjectives. Never invent the user's results; leave
   `{{your number}}` and flag it.
 - Faceless accounts: every beat needs an on-screen text line that carries the

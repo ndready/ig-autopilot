@@ -20,6 +20,7 @@ BANK = DATA / "idea_bank.json"
 FLOOR = 7.0          # editor overall (1-10). The editor is strict: 8 means genuinely good.
 MIN_FRESH = 40
 HORIZON_DAYS = 7
+OLD_BAR_PER_RUN = 10  # queued posts written to an older content standard are rebuilt, at most this many a day
 IDEA_RUBRIC = ("score 0-100: demand 25 (most US workers 22-35 face it), sendability 25, stakes 25 (a big yearly/10-year/lifetime number or a surprising gap), math 15, fit 10; an idea that only applies to a narrow group (one loan program, one state, one app) scores 60 at most")
 
 
@@ -241,10 +242,14 @@ def run(cfg):
     horizon = (t + timedelta(days=HORIZON_DAYS)).isoformat()
     soon = (t + timedelta(minutes=90)).isoformat()
     ideas = sorted(fresh(), key=lambda i: -(i.get("score") or 0))
+    old_bar = 0
     for p in pipeline._feed(cfg):
         if p.get("status") != "queued" or not (soon < p["scheduled_at"] <= horizon):
             continue
         why = _weak(p)
+        if not why and int(p.get("bar") or 0) < pipeline.BAR and old_bar < OLD_BAR_PER_RUN:
+            why = f"old content standard (bar {p.get('bar') or 1} < {pipeline.BAR})"  # rebuilt to the current brief
+            old_bar += 1
         if not why:
             continue
         use = ideas.pop(0) if (int(p.get("regen_tries", 0)) >= 1 and ideas) else None  # second miss: switch topic

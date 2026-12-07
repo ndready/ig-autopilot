@@ -17,7 +17,7 @@ def _tcfg(cfg):
     t.setdefault("enabled", False)
     t.setdefault("slots", ["11:00", "19:00"])
     t["topic_tags"] = ["Personal Finance", "Budgeting", "Money Tips", "Saving Money", "Debt"]  # design system: exactly one per post
-    t.setdefault("mix", {"money_math": 4, "take": 3, "question": 3, "poll": 2, "bridge": 2})
+    t.setdefault("mix", {"take": 5, "money_math": 2, "question": 3, "poll": 1, "bridge": 1})
     t.setdefault("auto_reply", True)
     return t
 
@@ -141,12 +141,19 @@ def week(cfg, start=None):
         f"Do not repeat these recent posts: {json.dumps(recent_texts, ensure_ascii=False)}\n"
         f"Fresh researched ideas you can use (idea bank): {json.dumps(_bank_ideas(), ensure_ascii=False)}\n"
         "Give every post a `style` from the format-library skill's Threads styles and rotate them.\n\n"
-        "Follow the onepage-brand skill's Threads rules: 1-3 short lines, one number, lowercase casual first line is fine, "
-        "at most one emoji, exactly one topic tag, polls have exactly 2 options. For `take`, `this-or-that`, `receipt` and "
+        "Follow the onepage-brand skill's Threads rules. OUR DATA (2026-12-08): our 2 feeling-first takes ('Budgeting apps "
+        "don't fail because you're lazy.', 'Guilt isn't a savings plan.') earned 65% of all views and 7 of 8 replies; posts "
+        "opening with 'Say you...' or a calculation got 0-3 views, and ending every post with 'Open your bank app' and "
+        "'Send this to the friend who' made us read like a bot. So: 1-3 short lines written like a person talking; line 1 "
+        "is a feeling, a belief-flip or a scene, understood without math; then at most ONE number; end on a stance or a "
+        "question answerable in 3 words. NEVER open with 'Say...', never give step-by-step instructions, never write "
+        "'Send this to...'. Vary openers across the day, and no more than 2 posts on the same sub-theme (e.g. holiday "
+        "gifts) on one day. Lowercase casual is fine, at most one emoji, exactly one topic tag, polls have exactly 2 "
+        "options and a point of view in the question. For `take`, `this-or-that`, `receipt` and "
         "`myth-or-math` posts also write `card`: the post as one graphic line for an image card (max 12 words, "
         "==highlight== the key word, [+$x]/[-$x] money markup ok). Cards make Threads posts stand out in the feed.\n"
         "Return JSON: {\"posts\": [{\"date\", \"time\", \"pillar\" (money_math|take|question|poll|bridge), "
-        "\"hook_formula\" (int or null), \"text\" (<= 300 chars, no hashtags), \"topic_tag\", \"poll\" (exactly 2 options, poll only), "
+        "\"hook_formula\" (int or null), \"text\" (<= 280 chars, usually 60-220, no hashtags), \"topic_tag\", \"poll\" (exactly 2 options, poll only), "
         "\"card\" (take / this-or-that / receipt / myth-or-math), \"style\"}]}"
     )
     res = llm.run(cfg, "threads", [("onepage-brand", []), ("format-library", []), ("ig-threads", []), ("copywriting", []), HOOKS], user,
@@ -168,7 +175,7 @@ def week(cfg, start=None):
                 "text": text[:500], "topic_tag": post.get("topic_tag") if post.get("topic_tag") in t["topic_tags"] else t["topic_tags"][0],
                 "poll": [o[:25] for o in (post.get("poll") or [])][:2] or None,
                 "humanizer": {"score": rep["score"], "verdict": rep["verdict"]},
-                "editor": post.get("editor"), "style": post.get("style"),
+                "editor": post.get("editor"), "style": post.get("style"), "bar": 3,
                 "status": "queued", "attempts": 0}
         if item["pillar"] == "bridge":
             img = _bridge_image(s["date"])
@@ -323,7 +330,7 @@ def _fixture(slots, t):
         ("question", None, "What's the one subscription you'd keep if you could only keep one?", None),
         ("poll", None, "How do you get paid?", ["Monthly", "Every 2 weeks", "Weekly", "It varies"]),
         ("bridge", None, "Put my whole budget on one page this week. Five blanks, ten minutes on payday. It's the carousel on my IG.", None),
-        ("money_math", 5, "Say you earn $2,400 a month. Moving $50 on payday is 2%. You won't miss it. You will notice it in a year: $600.", None),
+        ("take", 5, "Guilt isn't a savings plan.\nA $25 automatic transfer on payday is.", None),
         ("take", 2, "Stop saving what's left at the end of the month. There's never anything left.", None),
     ]
     out = []
