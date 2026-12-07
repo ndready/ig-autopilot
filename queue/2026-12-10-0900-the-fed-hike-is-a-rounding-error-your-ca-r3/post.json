@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-10",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "myth",
+  "hook_formula": 22,
+  "topic": "The Fed hike is a rounding error. Your card's starting rate is the rea",
+  "angle": "Say you carry $5,000 on a card at 20%. That's $1,000 a year, about $83 a month in interest. A quarter-point hike adds $12.50 a year, about $1 a month. Open your card app tonight and find your APR. That one number matters more than the headline. Paid monthly? Look at it on payday. | lead with: A Fed quarter point is $12.50 a year, 20% APR is $1,000",
+  "hook": "The Fed hike is ==not== why your card hurts.",
+  "source": "daily-scan",
+  "why_now": "The Fed decides Dec 9 at 2:00 p.m. ET. Markets and economists widely expect a quarter-point hike to 4.00%-4.25%, but nothing is official until then. Card rates usually follow within a billing cycle or two. The Fed's Q3 report put the average rate on interest-charged cards at 22.36%.",
+  "variant": "r3",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "The Fed hike is ==not== why your card hurts.",
+      "score": 84
+    },
+    {
+      "formula": 2,
+      "text": "Stop blaming the ==Fed== for your card bill.",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your card's ==rate== is the real bill.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "Fed hike vs your APR: ==$13== vs $1,000",
+      "score": 62
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ignore the ==Fed headline==.",
+      "score": 60
+    }
+  ],
+  "caption": "The Fed hike is not why your card hurts.\nOn a $5,000 balance, a quarter point adds $12.50 a year. A 20% rate costs $1,000. Look up your APR on payday.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -1.7,
+    "hook_words": 9,
+    "numbers": 7,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the math holds ($5,000 x 20% = $1,000, about $83 a month; 0.25% = $12.50 a year, about $1 a month). But the Fed hasn't decided yet (the brief says it's only widely expected). 'The Fed hike is not why your card hurts' states it as done. Use 'A Fed hike' or 'Even if the Fed hikes', and don't state the 4.00-4.25% figure as fact.",
+      "Hook: the Fed isn't something the viewer owns or does, so a tired thumb may read this as news jargon. Put the felt thing first: 'Your card balance isn't growing because of the Fed.' It names the feeling and keeps the contradiction.",
+      "Talkability: few people actually blame the Fed, so the myth you flip is a strawman. Beat 2's flip card ('The Fed hike is why my card hurts') should show a belief people really hold, such as 'Rates are going up, so I'm doomed.' Then end the caption on a stance or a 3-word question like 'What's your APR?' so people have something to answer or argue with.",
+      "Shareability: there's no reason to send or save this. Add a named target to the last beat or caption, e.g. 'Send this to the friend who's carrying a balance.' Or give a saveable rule: 'APR x balance = your yearly bill.'",
+      "Visual and clarity: beat 1 has no visual, so the hook is plain text. Beats 3 and 4 both show $12.50/$1 against $1,000/$83, which repeats the idea and adds a second pair of numbers. Cut beat 4's voice line to 'Find your APR tonight' and keep the count card on $83 only. Beat 2's on-screen text 'The hike is small' is vague, so use '$12.50 a year'. Also make the hook's '$13' (in the formula 17 option) match $12.50, or drop it."
+    ]
+  },
+  "scheduled_at": "2026-12-10T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 39",
+  "beats": [
+    {
+      "line": "The Fed hike is not why your card hurts.",
+      "text": "The Fed hike is ==not== why your card hurts.",
+      "label": "fed day",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "A quarter point adds $12.50 a year on $5,000.",
+      "text": "The hike is small",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "The Fed hike is why my card hurts",
+        "fact": "A quarter point adds ==$12.50== a year",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Your 20% rate costs $1,000 a year. That's $83 a month.",
+      "text": "Your rate is the bill",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "On a ==$5,000== balance, one year",
+        "items": [
+          [
+            "Fed hike",
+            "$12.50"
+          ],
+          [
+            "20% APR",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The hike is $1 a month. Your rate is $83. That's why your card hurts.",
+      "text": "Check your APR on payday",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$83",
+        "label": "a month at ==20%==, vs $1 from the hike"
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "The Fed hike is not why your card hurts",
+  "cover_sub": "your rate is the bill",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.509
+  }
+}
