@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 7.6,
-    "pass": false,
-    "notes": [
-      "The hook is a setup. Put the cost first: '$3,000 at 24% costs $1,630 in interest.'",
-      "State the assumption: 'with no new charges', since the 46 months and $1,630 only hold if nothing new goes on the card.",
-      "The APR definition in brackets is good. Keep it, but shorten it.",
-      "One action only. 'Find your APR' is fine; drop anything else."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "'Round numbers are easier to remember.' is a weak hook. Use the odd number: 'Your savings math says $47.63 a week? Round up.'",
-      "$123 a year is a small number. Show the full yearly figure for contrast: $47.63 x 52 = $2,477 vs $50 x 52 = $2,600.",
-      "Add a 3-word question to earn replies: 'What's your number?'",
-      "The math ($2.37 extra a week, about $123 a year) is correct. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.5,
-    "pass": false,
-    "notes": [
-      "Usefulness is low. There's no action for today. Add 'Open your bank app and find your last 'only $20'.'",
-      "The fill-in-the-blank is hard to answer. Make it 'What was it?'",
-      "Add a send line: 'Send this to the friend who says it.'",
-      "The math ($20 x 3 = $60, x 12 = $720) is right. Make the yearly number the headline."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "'Say you save $35 a week.' is a weak hook. Use '$35 a week is $1,820 a year. Same total either way.'",
-      "'$5 a day' x 7 = $35, so the claim holds. Say it plainly: '$5 x 7 days = $35'.",
-      "'Whichever you'd actually do wins' is good, but add an action: 'Open your bank app and set it up.'",
-      "Add a send line."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7,
     "pass": false,
     "notes": [
@@ -3584,6 +3540,54 @@
       "Visual: beat 1 (visual: null) and beat 4 (visual: null) are plain text, and beat 3 is just a count-up of the $600 that beat 1 already said. That's two screens of the same number. Replace beat 4 with a visual, such as a checklist or a monthly-to-yearly flip ($50/mo -> $600/yr). Cut beat 3's repeat by showing something new, like \"$600 = 3 months of the $200 you keep saying you can't save\", or drop it and keep 3 beats.",
       "Talkability and shareability: \"Send this to the friend who never checks their phone bill\" is the same send-CTA pattern the playbook flags as botlike. Use a stance that invites a reply instead, e.g. \"Your phone bill isn't a bill. It's a subscription you forgot.\" For a caption question, try \"What's your phone bill?\", which can be answered in 3 words.",
       "Voice and line quality: \"Carriers count on you not looking\" is a mildly conspiratorial claim with nothing to support it, and \"Fifty times twelve\" is a math lesson spoken aloud. Swap in one calm line that takes the reader's side: \"Nobody tells you when a cheaper plan exists. That's not your fault.\" Then show $50 x 12 = $600 once on screen, on the payoff beat."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Hook and beat 1: 'Rent is 43%.' never says 43% of what. A stranger gets the feeling but not the meaning. Write 'You're not bad with money. Rent is ==43%== of your pay.' It's still under 10 words and keeps one number.",
+      "The brief's key point is where 43% sits against the 50% line, and the draft drops it. It also never gives the action (divide your rent by your take-home). Beat 4 'Not you. Hard mode math.' claims more than the math shows, because 43% is under a 50% bills line. Replace it with a real rule: 'Rule: rent under 30% of take-home. Yours: $1,200 / $2,800 = 43%.' Alternatively frame the whole post around that 30% rule.",
+      "The ending 'Save this for payday' isn't something to do today. Change the final line to 'Divide your rent by your take-home. Today.' and put the rule on screen as the thing to remember. The caption should repeat that action.",
+      "Talkability: 'It's not you, it's math on hard mode' takes the reader's side but is safe, and nothing invites a reply. Add a 3-word comment prompt in the caption, such as 'What's your rent %?'. Or add a bold stance: 'If rent is over 40%, no budget app will save you.'",
+      "Visuals: beats 1 and 4 are text only, and beats 2 and 3 are both number-heavy. Show beat 1 as a big '43%' count or a bar filled to 43% with a marker at 50%. Make beat 4 a versus or compare visual, '43% vs your number'. Cut the 'sound familiar?' label."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Two rules compete: beat 3 says 'rent under thirty percent... not past fifty', and the brief's 50% line is never explained. Pick one yardstick. Either cut the 50% bar and say 'Common rule: rent under 30%. You're at 43%.' Or keep only 50% and say 'Bills under 50% of pay.' Right now the viewer has to work out whether 43% is fine or bad.",
+      "Beat 2's spoken line is a number chain: 'Rent takes $1,200 of $2,800. That's $14,400 a year. $1,600 left.' That's four numbers in one breath. The hook already carries 43%, so the voice should say only 'That's $14,400 a year.' The split visual can show the $1,200 and $1,600. $14,400 is the stake, so give it the screen as a big number.",
+      "The hook says 'Rent's 43% of your pay' as if it's the viewer's own number, but 43% comes from a made-up example. Make it a named person so it stays honest and still feels seen: 'If you earn $2,800, rent shouldn't feel like guilt.' Or keep the current line and open beat 2 with 'Say take-home is $2,800' so the example is clearly an example.",
+      "Beat 4 closes on 'Rent under 30% of take-home' while the example sits at 43%. That leaves the viewer feeling over the line with no relief, and the voice line doesn't loop back to the hook. End on the permission: 'High rent isn't a character flaw. Know your number.' Keep the single action, 'divide rent by take-home', on screen.",
+      "Shareability is weak because nothing names who to send it to. Add one send line to the caption, for example 'Send this to the friend who thinks they're just bad with money.' That sits well with the 'not your fault' opener. Keep a 3-word comment question like 'What's your rent %?'. Also, beat 1's count visual repeats the on-screen text. Let the text line carry the feeling ('You're not bad with money') and the big 43% carry the number."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Hook 'If rent eats 43%, you're not bad with money.' takes the reader's side, but '43%' of what is unclear for the first second. Try 'Rent eating half your paycheck isn't a character flaw.' or 'Broke after rent? That's not you being bad with money.' Keep 43% for beat 2, where the $2,800 example sets it up.",
+      "Beat 3 stacks $14,400, 'a year' and '30%' on one screen and in one line of voice. That breaks the one-number rule and gives the viewer a second thing to process. Make $14,400 the only number: 'That's $14,400 a year on rent.' Move the 30% rule to the caption or drop it. The brief also set the line at 50% (bills / take-home), so say which rule you mean and keep it consistent.",
+      "Beat 4 repeats the hook ('Forty-three percent isn't a character flaw') and the action is vague ('Know your number'). The brief's action is concrete. Replace the voice line with 'Open your bank app. Divide your rent by your take-home.' Keep the on-screen 'Rent / take-home = your number'. The reader leaves with a task, and it loops back to the hook.",
+      "Beat 1 is text only, so the opening 1-2 seconds has no visual proof. Put a small bar or split on the cover beat, for example a 43% fill against a 30% mark, so the sound-off viewer sees the point at once. Beats 2-4 already vary well (split, count, versus).",
+      "The caption ends with both a send CTA and a question. Pick one. Keep 'What's your rent %?', which is answerable in 3 words and invites replies. Or keep the send line, but only if the last post didn't use it. Also change 'left to spend' to 'left after rent' in beat 2 and the caption, since $1,600 still has to cover other bills and isn't all spendable."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the bars compare rent (43%) with a '50% line', but the caption's rule says ALL bills together stay under 50%. That makes 43% rent look safe when it leaves only 7% for everything else. Rename the bar to 'All bills: 50% max' and make the turn say 'rent alone is 43%, so little room is left'. That is the real surprise and it matches the caption.",
+      "Accuracy: '$1,600 left after rent' is correct, but the beat implies it is free to spend. Utilities, phone, transit and groceries still come out of it. Say 'left for everything else' on screen and in the voice line.",
+      "Beat 2 voice line is a number chain: 'Picture $2,800 a month. Rent takes $1,200. That's 43%, and $1,600 is left after rent.' Four numbers in one breath is the pattern the playbook says to stop. Cut it to 'Rent takes $1,200 of your $2,800. That's 43%.' and let the split visual show the $1,600.",
+      "The reel competes between three numbers (43%, $1,600, $14,400) and never picks one. The hook promises 'you're not bad with money', and nothing loops back to it. Make 43% the one big number. Move $14,400 into the caption or drop beat 3, or make it the payoff: 'That's $14,400 a year. That's the bill, not you.' Then the last beat closes the hook.",
+      "Beat 3 ('$14,400 a year on rent') shows the amount but not the problem. It reads as a stat, not a stake, and it is the same rent figure restated. Merge it into beat 2, or turn it into a contrast against the hook: 'Not bad with money. Just $14,400 of rent.' A 3-beat reel at about 12 seconds would hold better than 4 flat beats."
     ]
   }
 ]

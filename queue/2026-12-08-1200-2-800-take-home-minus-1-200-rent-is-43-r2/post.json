@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-08",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "notebook",
+  "hook_formula": 20,
+  "topic": "$2,800 take-home minus $1,200 rent is ==43%==",
+  "angle": "$1,200 / $2,800 = 43%. Show where that sits against the 50% line and how much is left to spend ($1,600). Action: open your bank app, divide your rent by your take-home. | lead with: $1,200 rent is 43% of take-home, $14,400 a year | lead with: $1,200 rent is 43% of take-home, $14,400 a year | lead with: $1,200 rent is 43% of take-home, $14,400 a year",
+  "hook": "If rent eats 43%, you're not ==bad with money==.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "If rent eats 43%, you're not ==bad with money==.",
+      "score": 86
+    },
+    {
+      "formula": 12,
+      "text": "\"I'm just bad with money.\" Check your ==rent== first.",
+      "score": 72
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone ==broke== after paying rent.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If rent eats your paycheck, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes won't fix it. ==Rent== is the big number.",
+      "score": 64
+    }
+  ],
+  "caption": "If rent eats 43%, you're not bad with money.\nExample: $1,200 rent on a $2,800 paycheck is $14,400 a year and leaves $1,600 to spend. A common rule of thumb is rent under 30%. Divide your rent by your take-home to find your number.\nSend this to the friend who thinks they're just bad with money. What's your rent %?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.3,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook 'If rent eats 43%, you're not bad with money.' takes the reader's side, but '43%' of what is unclear for the first second. Try 'Rent eating half your paycheck isn't a character flaw.' or 'Broke after rent? That's not you being bad with money.' Keep 43% for beat 2, where the $2,800 example sets it up.",
+      "Beat 3 stacks $14,400, 'a year' and '30%' on one screen and in one line of voice. That breaks the one-number rule and gives the viewer a second thing to process. Make $14,400 the only number: 'That's $14,400 a year on rent.' Move the 30% rule to the caption or drop it. The brief also set the line at 50% (bills / take-home), so say which rule you mean and keep it consistent.",
+      "Beat 4 repeats the hook ('Forty-three percent isn't a character flaw') and the action is vague ('Know your number'). The brief's action is concrete. Replace the voice line with 'Open your bank app. Divide your rent by your take-home.' Keep the on-screen 'Rent / take-home = your number'. The reader leaves with a task, and it loops back to the hook.",
+      "Beat 1 is text only, so the opening 1-2 seconds has no visual proof. Put a small bar or split on the cover beat, for example a 43% fill against a 30% mark, so the sound-off viewer sees the point at once. Beats 2-4 already vary well (split, count, versus).",
+      "The caption ends with both a send CTA and a question. Pick one. Keep 'What's your rent %?', which is answerable in 3 words and invites replies. Or keep the send line, but only if the last post didn't use it. Also change 'left to spend' to 'left after rent' in beat 2 and the caption, since $1,600 still has to cover other bills and isn't all spendable."
+    ]
+  },
+  "scheduled_at": "2026-12-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 28",
+  "beats": [
+    {
+      "line": "If rent eats forty-three percent, you're not bad with money.",
+      "text": "If rent eats 43%, you're not ==bad with money==.",
+      "label": "not your fault",
+      "cta": false
+    },
+    {
+      "line": "Picture a $2,800 paycheck. After rent, $1,600 is left.",
+      "text": "$1,600 left to spend",
+      "label": "the example",
+      "visual": {
+        "type": "split",
+        "title": "Example: ==$2,800== take-home",
+        "items": [
+          [
+            "Rent",
+            "$1,200"
+          ],
+          [
+            "Left to spend",
+            "$1,600"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $14,400 a year. The common rule says under thirty percent.",
+      "text": "==$14,400== a year on rent",
+      "label": "the stake",
+      "visual": {
+        "type": "count",
+        "number": "$14,400",
+        "label": "a year on rent. Common rule: under ==30%=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Forty-three percent isn't a character flaw. Know your number.",
+      "text": "Rent / take-home = your ==number==",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "this example",
+          "value": "43%",
+          "note": "$1,200 / $2,800"
+        },
+        "right": {
+          "label": "you",
+          "value": "__%",
+          "note": "rent / take-home"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "If rent eats 43%, you're not ==bad with money==.",
+  "cover_sub": "most people never check",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.445
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}
