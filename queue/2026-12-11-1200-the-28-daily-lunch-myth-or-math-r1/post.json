@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-11",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "myth",
+  "hook_formula": "named scene + one number",
+  "topic": "The $28 daily lunch, myth or math",
+  "angle": "$28 x 5 x 50 = $7,000 a year, but packing one day a week saves $1,400 (20%), so plan for it instead of cutting it all. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Your $28 desk lunch costs ==$7,000== a year.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "named scene + one number",
+      "text": "Your $28 desk lunch costs ==$7,000== a year.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "Quitting lunch out isn't the ==fix==. Planning it is.",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to buy ==lunch==. Just plan it.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If you buy lunch every day, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": 2,
+      "text": "Stop trying to quit ==buying lunch==.",
+      "score": 68
+    }
+  ],
+  "caption": "You're not failing at lunch. The all-or-nothing plan is.\nFive $28 lunches a week adds up to $7,000 over 50 work weeks. Pack one day at $5 and $1,150 stays with you, with no guilt about the other four.\nWhich day would you pack?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 8,
+    "numbers": 5,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your $28 desk lunch costs $7,000 a year' has two numbers that are not an A-vs-B contrast, and the feeling comes second. Lead with the feeling and keep one number: 'Buying lunch isn't your problem.' on beat 1, then '$7,000' big on screen. Or cut '$28' from the spoken line: 'Your daily desk lunch costs $7,000 a year.' That keeps $7,000 as the one number.",
+      "Beat 2: 'Nobody does' and 'Nobody packs five days' are invented claims, and the beat's setup is weak. Take the reader's side without a statistic: 'You won't pack five days. Nobody sticks to that plan.' Better still, drop the claim and say 'All-or-nothing is the plan that fails.'",
+      "Beat 4 (voice): 'Fifty work weeks of Wednesdays is $1,150 back. The other four lunches stay.' is long for a 10-18 second reel and it makes the viewer do the math ($23 x 50). Cut it to 'One packed day: $1,150 back.' Put the one-line math ($23 x 50 = $1,150) on screen as the payoff, in the math-line style the playbook allows.",
+      "The last beat doesn't loop back to the hook. It ends on $1,150 and never returns to $7,000. Finish on a contrast, e.g. 'Still $5,850 of lunches. Zero guilt.' That is $7,000 - $1,150, and the 'plan it, don't quit it' stance gets proven. The beat label 'remember' should carry a rule such as 'Plan the lunch. Don't ban it.'",
+      "Beats 3 and 4 both show $28 vs $5, so the visual repeats the point. Make beat 3 the 'pack day' versus and make beat 4 a single big number, or a week grid with one ticked day and a '$1,150' count. A checklist of five lines with four identical '$28 lunch' items is a mildly dull wall of text.",
+      "The brief asked for a 'myth' style, but the chosen hook doesn't flip a myth. Use the draft's own alternate 'Quitting lunch out isn't the fix. Planning it is.' as the on-screen hook, or pair it with the $7,000 count on beat 1. It's bolder and takes the reader's side, which should earn more replies. Add a send hook only if it names a person, e.g. 'Send to the coworker who buys lunch daily.'"
+    ]
+  },
+  "scheduled_at": "2026-12-11T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 47",
+  "beats": [
+    {
+      "line": "Your $28 desk lunch costs $7,000 a year.",
+      "text": "Your $28 desk lunch costs ==$7,000== a year.",
+      "label": "the bill",
+      "visual": {
+        "type": "count",
+        "number": "$7,000",
+        "label": "a year of ==$28== desk lunches"
+      },
+      "cta": false
+    },
+    {
+      "line": "Quit lunch out? Nobody does. That's not you failing.",
+      "text": "Nobody packs ==five== days",
+      "label": "the flip",
+      "visual": {
+        "type": "flip",
+        "myth": "Just quit buying lunch",
+        "fact": "Pack one day. Keep the other four.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Pack just one day at $5 instead of $28.",
+      "text": "One day: $5, not $28",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "buy it",
+          "value": "$28",
+          "note": "the desk lunch"
+        },
+        "right": {
+          "label": "pack it",
+          "value": "$5",
+          "note": "from home"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty work weeks of Wednesdays is $1,150 back. The other four lunches stay.",
+      "text": "One packed day: ==$1,150== back",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Your week, 50 times",
+        "items": [
+          "Mon: $28 lunch",
+          "Tue: $28 lunch",
+          "Wed: pack it, $5",
+          "Thu: $28 lunch",
+          "Fri: $28 lunch"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your $28 desk lunch costs ==$7,000== a year.",
+  "cover_sub": "nobody packs five days",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.251
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T14:00:00-05:00",
+    "status": "queued"
+  }
+}
