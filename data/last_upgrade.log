@@ -76,3 +76,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 19.2s
+[autopilot] generate: 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r5 (reel, editor 6.7, hook #Cost reveal score 82, grade -0.4, gate pass)
+[autopilot] keeper: replaced 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r4 (quality upgrade: more visual, bigger stakes) -> 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r5
+[autopilot] upgrade: 2026-12-07-2045-your-first-1-000-as-weeks-of-bills-not-a-r5 scored low, switching topic to '$200 a week is not the same as $800 a month'
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Accuracy and clarity: 'Four weeks isn't a month. It costs you $800.' doesn't say who loses the $800. The math only shows that $200 a week adds up to $800 more per year than $800 a month. It isn't a cost. Say the direction: 'Pay $200 a week and you spend $800 more a year than your $800-a-month budget.' Use the same wording in the caption.", "Accuracy: the beat 2 label 'Same budget, two totals' is wrong, because $200 a week and $800 a month are different budgets. Change it to 'Same-looking budget, different year' or 'Week vs month: the real year'. The beat 4 on-screen line 'Weekly keeps it honest' is vague, so name the fix: 'Budget in weeks, not months'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Accuracy: 'You're missing a 13th one' overstates it. A calendar-month budget isn't missing anything. The gap only appears when you treat a weekly number as a 4-week 'month' (a real month is about 4.33 weeks, so $200 a week is about $867 a month). Fix beat 1 and the caption to say: 'If you think in 4-week months, there's a 13th hiding.' Then 'Pay $200 a week and you spend $800 more' is true by construction.", "Hook: 'Budgeting by the month? You're missing a 13th one.' needs a second to decode ('13th what?') and is a question the viewer can shrug off. Name a felt scene first, e.g. 'Your budget has a 13th month you never planned for.' Or take the reader's side: 'Why you're broke by week 4 of the month.' Keep the number out of the hook or use just '13'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ['Hook "Your budget has a ==13th== month you never planned for." is a clever contradiction, but it takes a second to decode and names no feeling or thing the viewer owns. Try the Callout hook instead: "Broke by week 4? Your month is lying." It\'s a felt scene, it works without math, and the 13 can pay off in beat 1.', 'The core logic is shaky for a careful viewer. Calendar months are 12 and average 4.33 weeks, so $200 a week is about $867 a month. The $800 gap only appears if you treat a month as exactly 4 weeks. Say that on screen in beat 1 or 2: "Months aren\'t 4 weeks. $200 x 4 = $800 is the trap." Otherwise the top comment will be "months don\'t work like that."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 23.2s

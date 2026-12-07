@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-07",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "versus",
+  "hook_formula": "The Callout",
+  "topic": "$200 a week is not the same as $800 a month",
+  "angle": "$200 x 52 weeks = $10,400. $800 x 12 months = $9,600. A 4-week 'month' hides a 13th one, so a weekly number is $800 more honest. Versus format, example numbers labelled as examples. | lead with: $200 a week is $10,400 a year, $800 a month is $9,600 | lead with: $200 a week is $10,400 a year, $800 a month is $9,600 | lead with: $200 a week is $10,400 a year, $800 a month is $9,600",
+  "hook": "Broke by week 4? Your ==month== is lying.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r6",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "The Callout",
+      "text": "Broke by week 4? Your ==month== is lying.",
+      "score": 84
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you your ==month== isn't 4 weeks.",
+      "score": 76
+    },
+    {
+      "formula": "Head To Head",
+      "text": "$200 a week vs $800 a month: the ==year== math",
+      "score": 70
+    },
+    {
+      "formula": "The Objection",
+      "text": "\"It's the same money.\" ==Not== quite",
+      "score": 68
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "Monthly budgets feel simple. Weekly ones ==don't hide==.",
+      "score": 64
+    }
+  ],
+  "caption": "Broke by week 4? Your month is lying.\nMonths aren't four weeks, so $200 x 4 = $800 is the trap. Example: $200 a week is $10,400 a year, not $9,600. The fix is $200 x 52 / 12 = $867 a month.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.0,
+    "hook_words": 8,
+    "numbers": 9,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The hook promises a feeling ('Broke by week 4?') that the reel never pays off. The body is about a $800 annual gap, not why you run out in week four. Either loop back in the last beat ('That 13th week is why week 4 feels empty') or use a hook that matches the payoff, like the brief's 'A 4-week month hides a 13th one.'",
+      "Beat 4 voice line is the weakest: 'Convert once: $200 times 52, divided by 12, is $867 a month.' It's a spoken chain of numbers at the point where the viewer is already tired, and it pushes the reel past 18 seconds (about 46 words in total). Cut it to 'Weekly pay times 52, divided by 12. That's your real month.' Keep '$867' only as the big on-screen number.",
+      "The CTA line 'Send this to whoever says \"it's only $200.\"' doesn't connect to the content, because nobody in the reel said that. Name a real scene instead: 'Send this to the friend who budgets by the month and is broke by the 25th.' Also, if the last beat is a send CTA, don't repeat it in the caption.",
+      "Stakes are soft. The $800 gap is shown as $10,400 vs $9,600, which takes a second of subtraction. Make the gap the one big number in beat 3 ('$800 you never budgeted'), and show the two totals small underneath. Also tie it to a feeling: 'That's the month you keep losing track of.'",
+      "Beat 2 uses the on-screen flip '$200 x 4 = $800' vs '4.33 weeks'. That's a good visual, but add the 13th-month idea in plain words ('A year has 13 four-week months'). It's the memorable, tag-worthy line and the draft doesn't use it. The 'Broke by week 4' beat 1 is text only. Consider a 4-box week strip with the last box empty to match the hook."
+    ]
+  },
+  "scheduled_at": "2026-12-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 26",
+  "beats": [
+    {
+      "line": "Broke by week four? Your month is lying.",
+      "text": "Broke by week 4? Your ==month== is lying.",
+      "label": "week 4",
+      "cta": false
+    },
+    {
+      "line": "Months aren't four weeks. Four times $200 is the trap.",
+      "text": "Months aren't ==4 weeks==",
+      "label": "the trap",
+      "visual": {
+        "type": "flip",
+        "myth": "$200 x 4 = $800 a month",
+        "fact": "A month is 4.33 weeks, not 4",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Same $200 a week. $10,400 a year, not $9,600.",
+      "text": "==$800== apart",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "weekly",
+          "value": "$10,400",
+          "note": "example: $200 x 52 weeks"
+        },
+        "right": {
+          "label": "monthly",
+          "value": "$9,600",
+          "note": "example: $800 x 12 months"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Convert once: $200 times 52, divided by 12, is $867 a month. Send this to whoever says 'it's only $200.'",
+      "text": "$200 x 52 / 12 = ==$867==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$867",
+        "label": "a month: ==$200== x 52 / 12"
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Broke by week 4?",
+  "cover_sub": "months aren't 4 weeks",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 23.163
+  }
+}
