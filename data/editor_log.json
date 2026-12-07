@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "The cover hook 'That $32.97 a month is $396 a year' opens with 'That', which points at nothing, and the baseline only shows up in the sub. Put it in the hook: 'Three forgotten charges: $32.97 a month, $396 a year'. Or keep the brief's hook '3 subscriptions you ==forgot== you pay for' and let the $396 land on slide 4.",
-      "The story contradicts itself. The cover says '3 forgotten charges' and slide 4 says '$396 a year for things you forgot you had'. Slide 5 then says cloud storage was 'used last week'. Change slide 4 to '$396 a year for 3 charges you stopped checking', and change the cover sub to '3 charges. 2 you never use.'",
-      "The same $276 / $120 math appears on slides 6, 7 and 9, and slides 3 and 9 are both tables with nearly the same rows. Cut slide 7, since the versus slide already shows the result. Make slide 9 something different, such as a 5-year total ('$22.98 x 60 months = $1,379') or a 'what $276 covers' line. That also raises the stakes beyond $396.",
-      "The 'how to catch them' step is thin. The checklist has 4 items that read as one action, which is fine, but add one concrete cue to the circle step: 'Look for the same amount every month'. A reader who forgot a charge needs to know what to look for. Slide 2 ('Small charges don't ring a bell') is also generic, so give it a number: '3 charges under $15 hide inside a $2,800 paycheck'.",
-      "The CTA slide has no follow line, and the title is long for a thumb. Use title 'Send this to the friend who says \"it's only $10\"' with body 'Rule: unused 30 days, cancel it. Follow for one money page a day.' Drop 'Examples, not advice.' from the slide, since it sounds like a disclaimer. 'Unused for 30 days, cancel it' is close to advice phrasing, so frame it as 'Rule of thumb: unused for 30 days, ask if you need it.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "The math checks out. $9.99 + $14.99 + $7.99 = $32.97, x12 = $395.64 (about $396), $22.98 x12 = $275.76 (about $276), and x60 = $1,378.80 (about $1,379). The problem is the framing. The cover says 'Three forgotten charges: ... $396 a year', but slide 5 says you used the cloud storage last week. Only two charges are forgotten, so the headline number overstates the real leak. Rewrite the cover as 'Two forgotten charges: $22.98 a month, $276 a year', or say 'Three charges, $396 a year. Two are dead weight.' The brief title '3 subscriptions you forgot' has the same issue, so keep the wording consistent on every slide and in the caption.",
-      "Slide 2, 'Charges under $15 hide in a $2,800 paycheck' / 'Three small charges barely show up', is vague and has no math. Show the scale: '$32.97 is 1.2% of $2,800, too small to notice. Times 12, it isn't.' Better still, cut the slide and move the table up to slide 2 so the receipt visual comes sooner.",
-      "Slide 4 (big $396) repeats the cover and the table total, which makes three appearances of the same number. Replace it with a new reveal, such as '$276 a year is 1 week of groceries' (only if you can show the base), or move the $1,379 five-year number here. The 5-year number is the strongest stakes figure in the deck and is buried at slide 9. Say plainly that it is cash kept, not invested.",
-      "The CTA slide packs a rule, a send prompt and a follow line into one body. The playbook says one action per slide. Keep the title 'Send this to the friend who says \"it's only $10\"', and make the body just the rule: 'Rule: unused for 30 days, cancel or justify it.' Leave the follow line to the caption. Also give the checklist a clearer single action, for example 'Open your bank app and scroll 3 minutes', and drop the extra 'circle' item or fold it into the same step.",
-      "Visual: slides 2, 5 and 7 are all text-only 'step' slides, and 'versus' on slide 6 does not show proportions. Turn slide 5 into a strikethrough receipt (two struck-out rows, one kept row) and turn slide 7 into a checklist-style cue graphic, such as a mini statement with '$14.99' repeating on the 3rd of each month. Move the 'same amount every month' cue ahead of the cancel decision so the reader knows how to find these charges before the checklist."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Accuracy check: every figure holds up. $14.99 + $7.99 + $9.99 = $32.97. Times 12 is $395.64, shown as $396. Cancelling 2 saves $22.98 x 12 = $275.76, shown as $276. $22.98 x 60 = $1,378.80, shown as $1,379. The only gap is slide 7: $9.99 x 12 is $119.88, so write '= about $120 a year' to stay exact.",
-      "Slide 4 bars: the label 'Cancel 2: $120' reads as if cancelling costs $120. Change it to 'Keep 1, cancel 2: $120' and 'Keep all 3: $396' so a sound-off viewer sees what each bar means.",
-      "The action stops at spotting charges. Slide 8 never tells the reader to cancel. Add a fourth item, 'Cancel one you forgot', or change the last item to 'Scroll, then cancel one repeat'. Keep it to one action per item. The 3-minute scroll is the real task, so cut any extra.",
-      "The cover hook has no baseline. Write '2 forgotten charges cost you ==$276== a year' as '2 forgotten plans, ==$276== a year' and let the sub carry '$22.98 a month, 12 months'. That follows the playbook rule of naming what the yearly figure is based on. Also, slide 6 repeats the 'same amount, same date' idea from slide 2. Cut it, or merge it into the checklist as 'Look for the same amount on the same date'.",
-      "The caption ends with 'Send this...' but has no follow line. Add 'Follow for one money page a day.' Also drop 'Examples, not advice.' from the CTA body. It sounds like a legal disclaimer, so use 'Rule: unused for 30 days, cancel it or say why you're keeping it.' The angle is a common subscription-audit tip. Make it fresher by leading with the 5-year $1,379 figure or the 'it's only $10' line to lift stakes."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "Undefined jargon: 'fun line' appears in beats 4 and 6 and the caption but is never explained. The playbook says to define terms the first time they appear. In beat 4 write: 'Still want it on day 30? Pay from your fun money, the $90 a month you set aside to spend freely.' Then the 'no guilt' payoff has a source.",
-      "No under-10-minute action. The close gives a rule and a send prompt, but nothing to do today. Change the beat 3 line to 'Open your notes app and start the list now', or end with 'Open your notes app, type one thing you almost bought, add today's date.' Keep it to one action per beat.",
-      "Stakes are okay but not sticky. $1,080 is the right yearly number, but the reel never ties it to the account promise. Add to beat 2 or 5: '$1,080 a year is your whole first $1,000.' That makes the leak feel big, and $540 becomes 'half your first $1,000'. The $540 alone is weaker.",
-      "Beat 1 has no visual, so a sound-off viewer sees only text on the cover beat. Add a count visual such as '$1,080 a year, from two $45 buys a month'. Also, the versus in beat 4 shows $45 vs $45, so the screen shows no difference. Use the note line as the headline instead ('guilt after the click' vs 'paid, no guilt'), or show the days (day 1 vs day 30) as the contrast.",
-      "The final beat packs the savings, the rule and the send prompt together, and the 'Skip one a month, keep $540' line repeats the bars beat. Cut the repeat: 'Rule: wait 30 days. Send this to the friend who says it's only $45.' Make the on-screen text one idea. Also keep $540 consistently labelled as 'saved', since the bars beat shows $540 as spent (the year's total after skipping one) while the text says '$540 saved'."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.8,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "Slides 5 and 7 repeat the same $22 run. The versus slide already shows '$12 list + $10 treat = $22 x 52'. Merge the rule into the checklist, or replace slide 7 with a different visual, such as a $936 big_number reframed as 'what stays with you', so the arc keeps moving.",
       "Slide 3 ('It's not willpower. It's no list.') is mostly text and has an empty math field. Add a visual: show the receipt with the $12 line ticked and the $28 of unplanned items struck or highlighted. Also mark the candle as unplanned in the table (e.g. 'Candle (not on list)') so the $28 on slide 3 adds up on screen.",
       "The rule line 'Rule: $12 list + $10 treat = $22 run' only works for this one receipt, so it isn't a saveable rule. Make it portable: 'Rule: one list, one $10 treat.' Then end the CTA on a single ask. 'Send this to whoever says it's only $40' is enough, so drop 'What's your number?' or move it to the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Beat 1 has no visual. 'Broke by the 20th? Blame the ==pile==.' is text only, and 'pile' is unclear for the first second because nothing shows what it is. Add a visual: a single big $1,200 block with a calendar strip behind it and the 20th circled. That also makes the cover readable with the sound off.",
+      "Accuracy and logic gap in beat 3: 'The pile says $820 left. The week says $80 over.' Both are true, but the money is the same. The week view only wins if you act on it. Add the fix: 'Week 1 over by $80? Weeks 2-4 become $273.' Without that, the viewer sees a scare and no rule. It also makes the $273 the one number that matters.",
+      "The stakes are small. $80 over in a single week doesn't hit hard. Show the damage building up instead, for example 'Spend $380 a week and you're out of money by day 22'. $380 x 3 = $1,140, so the pile is nearly gone with a week still to go. That ties back to the 'broke by the 20th' hook and makes the stakes concrete.",
+      "Define $1,200 in the first beat. 'You've got $1,200 left to spend' should say 'after bills' or 'after rent and bills'. Otherwise viewers ask whether it's their whole paycheck. Also 'The 20th won't surprise you' only works if payday is the 1st. Say 'by payday week 3' or 'before the 20th'.",
+      "Shareability is weak, because 'Save this for payday' is the only reason to send or save. Name a person, for example 'Send this to the friend who's broke by the 20th'. Or give a rule worth saving: 'Take-home left after bills / 4 = your weekly number'. The last beat is currently just a repeat of $300, so use it for that rule."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: beat 2 says 'nearly out by day 22' in the voiceover, but the on-screen text says 'Out by day 22'. Three $380 weeks leaves $60 at day 21, so 'out' is wrong. Change the text to 'Nearly out by day 21' or 'Broke by week 4'. The hook says 'the 20th', so keep the date consistent with it.",
+      "Clarity: beat 2's line ('$1,200 left after bills. Spend $380 a week and you're nearly out by day 22.') carries three numbers. Cut it to 'Spend $380 a week and you're out in three weeks.' The bars already show the $1,200.",
+      "Hook: the brief's flip hook 'Wrong: one $1,200 pile. Right: four $300 weeks.' makes the viewer divide 1,200 by 4 before it lands. Keep 'Broke by the 20th? Blame the pile.' as the opener, since it names a feeling with no math. Reword it as a statement, 'Broke by the 20th isn't your fault. Blame the pile.', so it doesn't read as a yes/no question and matches the not-your-fault pattern.",
+      "Beat 3 is crowded and the money is confusing. Four rows in a split, plus an $80 overage and a $273 reset, is a second lesson. Show only 'Week 1: $80 over' against 'Weeks 2-4: $273 each', and cut the 'Next weeks get $273' line from the voiceover. Optionally move the recalculation to the caption. That keeps the reel at three beats of about 15 seconds.",
+      "Stakes and talkability: $1,200 a month is a small number, and 'Monthly budgets are why you're broke by the 20th' in the caption overclaims. Give the reel one gut-punch number, for example 'Week 3 you're at $60 with 9 days left'. Make the caption stance something people can argue with, like 'A monthly budget is a lie you tell yourself on the 1st.' Don't also add the weekly math to the caption, because it duplicates the video."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Hook: \"Blame the ==pile==.\" Nobody knows what 'the pile' is in one second, and it's the word you highlight. Name a thing they own instead: \"Broke by the 20th isn't your fault. Blame your ==one big budget==.\" Or open on the scene: \"$60 left. Nine days to go. Sound familiar?\" Make sure it's a 3-word-answerable hook, not a question that can be answered 'no'.",
+      "The numbers don't line up with the hook. The hook says 'broke by the 20th', but the math has you at $60 on day 21 with 9 days left. Four $300 weeks also covers only 28 days, while 'nine days to go' assumes 30. Pick one story. Either change the hook to 'broke by the 25th' or make it 'Week 3 and you're at $60'. Keep the weekly math to a clean 4 x $300 = $1,200 and drop the 9 days.",
+      "Beat 3 doesn't show the fix. The versus card (\"Week 1: $80 over\" vs \"Weeks 2-4: $273 each\") compares two unrelated things and adds a third number ($273) the viewer has to compute. Show the rule instead: bars of Week 1 $380 against a $300 line, with the label 'Over by $80. Fix it Monday.' Cut $273 completely. One number should matter here, which is $300.",
+      "The logic is weak. A single pile also shows what's left. The real difference is that a $300 weekly line tells you you're over on day 7, not day 21. Say that outright in beat 3: \"The pile said $820 left. It felt fine. The week said you're $80 over.\" That's the surprising turn, and it should be shown on screen.",
+      "Caption and CTA are off. \"A monthly budget is a lie you tell yourself on the 1st\" is a different, bolder claim from the reel and repeats the hook. \"Keep the last couple of days as a buffer\" is a random extra idea that contradicts the four-week math. Replace both with one saveable rule: \"Rule: take-home left after bills / 4 = your weekly number.\" The send CTA (\"friend who says payday was just last week\") doesn't connect to the idea. Try \"Send this to the friend who's 'fine' until the 20th.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 2 is confusing: '$820 left' comes from nowhere. It's $1,200 minus a $380 first week, but the viewer never sees that. Make the versus card read 'Week 1: spent $380' and show '$820 left' against '$80 over your $300', so the sound-off viewer can follow it.",
+      "Beat 2 on-screen text 'Feels fine. Is ==$80 over==.' is clumsy. Write 'Looks fine. Actually $80 over.' Also keep the voice line and screen numbers matched.",
+      "Stakes are soft. $80 over in week one isn't scary. Make the payoff one bigger number: '$240 over by week three' (that's $1,140 against $900). Beat 3 already has the bars, so put the red '$240 over' there. Or open with 'You'll run out on the 21st' as the consequence.",
+      "Beats 2 and 3 tell the same story (week one over, then cumulative gone). Merge them into one 'the damage' beat, or use beat 3 to show the $300 line crossing the bars. Beats 3 and 4 are both bar-like visuals. Make beat 4 a 4-box row or a calendar of '$300 / Mon' resets, so the visuals vary.",
+      "The ending doesn't loop to the hook, and the action is vague. Replace 'Now you'll know by Monday' with a today-action such as 'Take what's left after bills, divide by 4. That's your Monday number.' The last on-screen rule could be 'Left after bills / 4'. Also, the brief hook ('Wrong: one pile. Right: four $300 weeks') was dropped for a no-number hook that never says 'weeks' or '$300' until beat 4. Consider 'Your monthly budget hides the damage by week three.' for a clearer scene."
     ]
   }
 ]

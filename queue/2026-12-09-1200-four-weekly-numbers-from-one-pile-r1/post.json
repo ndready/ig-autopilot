@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-09",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "breakdown",
+  "hook_formula": 20,
+  "topic": "Four weekly numbers from one pile",
+  "angle": "Say $1,200 is left to spend: four $300 weeks tell you when you're done, one pile hides it. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "You're not bad with money. Your ==monthly== budget is.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're not bad with money. Your ==monthly== budget is.",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "A monthly budget feels fine. A ==weekly== one tells the truth.",
+      "score": 72
+    },
+    {
+      "formula": 7,
+      "text": "Wrong: one $1,200 budget. Right: four ==$300== weeks.",
+      "score": 64
+    },
+    {
+      "formula": 2,
+      "text": "Stop checking the month. Check the ==week==.",
+      "score": 62
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a ==monthly== budget hides the damage.",
+      "score": 58
+    }
+  ],
+  "caption": "You're not bad with money. Your monthly budget is.\n$1,200 left after bills feels fine until week three. Rule: take-home left after bills / 4 = your weekly number.\nSend this to the friend who's 'fine' until the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 2 is confusing: '$820 left' comes from nowhere. It's $1,200 minus a $380 first week, but the viewer never sees that. Make the versus card read 'Week 1: spent $380' and show '$820 left' against '$80 over your $300', so the sound-off viewer can follow it.",
+      "Beat 2 on-screen text 'Feels fine. Is ==$80 over==.' is clumsy. Write 'Looks fine. Actually $80 over.' Also keep the voice line and screen numbers matched.",
+      "Stakes are soft. $80 over in week one isn't scary. Make the payoff one bigger number: '$240 over by week three' (that's $1,140 against $900). Beat 3 already has the bars, so put the red '$240 over' there. Or open with 'You'll run out on the 21st' as the consequence.",
+      "Beats 2 and 3 tell the same story (week one over, then cumulative gone). Merge them into one 'the damage' beat, or use beat 3 to show the $300 line crossing the bars. Beats 3 and 4 are both bar-like visuals. Make beat 4 a 4-box row or a calendar of '$300 / Mon' resets, so the visuals vary.",
+      "The ending doesn't loop to the hook, and the action is vague. Replace 'Now you'll know by Monday' with a today-action such as 'Take what's left after bills, divide by 4. That's your Monday number.' The last on-screen rule could be 'Left after bills / 4'. Also, the brief hook ('Wrong: one pile. Right: four $300 weeks') was dropped for a no-number hook that never says 'weeks' or '$300' until beat 4. Consider 'Your monthly budget hides the damage by week three.' for a clearer scene.",
+      "The caption's 'Send this to the friend who's fine until the 20th' is good and specific. Don't repeat it on the next post. The save rule 'take-home left after bills / 4' is strong, so put it on screen in the last beat, not only in the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-09T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 35",
+  "beats": [
+    {
+      "line": "You're not bad with money. Your monthly budget is.",
+      "text": "You're not bad with money. Your ==monthly== budget is.",
+      "label": "not your fault",
+      "cta": false
+    },
+    {
+      "line": "The pile says $820 left. Feels fine. The week says you're $80 over.",
+      "text": "Feels fine. Is ==$80 over==.",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the month",
+          "value": "$820 left",
+          "note": "feels fine"
+        },
+        "right": {
+          "label": "the week",
+          "value": "$80 over",
+          "note": "vs a $300 line"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "At $380 a week, your $1,200 is nearly gone by week three.",
+      "text": "$1,200 nearly gone by ==week three==",
+      "label": "the damage",
+      "visual": {
+        "type": "bars",
+        "title": "Spent of ==$1,200==, by week",
+        "items": [
+          [
+            "Week 1",
+            "$380"
+          ],
+          [
+            "Week 2",
+            "$760"
+          ],
+          [
+            "Week 3",
+            "$1,140"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,200 divided by four. $300 a week. Now you'll know by Monday.",
+      "text": "$1,200 / 4 = ==$300== a week",
+      "label": "remember",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$1,200==, four weeks",
+        "items": [
+          [
+            "Week 1",
+            "$300"
+          ],
+          [
+            "Week 2",
+            "$300"
+          ],
+          [
+            "Week 3",
+            "$300"
+          ],
+          [
+            "Week 4",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "You're not bad with money. Your monthly budget is.",
+  "cover_sub": "",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 20.304
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T14:00:00-05:00",
+    "status": "queued"
+  }
+}
