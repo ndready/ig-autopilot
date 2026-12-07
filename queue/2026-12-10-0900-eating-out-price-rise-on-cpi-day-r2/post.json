@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-10",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": 22,
+  "topic": "Eating out price rise on CPI day",
+  "angle": "USDA forecasts eating out up 3.6%, so an example $400 a month is $14.40 more a month, $173 a year; swapping one $15 meal out a month roughly covers it. (rewrite: previous version was weak: editor 6.9 < 7.0) (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Your Friday eating out isn't getting ==cheaper==.",
+  "source": "seasonal",
+  "variant": "r2",
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your Friday eating out isn't getting ==cheaper==.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to eat out. Just skip ==one order==.",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop budgeting every dinner. Skip ==one order== instead.",
+      "score": 68
+    },
+    {
+      "formula": 23,
+      "text": "USDA says eating out is up ==3.6%==.",
+      "score": 58
+    },
+    {
+      "formula": 17,
+      "text": "Price rise vs one skipped meal: the ==yearly== math",
+      "score": 52
+    }
+  ],
+  "caption": "Your Friday eating out isn't getting cheaper.\nUSDA forecasts eating out up 3.6%. On an example $400 a month ($4,800 a year), that's $173 more. Skipping one $15 meal a month saves $180.\nYou don't need a food budget. You need one skipped order. Your usual order?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.8,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Stakes are the weak spot. $173 a year is small, and the reel doesn't make it feel bigger. Put the felt version in the count beat, for example '$14.40 more every month, for the same dinner'. Or contrast it with the $180 that skipping one meal saves. Right now the 'bite' doesn't bite.",
+      "Beat 2 line: 'USDA forecasts eating out up 3.6%. On an example $4,800 a year, that's $173 more.' It puts three numbers in one breath. Cut it to 'Eating out is forecast up 3.6%. That's $173 more a year.' Keep $4,800 off the voiceover and move it to the small visual label, or drop it. The count visual already says '$173'.",
+      "Beats 1 and 4 are text-only, so half the reel has no visual. Give beat 1 a visual, such as a receipt or a flip of a $100 Friday dinner tag creeping up. Make beat 4 a checklist or a one-line rule card, for example 'Price rise? Skip one order.' Vary the visual types so a sound-off viewer sees something happen.",
+      "Beat 4 repeats beat 3 ('Skip one order a month, and it's covered'). Merge them, or use the last beat for a rule people can save and send: 'Price goes up 3.6%? Skip 1 meal a month.' If you add a send CTA, name who gets it: 'Send to the friend who orders delivery every Friday.' Right now there's no reason to share.",
+      "The 'Friday' framing clashes with the numbers. $400 a month across about 4 Fridays is $100 a dinner, yet the swap is a $15 meal. Say 'your eating out' (or 'your takeout habit') in the hook, and use 'meal' consistently, not 'order' in some places and 'meal' in others. The talk hook is OK, but the dry 'USDA forecasts' line makes the middle read like a news brief. Lead with the reader's side: 'Restaurants are charging you more for the same dinner.'"
+    ]
+  },
+  "scheduled_at": "2026-12-10T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 39",
+  "beats": [
+    {
+      "line": "Your Friday eating out isn't getting cheaper.",
+      "text": "Your Friday eating out isn't getting ==cheaper==.",
+      "label": "heads up",
+      "cta": false
+    },
+    {
+      "line": "USDA forecasts eating out up 3.6%. On an example $4,800 a year, that's $173 more.",
+      "text": "Same dinners. ==Higher== bill.",
+      "label": "the bite",
+      "visual": {
+        "type": "count",
+        "number": "$173",
+        "label": "more a year on an example ==$4,800== of eating out"
+      },
+      "cta": false
+    },
+    {
+      "line": "Or skip one $15 meal a month. That's $180 saved.",
+      "text": "One skipped meal ==wins==",
+      "label": "the swap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "price rise",
+          "value": "$173",
+          "note": "more a year"
+        },
+        "right": {
+          "label": "skip 1 meal a month",
+          "value": "$180",
+          "note": "saved a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Friday stays. Skip one order a month, and it's covered.",
+      "text": "Price rises? ==Trim one order==.",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Eating out isn't getting ==cheaper==",
+  "cover_sub": "nobody plans for this",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.323
+  }
+}
