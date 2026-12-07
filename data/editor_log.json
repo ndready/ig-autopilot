@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Hook 'Say fun money is $40 a week, decided in advance.' is a setup line, not a hook. Open with the contrast: 'Guilt-free spending is a budget line, not a mood.'",
-      "No send line. Add 'Send this to the friend who feels guilty about every coffee.'",
-      "$40 a week = $2,080 a year is correct, but $2,080 also appears in post 3. Use $25 a week = $1,300 here so the batch doesn't repeat itself.",
-      "The action (name an account 'Fun') is good and takes under 10 minutes. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "'Found $100 a month?' has no baseline. Say where it could come from, or frame it as a hypothetical ('Say you find $100 a month').",
-      "'$1,200 a year' is true but doesn't tie to the promise. '$100 a month is your first $1,000 in 10 months' is the stronger stake for this audience.",
-      "No action. Add 'Open your bank app and scroll one month.'",
-      "'Where would the first $100 go?' is vague. Ask where the $100 would come from, which the reader can answer from their own spending."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Accuracy: $200 / 4.3 = $46.51, which rounds to $47, not $46. Use the exact route: $200 x 12 = $2,400, divided by 52 = $46.",
-      "'Divide it by 4.3' is a jargon-ish magic number. Say 'multiply by 12, divide by 52' instead.",
-      "No send line. Add 'Send this to the friend who says it's only $200 a month.'",
-      "Keep the strong line 'sounds like a choice'."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 8.5,
-    "pass": true,
-    "notes": [
-      "Math checks: $12 + $18 + $10 = $40. $40 x 52 = $2,080.",
-      "Says 'one run a week' so the yearly number has a clear baseline.",
-      "One action (count last month's store runs) and a named person to send to. This passes.",
-      "$2,080 also appears in other posts, so vary the yearly figure elsewhere in the batch."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 5.9,
     "pass": false,
     "notes": [
@@ -3548,6 +3504,54 @@
       "Beat 1 line is too long for the first beat. It packs the definition, the question and the options into one line. Move 'Pay later means splitting a buy into 4 payments' to a short on-screen sub-label. Keep the spoken line to 'How many pay-later users paid late? 20, 35 or 47?'",
       "Beat 6 reuses the 'count' visual with 47% again, which repeats beat 4's layout. The playbook asks for the rule to remember on the last beat. Replace it with a text card or a simple row of 4 due dates (3rd, 9th, 14th, 22nd) on one page. That shows the habit and pays off the receipt in beat 3.",
       "Beat 5 checklist has redundant items: 'Copy every due date' and 'Put them on one page' are the same step. Merge them and make the third item the single action, e.g. 'Open each pay-later app' / 'Write every due date on one page' / 'Check it against payday'. Keep the caption's phone-reminder bonus out of the reel, since it is a second action."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Stakes are the weakest part. $100 is small, and the draft never says what it costs over time. Add a yearly baseline from the playbook. Beat 4, 'A hundred dollars is ten percent of a first thousand', could become 'Five $20 buys every month is $1,200 a year. That's your whole first $1,000.' Then make the big count visual $1,200 instead of $100. (Check that the line says 'every month' so the math is clear.)",
+      "Accuracy: the cut-two receipt shows the total as '[+$40] Stays with you', but the visual lists all five charges at -$20. A sound-off viewer may read +$40 as income. Change it to 'Not spent: $40' and put a 'kept' tag on the two cut rows. Also fix the line 'cut two you'd forget by January'. Cutting them before you buy is the point, so write 'skip two you'd forget by January'.",
+      "Hook: '\"It's only $20.\" Five is ==$100==' is decent but easy to scroll past. The math is also just 5 x 20, which viewers can do themselves. Try a contrast with a unit and a time frame: '\"Only $20\" five times is $100. Monthly, $1,200.' If that's over 10 words, use '\"Only $20\" has a $1,200 a year habit.' Keep the hook the same in the cover beat and the caption.",
+      "Specificity and relevance: the item list (phone case, candle, socks) works, but nothing speaks to a monthly-paid reader. Add one monthly-pay line, e.g. 'Paid monthly? Set a $20 limit per week on payday.' Keep it in the caption so the reel stays at one action. The last beat's 'Easy to miss' is vague. Replace it with 'Five receipts, one $100 dent.'",
+      "Action and shareability: the action beat has three steps (open, scroll 5 days, count). Cut the checklist to one clear instruction: 'Scroll the last 5 days. Circle the $20 ones.' The CTA beat then says 'Send this to the friend who says it's only $20' and adds a reason, such as 'so they see the total before Cyber Monday ends.' Also add a save hook in the caption: 'Rule: count it before you cart it.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Timing is stale. The last beat says \"before Cyber Monday ends\", but this posts 2026-12-13 and Cyber Monday was Nov 30. Change it to \"Send this to the friend who says it's only $20, so they see the total before the next sale.\" Better, drop the sale deadline and keep one action per beat.",
+      "The extrapolation doesn't match the example. The receipt shows five Cyber Week buys, one event, then the twist says \"five times a month ... every month\". Say the assumption on screen, for example \"Say it's five $20 buys a month\", or use a month-neutral receipt title. Otherwise $1,200 reads as invented.",
+      "The \"skip two\" receipt contradicts itself. Cut rows still show \"[-$20]\", the labels say \"Candle, kept $20\", and the total reads \"Not spent $40\" while the visible spend is $60. Show cut rows struck through with \"$0\", then total \"Spent $60 | Kept $40\". Change \"kept $20\" to plain \"Candle\" with a cut tag. Check that the \"[-$20]\" bracket syntax won't render literally.",
+      "The beats never pay off the skip-two math. Skipping two a month is $40 x 12 = $480 a year, which is a better, honest stake than $1,200 and fits the brief. The twist beat also says \"That's your whole first thousand\", but $1,200 is more than $1,000. Rewrite as \"$1,200 a year. That's your first $1,000 plus $200\", or use \"$480 a year kept\". The brief's angle \"$100 is 10% of a first $1,000\" was dropped, so add it back.",
+      "The caption adds a second action and a muddled number: \"Set a $20 limit per week on payday\" is $80 a month, not $100, and it competes with the bank-app action. Replace it with one monthly-pay line, like \"Paid monthly? Set aside $40 on payday instead\", or cut it. Also trim the hook to 10 words or fewer, for example \"\\\"Only $20\\\" five times a month: ==$1,200== a year\". The checklist slide has only 2 items and \"circle\" isn't possible in a bank app, so use \"Spot the $20 ones\" and add \"Count them\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Stakes are the weak spot. $100 and $480 don't make a tired thumb stop. Five $20 buys a month is $1,200 a year, which is more than a first $1,000. Make that the twist: 'Five $20 buys a month is $1,200 a year.' Then show 'skip 2' as $480 kept. Keep the hook as is, since it still pays off.",
+      "Beat 4 voice line: 'Forty times twelve is four hundred eighty a year.' It has no units, and the playbook wants units on every line. Write: '$40 a month x 12 months = $480.' Put the same line on screen as a one-line math beat. The count label 'a year from skipping 2 of 5 $20 buys a month' is also too long. Cut it to 'kept a year' under $480.",
+      "Beat 6 is muddled. 'Ten percent of a first thousand' is a weak payoff, and the split's 'The rest $900' says nothing. Replace the split with a bar or split of '$1,200 a year on $20 buys' vs 'a $1,000 first goal'. The on-screen rule 'Five buys, one $100 dent' isn't a rule. Use 'Count the $20s'. Keep 'Send this to the friend who says it's only twenty' as the one send prompt.",
+      "Beat 1 has visual null, so the hook beat has no picture for a sound-off viewer. Show a single big '$20 x 5 = $100' count or a stack of five $20 tags. Beats 2 and 3 are both receipts back to back. That's fine for before and after, but make beat 3 visibly different, for example with the cut items struck through and a bold green 'Kept $40'.",
+      "The topic says Cyber Week, but nothing in the reel says it. Name it once to make it timely and fresh. In beat 5, for example: 'Open your bank app. Scroll the last 5 days of Cyber Week charges.' Also soften 'Spot the twenty-dollar ones' to 'Spot the small ones', because real charges won't all be $20. Keep 'Paid monthly? Set aside $40 on payday' in the caption only, so the reel has one action."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Accuracy, timing: the post is dated Dec 13, but Cyber Week ended around Nov 30. 'Scroll the last 5 days of Cyber Week charges' would miss those charges. Change it to 'Scroll your charges since Black Friday' and make the checklist item 'Scroll back to Black Friday'. Or reframe the whole post as 'after Cyber Week'.",
+      "Accuracy, premise: the final beat and caption say 'Five $20 buys a month is $1,200 a year'. Cyber Week happens once a year, so the math contradicts the scenario. Either keep the scene as 'any month: five $20 buys', or drop the $1,200 and use the brief's cleaner angle. Rewrite beat 6 as 'Cut 2 of 5 $20 buys. $40 kept. That's 4% of a first $1,000.' Or use '$100 is 10% of a first $1,000' as the payoff.",
+      "Clarity: beat 6 says 'Skip none, and $100 x 12 months = $1,200'. 'Skip none' is confusing right after you taught 'skip two'. The bars slide then compares a year of spending with a savings goal, which muddles the idea. Replace it with a bars visual of 'Spent $100' vs 'Kept $40', or '$100 = 10% of $1,000'. Keep one number story from hook to caption.",
+      "Stakes: the $40 kept and $480 a year rest on an assumed monthly repeat. The invented $1,200 comparison is a stretch. Using the brief's own '$100 is 10% of your first $1,000' is more honest and more felt. Say it out loud in beat 4, then show $480 only as 'if you did this every month'.",
+      "Visual and receipt labels: two receipt beats sit back to back, and 'Kept [+$40]' on a receipt reads oddly. Make beat 3 a split or flip (Bought 5 vs Kept 2 cut) with 'Spent $60 / Saved $40' in plain labels. Also trim beat 5's voice line to one action: 'Open your bank app. Scroll back to Black Friday. Count the $20s.' Drop 'Spot the small ones'."
     ]
   }
 ]

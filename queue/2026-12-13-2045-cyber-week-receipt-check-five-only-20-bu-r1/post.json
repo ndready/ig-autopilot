@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-13",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 12,
+  "topic": "Cyber Week receipt check: five 'only $20' buys",
+  "angle": "Say 5 buys x $20 = $100, cut 2 and keep $40; $100 is 10% of a first $1,000; action: open your bank app and scroll the last 5 days of charges. (rewrite: previous version was weak: editor 6.9 < 7.0)",
+  "hook": "\"It's only $20.\" Five is ==$100==",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"It's only $20.\" Five is ==$100==",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Cheap isn't the problem. ==Five== cheap buys are",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you five $20 buys hit ==$100==",
+      "score": 70
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who says ==it's only $20==",
+      "score": 66
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a $20 buy. Just ==count== it",
+      "score": 61
+    }
+  ],
+  "caption": "\"It's only $20.\" Five is $100.\nThat's 10% of a first $1,000. Cut two and $40 stays with you.\nSend this to the friend who says it's only $20.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 6,
+    "numbers": 0,
+    "humanizer": 72,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Stakes are the weakest part. $100 is small, and the draft never says what it costs over time. Add a yearly baseline from the playbook. Beat 4, 'A hundred dollars is ten percent of a first thousand', could become 'Five $20 buys every month is $1,200 a year. That's your whole first $1,000.' Then make the big count visual $1,200 instead of $100. (Check that the line says 'every month' so the math is clear.)",
+      "Accuracy: the cut-two receipt shows the total as '[+$40] Stays with you', but the visual lists all five charges at -$20. A sound-off viewer may read +$40 as income. Change it to 'Not spent: $40' and put a 'kept' tag on the two cut rows. Also fix the line 'cut two you'd forget by January'. Cutting them before you buy is the point, so write 'skip two you'd forget by January'.",
+      "Hook: '\"It's only $20.\" Five is ==$100==' is decent but easy to scroll past. The math is also just 5 x 20, which viewers can do themselves. Try a contrast with a unit and a time frame: '\"Only $20\" five times is $100. Monthly, $1,200.' If that's over 10 words, use '\"Only $20\" has a $1,200 a year habit.' Keep the hook the same in the cover beat and the caption.",
+      "Specificity and relevance: the item list (phone case, candle, socks) works, but nothing speaks to a monthly-paid reader. Add one monthly-pay line, e.g. 'Paid monthly? Set a $20 limit per week on payday.' Keep it in the caption so the reel stays at one action. The last beat's 'Easy to miss' is vague. Replace it with 'Five receipts, one $100 dent.'",
+      "Action and shareability: the action beat has three steps (open, scroll 5 days, count). Cut the checklist to one clear instruction: 'Scroll the last 5 days. Circle the $20 ones.' The CTA beat then says 'Send this to the friend who says it's only $20' and adds a reason, such as 'so they see the total before Cyber Monday ends.' Also add a save hook in the caption: 'Rule: count it before you cart it.'"
+    ]
+  },
+  "scheduled_at": "2026-12-13T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "paper",
+  "page": "page 62",
+  "beats": [
+    {
+      "line": "It's only twenty dollars. Sure. But five of them is a hundred.",
+      "text": "\"It's only $20.\" Five is ==$100==",
+      "label": "the claim",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Say it's Cyber Week. Phone case, candle, socks, gadget, game add-on. Twenty each.",
+      "text": "Five buys, ==$20== each",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Cyber Week, ==5== buys",
+        "items": [
+          [
+            "Phone case",
+            "[-$20]"
+          ],
+          [
+            "Candle",
+            "[-$20]"
+          ],
+          [
+            "Socks",
+            "[-$20]"
+          ],
+          [
+            "Gadget",
+            "[-$20]"
+          ],
+          [
+            "Game add-on",
+            "[-$20]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Now cut two you'd forget by January. That's forty dollars staying in your account.",
+      "text": "Cut 2, keep ==$40==",
+      "label": "cut two",
+      "visual": {
+        "type": "receipt",
+        "title": "Cut the ==2== you'd forget",
+        "items": [
+          [
+            "Phone case",
+            "[-$20]"
+          ],
+          [
+            "Candle",
+            "[-$20]",
+            "cut"
+          ],
+          [
+            "Socks",
+            "[-$20]"
+          ],
+          [
+            "Gadget",
+            "[-$20]"
+          ],
+          [
+            "Game add-on",
+            "[-$20]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Stays with you",
+          "[+$40]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A hundred dollars is ten percent of a first thousand. Five small buys, one tenth of the goal.",
+      "text": "$100 is ==10%== of $1,000",
+      "label": "why it matters",
+      "visual": {
+        "type": "split",
+        "title": "Your first ==$1,000==",
+        "items": [
+          [
+            "Five $20 buys",
+            "$100"
+          ],
+          [
+            "Rest of the goal",
+            "$900"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your bank app and scroll the last five days of charges. Count the only-twenty ones.",
+      "text": "Scroll the last ==5 days==",
+      "label": "do this",
+      "visual": {
+        "type": "checklist",
+        "title": "Your bank app",
+        "items": [
+          "Open your bank app",
+          "Scroll back 5 days",
+          "Count the 'only $20' buys"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Five times twenty is a hundred. Easy to miss. Send this to the friend who says it's only twenty.",
+      "text": "Five ==$20== buys is $100",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "from five 'only ==$20==' buys"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "\"It's only $20.\" Five is ==$100==",
+  "cover_sub": "the math in 30 seconds",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 29.901
+  }
+}

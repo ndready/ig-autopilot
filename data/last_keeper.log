@@ -81,3 +81,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 6 lines, 40.3s
+[autopilot] generate: 2026-12-12-2045-guess-how-many-bnpl-users-paid-late-r1 (reel, editor 7.2, hook #23 score 84, grade 0.8, gate pass)
+[autopilot] keeper: replaced 2026-12-12-2045-guess-how-many-bnpl-users-paid-late (editor 6.8 < 7.0) -> 2026-12-12-2045-guess-how-many-bnpl-users-paid-late-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-13 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-13 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Stakes are the weakest part. $100 is small, and the draft never says what it costs over time. Add a yearly baseline from the playbook. Beat 4, 'A hundred dollars is ten percent of a first thousand', could become 'Five $20 buys every month is $1,200 a year. That's your whole first $1,000.' Then make the big count visual $1,200 instead of $100. (Check that the line says 'every month' so the math is clear.)", "Accuracy: the cut-two receipt shows the total as '[+$40] Stays with you', but the visual lists all five charges at -$20. A sound-off viewer may read +$40 as income. Change it to 'Not spent: $40' and put a 'kept' tag on the two cut rows. Also fix the line 'cut two you'd forget by January'. Cutting them before you buy is the point, so write 'skip two you'd forget by January'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.9) -> rewrite: ['Timing is stale. The last beat says "before Cyber Monday ends", but this posts 2026-12-13 and Cyber Monday was Nov 30. Change it to "Send this to the friend who says it\'s only $20, so they see the total before the next sale." Better, drop the sale deadline and keep one action per beat.', 'The extrapolation doesn\'t match the example. The receipt shows five Cyber Week buys, one event, then the twist says "five times a month ... every month". Say the assumption on screen, for example "Say it\'s five $20 buys a month", or use a month-neutral receipt title. Otherwise $1,200 reads as invented.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.9) -> rewrite: ["Stakes are the weak spot. $100 and $480 don't make a tired thumb stop. Five $20 buys a month is $1,200 a year, which is more than a first $1,000. Make that the twist: 'Five $20 buys a month is $1,200 a year.' Then show 'skip 2' as $480 kept. Keep the hook as is, since it still pays off.", "Beat 4 voice line: 'Forty times twelve is four hundred eighty a year.' It has no units, and the playbook wants units on every line. Write: '$40 a month x 12 months = $480.' Put the same line on screen as a one-line math beat. The count label 'a year from skipping 2 of 5 $20 buys a month' is also too long. Cut it to 'kept a year' under $480."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 29.9s
