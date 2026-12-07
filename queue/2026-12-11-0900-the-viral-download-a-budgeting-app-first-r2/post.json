@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-11",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "quiz",
+  "hook_formula": 20,
+  "topic": "The viral 'download a budgeting app first' advice vs the audience who ",
+  "angle": "No app needed to start: $20 a week for 50 weeks is $1,000 (my math), moved the day you get paid. Tie it to the account promise: first $1,000 without a spreadsheet. Caveat: this source is a small blog quoting third-party view counts, so don't cite the views. | lead with: $20 a week for 50 weeks is $1,000, no app | lead with: $20 a week for 50 weeks is $1,000, no app | lead with: $20 a week for 50 weeks is $1,000, no app",
+  "hook": "You're allowed to skip the ==budgeting app==.",
+  "source": "weekly-research",
+  "why_now": "TikTok's budgeting wave is naming apps this season, and the source flags that some recommendations are paid partnerships. This is an easy debate to join.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to skip the ==budgeting app==.",
+      "score": 84
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"I need an app first.\" ==You don't==.",
+      "score": 76
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop downloading ==apps== to start saving.",
+      "score": 72
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "The ==app== isn't the plan. The transfer is.",
+      "score": 74
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you quit every budgeting app, ==watch this==.",
+      "score": 70
+    }
+  ],
+  "caption": "You're allowed to skip the budgeting app.\n$20 a week x 50 weeks = $1,000 (my math). Move it the day you get paid, no spreadsheet needed.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 7,
+    "numbers": 8,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 4 line: 'Skip the app. $20 a week gets you $1,000 by week 50. Save this for payday.' repeats beat 3 and the hook. Write a payoff that loops back and adds a new thing, e.g. 'No app. Just a $20 transfer on payday.' Then put the 'Save this' ask in the caption or on-screen label, not as a spoken third repeat.",
+      "Beats 2 and 3 are the same quiz twice (quiz, then reveal with the identical question and options). The reel feels padded. Make beat 3 the reveal only, with the wrong answers struck out and '50 weeks' highlighted, and drop the repeated options from the voice line.",
+      "Beat 4 on-screen text '$20 x 50 = $1,000' is identical to beat 3, so nothing changes when the voice moves on. Change it to the rule to remember, e.g. 'Move $20 on payday', so the last frame carries the action.",
+      "The quiz is too easy. $1,000 / $20 = 50 is mental math for most, so there is little 'no way' or reply bait. Make the poll sharper: 'Which gets you to $1,000 first: a budgeting app, or $20 a week?' Or add a one-line stance in the caption ('Apps are optional. Transfers aren't.') so people can argue in comments.",
+      "Stakes are small: $20 a week is a modest number and 50 weeks is a long wait. Add the felt payoff in one line: 'First $1,000 by next December'. Check the date: 50 weeks from Dec 11 lands around Nov 26 next year, so say 'by next Thanksgiving' only if you keep it consistent.",
+      "Caption has no named send target and no comment question. Replace 'Follow for one money page a day' as the only ending with a 3-word question first ('Which app quit you?'), and keep the follow line after. Optionally name who: 'Send to the friend with 4 budgeting apps and $0 saved.'",
+      "Hook is strong but 'You're allowed to skip the budgeting app' is the single permission line, and the 'allowed' framing is already in the playbook as a pattern. Fine to keep, but make beat 1 visually distinctive (app icons crossed out) so a sound-off viewer gets the contradiction in one second."
+    ]
+  },
+  "scheduled_at": "2026-12-11T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 45",
+  "beats": [
+    {
+      "line": "You're allowed to skip the budgeting app.",
+      "text": "You're allowed to skip the ==budgeting app==.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "$20 a week. How many weeks to your first $1,000?",
+      "text": "$20 a week. How long?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "How many weeks to $1,000 at $20 a week?",
+        "options": [
+          "25 weeks",
+          "50 weeks",
+          "100 weeks"
+        ],
+        "answer": "50 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "$20 times 50 weeks is $1,000. Move it the day you get paid.",
+      "text": "$20 x 50 = $1,000",
+      "label": "the math",
+      "visual": {
+        "type": "reveal",
+        "question": "How many weeks to $1,000 at $20 a week?",
+        "options": [
+          "25 weeks",
+          "50 weeks",
+          "100 weeks"
+        ],
+        "answer": "50 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Skip the app. $20 a week gets you $1,000 by week 50. Save this for payday.",
+      "text": "$20 x 50 = $1,000",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "from ==$20== a week x 50 weeks"
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "You're allowed to skip the ==budgeting app==.",
+  "cover_sub": "most people guess wrong",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.125
+  }
+}
