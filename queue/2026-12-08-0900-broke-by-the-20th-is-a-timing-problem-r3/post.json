@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-08",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "Broke by the 20th is a ==timing== problem",
+  "angle": "Paid on the 1st with $1,400 left to spend. That's $50 a day, or $350 a week. Spend $70 a day early and it's gone on day 20. Versus: $70 a day vs $50 a day. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Broke by the 20th is a ==timing== problem",
+  "source": "evergreen",
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Broke by the 20th is a ==timing== problem",
+      "score": 86
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're not bad with money. Your ==payday== is.",
+      "score": 78
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you're broke by the 20th, ==watch this==",
+      "score": 72
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you your ==daily number== matters",
+      "score": 66
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop spending like payday is ==tomorrow==",
+      "score": 61
+    }
+  ],
+  "caption": "Broke by the 20th is a timing problem.\nSame $1,400 after bills: $70 a day is gone by the 20th, $45 a day makes it. A $25 a day gap leaves ten broke days.\nSend this to the friend who says payday is a fresh start.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.3,
+    "hook_words": 8,
+    "numbers": 8,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 never says the setup. 'Broke by the 20th' lands, but the $1,400 only appears in beat 2. Change the beat 1 line to 'Paid on the 1st. Broke by the 20th. Same $1,400.' so the scene and the money show up in one second.",
+      "The hook claims 'timing', but the fix is a daily spending pace. A reader may expect 'get paid later'. Either keep it as a deliberate flip and pay it off in beat 2 ('It's not what you earn. It's day 1 spending.'), or switch to the permission hook 'You're not bad with money. Your ==payday== is.' (78), which takes the reader's side more clearly.",
+      "Beat 3 repeats beat 2 as a second math beat ('$25 gap, ten broke days'). Merge it into beat 2, or make it the emotional stakes: '10 days of $0. Every month.' Then show 10 empty day boxes instead of the '10 days of $0 from a $25 a day gap' label, which is a chain of math. If you want one big yearly number, use 10 broke days x 12 months = 120 broke days a year. That is a stronger single stake.",
+      "The last beat is a formula ('Money left after bills ÷ 30') and the reel never returns to the hook. Make the final screen a loop: '$45 a day. Day 30 still has $50.' The remember-rule can stay as a small label. Also, $1,400 ÷ 30 is $46.67, so say 'about $45' on screen, not only in the checklist, so nobody checks the math and doubts it.",
+      "The caption CTA 'Send this to the friend who says payday is a fresh start' is the template the playbook says reads like a bot. Name a sharper person: 'the friend who's 'fine' until the 20th'. Or end on a three-word comment prompt: 'What's your daily number?' Don't use a send CTA if the last post used one."
+    ]
+  },
+  "scheduled_at": "2026-12-08T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 27",
+  "beats": [
+    {
+      "line": "Broke by the 20th is a timing problem.",
+      "text": "Broke by the 20th is a ==timing== problem",
+      "label": "day 20",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "left on the ==20th=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Same $1,400. Spend $70 from the 1st, it's gone by the 20th. $45 makes it.",
+      "text": "$70 a day vs $45 a day",
+      "label": "same paycheck",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "spend fast",
+          "value": "$70",
+          "note": "$0 on day 20"
+        },
+        "right": {
+          "label": "spend steady",
+          "value": "$45",
+          "note": "$50 left on day 30"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A $25 gap a day. Ten broke days at the end.",
+      "text": "A $25 gap, ten broke days",
+      "label": "the cost",
+      "visual": {
+        "type": "count",
+        "number": "10 days",
+        "label": "of ==$0== from a $25 a day gap"
+      },
+      "cta": false
+    },
+    {
+      "line": "Take what's left after bills. Divide by 30. Fix the timing.",
+      "text": "Money left after bills ÷ 30",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Your daily number",
+        "items": [
+          "Take what's left after bills",
+          "Divide it by 30",
+          "Round down: about $45"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Broke by the 20th?",
+  "cover_sub": "it's not willpower",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.787
+  }
+}

@@ -1,49 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "Hook 'My savings goal this month is $___.' is a generic fill-in. Open with '$20 a month is $240 a year.'",
-      "'And it's a start' is filler. Use the dry line 'Not huge. Not zero either.'",
-      "Give the number a place to live: a separate savings account you leave alone.",
-      "The 3-word closer 'What's your number?' is good. Make it 'What's your monthly number?'"
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Hook 'Balance $640. Bills due before payday $410.' reads like a bank statement. Lead with the reveal: 'Your $640 balance is really $230.'",
-      "No action. Add 'Open your bank app and subtract your bills due before payday from your balance.'",
-      "No send or save angle. Add a dry send line for the friend who checks their balance and feels rich.",
-      "The math is correct: $640 - $410 = $230, and $230 / 10 = $23 a day."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 8,
-    "pass": false,
-    "notes": [
-      "Hook 'Moving $25 before you see it beats willpower.' is a generic principle. Lead with the result: 'Willpower won't save $1,300. A $25 transfer will.'",
-      "$1,300 has no baseline. Write '$1,300 a year' in the hook line.",
-      "The math and the send line are good. Keep both."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.2,
-    "pass": false,
-    "notes": [
-      "'Say you owe $800 on a card at 29%...' sets up a scenario and never shows what the choice costs. Add the monthly interest: $800 x 29% / 12 = $19.33 vs $300 x 15% / 12 = $3.75.",
-      "No action for today. Add one, like 'Open your card app and check which card has the higher rate.'",
-      "Define the rate in plain words: '29% yearly interest'.",
-      "Cut the long definitions of both methods. Put the dollar gap in the post instead."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7.5,
     "pass": false,
     "notes": [
@@ -3570,6 +3527,54 @@
       "The CTA line 'Send this to whoever says \"it's only $200.\"' doesn't connect to the content, because nobody in the reel said that. Name a real scene instead: 'Send this to the friend who budgets by the month and is broke by the 25th.' Also, if the last beat is a send CTA, don't repeat it in the caption.",
       "Stakes are soft. The $800 gap is shown as $10,400 vs $9,600, which takes a second of subtraction. Make the gap the one big number in beat 3 ('$800 you never budgeted'), and show the two totals small underneath. Also tie it to a feeling: 'That's the month you keep losing track of.'",
       "Beat 2 uses the on-screen flip '$200 x 4 = $800' vs '4.33 weeks'. That's a good visual, but add the 13th-month idea in plain words ('A year has 13 four-week months'). It's the memorable, tag-worthy line and the draft doesn't use it. The 'Broke by week 4' beat 1 is text only. Consider a 4-box week strip with the last box empty to match the hook."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the 'steady' option fails the reel's own promise. $50 a day on $1,400 lasts 28 days, so on a 30 or 31-day month you're still broke on day 28. Change it to $45 a day, which lasts 31 days ($45 x 31 = $1,395). Update the beat 2 line, the versus visual ('lasts the whole month'), the gap ($25 a day) and the caption.",
+      "Hook and body don't match. The hook says 'timing problem', but $70 vs $50 a day is a spending-pace problem, not a timing one. Either say what timing means (the first-week splurge: 'Your first week of pay is the problem') or change the hook to 'Broke by the 20th? Blame week one.' Don't promise one idea and show another.",
+      "Beat 2 voiceover is a number chain: 'Paid on the 1st, $1,400 to spend. $70 a day is gone by day 20. $50 lasts 28.' That is six numbers in about 5 seconds. Cut it to: 'Same $1,400. Spend $70 a day and it's gone on the 20th. Spend $45 and it lasts.' The screen can carry the rest.",
+      "Stakes and talkability are weak. '$20 a day' feels trivial and the 'twist' beat just restates it. Make beat 3 a feeling plus a visual: 'That's $400 you don't have for the last 11 days', with a calendar or bar showing days 21-31 empty. A bolder stance also helps replies: 'You don't overspend on the 20th. You overspend on the 2nd.'",
+      "The ending isn't actionable or shareable. 'Save this for payday' is vague, and the final beat has no visual. Replace it with one action ('Divide your pay by 30. That's your daily number.'), show it as a checklist or count visual, and name who to send it to ('Send it to the friend who's broke by the 20th'). Beat 1 also has no visual, so show a calendar with the 20th crossed out to hold sound-off viewers."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: 'Pay ÷ 30 = daily number' is wrong for this example. The $1,400 is what's left after bills, not pay. On $2,800 pay, ÷30 gives about $93 a day, which would empty the account. Change the line and on-screen text to 'Money left after bills ÷ 30'. Change the checklist item 'Take your pay' to 'Take what's left after bills'.",
+      "Accuracy: the count visual says '11 days left empty after the 20th'. If the money is gone on day 20 of a 30-day month, that's 10 empty days (21st to 30th). Write '10 days ==empty==' or 'Last 10 days: $0'.",
+      "Logic gap: the hook blames 'week one' and beat 3 says 'you overspend on the 2nd'. But the math shows a flat $70 a day all month, not a heavy first week. Either show the early spike (e.g. $70 a day for the first 20 days vs $45 steady) or reframe the hook around the daily number. As it stands, beat 3 is a claim the math didn't prove and reads like a different video. Make the beat 2 line 'Spend $70 a day from the 1st and it's gone by the 20th' so the twist lands.",
+      "Numbers drift from the brief and across beats: the brief says $50 a day, the draft uses $45. $1,400 ÷ 30 is about $47, and the caption says a $25 gap. Pick one pair ($70 vs $45 is fine), then say the stake once in a single number, such as 'a $25 gap, every day' or '$750 a month'. Cut the 'lasts / lasts the whole month' repetition across the versus note and caption.",
+      "Talkability and loop: the last beat is a formula plus a generic send CTA, and the caption repeats it word for word. End on a line that loops to the hook, such as 'Week one decides day 20.' Make the send line more specific: 'Send this to the friend who says payday is a fresh start.' Alternatively, drop the CTA this time and end on the stance, since the caption already says 'Send this to the friend...'. Also trim the beat 2 voice line to fit 10-18 seconds."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Beat 1 never says the setup. 'Broke by the 20th' lands, but the $1,400 only appears in beat 2. Change the beat 1 line to 'Paid on the 1st. Broke by the 20th. Same $1,400.' so the scene and the money show up in one second.",
+      "The hook claims 'timing', but the fix is a daily spending pace. A reader may expect 'get paid later'. Either keep it as a deliberate flip and pay it off in beat 2 ('It's not what you earn. It's day 1 spending.'), or switch to the permission hook 'You're not bad with money. Your ==payday== is.' (78), which takes the reader's side more clearly.",
+      "Beat 3 repeats beat 2 as a second math beat ('$25 gap, ten broke days'). Merge it into beat 2, or make it the emotional stakes: '10 days of $0. Every month.' Then show 10 empty day boxes instead of the '10 days of $0 from a $25 a day gap' label, which is a chain of math. If you want one big yearly number, use 10 broke days x 12 months = 120 broke days a year. That is a stronger single stake.",
+      "The last beat is a formula ('Money left after bills ÷ 30') and the reel never returns to the hook. Make the final screen a loop: '$45 a day. Day 30 still has $50.' The remember-rule can stay as a small label. Also, $1,400 ÷ 30 is $46.67, so say 'about $45' on screen, not only in the checklist, so nobody checks the math and doubts it.",
+      "The caption CTA 'Send this to the friend who says payday is a fresh start' is the template the playbook says reads like a bot. Name a sharper person: 'the friend who's 'fine' until the 20th'. Or end on a three-word comment prompt: 'What's your daily number?' Don't use a send CTA if the last post used one."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 2 voice line: 'It's not what you earn. It's day one spending. $70 is gone by the 20th.' This is muddled. The idea is daily pace, not day-one spending, and '$70 is gone' reads as if $70 total vanished. Rewrite: 'Same paycheck. Spend $70 a day and it's gone by the 20th. Spend $45 and you make it to the 30th.' Say 'pace' or 'timing' so the reel matches the topic.",
+      "The $1,400 only appears in the voice line of beat 1, and the on-screen text never shows it. A sound-off viewer won't know what 'same paycheck' means. Put '$1,400 to spend' on screen in beat 1, e.g. 'Paid on the 1st. $1,400. Broke by the ==20th==.' That is still only one number plus the date.",
+      "Beats 3 and 4 both use the 'count' visual back to back, and beat 1 is text only, so the reel looks flat. Make beat 3 a calendar strip (days 1-20 filled, days 21-30 red 'broke') so the 10 broke days are seen rather than told. Keep the big '$50 left on day 30' count only for the final beat.",
+      "Beat 3's '120 broke days a year' is a stretch. It's 10 x 12 and assumes you repeat the pattern every month. The line 'Ten broke days a month. That's 120 a year.' also has no units on the 120. Pick one number. 'Ten broke days. Every month.' is stronger, and it's the one the viewer feels. Drop the 120, or say '4 months a year' (120 days is about 4 months), which lands harder.",
+      "The takeaway 'Spend about $45 a day' gives the reader no way to get their own number. Make the rule the final beat and the save line: 'Rule: money left / 30 = your daily number.' The caption question is good, but add the rule in the caption so people save it. It also gives a reason to send this to the friend who's broke by the 20th."
     ]
   }
 ]
