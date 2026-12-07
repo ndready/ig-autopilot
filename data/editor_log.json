@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Accuracy: the hook says it 'cost you $23', but slide 5 says you 'lost $17', and the caption says '$17 more'. Both figures only hold if the filler is worthless, and no slide says so. Add one line, e.g. 'If you didn't need the item, that's $17 gone', and make the hook match, e.g. 'Free shipping cost you ==$17== today'. If you keep $23, show the $17 comparison on the very next slide.",
-      "The receipt is missing the comparison that makes the point. Add a second column or row: 'Pay the fee: $12 + $6 = $18' against 'Dodge the fee: $12 + $23 = $35'. The gap is $17. Right now the table shows $35 with no baseline, so a sound-off viewer can't see the loss. Strike out the $23 row as the brief's angle asks.",
-      "The rule is weak and partly wrong. 'Add-on over the fee? Pay the fee' is almost always true, so it tells the reader nothing. It also ignores items they would have bought anyway. Replace it with a saveable rule that has a number, e.g. 'Only add what's already on your list. Otherwise pay the $6.' Then fix checklist item 3 ('Add-on costs more? Pay the fee'), which repeats the rule, and item 2 ('Subtract the fee from the add-on'), which is clumsy. Use: 'Ask: would I buy this at full price?'.",
-      "Stakes are modest. $204 a year rests on an unstated assumption that you do this monthly and buy worthless filler. Say so on the bars slide, e.g. 'Say you pad one cart a month'. Then add a cost anchor, e.g. '$204 is a month of groceries for one'. Slides 4 ($23), 5 ($17) and 7 ($204) also stack three big-number beats. Merge slide 7 into the bars slide and cut one repeated number to tighten the flow.",
-      "Copy and flow. Slide 2 is a text-only 'step' slide that restates the cover. Replace it with a one-line dry joke, e.g. 'Free shipping costs $23. Funny how that works.' Or cut it and move the receipt to slide 2. The CTA's 'Examples, not advice.' reads like a legal tag and is two ideas in one slide. Keep the send line and put the rule in the body: 'Not on your list? Pay the $6.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Accuracy: I checked every calculation and it holds. $12+$23=$35, $12+$6=$18, gap $17, 12x$23=$276, 12x$6=$72, $276-$72=$204. The one problem is the unsupported claim 'That's about a month of groceries' on the bars slide. It has no baseline and may not be true for the reader. Cut it, or replace it with a dry line that needs no claim, such as 'Say it's filler. That's $204 for stuff you didn't need.'",
-      "Redundancy: the same $12/$23/$6/$17 math appears on slides 2, 3, 4, 6 and 8. The last table slide repeats the versus slide almost line for line. Replace slide 8 with something new, such as a rule card ('Add-on under 3x the fee? Skip it') or a 'what $204 buys' slide. Alternatively make slide 8 a pure screenshot rule: 'Fee $6. Filler $23. Pay the fee.'",
-      "Stakes: $17 on its own is trivial, and the $204 only shows up on slide 5. Pull it into the story earlier, for example a cover sub-line like 'The $23 add-on that turns into $204 a year'. The hook can stay at $17, but name the baseline ('if you padded one cart a month') so the yearly figure doesn't read as invented.",
-      "Usefulness: the checklist is for the next checkout, not something to do in 10 minutes today. Add a one-screen action to the CTA or checklist, for example 'Open your last order email and check for an add-on you didn't need.' The CTA also holds two actions (send it, then pay the $6). Keep the send line only, and move 'Not on your list? Pay the $6' into the rule slide. 'Examples, not advice.' reads like a legal tag, so drop it or move it to the caption.",
-      "Hook and checklist wording: 'cost you $17 today' assumes the reader padded a cart today, and it drifted from the brief's $23 (the $17 net is the more accurate figure). Try 'Free shipping can cost you $17 on a $12 cart'. In the checklist, 'Is it already on my list?' and 'Would I pay full price?' have opposite yes/no polarity, so 'No to both?' is confusing. Rewrite them both as yes/no questions that point the same way: 'On my list already?' and 'Would I buy it at full price?', then 'Not both yes? Pay the $6'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Usefulness: there's no action for today. Add an under-10-minute step that names the screen, e.g. 'Open your card app and find the APR. Write it down.' Put it before the send line.",
-      "Final beat has two actions: 'One way is to pay the card first' and 'Send this to the friend...'. Playbook says one action per beat. Cut the 'pay the card first' line, which is also close to advice and skips the emergency-fund tradeoff. Make the rule the on-screen text: 'Card at 24% costs 6x what savings at 4% earns.' Then send.",
-      "Accuracy and clarity: '$200 gap' is unexplained. It's the net cost of owing $1,000 while holding $1,000 saved ($240 - $40). Say so on the count beat: 'Hold both: -$240 + $40 = -$200 a year.' Also change 'about $240' to 'about $240 if you carry it all year' with no payments, because monthly compounding pushes it nearer $268.",
-      "Stakes and hook: the 6x hook has no unit or baseline, and $200 a year is mild. Use the hook the brief already chose, 'Owe $1,000 at 24%, save $1,000 at 4%: ==$200== gap', or write '$1,000 on a card costs $240 a year. In savings it earns $40.' Then add a stakes beat: '$200 a year is $1,000 over 5 years.' Make it clear that's simple math with no change in balance.",
-      "Pacing and consistency: 'Three, two, one.' is filler, so replace it with a line that shows the math, like '24% of $1,000 = $240'. The cover (beat 1) and last beat have no visual, so give beat 1 a split of '-$240' vs '+$40'. The versus values in brackets '[-$240]' and the stray '==' inside the count label should be cleaned up. The chosen hook (6x) also differs from the caption hook (the $200 gap), so make them match."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "Hook: \"Owe $1,000 at 24%, save $1,000 at 4%: $200 gap\" has no unit or baseline, and it's dense for a tired thumb. Write \"Card at 24%, savings at 4%: you lose $200 a year\" so the yearly cost is in the hook and on the cover. Keep the same wording in beat 1 and the caption.",
-      "Accuracy and consistency: the $240 and $268 figures are both correct, but the net is only worked with $240 (-$240 + $40 = -$200). Pick one. Either say \"about $240 a year\" everywhere and drop $268 from the voiceover and caption, or add one beat showing the $268 version nets -$228. Mixing them leaves a sound-off viewer unsure which number is real.",
-      "Usefulness: the action is \"find your APR and write it down\", which doesn't solve anything. Replace it with a rule with a number that the math supports: \"If your card APR is higher than your savings rate, the card costs more than the savings earn.\" Then make the 10-minute action \"Open your card app, find the APR, and compare it to your savings rate.\" Don't tell them to pay off the card, and don't give advice beyond the example.",
-      "Redundancy: beat 1 (split card vs savings) and beat 2 (versus card vs savings) show the same -$240 / +$40 comparison, and beat 3 repeats the -$200 result. Merge beats 1 and 2. Use the freed beat for the missing insight: the $40 you earn doesn't cancel the $240 you pay, because the card rate is 6x higher. Open the loop early (\"the gap is bigger than it looks\") and pay it off in the last beat.",
-      "Clarity and jargon: \"Hold both: minus $240 plus $40\" and \"Simple math, balance unchanged\" are awkward. Write \"Say you carry $1,000 all year and pay nothing. That's $240 out and $40 in.\" and \"$200 a year x 5 years = $1,000, if the balance never changes.\" Define APR in beat 5 the first time it appears, as you already do. The last beat has no visual, so add a simple 6x bar pair (-$240 vs +$40) or a big \"6x\" count so the closing rule isn't text only."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.3,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "The beat 4 checklist wastes its slot. 'Coffee stays $4' is not an action, it's a repeat of the line. Make the three items real steps: 'Open alerts in your bank app', 'Set low-balance at $25', 'Turn off overdraft on your debit card (if you can)'. Last item only if accurate for most US banks. That gives people a save-worthy slide.",
       "Accuracy and overclaim: 'Coffee stays $4' and 'A low-balance alert keeps the coffee at $4' promise too much. An alert warns you, but it doesn't block the charge. Say 'An alert gives you time to move $20 in first.' The caption caveat about fees varying and banks declining is good, so keep it. Also make clear on screen that the $35 only hits if overdraft coverage is on.",
       "Talkability and originality are middling. Overdraft fees are a well-worn tip. Take the reader's side more boldly in the last beat or caption, e.g. 'A $35 fee for being $1 short isn't a mistake, it's their business model.' Close with a stance or 3-word question, e.g. 'Ever paid one?'. The send CTA ('the friend living at three dollars') names a person, which is good, but use it only if the last few posts didn't."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 1 has `visual: null`, so the opening is only text. Give it a picture, such as a split with a crossed-out 'no fun' plan next to a 'plan you quit' tag, or a tiny week counter stalling. The cover beat carries the hook, so it shouldn't be the plainest frame.",
+      "Beats 3 and 4 both say '4 weeks' and both end on 'a plan you keep'. The flip and the count repeat each other and the reel feels padded. Merge them. Beat 3 would be the flip (myth: 'Fun ruins the plan', fact: 'Costs 4 weeks'). Beat 4 would be the rule, with no new number, for example: 'Budget the fun or you'll quit the plan.'",
+      "The math moved from the brief's $60 vs $50+$25 (3 weeks) to $100 spare vs $75 (4 weeks). A $100 weekly surplus is unrealistic for an audience on an ordinary salary trying to save their first $1,000. Use the brief's numbers: '$60 a week: 17 weeks. $50 a week plus $25 fun: 20 weeks.' That gives 3 weeks, matching the topic and a more believable budget.",
+      "Accuracy is shaky on rounding. $1,000 / $75 is 13.3 weeks, shown as 14. That only holds if you say 'done by week 14'. Either add 'about' or 'by week 14' to the line, or switch to numbers that divide cleanly. Make sure the voice line, on-screen text and caption all say the same thing.",
+      "There's no action to take today. Add a last line such as 'Pick your fun number before payday', and put it on screen as the rule. Right now the reel ends on a mood ('a plan you keep') instead of something to do."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Accuracy, the main fix: the comparison isn't like for like. 'Zero fun' means $60 a week out of pocket. The fun version means $75 a week ($50 saved + $25 fun). The 3 weeks only appears because the second person has $15 more to spend. Fix it with one pot. Either '$75 a week: save it all = 14 weeks. Save $50, spend $25 = 20 weeks' (the gap becomes 6 weeks), or keep a $60 pot and show $35 saved + $25 fun = 29 weeks. Then retitle the hook to match the true gap. Don't ship a mismatched pot.",
+      "Invented and inconsistent claim: the twist beat says 'not quitting in week 5' and the caption says 'quit by week 3'. Neither is sourced, and they contradict each other. Cut both. Use a feeling instead: 'A plan with no fun ends around week 5' is still invented, so write 'Most no-fun plans end in a bad weekend.' Keep the dry tone and drop the fake timeline.",
+      "Beat 2 line: '$60 a week, no fun: 17 weeks. $50 plus $25 of fun: 20 weeks.' is a chain of numbers read aloud. Say 'No fun: 17 weeks. Some fun: 20 weeks.' and let the versus visual carry the dollar amounts. Keep one big number on screen per beat.",
+      "Hook: 'not the plan' is abstract, so a tired thumb won't feel seen. Use a named scene plus the number, e.g. 'Your Friday drinks cost you 3 weeks, not the plan.' Or take the reader's side with the permission opener: 'You're allowed $25 of fun while you save.' Hook variant 2 ('A plan with no fun is a plan you'll quit') is the stronger belief-flip.",
+      "Last beat has visual: null and is text only, so the sound-off viewer gets a plain line at the payoff. Give it a visual such as a checklist or count ('Fun number: $25') that loops back to '3 weeks'. Stakes are also low: 3 weeks is a small gap. Frame the cost against quitting ('3 weeks later vs never finishing') in one number, not as a math chain."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The math holds up, but 1,000/75 is 13.3 weeks, so '14 weeks' is rounded up. Write 'about 14 weeks' on the versus card, or switch to a clean pair. $50 a week gives 20 weeks and $100 a week gives 10, and no rounding is needed.",
+      "'Most no-fun plans end in a bad weekend' is an invented claim stated as fact. Replace it with something observable: 'A plan with zero fun lasts until the first birthday dinner.' It's a named scene, not a statistic.",
+      "The core point is 'fun costs a little, quitting costs everything', but 'Fun adds 6 weeks' sounds like a big penalty and works against the argument. Reframe the number as a small weekly price: '$25 a week buys a plan you'll actually finish.' Or lead with the gap in the brief's wording ('costs 3 weeks, not the plan') and make the example match it. The $60 vs $50+$25 version gives 17 vs 20 weeks.",
+      "Shareability is weak because nothing names who to send it to and there's no save rule. Add a short rule on the checklist beat, for example 'Fun number = 1/3 of what you set aside', and use a tag line in the caption: 'Send to the friend who says no fun until the goal.' The caption currently ends on the stock CTA only.",
+      "The loop back to the hook is missing. The last beat 'Six weeks late beats never' doesn't return to 'a plan you'll quit'. End on a line like 'The plan you keep wins', with the on-screen text mirroring the opener. Also give beat 1 a visual, such as a crossed-out budget card or a '$0 fun' tag, instead of text alone, and shorten the flip card's fact line ('It adds 6 weeks. Quitting means no $1,000.') so it reads in under 2 seconds."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy, the main problem: the comparison isn't fair. The zero-fun plan sets aside $60 a week, but the fun plan sets aside $75 ($50 saved + $25 fun). A viewer who checks will see the two plans don't cost the same, and the checklist slide then says $75 set aside, which contradicts the $60 in beat 2. Fix: put both plans on the same $60 budget. Zero fun is $60 saved, about 17 weeks. Fun plan is $50 saved + $10 fun, 20 weeks. Then 'costs you 3 weeks' is true. Update the hook, caption and checklist to '$10 of fun' to match. If you'd rather keep $25 of fun, use $75 for both plans and say the cost is about 6 weeks (14 vs 20), which also makes the stakes bigger.",
+      "Beat 2 line 'Save $60 with no fun, about 17 weeks. Save $50 plus $25 fun, 20 weeks.' is a chain of four numbers read aloud. Cut it to 'Same $60 a week. One plan has $10 of fun.' and let the versus visual carry '17 weeks' vs '20 weeks'. Also drop 'about' from the on-screen value and write '17 weeks'.",
+      "Stakes are weak: 3 weeks reads as trivial. Lead with the payoff, not the delay: 'Three weeks is the price of a plan you actually finish.' Or show the other side in one number: 'Quit in week 6 and you save $360, not $1,000.' That makes the no-fun plan the expensive one and gives the myth flip a real punch.",
+      "Rule on the last beat, 'fun = 1/3 of what you set aside', is arbitrary and the checklist title is too long for a sound-off screen. Replace it with a simpler saveable rule such as 'Pick a fun number first. Save the rest.' Keep the checklist items to 3 short lines. Beat 3's flip fact ('$25 a week buys a plan you'll finish') repeats its on-screen text, so make the fact something new: 'Plans with room in them get finished.'",
+      "Caption and ending: 'Send this to the friend who says no fun until the goal' is fine for a send CTA, but it's the playbook's overused template, so use it only if the last post didn't. Better to end on a stance people can argue with: 'A budget with no fun isn't discipline. It's a countdown to quitting.' Beat 1's label 'sound familiar?' is generic. Replace it with something dry like 'week 3, every time'. There's also no follow line, so consider 'Follow for one money page a day' on the last beat."
     ]
   }
 ]

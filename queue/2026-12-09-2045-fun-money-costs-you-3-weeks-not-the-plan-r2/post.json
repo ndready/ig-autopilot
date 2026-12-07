@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-09",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "myth",
+  "hook_formula": 22,
+  "topic": "Fun money costs you 3 weeks, not the plan",
+  "angle": "Save $60 a week with zero fun: $1,000 in 17 weeks. Save $50 plus $25 fun: 20 weeks. Three weeks buys a plan you actually keep. Myth flip, 'fun money ruins everything'. | lead with: $25 a week of fun costs 3 weeks, not the plan | lead with: $25 a week of fun costs 3 weeks, not the plan | lead with: $25 a week of fun costs 3 weeks, not the plan",
+  "hook": "A plan with no fun is a plan you'll ==quit==",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A plan with no fun is a plan you'll ==quit==",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed ==$25== of fun while you save",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"Fun money ruins savings.\" It adds ==6 weeks==",
+      "score": 74
+    },
+    {
+      "formula": 18,
+      "text": "Your Friday drinks cost you ==6 weeks==, not the plan",
+      "score": 76
+    },
+    {
+      "formula": 2,
+      "text": "Stop cutting all the ==fun== if you want to finish",
+      "score": 71
+    }
+  ],
+  "caption": "A plan with no fun is a plan you'll quit.\nExample: with $75 a week, saving all of it gets you to $1,000 in 14 weeks. Save $50 and spend $25 on fun, and it's 20 weeks. Six weeks buys a plan you'll actually finish.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.1,
+    "hook_words": 10,
+    "numbers": 2,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The math holds up, but 1,000/75 is 13.3 weeks, so '14 weeks' is rounded up. Write 'about 14 weeks' on the versus card, or switch to a clean pair. $50 a week gives 20 weeks and $100 a week gives 10, and no rounding is needed.",
+      "'Most no-fun plans end in a bad weekend' is an invented claim stated as fact. Replace it with something observable: 'A plan with zero fun lasts until the first birthday dinner.' It's a named scene, not a statistic.",
+      "The core point is 'fun costs a little, quitting costs everything', but 'Fun adds 6 weeks' sounds like a big penalty and works against the argument. Reframe the number as a small weekly price: '$25 a week buys a plan you'll actually finish.' Or lead with the gap in the brief's wording ('costs 3 weeks, not the plan') and make the example match it. The $60 vs $50+$25 version gives 17 vs 20 weeks.",
+      "Shareability is weak because nothing names who to send it to and there's no save rule. Add a short rule on the checklist beat, for example 'Fun number = 1/3 of what you set aside', and use a tag line in the caption: 'Send to the friend who says no fun until the goal.' The caption currently ends on the stock CTA only.",
+      "The loop back to the hook is missing. The last beat 'Six weeks late beats never' doesn't return to 'a plan you'll quit'. End on a line like 'The plan you keep wins', with the on-screen text mirroring the opener. Also give beat 1 a visual, such as a crossed-out budget card or a '$0 fun' tag, instead of text alone, and shorten the flip card's fact line ('It adds 6 weeks. Quitting means no $1,000.') so it reads in under 2 seconds."
+    ]
+  },
+  "scheduled_at": "2026-12-09T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 38",
+  "beats": [
+    {
+      "line": "A plan with no fun is a plan you'll quit.",
+      "text": "A plan with no fun is a plan you'll ==quit==",
+      "label": "the myth",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "No fun: 14 weeks. Some fun: 20 weeks.",
+      "text": "Same $75, two plans",
+      "label": "same $75 a week",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "save it all",
+          "value": "14 weeks",
+          "note": "$75 a week saved"
+        },
+        "right": {
+          "label": "$25 of fun",
+          "value": "20 weeks",
+          "note": "$50 saved, $25 fun"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Fun adds six weeks. Most no-fun plans end in a bad weekend.",
+      "text": "Fun adds ==6 weeks==",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "Fun money ruins the plan",
+        "fact": "It adds 6 weeks. Quitting means no $1,000.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Six weeks late beats never. Pick your fun number before payday.",
+      "text": "Six weeks late beats ==never==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before payday",
+        "items": [
+          "Pick a fun number: $25",
+          "Save the rest: $50",
+          "Finish in 20 weeks"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "A plan with no fun is a plan you'll ==quit==",
+  "cover_sub": "",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.264
+  }
+}
