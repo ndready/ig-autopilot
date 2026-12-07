@@ -1,53 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Hook \"Bills under 50%. Then $840 is yours.\" gives $840 with no baseline, which the playbook says to stop. Name the paycheck in the hook: \"Bills under 50% of $2,800 leaves $840 that's yours.\" That's still 10 words or fewer if you cut \"Then\". The brief's hook, \"the one-page split of a $2,800 paycheck\", is also a title and not a hook.",
-      "The angle says 20% is \"future you and debt\", but the draft drops debt completely. The pillar is debt_basics, so add one line in beat 2 or 4: \"$560 is savings and debt payments. Card minimums come out of it first.\" Without that, beat 4's \"$560 clears your first $1,000 in two months\" is wrong for anyone who has debt.",
-      "Beat 4's action is \"set a $560 auto-transfer\", which only fits someone with exactly $2,800 take-home. Write \"20% of your take-home. On $2,800, that's $560.\" The on-screen text can stay \"Set a 20% auto-transfer ($560)\". Then the action works for every viewer, not just the example.",
-      "Beat 5 (the twist) comes after the do-this-tonight action and adds a second action: \"Trim $300 over time.\" \"Over time\" is vague and breaks the one-action-per-beat rule. Either move the twist before beat 4, or make it specific: \"Bills at $1,700? Cut $300 by March, or bank 20% anyway and fix bills later.\" Better still, cut the second action and keep it as a one-line caption note.",
-      "This is the 100th 50/30/20 post, so originality is low. Add a fresher angle or stake, e.g. \"$840 is $28 a day to spend on purpose\" ($840 / 30), or the yearly gap between a 61% bill load and a 50% one ($300 x 12 = $3,600 a year). Put that $3,600 in the hook or beat 5 so the stakes feel bigger than $300."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Hook and beat 1: \"Bills under 50% of $2,800 leaves $840 that's yours.\" is logically wrong. Bills under 50% leaves MORE than $1,400 for everything else. The $840 is the 30% slice, not what's left after bills. It's also a grammar mismatch (\"bills ... leaves\"). Rewrite: \"On $2,800, bills get $1,400. Here's the rest of the page.\" Or: \"$2,800 paycheck: $1,400 bills, $840 yours, $560 future you.\" Keep the number-first style, and make sure the hook doesn't contradict beat 2.",
-      "Beat 4 (twist) never shows where the $300 comes from, and the stakes are buried. Show the math: \"$1,700 bills - $1,400 = $300 over. $300 x 12 = $3,600 a year.\" Then say it comes out of your $840, leaving $540. Without that line the $3,600 floats free. Moving \"$3,600 a year\" into the hook or a bigger on-screen number would raise the stakes. Put the $540 on the versus card too.",
-      "Beat 5 and caption contradict the split. The split says $560 covers savings AND debt, and beat 2 says card minimums come first. Yet beat 5 sends the full 20% ($560) to a savings account, leaving nothing for the minimums. The caption's \"If your bills run high, still bank the 20% and fix bills later\" doesn't add up either: $1,700 + $560 leaves only $540 for you, not $840. It also drifts toward advice. Cut that sentence. Make the action: \"Auto-transfer $560 on payday after card minimums\", or pick a smaller number and name it.",
-      "Beat 5 stacks three checklist items under one action, and \"20% of take-home\" asks the reader to do math. Make it one beat, one action: \"Open your bank app. Set a $560 auto-transfer for payday.\" The checklist can stay, but cut it to two items. Define \"take-home\" once, in plain words (\"the pay that hits your account\").",
-      "Originality and visuals: 50/30/20 is the generic version of this tip, and the $28-a-day line is the only fresh angle. Lead with it, or make the $1,700 bills case the main story, since that's what most readers actually have. The split card is used in beats 2 and 6, and beat 2's on-screen text \"Three lines. That's the split.\" carries no number. Change beat 6 to a table or receipt card, and change beat 2's text to \"$1,400 / $840 / $560\"."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Accuracy: the CTA says 'Aim for $0 left by your deadline.' That contradicts your own example, where a $680 carryover means you only lose the amount above $680. Replace it with a rule that has a number: 'Rule: leave no more than your carryover limit. No carryover means $0.' Keep 'Examples, not advice.'",
-      "Accuracy and clarity: 'carryover' is never defined, and FSA is never spelled out. In slide 2, write 'FSA (flexible spending account) is pre-tax paycheck money for health costs. Some plans let you carry over a set amount, like $680. Anything above that is gone.' Also add a short line that some plans offer a grace period instead of a carryover, so 'ask HR' is complete. Slide 7 could read 'Ask HR: carryover or grace period?'",
-      "Repetition: the same $900/$680/$220 appears on slides 3, 4, 5, 6 and 8, so the middle of the deck is five versions of one fact. Cut slide 6 (the split), which duplicates the bars and the math. Use that slot for something new, like a 'spend $220 on things you'd buy anyway' slide: 'Contacts, copays, sunscreen, a first-aid kit'. That is the payoff slide the arc is missing.",
-      "Hook and stakes: the hook leads with the smaller number ($220) and assumes everyone's plan year ends Dec 31. Playbook says to state the assumption and the baseline. Try 'No carryover? Your FSA could lose $900 on Dec 31.' Keep the $220 case for the math slide. Alternatively 'If your plan year ends Dec 31, $900 left can vanish.' Put the 'plan year ends Dec 31' condition in the cover sub as well.",
-      "Visual and layout: bars, split and table all show the same two-number comparison, and the table has no new information. Merge the table into one 'screenshot this' rule card: 'Left on Dec 31 minus carryover limit = lost'. Show it as a math layout with the $900 - $680 = $220 line highlighted, and drop the bracketed [+$900] / [-$680] markup unless the renderer needs it. Slide 5 reads '+$900' then '-$680', which looks like net money movement, not what's left."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Slide 5 (big number) shows '$220 to spend on things you'd buy anyway'. $220 is only the loss in the $680-carryover case. With no carryover the exposure is $900, and the cover leads with $900. Make the number match the story: '$900 / left to use by Dec 31 if you have no carryover', or show '$220 / over your carryover limit'. Don't mix them.",
-      "The rule 'Left minus limit = lost' is wrong when the balance is under the limit. $400 left with a $680 limit loses $0, not -$280. Rewrite it as 'Lost = what's left above your limit (never below $0)'. Add a row such as 'Left $400, limit $680: lost $0' so the rule holds up as a screenshot.",
-      "Slide 4 says 'grace period: extra weeks'. That's vague, and the playbook says to cut vague words. Write 'up to 2.5 months to spend it'. Add that employers usually offer one option or the other, or neither, so the reader knows to ask HR which applies. Also note that '$680' is a 2026 IRS maximum and plans can set a lower limit. Add a short note like 'Your plan's limit may be lower'.",
-      "Slides 3 and 7 repeat the same $900 / $220 / $900 math as bars and then as a table. Replace one of them. Slide 7 could instead be a quick 'what's your case?' split with three scenarios: no carryover, a carryover limit, a grace period. Each would get a one-line result, so the deck has less repetition and more variety.",
-      "Slide 2 is mostly a definition in small text, with a weak title ('Your FSA doesn't do \"later\"'). Move the one-line FSA definition up to the cover sub or shorten it to 'FSA = pre-tax health money from your paycheck'. Give the slide a stakes line instead, such as 'Unspent on Dec 31 can mean gone for good'. The caption also lacks the 'Follow for one money page a day' line and the dry-humour beat the voice calls for."
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 6.9,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "The 'not new math' step says 'It's 50/30/20 with one change', and the label says the same. This is the 100th 50/30/20 post. The fresh angle is 'fun money gets a name and a number'. Lead with that: 'Most budgets call this leftovers. Call it yours.' Then mention 50/30/20 in one clause.",
       "Two splits (slides 5 and 7) plus the table all read as lists of numbers, with a lot of $ on screen. Cut the dinners/treats/concert split, or turn it into a 4-item mini receipt with one punchy line like 'Target runs $150, no apology'. The table rows show '[+$600]' with brackets, so check how the renderer draws that. If the brackets are literal, drop them and write '$600'.",
       "The caption ends on 'What's your number?', which is unclear. Use 'What's your 30%?' or 'Your yours-number?' so it can be answered in 3 words. Add 'Follow for one money page a day' as the last line, since there's no offer and the goal is traffic. The 'Send this to the friend who says sorry at Target' CTA slide is good and names who, so keep it."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Slides 7 and 8 repeat each other. The checklist (reminder 2 days before, cancel same day, screenshot) and the 'The free trial plan' table hold the same three items. Cut the table. Use the slot for one new proof point, such as a big_number slide: '3 trials forgotten = $468 a year' (3 x $155.88 = $467.64, so say 'about $468').",
+      "The cover is a feeling with no number, so the strongest stake ($156) doesn't appear until slide 3. Either give the cover a 3-5 word tension line instead of 'Even the $12.99 one you forgot about.' or put the number in the sub: 'A forgotten $12.99 trial costs $156 a year.' The cover would then read feeling first, number second.",
+      "Slide 8's total row '[+$156] kept' is fuzzy. It reads as if you gain $156 rather than avoid a charge. Write 'One trial cancelled = $156 not spent', or use 'stays in your pocket'. Make that its own line, not a green plus.",
+      "Slide 2 says 'Day 7 lands in the middle of work.' That states a 7-day trial as fact, but trial lengths vary, and 'you don't notice' is flat. Write: 'The trial ends on a random Tuesday. The charge hits quietly, and you don't open the app.' It's more vivid and doesn't assume 7 days.",
+      "The CTA body 'Examples, not advice.' is a weak disclaimer and wastes the save moment. The send line is good and specific, so keep it as the title. Change the body to 'Save this for your next free trial.' so the post asks for both a send and a save."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy: the table says '3 forgotten trials: about [-$468]' but '2 forgotten trials: [-$312]' has no 'about'. Both are rounded (311.76 and 467.64). Use the same style on both rows, e.g. '~$312' and '~$468', or drop 'about'. The math slide also shows '$155.88' in the body and '$156' in the line below it. Keep that, but say 'about $156' once so it reads as a deliberate round-off.",
+      "Versus slide: 'Day 1 $0 vs month 6 $78' adds a second number ($78) that the cover, big-number slide, caption and table never use. It dilutes the one number that matters ($156) and turns a 'forgot' story into a half-year story. Either use a compare with bars that lands on $156 (day 1 $0 vs month 12 $156), or swap this slide for something about the feeling, like 'Trial ends Tuesday. You're at work.'",
+      "The cover permission hook ('You're not careless. Free trials bet you'll forget.') takes the reader's side and is easy to read, which fits the playbook. But the brief's own line, 'A free trial is a $156 bill with a delay', is the more original and quotable idea. It is buried as a hook option and only appears in the title, so it never shows up on a slide. Put it on the big-number slide, e.g. number '$156' with the title 'a free trial is a bill with a delay'. That gives the carousel a fresher angle than 'cancel your subscriptions'.",
+      "Ending: two asks stack up, 'Send this to the friend who says...' plus 'Save this for your next free trial. Examples, not advice.' Pick one. The checklist is the save slide, so make the CTA only the send line and move 'Examples, not advice' to the caption, or cut it. The table with the 'screenshot this' kicker also competes with the checklist as the save slide. Fold the 'one cancelled = $156 not spent' payoff into the CTA or the big-number slide and drop the table. That also fixes the arc, since the table repeats the $156 for the third time (cover sub, big number, math, table).",
+      "Slide 2 body ('You signed up Sunday night for one show. The trial ends on a random Tuesday. The charge hits quietly, and you don't open the app.') runs about 26 words, which is heavy for a sound-off swipe. Cut to something like 'Sunday you sign up. Tuesday it ends. You never open the app.' Also swap the cover sub for a short tension line ('it's built to be forgotten') instead of repeating $156, as the playbook suggests. The stakes also stay modest at $156, so after the big number, add the one yearly gut-punch, e.g. 'That's 3 months of a streaming plan for something you never opened.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Slides 6 and 7 are the same content twice. The checklist (reminder, cancel, screenshot) is repeated as a table. Cut the table, or turn it into the payoff slide: 'Charge dodged: $155.88 a year'. Right now the second pass adds nothing and makes the deck feel padded.",
+      "$156 appears on slides 3, 4 and 5. The bars slide ('Day 1 $0 vs Month 12 $156') is a trivial comparison and the math slide repeats it. Replace the bars with something that shows a different idea, such as '$12.99 a month vs $156 a year, for an app you opened once'. Alternatively, drop the bars and keep the big number plus the math.",
+      "Slide 2 has a timeline inconsistency: 'Sunday you sign up' and 'Trial ends Tuesday' makes a 2-day trial. Most trials run 7 or 30 days, and the reminder rule says '2 days before'. Write 'Trial ends Tuesday. You're at work.' with the body 'You signed up a week ago. Forgot it by Wednesday.' Also keep the Sunday-night idea out of any hook alternatives, because a free trial doesn't bill while it's running.",
+      "Stakes are modest: a single $12.99 charge is a $156 year. Lead the stakes slide with the felt version ('$156 for an app you never opened'). If you want a bigger number, add an example like three forgotten trials, clearly labeled as an example, rather than a repeated $156.",
+      "The CTA is a good named-friend send line, but the body 'Examples, not advice.' is dead space. Replace it with 'Follow for one money page a day' (the account's cta_line). The caption also just repeats the cover; end it with a 3-word comment question like 'Which app got you?' so people have something to reply to."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Slide 3 says \"an app you never ==opened==\", slide 4 says \"opened once\", and the cover and slide 2 are about forgetting to cancel. Pick one story. Use \"an app you forgot about\" on slide 3 and \"a year, forgotten\" on slide 4, so the hook, body and caption all describe the same mistake.",
+      "The $156 figure appears on slides 3, 4 and 7, and again in the caption. Slide 7 (the table) repeats the checklist and the versus slide, so it adds nothing new. Cut it, or swap it for a slide that raises the stakes, such as 'Most people run 3 trials a year: $467'. The save slide should be the checklist, not a recap table.",
+      "The stakes are modest. $156 is a number people shrug at, and the stronger $467.64 sits mid-deck on a dense math slide. Move the 3-trial total into a big_number slide: '$468 a year. Three forgotten trials.' Keep the one-line math as support. The cover could pair it with the feeling: 'Three forgotten trials cost $468 a year.'",
+      "The cover sub \"that's the business model\" is a flat claim about how companies work, and nothing in the deck backs it up. Soften it to a tension line like 'they count on your Tuesday', or tie it to the reader: 'you're not the problem'. This also helps originality. The angle is the familiar 'free trials are traps' tip, so the fresh part has to be the reminder system and the 'bill with a delay' line. That line is your best phrase and currently only appears in the unused hooks.",
+      "The CTA 'Send this to the friend who says \"I'll cancel it later\"' is a good, specific send prompt, but check that the last post didn't use a send CTA as well. The caption ending 'Which app got you?' is fine, but 'Which app?' or 'Your worst trial?' is easier to answer in 3 words. The slide 2 body is also slightly muddled. Try 'Signed up Friday. Forgot by Monday. Charged Tuesday.' to make the timeline obvious at a glance."
     ]
   }
 ]

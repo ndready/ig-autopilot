@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-10",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "checklist",
+  "hook_formula": "Permission (not your fault)",
+  "topic": "A free trial is a $156 bill with a delay",
+  "angle": "$12.99 a month forgotten = $156 a year ($155.88). Checklist: set a phone reminder 2 days before every trial ends, cancel the same day, screenshot the confirmation. | lead with: A forgotten $12.99 free trial is $156 a year | lead with: A forgotten $12.99 free trial is $156 a year | lead with: A forgotten $12.99 free trial is $156 a year",
+  "hook": "You're not careless. Free trials bet you'll ==forget==.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r3",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Permission (not your fault)",
+      "text": "You're not careless. Free trials bet you'll ==forget==.",
+      "score": 88
+    },
+    {
+      "formula": "Named scene",
+      "text": "The app you opened once is ==still== billing you.",
+      "score": 82
+    },
+    {
+      "formula": "Belief flip with one number",
+      "text": "A free trial is a ==$156== bill with a delay.",
+      "score": 76
+    },
+    {
+      "formula": "Identity call-out",
+      "text": "If you've ever forgotten to cancel, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": "Contrarian flip",
+      "text": "Free trial isn't the deal. The ==reminder== is.",
+      "score": 64
+    }
+  ],
+  "caption": "You're not careless. Free trials bet you'll forget.\nA forgotten $12.99 trial is about $156 a year. A phone reminder 2 days before it ends is the whole fix.\nWhich app got you?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.1,
+    "hook_words": 8,
+    "numbers": 16,
+    "humanizer": 100,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 3 says \"an app you never ==opened==\", slide 4 says \"opened once\", and the cover and slide 2 are about forgetting to cancel. Pick one story. Use \"an app you forgot about\" on slide 3 and \"a year, forgotten\" on slide 4, so the hook, body and caption all describe the same mistake.",
+      "The $156 figure appears on slides 3, 4 and 7, and again in the caption. Slide 7 (the table) repeats the checklist and the versus slide, so it adds nothing new. Cut it, or swap it for a slide that raises the stakes, such as 'Most people run 3 trials a year: $467'. The save slide should be the checklist, not a recap table.",
+      "The stakes are modest. $156 is a number people shrug at, and the stronger $467.64 sits mid-deck on a dense math slide. Move the 3-trial total into a big_number slide: '$468 a year. Three forgotten trials.' Keep the one-line math as support. The cover could pair it with the feeling: 'Three forgotten trials cost $468 a year.'",
+      "The cover sub \"that's the business model\" is a flat claim about how companies work, and nothing in the deck backs it up. Soften it to a tension line like 'they count on your Tuesday', or tie it to the reader: 'you're not the problem'. This also helps originality. The angle is the familiar 'free trials are traps' tip, so the fresh part has to be the reminder system and the 'bill with a delay' line. That line is your best phrase and currently only appears in the unused hooks.",
+      "The CTA 'Send this to the friend who says \"I'll cancel it later\"' is a good, specific send prompt, but check that the last post didn't use a send CTA as well. The caption ending 'Which app got you?' is fine, but 'Which app?' or 'Your worst trial?' is easier to answer in 3 words. The slide 2 body is also slightly muddled. Try 'Signed up Friday. Forgot by Monday. Charged Tuesday.' to make the timeline obvious at a glance."
+    ]
+  },
+  "scheduled_at": "2026-12-10T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 40",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You're not careless. Free trials bet you'll ==forget==.",
+      "sub": "that's the business model",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Trial ends ==Tuesday==. You're at work.",
+      "body": "You signed up last week. By Wednesday, you'd forgotten.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$156",
+      "title": "a year for an app you never ==opened=="
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "what you see",
+        "value": "$12.99",
+        "note": "a month, easy to ignore"
+      },
+      "right": {
+        "label": "what you pay",
+        "value": "$156",
+        "note": "a year, opened once"
+      }
+    },
+    {
+      "template": "step",
+      "label": "example: 3 trials",
+      "title": "Forget three and it adds up",
+      "body": "Same $12.99 each, three apps, one year.",
+      "math": [
+        "3 trials x [-$12.99] a month",
+        "x 12 months",
+        "= [-$467.64] a year"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this for every trial",
+      "items": [
+        "Reminder 2 days before it ends",
+        "Cancel the same day",
+        "Screenshot the confirmation"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "What one reminder saves you",
+      "rows": [
+        [
+          "Free trial, day 1",
+          "$0"
+        ],
+        [
+          "Forgotten for 12 months",
+          "[-$155.88]"
+        ],
+        [
+          "Reminder, then cancel",
+          "$0"
+        ]
+      ],
+      "total": [
+        "Charge dodged",
+        "[+$155.88]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says 'I'll cancel it later'",
+      "body": "Follow for one money page a day"
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about free trials. A forgotten $12.99 monthly trial charge costs about $156 a year, and three forgotten trials would cost about $468 as an example. The routine: set a phone reminder 2 days before the trial ends, cancel the same day, and screenshot the confirmation to dodge $155.88 a year.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T12:00:00-05:00",
+    "status": "queued"
+  }
+}
