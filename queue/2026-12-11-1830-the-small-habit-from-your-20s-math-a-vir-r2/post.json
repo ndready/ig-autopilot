@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "The 'small habit from your 20s' math. A viral Reddit thread has people",
+  "angle": "A commenter put eating out 2-3 times a week at about $400 a month, almost $5k a year (source). Cutting just a quarter of that is $100 a month, or $1,200 a year (my math). That is your first $1,000 with no spreadsheet, and you still get to eat out. | lead with: Eating out at $400 a month is almost $5,000 a year | lead with: Eating out at $400 a month is $4,800 a year | lead with: Eating out at $400 a month is $4,800 a year",
+  "hook": "The dinner you won't miss costs ==$1,200==",
+  "source": "weekly-research",
+  "why_now": "The thread was posted around Thanksgiving and is being covered as it spreads. It matches the audience's guilt-about-spending pain.",
+  "variant": "r2",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "The dinner you won't miss costs ==$1,200==",
+      "score": 80
+    },
+    {
+      "formula": 13,
+      "text": "$0 to ==$1,000== in 10 months, still eating out",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "$400 vs $300 dining out: the ==yearly== math",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to eat out and still save ==$1,000==",
+      "score": 64
+    },
+    {
+      "formula": 2,
+      "text": "Stop quitting takeout. Plan for ==a quarter== less",
+      "score": 62
+    }
+  ],
+  "caption": "The dinner you won't miss costs $1,200 a year.\nOne Reddit commenter put eating out at $400 a month. Plan for a quarter less and that's $100 a month, $1,200 a year (my math). Your first $1,000 lands in month 10.\nSend this to the friend who eats out three times a week.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 7,
+    "numbers": 13,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'The dinner you won't miss costs ==$1,200==' is muddled. The $1,200 is what you save, not what the dinner costs, and it appears before the reader has any baseline. The playbook says to lead with the yearly cost and its baseline. Write 'Eating out at $400 a month is $4,800 a year' as the cover and beat 1 text, with $4,800 highlighted. Hold $1,200 for the payoff.",
+      "Beat 1 line: 'The dinner you won't miss costs $1,200 a year. One Reddit commenter put eating out at $400 a month.' It gives the answer, then the setup. Reverse it: 'One Reddit commenter put eating out at $400 a month. That's $4,800 a year.' Then open the loop: 'Cut a quarter and see what happens.' Beat 1 and the final beat also have no visual. Give beat 1 a big $4,800 count and the last beat a single $1,200 count or a receipt.",
+      "Redundancy: beats 2, 3 and 4 all land on $1,200 (versus, count, growth). Beat 3 ('$100 a month is $1,200') repeats what beat 2's text already says. Fold the gap into beat 2 and use the freed beat for something concrete. For example, if $400 covers about 10 meals, that's roughly $40 each, so a quarter less is 2 or 3 meals a month. That makes 'a quarter less' tangible. Label it as an assumption so it isn't read as the commenter's figure.",
+      "Beat 4 is labeled 'the twist' but it isn't one. It's just the payoff, and 'No interest needed' is a small jargon bump. Rename the label 'month 10' and change the line to 'Just $100 a month, no interest, gets you $1,000 by month 10.' Cutting the extra sentence also keeps it to one idea per beat.",
+      "Shareability: the send line names a friend, but the reason is thin. Try 'Send this to the friend who says eating out is why they're broke' or 'who feels guilty every time they order in.' That fits the guilt pain. Keep the line 'dinner stays' because it gives permission. Also make sure the caption keeps 'one Reddit commenter' and '(my math)' so the sourced figure and your own math stay clearly separate."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "ink",
+  "page": "page 48",
+  "beats": [
+    {
+      "line": "The dinner you won't miss costs $1,200 a year. One Reddit commenter put eating out at $400 a month.",
+      "text": "The dinner you won't miss costs ==$1,200==",
+      "label": "the setup",
+      "cta": false
+    },
+    {
+      "line": "That's $4,800 a year. Plan for a quarter less and it's $300 a month, $3,600 a year.",
+      "text": "A quarter less, ==$1,200== back",
+      "label": "this or that",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "as is",
+          "value": "$4,800",
+          "note": "$400 a month"
+        },
+        "right": {
+          "label": "a quarter less",
+          "value": "$3,600",
+          "note": "$300 a month"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "The gap is $100 a month. Over 12 months, that's $1,200.",
+      "text": "$100 a month is $1,200",
+      "label": "my math",
+      "visual": {
+        "type": "count",
+        "number": "$1,200",
+        "label": "a year from ==$100== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Set that $100 aside each month. No interest needed. You hit $1,000 in month 10.",
+      "text": "Month 10: $1,000",
+      "label": "the twist",
+      "visual": {
+        "type": "growth",
+        "title": "$100 a month, ==no interest==",
+        "items": [
+          [
+            "Mo 1",
+            "$100"
+          ],
+          [
+            "Mo 4",
+            "$400"
+          ],
+          [
+            "Mo 7",
+            "$700"
+          ],
+          [
+            "Mo 10",
+            "$1,000"
+          ],
+          [
+            "Mo 12",
+            "$1,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid monthly? Open your bank app and set a $100 transfer for payday.",
+      "text": "Set a $100 transfer",
+      "label": "payday move",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this on payday",
+        "items": [
+          "Open your bank app",
+          "Set a $100 transfer",
+          "Pick payday as the date"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $1,200 a year, and dinner stays. Send this to the friend who eats out three times a week.",
+      "text": "==$1,200== a year, dinner stays",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "The dinner you won't miss costs ==$1,200==",
+  "cover_sub": "the math in 30 seconds",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 37.816
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}

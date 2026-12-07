@@ -18,3 +18,20 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-11-1000-400-a-month-on-takeout-is-4-800-a-year-c-r2 (carousel, editor 7.6, hook #real_cost (yearly stakes) score 91, grade 4.1, gate pass)
+[autopilot] keeper: replaced 2026-12-11-1000-a-3-raise-vs-3-8-price-growth-r1 (editor 6.7 < 7.0) -> 2026-12-11-1000-400-a-month-on-takeout-is-4-800-a-year-c-r2
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ["Hook is too close to a recent post ('Eating out: $400 a month, ==$173== more a year'). Find a fresh angle and fresh words."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Hook: 'The dinner you won't miss costs ==$1,200==' is muddled. The $1,200 is what you save, not what the dinner costs, and it appears before the reader has any baseline. The playbook says to lead with the yearly cost and its baseline. Write 'Eating out at $400 a month is $4,800 a year' as the cover and beat 1 text, with $4,800 highlighted. Hold $1,200 for the payoff.", "Beat 1 line: 'The dinner you won't miss costs $1,200 a year. One Reddit commenter put eating out at $400 a month.' It gives the answer, then the setup. Reverse it: 'One Reddit commenter put eating out at $400 a month. That's $4,800 a year.' Then open the loop: 'Cut a quarter and see what happens.' Beat 1 and the final beat also have no visual. Give beat 1 a big $4,800 count and the last beat a single $1,200 count or a receipt."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Hook: 'The dinner you won't miss costs ==$1,200==' is muddled. The $1,200 is what you save, not what the dinner costs, and it appears before the reader has any baseline. The playbook says to lead with the yearly cost and its baseline. Write 'Eating out at $400 a month is $4,800 a year' as the cover and beat 1 text, with $4,800 highlighted. Hold $1,200 for the payoff.", "Beat 1 line: 'The dinner you won't miss costs $1,200 a year. One Reddit commenter put eating out at $400 a month.' It gives the answer, then the setup. Reverse it: 'One Reddit commenter put eating out at $400 a month. That's $4,800 a year.' Then open the loop: 'Cut a quarter and see what happens.' Beat 1 and the final beat also have no visual. Give beat 1 a big $4,800 count and the last beat a single $1,200 count or a receipt."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Hook: 'The dinner you won't miss costs ==$1,200==' is muddled. The $1,200 is what you save, not what the dinner costs, and it appears before the reader has any baseline. The playbook says to lead with the yearly cost and its baseline. Write 'Eating out at $400 a month is $4,800 a year' as the cover and beat 1 text, with $4,800 highlighted. Hold $1,200 for the payoff.", "Beat 1 line: 'The dinner you won't miss costs $1,200 a year. One Reddit commenter put eating out at $400 a month.' It gives the answer, then the setup. Reverse it: 'One Reddit commenter put eating out at $400 a month. That's $4,800 a year.' Then open the loop: 'Cut a quarter and see what happens.' Beat 1 and the final beat also have no visual. Give beat 1 a big $4,800 count and the last beat a single $1,200 count or a receipt."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[0;93m2026-12-07 05:13:16.966968573 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 6 lines, 37.8s
