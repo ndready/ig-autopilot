@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-09",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "What your first $1,000 actually covers",
+  "angle": "Receipt of a bad month: car repair $400 + vet visit $350 + phone screen $250 = $1,000. Makes the goal feel real, not boring. Send to the friend with no emergency fund. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "One bad month costs ==$1,000==. Here's the receipt.",
+  "source": "evergreen",
+  "variant": "r3",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "One bad month costs ==$1,000==. Here's the receipt.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to want a ==cushion==. Here's what it covers.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what ==$1,000== actually covers.",
+      "score": 71
+    },
+    {
+      "formula": 10,
+      "text": "If you have no emergency fund, ==watch this==.",
+      "score": 64
+    },
+    {
+      "formula": 22,
+      "text": "Your first $1,000 isn't ==boring==. It's one bad month.",
+      "score": 77
+    }
+  ],
+  "caption": "One bad month costs $1,000. Here's the receipt.\nCar repair, vet visit, phone screen. That's your first $1,000, and it turns a bad month into just a bad month.\nSend this to the friend with no emergency fund.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 8,
+    "numbers": 2,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 4,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'One bad month costs ==$1,000==' is a flat claim and doesn't name a feeling or a scene the reader owns. Open on the scene, then give the number: 'The vet bill doesn't wait for payday.' Or keep the number and add the feeling: 'One bad month is $1,000. You know the one.' Keep 'Here's the receipt' only if the receipt is on screen at second 1.",
+      "Accuracy of wording: the hook and caption say a bad month 'costs' $1,000, but the spoken line says 'can cost'. Make them match. Use 'One bad month can cost $1,000' everywhere, or 'Here's a bad month: $1,000'. The sums are right: 400 + 350 + 250 = 1,000.",
+      "Beat 1 has `visual: null`, so the cover is only text. Show an empty receipt with the total '-$1,000' already printed, then let beat 2 fill in the line items. A sound-off viewer then gets the idea in one second.",
+      "Usefulness is weak. The reel never tells the viewer what to do today, and the last beat just restates the hook ('Your first $1,000 covers this'). Change the final text to a rule or action: 'Start with $25 a payday.' Or use a rule they'll save: 'First goal: one bad month.' Add one spoken line for it, for example 'Set a $25 transfer for payday.'",
+      "Talkability: the reel is correct but bland, and there's nothing to argue with or answer. Add a stance in the final line: 'A first $1,000 isn't a goal. It's a bad month you've already paid for.' Then end the caption with a 3-word question: 'What's your bad month?' The caption currently just repeats the hook, so rewrite its first line.",
+      "Beat 3 repeats $1,000 on both sides of the versus, and beat 4 shows it again in the count. That's five $1,000s in about 15 seconds. Keep the versus (the credit-card twist is the best part) and give the count beat a different payoff, such as '$25 x 40 paydays = $1,000'. That shows the goal is reachable, not just a restated number."
+    ]
+  },
+  "scheduled_at": "2026-12-09T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 36",
+  "beats": [
+    {
+      "line": "One bad month can cost a thousand dollars. Here's the receipt.",
+      "text": "One bad month costs ==$1,000==. Here's the receipt.",
+      "label": "bad month",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Car repair, four hundred. Vet, three fifty. Phone screen, two fifty.",
+      "text": "A bad month, itemised",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "One bad ==month==",
+        "items": [
+          [
+            "Car repair",
+            "[-$400]"
+          ],
+          [
+            "Vet visit",
+            "[-$350]"
+          ],
+          [
+            "Phone screen",
+            "[-$250]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$1,000]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "No savings, it's a credit card. With $1,000, it's just a bad month.",
+      "text": "Debt, or just a bad month",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no savings",
+          "value": "$1,000",
+          "note": "lands on a credit card"
+        },
+        "right": {
+          "label": "$1,000 saved",
+          "value": "$0",
+          "note": "owed, month over"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Your first $1,000 isn't boring. It's one bad month, handled.",
+      "text": "Your first ==$1,000== covers this",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "one bad month, ==handled=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "One bad month costs $1,000",
+  "cover_sub": "",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.125
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-09T20:30:00-05:00",
+    "status": "queued"
+  }
+}

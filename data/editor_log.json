@@ -1,18 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "The hook and the angle don't match. The hook says the bills list explains being broke by the 20th. The math says the cause is spending $40 a day against a $27 limit. Fix by making the list do the work: add a beat showing $1,380 (58% of pay) leaves by the 3rd, so the list really does show which days drain the account. Then the $27 limit follows from it.",
-      "The last beat has two actions: 'Open your bank app and list bills by due date. Send this to the friend who's broke by the 20th.' The playbook says one action per beat. Make the spoken beat 'Open your bank app and list every bill by due date.' Keep the send line in the caption. Alternatively, move it to a short final line with its own reason: 'Send this to the friend who says payday money is gone by the 20th.'",
-      "The bars beat is muddy. 'Pay / 30 days $80' compares $2,400 over 30 days to $800 over 30 days, and the reader has to work out why. Relabel the bars 'Pay a day, before bills: $80' and 'Left after bills, a day: $27'. 'Safe limit' also sounds like advice. Use 'Real daily limit'.",
-      "'$4,800 a year over' needs a plain-language anchor. You can't be over by $400 a month without a credit card or an overdraft. Say it: 'Spend $40 a day and you're $400 short each month. On a card, that's $4,800 a year.' It makes the stakes concrete and ties to the buy-now-pay-later pain.",
-      "Visual variety slips at the end. Beats 5 and 6 both use the 'count' visual, and beat 1 has no visual. Put a split or checklist visual on the final beat, such as a 3-line rule card: 'Bills by date / Pay minus bills / Divide by 30'. Give the hook beat a visual too, like the receipt header or a calendar with the 1st and 20th marked. Also, the on-screen text '(Pay - bills) / 30' is hard to read as a rule. Write 'Left after bills ÷ 30 = your day'."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.2,
     "pass": false,
     "notes": [
@@ -3591,6 +3579,18 @@
       "Receipt visual: the line items and total show \"[-$25]\" and \"[-$100]\", so savings look like money spent. Change them to \"+$25\" and \"+$100\", or label the rows \"Saved\", and drop the stray brackets. Add the line \"$25 x 4 = $100\" if it fits, so the screen can be read with the sound off.",
       "Beats 1 and 4 are text only, and the reel doesn't loop back to the hook. Beat 4 is also long: \"$25 a week is $1,300 a year. Waiting is the problem. Send this to the friend who says $25 won't matter.\" Cut it to \"$25 x 52 = $1,300.\" with a count or growth visual. Then close on the hook's idea (\"Small beats never.\") and a short send line. This keeps it inside 10-18 seconds.",
       "Beat 3 gives both \"week 40 = $1,000\" and \"$1,300 a year\", and beat 4 repeats $1,300. Keep one number as the star: either $1,000 by week 40, which fits the \"first $1,000\" promise, or $1,300 a year. Make the other a small label. \"Waiting is the problem\" also edges toward shaming. Try \"Small still counts.\" For originality, \"$25 a week\" is a very common tip, so add one named scene, such as the Friday coffee or the Target run, to make it feel fresh."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Hook: 'One bad month costs ==$1,000==' is a flat claim and doesn't name a feeling or a scene the reader owns. Open on the scene, then give the number: 'The vet bill doesn't wait for payday.' Or keep the number and add the feeling: 'One bad month is $1,000. You know the one.' Keep 'Here's the receipt' only if the receipt is on screen at second 1.",
+      "Accuracy of wording: the hook and caption say a bad month 'costs' $1,000, but the spoken line says 'can cost'. Make them match. Use 'One bad month can cost $1,000' everywhere, or 'Here's a bad month: $1,000'. The sums are right: 400 + 350 + 250 = 1,000.",
+      "Beat 1 has `visual: null`, so the cover is only text. Show an empty receipt with the total '-$1,000' already printed, then let beat 2 fill in the line items. A sound-off viewer then gets the idea in one second.",
+      "Usefulness is weak. The reel never tells the viewer what to do today, and the last beat just restates the hook ('Your first $1,000 covers this'). Change the final text to a rule or action: 'Start with $25 a payday.' Or use a rule they'll save: 'First goal: one bad month.' Add one spoken line for it, for example 'Set a $25 transfer for payday.'",
+      "Talkability: the reel is correct but bland, and there's nothing to argue with or answer. Add a stance in the final line: 'A first $1,000 isn't a goal. It's a bad month you've already paid for.' Then end the caption with a 3-word question: 'What's your bad month?' The caption currently just repeats the hook, so rewrite its first line."
     ]
   }
 ]
