@@ -1,0 +1,210 @@
+{
+  "date": "2026-12-12",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "quiz",
+  "hook_formula": 23,
+  "topic": "Guess how many BNPL users paid late",
+  "angle": "Quiz with options 20%, 35% and 47%; reveal 47%, up 13 points per a LendingTree survey, then one habit: list every installment date the night before payday. (rewrite: previous version was weak: editor 6.8 < 7.0)",
+  "hook": "==Pay-later== users paid late: 20%, 35% or 47%?",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "==Pay-later== users paid late: 20%, 35% or 47%?",
+      "score": 84
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone with ==4== pay-later plans",
+      "score": 73
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you pay later has ==4== due dates",
+      "score": 71
+    },
+    {
+      "formula": 6,
+      "text": "Here's what ==4== pay-later plans cost in a month",
+      "score": 67
+    },
+    {
+      "formula": 19,
+      "text": "Do this the ==night before== payday",
+      "score": 66
+    }
+  ],
+  "caption": "Pay-later users paid late: 20%, 35% or 47%?\nIn a LendingTree survey, 2026, 47% of pay-later users paid late in the past year. Example: four plans, $185, and two $10 late fees a month is $240 a year (fees vary). Bonus: set one phone reminder per due date.\nSend this to the friend who thinks pay later is free.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 8,
+    "numbers": 16,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy and stakes: '$240 a year, for $0 of stuff' assumes two $10 late fees every month for 12 months. The survey says 47% paid late at least once in the past year, not twice a month. Rewrite beat 4 as 'Two late fees a month is $240 a year. Even one a month is $120.' Then the caption and visual label say the same, with 'if it happens every month' stated plainly.",
+      "Hook: 'Pay-later users paid late' talks about other people, not the viewer. Try 'Nearly half of pay-later users paid late. Guess the number.' or 'You've got 4 pay-later plans. 47% paid late.' If the quiz stays, make it second person: 'Pay later? Guess how many paid late: 20%, 35% or 47%.' Check it is still 10 words or fewer.",
+      "Beat 1 line is too long for the first beat. It packs the definition, the question and the options into one line. Move 'Pay later means splitting a buy into 4 payments' to a short on-screen sub-label. Keep the spoken line to 'How many pay-later users paid late? 20, 35 or 47?'",
+      "Beat 6 reuses the 'count' visual with 47% again, which repeats beat 4's layout. The playbook asks for the rule to remember on the last beat. Replace it with a text card or a simple row of 4 due dates (3rd, 9th, 14th, 22nd) on one page. That shows the habit and pays off the receipt in beat 3.",
+      "Beat 5 checklist has redundant items: 'Copy every due date' and 'Put them on one page' are the same step. Merge them and make the third item the single action, e.g. 'Open each pay-later app' / 'Write every due date on one page' / 'Check it against payday'. Keep the caption's phone-reminder bonus out of the reel, since it is a second action.",
+      "Shareability: the CTA 'friend who thinks pay later is free' is good, but add the reason to look smart, e.g. 'Send this to the friend with 3+ pay-later plans.' Also confirm the LendingTree 2026 source is stated the same way in beat 2, the count visual and the caption. Right now they match."
+    ]
+  },
+  "scheduled_at": "2026-12-12T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 2,
+  "ground": "lime",
+  "page": "page 56",
+  "beats": [
+    {
+      "line": "Pay later means splitting a buy into 4 payments. How many users paid late? 20%, 35% or 47%?",
+      "text": "==Pay-later== users paid late: 20%, 35% or 47%?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Pay-later users who paid late in the past year?",
+        "options": [
+          "20%",
+          "35%",
+          "47%"
+        ],
+        "answer": "47%"
+      },
+      "cta": false
+    },
+    {
+      "line": "It's 47%. Nearly half paid late in the past year. LendingTree survey, 2026.",
+      "text": "Nearly ==half==",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "Paid late in the past year? LendingTree survey, 2026",
+        "options": [
+          "20%",
+          "35%",
+          "47%"
+        ],
+        "answer": "47%"
+      },
+      "cta": false
+    },
+    {
+      "line": "Say four plans are due the 3rd, 9th, 14th and 22nd. That's $185. Two $10 late fees make $205.",
+      "text": "4 plans, ==4== due dates",
+      "label": "the example",
+      "visual": {
+        "type": "receipt",
+        "title": "4 plans, ==4== due dates",
+        "items": [
+          [
+            "Sneakers, the 3rd",
+            "[-$50]"
+          ],
+          [
+            "Jacket, the 9th",
+            "[-$35]"
+          ],
+          [
+            "Headphones, the 14th",
+            "[-$40]"
+          ],
+          [
+            "Couch, the 22nd",
+            "[-$60]"
+          ],
+          [
+            "2 late fees (example)",
+            "[-$20]"
+          ]
+        ],
+        "total": [
+          "Bills $185 + fees $20",
+          "[-$205]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Two $10 late fees a month is $240 a year, for $0 of stuff.",
+      "text": "==$240== a year for nothing",
+      "label": "the stakes",
+      "visual": {
+        "type": "count",
+        "number": "$240",
+        "label": "a year from two ==$10== late fees a month (fees vary)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid monthly? Night before payday, open each app. Write every due date on one page.",
+      "text": "One page of ==due dates==",
+      "label": "do this",
+      "visual": {
+        "type": "checklist",
+        "title": "Night before payday",
+        "items": [
+          "Open each pay-later app",
+          "Copy every due date",
+          "Put them on one page"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One page. Every due date. Send this to the friend who thinks pay later is free.",
+      "text": "One page. Every ==due date==.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "47%",
+        "label": "of pay-later users paid ==late== (LendingTree, 2026)"
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "==Pay-later== users paid late: 20%, 35% or 47%?",
+  "cover_sub": "most people guess wrong",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 40.291
+  }
+}

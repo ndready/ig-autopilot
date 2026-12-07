@@ -67,3 +67,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 6 lines, 39.3s
+[autopilot] generate: 2026-12-12-1200-three-pay-later-plans-put-300-due-on-eac-r1 (reel, editor 7.1, hook #6 score 85, grade 0.5, gate pass)
+[autopilot] keeper: replaced 2026-12-12-1200-three-pay-later-plans-put-300-due-on-eac (editor 6.8 < 7.0) -> 2026-12-12-1200-three-pay-later-plans-put-300-due-on-eac-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Accuracy: '47%' has no baseline or year. Beat 3 says 'A LendingTree survey had it at 34% before', but the draft never says when or who was surveyed. Write 'LendingTree's 2025 survey of US pay-later users: 47% paid late at least once, up from 34% in 2024' only if the writer can verify those years. If not, cut 'up 13 points' and keep only the verified figure. Never publish an unsourced stat.", "Accuracy and playbook: the receipt math doesn't work. $50 + $35 + $40 + $60 = $185, which is correct, but the beat 4 narration says 'payday somewhere in the middle' while the receipt gives no payday date. Add 'Payday: the 1st' or similar, or cut the phrase. Also the plan dates conflict with the habit, because 'the night before payday' only helps if the viewer sees which bills land before the next pay. Add a line to the receipt, e.g. 'Payday, the 1st'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Stat has no year or time window. Beat 3 says 'in a LendingTree survey' and the caption repeats it. The playbook bans stats without a baseline, year or source. Write 'In LendingTree's [year] survey, 47% of pay-later users paid late at least once' and say whether it means 'in the past year' or ever. Check this against the source before publishing, because I can't verify the figure.", "The brief's twist, 'up 13 points', was dropped. Beat 3 only says 'Nearly half'. Add the change with its baseline, e.g. 'Up 13 points from [prior %] in [year]'. That gives the reveal a second beat and raises the stakes. Use the real prior figure from the survey, not a guess."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Accuracy and source: 'per LendingTree's latest survey' and 'from 34% the year before' have no year. The playbook says to stop stats without a year or source. Check the real figures and write the year on screen and in the caption, e.g. 'LendingTree survey, [year]: 47% paid late in the past year'. If you can't confirm the 34% baseline, cut the 'up 13 points' beat and the versus visual rather than risk a wrong number.", "Math framing: 'Miss two, it's $205' and 'If you miss 2 -$205' suggest lateness costs $205. You owe the $185 either way, and the lateness cost is $20. Change the total to 'Late fees: $20' or 'Bills $185 + fees $20 = $205', with each line labelled."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 6 lines, 40.3s

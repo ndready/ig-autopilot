@@ -1,54 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "\"Say $400 is set aside for gifts.\" is weak: no stakes and no reason to care. Add \"If it sits in checking next to rent money, it looks like spending money.\"",
-      "The options leave out people who haven't saved anything. Add \"Not set aside yet\".",
-      "\"Checking, in my head\" is funny and honest. Keep it.",
-      "No action. Add one or leave it as a pure poll.",
-      "Name it as holiday gifts so the $400 reads as real."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "\"FSA\" is never defined. Add \"an FSA, a pre-tax account for health costs.\"",
-      "The hook opens on jargon and conditions. Lead with \"$220 of your pay could vanish on Dec 31.\"",
-      "Inconsistent with post 8: \"10-minute check\" vs \"3-minute check\". Drop the time promise.",
-      "Too many beats: the rule, the example, the caveat, the carousel, the send line. Merge the caveat into one line.",
-      "Duplicate of post 8. Publish only one of them this week."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "\"$50 isn't too small.\" has no unit or payoff. Try \"$50 every two weeks is $1,300 a year.\"",
-      "The math is right: 26 x $50 = $1,300 and 12 x $50 = $600. Say \"a year\" on both so the comparison is clear.",
-      "Your audience is paid monthly. Add \"Still $600 you didn't have.\" so the monthly case doesn't feel like the lesser one.",
-      "No send line. Add \"Send this to the friend who says 'I'll start when I earn more.'\"",
-      "One action, with the screen named. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "The math is right: 4 x $10 x 12 = $480. Keep the hook.",
-      "The poll options skip the high end. \"0 to 1\" and \"2 to 3\" leave out 4 or more. Add \"4 or more\".",
-      "\"How many $10+ ones\" is a vague question. Ask \"How many do you pay for?\"",
-      "Too many asks: count, poll and send. Keep one action, the bank-app count, then the poll.",
-      "The send line is good: \"just one more streaming app.\" Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.9,
     "pass": false,
     "notes": [
@@ -3548,6 +3500,54 @@
       "The jump from beat 2 (today only) to beat 3 (\"Today, week 2 and week 4\") loses a sound-off viewer. The split label \"Pay-later dates $900\" doesn't say these are three due dates. Rename it \"Pay-later payments, first 4 weeks\". Add 'every 2 weeks' to the beat 2 label or text so the stacking is seen before it is said.",
       "The hook says \"$300 gone\", but the money isn't gone. It buys three items that total $1,200. The 45% in beat 3 is the real shock and is buried in the middle. Try \"Three $100 plans take ==45%== of a $2,000 paycheck\", or at least say \"$300 due\" instead of \"gone\". The brief's own hook said \"due every two weeks\", which is clearer.",
       "State the assumptions once. Say \"$2,000 take-home\" instead of \"paycheck\", and say all three plans start the same day. Add one caption line that 45% is the first four weeks and the week-6 $300 lands on next month's pay. Then the 45% claim holds up when a viewer checks it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy: '47%' has no baseline or year. Beat 3 says 'A LendingTree survey had it at 34% before', but the draft never says when or who was surveyed. Write 'LendingTree's 2025 survey of US pay-later users: 47% paid late at least once, up from 34% in 2024' only if the writer can verify those years. If not, cut 'up 13 points' and keep only the verified figure. Never publish an unsourced stat.",
+      "Accuracy and playbook: the receipt math doesn't work. $50 + $35 + $40 + $60 = $185, which is correct, but the beat 4 narration says 'payday somewhere in the middle' while the receipt gives no payday date. Add 'Payday: the 1st' or similar, or cut the phrase. Also the plan dates conflict with the habit, because 'the night before payday' only helps if the viewer sees which bills land before the next pay. Add a line to the receipt, e.g. 'Payday, the 1st'.",
+      "Beat 1 shows the hook twice (spoken line and on-screen text are near identical), and 'Guess before I say' is filler. Replace with a stakes line: 'Pay later splits a buy into small payments. How many users missed one?' Define BNPL once in beat 2 (it's already there, so drop 'or BNPL' from the spoken line unless the writer uses the term again, which it never does).",
+      "Shareability and caption: 'Send this to the friend with three pay-later apps' repeats in beat 6 and the caption, and the hook variants use 'three' and 'four' apps inconsistently with the 'four plans' scene. Pick one persona. Try 'Send this to the friend who says pay later is basically free.' Also give a save reason: add a line like 'Rule: every due date on one page before payday.'",
+      "Stakes and the action: the only dollar figure is $185 a month, with no cost of lateness. Add a concrete consequence beat, e.g. 'One missed $35 payment can add a late fee' only if sourced, or reframe the cost as '$185 due across 4 dates in one month vs a $2,800 take-home'. Also the paid-monthly audience gets no tailored line. Add 'Paid monthly? Do this on the 30th'. Keep one action only: the checklist has three steps, so make the beat one instruction ('Write every due date and amount on one page') and shorten the checklist to match."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Stat has no year or time window. Beat 3 says 'in a LendingTree survey' and the caption repeats it. The playbook bans stats without a baseline, year or source. Write 'In LendingTree's [year] survey, 47% of pay-later users paid late at least once' and say whether it means 'in the past year' or ever. Check this against the source before publishing, because I can't verify the figure.",
+      "The brief's twist, 'up 13 points', was dropped. Beat 3 only says 'Nearly half'. Add the change with its baseline, e.g. 'Up 13 points from [prior %] in [year]'. That gives the reveal a second beat and raises the stakes. Use the real prior figure from the survey, not a guess.",
+      "Beats 1 and 2 ask the same quiz twice. Beat 1 on-screen text equals the hook, and beat 2 asks 'Who paid late?' with the same three options. Merge them: beat 1 shows the quiz options on the cover, and the voice gives the one-line definition ('Pay later splits one buy into small payments'). Then use the freed beat for the 'up 13 points' reveal or for a late-fee example.",
+      "Stakes in the scene are weak. $185 of $2,800 is about 6.6%, and the draft never says what a missed date costs. Add a labelled hypothetical to the receipt: 'Say each late fee is $10. Miss 2 dates = $20.' Alternatively use the total as the visual, '4 plans = 4 chances to be late'. Also drop the '+$2,800' payday row, or keep it only if the voice says why it's there. It adds a number without adding meaning.",
+      "The 'do this' beat is correct, but it doesn't say what the list is for. 'Night before payday' also sits oddly when all four dates fall after payday. Change the voice line to 'Night before payday, open each app. Write every due date and amount on one page. Then set one phone reminder per date.' Moving the reminder to the caption is also fine. Change the last-beat text 'Stay out of the 47%' to 'One page beats four surprises'. The current wording implies a guarantee."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Accuracy and source: 'per LendingTree's latest survey' and 'from 34% the year before' have no year. The playbook says to stop stats without a year or source. Check the real figures and write the year on screen and in the caption, e.g. 'LendingTree survey, [year]: 47% paid late in the past year'. If you can't confirm the 34% baseline, cut the 'up 13 points' beat and the versus visual rather than risk a wrong number.",
+      "Math framing: 'Miss two, it's $205' and 'If you miss 2 -$205' suggest lateness costs $205. You owe the $185 either way, and the lateness cost is $20. Change the total to 'Late fees: $20' or 'Bills $185 + fees $20 = $205', with each line labelled.",
+      "Stakes: $20 in fees is small. Add a yearly figure with its baseline: 'Two $10 late fees a month is $240 a year, for $0 of stuff.' Make that the receipt total or the beat 4 text so the number feels bigger. Label the $10 fee as an example, since fees vary.",
+      "Action overload: beat 5 has three actions (open each app, write date and amount, set a reminder per date). The playbook says one action per beat. Use 'Open each app tonight. Write every due date on one page.' Move the reminders to the caption. Also pick one timing. 'Night before payday' fits, but a monthly-pay line would suit this audience better, e.g. 'Paid monthly? Do it the night before payday.'",
+      "Beat 1 voiceover is clumsy: 'Pay later splits a buy into small payments' is stuck on after the question. Define it in plain words first: 'Pay later means splitting a buy into 4 payments.' Then ask the quiz. The last beat on-screen text should be the rule to remember, e.g. 'One page. Every due date.' The caption could also add 'Follow for one money page a day'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Accuracy and stakes: '$240 a year, for $0 of stuff' assumes two $10 late fees every month for 12 months. The survey says 47% paid late at least once in the past year, not twice a month. Rewrite beat 4 as 'Two late fees a month is $240 a year. Even one a month is $120.' Then the caption and visual label say the same, with 'if it happens every month' stated plainly.",
+      "Hook: 'Pay-later users paid late' talks about other people, not the viewer. Try 'Nearly half of pay-later users paid late. Guess the number.' or 'You've got 4 pay-later plans. 47% paid late.' If the quiz stays, make it second person: 'Pay later? Guess how many paid late: 20%, 35% or 47%.' Check it is still 10 words or fewer.",
+      "Beat 1 line is too long for the first beat. It packs the definition, the question and the options into one line. Move 'Pay later means splitting a buy into 4 payments' to a short on-screen sub-label. Keep the spoken line to 'How many pay-later users paid late? 20, 35 or 47?'",
+      "Beat 6 reuses the 'count' visual with 47% again, which repeats beat 4's layout. The playbook asks for the rule to remember on the last beat. Replace it with a text card or a simple row of 4 due dates (3rd, 9th, 14th, 22nd) on one page. That shows the habit and pays off the receipt in beat 3.",
+      "Beat 5 checklist has redundant items: 'Copy every due date' and 'Put them on one page' are the same step. Merge them and make the third item the single action, e.g. 'Open each pay-later app' / 'Write every due date on one page' / 'Check it against payday'. Keep the caption's phone-reminder bonus out of the reel, since it is a second action."
     ]
   }
 ]
