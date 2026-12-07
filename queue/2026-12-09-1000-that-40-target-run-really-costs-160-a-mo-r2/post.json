@@ -82,7 +82,7 @@
     ]
   },
   "scheduled_at": "2026-12-09T10:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 2,
@@ -236,5 +236,6 @@
     "status": "queued"
   },
   "regen_tries": 2,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "quality-upgrade-2026-12-04",
+  "cancelled_reason": "replaced (quality upgrade: more visual, bigger stakes)"
 }
