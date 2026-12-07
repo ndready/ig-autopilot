@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T09:37:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Free shipping isn't free when it costs you $17.\n\nSay your cart's $12 and shipping is $6, so $18 total. Free shipping starts at $35, so you add a $23 item. Now you pay $35 instead of $18. That's $17 more to dodge a $6 fee.\n\nOpen your last online order and check what you added to hit free shipping.",
+  "text": "Free shipping isn't free if you add stuff to get it.\n\nDodging a $6 fee by spending $17 more isn't saving. Guilty or not?",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.9,
+    "overall": 6.4,
     "pass": false,
     "notes": [
-      "No action today and no rule to save. Add 'Open your last online order and check what you added.'",
-      "'Cart's $12, free shipping starts at $35' is shown but never solved. Say outright: you pay $35 instead of $18, so $17 more.",
-      "Stakes are tiny. The $17 gap is the hook: 'Free shipping isn't free when it costs you $17.'"
+      "'Free shipping isn't free when it costs you $17.' is a good belief-flip. The $17 needs the setup to land, though.",
+      "Ten dollar amounts and a 'Say your cart's $12...' setup is a full worked example. Cut it.",
+      "Keep only the $6 vs $17 contrast: dodging a $6 fee by spending $17 more."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-12-0937-free-shipping-isn-t-free.jpg",
   "card": "Free shipping cost you ==$23== to save $6",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

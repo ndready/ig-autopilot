@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T13:37:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "\"4 payments of $50\" sounds small. It's $200.\nSay you've got 3 of those open, all started the same day, paid every 2 weeks. That's $150 leaving your account every 2 weeks for 6 weeks. $600 total.\nOpen your pay-later app and write down each due date.\nSend this to the friend who says \"it's only $50.\"",
+  "text": "Pay-in-4 never feels like real money until three are due the same week.\n\nThat's $150 out every two weeks. How many do you have open?",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.4,
+    "overall": 6,
     "pass": false,
     "notes": [
-      "\"Three of those\" is ambiguous. Write \"Say you've got 3 of those open, all started the same day.\"",
-      "\"$150 every 2 weeks. $600 total\" doesn't say over how long. Write \"for 6 weeks.\"",
-      "Pay-in-4 plans are assumed to run every 2 weeks. State that once: \"paid every 2 weeks.\""
+      "Line 1 is a quote and a sum. Open on the feeling: pay-in-4 never feels like real money until three are due the same week.",
+      "'Say you've got 3 of those open...' is a banned setup and a worked example. Cut it.",
+      "'Open your pay-later app and write down each due date.' is a step-by-step instruction. Cut it."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-12-1337-4-payments-of-50-sounds.jpg",
-  "card": "4 payments of $50, three times: ==$600== total"
+  "card": "4 payments of $50, three times: ==$600== total",
+  "upgrade": "scroll-stop-2026-12-08"
 }

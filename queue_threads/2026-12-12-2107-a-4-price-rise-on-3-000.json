@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T21:07:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "A 4% price rise on $3,000 of monthly bills costs you $1,440 a year.\nThat's $120 more a month.\nRule: set aside $40 a month for every $1,000 of bills, since 4% of $1,000 is $40.\nOpen your bank app and add up your monthly bills.\nSend this to the friend who says \"it's only 4%.\"",
+  "text": "\"It's only 4%\" costs $1,440 a year when your bills run three grand a month.\n\nSmall isn't the same as harmless.",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.6,
+    "overall": 5.4,
     "pass": false,
     "notes": [
-      "The hook is a setup, not a payoff. Lead with the yearly cost: \"A 4% price rise on $3,000 of monthly bills costs you $1,440 a year.\"",
-      "The rule only works for 4%. Say so: \"since 4% of $1,000 is $40.\"",
-      "No action today. Add: \"Open your bank app and add up your monthly bills.\""
+      "Line one is a calculation. Lead with the belief-flip: \"'It's only 4%' is how bills quietly grow.\"",
+      "Seven dollar amounts and a rule of thumb is a carousel, not a Threads post. Keep $1,440 a year.",
+      "Five lines is too long. Cut to 2 lines."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-12-2107-a-4-price-rise-on-3-000.jpg",
-  "card": "4% price creep on $3,000 of bills: [-$1,440] a year"
+  "card": "4% price creep on $3,000 of bills: [-$1,440] a year",
+  "upgrade": "scroll-stop-2026-12-08"
 }

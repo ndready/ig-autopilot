@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T19:47:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$480 of holiday card debt is $40 a week for 12 weeks.\n\nNeed it gentler? $24 a week gets you there in 20 weeks. Both ignore interest, so the real number runs a bit higher.\n\nOpen your bank app and set the weekly card payment you can keep up.",
+  "text": "Holiday card debt feels endless. It isn't.\n\nSplit $480 over 12 weeks and it has an end date. Boring beats scary.",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6,
+    "overall": 5.3,
     "pass": false,
     "notes": [
-      "Two actions: 'Pick the end date first, then open your bank app and set the weekly payment.' Keep one.",
-      "The math ignores card interest. Say 'ignoring interest' so it's accurate.",
-      "Hook 'Say you've got $480 on the cards' is vague. Try '$480 of holiday card debt is $40 a week.'"
+      "First line \"$480 of holiday card debt is $40 a week for 12 weeks.\" is a calculation. Open on the feeling instead: \"Holiday card debt feels endless.\"",
+      "Three dollar amounts plus 12 and 20 weeks make a worked example. Keep $480 only.",
+      "Cut \"Open your bank app and set the weekly card payment...\". End on a stance such as \"Boring beats scary.\""
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-12-1947-say-you-ve-got-480-on-th.jpg",
   "card": "$408 over 12 weeks = ==[-$34]== a week",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

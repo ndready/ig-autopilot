@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T13:37:00-05:00",
   "pillar": "bridge",
   "hook_formula": 9,
-  "text": "If you take home $3,000 a month, three lines can run it: $1,500 bills, $600 saving, $900 yours.\n\nToday's Instagram carousel shows how to set it up on one page. Send it to the friend on their first job.",
+  "text": "Your budget doesn't need twelve tabs. Three lines can run a paycheck.\n\nToday's carousel shows the whole thing on one page.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 6.1,
+    "overall": 5.5,
     "pass": false,
     "notes": [
-      "'Three lines can run one $2,800 paycheck' has no dollar split, so the post can't stand alone. Put the numbers in the Threads text.",
-      "Hook needs a person and a number: 'If you earn $3,000 a month, three lines run it.'",
-      "Post 11 uses the same $2,800 example. Use $3,000 here so the two bridges differ."
+      "'If you take home $3,000 a month, three lines can run it: $1,500 bills, $600 saving, $900 yours.' is a calculation chain. Open with a feeling about spreadsheets or complicated budgets.",
+      "Four dollar amounts. A bridge post needs zero or one. The carousel carries the numbers.",
+      "'Send it to the friend on their first job.' is the repeated CTA. Cut it."
     ],
     "rewritten": true
   },
@@ -25,5 +25,5 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue/2026-12-10-1000-3-line-split-of-a-2-800-paycheck/slide_01.jpg",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

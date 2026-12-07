@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T12:13:00-05:00",
   "pillar": "take",
   "hook_formula": 3,
-  "text": "Three $30 pay-later plans are $90 of debt.\n\nSay each one is 4 payments of $7.50, two weeks apart, all starting this week. That's $22.50 leaving your account 4 times, $90 total.\n\nSmall debt is still debt. It's just quieter.\n\nOpen your bank app and count your pay-later plans.",
+  "text": "Small debt is still debt. It's just quieter.\n\nThree pay-later plans can mean $90 leaving your account in small pieces you barely notice.",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.6,
+    "overall": 5.7,
     "pass": false,
     "notes": [
-      "Hook 'A $30 pay-later plan is still a debt.' is flat. Lead with the total: 'Three $30 pay-later plans are $90 of debt.'",
-      "'$22.50 due every 2 weeks' never says how long it lasts. Write 'comes out 4 times, $90 total'.",
-      "No reason to send it. Add a dry line like 'Small debt is still debt. It's just quieter.'"
+      "'Three $30 pay-later plans are $90 of debt.' is a calculation opener. The best line is buried: 'Small debt is still debt. It's just quieter.' Lead with it.",
+      "Cut 'Say each one is 4 payments of $7.50...'. It's the banned setup, and the worked example adds five numbers.",
+      "Keep one number: the $90 that leaves in small pieces."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-1213-a-30-pay-later-plan-is-s.jpg",
   "card": "A $30 'pay later' plan is still ==debt==.",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

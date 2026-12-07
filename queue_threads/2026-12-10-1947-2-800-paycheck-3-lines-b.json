@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T19:47:00-05:00",
   "pillar": "bridge",
   "hook_formula": 9,
-  "text": "Say you take home $2,800: $1,400 bills, $560 future you, $840 yours.\n\nToday's Instagram carousel shows the split with real numbers, all on one page.\n\nSend it to the friend who's broke by the 20th.",
+  "text": "Broke by the 20th isn't a character flaw. It's usually a missing plan.\n\nToday's carousel splits a paycheck on one page, with real numbers.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.5,
+    "overall": 4.8,
     "pass": false,
     "notes": [
-      "'3 lines: bills, future you, yours' has no $ values. Put the split in the text: $1,400 / $560 / $840.",
-      "Math: $1,400 + $560 + $840 = $2,800. It's 50/20/30, which matches post 14.",
-      "'Broke by the 20th' is a strong, specific send target. Keep it."
+      "'Say you take home $2,800...' is the banned opener and a calculation chain. The best line is hidden at the end: 'broke by the 20th'. Lead with that feeling.",
+      "Four dollar amounts. A bridge post should tease, not give the split.",
+      "Take the reader's side: broke by the 20th isn't a character flaw, it's a missing plan."
     ],
     "rewritten": true
   },
@@ -25,5 +25,5 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue/2026-12-10-1000-3-line-split-of-a-2-800-paycheck/slide_01.jpg",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

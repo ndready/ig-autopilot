@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-15T12:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$100 a month gets you to $1,000 in 10 months.\n\nMonth 3: $300. Month 6: $600. Month 10: $1,000. Months, not years.\n\nOpen your bank app and set a $100 transfer for the day after payday. Send this to the friend who says saving takes forever.",
+  "text": "'Saving takes forever' is a story you tell yourself.\n\nYour first $1,000 is months away, not years. Which month are you starting?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.2,
+    "overall": 5.9,
     "pass": false,
     "notes": [
-      "'Save $100 a month.' is a bare command. Open with the payoff: '$100 a month gets you $1,000 in 10 months.'",
-      "'Months, not years.' is a good dry line. Keep it.",
-      "Name what the $100 is based on, like 'about $23 a week'."
+      "Line one is a calculation. Lead with the belief people hold: 'Saving takes forever' isn't true.",
+      "Cut 'Month 3: $300. Month 6: $600. Month 10: $1,000.' It's a worked example, and six amounts are too many.",
+      "Cut 'Open your bank app...' and 'Send this to the friend who...'. End on a short question people can answer."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-15-1213-save-100-a-month-month-3.jpg",
   "card": "Week 5 [+$250]. Week 10 [+$500]. Week 20 ==[+$1,000]==",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

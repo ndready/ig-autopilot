@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-13T15:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "$25 a week of treat money is $1,300 a year.\n\nSay you spend it all on Friday, or $5 each weekday. Same $25, different week.\n\nWhich would you actually keep up?",
+  "text": "Treat money should feel like a treat, not a guilt trip.\n\nSame $25 a week. Which one would you actually keep up?",
   "topic_tag": "Budgeting",
   "poll": [
     "All on Friday",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.1,
+    "overall": 5.8,
     "pass": false,
     "notes": [
-      "Hook 'Say your treat money is $25 a week.' has no payoff. Lead with '$25 a week of treat money is $1,300 a year.'",
-      "Stakes are tiny as written. The yearly total fixes that.",
-      "Two options with no extra framing make a weak poll. Keep the options but state the tradeoff."
+      "First line is a yearly calculation. Lead with the feeling: treat money should feel like a treat.",
+      "\"Say you spend it all on Friday...\" is the banned setup.",
+      "Four dollar amounts. Keep $25 only."
     ],
     "rewritten": true
   },
@@ -29,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-13-1543-say-your-treat-money-is.jpg",
   "card": "$25 treat money: Friday blowout vs ==$5== a weekday",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

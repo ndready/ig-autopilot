@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T15:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Doubling a $100 card payment saves about $1,000.\n\nSay you owe $3,000 at 24% APR (the yearly interest rate). At $100 a month: about 46 months and $1,600 in interest. At $200: about 18 months and $600.\n\nWhich payment fits your month?",
+  "text": "Doubling your card payment feels heavy. It can save you about $1,000 in interest.\n\nWhich payment fits your month?",
   "topic_tag": "Debt",
   "poll": [
     "$100 a month",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.8,
+    "overall": 6,
     "pass": false,
     "notes": [
-      "The hook opens on jargon. Lead with the gap: 'Doubling a $100 card payment saves about $1,000.'",
-      "Months are given but not interest. Add 'about $1,600 vs $600 in interest', since that gap is the stakes.",
-      "The poll is obvious as written. Naming the $1,000 saved makes it a real tradeoff."
+      "'Doubling a $100 card payment saves about $1,000.' is a decent hook but calculation-led. Add the feeling: doubling the payment feels heavy.",
+      "'Say you owe $3,000 at 24% APR...' is a banned setup. The 46 months, $1,600, 18 months and $600 chain is too much math for Threads.",
+      "Keep only the $1,000 stake. The math checks out: roughly $1,630 minus $600."
     ],
     "rewritten": true
   },
@@ -29,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-12-1543-say-you-owe-3-000-at-24.jpg",
   "card": "$3,000 at 24% APR: ==$100== or $200 a month?",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

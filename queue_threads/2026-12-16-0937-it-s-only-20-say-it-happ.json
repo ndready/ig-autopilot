@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T09:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "'It's only $20.'\n\nSay it happens 3 times a month: $60. That's $720 a year.\n\nOpen your bank app and find your last 'only $20'. Send this to the friend who says it every weekend.\n\nWhat was yours?",
+  "text": "'It's only $20' never happens just once.\n\nWhat was your last one?",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.5,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "Usefulness is low. There's no action for today. Add 'Open your bank app and find your last 'only $20'.'",
-      "The fill-in-the-blank is hard to answer. Make it 'What was it?'",
-      "Add a send line: 'Send this to the friend who says it.'"
+      "'It's only $20.' is a strong, recognisable opener. Keep it.",
+      "Cut 'Say it happens 3 times a month: $60. That's $720 a year.' It's a 'Say...' setup and a chain of numbers. Make the point in words.",
+      "Cut 'Open your bank app and find your last only $20' and the 'Send this to...' line. A question post needs one ask, not three."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

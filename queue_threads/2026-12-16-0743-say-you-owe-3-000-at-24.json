@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T07:43:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "A $3,000 card balance at 24% costs $1,630 in interest.\n\nSay you pay $100 a month and add no new charges. 24% APR (yearly interest rate) means about 46 months to pay it off.\n\nOpen your card app and find your APR. Send this to the friend who says 'I'll pay it down later.'",
+  "text": "'I'll pay it down later' is the priciest sentence on a card.\n\nA $3,000 balance can quietly cost you $1,600. Know your rate?",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.6,
+    "overall": 5.8,
     "pass": false,
     "notes": [
-      "The hook is a setup. Put the cost first: '$3,000 at 24% costs $1,630 in interest.'",
-      "State the assumption: 'with no new charges', since the 46 months and $1,630 only hold if nothing new goes on the card.",
-      "The APR definition in brackets is good. Keep it, but shorten it."
+      "Line one packs a balance, a rate and an interest total. Open with the sentence people actually say: 'I'll pay it down later.'",
+      "Cut 'Say you pay $100 a month...'. It's a 'Say...' setup and a mini amortization lesson. The 46-month figure is also a rounded estimate (about 47 payments), so don't state it as exact.",
+      "'APR (yearly interest rate)' is jargon in the middle of a post. Ask 'Know your rate?' instead."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-16-0743-say-you-owe-3-000-at-24.jpg",
   "card": "'It's only $100 a month.' It's ==46 months==.",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

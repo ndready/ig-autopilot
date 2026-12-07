@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T08:33:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Your savings math says $47.63 a week? Round up to $50.\n\nThat's $2.37 more a week. $47.63 x 52 = $2,477 a year. $50 x 52 = $2,600. You get $123 more and a number you'll remember.\n\nOpen your bank app and round your transfer up to the next $5. What's your number?",
+  "text": "Your savings math doesn't need decimals.\n\nRound $47.63 up to $50. A number you remember is a number you keep. What's your number?",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6,
+    "overall": 6.1,
     "pass": false,
     "notes": [
-      "'Round numbers are easier to remember.' is a weak hook. Use the odd number: 'Your savings math says $47.63 a week? Round up.'",
-      "$123 a year is a small number. Show the full yearly figure for contrast: $47.63 x 52 = $2,477 vs $50 x 52 = $2,600.",
-      "Add a 3-word question to earn replies: 'What's your number?'"
+      "The math is correct ($47.63 x 52 = $2,477, $50 x 52 = $2,600, a $123 gap), but nine dollar amounts is a worksheet. Cut the yearly comparison.",
+      "The stake is small: $2.37 a week. The real point is that a number you remember is a number you keep. Say that.",
+      "Cut 'Open your bank app and round your transfer up...'. It's a step."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-16-0833-round-numbers-are-easier.jpg",
   "card": "$50 a week beats ==$47.63== a week.",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

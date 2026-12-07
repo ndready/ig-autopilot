@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T15:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "$100 a month is $1,200 a year. Two ways to save it: $50 on the 1st and 15th, or $100 on the 1st.\n\nWhich would you actually keep up? Then open your bank app and set that auto-transfer.",
+  "text": "The best savings plan is the one you don't skip.\n\nTwo small transfers a month, or one bigger one on payday? Which would you actually keep up?",
   "topic_tag": "Saving Money",
   "poll": [
     "$50 twice a month",
@@ -15,12 +15,12 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 6.4,
+    "overall": 5.5,
     "pass": false,
     "notes": [
-      "Math is right: $50 x 2 x 12 = $100 x 12 = $1,200.",
-      "Open with the goal, not 'two ways'. Try '$100 a month is $1,200 a year.'",
-      "Add a timing detail: '$50 on the 1st and 15th, or $100 on the 1st.'"
+      "'$100 a month is $1,200 a year.' is a math opener. Lead with the belief: the best savings plan is the one you don't skip.",
+      "Four dollar amounts in the text. The poll options already carry the $50 and $100, so the post text needs none.",
+      "Cut 'Then open your bank app and set that auto-transfer.' Threads should end on the question."
     ],
     "rewritten": true
   },
@@ -29,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-10-1543-same-1-200-a-year-two-wa.jpg",
   "card": "$50 each payday vs $100 a month: ==same== $1,200",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

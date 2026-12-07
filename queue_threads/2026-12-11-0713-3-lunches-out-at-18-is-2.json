@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T07:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "3 lunches out at $18 is $2,808 a year.\n$18 x 3 x 52 weeks = $2,808.\nSkip one a week and $936 stays with you.\nOpen your bank app and count last week's lunches. What's your number?",
+  "text": "Lunch out never feels like a bill.\n\nThree café lunches a week is $2,808 a year.\n\nHow many lunches?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7,
+    "overall": 5.5,
     "pass": false,
     "notes": [
-      "Hook \"3 lunches at $18 is $54 a week.\" leads with the weekly figure. Lead with the yearly cost instead: \"3 lunches out at $18 is $2,808 a year.\"",
-      "The math is correct ($18 x 3 x 52 = $2,808, and $18 x 52 = $936). Put units on every line, e.g. \"$18 x 3 x 52 weeks = $2,808\".",
-      "There's nothing to do today. Add \"Open your bank app and count last week's lunches.\""
+      "'3 lunches out at $18 is $2,808 a year.' needs math to land. Lead with the feeling: lunch out never feels like a bill.",
+      "The calculation is stated twice ('$18 x 3 x 52 weeks = $2,808'). Cut the repeat.",
+      "The $936 saving line adds a fifth number. Drop it."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-0713-3-lunches-out-at-18-is-2.jpg",
-  "card": "3 lunches at [-$18] is ==$2,808== a year"
+  "card": "3 lunches at [-$18] is ==$2,808== a year",
+  "upgrade": "scroll-stop-2026-12-08"
 }

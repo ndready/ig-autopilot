@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T07:43:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "$1,000 covers about 2 weeks of a $2,000 month.\nThat's not a fortune. It's two weeks where a flat tire is an annoyance, not a crisis.\nOpen your bank app and set a $25 weekly auto-transfer. $25 x 40 weeks = $1,000.\nSend this to the friend who says $1,000 is too small to bother.",
+  "text": "\"$1,000 is too small to bother\" is what people say right before a flat tire.\n\nIt's not a fortune. It's the gap between annoying and a crisis.",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.2,
+    "overall": 6,
     "pass": false,
     "notes": [
-      "Hook \"Your first $1,000 isn't a fortune.\" is a negative opener with no stake. Try \"$1,000 covers about 2 weeks of a $2,000 month.\"",
-      "There's no action. Add \"Open your bank app and set a $25 weekly auto-transfer.\" That's $25 x 40 weeks = $1,000, which gives a visible timeline.",
-      "\"Two calm weeks are worth it\" is vague. Show what it buys, like a flat tire being an annoyance, not a crisis."
+      "'$1,000 covers about 2 weeks of a $2,000 month.' is math-first. The best line is 'a flat tire is an annoyance, not a crisis'. Move it up and use it.",
+      "Cut 'Open your bank app and set a $25 weekly auto-transfer. $25 x 40 weeks = $1,000.' It's step-by-step, and it adds a math chain.",
+      "Cut 'Send this to the friend who says $1,000 is too small to bother.' Turn that idea into the opening stance."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-0743-1-000-covers-about-2-wee.jpg",
-  "card": "$1,000 isn't a fortune. It's ==2 weeks== of bills."
+  "card": "$1,000 isn't a fortune. It's ==2 weeks== of bills.",
+  "upgrade": "scroll-stop-2026-12-08"
 }

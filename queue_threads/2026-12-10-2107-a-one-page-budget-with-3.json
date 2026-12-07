@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T21:07:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "A one-page budget beats a 12-tab spreadsheet you opened once.\n\nSay you take home $2,200: bills $1,100, savings $440, fun $660. That's the whole page.\n\nOpen your notes app and type your three numbers tonight. Takes 5 minutes. Send this to the friend with the 12-tab spreadsheet.",
+  "text": "A one-page budget beats a 12-tab spreadsheet you opened once.\n\nBills, saving, yours. If it needs more than three lines, you'll quit it.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.1,
+    "overall": 6.4,
     "pass": false,
     "notes": [
-      "No dollar figures at all. Add an example: say you take home $2,200, then bills $1,100, savings $440, fun $660.",
-      "Math check: $1,100 + $440 + $660 = $2,200.",
-      "'A 12-tab spreadsheet you opened once' is a funny line. Keep it."
+      "Line 1 is the strongest hook in this batch. 'A one-page budget beats a 12-tab spreadsheet you opened once.' is a clear contradiction people recognise. Keep it.",
+      "'Say you take home $2,200...' is the banned setup and a worked example. Cut the three amounts.",
+      "Cut 'Open your notes app and type your three numbers tonight. Takes 5 minutes.' It's step-by-step."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-10-2107-a-one-page-budget-with-3.jpg",
   "card": "One page you read beats ==12 tabs== you don't",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

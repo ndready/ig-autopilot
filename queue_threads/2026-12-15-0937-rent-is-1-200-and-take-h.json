@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-15T09:37:00-05:00",
   "pillar": "bridge",
   "hook_formula": null,
-  "text": "Rent is $1,200. Take-home is $2,800.\n\nWhat percent of your pay is that? Guess in the replies.\n\nThe answer, and the rule of thumb for rent, are in today's carousel on Instagram.",
+  "text": "Your rent feels fine until you do the percent.\n\n$1,200 rent on $2,800 take-home. Guess the percent below. The answer's in today's carousel on Instagram.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.9,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "'Rent is $1,200 and take-home is $2,800.' is a statement, not a hook. Ask the question in line two: 'What percent is that?'",
-      "There are two asks (guess in replies, swipe the carousel). Keep one primary ask and make the carousel the payoff.",
-      "'Try it with your own rent' makes the reader do the division. Give the formula once, or leave it for the carousel."
+      "No lint, but line one is two bare numbers and you have to compute the percent to feel anything. Open on the feeling: 'Your rent feels fine until you do the percent.'",
+      "'Guess the percent below' is a good reply prompt and answerable in one number. Keep it.",
+      "$1,200 vs $2,800 is fine as a contrast, but name the scene (rent day) so it isn't just arithmetic."
     ],
     "rewritten": true
   },
@@ -25,5 +25,5 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue/2026-12-15-1000-rent-as-a-share-of-take-home/slide_01.jpg",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

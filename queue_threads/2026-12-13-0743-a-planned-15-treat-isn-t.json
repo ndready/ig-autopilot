@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-13T07:43:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "A planned $15 treat isn't a leak.\n\n$15 a week is $780 a year, and you picked it on purpose. The leak is the $15 you can't remember spending.\n\nOpen your bank app and find one charge from last week you can't place.\n\nSend this to the friend who feels guilty about coffee.",
+  "text": "A planned $15 treat isn't a leak.\n\nThe leak is the charge you can't place. Spend on purpose, skip the guilt.",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.5,
+    "overall": 6.7,
     "pass": false,
     "notes": [
-      "Math is right: $15 x 52 = $780. The belief flip is a good opener.",
-      "No action for today. Add 'Open your bank app and find one charge from last week you can't place.'",
-      "The real point is planned vs unplanned. Say it: 'The leak is the $15 you don't remember.'"
+      "\"A planned $15 treat isn't a leak.\" is a strong belief-flip that takes the reader's side. Keep it.",
+      "\"$15 a week is $780 a year\" is a second number plus extra math. Drop it.",
+      "Cut \"Open your bank app and find one charge...\". It's step-by-step."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-13-0743-a-planned-15-treat-isn-t.jpg",
-  "card": "A $15 treat is ==not== a leak when you plan it"
+  "card": "A $15 treat is ==not== a leak when you plan it",
+  "upgrade": "scroll-stop-2026-12-08"
 }

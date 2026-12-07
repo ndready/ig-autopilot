@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-15T15:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say $40 a week is your fun money. That's $2,080 a year ($40 x 52).\n\nOpen your bank app and see if you can add a second account. What keeps it from leaking into rent money?",
+  "text": "Fun money that lives in your main account isn't fun money. It's a leak.\n\nWhere does yours live?",
   "topic_tag": "Budgeting",
   "poll": [
     "Cash envelope",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.9,
+    "overall": 5.6,
     "pass": false,
     "notes": [
-      "$160 over 4 weeks is a trivial number. Show the yearly total: $40 x 52 = $2,080.",
-      "'How do you keep it from leaking?' doesn't match the options well. 'Debit card' is not a leak-proofing method. Use 'Separate account' instead.",
-      "Add an action under 10 minutes, like opening a second account in the bank app."
+      "'Say $40 a week is your fun money' is a 'Say...' opener and a calculation. Open with the leak problem instead.",
+      "Cut '$2,080 a year ($40 x 52)'. It's correct, but it's a worked example the poll doesn't need.",
+      "Cut 'Open your bank app and see if you can add a second account.' It's a step, and it answers the poll for the reader."
     ],
     "rewritten": true
   },
@@ -29,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-15-1543-say-40-a-week-is-yours-t.jpg",
   "card": "$40 fun money: ==cash== or card?",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

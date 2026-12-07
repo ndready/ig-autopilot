@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-15T08:33:00-05:00",
   "pillar": "take",
   "hook_formula": 20,
-  "text": "Fun money is allowed. Even while you save your first $1,000.\n\nSay $50 a week goes to savings and $40 a week to fun.\n\nSavings: $50 x 20 weeks = $1,000.\nFun: $40 x 20 weeks = $800.\n\nOpen your bank app and name one account 'Fun'. Send this to the friend who feels guilty buying coffee.",
+  "text": "Fun money is allowed. Even while you save your first $1,000.\n\nA plan with no fun in it is a plan you'll quit.",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.5,
+    "overall": 6.7,
     "pass": false,
     "notes": [
-      "The hook runs 14 words. Cut to 'Fun money is allowed. Even while saving $1,000.'",
-      "'Give fun its own line' is vague. Write 'Open your bank app and name one account Fun.'",
-      "Weekly-to-monthly math ($90 a week is about $390 a month) is right but adds nothing. Show what $40 a week buys over the 20 weeks instead: $800."
+      "'Fun money is allowed' is a strong, permission-giving opener. Keep it.",
+      "Cut 'Say $50 a week goes to savings and $40 a week to fun.' It's a 'Say...' setup, and the two worked lines push the post past 3 lines.",
+      "Cut 'Open your bank app and name one account Fun' and the 'Send this to...' CTA. End on a stance people can argue with."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-15-0833-you-re-allowed-to-spend.jpg",
   "card": "You're allowed to spend $40 on ==fun== while saving.",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

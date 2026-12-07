@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T09:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "$1,400 of bills on $2,800 take-home is 50%. Rule: bills under 50% of pay.\n\nOpen your bank app, add up last month's bills, and divide by what you take home.\n\nWhat's your percent?",
+  "text": "Bills eat more of your pay than it feels like.\n\nUnder 50% of take-home is the line. What's your percent?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.8,
+    "overall": 4.8,
     "pass": false,
     "notes": [
-      "Math is right: $1,400 + $840 + $560 = $2,800, and the split is 50/30/20. It's the same example as posts 7, 11 and 12, so change the angle.",
-      "'Rate it 1 to 10' rates a generic split and gives the reader nothing to do. Ask for their own bills percentage instead.",
-      "Use the rule of thumb: bills under 50% of take-home."
+      "'$1,400 of bills on $2,800 take-home is 50%.' is a calculation as line one. Open with the feeling: bills eat more of your pay than it feels like.",
+      "Accuracy: the example lands at exactly 50%, but the rule says 'under 50%'. The example breaks the rule it teaches. Drop the example and state the rule alone.",
+      "Cut 'Open your bank app, add up last month's bills, and divide...'. It's step-by-step."
     ],
     "rewritten": true
   },
   "style": "rate-it",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

@@ -4,24 +4,23 @@
   "scheduled_at": "2026-12-07T21:07:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say you've saved your first $1,000.\n\nIn checking, it's one tap from a $60 takeout order. Where does yours live?\n\nOpen your bank app and check where your savings sit.",
+  "text": "Your first $1,000 shouldn't sit one tap from a takeout order.\n\nWhere does yours live?",
   "topic_tag": "Saving Money",
   "poll": [
     "In checking",
-    "Separate account",
-    "Separate bank"
+    "Separate account"
   ],
   "humanizer": {
     "score": 88,
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.4,
+    "overall": 5.7,
     "pass": false,
     "notes": [
-      "No number beyond the $1,000. Give the poll a stake: 'In checking, it's one tap from a $60 takeout order.'",
-      "Only two options, and 'Same account as checking' is wordy. Use 'In checking', 'Separate account', 'Separate bank'.",
-      "There's no action. Add 'Open your bank app and check where your savings sit.'"
+      "'Say you've saved...' is a banned hypothetical opener. Open on the punchline: 'Your first $1,000 shouldn't sit one tap from a takeout order.'",
+      "The '$60 takeout' line is a second number. Cut it to keep one.",
+      "'Open your bank app and check' is a step-by-step ending. The poll is the call to action."
     ],
     "rewritten": true
   },
@@ -30,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-07-2107-say-you-ve-just-saved-yo.jpg",
   "card": "First $1,000: same bank or ==separate== account?",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T07:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$400 a month on eating out is $4,800 a year.\nCut a quarter: $100 a month, $1,200 a year. You still get $300 a month to eat out.\nOpen your bank app, add up last month's restaurants and delivery, and take 25%.\nSend this to the friend who says \"it's just dinner.\"",
+  "text": "Cutting dinner out isn't the fix. Trimming a quarter is.\n\nOn $400 a month, that's $1,200 a year back, and you still go out. Fair trade?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.9,
+    "overall": 5.9,
     "pass": false,
     "notes": [
-      "Math checks out ($400 x 12 = $4,800; 25% = $100 a month, $1,200 a year), and the hook names its baseline. Keep both.",
-      "No action. Add: \"Open your bank app, add up last month's restaurants and delivery, and take 25%.\"",
-      "No send line. Add: \"Send this to the friend who says 'it's just dinner.'\""
+      "Line 1 '$400 a month on eating out is $4,800 a year.' opens on math. Lead with the belief-flip: cutting dinner out isn't the fix, trimming a quarter is.",
+      "Five dollar amounts is too many. Keep $400 and $1,200.",
+      "'Open your bank app, add up last month's restaurants...' is a step-by-step instruction. Cut it."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-12-0713-400-a-month-on-eating-ou.jpg",
-  "card": "Eating out ==$400== a month is [-$4,800] a year"
+  "card": "Eating out ==$400== a month is [-$4,800] a year",
+  "upgrade": "scroll-stop-2026-12-08"
 }

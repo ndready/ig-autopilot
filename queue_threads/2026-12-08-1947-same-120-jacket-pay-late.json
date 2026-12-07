@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-08T19:47:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Same $120 jacket.\n\nPay later: 4 payments of $30, jacket today. Save: $30 a week, jacket in 4 weeks, nothing owed.\n\nSame $120, if there are no fees. But three plans open at once is $90 due per round.\n\nWhich one do you pick?",
+  "text": "Same $120 jacket. One way you wear it now and owe later. The other way you wait four weeks and owe nothing.\n\nWhich one are you?",
   "topic_tag": "Debt",
   "poll": [
     "Pay later in 4",
@@ -15,12 +15,12 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 6.4,
+    "overall": 6.2,
     "pass": false,
     "notes": [
-      "The math is right: 4 x $30 = $120 and $30 x 4 weeks = $120. But the stakes are one $120 jacket. Add what happens when three plans overlap: \"Three of these at once is $90 due per round.\"",
-      "Say what the saver gets. Add \"nothing owed\" to the save side so the contrast is concrete.",
-      "\"Same money, if there are no fees\" is a good honest caveat. Keep it."
+      "The A-vs-B setup is a good poll shape. Strip the numbers: five amounts is a worked example.",
+      "'Same $120 jacket.' is a decent opener. Keep it as the only number.",
+      "The '$90 due per round' line is a second lesson. Cut it. It's a different post."
     ],
     "rewritten": true
   },
@@ -29,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-08-1947-same-120-jacket-pay-late.jpg",
   "card": "$120 jacket: pay later or ==save first==?",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

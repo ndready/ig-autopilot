@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-14T09:37:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "Your $640 balance is really $230.\n\nSay $410 in bills hit before payday. $640 - $410 = $230. Payday in 10 days? That's $23 a day.\n\nOpen your bank app and subtract your bills due before payday from your balance.\n\nSend this to the friend who checks their balance and feels rich.",
+  "text": "Your balance isn't your money until the bills have hit.\n\nA $640 balance can really be $230. Feels rich, isn't. Do you subtract yours?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.2,
+    "overall": 6.5,
     "pass": false,
     "notes": [
-      "Hook 'Balance $640. Bills due before payday $410.' reads like a bank statement. Lead with the reveal: 'Your $640 balance is really $230.'",
-      "No action. Add 'Open your bank app and subtract your bills due before payday from your balance.'",
-      "No send or save angle. Add a dry send line for the friend who checks their balance and feels rich."
+      "The 'Your $640 balance is really $230' idea is good, but 'Say $410 in bills hit before payday' is a worked example. Cut it and keep only the punchline.",
+      "Delete 'Open your bank app and subtract...'. Threads is a conversation, so end on a stance or a short question.",
+      "Delete 'Send this to the friend who checks their balance and feels rich.' It is a bot-style CTA and it sounds smug."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-14-0937-balance-640-bills-due-be.jpg",
   "card": "Balance [+$640], bills [-$410] = ==$230== left to spend",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

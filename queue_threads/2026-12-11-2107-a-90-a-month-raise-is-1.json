@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T21:07:00-05:00",
   "pillar": "bridge",
   "hook_formula": null,
-  "text": "A $90 a month raise is $1,080 a year.\nSo why doesn't it feel like one? Today's Instagram carousel lines it up against the price rises that ate it, line by line.\nSend it to the friend who got a raise and still feels broke.",
+  "text": "A raise that doesn't feel like a raise isn't in your head.\n\nPrice rises quietly ate that $90 a month. Today's carousel lines them up, one by one.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,18 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 5.5,
+    "overall": 6.7,
     "pass": false,
     "notes": [
-      "\"Got a raise that doesn't feel like one?\" can be answered \"no\". Lead with the number: \"A $90 a month raise is $1,080 a year.\"",
-      "\"$90 a month raise\" has no yearly total. $90 x 12 = $1,080 gives the stakes.",
-      "Don't invent which price rises ate it. Say the carousel lines it up against them, which is all we know."
+      "Line 1 opens on a calculation. 'So why doesn't it feel like one?' is the real hook. Open on that feeling.",
+      "'Send it to the friend who got a raise...' is a banned Threads closer. End on a stance instead.",
+      "$90 and $1,080 are two numbers for one fact. Keep only $90."
     ],
     "rewritten": true
   },
   "style": "bridge",
   "status": "queued",
   "attempts": 0,
-  "image": "queue/2026-12-11-1000-a-3-raise-vs-3-8-price-growth/slide_01.jpg"
+  "image": "queue/2026-12-11-1000-a-3-raise-vs-3-8-price-growth/slide_01.jpg",
+  "upgrade": "scroll-stop-2026-12-08"
 }

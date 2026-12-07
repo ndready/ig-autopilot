@@ -4,24 +4,23 @@
   "scheduled_at": "2026-12-09T14:43:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "Say $400 is for holiday gifts.\n\nIf it sits in checking next to rent money, it looks like spending money.\n\nWhere does yours live?",
+  "text": "Holiday gift money sitting next to rent money isn't gift money.\n\nIt's spending money with a nickname. Where does yours live?",
   "topic_tag": "Budgeting",
   "poll": [
     "Its own account",
-    "Checking, in my head",
-    "Not set aside yet"
+    "Mixed with rent"
   ],
   "humanizer": {
     "score": 68,
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 5.9,
+    "overall": 6.2,
     "pass": false,
     "notes": [
-      "\"Say $400 is set aside for gifts.\" is weak: no stakes and no reason to care. Add \"If it sits in checking next to rent money, it looks like spending money.\"",
-      "The options leave out people who haven't saved anything. Add \"Not set aside yet\".",
-      "\"Checking, in my head\" is funny and honest. Keep it."
+      "'Say $400 is for holiday gifts' is a banned setup. Open on the insight: gift money next to rent money is spending money.",
+      "The poll has 3 options. Cut to 2 short ones, as the format calls for.",
+      "'Checking, in my head' is a good, honest option. Keep it, or the nearby 'Mixed with rent'."
     ],
     "rewritten": true
   },
@@ -30,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-09-1443-say-400-is-set-aside-for.jpg",
   "card": "Holiday $400: ==own account== or in your head?",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

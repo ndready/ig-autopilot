@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-08T08:03:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Pay in 4 feels like a $60 purchase.\n\nIt's a $240 purchase, paid in four $60 chunks. Say three plans are open at once. That's $180 a month.\n\nOpen your bank app and add up your open Pay in 4 plans. Send this to the friend who says 'it's just $60 today.'",
+  "text": "Pay in 4 doesn't make things cheaper. It makes them quieter.\n\nThe $60 feels small. Three plans open at once doesn't. How many do you have?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -14,14 +14,14 @@
   "status": "queued",
   "attempts": 0,
   "editor": {
-    "overall": 6.6,
+    "overall": 5.8,
     "pass": false,
     "notes": [
-      "The hook is strong and the math is right: 4 x $60 = $240.",
-      "There's no action. Add 'Open your bank app and add up your open Pay in 4 plans.'",
-      "Add stakes with a hypothetical: 'Say three plans are open. That's $180 a month.'"
+      "Accuracy: 'a $60 purchase' paid in four $60 chunks is a $240 purchase, so the framing is muddled. The $180 'a month' is wrong too. Plans usually bill every two weeks, so $180 is per payment round, not per month.",
+      "The 'Pay in 4 feels small' idea is a good belief-flip, but five dollar amounts turn it into a worksheet.",
+      "Two CTAs ('Open your bank app', 'Send this to...') stack on top of each other. Cut both and end on a question."
     ],
     "rewritten": true
   },
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

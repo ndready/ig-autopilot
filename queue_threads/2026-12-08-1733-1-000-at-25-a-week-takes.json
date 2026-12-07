@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-08T17:33:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "$1,000 at $25 a week takes 40 weeks. That's about 9 months.\n\nSlow? Yes. But $25 x 40 = $1,000, no spreadsheet.\n\nOpen your bank app and set a $25 weekly auto-transfer. Send this to the friend who says they'll start when they earn more.",
+  "text": "Waiting until you earn more is how you never start.\n\n$25 a week is slow. It's also the only version that actually happens. Slow and automatic beats fast and abandoned.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 7.4,
+    "overall": 5.1,
     "pass": false,
     "notes": [
-      "The math is right: $1,000 / $25 = 40 weeks. Add 'about 9 months' so it's easier to picture.",
-      "'The balance is slow. The habit is the fast part.' is abstract. Replace it with '$25 x 40 = $1,000, no spreadsheet.'",
-      "There's no send line. Add 'Send this to the friend who says they'll start when they earn more.'"
+      "Line 1 '$1,000 at $25 a week takes 40 weeks' is a calculation. Open on the belief: 'Waiting until you earn more is how you never start.'",
+      "'$25 x 40 = $1,000' repeats the same math. Cut it.",
+      "'Open your bank app and set a $25 weekly auto-transfer' is an instruction. Replace it with a stance people can argue with."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-08-1733-1-000-at-25-a-week-takes.jpg",
   "card": "The first ==$1,000== is a habit, not a balance",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

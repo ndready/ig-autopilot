@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T13:37:00-05:00",
   "pillar": "money_math",
   "hook_formula": 22,
-  "text": "When the Fed (the US central bank) moves rates a quarter point, a $6,000 card balance costs about $15 more a year.\nBut say your card charges 24% APR (yearly interest rate). That's $1,440 a year, or $120 a month.\nThe balance is the lever, not the headline.\nOpen your card app and find your APR.",
+  "text": "Rate headlines aren't your real money problem. Your card's 24% interest is.\n\nThe balance is the lever, not the news.",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.5,
+    "overall": 5.6,
     "pass": false,
     "notes": [
-      "\"Myth: the Fed is why I'm broke.\" implies a personal claim and doesn't explain the Fed. Write \"When the Fed (the US central bank) moves rates a quarter point...\"",
-      "The $1.25 a month result is too small to feel. Add the bigger lever: say a $6,000 balance at 24% APR (yearly interest rate) costs $1,440 a year, or $120 a month.",
-      "The $6,000 balance has no stated rate, so it's hard to follow. Write \"Say your card charges 24%.\" to make it clearly hypothetical."
+      "'When the Fed (the US central bank) moves rates a quarter point...' needs explaining before it lands. Open with the plain-words claim: the rate headline isn't your real money problem.",
+      "The math is correct ($6,000 x 0.25% = $15, 24% = $1,440 = $120 a month). But four amounts plus two parentheticals is too much for Threads. Keep the 24%.",
+      "'The balance is the lever, not the headline.' is a good closer. Keep it."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-1337-when-the-fed-the-us-cent.jpg",
-  "card": "Myth: the Fed broke you. Math: ==$1.25== a month."
+  "card": "Myth: the Fed broke you. Math: ==$1.25== a month.",
+  "upgrade": "scroll-stop-2026-12-08"
 }

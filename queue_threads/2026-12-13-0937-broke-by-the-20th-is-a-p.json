@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-13T09:37:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Broke by the 20th is a pace problem.\n\nSay you've got $1,400 for the next 28 days. That's $50 a day. Spend $70 a day and it's gone on day 20.\n\nOpen your bank app and divide your balance by the days to payday.\n\nSend this to the friend who's broke by the 20th.",
+  "text": "Broke by the 20th isn't a character flaw. It's a pace problem.\n\nNobody ever taught you to pace a paycheck.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.6,
+    "overall": 6.2,
     "pass": false,
     "notes": [
-      "'Divide what's left by the days to payday' doesn't name a screen. Write 'Open your bank app and divide your balance by the days to payday.'",
-      "No send line. Add 'Send this to the friend who's broke by the 20th.'",
-      "Show the fix too: at $50 a day you make it to day 28."
+      "\"Broke by the 20th is a pace problem.\" is a strong reframe. Make it kinder: not a character flaw.",
+      "\"Say you've got $1,400...\" is the banned setup, and it brings a worked example with it.",
+      "Cut \"Open your bank app and divide your balance...\"."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-13-0937-broke-by-the-20th-is-a-p.jpg",
   "card": "Broke by the 20th is a ==timing== problem.",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

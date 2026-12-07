@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-09T09:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Your paycheck lands $200 short of your bills.\n\nRent $1,200. Car insurance $140. Phone $60. Card minimum $35. That's $1,435.\n\nWhich one gets paid first?\n\nOne word is fine.",
+  "text": "Your paycheck lands $200 short of your bills.\n\nWhich one gets paid first?\n\nOne word is fine.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,16 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 6.4,
+    "overall": 7.2,
     "pass": false,
     "notes": [
-      "\"$200 short\" has no baseline. Short of what? The bills add up to $1,435 (1,200 + 140 + 60 + 35). Say so.",
-      "Add the total so readers can check the math: \"That's $1,435 in bills.\"",
-      "The hook \"Your paycheck lands $200 short.\" is strong. Add \"of your bills\" so it's clear."
+      "The hook is a real scene and the question is easy to answer. This is the strongest of the batch.",
+      "The bill list adds six dollar amounts, and the lint flags it. Cut it. The reader fills in their own bills.",
+      "Keep '$200 short' as the single number. The math ($1,435) adds up, so there's no accuracy issue."
     ],
     "rewritten": true
   },
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

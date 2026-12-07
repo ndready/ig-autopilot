@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-08T07:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": 22,
-  "text": "Say your card charges 22% APR on a $1,500 balance. APR is the yearly price of borrowing.\n\n22% x $1,500 = $330 a year. A rise of 0.25 points adds about $4.\n\nThe small headline isn't the problem. The big number is. Open your card app and find your APR.",
+  "text": "Rate hike headlines are loud. Your own APR is the one that actually costs you.\n\nMost people can't name theirs. Can you?",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.5,
+    "overall": 4.6,
     "pass": false,
     "notes": [
-      "The hook is about a $4 change. Lead with the big number, the $330 a year.",
-      "'The 22% you already pay' states a fact about the reader. Reframe: 'Say your card charges 22% APR on a $1,500 balance.'",
-      "Show the units: '22% x $1,500 = $330 a year.'"
+      "'Say your card charges...' is a banned opener and a textbook setup.",
+      "'22% x $1,500 = $330' plus a '0.25 points adds about $4' is a worked example with four numbers. Threads gets none of that.",
+      "The point, that your own rate matters more than the headline, is good. Say it as a stance."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-08-0713-say-your-card-s-apr-rise.jpg",
   "card": "A quarter-point hike adds ==$4== a year on $1,500",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

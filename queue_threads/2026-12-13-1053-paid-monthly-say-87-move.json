@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-13T10:53:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Paid monthly? Say $87 moves to savings on payday.\n\n12 paydays x $87 = $1,044. That's your first $1,000 in a year, no spreadsheet.\n\nOpen your bank app and schedule it for payday.\n\nName that account in 3 words.",
+  "text": "Your first $1,000 doesn't need a spreadsheet.\n\nIt needs one payday transfer you stop thinking about. What's your account called?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.2,
+    "overall": 5.9,
     "pass": false,
     "notes": [
-      "Math is right: 12 x $87 = $1,044. It lands just over the $1,000 promise, so say so: 'your first $1,000 in a year.'",
-      "Show the math with units: '12 paydays x $87 = $1,044.'",
-      "No action. Add 'Open your bank app and schedule it for payday.'"
+      "\"Paid monthly? Say $87 moves...\" is a hypothetical setup. Lead with the belief: your first $1,000 doesn't need a spreadsheet.",
+      "The $87 x 12 = $1,044 line is a worked example. Cut it.",
+      "Cut \"Open your bank app and schedule it for payday.\""
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "scroll-stop-2026-12-08"
 }

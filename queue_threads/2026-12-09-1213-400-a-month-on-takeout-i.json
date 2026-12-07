@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-09T12:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$400 a month on takeout is $4,800 a year.\n\nCut a quarter. That's $100 a month, $1,200 a year. Your first $1,000, plus $200 to spare.\n\nYou still get Friday pizza. Just skip the Tuesday burrito bowl.\n\nToday: search your bank app for last month's delivery orders and add them up.\n\nSend this to the friend who says \"it's only $15.\"",
+  "text": "Quitting takeout is a plan you'll break by Thursday.\n\nA quarter less of a $400 habit is $1,200 a year. Friday pizza survives.",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,15 +12,16 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 8.5,
-    "pass": true,
+    "overall": 6.1,
+    "pass": false,
     "notes": [
-      "Passes. The math checks out: $400 / 4 = $100 a month, x 12 = $1,200 a year, which is $1,000 plus $200.",
-      "This is the strongest post in the batch: unit hook, one action, named send target, dry humour.",
-      "Posts 4, 9 and 10 all use the same $400 takeout example. Space them out across the week or change the example in the others."
-    ]
+      "Line one is a calculation ('$400 a month is $4,800 a year'). Open on the feeling instead.",
+      "Seven dollar amounts. Cut to the $400 habit and the $1,200 result.",
+      "The math is right ($4,800, $1,200). It just doesn't belong in a Threads post."
+    ],
+    "rewritten": true
   },
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

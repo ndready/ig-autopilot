@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T07:13:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Say you find $100 a month in your spending. That's your first $1,000 in 10 months.\n\nOpen your bank app and scroll last month. Where's your $100 hiding? One or two words is fine.",
+  "text": "There's probably $100 a month hiding in your spending.\n\nWhere's yours hiding? One or two words is fine.",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.9,
+    "overall": 4.8,
     "pass": false,
     "notes": [
-      "'Found $100 a month?' has no baseline. Say where it could come from, or frame it as a hypothetical ('Say you find $100 a month').",
-      "'$1,200 a year' is true but doesn't tie to the promise. '$100 a month is your first $1,000 in 10 months' is the stronger stake for this audience.",
-      "No action. Add 'Open your bank app and scroll one month.'"
+      "Line one is a hypothetical calculation ('Say you find $100... 10 months'). Open on the feeling: you've got money hiding and don't know where.",
+      "Cut 'Open your bank app and scroll last month'. It's an instruction.",
+      "The 'One or two words is fine' closer is good. Keep it."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

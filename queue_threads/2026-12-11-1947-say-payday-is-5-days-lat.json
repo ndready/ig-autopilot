@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T19:47:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Payday's 5 days late and you've got $300.\n\nPhone bill is $60. Groceries for 5 days are $100. Electric is $180. That's $340, so you're $40 short.\n\nWhich one do you push back first? One word is plenty.",
+  "text": "Late payday makes every bill feel like an emergency.\n\nYou've got $300 and the bills add up to $340. Which one do you push back first?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.5,
+    "overall": 6.4,
     "pass": false,
     "notes": [
-      "Two actions in one post: 'list the bills' and 'which do you pay first?'. Cut the list.",
-      "'Rent, phone or groceries' has no amounts, so there's no real tradeoff. Give the bills $ amounts that add up past $300.",
-      "Hook 'Say payday is 5 days late' is fine, but '$300' should land in the first 8 words."
+      "'Payday's 5 days late and you've got $300.' is a good named scene. Add the feeling: late payday makes every bill feel like an emergency.",
+      "The $60, $100 and $180 breakdown is a worked example. Keep only $300 vs $340 as the A-vs-B contrast.",
+      "Cut 'That's $340, so you're $40 short.' The reader doesn't need the subtraction."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

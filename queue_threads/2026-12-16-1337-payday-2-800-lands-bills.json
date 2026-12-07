@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T13:37:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Payday. $2,800 lands. $1,400 is already spoken for.\n\nWhich number do you check first: balance, bills, or what's left?\n\nTomorrow, open your bank app and look at 'what's left' first. Send this to the friend who only checks their balance.\n\nOne word is fine.",
+  "text": "Payday: $2,800 lands and half of it is already spoken for.\n\nWhich do you check first: balance, bills, or what's left?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.8,
+    "overall": 6.6,
     "pass": false,
     "notes": [
-      "'Payday: $2,800 lands.' is a scene, not a hook. Add the tension: '$1,400 is already spoken for.'",
-      "There's no action for today. Add 'Open your bank app and look at what's left first.'",
-      "The poll-style question is fine as a 3-word answer. Keep 'One word is fine.'"
+      "The payday scene works, and the question is a real one people can answer in a word. Keep both.",
+      "Cut 'Tomorrow, open your bank app and look at what's left first.' It's a step, and it sits right after the question.",
+      "Cut 'Send this to the friend who only checks their balance.' One post, one ask."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

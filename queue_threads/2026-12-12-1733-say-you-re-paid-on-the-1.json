@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T17:33:00-05:00",
   "pillar": "bridge",
   "hook_formula": null,
-  "text": "Say you're paid on the 15th.\nBills due on the 3rd, 8th and 12th add up to $270. They land 12, 7 and 3 days before payday, the thinnest stretch of your month.\nToday's carousel shows the fix. Send it to the friend who's always broke by the 10th.",
+  "text": "Broke by the 10th is often a calendar problem, not a you problem.\n\nToday's carousel shows where your bills land before payday.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,18 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.1,
+    "overall": 5.8,
     "pass": false,
     "notes": [
-      "\"Float them for 12 days\" is wrong and confusing. Only the 3rd-of-month bill is 12 days from payday. The 8th is 7 days out and the 12th is 3 days out.",
-      "\"Float\" is jargon. Say plainly that these bills land just before payday.",
-      "The hook \"Say your paycheck lands on the 15th\" is slow. Lead with the squeeze: \"Paid on the 15th, but $270 of bills hit before it.\""
+      "'Say you're paid on the 15th.' is a banned opener. Lead with the feeling: broke by the 10th is often a calendar problem, not a you problem.",
+      "The 3rd, 8th and 12th list and $270 total is a worked example. Cut it and let the carousel carry it.",
+      "'Send it to the friend who's always broke by the 10th.' is banned on Threads. End on a line about today's carousel."
     ],
     "rewritten": true
   },
   "style": "bridge",
   "status": "queued",
   "attempts": 0,
-  "image": "queue/2026-12-12-1000-3-bills-land-before-payday-so-you-float/slide_01.jpg"
+  "image": "queue/2026-12-12-1000-3-bills-land-before-payday-so-you-float/slide_01.jpg",
+  "upgrade": "scroll-stop-2026-12-08"
 }

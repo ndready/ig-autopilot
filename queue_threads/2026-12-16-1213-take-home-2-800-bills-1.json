@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T12:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "If you take home $2,800, $1,120 is yours to spend.\n\n$2,800 take-home\n- $1,400 bills\n- $280 savings (10%)\n= $1,120 yours. No guilt.\n\nOpen your bank app and add up your bills. Send this to the friend who feels bad about every purchase.",
+  "text": "Once your bills and savings are paid, the rest is yours.\n\nSpend it without the lecture. You already did the grown-up part.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7,
+    "overall": 6.4,
     "pass": false,
     "notes": [
-      "The hook is a list of numbers. Start with the payoff: 'If you take home $2,800, $1,120 is yours to spend.'",
-      "Show the subtraction as a math block. Include the percent: $1,400 bills is 50%.",
-      "The action has three verbs: open, add up, subtract. Cut to 'Open your bank app and add up your bills.'"
+      "The math checks out ($2,800 - $1,400 - $280 = $1,120). But a budget table is a worksheet, not a Threads post, and it runs past 3 lines.",
+      "The strongest part is 'No guilt.' Open with that permission instead of the sum.",
+      "Cut 'Open your bank app and add up your bills.' and 'Send this to the friend who feels bad...'."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-16-1213-take-home-2-800-bills-1.jpg",
   "card": "Pay [+$2,800], bills [-$1,400], savings [-$280]: ==$1,120== left",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

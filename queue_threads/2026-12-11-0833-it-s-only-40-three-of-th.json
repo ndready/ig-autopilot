@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T08:33:00-05:00",
   "pillar": "money_math",
   "hook_formula": 12,
-  "text": "\"It's only $40.\"\n\nThree of those on pay-later, each split into 4 payments, is $10 x 3 = $30 due every 2 weeks. Four payments, $120 total. Easy to lose track.\n\nOpen your bank app and list every pay-later payment due this month. Send this to the friend who 'only' has three plans.",
+  "text": "\"It's only a small payment\" is how pay-later creeps in.\n\nThree plans at once means $30 leaves your account every two weeks.\n\nQuiet debt is still debt.",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.6,
+    "overall": 6,
     "pass": false,
     "notes": [
-      "'For 6 weeks' is ambiguous. Four payments start at checkout and run across 6 weeks. Say '4 payments of $30, 2 weeks apart.'",
-      "Show the per-purchase math: $40 / 4 = $10, and three buys = $30 per payment, $120 in total.",
-      "'Pay-later' needs a plain definition on first use: 'pay-later (split into 4 payments)'."
+      "\"It's only $40.\" is a recognisable voice in your head and a good scene. Keep the idea, but the follow-up math is a chain ($10 x 3 = $30, four payments, $120).",
+      "Pick one number. '$30 leaves your account every two weeks' is the one that hurts.",
+      "Add a stance line, e.g. 'Quiet debt is still debt.'"
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-0833-it-s-only-40-three-of-th.jpg",
   "card": "'It's only $40' x 3 plans = ==[-$120]== every paycheck",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

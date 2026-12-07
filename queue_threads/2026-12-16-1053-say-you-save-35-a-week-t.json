@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T10:53:00-05:00",
   "pillar": "poll",
   "hook_formula": null,
-  "text": "$35 a week is $1,820 a year. Same total either way.\n\n$35 x 52 = $1,820. $5 x 7 days = $35.\n\nPick the one you'd actually do. Open your bank app and set it up today. Send this to the friend who 'forgets' to save.",
+  "text": "The best savings plan is the one you won't skip.\n\nSame money either way. Which one would you actually do?",
   "topic_tag": "Saving Money",
   "poll": [
     "$5 a day",
@@ -15,12 +15,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.6,
+    "overall": 5.7,
     "pass": false,
     "notes": [
-      "'Say you save $35 a week.' is a weak hook. Use '$35 a week is $1,820 a year. Same total either way.'",
-      "'$5 a day' x 7 = $35, so the claim holds. Say it plainly: '$5 x 7 days = $35'.",
-      "'Whichever you'd actually do wins' is good, but add an action: 'Open your bank app and set it up.'"
+      "Line one is a calculation ($1,820 a year, 'same total either way'). Open with the idea people can pick a side on: the best plan is the one you won't skip.",
+      "Cut '$35 x 52 = $1,820. $5 x 7 days = $35.'. It's a worked example, and the poll options already carry the numbers.",
+      "Cut 'Open your bank app...' and 'Send this to the friend who forgets to save.' Ask only the poll question."
     ],
     "rewritten": true
   },
@@ -29,5 +29,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-16-1053-say-you-save-35-a-week-t.jpg",
   "card": "$5 a day vs $35 on Friday: ==same== money",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

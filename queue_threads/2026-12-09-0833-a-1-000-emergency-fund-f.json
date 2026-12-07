@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-09T08:33:00-05:00",
   "pillar": "take",
   "hook_formula": 3,
-  "text": "A $1,000 emergency fund is boring.\n\nGood. Boring means nothing's on fire.\n\nSay a flat tire costs $400. With $1,000 set aside, that's a bad afternoon, not a card balance.\n\nToday: open your bank app and set a $25 weekly auto-transfer. 40 weeks is $1,000.\n\nSend this to the friend who pays for surprises with a card. What's your weekly number?",
+  "text": "A $1,000 emergency fund is boring.\n\nGood. Boring means nothing's on fire.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,16 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.6,
+    "overall": 6.3,
     "pass": false,
     "notes": [
-      "The dry line \"Boring means nothing's on fire\" is the best thing here. Keep it.",
-      "Make the stakes real. Add \"Say a flat tire costs $400. With $1,000 set aside, that's a bad afternoon, not a card balance.\"",
-      "No send line. Add \"Send this to the friend who pays for surprises with a card.\""
+      "340 characters and 5 lines. Cut to 2-3 lines.",
+      "Keep 'Boring means nothing's on fire.' It's the best line and the stance. Make it the closer.",
+      "Delete 'Say a flat tire costs $400', the app instruction and the 'Send this to' line. Each one breaks a rule."
     ],
     "rewritten": true
   },
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

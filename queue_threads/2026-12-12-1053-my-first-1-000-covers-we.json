@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T10:53:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "My first $1,000 covers ___ weeks of bills.\nSay your bills run $2,000 a month. Divide by 4.3 and that's about $465 a week, so $1,000 lasts a bit over 2 weeks.\nOpen your bank app, add up last month's bills, and do the same. What's your number?",
+  "text": "Your first $1,000 feels like safety. On $2,000 a month of bills, it's two weeks.\n\nHow many weeks is yours?",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.4,
+    "overall": 6.1,
     "pass": false,
     "notes": [
-      "The fill-in-the-blank opener is flat and the math arrives late. Make the hook a question the reader can answer: \"My first $1,000 covers ___ weeks of bills.\"",
-      "The $462 figure needs a method. Say \"divide by 4.3\" so readers can repeat it. That gives about $465 a week.",
-      "No action today. Add: \"Open your bank app, add up last month's bills, and do the same.\""
+      "The fill-in-the-blank opener 'My first $1,000 covers ___ weeks of bills.' makes people stop and do work. Lead with the feeling: $1,000 feels like safety.",
+      "'Say your bills run $2,000 a month. Divide by 4.3...' is a banned setup and a worked example. Cut it.",
+      "'Open your bank app, add up last month's bills...' is a step-by-step instruction. Remove it."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "scroll-stop-2026-12-08"
 }

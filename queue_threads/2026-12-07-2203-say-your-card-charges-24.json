@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-07T22:03:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$1,000 on a card at 24% APR costs about $20 a month.\n\nAPR is the yearly price of borrowing. Leave the balance alone and that's $240 a year to the bank.\n\nOpen your card app and find your APR.",
+  "text": "A card balance feels harmless because the monthly bill is small.\n\nIt's $240 a year to the bank for something you already bought. Know your APR?",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -14,14 +14,14 @@
   "status": "queued",
   "attempts": 0,
   "editor": {
-    "overall": 6,
+    "overall": 4.8,
     "pass": false,
     "notes": [
-      "Math is right: 24% x $1,000 = $240 a year, $20 a month. State the 'if the balance stays put' assumption.",
-      "'Say your card charges 24% interest and you carry $1,000.' is a slow hook. Lead with the cost: '$1,000 on a card at 24% APR costs about $20 a month.'",
-      "APR is never defined. Add 'APR is the yearly price of borrowing.'"
+      "Line 1 'costs about $20 a month' is a calculation with a jargon term (APR). Lead with the feeling: 'A card balance feels harmless because the monthly bill is small.'",
+      "Say the yearly total once ($240) and drop the $1,000 and the $20.",
+      "The APR definition makes it sound like a lesson. Cut it."
     ],
     "rewritten": true
   },
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

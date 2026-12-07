@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T14:43:00-05:00",
   "pillar": "poll",
   "hook_formula": 17,
-  "text": "$50 a week saves $2,600 a year.\n$200 a month saves $2,400.\nThe weekly one wins by $200 and feels smaller. Which would you actually stick with?\nOpen your bank app and set up the one you pick.",
+  "text": "A weekly transfer feels smaller than a monthly one, and it adds up to more.\n\n$50 a week or $200 a month: which would you actually stick with?",
   "topic_tag": "Saving Money",
   "poll": [
     "$50 a week",
@@ -15,12 +15,12 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 6.2,
+    "overall": 6,
     "pass": false,
     "notes": [
-      "The math is right ($50 x 52 = $2,600, $200 x 12 = $2,400), but \"Same goal\" is wrong because the two plans are $200 apart. Say so.",
-      "Make the gap the hook: \"$50 a week saves $2,600 a year. $200 a month saves $2,400.\"",
-      "Name the tradeoff in plain words: the weekly one wins by $200 and feels smaller."
+      "Line 1 '$50 a week saves $2,600 a year.' opens on a calculation. Open on the feeling: 'A weekly transfer feels smaller than a monthly one.'",
+      "Cut '$2,600', '$2,400' and '$200'. Keep only the A-vs-B contrast of $50 a week and $200 a month.",
+      "Delete 'Open your bank app and set up the one you pick.' It's a step-by-step bot closer. End on the poll question."
     ],
     "rewritten": true
   },
@@ -28,5 +28,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-1443-50-a-week-saves-2-600-a.jpg",
-  "card": "$50 a week vs $200 a month: ==$200== a year"
+  "card": "$50 a week vs $200 a month: ==$200== a year",
+  "upgrade": "scroll-stop-2026-12-08"
 }

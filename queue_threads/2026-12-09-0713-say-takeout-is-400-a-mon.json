@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-09T07:13:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$400 a month on takeout is $4,800 a year.\n\nThat's four months of $1,200 rent.\n\nSay that's close to yours. Open your bank app, search 'delivery', and add up last month.\n\nWhat's your number?",
+  "text": "Takeout doesn't feel like a big expense. Until it's $4,800 a year.\n\nWhat's your number?",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.5,
+    "overall": 6.4,
     "pass": false,
     "notes": [
-      "The 3.6% price rise is an unsourced number and a second idea. It's also trivial: $173 more. Cut it.",
-      "Replace it with a bigger comparison: $4,800 a year is four months of $1,200 rent (4 x $1,200 = $4,800).",
-      "The hook is good: a unit and a baseline. Keep \"$400 a month on takeout is $4,800 a year.\""
+      "The $4,800 a year is real stakes. Keep that number only; the $400 and the rent comparison are a chain.",
+      "'Say that's close to yours' is a banned opener.",
+      "'Open your bank app, search delivery...' is step-by-step. Cut it."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-09-0713-say-takeout-is-400-a-mon.jpg",
   "card": "$400 a month is ==$4,800== a year",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

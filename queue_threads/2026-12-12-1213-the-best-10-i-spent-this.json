@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-12T12:13:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Fun money isn't a leak.\n\nSay you set aside $40 a month for it: four $10 wins, $480 a year, zero guilt.\n\nWhat was the best $10 you spent this month? A few words is plenty.",
+  "text": "Fun money isn't a leak. It's the reason the plan survives.\n\nWhat was the best $10 you spent this month?",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.9,
+    "overall": 6.1,
     "pass": false,
     "notes": [
-      "'Open your bank app, find your best $10, and tell us' mixes two actions and an odd one for a fun question. Cut the bank app.",
-      "'The best $10 I spent this month was ___' uses 'I' on a brand account. Switch to 'you'.",
-      "$480 a year of guilt-free fun is the real hook. Lead with it."
+      "'Fun money isn't a leak.' is a good, clear belief-flip. Keep it.",
+      "Cut 'Say you set aside $40...'. It's a banned setup and the math adds nothing.",
+      "The $40, $10 and $480 chain is too many numbers. Keep one: $10."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

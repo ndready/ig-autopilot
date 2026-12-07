@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-09T10:53:00-05:00",
   "pillar": "bridge",
   "hook_formula": 19,
-  "text": "Got $220 left in an FSA? Check it before Dec 31.\n\nAn FSA is a pre-tax account for health costs. If your plan year ends Dec 31, unused money can vanish unless your plan allows carryover or a grace period.\n\nOpen your FSA app and check your balance. Today's Instagram carousel shows what to look for.",
+  "text": "Your own pay shouldn't vanish on Dec 31.\n\nIf you've got $220 left in an FSA, today's carousel shows what to check.",
   "topic_tag": "Money Tips",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6,
+    "overall": 6.3,
     "pass": false,
     "notes": [
-      "The hook is 15 words of conditions and opens on jargon. Lead with the reader's money: \"Got $220 left in an FSA? Check it before Dec 31.\"",
-      "Inconsistent with post 12: this says \"3-minute check\" and post 12 says \"10-minute check\". Don't promise a time. Say \"shows what to look for.\"",
-      "Three ideas in one post: the rule, the definition, the action. Keep the definition and one action."
+      "'Check it before Dec 31' is a to-do, not a feeling. Lead with the unfairness of losing your own pay.",
+      "'FSA' needs a plain-words gloss right away or a tired reader bounces. The explainer paragraph is too long for Threads.",
+      "'Open your FSA app and check your balance' is step-by-step. Let the carousel carry the how-to."
     ],
     "rewritten": true
   },
@@ -25,5 +25,5 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue/2026-12-09-1000-fsa-use-it-or-lose-it-check/slide_01.jpg",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

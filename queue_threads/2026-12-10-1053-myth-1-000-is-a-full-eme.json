@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T10:53:00-05:00",
   "pillar": "money_math",
   "hook_formula": 22,
-  "text": "$1,000 in savings covers about 12 days of bills.\n\nSay your bills run $2,500 a month: $1,000 / $2,500 x 30 = 12 days. Still worth having. It's step one.\n\nOpen your bank app, add up one month of bills, and divide $1,000 by it. Send this to the friend who just hit $1,000.",
+  "text": "Your first $1,000 won't feel like much next to rent.\n\nIt's still the first time a surprise bill is just annoying.",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7,
+    "overall": 5.7,
     "pass": false,
     "notes": [
-      "The 'Myth:/Math:' format is flat. Lead with the surprising number: '$1,000 in savings covers about 12 days.'",
-      "12 days is right: $1,000 / $2,500 x 30 = 12. Show the line so sound-off readers can follow.",
-      "Say 'Say your bills run $2,500 a month', because it's hypothetical."
+      "Line 1 is a fact, not a feeling. Open on how $1,000 feels (small next to rent), then land the point.",
+      "Cut 'Say your bills run $2,500 a month: $1,000 / $2,500 x 30 = 12 days.' Threads isn't the place for a worked example.",
+      "Cut 'Open your bank app, add up one month of bills...'. End on a stance, not homework."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-10-1053-myth-1-000-is-a-full-eme.jpg",
   "card": "$1,000 covers ==12 days== of $2,500 bills",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-10T07:43:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "$200 a month sounds fine. $46 a week sounds like a choice.\n\n($200 x 12 = $2,400. Divided by 52 weeks = $46.)\n\nWeekly numbers are easier to feel. Pick one monthly goal and run that math in your notes app today. Send this to the friend who says 'it's only $200.'",
+  "text": "$200 a month sounds fine. $46 a week sounds like a choice.\n\nMonthly numbers let you off the hook. Weekly ones don't.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "FAIL"
   },
   "editor": {
-    "overall": 6.5,
+    "overall": 6.3,
     "pass": false,
     "notes": [
-      "Accuracy: $200 / 4.3 = $46.51, which rounds to $47, not $46. Use the exact route: $200 x 12 = $2,400, divided by 52 = $46.",
-      "'Divide it by 4.3' is a jargon-ish magic number. Say 'multiply by 12, divide by 52' instead.",
-      "No send line. Add 'Send this to the friend who says it's only $200 a month.'"
+      "'$200 a month sounds fine. $46 a week sounds like a choice.' is an original A-vs-B line. Keep it as line one.",
+      "The bracketed math ($200 x 12 = $2,400, divided by 52) is exactly what Threads shouldn't have. $46 is correct, so you can trust the number.",
+      "'Pick one monthly goal and run the math in your notes app' is homework. End on the stance."
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-10-0743-200-a-month-sounds-fine.jpg",
   "card": "$200 a month sounds fine. ==$46== a week is a choice",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

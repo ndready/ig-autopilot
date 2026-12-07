@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-14T08:33:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "$20 a month is $240 a year. Not huge. Not zero either.\n\nSay it sits in its own savings account and you leave it alone. After 12 months, that's $240 you didn't have before.\n\nWhat's your monthly number?",
+  "text": "Saving $20 a month feels pointless until a year goes by.\n\nWhat's your monthly number?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.8,
+    "overall": 5.4,
     "pass": false,
     "notes": [
-      "Hook 'My savings goal this month is $___.' is a generic fill-in. Open with '$20 a month is $240 a year.'",
-      "'And it's a start' is filler. Use the dry line 'Not huge. Not zero either.'",
-      "Give the number a place to live: a separate savings account you leave alone."
+      "\"$20 a month is $240 a year. Not huge. Not zero either.\" is a calculation opener. Open on the feeling: saving $20 feels pointless.",
+      "\"Say it sits in its own savings account...\" is the banned setup.",
+      "Three dollar amounts. Keep one."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

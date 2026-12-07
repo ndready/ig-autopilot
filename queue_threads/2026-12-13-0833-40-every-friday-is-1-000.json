@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-13T08:33:00-05:00",
   "pillar": "money_math",
   "hook_formula": null,
-  "text": "$40 every Friday is $1,000 in 25 Fridays. That's under 6 months.\n\nOpen your bank app and set a $40 weekly transfer starting this Friday.\n\nWhat's your Friday number?",
+  "text": "Saving $1,000 sounds huge until it's just 25 Fridays.\n\nWhat's your Friday number?",
   "topic_tag": "Saving Money",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.2,
+    "overall": 5.9,
     "pass": false,
     "notes": [
-      "'Rate this plan 1 to 10?' is a bait closer and can't be answered in 3 words. Use 'What's your Friday number?'",
-      "'Set a $40 transfer for this Friday' sounds one-off. Write 'a $40 weekly transfer starting this Friday.'",
-      "No send line. Cut the closing question or add a friend to send it to."
+      "First line is arithmetic. Open with the feeling: $1,000 sounds huge.",
+      "Three dollar amounts. Let \"25 Fridays\" carry the idea against $1,000.",
+      "Cut \"Open your bank app and set a $40 weekly transfer...\". The closing question is enough."
     ],
     "rewritten": true
   },
   "style": "rate-it",
   "status": "queued",
   "attempts": 0,
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

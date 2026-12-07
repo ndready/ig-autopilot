@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T10:53:00-05:00",
   "pillar": "question",
   "hook_formula": null,
-  "text": "Open your bank app. What was your lowest balance last month?\nA $40 low means a $60 surprise bill is a problem. A $400 low means it's a Tuesday.\nJust the number is fine.",
+  "text": "Your lowest balance last month says more than any budget.\n\nJust the number is fine. What was it?",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,16 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 5.5,
+    "overall": 6.4,
     "pass": false,
     "notes": [
-      "\"I check my balance ___ times\" has no $ figure, so it's vague. Ask for a real number: \"What was your lowest balance last month?\"",
-      "Add a worked contrast: a $40 low means a $60 surprise bill is a problem, and a $400 low means it's a Tuesday.",
-      "The first line should carry the action. Open with \"Open your bank app.\" so there's a task under 10 minutes."
+      "'Open your bank app.' as line one is an instruction, not a hook. Open with the idea: your lowest balance says more than your budget.",
+      "'A $40 low means a $60 surprise bill is a problem. A $400 low means it's a Tuesday.' is a nice contrast, but it uses three amounts. Cut it or keep one pair as A vs B.",
+      "'Just the number is fine.' lowers the barrier to replying. Keep it."
     ],
     "rewritten": true
   },
   "style": "fill-blank",
   "status": "queued",
-  "attempts": 0
+  "attempts": 0,
+  "upgrade": "scroll-stop-2026-12-08"
 }

@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-16T15:43:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "A budget doesn't need 15 categories. It needs 3 lines.\n\nSay you take home $2,800:\nBills $1,400 (50%)\nFuture you $560 (20%)\nYours $840 (30%)\n\nThat's $6,720 a year for future you.\n\nOpen your notes app and write your 3 lines. Send this to the friend with a 15-row budget spreadsheet.",
+  "text": "A 15-row budget isn't discipline. It's a reason to quit by March.\n\nBills, future you, yours. Three lines is the whole budget.",
   "topic_tag": "Budgeting",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 7.5,
+    "overall": 6.3,
     "pass": false,
     "notes": [
-      "Shareability is low. Add 'Send this to the friend with a 15-row budget spreadsheet.'",
-      "Add the percents: $1,400 (50%), $560 (20%), $840 (30%). They sum to $2,800, so the math holds.",
-      "'Future you' and 'yours' are good dry labels. Keep them."
+      "The 50/20/30 math is correct ($1,400 / $560 / $840, $6,720 a year). But Threads doesn't take worked examples, so cut the whole block.",
+      "Delete 'Say you take home $2,800:'. 'Say...' setups are the bot template. Open on the feeling instead.",
+      "'A budget doesn't need 15 categories' is a fair line but a bland one. Make it take the reader's side: 'A 15-row budget isn't discipline. It's a reason to quit by March.'"
     ],
     "rewritten": true
   },
@@ -26,5 +26,5 @@
   "attempts": 0,
   "image": "queue_threads/img/2026-12-16-1543-a-budget-doesn-t-need-15.jpg",
   "card": "A budget fits on ==3 lines==: bills, future you, yours.",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }

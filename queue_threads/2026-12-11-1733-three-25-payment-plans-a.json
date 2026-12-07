@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-11T17:33:00-05:00",
   "pillar": "take",
   "hook_formula": null,
-  "text": "Three $25 payment plans are one $75 bill.\nEach one is a $100 coat you could have waited a week for.\nBuy-now-pay-later (splitting a price into 4 payments) feels small. Open your bank app and count your active plans. What's your number?",
+  "text": "Buy-now-pay-later never feels like a bill until you've got three open.\n\nThat's a $75 hit nobody planned for. How many have you got?",
   "topic_tag": "Debt",
   "poll": null,
   "humanizer": {
@@ -12,12 +12,12 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.1,
+    "overall": 5.7,
     "pass": false,
     "notes": [
-      "\"Can't pay today's price in cash? Wait a week.\" is a question the reader can shrug off. Open with the cost reveal: \"Three $25 payment plans are one $75 bill.\"",
-      "One $100 coat is a trivial stake. Stack three plans: 3 x $25 = $75 due each payment date, for $300 of stuff.",
-      "Buy-now-pay-later is never named or explained. Add \"(splitting a price into 4 payments)\"."
+      "'Three $25 payment plans are one $75 bill.' is arithmetic. Lead with the feeling: BNPL never feels like a bill until you have three open.",
+      "The $100 coat adds a third number. Drop it.",
+      "'Open your bank app and count your active plans' is a step-by-step instruction. Cut it."
     ],
     "rewritten": true
   },
@@ -25,5 +25,6 @@
   "status": "queued",
   "attempts": 0,
   "image": "queue_threads/img/2026-12-11-1733-three-25-payment-plans-a.jpg",
-  "card": "Can't pay cash today? ==Wait== a week."
+  "card": "Can't pay cash today? ==Wait== a week.",
+  "upgrade": "scroll-stop-2026-12-08"
 }

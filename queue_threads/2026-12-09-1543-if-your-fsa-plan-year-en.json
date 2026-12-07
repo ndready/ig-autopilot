@@ -4,7 +4,7 @@
   "scheduled_at": "2026-12-09T15:43:00-05:00",
   "pillar": "bridge",
   "hook_formula": 19,
-  "text": "$220 of your pay could vanish on Dec 31.\n\nSay you've got $220 left in an FSA, a pre-tax account for health costs. If your plan year ends Dec 31 and it's use-it-or-lose-it, it's gone. Some plans give a grace period or carryover, so check yours.\n\nOpen your FSA app and check your balance today. The Instagram carousel shows what to look for.\n\nSend this to the friend who forgot they have an FSA.",
+  "text": "Nobody tells you your FSA money can expire.\n\nToday's carousel shows what to check before Dec 31.",
   "topic_tag": "Personal Finance",
   "poll": null,
   "humanizer": {
@@ -12,17 +12,17 @@
     "verdict": "PASS"
   },
   "editor": {
-    "overall": 6.9,
+    "overall": 5.6,
     "pass": false,
     "notes": [
-      "\"FSA\" is never defined. Add \"an FSA, a pre-tax account for health costs.\"",
-      "The hook opens on jargon and conditions. Lead with \"$220 of your pay could vanish on Dec 31.\"",
-      "Inconsistent with post 8: \"10-minute check\" vs \"3-minute check\". Drop the time promise."
+      "'Say you've got...' is banned. 393 characters is far over the limit.",
+      "The hook line '$220 of your pay could vanish' is decent, but the rest is a lecture.",
+      "It duplicates post 3, so run one FSA bridge a day. If both stay, differentiate them."
     ],
     "rewritten": true
   },
   "status": "queued",
   "attempts": 0,
   "image": "queue/2026-12-09-1000-fsa-use-it-or-lose-it-check/slide_01.jpg",
-  "upgrade": "quality-upgrade-2026-12-04"
+  "upgrade": "scroll-stop-2026-12-08"
 }
