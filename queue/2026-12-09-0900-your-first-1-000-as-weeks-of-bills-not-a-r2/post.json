@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-09",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "countup",
+  "hook_formula": 14,
+  "topic": "Your first $1,000 as weeks of bills, not a vague 'emergency fund'",
+  "angle": "Say your bare-bones month is $2,000 (rent, food, transport, phone). That's $2,000 x 12 / 52 = about $462 a week. $1,000 covers about 2 weeks. Saving $50 a week gets you to $1,000 in 20 weeks. Hook: 'Your first ==$1,000== takes 20 weeks, not 20 years'. Keep the tone calm, not scary. | lead with: $1,000 covers about 2 weeks of bills, 20 weeks at $50 | lead with: $1,000 covers about 2 weeks of bills, 20 weeks at $50 | lead with: $1,000 covers about 2 weeks of bills, 20 weeks at $50",
+  "hook": "Nothing saved? Your first ==$1,000== is 20 weeks away.",
+  "source": "daily-scan",
+  "why_now": "The Dec 4 jobs report showed payrolls down 6,000 in November, with September and October revised down by a combined 78,000 jobs. Over the previous 12 months, payroll growth averaged 67,000 a month. Hiring is slow, so a small cushion is a live topic. The next jobs report is Jan 8, 2027.",
+  "variant": "r2",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Nothing saved? Your first ==$1,000== is 20 weeks away.",
+      "score": 82
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your first ==$1,000== takes 20 weeks, not 20 years.",
+      "score": 74
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to start with ==$50== a week.",
+      "score": 71
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you an emergency fund is counted in ==weeks==.",
+      "score": 68
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop saving for a ==vague== emergency fund.",
+      "score": 64
+    }
+  ],
+  "caption": "Nothing saved? Your first $1,000 is 20 weeks away.\nIf your bare-bones month is $2,000 (an example), that's about $462 a week, so $1,000 covers about 2 weeks of bills. Save $50 a week and you're there by week 20.\nSend this to the friend who says they have nothing saved.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 9,
+    "numbers": 9,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook 'Nothing saved? Your first $1,000 is 20 weeks away.' leaves out the $50 a week, so '20 weeks' reads as a claim about everyone. It also uses two numbers that aren't an A-vs-B contrast. Try 'Nothing saved? Start with $50 a week.' or 'Nothing saved? That's 20 weeks from fixed.' Put the $50 in the first beat's on-screen label so the number is earned.",
+      "Talkability is bland and correct. Nothing here takes a side or invites a 'this is me'. Add a mildly bold stance line, e.g. beat 4: 'An emergency fund isn't a number. It's weeks of bills.' Then close the caption with a 3-word comment prompt: 'What's your weekly number?'",
+      "The strongest number is buried. '$1,000 covers only 2 weeks' is the surprising bit, and the draft treats it as a mid-reel fact. Keep the tone calm, but show 2 weeks as the big visual in beat 2 and make 20 weeks the relief in beat 3. That gives a clearer tension-to-release arc.",
+      "Beat 2 line is two sentences with three numbers ('$2,000... $462 a week... 2 weeks'). Spoken, it's hard to follow. Cut it to: 'Your bills run about $462 a week. So $1,000 buys you 2 weeks.' Leave '$2,000 x 12 / 52' as the small note on screen only.",
+      "The last beat is a 4-item checklist, which is text-heavy for a sound-off viewer. The line is also 15 words and doesn't loop back to the hook. Replace the checklist with a count or flip visual that returns to '20 weeks', with the on-screen rule 'Count savings in weeks'. Trim the line to 'Count savings in weeks, not dollars. Your first rung is 20 weeks away.'",
+      "The caption repeats the hook word for word and ends with the 'Send this to the friend who...' CTA. That's acceptable on Instagram, but name a sharper person ('the friend who says they'll start saving in January') and make sure the previous post didn't use the same CTA."
+    ]
+  },
+  "scheduled_at": "2026-12-09T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 33",
+  "beats": [
+    {
+      "line": "Nothing saved? Your first $1,000 is 20 weeks away.",
+      "text": "Nothing saved? Your first ==$1,000== is 20 weeks away.",
+      "label": "start here",
+      "visual": {
+        "type": "count",
+        "number": "20 weeks",
+        "label": "to your first ==$1,000=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Bare-bones month: $2,000. That's $462 a week, so $1,000 covers about 2 weeks.",
+      "text": "$1,000 covers ==2 weeks== of bills",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "bills a week",
+          "value": "$462",
+          "note": "$2,000 x 12 / 52"
+        },
+        "right": {
+          "label": "your $1,000",
+          "value": "2 weeks",
+          "note": "of bare-bones bills"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Save $50 a week. Week 20, you're there.",
+      "text": "==$50== a week, week 20",
+      "label": "the climb",
+      "visual": {
+        "type": "growth",
+        "title": "Saving ==$50== a week",
+        "items": [
+          [
+            "wk 5",
+            "$250"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 15",
+            "$750"
+          ],
+          [
+            "wk 20",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Count savings in weeks of bills. $1,000 isn't an emergency fund. It's a start.",
+      "text": "It's a ==start==, not the finish",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Your first rung",
+        "items": [
+          "Know your bare-bones week",
+          "Count savings in weeks",
+          "$1,000 is rung one",
+          "Add more weeks from there"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Nothing saved? 20 weeks.",
+  "cover_sub": "",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 20.667
+  }
+}
