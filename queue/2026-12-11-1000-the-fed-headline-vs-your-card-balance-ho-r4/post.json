@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-11",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "countup",
+  "hook_formula": "Not-your-fault flip (feeling-first)",
+  "topic": "The Fed headline vs your card balance. Hook: A quarter-point Fed move ",
+  "angle": "APR is the yearly price of borrowing. A 0.25-point change on a $5,000 card balance is $5,000 x 0.0025 = $12.50 a year, about $1 a month. At about 20% APR, the same $5,000 costs about $83 a month in interest if the balance never moves. Rule of thumb: your payment habit moves your interest more than the headline does. Do not predict the Fed's direction. | lead with: A quarter point is $12.50 a year, 20% APR is $83 a month | lead with: A quarter point is $12.50 a year, 20% APR is $83 a month | lead with: A quarter point is $12.50 a year, 20% APR is $83 a month",
+  "hook": "Rate headlines aren't why your card balance ==hurts==.",
+  "source": "daily-scan",
+  "why_now": "The Fed announces its decision Wednesday Dec 9 after a Dec 8 to 9 meeting, so rate talk will be everywhere this week. Sources conflict on what is expected: BankingPower and others say a quarter-point hike is expected, while Fortune's Dec 4 savings piece says observers don't expect a cut. Keep the post direction-neutral. The roughly 20% card APR figure comes from a lower-quality source, so label it 'say your card is 20%'.",
+  "variant": "r4",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Not-your-fault flip (feeling-first)",
+      "text": "Rate headlines aren't why your card balance ==hurts==.",
+      "score": 88
+    },
+    {
+      "formula": "Contradiction (A-vs-B number)",
+      "text": "The Fed headline moves your card ==$1== a month.",
+      "score": 82
+    },
+    {
+      "formula": "Permission (#20)",
+      "text": "You're allowed to ignore the ==Fed== headline.",
+      "score": 75
+    },
+    {
+      "formula": "Nobody Tells You (#3)",
+      "text": "Nobody tells you what a ==quarter point== really changes.",
+      "score": 70
+    },
+    {
+      "formula": "Head To Head (#17)",
+      "text": "A Fed move vs your card: ==$1== vs $83 a month.",
+      "score": 66
+    }
+  ],
+  "caption": "Rate headlines aren't why your card balance hurts.\nOn a $5,000 balance, a quarter-point move is about $1 a month, up or down. Say your card is 20%: that same balance is about $83 a month in interest if it never moves.\nWhat's your APR? Follow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.9,
+    "hook_words": 8,
+    "numbers": 27,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Cover hook: \"Rate headlines aren't why your card balance ==hurts==.\" is feeling-first, but \"rate headlines\" is abstract and takes a beat to parse. Name the thing: \"The Fed headline isn't why your card balance hurts.\" Or take a bolder side: \"Your card balance doesn't care what the Fed does.\" The talkability score depends on this line.",
+      "Slide 2 (versus: \"0.25 pt\" vs \"$5,000\") compares two different units, so nothing is shown. It spends a slide before the payoff arrives. Cut it, or make it a real A-vs-B using dollars: \"Fed move: $12.50 a year\" vs \"Your card at 20%: $1,000 a year\". Slide 4 already does this well, so consider moving that contrast earlier and dropping slide 2.",
+      "Too many numbers: $12.50, $1, $83, $1,000, $17, $200, $800, $600. The one number that matters is $1 vs $83 a month, and the other figures bury it. Slide 3 repeats \"$12.50 a year\" and slide 4 repeats it again. Say it once on slide 3, then let slide 4 carry only the $83 gap.",
+      "Slide 5: \"Pay down $1,000, save ==$17== a month\" adds a fresh stat, and the math line says \"$200 a year back\" while the title says per month. Pick one unit. Use \"$200 a year back\" in both, or lead with \"about $17 a month\" and cut the math line. Also change the body \"A quarter point is $1.\" to \"That's 17x a quarter point.\" so it pays off the hook.",
+      "Slide 7 table repeats the slide 5 lesson, and its right column of \"[-$1,000]\" has no label, so the reader can't tell it means interest per year. Add the column headers \"balance\" and \"interest a year\", or merge slides 5 and 7 to tighten the arc. Slides 6 and 7 are both lists and sit back to back, so swap in a bars visual (balance vs yearly interest) to vary the look.",
+      "Talkability: the CTA \"Send this to whoever panics at rate headlines\" is decent. The caption's \"What's your APR?\" is good, because it's answerable in 3 words. A bolder stance would help the reply rate, for example ending the caption with \"The headline is noise. Your payment is the lever.\" Keep direction-neutral and say \"say 20%\" everywhere, which is done well."
+    ]
+  },
+  "scheduled_at": "2026-12-11T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 46",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Rate headlines aren't why your card balance ==hurts==.",
+      "sub": "a quarter point on a $5,000 balance",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "the headline",
+        "value": "0.25 pt",
+        "note": "a quarter point, up or down"
+      },
+      "right": {
+        "label": "your card",
+        "value": "$5,000",
+        "note": "say your card is 20% APR"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$1",
+      "title": "a month, about. A ==quarter point== on $5,000 is $12.50 a year, up or down."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "change from a quarter point",
+        "value": "$12.50",
+        "note": "a year, up or down"
+      },
+      "right": {
+        "label": "total interest, say 20%",
+        "value": "$1,000",
+        "note": "a year, about $83 a month"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the lever",
+      "title": "Pay down $1,000, save ==$17== a month",
+      "math": [
+        "$1,000 x 20%",
+        "= [+$200] a year back"
+      ],
+      "body": "A quarter point is $1."
+    },
+    {
+      "template": "checklist",
+      "title": "Do this on payday",
+      "items": [
+        "Find your card's APR",
+        "Pick one amount, like $50 extra",
+        "Auto-send it on payday",
+        "Check the balance, skip the headline"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Say 20% APR, a year",
+      "rows": [
+        [
+          "$5,000 owed",
+          "[-$1,000]"
+        ],
+        [
+          "$4,000 owed",
+          "[-$800]"
+        ],
+        [
+          "$3,000 owed",
+          "[-$600]"
+        ]
+      ],
+      "total": [
+        "Each $1,000 paid down",
+        "[+$200]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever panics at rate headlines",
+      "body": "Examples, not advice. Your APR may differ. Follow for one money page a day."
+    }
+  ],
+  "alt_text": "Carousel on card interest. A quarter-point rate move on a $5,000 balance changes about $12.50 a year, roughly $1 a month, up or down. At a say-20% APR the same balance is about $1,000 a year in interest, roughly $83 a month, if it never moves. Paying down $1,000 saves about $200 a year, roughly $17 a month. Includes a payday checklist and a summary table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T12:00:00-05:00",
+    "status": "queued"
+  }
+}

@@ -1,30 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Math checks out: A is $4,800 + $1,000 = $5,800 and B is $4,200 + $2,000 = $6,200, so B is $400 worse. Break-even at $1,600 in bills is also right. Beat 4's line says 'Break even is $1,600 in bills' but nothing on screen shows it. Add it to the versus visual as a footer, e.g. 'Under $1,600 in bills, B wins'. That is the most useful number in the reel and a sound-off viewer never sees it.",
-      "Beat 1 hook '+$600 in a healthy year, -$400 in a big one' never says where the $50 comes from, and 'a big one' is vague. The playbook says to name the baseline. Try '$50 less a month. Up to $400 worse a year.' or keep the current hook and make the beat 1 line say 'Plan B is $50 a month cheaper. A big medical year can still cost you $400 more.' Also, the brief's formula is 22 but the lead hook is formula 13. Either lead with the formula 22 variant ($80 score) or update the brief.",
-      "Beat 5 action is weak and incomplete. 'Find monthly premium, x 12' skips the deductible, which is the whole point. Replace the checklist with: 'Open your plan page', 'Write premium x 12', 'Add the deductible', 'Compare the two totals'. Keep each item to 7 words or fewer.",
-      "Beat 6 puts two things in one beat: the rule and the send line. The rule 'up to $400 worse' only holds for this example, so it isn't a rule of thumb. Use a saveable rule with a number, such as 'Extra deductible bigger than yearly premium savings? Cheaper plan can lose.' Then put 'Send this to the friend who picks the cheapest plan' on screen as the CTA, not only in the voice line.",
-      "Caption says 'out-of-pocket max' without defining it, which breaks the playbook rule on jargon. Define it in a few words ('the most you'd pay in a year') or cut it to keep one idea. Beat 2's line is also heavy: three facts in one sentence. Split the 'Premium is your monthly price' definition from the 'B saves $600' result, or shorten the line to 'Plan B is $50 cheaper a month. Healthy year: it saves $600.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Usefulness: the reel never gives a under-10-minute action. Change the last line to: \"Open your card app, find the APR, and set an extra $25 a month. Send this to the friend who never checks their card rate.\" That gives one action that names the screen, then one send line. Don't stack more on the beat.",
-      "Hook: \"Guess the number: $3,000 card, $100 a month\" has no baseline and no pain. The playbook says to name the basis. Try \"$3,000 card, $100 a month. Guess how long.\" Or put the stakes in the on-screen text: \"$100 a month. How many years?\" Keep the APR out of the hook but show \"24% APR\" on beat 1 so the quiz is fair.",
-      "Accuracy and clarity: the math checks out. At 24% APR (2% a month), $100 a month takes about 46.3 months and about $1,627 in interest. $125 a month takes about 33 months and about $1,128. Add one caveat so the numbers aren't read as a promise: in beat 2 or 3, say \"if you add no new purchases and the rate stays 24%.\" Also, beat 3 says \"Almost four years\" but the quiz answer is \"4 years\". Make the answer option \"About 4 years\" so the reveal isn't a rounding quibble.",
-      "Specificity: beat 5 has four numbers in one line ($125, 33 months, $1,130, plus the $25). Give each its own line, as the playbook says. Write it as '$100 + $25 = $125 a month', then '33 months', then '$1,130 interest'. The versus visual already carries the comparison, so trim the spoken line to \"Add $25. That's $125 a month. Done in 33 months.\"",
-      "Visual: beat 1 and beat 6 have visual null, so the cover and the ending are plain text. Give beat 1 a quiz-style big \"$3,000 / $100 a month\" card, and give beat 6 a count visual: \"$500 saved, 13 months sooner\". Then all six beats show the idea. The on-screen text \"Extra $25 saves $500\" should also say \"on a $3,000 card\" so a sound-off viewer has the baseline."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 7.8,
     "pass": false,
     "notes": [
@@ -3591,6 +3567,30 @@
       "Slide 5 ($40 a month) is the weakest slide. It shrinks the stakes from $480 a year to a small monthly figure and repeats slide 3. Replace it with a big_number of \"$480\" and the label \"a year, at an example 24% APR\", or cut it. Then the cover, bars and big number all reinforce one number.",
       "Slide 7's table mixes units and compares unlike things. \"Fed hike: $5 more\" is a cost on $2,000, while \"Pay down $500: $120 less\" is a yearly saving. The \"wins by $115\" total is a bland result. Label the rows \"interest a year\" and make the total line the rule of thumb: \"Pay the balance first. It beats watching the Fed.\" The checklist and table also overlap, so you could drop one.",
       "There is no reason to send this and no named person. Add a send line in the caption or on the CTA slide, such as \"Send this to the friend who checks rate news but not their card statement.\" Keep the comment prompt \"What's your APR?\", but end the caption with the follow line \"Follow for one money page a day\". The caption's first line also just repeats the cover, so lead with the $5 vs $480 contrast instead."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Cover: 'The Fed headline is scary. It's $1 a month.' The 'It's' only lands after reading the sub, and 'scary' assumes a feeling the reader may not have. Try 'The Fed headline moves your card $1 a month.' Or take the reader's side: 'Rate headlines aren't why your card balance hurts.' That one is already in your hook list and matches the brief's not-your-fault formula. If you keep the current line, move 'on a $5,000 card balance' into the headline's first beat.",
+      "The same comparison appears four times: cover, versus (slide 4), bars (slide 5) and table (slide 8). Cut the bars slide or the table slide. Use the freed slot for something new, such as 'pay $1,000 down = $17 a month back, 17x a quarter point'. That is your strongest line and it is buried in slide 6.",
+      "Slide 4 compares unlike things. '$1 quarter-point move' is a change, while '$83' is total monthly interest. Relabel left to 'extra cost of a quarter point' and right to 'total interest at 20%'. Also keep units the same: slides 4 and 5 switch between month and year, so pick one for the contrast.",
+      "Slide 6 says 'Owe less, pay less interest' but never says how, and its body is empty. Add one action line: 'Pay down $1,000 and you save $17 a month. A quarter-point move is $1.' The checklist item 'Pay more than the minimum' is generic. Replace it with 'Pick one payday amount, like $50 extra.' Also check that the bracket marks on '[-$83]' and '[+$17]' render clearly as red or green. If they don't, drop them.",
+      "Direction-neutral wording is only partly held. '$1 a month' and 'costs' read like a hike. Add a half-line on slide 3 or 4, such as 'up or down, a quarter point is about $1 a month.' Slide 2 is a text-only 'step' with an empty math array. Make it a visual, for example a headline mock beside '$5,000 balance', or merge it into the cover and cut a slide. The cta slide drops the 'Follow for one money page a day' line, and the caption has no 3-word comment question. Add 'What's your APR?' to invite replies."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Cover hook: \"Rate headlines aren't why your card balance ==hurts==.\" is feeling-first, but \"rate headlines\" is abstract and takes a beat to parse. Name the thing: \"The Fed headline isn't why your card balance hurts.\" Or take a bolder side: \"Your card balance doesn't care what the Fed does.\" The talkability score depends on this line.",
+      "Slide 2 (versus: \"0.25 pt\" vs \"$5,000\") compares two different units, so nothing is shown. It spends a slide before the payoff arrives. Cut it, or make it a real A-vs-B using dollars: \"Fed move: $12.50 a year\" vs \"Your card at 20%: $1,000 a year\". Slide 4 already does this well, so consider moving that contrast earlier and dropping slide 2.",
+      "Too many numbers: $12.50, $1, $83, $1,000, $17, $200, $800, $600. The one number that matters is $1 vs $83 a month, and the other figures bury it. Slide 3 repeats \"$12.50 a year\" and slide 4 repeats it again. Say it once on slide 3, then let slide 4 carry only the $83 gap.",
+      "Slide 5: \"Pay down $1,000, save ==$17== a month\" adds a fresh stat, and the math line says \"$200 a year back\" while the title says per month. Pick one unit. Use \"$200 a year back\" in both, or lead with \"about $17 a month\" and cut the math line. Also change the body \"A quarter point is $1.\" to \"That's 17x a quarter point.\" so it pays off the hook.",
+      "Slide 7 table repeats the slide 5 lesson, and its right column of \"[-$1,000]\" has no label, so the reader can't tell it means interest per year. Add the column headers \"balance\" and \"interest a year\", or merge slides 5 and 7 to tighten the arc. Slides 6 and 7 are both lists and sit back to back, so swap in a bars visual (balance vs yearly interest) to vary the look."
     ]
   }
 ]
