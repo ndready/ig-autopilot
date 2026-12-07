@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-10",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "checklist",
+  "hook_formula": "Permission",
+  "topic": "3 bills are due before your paycheck lands",
+  "angle": "Paycheck on the 15th. Phone $120 + internet $90 + insurance $60 = $270 due on the 3rd to 12th, so you float $270 for 12 days. Do this tonight: move those due dates to after payday. | lead with: You float $270 for 12 days before payday | lead with: You float $270 of bills for 12 days before payday | lead with: You float $270 of bills for 12 days before payday",
+  "hook": "You're not bad with money. Your ==due dates== are.",
+  "source": "evergreen",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "Permission",
+      "text": "You're not bad with money. Your ==due dates== are.",
+      "score": 86
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "You pay ==$270== of bills before you get paid",
+      "score": 80
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "Your bank shouldn't pick your ==due dates==.",
+      "score": 76
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "Broke by the 10th? It's the ==calendar==.",
+      "score": 74
+    },
+    {
+      "formula": "If This, Then Watch",
+      "text": "Paid on the 15th? ==Read this== tonight.",
+      "score": 68
+    }
+  ],
+  "caption": "You're not bad with money. Your due dates are.\nPhone, internet and insurance hit on the 3rd, 8th and 12th. That's $270 you cover before a payday on the 15th. Ask each one for a date after payday, or a one-time move if there's no setting.\nSend this to the friend who's broke by the 10th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: \"You're not bad with money. Your due dates are.\" takes the reader's side, but the brief asked for a named scene plus one number, and beat 1 has no number or object. Either lead with \"You pay $270 of bills before you get paid\" (your #2 hook, which names the scene and gives the number in one second), or keep the permission line and put the $270 in the beat 1 visual. At the moment the receipt shows the math but the hook text says nothing concrete.",
+      "Beat 1 is too busy for the first 2.7 seconds. A 3-item receipt plus a total sits under an abstract headline. Cut the receipt to a big \"$270\" with \"due before payday\" under it, then let the receipt appear in beat 2 as the proof.",
+      "Accuracy and wording: beat 4 says \"Now it's $0 before payday.\" That only holds if every biller agrees to move the date. Write \"Aim for $0 before payday\" or \"Best case: $0 before payday.\" Also drop \"Your bank shouldn't pick your due dates\" if you reuse it. Billers set the due dates, not the bank, so it's wrong. The draft correctly avoids \"12 days\", because only the phone bill floats 12 days. The 8th floats 7 and the 12th floats 3.",
+      "Stakes: $270 once is mild. Add one line that makes it feel bigger, in plain words and not a chain of math. For example, \"That's $270 of your rent money gone before you're paid, every month.\" Keep it to one number.",
+      "Visuals: beats 2 and 4 are both big-number \"count\" cards, so the reel looks repetitive. Make beat 4 a before/after flip, such as \"3 bills before payday\" becoming \"0\", or a calendar showing the due dates moving past the 15th. The line \"Paycheck first. Bills second.\" is also confusing, since the bills still get paid. Use \"Bills after payday\" as the rule to remember."
+    ]
+  },
+  "scheduled_at": "2026-12-10T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 42",
+  "beats": [
+    {
+      "line": "You're not bad with money. Your due dates are.",
+      "text": "You're not bad with money. Your ==due dates== are.",
+      "label": "the scene",
+      "visual": {
+        "type": "receipt",
+        "title": "Due ==before== the 15th",
+        "items": [
+          [
+            "Phone, due 3rd",
+            "[-$120]"
+          ],
+          [
+            "Internet, due 8th",
+            "[-$90]"
+          ],
+          [
+            "Insurance, due 12th",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "Bills before payday",
+          "[-$270]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You cover $270 of bills before you get paid.",
+      "text": "You cover ==$270== before payday",
+      "label": "the gap",
+      "visual": {
+        "type": "count",
+        "number": "$270",
+        "label": "of bills paid before ==payday=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, ask for due dates after the 15th. No setting? Ask for a one-time move.",
+      "text": "Move the due dates",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Find each bill's due date",
+          "Ask for a day after the 15th",
+          "No setting? Ask for a move"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Now it's $0 before payday. Send this to the friend who's broke by the 10th.",
+      "text": "Paycheck first. Bills second.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "of bills paid before ==payday=="
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "You're not bad with money. Your ==due dates== are.",
+  "cover_sub": "it's the calendar",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.845
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T20:30:00-05:00",
+    "status": "queued"
+  }
+}
