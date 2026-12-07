@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Accuracy: the weekly figure is wrong for the story. The versus slide says $194 'lasts until payday', but $840 / 4 weeks = $210. $194 only works if you divide by 52 weeks, and the slide never says so. The checklist item 'Move $194 to spending Mondays' has the same problem, since 4 Mondays x $194 = $776, not $840. Use $210 a week ('$840 / 4 weeks = $210') on the versus slide and in the checklist, and show that division on the slide.",
-      "Clarity and one-action rule: the checklist has four actions ('Open your bank app', 'Send $560', 'Set aside $1,400', 'Move $194 Mondays'). Cut it to the under-10-minute payday move: 'Open your bank app', 'Set up a $560 transfer on payday', 'Set up a $210 weekly transfer to spending'. Make sure every item matches the numbers on the earlier slides.",
-      "Accuracy and consistency: 'Send $560 to future you' contradicts slide 7, where $280 goes to debt and $280 to savings. Write 'Send $280 to savings, $280 to debt', or rename line 3 to 'Savings and debt'. Also, '$1,000 lands in about 4 months at $280' is 3.6 months, so write 'Your first $1,000 by month 4 at $280 a month'.",
-      "Redundancy and jargon: the table slide repeats the split slide (same three numbers). Replace the table with a screenshot card that adds something new, such as the yearly totals: $16,800 bills, $10,080 yours, $6,720 future you. That also lifts the stakes, because '$10,080 a year, guilt-free' is a stronger permission hook than $840. Also define '50 / 30 / 20' the first time it appears ('50% needs, 30% yours, 20% future'). Right now it shows up cold in the table title and the CTA.",
-      "Originality and caption: 50/30/20 is the 100th version of this tip. Make the fresh angle the permission piece ('$840 is yours, no guilt'), and cut the unsourced 'Stop budgeting in 12 categories' framing and the slide 2 title '3 lines beat 12 categories', since '12' is an arbitrary number. The caption also lacks the standard close, so add 'Follow for one money page a day' after the send line."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Accuracy, weekly math: slide 6 says '$840 / 4 weeks = $210 a week', and the checklist repeats a $210 weekly transfer. But $210 x 52 weeks = $10,920, which is $840 more than the $10,080 a year the deck promises. Replace the weekly idea with two transfers, '$420 on the 1st, $420 on the 15th', or use '$194 a week ($840 x 12 / 52)'. Keep the checklist item to match.",
-      "Accuracy, savings transfer: the checklist says 'Set a $560 payday transfer', but slide 7 splits the $560 into $280 savings and $280 debt. A $560 transfer to savings contradicts that, and it skips the debt payment. Write 'Set a $280 payday transfer to savings' and 'Pay $280 to your debt on payday'. Slide 7 should also show the check: '$280 x 4 = $1,120, so $1,000 by month 4'. Right now '$1,000 by month 4' just appears.",
-      "Accuracy, table signs: every row on the final table is shown as negative, including Savings, and the total is '+$33,600'. The rows add to -$33,600, so the table reads as if it contradicts itself. Show the three rows without minus signs, or as '$16,800 / $10,080 / $6,720', and make the total '= $33,600 a year'. Add a monthly column ('$1,400 / $840 / $560') so this one slide can be screenshotted alone, as the brief asked.",
-      "Originality and stakes: 50/30/20 is a very common tip, and the cover hides the real stake. The strongest lines here are the permission framing and '$10,080 a year, guilt-free', and the yearly number only shows up on slide 3. Move it into the cover: 'Guilt-free $840 a month is $10,080 a year' (your own 82-score hook). Change the sub 'Here's the 3-line split, line by line' to something like 'The 3-line split for a $2,800 paycheck', so it adds information instead of repeating.",
-      "Shareability and clarity: the CTA names a person ('the friend starting their first job') but gives no reason. Write 'Send this to the friend who feels guilty buying anything'. Also define take-home once, on slide 2: 'Take-home is what lands in your account after tax.' Slide 2 is the only text-heavy slide with no visual, so cut it to two short lines or add a tiny 3-line graphic."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "Slide 7 title says 'Pay future you first', but slide 5 says 'Bills and basics come first'. Two 'firsts' muddy the idea. Change slide 7 to 'Then pay future you' or 'Line 3: future you gets $560'.",
-      "The checklist asks for three actions: a $280 savings transfer, a $280 debt payment and a $420 twice-monthly payout. That breaks the one-action rule and is more than 10 minutes of work. Cut it to one: 'Open your bank app and set a $280 auto-transfer to savings on payday'. Move the debt and $420 steps to a caption line or a later post.",
-      "This is the 50/30/20 split with new labels, so originality is low. Make the angle the guilt-free yearly figure: name it ('the $10,080 line') and show what $840 a month looks like in $ terms, such as '$210 a week, about $28 a day'. Otherwise readers will see it as the 100th budget rule.",
-      "Slide 4 (split) and slide 9 (table) show the same three numbers, so the second reads as repetition. Either drop slide 4 and let slide 9 carry the split, or make slide 9 the only year view and have slide 4 show the split as bars or a proportional bar. Also fix the table title 'month | year' and the pipes inside cells: use a header row ('Month', 'Year') with separate columns.",
-      "The paycheck is never stated as monthly, yet the table treats it as per month and the audience is paid monthly. Add 'paid monthly' to slide 2: 'Say you take home $2,800 a month.' The 'Easy to overspend' note on slide 6 is an unsupported claim. Replace it with a plain fact such as '$420 on the 1st, $420 on the 15th'. The caption also lacks the standard close, so add 'Follow for one money page a day'. Slide 2 is a text-heavy 'step' slide, so make it a visual such as a single big '$2,800' with the 'take-home' definition underneath."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.7,
-    "pass": false,
-    "notes": [
-      "Slide 4 (big number $10,080) repeats the cover hook almost word for word, so the deck spends a slide on something the reader already saw. Replace it with a new reveal. For example, a big_number of '$900 a month on rent is 32% of pay' or a 'what $840 buys' line. Or cut the slide and let the split flow straight into line 1.",
-      "The action doesn't match the story. The deck is about guilt-free spending, but the only 10-minute job is the $280 savings transfer, and the $280 to debt never gets an action. Pick one action and make it the payoff. For example, change the checklist title to 'One 10-minute job tonight' and the items to 'Open your bank app', 'Pick your savings account', 'Set $280 auto-transfer on payday'. Then cut the debt half from the example, or label it 'optional second transfer' on a later post.",
-      "The split is 50/30/20 with different labels (bills $1,400 = 50%, yours $840 = 30%, future you $560 = 20%). That's fine, but the hook sells it as new. Lean on the fresh angle, which is the guilt-free $840 shown as $10,080 a year. The cta rule 'Rule of thumb: 30% of take-home is yours' should say it's the example's split: 'In this example, 30% of take-home is yours.' That avoids sounding like advice.",
-      "The weekly maths is slightly off. '$210 a week' is based on 4 weeks, but 52 weeks x $210 is $10,920, not $10,080. Either write '$210 a week (4 weeks a month)' in the note or use '$193 a week' ($10,080 / 52) so it ties to the yearly number. The caption's 'about $28 a day' ($840 / 30) is fine.",
-      "The step slides are inconsistent. Slide 5 has the label 'line 1' but its title lacks the 'Line 1:' prefix that slides 6 and 7 have. Slide 7 also stacks a body line and 3 math lines. Make the titles match ('Line 1: ==$1,400== covers bills and basics') and drop the body on slide 7 so the math carries it. The 'x 4 months' line also needs the unit: '$280 x 4 months = $1,120'."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.4,
     "pass": false,
@@ -3591,6 +3543,54 @@
       "Beat 3 repeats beat 2. Both say '8 days' and 'extra $20 a day'. Cut the repetition and make beat 3 the real twist: '$20 a day is $560 over the month' as one big number, or 'You'd feel fine until day 20'. Then the reel is three tight beats and the stakes feel bigger.",
       "The ending has too many asks: 'Which are you?', the 3-item checklist 'Do this tonight', 'Save this', and 'tell me your daily number'. Pick two. Make the on-screen rule 'Left to spend ÷ days to payday', cut the checklist to one line, and make the comment prompt answerable in 3 words: '$70 or $50?'. Change the caption's 'tell me your daily number' to match.",
       "Shareability is weak because no one is named. Add a send line like 'Send this to the friend who's fine until the 20th.' Use it only if it wasn't used on the last post."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "ACCURACY (biggest fix): the math mixes a per-payment amount with a monthly paycheck. Pay-in-4 plans usually bill every two weeks, so $300 per date is about $600 a month, or 30% of $2,000, not 15%. The versus note 'all due the same date' is also an unstated assumption. Fix it one of two ways. Either make the paycheck per pay period ('On a $2,000 paycheck, $300 is 15% gone before rent') and drop 'a month' everywhere. Or keep the monthly frame and say '$300 every two weeks is $600 a month. That's 30% of $2,000.' The second has more stakes. Keep the number identical in the voice line, the split visual, the count visual and the caption.",
+      "Beat 2 line 'A coat is a hundred a payment. Add gifts and a gadget: three hundred.' never says where the $100 comes from. Write 'A $400 coat in four payments is $100.' Then put the number on screen, so the sound-off viewer sees $400 -> $100 and not just $100 vs $300.",
+      "Hook 'One BNPL plan feels small. Three don't.' is clean and has no math. But 'BNPL' is jargon for a tired thumb, and 'Three don't' is a little flat. Try 'Pay in 4 feels like nothing. Three of them don't.' Or name the scene: 'Your three Pay in 4 plans all hit on the same Friday.' The second takes the reader's side and names something they own. Also cut or fix weak alternates like 'Four small payments isn't small. Three plans, even less.' It is garbled.",
+      "Shareability and talkability are weak. 'Send this to your BNPL buddy' is vague, and the post is correct but fairly bland. Name the person: 'Send this to the friend who says it's only $25 a payment.' For replies, add a bolder stance in the last beat or caption, for example 'Pay in 4 is a credit card with better PR.' Or end with a 3-word question: 'How many plans?'",
+      "Beat 1 has no visual, only text. The reel opens flat, then runs versus, split and count, and the last two beats both lean on $300. Give beat 1 a quick visual, such as three small 'Pay in 4' receipts stacking up. Make the final beat show the rule ('Can't pay cash today? Wait a week') as the big thing on screen, with $300 as support. The loop back to the hook is then clearer."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: '$600 a month' and '30% gone before rent' imply a permanent monthly drain. Three $400 plans are $1,200 total, paid over 6 weeks, then they end. Either show the real frame ('$1,200 owed in 6 weeks') or say '$600 in your first month' so the 30% isn't read as ongoing. The brief's 15% (one $300 date against $2,000) is a safer, cleaner number. Pick one and make the beat, caption and visual agree.",
+      "Clarity: beat 2 ('$300 now, $600 a month') shows two numbers and two time frames at once. The versus note 'two pay dates a month' also mixes payment dates with your paycheck. Cut to one number. Use on-screen text like '$300 due every 2 weeks' and let beat 3 do the monthly math. Better still, drop the versus and show a simple bar of $300 against $2,000.",
+      "Accuracy and voice: the caption line 'Pay in 4 is a credit card with better PR' is a loose claim. Most pay-in-4 plans carry no interest, so the comparison is shaky, and it sounds snarky rather than calm older sibling. Replace it with a plain line, e.g. 'Each one is small. Together they all land on the same payday.'",
+      "Clarity: the caption says 'Three $400 plans in four payments', which is ambiguous. Write 'Three $400 purchases, each split into four $100 payments.' The receipt visual labels the items coat, gifts and gadget but the spoken line only mentions the coat, so say all three in the voice-over.",
+      "Beat 2's voice-over runs about 20 words and is too dense for 3 seconds. Trim to 'Three $100 payments, every two weeks: $300 due.' Beat 4 is text only with no visual, so add a simple rule card or checklist (e.g. 'Can't pay cash today? Wait 7 days') to keep the visuals varied. The hook is good, but 'Three of them don't' is slightly cryptic. Consider 'Pay in 4 feels like nothing. Until payday has three.' to make the contradiction clearer."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Hook: \"Until payday has three.\" Three of what? A tired thumb has to decode it. The feeling-first structure is right, but name the thing. Try \"Pay in 4 feels like nothing. Until you have three.\" or \"Three Pay in 4 plans. One empty payday.\" Both stay at 10 words or fewer.",
+      "Accuracy: the brief says $2,000 a month, but the draft says \"$2,000 paycheck\" and \"due every 2 weeks\". If the pay is monthly, $300 every 2 weeks is $600, which is 30% and not 15%. If the pay is biweekly, the hook line \"payday has three\" and the monthly audience (paid monthly) no longer match. Pick one and say it on screen. Either \"$2,000 every two weeks\" with 15%, or \"$300 due on each date, $600 a month, 30% of $2,000\".",
+      "Caption: \"Three $400 purchases\" is invented. The reel never says the gifts and the gadget cost $400 each, only that they're $100 payments. Change it to \"Three plans, $100 payments each\", or the numbers won't match the beats.",
+      "Beat 4 checklist: \"Still want it? Then buy\" quietly blesses buying on Pay in 4 after a week, and \"Can you pay cash today? No? Wait 7 days\" never says what happens after the wait. Close the loop with \"Still can't pay cash? Skip it.\" Also cut the clunky line \"Three small plans, one 15% payday.\" Say \"Can't pay cash today? Wait a week. Most carts don't survive it.\"",
+      "Stakes and originality: $300 or 15% is felt but not shocking, and the Pay in 4 stacking angle is a common one. Add one sharper number, like \"6 weeks of payments after you've stopped shopping\", or flip it as a myth: \"Each plan is small. That's the trap.\" Also vary the send line, because \"Send this to the friend who...\" is the template the playbook flags as overused."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: the brief's math was $300 per date = 15% of $2,000. The draft doubles it to $600 a month = 30% with no explanation. That only holds if all three plans bill every two weeks on the same dates, and Pay in 4 plans usually run about 6 weeks, not a full month. Either use the brief's 15% (say '$300 due on payday week') or keep $600 and add 'for six weeks' so the claim is defensible. The caption and beat 3 must match whichever you pick.",
+      "Beat 3 line: 'That's $600 a month. Thirty percent of $2,000, before rent.' This is two numbers plus a percentage in a spoken line. Cut it to 'That's $600 a month. Before rent.' and let the split visual carry the 30%.",
+      "Beat 4 invents a stat: 'Most carts don't survive it.' Nothing supports it. Replace with a plain, true line like 'A week later, you'll know if you still want it.' The line is also about 19 words, so tighten it to keep the reel inside 18 seconds.",
+      "Beat 1 has no visual, just text, so the cover is the weakest frame. Add a quick visual: three 'Pay in 4' receipt chips stacking up, or a count from 1 to 3 plans. The hook then lands sound-off.",
+      "Shareability and talkability: the caption ends on a generic 'Save this before your next paycheck.' Name who to send it to ('Send this to the friend who says 'it's only $100'') or end on a stance people can argue with ('Pay in 4 is a credit card with a cuter name'). The checklist slide is also repetitive ('Can't pay cash today? / Still can't pay cash?'). Trim it to 'Can't pay cash today? Wait 7 days.' with a result line."
     ]
   }
 ]

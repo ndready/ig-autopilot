@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-10",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "Buy now, pay later (BNPL) stacking: three small plans add up to one bi",
+  "angle": "A $400 coat in 4 payments is $100 per payment. Three of those (coat, gifts, a gadget) is 3 x $100 = $300 due on each payment date. Say your paycheck is $2,000 a month. That's 15% gone before rent. Rule of thumb: if you can't pay today's price in cash, wait a week. | lead with: Three BNPL plans put $300 due on each date, 15% of pay | lead with: Three BNPL plans put $300 due on each date, 15% of pay | lead with: Three BNPL plans put $300 due on each date, 15% of pay",
+  "hook": "Pay in 4 feels like nothing. Until you have ==three==.",
+  "source": "weekly-research",
+  "why_now": "Adobe forecasts a record $21.3 billion in BNPL holiday spending this Nov and Dec. NerdWallet found 63% of Gen Z shoppers plan to use it.",
+  "variant": "r2",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Pay in 4 feels like nothing. Until you have ==three==.",
+      "score": 88
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==wait== a week on that cart.",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $100.\" That's ==how== it gets you.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you Pay in 4 ==stacks==.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you're ==broke== after the holidays, read this.",
+      "score": 64
+    }
+  ],
+  "caption": "Pay in 4 feels like nothing. Until you have three.\nThree plans, $100 payments each, all land together: $300 every two weeks. That's $600 a month, or 30% of an example $2,000 paycheck.\nSave this before your next paycheck.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 10,
+    "numbers": 5,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the brief's math was $300 per date = 15% of $2,000. The draft doubles it to $600 a month = 30% with no explanation. That only holds if all three plans bill every two weeks on the same dates, and Pay in 4 plans usually run about 6 weeks, not a full month. Either use the brief's 15% (say '$300 due on payday week') or keep $600 and add 'for six weeks' so the claim is defensible. The caption and beat 3 must match whichever you pick.",
+      "Beat 3 line: 'That's $600 a month. Thirty percent of $2,000, before rent.' This is two numbers plus a percentage in a spoken line. Cut it to 'That's $600 a month. Before rent.' and let the split visual carry the 30%.",
+      "Beat 4 invents a stat: 'Most carts don't survive it.' Nothing supports it. Replace with a plain, true line like 'A week later, you'll know if you still want it.' The line is also about 19 words, so tighten it to keep the reel inside 18 seconds.",
+      "Beat 1 has no visual, just text, so the cover is the weakest frame. Add a quick visual: three 'Pay in 4' receipt chips stacking up, or a count from 1 to 3 plans. The hook then lands sound-off.",
+      "Shareability and talkability: the caption ends on a generic 'Save this before your next paycheck.' Name who to send it to ('Send this to the friend who says 'it's only $100'') or end on a stance people can argue with ('Pay in 4 is a credit card with a cuter name'). The checklist slide is also repetitive ('Can't pay cash today? / Still can't pay cash?'). Trim it to 'Can't pay cash today? Wait 7 days.' with a result line."
+    ]
+  },
+  "scheduled_at": "2026-12-10T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 42",
+  "beats": [
+    {
+      "line": "Pay in 4 feels like nothing. Until you have three.",
+      "text": "Pay in 4 feels like nothing. Until you have ==three==.",
+      "label": "the feeling",
+      "cta": false
+    },
+    {
+      "line": "One plan is $100. Three is $300 every two weeks.",
+      "text": "$100 vs ==$300== every two weeks",
+      "label": "the stack",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one plan",
+          "value": "$100",
+          "note": "feels like nothing"
+        },
+        "right": {
+          "label": "three plans",
+          "value": "$300",
+          "note": "due every two weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $600 a month. Thirty percent of $2,000, before rent.",
+      "text": "==30%== gone before rent",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,000== month",
+        "items": [
+          [
+            "Pay in 4 due",
+            "$600"
+          ],
+          [
+            "Everything else",
+            "$1,400"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Each one's small. That's the trap. Can't pay cash today? Wait a week. Most carts don't survive it.",
+      "text": "Can't pay cash? ==Wait== a week.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you check out",
+        "items": [
+          "Can't pay cash today?",
+          "Wait 7 days",
+          "Still can't pay cash?",
+          "Skip it"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Pay in 4 feels like nothing. Until you have ==three==.",
+  "cover_sub": "each one looks small",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.064
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T20:30:00-05:00",
+    "status": "queued"
+  }
+}
