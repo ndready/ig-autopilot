@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-07",
+  "time": "19:30",
+  "format": "reel",
+  "trial": null,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": 13,
+  "topic": "Receipt check: the 4 payments of $50 that run into January. Show that ",
+  "angle": "Say you buy a $200 gift today on a 4-pay plan. That's 4 x $50 = $200, paid every 2 weeks: Dec 4, Dec 18, Jan 1, Jan 15. Two of the four payments land after Christmas. Add a second $200 gift and January starts with $100 already spoken for. Rule of thumb: if the last payment lands after the holiday, it's January's bill, not a December gift. Close with 'Send this to your BNPL buddy'. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "Buy a $200 gift today. $100 is ==January's== bill",
+  "source": "daily-scan",
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Buy a $200 gift today. $100 is ==January's== bill",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "Pay in 4 doesn't make gifts ==cheaper==",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you December gifts are ==January's== problem",
+      "score": 72
+    },
+    {
+      "formula": 19,
+      "text": "Check the ==last== payment date before you tap pay",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If you split gifts in four, ==read this==",
+      "score": 66
+    }
+  ],
+  "caption": "Buy a $200 gift today. $100 is January's bill.\nPay in 4 starting Dec 7 means Dec 7, Dec 21, Jan 4 and Jan 18. Dated after Dec 31, January pays. Two gifts like that is $200 already spoken for.\nYour BNPL count?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.3,
+    "hook_words": 9,
+    "numbers": 5,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Math checks out. Dec 7, Dec 21, Jan 4 and Jan 18 are each 14 days apart, two land after Dec 31, and two gifts make $200. The draft also fixed the brief's error, which said a second gift leaves $100 spoken for. Keep the dates and $200 exactly as they are.",
+      "Hook: 'Buy a $200 gift today. $100 is January's bill' makes you do a little math and starts with an instruction, not a feeling. Try 'Your Christmas gifts are January's bill.' as the hook, then put $100 on screen in beat 1. It follows the feeling-first rule and needs no arithmetic.",
+      "Beat 1 visual: the versus ($200 vs 4 x $50) shows the same total twice, so there's no contrast and it doesn't show the catch. Change it to a split of $100 in December vs $100 in January, or a calendar strip with the Dec 31 line. The first frame should show the tension, not restate the price.",
+      "Stakes are modest at $100 and $200. Make the two-gift beat land harder: 'Three gifts? January starts $300 in the hole.' Or name the scene: 'rent due Jan 1, and $200 is already gone.' One bigger felt number would help more than another receipt line.",
+      "Beat 4 does too much: a rule, a three-item checklist and a send CTA in about 18 spoken words. Cut the line to 'After Dec 31? That's January's bill. Send this to your BNPL buddy.' and trim the checklist to two items. Also say it with a stance, such as 'Pay in 4 is a loan with a cute name.' That gives people something to argue with, which the playbook asks for."
+    ]
+  },
+  "scheduled_at": "2026-12-07T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 25",
+  "beats": [
+    {
+      "line": "Buy a $200 gift today. $100 is January's bill.",
+      "text": "Buy a $200 gift today. $100 is ==January's== bill",
+      "label": "the catch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "price tag",
+          "value": "$200"
+        },
+        "right": {
+          "label": "pay in 4",
+          "value": "4 x $50"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Four $50 payments, two weeks apart. Two land after December.",
+      "text": "Two payments land after ==December==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$200== gift, pay in 4",
+        "items": [
+          [
+            "Dec 7",
+            "[-$50]"
+          ],
+          [
+            "Dec 21",
+            "[-$50]"
+          ],
+          [
+            "==Jan 4==",
+            "[-$50]"
+          ],
+          [
+            "==Jan 18==",
+            "[-$50]"
+          ]
+        ],
+        "total": [
+          "January bill",
+          "[-$100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Two gifts? January starts with $200 already spoken for.",
+      "text": "January starts with ==$200== spoken for",
+      "label": "two gifts",
+      "visual": {
+        "type": "count",
+        "number": "$200",
+        "label": "already spoken for in ==January=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Dated after December 31? January pays. Send this to the friend who says 'four easy payments'.",
+      "text": "Dated after Dec 31: ==January== pays.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you tap pay",
+        "items": [
+          "Find the last payment date",
+          "After Dec 31? January pays",
+          "Add up open plans"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Buy a $200 gift today. $100 is January's bill",
+  "cover_sub": "check the last date",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.747
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T21:30:00-05:00",
+    "status": "queued"
+  }
+}

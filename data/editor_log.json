@@ -1,52 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "No dollar figures at all. Add an example: say you take home $2,200, then bills $1,100, savings $440, fun $660.",
-      "Math check: $1,100 + $440 + $660 = $2,200.",
-      "'A 12-tab spreadsheet you opened once' is a funny line. Keep it.",
-      "Add a send line for the friend with the giant spreadsheet.",
-      "'Takes 5 minutes' is good. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "'For 6 weeks' is ambiguous. Four payments start at checkout and run across 6 weeks. Say '4 payments of $30, 2 weeks apart.'",
-      "Show the per-purchase math: $40 / 4 = $10, and three buys = $30 per payment, $120 in total.",
-      "'Pay-later' needs a plain definition on first use: 'pay-later (split into 4 payments)'.",
-      "The ending action is good. Add a send line for the friend who has several pay-later plans."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "Math is right: $1,400 + $840 + $560 = $2,800, and the split is 50/30/20. It's the same example as posts 7, 11 and 12, so change the angle.",
-      "'Rate it 1 to 10' rates a generic split and gives the reader nothing to do. Ask for their own bills percentage instead.",
-      "Use the rule of thumb: bills under 50% of take-home.",
-      "The hook should be the number: '$1,400 of bills on $2,800 pay is 50%.'",
-      "'What's your percent?' is answerable in 3 words."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Hook 'A $30 pay-later plan is still a debt.' is flat. Lead with the total: 'Three $30 pay-later plans are $90 of debt.'",
-      "'$22.50 due every 2 weeks' never says how long it lasts. Write 'comes out 4 times, $90 total'.",
-      "No reason to send it. Add a dry line like 'Small debt is still debt. It's just quieter.'",
-      "Stakes are thin at $30. Stacking three plans is what makes the number feel real."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.6,
     "pass": false,
     "notes": [
@@ -3556,6 +3510,54 @@
       "Talkability: 'Takeout never feels like $4,800' is true but neutral, and nobody has to take a side. Add a stance in the last beat. For example, replace 'It never feels like $4,800. Multiply your week by 52. What's yours?' with 'Takeout isn't the villain. Not knowing the number is. What's your week?' That gives people something to agree with out loud, and it matches the 'not your fault' angle the playbook wants us to test.",
       "Hook: it's clean and has one number, but it's abstract. Naming a scene makes it land faster. Try 'Friday delivery never feels like $4,800.' or keep the current line and put the named scene in the on-screen label. Also, 'Takeout isn't the problem. Nobody tracks it.' (the alt hook) is bolder if you want more replies.",
       "Usefulness and originality: 'multiply your week by 52' is the 100th version of the latte-math tip, and the only action is arithmetic. Give one easier action, like 'Search your card app for DoorDash, then multiply last month by 12.' The beat 3 comparison to 'nearly five first $1,000s' is the fresh part. Lead with it more strongly, for example 'One year of takeout = 5 first $1,000s'. The caption's send CTA ('whoever says delivery is only $15') is good, but don't use a send CTA two posts in a row."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Receipt beat: the total line '[-$200]' works against the hook, which is about $100 in January. Mark the Jan 4 and Jan 18 rows in the accent colour, or add a 'Dec' / 'Jan' divider. Then change the total to 'January bill [-$100]'. The viewer should see the $100 without doing any math.",
+      "Beat 4 has no visual, so the last beat is a wall of text. Add a simple flip or checklist visual: a 'Last payment date' row with 'Before Dec 25 = December's gift' and 'After Dec 25 = January's bill'. That also gives people something to save.",
+      "Beat 4's on-screen text 'After the holiday means January's bill' is clumsy. Use 'Last payment after Christmas? January pays.' or the rule 'Last payment after the holiday = January's bill'. It should read as one rule to remember.",
+      "The cover never says what kind of purchase this is. A viewer not on BNPL may not get 'Half your $200 gift is January's bill'. Try 'Pay-in-4 gifts: half is ==January's== bill', or keep the current line and put 'pay in 4' in the beat 1 label. Also check that 'BNPL' in the CTA is understood. 'The friend who splits every gift in four' names the person more clearly.",
+      "Stakes are modest and the 'twist' beat is only 'two gifts = twice as much'. Make the beat show a real December: 5 gifts at $50 each leaves $250 of January spoken for, or '$250 gone before January 5th'. Pick one bigger number and show it as a big_number or count visual, not two versus boxes with the same note. Also keep the dates consistent with the brief's Dec 4 start, or confirm that Dec 7 is today's date."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook: 'Pay-in-4 gifts: half is January's bill' opens on jargon, not a feeling or a scene. The brief's 'Buy a $200 gift today. $100 is January's bill' is clearer and has a named action. Better still, lead with the feeling: 'That $200 gift isn't a December expense.' Then show $100 in January on the receipt.",
+      "Accuracy: the rule says 'Last payment after Christmas? January pays', but the checklist says 'After Dec 25 = January's bill'. A payment on Dec 28 is still December's money. Make it consistent with the example: 'Payments dated Jan 1 or later are January's bill.' Keep the rule and the $200 example saying the same thing.",
+      "Beat 3: '5 gifts, $500 due in January' is a hypothetical, but it's shown as 'a real December'. Relabel it 'five gifts' or 'if you do this 5 times', so it doesn't read as an invented result. The stakes are also modest. Say 'January starts $500 in the hole' to make it feel bigger without adding more math.",
+      "Beat 4 is overloaded. The spoken line is long, there's a 3-item checklist, and the send CTA is attached. Trim the checklist to 2 items, or cut the line to 'Last payment after Christmas? That's January's bill.' Then give the send CTA its own short line: 'Send this to the friend who splits every gift in four.' Beat 1 also has no visual, so show a gift price tag or a '$200 → 4 x $50' flash so a sound-off viewer gets it at once.",
+      "Talkability: the post is correct but a bit neutral. Take the reader's side with something people can argue with, like 'Pay in 4 doesn't make gifts cheaper. It just moves the bill to January.' Also make the caption add something the reel doesn't. It currently repeats the hook, so add a 3-word question like 'How many gifts?' or the Dec 7 start date."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Hook: \"That $200 gift isn't a December expense\" is abstract. The reader has to work out why. Use the brief's concrete version, \"Buy a $200 gift today. $100 is January's bill.\" It is a clean A-vs-B contrast with two numbers and no math. Or take the reader's side: \"Your December gifts are quietly January's problem.\"",
+      "Rule mismatch: the brief's rule is \"if the last payment lands after the holiday, it's January's bill\", but beat 4 says \"Jan 1 or later\". A payment on Dec 26 would break your own rule. Pick one and make beat 4, the checklist and the caption say the same thing. The simplest is \"Dated after Dec 31? January pays.\" Alternatively, keep the Christmas framing and say \"after Christmas\" everywhere.",
+      "Beat 3: \"Five gifts like that? January starts $500 in the hole\" is a leap from one gift to five, and \"in the hole\" is a bit shame-y. Follow the brief and add one more gift: \"Two gifts. January starts with $200 already spoken for.\" That is more believable for a 20s-30s reader and more relatable. Or keep $500 but make the scene real: \"Five people on your list? $500 gone before Jan 5.\"",
+      "Beat 4: the spoken line stacks a stance (\"Pay in 4 just moves $100 to January\") with the send CTA. Name the person more sharply: \"Send this to the friend who says 'it's four easy payments'.\" Put the dry stance line on screen and cut the checklist items to 3 to 5 words each. Also, the on-screen text \"Dated Jan 1 or later? January pays.\" is a question plus a statement, so shorten it.",
+      "Beat 1 versus: the two notes (\"one gift, one price\", \"same $200, split up\") add clutter to a beat that must read in one second. Cut the notes and let $200 vs 4 x $50 carry it. Also, the caption's last line \"How many gifts?\" is fine but a 3-word, easier-to-answer comment prompt like \"Your BNPL count?\" would draw more replies."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Math checks out. Dec 7, Dec 21, Jan 4 and Jan 18 are each 14 days apart, two land after Dec 31, and two gifts make $200. The draft also fixed the brief's error, which said a second gift leaves $100 spoken for. Keep the dates and $200 exactly as they are.",
+      "Hook: 'Buy a $200 gift today. $100 is January's bill' makes you do a little math and starts with an instruction, not a feeling. Try 'Your Christmas gifts are January's bill.' as the hook, then put $100 on screen in beat 1. It follows the feeling-first rule and needs no arithmetic.",
+      "Beat 1 visual: the versus ($200 vs 4 x $50) shows the same total twice, so there's no contrast and it doesn't show the catch. Change it to a split of $100 in December vs $100 in January, or a calendar strip with the Dec 31 line. The first frame should show the tension, not restate the price.",
+      "Stakes are modest at $100 and $200. Make the two-gift beat land harder: 'Three gifts? January starts $300 in the hole.' Or name the scene: 'rent due Jan 1, and $200 is already gone.' One bigger felt number would help more than another receipt line.",
+      "Beat 4 does too much: a rule, a three-item checklist and a send CTA in about 18 spoken words. Cut the line to 'After Dec 31? That's January's bill. Send this to your BNPL buddy.' and trim the checklist to two items. Also say it with a stance, such as 'Pay in 4 is a loan with a cute name.' That gives people something to argue with, which the playbook asks for."
     ]
   }
 ]
