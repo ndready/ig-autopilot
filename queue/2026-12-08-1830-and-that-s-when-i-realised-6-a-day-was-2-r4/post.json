@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-08",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": "Not-your-fault flip",
+  "topic": "...and that's when I realised $6 a day was $2,190 a year.",
+  "angle": "lead with: $6 a day is $2,190 a year, but drop the personal realisation | lead with: $6 a day is $2,190 a year | lead with: $6 a day is $2,190 a year",
+  "hook": "You're not bad with money. Your ==$6== afternoon habit is.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r4",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Not-your-fault flip",
+      "text": "You're not bad with money. Your ==$6== afternoon habit is.",
+      "score": 84
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your vending machine run costs ==$2,190== a year.",
+      "score": 80
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "The ==$6== isn't the problem. Not seeing it add up is.",
+      "score": 74
+    },
+    {
+      "formula": "The Receipt",
+      "text": "One ==$6== habit, line by line.",
+      "score": 66
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "Your ==$6== afternoon habit isn't small.",
+      "score": 68
+    }
+  ],
+  "caption": "You're not bad with money. Your $6 afternoon habit is.\n$6 a day is $2,190 a year. Send half of it to savings instead and $3 a day clears your first $1,000 in a year.\nWhat's your $6? Comment it.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 97,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 10,
+    "numbers": 7,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 1 hook: \"You're not bad with money. Your $6 afternoon habit is.\" The first sentence takes the reader's side and the second blames them, so it contradicts itself. \"Afternoon habit\" also names no object, so a tired thumb has nothing to picture. Try \"The vending machine isn't why you're broke. Not seeing it add up is.\" Or use your own alt hook, \"Your vending machine run costs $2,190 a year.\" It names a concrete scene, though it states the yearly total up front. If you keep the not-your-fault opener, keep it kind, e.g. \"You're not bad with money. $6 a day just hides.\"",
+      "Beat 1's visual says \"vending machine\" but the receipt splits the $6 into \"Afternoon drink\" $3 and \"Vending machine snack\" $3. Pick one scene. Either rename the count label to \"a day on the afternoon run\", or make the receipt \"Vending machine drink $3\" and \"Vending machine snack $3\". A sound-off viewer should see the same thing in beat 1 and beat 2.",
+      "Beats 3 and 4 clash. Beat 3 says $1,000 is \"less than half\" of $2,190, then beat 4 says \"move half\", and the viewer has to do the math to link them. Write the twist as \"Half of it covers your first $1,000\" and show $1,095 against $1,000. Then beat 4 is just \"$3 a day, first $1,000 in a year.\" That's one idea, with no extra arithmetic.",
+      "The reel never loops back to the hook. It ends on a savings instruction instead of echoing \"$6\". Make the last on-screen rule \"$3 a day = your first $1,000\", or return to the vending machine with \"Same machine. Half the swipe.\" Also trim the beat 4 voice line (14 words) so the whole reel stays near 15 seconds.",
+      "The latte-factor idea is the 100th version of this tip, and the playbook already says cutting small treats isn't the fix. Add a fresh, dry-humour twist so it doesn't read as generic. For example, \"You'd never pay $2,190 for a vending machine. You just do it in $3 bites.\" Also drop \"Comment it.\" from the caption, since \"What's your $6?\" already asks. A send line, e.g. \"Send this to the friend who says it's only $3\", would give the post a reason to be shared."
+    ]
+  },
+  "scheduled_at": "2026-12-08T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 30",
+  "beats": [
+    {
+      "line": "You're not bad with money. Your $6 afternoon habit is.",
+      "text": "You're not bad with money. Your ==$6== afternoon habit is.",
+      "label": "the feeling",
+      "visual": {
+        "type": "count",
+        "number": "$6",
+        "label": "a day at the ==vending machine=="
+      },
+      "cta": false
+    },
+    {
+      "line": "A $3 drink. A $3 vending machine snack. Every day.",
+      "text": "Two small swipes, every day",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$6== afternoon run",
+        "items": [
+          [
+            "Afternoon drink",
+            "[-$3]"
+          ],
+          [
+            "Vending machine snack",
+            "[-$3]"
+          ],
+          [
+            "Daily total",
+            "[-$6]"
+          ]
+        ],
+        "total": [
+          "A year, x 365",
+          "[-$2,190]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $2,190 a year. Your first $1,000 is less than half of that.",
+      "text": "Less than ==half== of that",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "One year of ==$6== a day",
+        "items": [
+          [
+            "Vending machine run",
+            "$2,190"
+          ],
+          [
+            "Your first $1,000",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Send $3 a day to savings instead. That's your first $1,000 in a year.",
+      "text": "Move ==half== your daily swipe to savings.",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "autopilot",
+          "value": "$6",
+          "note": "a day, gone on the card"
+        },
+        "right": {
+          "label": "half on purpose",
+          "value": "$3",
+          "note": "a day to savings"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "You're not bad with money. Your $6 afternoon habit is.",
+  "cover_sub": "bigger than you'd guess",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.067
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-08T20:30:00-05:00",
+    "status": "queued"
+  }
+}
