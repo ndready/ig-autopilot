@@ -46,3 +46,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.7s
+[autopilot] generate: 2026-12-07-1930-receipt-check-the-4-payments-of-50-that-r3 (reel, editor 7.1, hook #13 score 86, grade 4.3, gate pass)
+[autopilot] keeper: replaced 2026-12-07-1930-receipt-check-the-4-payments-of-50-that-r2 (quality upgrade: more visual, bigger stakes) -> 2026-12-07-1930-receipt-check-the-4-payments-of-50-that-r3
+[autopilot] upgrade: 2026-12-07-1930-receipt-check-the-4-payments-of-50-that-r3 scored low, switching topic to 'The 'small habit from your 20s' math. A viral Reddit thread '
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Hook: 'Your eating out habit costs $4,800 a year' is clear, but it's a flat statement with no feeling, and it assumes the viewer spends $400. Take their side first, e.g. 'Eating out isn't why you're broke. The leaks are.' Then show $4,800 on beat 2. Or keep the number hook and put 'Eating out at $400 a month' on screen, so it reads as an example and not an accusation.", "Beat 1 line says 'can cost $4,800' but the on-screen text and hook say 'costs'. Make them match. 'An eating out habit of $400 a month is $4,800 a year' is accurate and honest about being an example."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.8) -> rewrite: ['Hook: "The leaks are." doesn\'t say what the leaks are until beat 3, so a tired viewer has to wait for it. Make it concrete in line one: "Takeout isn\'t why you\'re broke. Delivery fees are." That matches the playbook\'s myth-flip pattern and names a thing they do.', 'Accuracy: the receipt splits $400 into $180 / $80 / $60 / $40 / $40, but the Reddit source only gave the total. The sums are right (they add to $400, and the cuts add to $100), but the line items are invented. "Delivery nights and markups are $100 of it" is stated as fact. Label the receipt "Example month" (not "A $400 eating out month") and change the voice line to "Say $100 of it is delivery nights and fees. Cut just those." The split also double-counts delivery: merge "Delivery nights" and "Delivery fees and markups" into one $100 line so the cut is a single clear target.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.8) -> rewrite: ["Accuracy: the hook says delivery fees are the problem, but the receipt line is 'Delivery nights and fees' at $100. That bundles the food itself with the fees, and fees alone would never reach $100 on a $400 month. Either make the hook honest ('Cutting a quarter of takeout is your first $1,000') or relabel the line 'Delivery nights' and drop the fee claim.", "The closing checklist ('Circle every delivery fee / Add up the circles') will produce maybe $15-30, not $100. The action contradicts the example and will make the viewer feel the plan fails. Change it to 'Open last month's statement / Circle 4 takeout nights / Skip those 4' so the action produces the $100."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 18.7s

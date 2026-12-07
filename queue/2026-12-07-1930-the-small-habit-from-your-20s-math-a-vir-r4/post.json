@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-07",
+  "time": "19:30",
+  "format": "reel",
+  "trial": null,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": "named_scene_one_number",
+  "topic": "The 'small habit from your 20s' math. A viral Reddit thread has people",
+  "angle": "A commenter put eating out 2-3 times a week at about $400 a month, almost $5k a year (source). Cutting just a quarter of that is $100 a month, or $1,200 a year (my math). That is your first $1,000 with no spreadsheet, and you still get to eat out. | lead with: Eating out at $400 a month is almost $5,000 a year | lead with: Eating out at $400 a month is $4,800 a year | lead with: Eating out at $400 a month is $4,800 a year",
+  "hook": "Your eating out habit costs ==$4,800== a year.",
+  "source": "weekly-research",
+  "why_now": "The thread was posted around Thanksgiving and is being covered as it spreads. It matches the audience's guilt-about-spending pain.",
+  "variant": "r4",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "named_scene_one_number",
+      "text": "Your eating out habit costs ==$4,800== a year.",
+      "score": 82
+    },
+    {
+      "formula": "permission",
+      "text": "You're allowed to eat out. Just not ==all $4,800==.",
+      "score": 78
+    },
+    {
+      "formula": "not_x_its_y",
+      "text": "Eating out is ==not== why you feel broke.",
+      "score": 71
+    },
+    {
+      "formula": "first_1k",
+      "text": "Your first ==$1,000== is hiding in your takeout.",
+      "score": 74
+    },
+    {
+      "formula": "identity_call_out",
+      "text": "Guilty about eating out? ==Read this==.",
+      "score": 64
+    }
+  ],
+  "caption": "Your eating out habit costs $4,800 a year.\nExample: $400 a month, which is about what one Reddit commenter put it at. Cut a quarter, the fees and lazy-night delivery, and that's $100 a month. $1,200 a year is your first $1,000, and you still get to eat out.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 6,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Hook: 'Your eating out habit costs $4,800 a year' is clear, but it's a flat statement with no feeling, and it assumes the viewer spends $400. Take their side first, e.g. 'Eating out isn't why you're broke. The leaks are.' Then show $4,800 on beat 2. Or keep the number hook and put 'Eating out at $400 a month' on screen, so it reads as an example and not an accusation.",
+      "Beat 1 line says 'can cost $4,800' but the on-screen text and hook say 'costs'. Make them match. 'An eating out habit of $400 a month is $4,800 a year' is accurate and honest about being an example.",
+      "Beat 2 receipt: 'Lazy-night delivery' labels the viewer as lazy, which breaks the never-shame rule. Rename it 'Delivery nights'. Also 'Fees and tips' is a questionable cut, because people don't want to be told to stop tipping. Use 'Delivery fees and markups' so the $100 cut doesn't read as skipping tips. The math adds up ($180+$80+$60+$40+$40=$400, cuts=$100).",
+      "Beat 4 'Keep eating out. Just not all $4,800 of it' is muddled, since they still spend $3,600. Close the loop with the rule instead, e.g. 'Cut the leaks. Keep the dinners.' The $4,800 isn't what was cut, and stating it again blurs the one number that matters ($1,200). Beat 1 and beat 4 are text-only. Give beat 4 a visual (a before/after split $400 to $300), and add a quick visual for the hook, such as a $4,800 count-up.",
+      "Talkability and shares: nothing invites a reply or a send. Add a 3-word comment prompt in the caption ('What's your number?') or a named-friend send line ('Send to the friend who orders delivery \"just this once\"'). Also cite the Reddit thread lightly in the caption or on screen, since the angle is 'viral thread', to give a reason to watch now. The brackets in receipt values like '[-$180]' look like markup artifacts, so check they don't render literally."
+    ]
+  },
+  "scheduled_at": "2026-12-07T19:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 25",
+  "beats": [
+    {
+      "line": "Your eating out habit can cost $4,800 a year.",
+      "text": "Your eating out habit costs ==$4,800== a year.",
+      "label": "the habit",
+      "cta": false
+    },
+    {
+      "line": "At $400 a month, cut just a quarter. Delivery fees and lazy nights.",
+      "text": "Cut a quarter, keep the dinners",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "A ==$400== eating out month",
+        "items": [
+          [
+            "Dinners out",
+            "[-$180]"
+          ],
+          [
+            "Weekday lunches",
+            "[-$80]"
+          ],
+          [
+            "Lazy-night delivery",
+            "[-$60]",
+            "cut"
+          ],
+          [
+            "Fees and tips",
+            "[-$40]",
+            "cut"
+          ],
+          [
+            "Coffee dates",
+            "[-$40]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$400]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $100 a month. $1,200 a year. Your first $1,000, no spreadsheet.",
+      "text": "$1,200 a year",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$1,200",
+        "label": "a year from ==$100== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep eating out. Just not all $4,800 of it.",
+      "text": "Keep ==eating out==. Skip the leaks.",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your eating out habit costs $4,800 a year.",
+  "cover_sub": "you can keep dinner",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.725
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-07T21:30:00-05:00",
+    "status": "queued"
+  }
+}

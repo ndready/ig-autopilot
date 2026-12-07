@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Hook 'Say your plan is $10,400 a year to spend.' opens with a hypothetical and no punch. Try '$10,400 a year is $200 a week.'",
-      "There's no action. Add 'Open your bank app and set a reminder with your number.'",
-      "'Same money, different number' is the best line. Move it up or keep it.",
-      "Nothing to save or send, so the poll is the only hook. Make the number feel usable."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Two actions in one post: 'list the bills' and 'which do you pay first?'. Cut the list.",
-      "'Rent, phone or groceries' has no amounts, so there's no real tradeoff. Give the bills $ amounts that add up past $300.",
-      "Hook 'Say payday is 5 days late' is fine, but '$300' should land in the first 8 words.",
-      "Closer 'One word is plenty' is good. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.6,
-    "pass": false,
-    "notes": [
-      "The yearly total is buried in line 3. Put it in the hook: '$5 a day is $1,825 a year.'",
-      "There's no send line. Add 'Send this to the friend who says it's only $5.'",
-      "'Cut 25%, not 100%' is a good saveable rule. Keep it.",
-      "The quote-style hook is a common format. The number-first version is fresher."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "No action today and no rule to save. Add 'Open your last online order and check what you added.'",
-      "'Cart's $12, free shipping starts at $35' is shown but never solved. Say outright: you pay $35 instead of $18, so $17 more.",
-      "Stakes are tiny. The $17 gap is the hook: 'Free shipping isn't free when it costs you $17.'",
-      "The calculation is correct, but the post ends before the payoff."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 5.9,
     "pass": false,
     "notes": [
@@ -3558,6 +3514,54 @@
       "Beat 1 visual: the versus ($200 vs 4 x $50) shows the same total twice, so there's no contrast and it doesn't show the catch. Change it to a split of $100 in December vs $100 in January, or a calendar strip with the Dec 31 line. The first frame should show the tension, not restate the price.",
       "Stakes are modest at $100 and $200. Make the two-gift beat land harder: 'Three gifts? January starts $300 in the hole.' Or name the scene: 'rent due Jan 1, and $200 is already gone.' One bigger felt number would help more than another receipt line.",
       "Beat 4 does too much: a rule, a three-item checklist and a send CTA in about 18 spoken words. Cut the line to 'After Dec 31? That's January's bill. Send this to your BNPL buddy.' and trim the checklist to two items. Also say it with a stance, such as 'Pay in 4 is a loan with a cute name.' That gives people something to argue with, which the playbook asks for."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your eating out habit costs $4,800 a year' is clear, but it's a flat statement with no feeling, and it assumes the viewer spends $400. Take their side first, e.g. 'Eating out isn't why you're broke. The leaks are.' Then show $4,800 on beat 2. Or keep the number hook and put 'Eating out at $400 a month' on screen, so it reads as an example and not an accusation.",
+      "Beat 1 line says 'can cost $4,800' but the on-screen text and hook say 'costs'. Make them match. 'An eating out habit of $400 a month is $4,800 a year' is accurate and honest about being an example.",
+      "Beat 2 receipt: 'Lazy-night delivery' labels the viewer as lazy, which breaks the never-shame rule. Rename it 'Delivery nights'. Also 'Fees and tips' is a questionable cut, because people don't want to be told to stop tipping. Use 'Delivery fees and markups' so the $100 cut doesn't read as skipping tips. The math adds up ($180+$80+$60+$40+$40=$400, cuts=$100).",
+      "Beat 4 'Keep eating out. Just not all $4,800 of it' is muddled, since they still spend $3,600. Close the loop with the rule instead, e.g. 'Cut the leaks. Keep the dinners.' The $4,800 isn't what was cut, and stating it again blurs the one number that matters ($1,200). Beat 1 and beat 4 are text-only. Give beat 4 a visual (a before/after split $400 to $300), and add a quick visual for the hook, such as a $4,800 count-up.",
+      "Talkability and shares: nothing invites a reply or a send. Add a 3-word comment prompt in the caption ('What's your number?') or a named-friend send line ('Send to the friend who orders delivery \"just this once\"'). Also cite the Reddit thread lightly in the caption or on screen, since the angle is 'viral thread', to give a reason to watch now. The brackets in receipt values like '[-$180]' look like markup artifacts, so check they don't render literally."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook: \"The leaks are.\" doesn't say what the leaks are until beat 3, so a tired viewer has to wait for it. Make it concrete in line one: \"Takeout isn't why you're broke. Delivery fees are.\" That matches the playbook's myth-flip pattern and names a thing they do.",
+      "Accuracy: the receipt splits $400 into $180 / $80 / $60 / $40 / $40, but the Reddit source only gave the total. The sums are right (they add to $400, and the cuts add to $100), but the line items are invented. \"Delivery nights and markups are $100 of it\" is stated as fact. Label the receipt \"Example month\" (not \"A $400 eating out month\") and change the voice line to \"Say $100 of it is delivery nights and fees. Cut just those.\" The split also double-counts delivery: merge \"Delivery nights\" and \"Delivery fees and markups\" into one $100 line so the cut is a single clear target.",
+      "Stakes and clarity: \"$1,200 a year, your first $1,000\" lands late and a bit muddled, because $1,200 is not $1,000 and it takes about 10 months. Say \"In 10 months, your first $1,000.\" Or put one big number on the final beat (\"$1,200 back\") and drop \"first $1,000\" to the caption.",
+      "Usefulness: the reel gives no action for today. Add one step at the end or in the caption, like \"Open last month's card statement. Circle the delivery fees.\" Right now the reader learns a split but not what to do.",
+      "Loop and shareability: the end (\"Cut the leaks. Keep the dinners.\") is a good rule, but it never returns to the hook's \"broke\" feeling, and the caption ends with the stock \"Send this to the friend who...\" line. Close on a line that echoes the hook (\"Dinners aren't the problem. $100 of fees is.\"). Use a fresh send line, or a 3-word comment question like \"What's your number?\", since the send template is overused."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the hook says delivery fees are the problem, but the receipt line is 'Delivery nights and fees' at $100. That bundles the food itself with the fees, and fees alone would never reach $100 on a $400 month. Either make the hook honest ('Cutting a quarter of takeout is your first $1,000') or relabel the line 'Delivery nights' and drop the fee claim.",
+      "The closing checklist ('Circle every delivery fee / Add up the circles') will produce maybe $15-30, not $100. The action contradicts the example and will make the viewer feel the plan fails. Change it to 'Open last month's statement / Circle 4 takeout nights / Skip those 4' so the action produces the $100.",
+      "Beat 2 voice line 'Say $100 of a $400 month is delivery nights and fees.' uses the banned 'Say...' setup that the playbook says reads like a bot. Rewrite it as 'Picture a $400 month. $100 of it is delivery nights.' Keep the on-screen 'Cut the $100, keep the dinners'.",
+      "The $4,800 yearly number from the brief (Reddit commenter's $400 a month) is only in the caption, and the reel never shows it. The stakes in the reel are just $100 and $1,000. Either add the $4,800 to beat 1 or 2 as the contrast, or lead beat 3 with '$1,200 a year' instead of '$1,000 in 10 months'. Pick one number and keep it consistent across hook, count and caption.",
+      "Shareability is weak: there is no one to send it to and nothing to save. Add a rule to the last beat such as 'Cut a quarter, keep the dinners', and change the caption's last line to a send prompt naming the friend who says 'it's just takeout'. Also fix the bracketed '[-$180]' style values in the receipt so they render as plain '-$180'. The beat 4 voice line is also too long for a 10-18s reel, so trim it to 'Dinners stay. Fees go. Circle them tonight.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Takeout and eating out are mixed up. The hook and beats say 'takeout', but the $400 receipt includes 'Dinners out', 'Weekday lunches' and 'Coffee dates', and the Reddit source said eating out. Pick one. Either change the receipt title to 'Example $400 eating-out month' and the hook to 'You don't have to quit eating out to save $1,200', or relabel the receipt lines as delivery and takeout items.",
+      "The number 4 comes from nowhere. 'Circle 4 takeout nights' and 'Skip those 4' don't connect to the $100. A quarter of 2-3 meals out a week is about 3 a month, not 4. Fix it by making the receipt line 'Delivery nights x4  -$100' (about $25 each), so the 4 is already on screen before the checklist. Otherwise a viewer will wonder why 4.",
+      "Stakes are thin for the number shown. $1,200 is the payoff, but the big, surprising number ($400 a month is $4,800 a year) never appears on screen; it's only in the brief. Change the receipt total to ['Total', '-$400 a month'] and have beat 3 read '$100 x 12 = $1,200' with 'of your $4,800 a year'. Or end on '$1,000 in 10 months'. One bigger number lands harder than a safe one.",
+      "Talkability is middling. 'You don't have to quit' is kind but predictable, and the 'Send this to the friend who says it's just takeout' caption line is a templated CTA. Make the closing beat a stance people can argue with, like 'Takeout isn't why you're broke. Not tracking it is.' For the caption, try a 3-word comment prompt ('What's your number?') instead of the send line, since a send CTA should only run every other post.",
+      "Beat 1 has no visual, and it's the cover frame. For a sound-off viewer, show a versus visual: 'Quit takeout' crossed out against 'Cut a quarter' with '$1,200' large. Beats 2 to 4 (receipt, count, checklist) already vary well. The checklist has 3 items plus the voiceover. Keep it under 18 seconds by trimming the voiceover in beat 4 to 'Cut a quarter. Keep the dinners.' and letting the checklist carry the action."
     ]
   }
 ]
