@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-10",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": 12,
+  "topic": "A monthly bank fee adds up",
+  "angle": "Say your account charges $12 a month: $12 x 12 is $144 a year, so open your bank app and look up fees. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "\"It's only $12.\" Your bank ==counts== on that.",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"It's only $12.\" Your bank ==counts== on that.",
+      "score": 84
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the ==monthly fee== never stops.",
+      "score": 70
+    },
+    {
+      "formula": 22,
+      "text": "A \"small\" monthly fee is ==not== small.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who never reads the ==statement==.",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If your bank charges a monthly fee, ==read this==.",
+      "score": 62
+    }
+  ],
+  "caption": "\"It's only $12.\" Your bank is counting on that.\nA $12 monthly maintenance fee is $144 a year. Ten years is $1,440, and a fee you never read is a fee you chose.\nSend this to the friend who never opens their statement.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 4,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Usefulness is the biggest gap. The reel names a problem but gives no action for today, and the brief's angle was to look up your fees. Change the last beat's line to 'Open your bank app. Search \"fee.\" Ask them to waive it.' Set on-screen text to 'Look up your fee today' and mark that beat cta:true.",
+      "Beat 4 text 'Never read it? You ==chose== it.' and the line 'A fee you never read is a fee you chose' blame the reader, which breaks the never-shame voice. It also isn't quite true, since banks bury these fees. Take the reader's side instead: 'Banks bury it in one quiet line. Go find it.'",
+      "Beats 3 and 4 both land on $1,440 (growth chart, then count card), so the payoff repeats itself. Either cut the growth visual to 2 rows ($144 a year vs $1,440 in 10 years) or make beat 4 the action beat with a checklist visual ('Open app / Find 'fee' / Ask to waive'). That gives 4 beats with 4 different jobs.",
+      "Beat 1 has no visual, only text. The hook beat is the one that has to hold a sound-off thumb. Add a visual, such as a bank notification card reading 'Monthly maintenance fee -$12' with a hand-tapped 'only $12' or a quick receipt flash, so the first second shows the idea instead of just stating it.",
+      "The angle is common (a small fee adds up) and $1,440 over 10 years is only a moderate number. Sharpen it with a 'quiet truth' line such as 'You've probably paid this fee since you opened the account.' Alternatively, lead with the 10-year figure as the one big number and keep $144 only on the receipt. The send CTA is fine on a reel, but make it more specific: 'Send this to the friend who says \"it's only $12.\"'"
+    ]
+  },
+  "scheduled_at": "2026-12-10T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 44",
+  "beats": [
+    {
+      "line": "It's only twelve dollars. Your bank is counting on that.",
+      "text": "\"It's only $12.\" Your bank ==counts== on that.",
+      "label": "sounds harmless",
+      "cta": false
+    },
+    {
+      "line": "The monthly maintenance fee. One quiet line. $144 a year.",
+      "text": "One quiet line, ==$144== a year",
+      "label": "the statement",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$12== monthly maintenance fee",
+        "items": [
+          [
+            "Jan maintenance fee",
+            "[-$12]"
+          ],
+          [
+            "Feb maintenance fee",
+            "[-$12]"
+          ],
+          [
+            "Mar maintenance fee",
+            "[-$12]"
+          ],
+          [
+            "...9 more months",
+            "[-$108]"
+          ]
+        ],
+        "total": [
+          "One year",
+          "[-$144]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Ten years is $1,440. You'd never pay that in one go.",
+      "text": "Ten years of ==$12==",
+      "label": "the twist",
+      "visual": {
+        "type": "growth",
+        "title": "$144 a year, ==10== years",
+        "items": [
+          [
+            "Yr 1",
+            "$144"
+          ],
+          [
+            "Yr 3",
+            "$432"
+          ],
+          [
+            "Yr 5",
+            "$720"
+          ],
+          [
+            "Yr 10",
+            "$1,440"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "\"Only twelve dollars\" is $1,440. A fee you never read is a fee you chose.",
+      "text": "Never read it? You ==chose== it.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,440",
+        "label": "from a ==$12== fee you never read"
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "\"It's only $12.\"",
+  "cover_sub": "most people never check",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.96
+  }
+}
