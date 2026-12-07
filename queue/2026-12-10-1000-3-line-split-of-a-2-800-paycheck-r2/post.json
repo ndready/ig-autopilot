@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-10",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": 20,
+  "topic": "3-line split of a $2,800 paycheck",
+  "angle": "Example take-home $2,800: bills $1,400, yours $840, future you and debt $560; table to screenshot. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes) (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "You're allowed to spend ==$840== a month. Guilt-free.",
+  "source": "seasonal",
+  "variant": "r2",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to spend ==$840== a month. Guilt-free.",
+      "score": 90
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "You're not bad with money. Your ==payday== has no plan.",
+      "score": 84
+    },
+    {
+      "formula": "Named scene (feeling first)",
+      "text": "Sorry after every Target run? That's a ==plan== problem.",
+      "score": 80
+    },
+    {
+      "formula": "Contrarian flip (#22)",
+      "text": "Saving first is how you get to ==spend== guilt-free.",
+      "score": 78
+    },
+    {
+      "formula": "real_cost (brand formula)",
+      "text": "Guilt-free $840 a month is ==$10,080== a year",
+      "score": 66
+    }
+  ],
+  "caption": "You're allowed to spend $840 a month. Guilt-free.\nOn an example $2,800 paycheck, that's $10,080 a year that's yours. It's 50/30/20 with one change: fun money is a planned slot, not whatever's left.\nWhat's your number?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 96,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 8,
+    "numbers": 34,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Slide order: the $10,080 big number (slide 4) lands before the reader has seen the $2,800 split (slide 5). Swap them. Put split, then the 'not new math' step, then big_number '$10,080 a year' as the payoff, so the stakes come after the proof.",
+      "The versus slide is weak. 'Sorry' vs 'Done' has no number and shows nothing new. Make it a real A-vs-B: 'No plan: spend $840, feel guilty all month' vs 'Planned: spend $840, feel fine'. Or replace it with bars showing the 50/30/20 shares ($1,400 / $560 / $840). A proportional bars visual would hold a sound-off viewer far better.",
+      "The 'not new math' step says 'It's 50/30/20 with one change', and the label says the same. This is the 100th 50/30/20 post. The fresh angle is 'fun money gets a name and a number'. Lead with that: 'Most budgets call this leftovers. Call it yours.' Then mention 50/30/20 in one clause.",
+      "Two splits (slides 5 and 7) plus the table all read as lists of numbers, with a lot of $ on screen. Cut the dinners/treats/concert split, or turn it into a 4-item mini receipt with one punchy line like 'Target runs $150, no apology'. The table rows show '[+$600]' with brackets, so check how the renderer draws that. If the brackets are literal, drop them and write '$600'.",
+      "The caption ends on 'What's your number?', which is unclear. Use 'What's your 30%?' or 'Your yours-number?' so it can be answered in 3 words. Add 'Follow for one money page a day' as the last line, since there's no offer and the goal is traffic. The 'Send this to the friend who says sorry at Target' CTA slide is good and names who, so keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-10T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 40",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You're allowed to spend ==$840== a month. Guilt-free.",
+      "sub": "On an example $2,800 paycheck",
+      "kicker": "the 3-line paycheck"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Guilt is spending with ==no line==",
+      "body": "No line means every treat feels like a mistake. Give your fun money one."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "Target run, no plan",
+        "value": "Sorry",
+        "note": "Swipe, sorry, regret"
+      },
+      "right": {
+        "label": "Target run, $840 line",
+        "value": "Done",
+        "note": "Swipe, done. No apology."
+      }
+    },
+    {
+      "template": "big",
+      "number": "$10,080",
+      "title": "a year that's yours, guilt-free. That's $840 a month."
+    },
+    {
+      "template": "split",
+      "title": "Your example ==$2,800== paycheck, 3 lines",
+      "items": [
+        [
+          "Bills 50%",
+          "$1,400"
+        ],
+        [
+          "Future you + debt 20%",
+          "$560"
+        ],
+        [
+          "Yours 30%",
+          "$840"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "not new math",
+      "title": "It's 50/30/20 with one ==change==",
+      "body": "Fun money is a planned slot, not whatever's left. Future you gets paid first."
+    },
+    {
+      "template": "split",
+      "title": "One example ==$840== month, planned",
+      "items": [
+        [
+          "Dinners out",
+          "$300"
+        ],
+        [
+          "Little treats",
+          "$240"
+        ],
+        [
+          "Concert",
+          "$150"
+        ],
+        [
+          "Target runs",
+          "$150"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Payday order, ==$840== still yours",
+      "items": [
+        "Move $560 to future you first",
+        "Pay the bills",
+        "Leave $840 for yours",
+        "Spend it. Skip the apology."
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your ==30%== at any paycheck",
+      "rows": [
+        [
+          "$2,000 take-home",
+          "[+$600]"
+        ],
+        [
+          "$2,800 take-home",
+          "[+$840]"
+        ],
+        [
+          "$4,000 take-home",
+          "[+$1,200]"
+        ]
+      ],
+      "total": [
+        "Yours a year on $2,800",
+        "$10,080"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says sorry at Target",
+      "body": "One page. One habit. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on a 3-line paycheck using an example $2,800 monthly take-home: $1,400 for bills, $560 for future you and debt, and $840 that's yours to spend guilt-free, which is $10,080 a year. Includes a Target run comparison with and without a plan, a split of an example $840 month, a payday checklist, and a table of the 30% yours line for $2,000, $2,800 and $4,000 paychecks.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T12:00:00-05:00",
+    "status": "queued"
+  }
+}
