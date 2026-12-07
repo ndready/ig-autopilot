@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-10",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "quiz",
+  "hook_formula": 17,
+  "topic": "Cheaper rent vs the commute",
+  "angle": "Say rent A is $1,100 plus $220 commute = $1,320, rent B is $1,250 with no commute: B is $70 cheaper, $840 a year. (rewrite: previous version was weak: quality upgrade: more visual, bigger stakes)",
+  "hook": "That cheap apartment costs ==more== than the pricey one",
+  "source": "evergreen",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "That cheap apartment costs ==more== than the pricey one",
+      "score": 86
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Cheaper rent is ==not== cheaper if you commute",
+      "score": 77
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you rent ==isn't== your whole housing cost",
+      "score": 68
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to pay ==more== rent",
+      "score": 66
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you're hunting for a cheap apartment, ==watch this==",
+      "score": 62
+    }
+  ],
+  "caption": "That cheap apartment costs more than the pricey one, by $70 a month. Add your commute to the listing price before you tour.\nSend this to the friend apartment hunting. What's your commute cost?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The math is correct: $1,100 + $220 = $1,320, which is $70 more than $1,250, and $70 x 12 = $840. The problem is the framing. Beat 4's label '$840 a year the cheap rent costs you' reads as if the whole rent costs $840. Change it to 'extra a year for the 'cheap' rent'.",
+      "The quiz in beat 2 is spoiled. The hook already says the cheap apartment costs more, so 'Which costs less a month?' has no suspense. Either open on the A-vs-B setup (hook: 'Rent is $1,100. Or $1,250. Which is cheaper?') and save the reveal for beat 3, or drop the quiz and use a different visual, such as a receipt that adds the commute onto the $1,100 line.",
+      "'Most people pick $1,100' (beat 2 voiceover) is an invented claim about what people do. Cut it. Say 'Looks like $1,100 wins. It doesn't.' or take the reader's side with 'The listing price isn't what you pay.'",
+      "Beat 3's text '$1,320 vs $1,250' is a number chain, and the bars won't help. $1,320 and $1,250 differ by about 5%, so the proportional bars look almost identical and the $70 gap won't show. Show the gap itself: make the bars the extra $220 commute versus the $150 rent difference, or use a big_number or count visual with '+$70 a month' and one bar pair below it. Keep one number big on screen.",
+      "Stakes are mild: $70 a month or $840 a year won't make a tired thumb care. Say the yearly total in the hook or the payoff, and add what it buys: '$840 a year is your whole emergency fund start'. The relatable cost is the commute itself, so name the real thing people pay, like gas, a transit pass or parking. Also drop the 'That' from the hook, since it points at nothing. 'A cheap apartment can cost more than a pricey one' stands on its own.",
+      "The caption stacks two asks (send to a friend, then a question) and the send line is generic. Pick one. Use the comment question 'What's your commute cost?' and drop the send, or name a person: 'Send this to the friend who says the cheaper place is a steal.' The caption's 'before you tour' is also a little instructional. Make it a stance instead: 'The listing price is only half the rent.'"
+    ]
+  },
+  "scheduled_at": "2026-12-10T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 41",
+  "beats": [
+    {
+      "line": "That cheap apartment costs more than the pricey one.",
+      "text": "That cheap apartment costs ==more== than the pricey one",
+      "label": "rent check",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "cheap rent",
+          "value": "$1,100",
+          "note": "plus the commute"
+        },
+        "right": {
+          "label": "pricey rent",
+          "value": "$1,250",
+          "note": "no commute"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Most people pick $1,100. Rent plus a $220 commute, or $1,250 flat. Which costs less?",
+      "text": "Which costs less a month?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Which costs less a month?",
+        "options": [
+          "$1,100 rent + $220 commute",
+          "$1,250 rent, no commute"
+        ],
+        "answer": "$1,250 rent, no commute"
+      },
+      "cta": false
+    },
+    {
+      "line": "The cheap one's really $1,320. The pricey one wins by $70 a month.",
+      "text": "$1,320 vs ==$1,250==",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "A ==$70== gap, every month",
+        "items": [
+          [
+            "$1,100 + commute",
+            "$1,320"
+          ],
+          [
+            "$1,250 no commute",
+            "$1,250"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $840 a year. Cheap rent is often a bill in disguise.",
+      "text": "Rent + commute, not rent alone",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$840",
+        "label": "a year the ==cheap== rent costs you"
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "That cheap apartment costs ==more==",
+  "cover_sub": "most people guess wrong",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 22.693
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T14:00:00-05:00",
+    "status": "queued"
+  }
+}
