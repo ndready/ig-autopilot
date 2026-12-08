@@ -85,3 +85,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.9s
+[autopilot] generate: 2026-12-12-0900-weekly-target-run-yearly-cost-r1 (reel, editor 6.6, hook #3 score 80, grade 2.0, gate pass)
+[autopilot] keeper: replaced 2026-12-12-0900-weekly-target-run-yearly-cost (old content standard (bar 1 < 3)) -> 2026-12-12-0900-weekly-target-run-yearly-cost-r1
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Slide 2 body: '$50 feels like a lunch.' Almost nobody pays $50 for lunch, so the line doesn't ring true. Write '$50 feels like one Target run.' or 'one dinner out.' Then add a stance line such as 'BNPL is built so you say yes three times.' That takes the reader's side and gives people something to reply to.", 'The CTA slide and caption give two actions: \'Send this to your BNPL buddy\' and \'Open your BNPL app tonight and list every due date.\' That breaks one post, one action, and the app step already sits on the checklist slide. Make the CTA slide send-only and name the person: \'Send this to the friend who says "it\'s only $50".\' Then add the account line \'Follow for one money page a day\' to the caption, which is missing.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.9 (best 7.1) -> rewrite: ["Accuracy: the versus slide's note 'monthly pay x 12 ÷ 52' never says which monthly pay gives $554. Say it outright, e.g. '$2,400 a month x 12 ÷ 52 = $554', or use the brief's $2,800 take-home ($646 a week). Otherwise the reader can't check the math and the $46 gap looks pulled from nowhere.", "Accuracy and logic: $600 is spread over 6 weeks ($150 at checkout, then every 2 weeks), but the rule and the versus slide compare the whole $600 to ONE week's pay. That's the brief's rule, so keep it, but label it as a gut-check, e.g. 'Rule of thumb: installments total over one pay week? Skip it.' Without that, the split slide ($150 at a time) and the versus slide ($600 at once) seem to disagree."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7.1) -> rewrite: ["Cover: 'Three small orders just ate 60% of your first $1,000.' The reader may not have $1,000 saved, and the $600 is spread over 6 weeks, so 'ate' overstates it. It also carries three numbers. Try 'Three 'small' orders are really $600.' or 'Pay-in-4 turns three $50 orders into $600.' Then show the 60% of $1,000 on slide 2 as the payoff.", "Slide 5 and 6: 'one pay week' is built on '$2,400 a month x 12 ÷ 52', but this audience is paid monthly. The workings are also unclear about whether $2,400 is take-home. Label it '$2,400 take-home' and give the rule in plain terms: 'If installments cost more than a week of take-home pay, skip one.' Use $2,800 to match our usual example, which gives a $646 week, so $600 would no longer be over. Keep $2,400 and say so, or the math story breaks."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Accuracy: the versus slide says '12 days early' and the topic says you 'float $270 for 12 days'. Only the phone bill is 12 days early. Internet is 7 days early (8th to 15th) and insurance is 3 days early (12th to 15th). Change the versus value to 'up to 12 days early', or add a note: 'phone 12 days, internet 7, insurance 3'.",
-      "Stakes: the bars slide ('Same 3 bills, one year', $3,240) shows what the bills cost anyway. Moving the dates doesn't save that money, so the yearly total reads as a loss that doesn't exist. Reframe the slide around the real problem, for example: 'You're short $270 for up to 12 days every month. That's 12 months in a row.' Or show the bill-by-bill gap in days instead of yearly dollars. Also fix the caption line '$3,240 a year, paid early', which has the same flaw.",
-      "Redundancy: slides 4 (split), 5 (bars) and 8 (table) all list the same three bills and amounts. Cut or merge the table. Better, make slide 8 the screenshot-worthy 'before to after' dates: 'Phone: 3rd to 18th, Internet: 8th to 20th, Insurance: 12th to 22nd'. That adds new information and a clear save slide.",
-      "Missing caveat: not every provider lets you change a due date, and insurance often only allows a few choices. Add one plain line to the checklist or caption, such as 'Can't move one? Ask for a later date, or skip it and move the other two.' Otherwise the habit fails for some readers and feels like bad advice.",
-      "Clarity and monthly pay: slide 2's 'You cover them early' is vague. Write 'You pay them with last month's money.' Also add the audience-specific monthly-pay line from the playbook, for example 'Paid monthly? Your $270 is already gone by the 12th.' The checklist also has 4 items with two actions in the last one ('Save it, then repeat for all 3'). Trim it to 'Save it. Repeat for all 3.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Slides 4, 5, 6 and 8 (split, bars, versus, table) show the same three bills again and again. Cut the versus slide. Its 'up to 12 days early' vs '0 days early' repeats the bars slide. Use the freed slot for one new idea, such as the worked 'what it feels like' math in the next note.",
-      "Stakes are weak. $270 for 12 days feels small. After the big-number slide, add a math slide with a hypothetical: '$2,800 take-home. $270 leaves before payday. That's 10% of your pay, spent on last month's money.' (270/2,800 = 9.6%, so say 'almost 10%'.) Optionally add '12 months x $270 = $3,240 a year floated' in the caption.",
-      "Caption line 'Can't move one? Ask for a later date, or skip it and move the other two.' is confusing. 'Skip it' sounds like skipping a bill. It also adds a second action, which the playbook says to avoid. Replace with: 'Can't move one? Leave it and move the other two.' Make the last checklist item match: 'Can't move one? Leave it, move the rest.'",
-      "Slide 2 is close to a wall of text (about 25 words) and repeats the cover and the big number. Shorten it to: 'Say you're paid on the 15th. Three bills are due before that. You pay them with last month's money.' Drop 'Your $270 is already gone by the 12th', since the next slide says it.",
-      "Slide 3 title 'of bills land before a 15th payday, up to 12 days early, every month' is too long for a big-number slide. Use 'of bills due before a 15th payday'. The bars slide has values like '12 days' as text. Make sure the renderer gets numeric values (12, 7, 3) with a 'days' unit label so the bars scale properly. Also open with a less generic hook than 'Nobody tells you', for example 'Paid on the 15th? $270 of bills hit first.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Accuracy and stakes: the caption says '12 months x $270 = $3,240 a year paid on last month's money'. The math is right, but it reads like a yearly cost, and moving dates doesn't save $3,240. It only shifts timing. Replace it with a plain line like: 'That's $270 you have to hold back, in the leanest 12 days of your month. Move the dates and that hold-back is $0.' Delete the $3,240 line, or label it 'timing, not a cost'.",
-      "Clarity: the post never says why moving the dates helps. Slides 2 and 4 repeat 'last month's money', which is vague. On slide 4, replace 'It's spent on last month's money.' with 'So $270 of your $2,800 is gone before the new pay lands.' Then on slide 8 add one line: 'Same bills. They just come out of the new paycheck.'",
-      "Redundancy: slides 5 (split) and 6 (bars) show the same three bills, and slide 8 (table) repeats the checklist. Merge split and bars into one slide, with bars labelled '$120 · due 3rd' and so on. Use the freed slot for a worked 'before/after' compare of days broke before payday, for example 12 days of $270 held back vs 0. Keep either the checklist or the table as the action slide, not both.",
-      "Precision: the topic says 'float $270 for 12 days', but only the phone bill lands 12 days early. Internet is 7 days and insurance is 3. Make the big-number slide '$270 due in the 12 days before payday' so it matches the bars. Cover, caption and slide 3 should all use that same wording.",
-      "Checklist: 'Can't move one? Leave it, move the rest.' is 8 words, over the 7-word cap. It also adds a second action to a one-action post. Cut it to 'Can't move one? Skip it.' Change 'Save it. Repeat for all 3.' to 'Repeat for all 3 bills.' Also fix the odd math format 'Take-home [+$2,800]' to '$2,800 take-home', '- $270 due before payday', '= almost 10% gone early' (270/2,800 = 9.6%)."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Accuracy: slide 5 says '= almost 10% gone early' and 'gone before new pay lands'. The math ($270 / $2,800 = 9.6%) is right, but the framing misleads. The money isn't lost, it's paid from last month's pay. Write '$270 of last month's pay has to stretch to the 15th' and drop '10% gone'. Moving the dates shifts timing, it doesn't save money, so say that plainly.",
-      "Accuracy and usefulness: the checklist says 'Move it after the 15th' with no caveat. Many bills can only move to a few dates, and some lenders charge a fee. Change it to 'Ask each company for a due date after the 15th' and add one line in the caption: 'Some won't move. Ask first.'",
-      "Stakes: $270 reads small. Tie it to the account promise: '$270 is over a quarter of your first $1,000.' ($270 / $1,000 = 27%.) Use that line on the big-number slide in place of 'due in the 12 days before payday', which just repeats the cover.",
-      "Visual: slides 3, 4 and 6 all show the same $270 as a big number, then bars, then a versus. Slide 8 is a table of three identical 'after 15th' rows, so 'screenshot this' saves nothing. Cut the versus slide. Make slide 8 a before/after table with real dates, such as 'Phone 3rd -> 17th, Internet 8th -> 20th, Insurance 12th -> 22nd', so it is worth saving. Slides 3 and 4 also overlap, so merge or drop the big-number slide.",
-      "Clarity: 'Paid on the 15th' is ambiguous, because bills on the 3rd to 12th are paid from last month's paycheck. Slide 2 should say: 'Paid on the 15th? Bills due on the 3rd, 8th and 12th hit before your next paycheck.' Also replace the cover sub 'Check three due dates' with 'Paid on the 15th? Check these 3 dates.' Cut 'leanest' from the caption and the versus slide, since a grade 6 reader won't know the word. Use 'tightest' or 'emptiest'."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.6,
     "pass": false,
@@ -3532,6 +3484,54 @@
       "Beat 1 is plain text on screen. Sound-off viewers get a sentence and nothing else. Show a cart or a short receipt starting to print, or open on the receipt with the $12 line already there, so the hook is shown as well as said.",
       "The last beat's voice line is too long and stacks three ideas: 'More than your first $1,000. Nobody goes for just paper towels. Write the list.' Cut it to 'That's more than your first $1,000. Write the list.' The on-screen text 'The list is the free part' is vague. Use 'Write the list. Keep one $10 treat.'",
       "Shareability is weak. Nothing names who to send it to. Change the caption close to 'Send this to the friend whose candle is always 'just a candle'', or keep 'What's your candle?' alone and skip the send CTA, since it was used recently. Also mark the weekly run as an assumption ('If you go weekly') so $1,456 doesn't read as universal. The $28 x 52 = $1,456 math is correct and worth keeping."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Slide 2 body: '$50 feels like a lunch.' Almost nobody pays $50 for lunch, so the line doesn't ring true. Write '$50 feels like one Target run.' or 'one dinner out.' Then add a stance line such as 'BNPL is built so you say yes three times.' That takes the reader's side and gives people something to reply to.",
+      "The CTA slide and caption give two actions: 'Send this to your BNPL buddy' and 'Open your BNPL app tonight and list every due date.' That breaks one post, one action, and the app step already sits on the checklist slide. Make the CTA slide send-only and name the person: 'Send this to the friend who says \"it's only $50\".' Then add the account line 'Follow for one money page a day' to the caption, which is missing.",
+      "Stakes feel medium. $600 is real, but it's shown as an abstract total. Add one line that ties it to the audience's goal, for example on the big-total or split slide: '$600 is more than half of a first $1,000 emergency fund.' That is still one number, and it makes people feel the loss.",
+      "The rule is ambiguous. Slide 6 says 'Over one week of pay? Skip it.' The checklist says 'Skip one.' The math skips one whole order. Use one wording on both slides, for example 'Over one week of pay? Drop an order.' Keep the $554 example label. Also say that $554 is a week of take-home, so a monthly-paid reader can work out their own number.",
+      "Visuals: slides 3 and 8 are both receipt tables, and slides 2 and 6 are both text-style 'step' slides. Make slide 8 a before/after versus ($600 vs $400) or a bars slide so the layout changes. Slide 2 is mostly body copy, so cut it to a single big line: 'Each payment feels like nothing.' Also remove the 'example: $2,400 a month take-home' note from the versus slide, or shrink it so it doesn't compete with the two numbers."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy: the versus slide's note 'monthly pay x 12 ÷ 52' never says which monthly pay gives $554. Say it outright, e.g. '$2,400 a month x 12 ÷ 52 = $554', or use the brief's $2,800 take-home ($646 a week). Otherwise the reader can't check the math and the $46 gap looks pulled from nowhere.",
+      "Accuracy and logic: $600 is spread over 6 weeks ($150 at checkout, then every 2 weeks), but the rule and the versus slide compare the whole $600 to ONE week's pay. That's the brief's rule, so keep it, but label it as a gut-check, e.g. 'Rule of thumb: installments total over one pay week? Skip it.' Without that, the split slide ($150 at a time) and the versus slide ($600 at once) seem to disagree.",
+      "Redundancy and arc: the 'drop an order' rule appears on the step slide, in the checklist's last item, and again on the bars slide. The bars slide ('Same orders, one dropped') repeats the versus slide and sits after the checklist, so the save slide isn't the finish. Cut the bars slide, or merge its $400 into the step slide ('Drop one: $400, under $554'), and end checklist -> cta.",
+      "Talkability: the cover is correct but calm, and nobody replies to 'it didn't feel like $600'. Take the reader's side harder, e.g. 'Pay-in-4 is built so $50 doesn't feel like $50.' Or end with a 3-word comment question like 'How many open?'. The cta also only uses the send line; add a reason to save, since the checklist is the real save slide.",
+      "Stakes and stop power: $600 is felt, but the slide 4 line 'more than half of a first $1,000 emergency fund' is the strongest hook for this audience and is buried mid-deck. Consider a cover like 'Three $50 orders just ate 60% of your first $1,000.' That's one number, a gut punch, and it ties to the account promise. Caption: add the 10-minute action ('open your BNPL app, list every due date') so it works without the slides."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Cover: 'Three small orders just ate 60% of your first $1,000.' The reader may not have $1,000 saved, and the $600 is spread over 6 weeks, so 'ate' overstates it. It also carries three numbers. Try 'Three 'small' orders are really $600.' or 'Pay-in-4 turns three $50 orders into $600.' Then show the 60% of $1,000 on slide 2 as the payoff.",
+      "Slide 5 and 6: 'one pay week' is built on '$2,400 a month x 12 ÷ 52', but this audience is paid monthly. The workings are also unclear about whether $2,400 is take-home. Label it '$2,400 take-home' and give the rule in plain terms: 'If installments cost more than a week of take-home pay, skip one.' Use $2,800 to match our usual example, which gives a $646 week, so $600 would no longer be over. Keep $2,400 and say so, or the math story breaks.",
+      "Slide 2 repeats $600 and the 'doesn't feel like $50' line, then slide 3 shows $600 again. Make slide 2 the felt moment with no title math, e.g. big number '$50' with 'It never feels like $600.' Save $600 for the table total so each slide adds something new.",
+      "Slide 6 says 'Skip one' while the brief's rule says 'skip it'. 'Drop one order' leaves $400, which is still $400 out in 6 weeks. Make the rule stance-y and arguable, e.g. 'Installments over one pay week? Skip it.' Keep the $400 line only as the example. That gives people something to push back on in the comments.",
+      "Slide 8 CTA is solid (it names the friend). The caption just repeats the cover. Open the caption on the felt part ('Pay-in-4 is built so $50 doesn't feel like $50.') and end with a 3-word comment question such as 'How many orders?'. That adds a reply driver, and the brief's hook '4 payments of $50 is still $200' could be used per order in slide 3's row labels."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Slides 6 and 7 make the same point twice: $600 vs $554, over by $46. Merge them into one `versus` slide with the rule as its title, or cut slide 7 and put the rule line ('Over a week of take-home? Skip it.') in the checklist or CTA. That also trims the deck to 8 slides and removes the repeat.",
+      "The 'over by $46' gap is too thin to feel like a warning, and it makes the rule look fragile. Use a take-home where the gap is obvious, e.g. $2,000 a month, which is $462 a week, so '$600 vs $462: $138 over'. Or drop the weekly rounding and say 'Three orders cost more than a week and a half of pay.' Keep one number, not three.",
+      "Slide 5 ('60% of a first $1,000 saved') makes a tired reader do the math, and it's the strongest stakes line in the deck. Rewrite as number '$600', title 'More than half your first ==$1,000==', body 'Gone in 6 weeks, before it was ever saved.' Move it right after the cover or the table so the feeling lands early.",
+      "Slide 2 (big '$50', 'One small payment at a time') repeats the cover and shows a number that isn't the one that matters. Replace it with a felt scene, e.g. text slide 'You didn't overspend today. You overspent on the 26th, the 9th, and the 23rd.' Or swap in the 'not your fault' line from the caption. Also change the cover sub 'Cyber Week, pay-in-4, one receipt' to a tension line like 'Most people count one payment, not twelve.' Twelve is the real count: 3 orders x 4 payments.",
+      "The CTA and caption are stacked and a bit templated. The send line ('Send this to the friend who says...') is the overused pattern, so use it only if the last post didn't. Pick one action: either 'Save the checklist for payday' or the send. Add 'Follow for one money page a day' to the caption. 'Pay-in-4 is built so $50 doesn't feel like $50' asserts intent as fact, so soften it to 'Pay-in-4 makes $50 feel like nothing.' Also change the quiet-truth alternate to 'January you'll still be paying for December.' (contraction)."
     ]
   }
 ]

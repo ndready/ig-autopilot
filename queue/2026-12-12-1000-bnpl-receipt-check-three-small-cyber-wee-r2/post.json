@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-12",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": "Named scene + one number",
+  "topic": "BNPL receipt check: three 'small' Cyber Week orders add up",
+  "angle": "Say you split 3 orders into 4 payments of $50 each. That's 3 x 4 x $50 = $600 total. It lands as $150 every 2 weeks for 6 weeks, on top of rent and bills. Hook: '4 payments of $50 is still ==$200==' per order. Close with a rule of thumb with a number: 'If the installments total more than one paycheck week, skip it.' Add a under-10-minute action: open your BNPL app and list every due date. | lead with: Three 'small' orders at 4 x $50 is $600 total | lead with: Three 'small' orders at 4 x $50 is $600 total | lead with: Three 'small' orders at 4 x $50 is $600 total | lead with: Three 'small' orders at 4 x $50 is $600 total",
+  "hook": "It didn't feel like ==$600== when you clicked.",
+  "source": "daily-scan",
+  "why_now": "Adobe data reported by Fortune says Cyber Monday 2026 hit a record $15.6 billion online, with a record $1.1 billion financed through BNPL in one day. Adobe forecasts $21.3 billion of BNPL holiday spending for Nov to Dec. Installments from those orders start hitting accounts this month.",
+  "variant": "r2",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Named scene + one number",
+      "text": "It didn't feel like ==$600== when you clicked.",
+      "score": 88
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "January you will still be paying for ==December==.",
+      "score": 76
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "Pay-in-4 is built so you don't ==notice==.",
+      "score": 74
+    },
+    {
+      "formula": "Identity call-out (#10 If This, Then Watch)",
+      "text": "If you split a Cyber Week order, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "bnpl",
+      "text": "BNPL is ==not== free money",
+      "score": 66
+    }
+  ],
+  "caption": "It didn't feel like $600 when you clicked.\nThree 'small' Cyber Week orders at 4 payments of $50 each is $600. It lands as $150 every 2 weeks for 6 weeks.\nSend this to your BNPL buddy.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.8,
+    "hook_words": 8,
+    "numbers": 45,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 2 body: '$50 feels like a lunch.' Almost nobody pays $50 for lunch, so the line doesn't ring true. Write '$50 feels like one Target run.' or 'one dinner out.' Then add a stance line such as 'BNPL is built so you say yes three times.' That takes the reader's side and gives people something to reply to.",
+      "The CTA slide and caption give two actions: 'Send this to your BNPL buddy' and 'Open your BNPL app tonight and list every due date.' That breaks one post, one action, and the app step already sits on the checklist slide. Make the CTA slide send-only and name the person: 'Send this to the friend who says \"it's only $50\".' Then add the account line 'Follow for one money page a day' to the caption, which is missing.",
+      "Stakes feel medium. $600 is real, but it's shown as an abstract total. Add one line that ties it to the audience's goal, for example on the big-total or split slide: '$600 is more than half of a first $1,000 emergency fund.' That is still one number, and it makes people feel the loss.",
+      "The rule is ambiguous. Slide 6 says 'Over one week of pay? Skip it.' The checklist says 'Skip one.' The math skips one whole order. Use one wording on both slides, for example 'Over one week of pay? Drop an order.' Keep the $554 example label. Also say that $554 is a week of take-home, so a monthly-paid reader can work out their own number.",
+      "Visuals: slides 3 and 8 are both receipt tables, and slides 2 and 6 are both text-style 'step' slides. Make slide 8 a before/after versus ($600 vs $400) or a bars slide so the layout changes. Slide 2 is mostly body copy, so cut it to a single big line: 'Each payment feels like nothing.' Also remove the 'example: $2,400 a month take-home' note from the versus slide, or shrink it so it doesn't compete with the two numbers."
+    ]
+  },
+  "scheduled_at": "2026-12-12T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 52",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "It didn't feel like ==$600== when you clicked.",
+      "sub": "three 'small' Cyber Week orders, one receipt",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Each payment feels like nothing.",
+      "body": "$50 feels like a lunch. So you say yes three times. Your paycheck feels all three.",
+      "math": []
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt",
+      "title": "Three 'small' orders, one receipt",
+      "rows": [
+        [
+          "Order 1 (4 x $50)",
+          "[-$200]"
+        ],
+        [
+          "Order 2 (4 x $50)",
+          "[-$200]"
+        ],
+        [
+          "Order 3 (4 x $50)",
+          "[-$200]"
+        ]
+      ],
+      "total": [
+        "Total",
+        "[-$600]"
+      ]
+    },
+    {
+      "template": "split",
+      "title": "Where the ==$600== lands",
+      "body": "$150 every 2 weeks, on top of rent and bills.",
+      "items": [
+        [
+          "Checkout",
+          "$150"
+        ],
+        [
+          "Week 2",
+          "$150"
+        ],
+        [
+          "Week 4",
+          "$150"
+        ],
+        [
+          "Week 6",
+          "$150"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Your orders vs ==one week== of pay",
+      "left": {
+        "label": "one week of pay",
+        "value": "$554",
+        "note": "example: $2,400 a month take-home"
+      },
+      "right": {
+        "label": "your 3 orders",
+        "value": "$600",
+        "note": "more than a week of pay"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the rule",
+      "title": "Over one week of pay? ==Skip== it.",
+      "body": "Use your own take-home. This one's an example.",
+      "math": [
+        "Three orders [-$600]",
+        "Skip one [+$200]",
+        "= $400. Under $554, so it fits."
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Tonight, under 10 minutes",
+      "items": [
+        "Open your BNPL app",
+        "Write down every due date",
+        "Add up the next six weeks",
+        "Over a week's pay? Skip one"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "New receipt, one order skipped",
+      "rows": [
+        [
+          "Order 1 (4 x $50)",
+          "[-$200]"
+        ],
+        [
+          "Order 2 (4 x $50)",
+          "[-$200]"
+        ],
+        [
+          "Order 3 (skipped)",
+          "$0"
+        ]
+      ],
+      "total": [
+        "New total",
+        "[-$400]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to your BNPL buddy",
+      "body": "Open your BNPL app tonight and list every due date. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel titled 'It didn't feel like $600 when you clicked.' It shows a receipt of three Cyber Week buy-now-pay-later orders at 4 payments of $50 each, totalling $600, how that lands as $150 every 2 weeks, a comparison with one week of a $2,400 monthly paycheck ($554), a rule to skip an order if installments exceed one week of pay, a 4-step checklist, and a new total of $400 after skipping one order.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T12:00:00-05:00",
+    "status": "queued"
+  }
+}
