@@ -18,6 +18,7 @@ from .config import DATA, log, now, read_json, write_json
 
 BANK = DATA / "idea_bank.json"
 FLOOR = 7.0          # editor overall (1-10). The editor is strict: 8 means genuinely good.
+FLOOR_V3 = 6.0       # bar 3 editor (2026-12-08) adds scroll_stop + talkability and scores ~0.5 lower on the same work
 MIN_FRESH = 40
 HORIZON_DAYS = 7
 OLD_BAR_PER_RUN = 10  # queued posts written to an older content standard are rebuilt, at most this many a day
@@ -196,8 +197,9 @@ def _weak(p):
     if (p.get("quality") or {}).get("fails"):
         return "gate: " + "; ".join(p["quality"]["fails"])[:120]
     ed = p.get("editor") or {}
-    if ed.get("overall") is not None and ed["overall"] < FLOOR:
-        return f"editor {ed['overall']} < {FLOOR}"
+    floor = FLOOR_V3 if int(p.get("bar") or 0) >= 3 else FLOOR
+    if ed.get("overall") is not None and ed["overall"] < floor:
+        return f"editor {ed['overall']} < {floor}"
     if any(l.get("level") == "error" for l in (p.get("design_lint") or [])):
         return "design lint error"
     return None

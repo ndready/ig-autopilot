@@ -281,7 +281,7 @@ def _draft(cfg, spec, fmt, banned, feedback=None, previous=None):
                    "- One concrete scene people recognise (the Target run, the 3rd streaming app, the car payment, the friend's "
                    "wedding), not abstract advice.\n"
                    "- A twist or reveal in the second half (the number is bigger than they guessed, the 'cheap' option costs more).\n"
-                   "\nRules: 3-4 beats. Voice-over 25-48 words in total (10-18 seconds; short sentences). Beat 1: `line` IS the hook "
+                   "\nRules: 3-4 beats. Voice-over 22-38 words in total (10-18 seconds at our voice speed; short sentences). Beat 1: `line` IS the hook "
                    "(max 12 spoken words, one breath, no setup); `text` is the hook itself (max 10 words, feeling/scene/contradiction "
                    "first, max 2 numbers, ==highlight== the key word) and becomes the reel cover. "
                    "EVERY middle beat gets a `visual` from the format-library schema: receipt, quiz + reveal, versus, flip, count, "

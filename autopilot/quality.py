@@ -108,9 +108,9 @@ def check(fmt, out, hook=None, max_grade=6.5, recent=None):
     if fmt == "reel":
         spoken = len(body.split())
         if spoken < 22:
-            fails.append(f"Voice-over is {spoken} words; write 25-48 words (10-18 seconds).")
-        if spoken > 52:
-            fails.append(f"Voice-over is {spoken} words; cut to 25-48 words (10-18 seconds). Short beats long: viewers leave at ~2.7s.")
+            fails.append(f"Voice-over is {spoken} words; write 22-38 words (10-18 seconds).")
+        if spoken > 42:
+            fails.append(f"Voice-over is {spoken} words; cut to 22-38 words (10-18 seconds). Short beats long: viewers leave at ~2.5s.")
         nb = len(out.get("beats", []))
         if not 3 <= nb <= 4:
             fails.append(f"Use 3-4 beats (now {nb}): hook, the turn shown on screen, the payoff.")
