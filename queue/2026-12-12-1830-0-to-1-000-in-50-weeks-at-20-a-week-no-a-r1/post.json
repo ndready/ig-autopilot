@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-12",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "notebook",
+  "hook_formula": 20,
+  "topic": "$0 to $1,000 in 50 weeks at $20 a week, no app",
+  "angle": "$20 x 50 weeks = $1,000, moved the day you're paid; open your bank app and set a $20 weekly auto-transfer in under 10 minutes. (rewrite: previous version was weak: old content standard (bar 2 < 3))",
+  "hook": "You're not bad at saving. $1,000 just feels ==huge==.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're not bad at saving. $1,000 just feels ==huge==.",
+      "score": 84
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $1,000 is just ==$20== a week.",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"I can't save on my salary.\" ==Try $20.==",
+      "score": 71
+    },
+    {
+      "formula": 13,
+      "text": "$0 to ==$1,000== without a budgeting app.",
+      "score": 69
+    },
+    {
+      "formula": 22,
+      "text": "Saving $1,000 isn't ==huge==. It's small, repeated.",
+      "score": 66
+    }
+  ],
+  "caption": "You're not bad at saving. $1,000 just feels huge.\n$20 x 50 weeks = $1,000. Set a $20 weekly auto-transfer on payday and it takes about 10 minutes.\nSend this to the friend who says $20 doesn't matter.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Caption says 'Set a $20 weekly auto-transfer on payday', but the audience is paid monthly and the transfer is weekly, so the two clash. Pick one. Either write 'Set a $20 transfer every Friday' with no payday mention, or switch to monthly ('$87 a month is about $1,000 a year'). Right now the caption and the beat 4 checklist don't match.",
+      "Beat 2 is muddled. 'Two delivery fees. You won't miss $20. You'd miss $1,000 next December.' packs three ideas into one line, and the versus card shows $20 on both sides. Write: 'Two delivery fees is $20. You'll forget them by Sunday.' Then make the right side '$20 moved Friday: $1,000 by December'. That gives a real contrast.",
+      "Beat 1 has no visual, so a sound-off viewer sees only text. Add a simple visual, such as a big '$1,000' that shrinks into '$20' (flip or count). Drop the label 'most people never start'. It reads as an unsupported stat. Use 'not your fault' or a 3-5 word tension line instead.",
+      "Beat 4's checklist ends with 'Done in 10 minutes', which isn't an action. Replace it with 'Pick the day: Friday', so the three items are: Open your bank app / Pick a day / Auto-transfer $20. Also vary the line 'Open your bank app', which the playbook flags as overused.",
+      "Originality and stakes are modest. '$20 a week = $1,000' is the standard money tip, and the beat 3 growth chart (0, 500, 1000) is predictable. Add a fresh, specific angle, such as 'that's two delivery fees a week' or 'your first $1,000 by Thanksgiving week', and give the close a bolder stance, e.g. 'Saving isn't about willpower. It's about the transfer.' That gives people something to push back on."
+    ]
+  },
+  "scheduled_at": "2026-12-12T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 54",
+  "beats": [
+    {
+      "line": "You're not bad at saving. A thousand dollars just feels huge.",
+      "text": "You're not bad at saving. $1,000 just feels ==huge==.",
+      "label": "most people never start",
+      "cta": false
+    },
+    {
+      "line": "Two delivery fees. You won't miss $20. You'd miss $1,000 next December.",
+      "text": "You won't miss ==$20==",
+      "label": "the flip",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "two $10 delivery fees",
+          "value": "$20",
+          "note": "gone, forgotten"
+        },
+        "right": {
+          "label": "weekly auto-transfer",
+          "value": "$20",
+          "note": "still yours in December"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty weeks. That's $1,000.",
+      "text": "50 weeks: ==$1,000==",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "$20 a week, ==no app==",
+        "items": [
+          [
+            "Wk 0",
+            "$0"
+          ],
+          [
+            "Wk 25",
+            "$500"
+          ],
+          [
+            "Wk 50",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Set a $20 weekly auto-transfer. It was never huge.",
+      "text": "Auto-transfer ==$20== every week",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your bank app",
+          "Auto-transfer $20 every week",
+          "Done in 10 minutes"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "You're not bad at saving. $1,000 just feels ==huge==.",
+  "cover_sub": "it's smaller than it feels",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.013
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T20:30:00-05:00",
+    "status": "queued"
+  }
+}
