@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-14",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "One week of bills as the first emergency fund goal",
+  "angle": "Say bills are $2,000 a month: one week is about $460, and $50 a week gets you there in about 10 weeks, one checklist step at a time.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 12,
+  "hook": "Three months of bills sounds ==impossible==. Start with a week.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "Three months of bills sounds ==impossible==. Start with a week.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to start your emergency fund ==small==.",
+      "score": 74
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "It's not you. The emergency fund goal is ==too big==.",
+      "score": 71
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you're broke by the 20th, ==start here==.",
+      "score": 66
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop waiting for ==six months== of savings first.",
+      "score": 62
+    }
+  ],
+  "caption": "Three months of bills sounds impossible. Start with a week.\nIf your bills are $2,000 a month, one week is about $460. That's the first goal, not the last.\nSend this to the friend who says 'I'll start saving after the holidays.'\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.5,
+    "hook_words": 10,
+    "numbers": 11,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 6 ($2,600) muddles the one-number rule. The goal is $460 in about 10 weeks, then the slide jumps to a year of $50 weeks without saying the fund keeps growing. Fix the title to something like 'Keep going for a year and that's $2,600. One car repair, no card.' Or make the big number $460 with the label 'Your first goal. Done by mid-February.' Pick one story.",
+      "Rounding is loose. $460 / $50 = 9.2, so 'about 10 weeks' is fair, but say 'about 9 to 10 weeks' or change the transfer to $46 or $50 and say '10 weeks' once, consistently, on every slide and in the caption. The caption never mentions $50 or 10 weeks, so the payoff is missing there.",
+      "Slide 5 math reads like code: 'Missed week [+$0]' and '= still on track, just a week later'. Rewrite as three clean lines: 'Week 4: skipped', 'Week 5: back to $50', '= one week later, nothing lost'. 'Still on track' also contradicts 'a week later'.",
+      "The table slide (7) repeats $2,000, $460 and $50 already shown on the versus and checklist slides. Three slides carry the same numbers. Cut the table's repeat value: make it a 10-week progress strip ($50, $100, ... $460) or drop the table and let the checklist be the save slide.",
+      "The hook is solid but a little polite and takes no side. Slide 2's line 'advice for people who already have savings' is bolder and more shareable. Try moving that stance to the cover, e.g. 'Three months of savings is advice for people who already have savings.' Also shorten slide 2's title, which is close to a wall of text. Trim the CTA to 'Send this to the friend who says \"after the holidays\".' and drop the legalistic 'Examples, not advice.' from the slide. Keep a different send line in the caption so it doesn't just repeat the slide."
+    ]
+  },
+  "scheduled_at": "2026-12-14T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 64",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Three months of bills sounds ==impossible==. Start with a week.",
+      "sub": "The goal is too big, not you.",
+      "kicker": "emergency fund"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Three months of savings is advice for people who ==already== have savings.",
+      "body": "It feels like someone else's money. So you quit.",
+      "math": []
+    },
+    {
+      "template": "versus",
+      "kicker": "same goal, smaller start",
+      "left": {
+        "label": "three months",
+        "value": "$6,000",
+        "note": "feels like someday money"
+      },
+      "right": {
+        "label": "one week",
+        "value": "$460",
+        "note": "a week of $2,000-a-month bills"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Tonight, four small steps",
+      "items": [
+        "Add up your monthly bills",
+        "Find your one-week number",
+        "Set a small weekly transfer",
+        "Park it in a separate account"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "missed a week",
+      "title": "Skipped a week? Don't ==restart==.",
+      "body": "Pick it back up next week. Nothing resets.",
+      "math": [
+        "Missed week [+$0]",
+        "Next week [+$50]",
+        "= still on track, just a week later"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$2,600",
+      "title": "That's the car repair that no longer goes on a ==card==.",
+      "label": "a year of those $50 weeks"
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your first emergency fund goal",
+      "rows": [
+        [
+          "Monthly bills",
+          "$2,000"
+        ],
+        [
+          "One week of bills",
+          "$460"
+        ],
+        [
+          "Weekly transfer",
+          "$50"
+        ]
+      ],
+      "total": [
+        "Covered in",
+        "about 10 weeks"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says 'I'll start saving after the holidays.'",
+      "body": "Start with one week of bills. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about starting an emergency fund with one week of bills instead of three months. A side-by-side compares $6,000 for three months with $460 for one week of bills at $2,000 a month. Includes a four-step checklist, what to do if you skip a week, a big $2,600 number showing a year of $50 weekly transfers, and a summary table to screenshot. Examples, not advice.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 1 (cover)",
+      "msg": "hook has 11 words (max 10)"
+    },
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-14T12:00:00-05:00",
+    "status": "queued"
+  }
+}
