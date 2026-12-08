@@ -234,3 +234,18 @@
 [autopilot] llm[editor-carousel] ok
 [autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 1 (cover)', 'msg': 'hook has 11 words (max 10)'}]
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] generate: 2026-12-14-1000-one-week-of-bills-as-the-first-emergency (carousel, editor 6.9, hook #12 score 82, grade 4.5, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ['Hook: "Found money doesn\'t need a guilt trip." is a clean belief-flip, but it\'s a calm statement and not a scene. A tired thumb needs a named moment. Try "Your tax refund isn\'t a guilt trip. It\'s a split." or open on the scene: "A surprise $400 just landed. Don\'t panic-spend it." Keep the feeling first, number second.', 'Shareability is weak: there\'s no reason to send or save and nobody is named. Change the last beat to a rule people will need again, e.g. "Rule: 75% to the fund, 25% to a treat." Then add a caption line like "Send this to the friend who spends every refund in a weekend." Use a send CTA only if the last post didn\'t.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Two different percentages. Beat 3 says '30% of the way there' and beat 4 says 'Rule: 75% to the fund, 25% to a treat'. Both are correct (300/1,000 and 300/400), but a sound-off viewer has to work out which is which. Keep one number that matters. Drop the 75/25 rule from beat 4 and show '$300 saved, $100 spent, $0 guilt'. Or cut the 30% beat and let the rule carry the payoff.", "Beat 4 line 'A planned treat isn't guilt. A hidden one is.' is vague, because 'hidden' isn't shown anywhere. Write: 'A treat you planned feels different from one you regret by Sunday.' That loops back to the receipt in beat 1 ('Left by Sunday: $0') and closes the reel properly."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.9) -> rewrite: ["Hook: 'Your $400 refund doesn't need a guilt trip.' is clear and has one number. But your own alt, 'Refund lands Friday. Gone by Sunday.', is a named scene that anyone who has blown a refund will recognise. It also sets up the receipt beat directly. Test it as the opener and keep the guilt line as the beat-4 payoff, so the ending loops back.", "Shareability is weak because nothing names who should get this. Add a send line to the caption, e.g. 'Send this to the friend whose refund is gone by Sunday.' Use it only if you didn't use a send CTA on the last post."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.8s

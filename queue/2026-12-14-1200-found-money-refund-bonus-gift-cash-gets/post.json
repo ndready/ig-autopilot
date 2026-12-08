@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-14",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Found money (refund, bonus, gift cash) gets a split, not a guilt trip",
+  "angle": "Say $400 lands unexpectedly: $300 goes to the first $1,000 fund, $100 is a planned treat, no guilt.",
+  "pillar": "guilt_free",
+  "score": 75,
+  "hook_formula": 19,
+  "hook": "A $400 refund just landed. Don't ==panic-spend== it.",
+  "style": "breakdown",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "A $400 refund just landed. Don't ==panic-spend== it.",
+      "score": 86
+    },
+    {
+      "formula": 20,
+      "text": "Your $400 refund isn't a ==guilt trip==. It's a split.",
+      "score": 80
+    },
+    {
+      "formula": 14,
+      "text": "For everyone who spends the ==refund== by Sunday.",
+      "score": 74
+    },
+    {
+      "formula": 22,
+      "text": "Spending your refund isn't the mistake. ==Having no plan== is.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a refund needs a ==split==.",
+      "score": 66
+    }
+  ],
+  "caption": "A $400 refund just landed. Don't panic-spend it.\nExample: $300 goes toward your first $1,000, $100 goes to the concert ticket you've been eyeing. That's 30% of the fund today, and a treat you planned isn't guilt.\nSend this to the friend who spends every refund in a weekend.\nWhat's your split?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 8,
+    "numbers": 6,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Two different percentages. Beat 3 says '30% of the way there' and beat 4 says 'Rule: 75% to the fund, 25% to a treat'. Both are correct (300/1,000 and 300/400), but a sound-off viewer has to work out which is which. Keep one number that matters. Drop the 75/25 rule from beat 4 and show '$300 saved, $100 spent, $0 guilt'. Or cut the 30% beat and let the rule carry the payoff.",
+      "Beat 4 line 'A planned treat isn't guilt. A hidden one is.' is vague, because 'hidden' isn't shown anywhere. Write: 'A treat you planned feels different from one you regret by Sunday.' That loops back to the receipt in beat 1 ('Left by Sunday: $0') and closes the reel properly.",
+      "The flip myth 'Spending any of it is a guilt trip' is a strawman nobody says out loud. Use a line the viewer actually thinks: myth 'I shouldn't touch any of it', fact 'Plan $100 to enjoy, bank $300'. That takes the reader's side and gives people something to push back on.",
+      "There's no action for today. Add a few words to the last beat or caption: 'Move the $300 the day it lands.' Right now the reel explains the split but doesn't tell the viewer what to do. The caption question 'What's your split?' is also vague. Try 'What's your treat?', which is a 3-word answer.",
+      "Stakes and originality are modest. A $400 refund split is a common tip, and the receipt shows a spree with no real surprise. Sharpen the contrast in beat 1 to 'Refund lands Friday. Gone by Sunday.' Or add a one-line payoff in beat 3: '$300 is 3 weeks of an emergency fund started.' Only do this if the math holds for a stated cost, otherwise skip it.",
+      "The hook is good: a named scene plus one number. 'Don't panic-spend it' leans slightly instructive, though. For a warmer 'not your fault' feel, try 'A $400 refund just landed. You don't need a plan for guilt.' Only change it if the current wording tests flat."
+    ]
+  },
+  "scheduled_at": "2026-12-14T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 65",
+  "beats": [
+    {
+      "line": "A $400 refund just landed. Don't panic-spend it.",
+      "text": "A $400 refund just landed. Don't ==panic-spend== it.",
+      "label": "the scene",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$400== refund, no plan",
+        "items": [
+          [
+            "Refund lands",
+            "[+$400]"
+          ],
+          [
+            "Target run",
+            "[-$140]"
+          ],
+          [
+            "Takeout all week",
+            "[-$90]"
+          ],
+          [
+            "'Treat myself'",
+            "[-$170]"
+          ]
+        ],
+        "total": [
+          "Left by Sunday",
+          "$0"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Split it. $300 to your first $1,000, $100 to the concert ticket.",
+      "text": "$300 saved, $100 concert",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$400== refund",
+        "items": [
+          [
+            "First $1,000 fund",
+            "$300"
+          ],
+          [
+            "Concert ticket",
+            "$100"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's 30% of your first $1,000. Today.",
+      "text": "30% of the way there",
+      "label": "the win",
+      "visual": {
+        "type": "count",
+        "number": "30%",
+        "label": "of your first ==$1,000== today"
+      },
+      "cta": false
+    },
+    {
+      "line": "A planned treat isn't guilt. A hidden one is.",
+      "text": "Plan the ==treat==, bank the rest",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "Spending any of it is a guilt trip",
+        "fact": "Rule: 75% to the fund, 25% to a treat",
+        "flip_at": 1.6
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "A $400 refund just landed",
+  "cover_sub": "gone by Sunday",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.824
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-14T14:00:00-05:00",
+    "status": "queued"
+  }
+}

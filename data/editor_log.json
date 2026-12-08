@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Hook: \"The leaks are.\" doesn't say what the leaks are until beat 3, so a tired viewer has to wait for it. Make it concrete in line one: \"Takeout isn't why you're broke. Delivery fees are.\" That matches the playbook's myth-flip pattern and names a thing they do.",
-      "Accuracy: the receipt splits $400 into $180 / $80 / $60 / $40 / $40, but the Reddit source only gave the total. The sums are right (they add to $400, and the cuts add to $100), but the line items are invented. \"Delivery nights and markups are $100 of it\" is stated as fact. Label the receipt \"Example month\" (not \"A $400 eating out month\") and change the voice line to \"Say $100 of it is delivery nights and fees. Cut just those.\" The split also double-counts delivery: merge \"Delivery nights\" and \"Delivery fees and markups\" into one $100 line so the cut is a single clear target.",
-      "Stakes and clarity: \"$1,200 a year, your first $1,000\" lands late and a bit muddled, because $1,200 is not $1,000 and it takes about 10 months. Say \"In 10 months, your first $1,000.\" Or put one big number on the final beat (\"$1,200 back\") and drop \"first $1,000\" to the caption.",
-      "Usefulness: the reel gives no action for today. Add one step at the end or in the caption, like \"Open last month's card statement. Circle the delivery fees.\" Right now the reader learns a split but not what to do.",
-      "Loop and shareability: the end (\"Cut the leaks. Keep the dinners.\") is a good rule, but it never returns to the hook's \"broke\" feeling, and the caption ends with the stock \"Send this to the friend who...\" line. Close on a line that echoes the hook (\"Dinners aren't the problem. $100 of fees is.\"). Use a fresh send line, or a 3-word comment question like \"What's your number?\", since the send template is overused."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Accuracy: the hook says delivery fees are the problem, but the receipt line is 'Delivery nights and fees' at $100. That bundles the food itself with the fees, and fees alone would never reach $100 on a $400 month. Either make the hook honest ('Cutting a quarter of takeout is your first $1,000') or relabel the line 'Delivery nights' and drop the fee claim.",
-      "The closing checklist ('Circle every delivery fee / Add up the circles') will produce maybe $15-30, not $100. The action contradicts the example and will make the viewer feel the plan fails. Change it to 'Open last month's statement / Circle 4 takeout nights / Skip those 4' so the action produces the $100.",
-      "Beat 2 voice line 'Say $100 of a $400 month is delivery nights and fees.' uses the banned 'Say...' setup that the playbook says reads like a bot. Rewrite it as 'Picture a $400 month. $100 of it is delivery nights.' Keep the on-screen 'Cut the $100, keep the dinners'.",
-      "The $4,800 yearly number from the brief (Reddit commenter's $400 a month) is only in the caption, and the reel never shows it. The stakes in the reel are just $100 and $1,000. Either add the $4,800 to beat 1 or 2 as the contrast, or lead beat 3 with '$1,200 a year' instead of '$1,000 in 10 months'. Pick one number and keep it consistent across hook, count and caption.",
-      "Shareability is weak: there is no one to send it to and nothing to save. Add a rule to the last beat such as 'Cut a quarter, keep the dinners', and change the caption's last line to a send prompt naming the friend who says 'it's just takeout'. Also fix the bracketed '[-$180]' style values in the receipt so they render as plain '-$180'. The beat 4 voice line is also too long for a 10-18s reel, so trim it to 'Dinners stay. Fees go. Circle them tonight.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Takeout and eating out are mixed up. The hook and beats say 'takeout', but the $400 receipt includes 'Dinners out', 'Weekday lunches' and 'Coffee dates', and the Reddit source said eating out. Pick one. Either change the receipt title to 'Example $400 eating-out month' and the hook to 'You don't have to quit eating out to save $1,200', or relabel the receipt lines as delivery and takeout items.",
-      "The number 4 comes from nowhere. 'Circle 4 takeout nights' and 'Skip those 4' don't connect to the $100. A quarter of 2-3 meals out a week is about 3 a month, not 4. Fix it by making the receipt line 'Delivery nights x4  -$100' (about $25 each), so the 4 is already on screen before the checklist. Otherwise a viewer will wonder why 4.",
-      "Stakes are thin for the number shown. $1,200 is the payoff, but the big, surprising number ($400 a month is $4,800 a year) never appears on screen; it's only in the brief. Change the receipt total to ['Total', '-$400 a month'] and have beat 3 read '$100 x 12 = $1,200' with 'of your $4,800 a year'. Or end on '$1,000 in 10 months'. One bigger number lands harder than a safe one.",
-      "Talkability is middling. 'You don't have to quit' is kind but predictable, and the 'Send this to the friend who says it's just takeout' caption line is a templated CTA. Make the closing beat a stance people can argue with, like 'Takeout isn't why you're broke. Not tracking it is.' For the caption, try a 3-word comment prompt ('What's your number?') instead of the send line, since a send CTA should only run every other post.",
-      "Beat 1 has no visual, and it's the cover frame. For a sound-off viewer, show a versus visual: 'Quit takeout' crossed out against 'Cut a quarter' with '$1,200' large. Beats 2 to 4 (receipt, count, checklist) already vary well. The checklist has 3 items plus the voiceover. Keep it under 18 seconds by trimming the voiceover in beat 4 to 'Cut a quarter. Keep the dinners.' and letting the checklist carry the action."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Hook 'Your first $1,000 buys 2 weeks of bills' is a flat fact. It opens on a number and gives no feeling, and 'only 2 weeks' can read as deflating. Open on the felt scene and keep the number second: 'Broke by the 20th? Two weeks of bills is the goal.' Or take the reader's side: 'An emergency fund isn't vague. It's 2 weeks of rent and food.'",
-      "Beat 4 says 'Twenty weeks, not twenty years', but no beat ever mentions twenty years. The contrast only existed in the discarded hook, so it lands from nowhere. Either cut it or pay it off. Suggested line: 'Twenty weeks from now, you're two weeks ahead of a bad month.' Put the rule on screen: 'Goal: 2 weeks of bills'.",
-      "Beat 2 puts '$2,000 x 12 / 52' on screen, a chain of math that a sound-off viewer won't parse in 2 seconds. Drop the note from the right card and show only '$2,000 a month' vs '$462 a week'. Say the formula in the caption if you need it.",
-      "Beats 3 and 4 both say '$50 a week for 20 weeks', so the payoff repeats the climb instead of looping back to the hook. Make the final beat the rule to remember ('Goal: 2 weeks of bills') and echo the hook's '$1,000'. This also makes it tighter, closer to 10-14s.",
-      "The caption has no reason to save, send or reply, and 'Examples, not a vague emergency fund.' is a garbled line. Replace it with a 3-word comment prompt ('What's your bare-bones month?') or a named send ('Send this to the friend who says they'll save later'). Add one action for today: 'Set a $50 transfer for payday'. Keep the follow line."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6,
     "pass": false,
     "notes": [
@@ -3532,6 +3484,54 @@
       "Slide 5 math reads like code: 'Missed week [+$0]' and '= still on track, just a week later'. Rewrite as three clean lines: 'Week 4: skipped', 'Week 5: back to $50', '= one week later, nothing lost'. 'Still on track' also contradicts 'a week later'.",
       "The table slide (7) repeats $2,000, $460 and $50 already shown on the versus and checklist slides. Three slides carry the same numbers. Cut the table's repeat value: make it a 10-week progress strip ($50, $100, ... $460) or drop the table and let the checklist be the save slide.",
       "The hook is solid but a little polite and takes no side. Slide 2's line 'advice for people who already have savings' is bolder and more shareable. Try moving that stance to the cover, e.g. 'Three months of savings is advice for people who already have savings.' Also shorten slide 2's title, which is close to a wall of text. Trim the CTA to 'Send this to the friend who says \"after the holidays\".' and drop the legalistic 'Examples, not advice.' from the slide. Keep a different send line in the caption so it doesn't just repeat the slide."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook: \"Found money doesn't need a guilt trip.\" is a clean belief-flip, but it's a calm statement and not a scene. A tired thumb needs a named moment. Try \"Your tax refund isn't a guilt trip. It's a split.\" or open on the scene: \"A surprise $400 just landed. Don't panic-spend it.\" Keep the feeling first, number second.",
+      "Shareability is weak: there's no reason to send or save and nobody is named. Change the last beat to a rule people will need again, e.g. \"Rule: 75% to the fund, 25% to a treat.\" Then add a caption line like \"Send this to the friend who spends every refund in a weekend.\" Use a send CTA only if the last post didn't.",
+      "Stakes are small. 30% of a $1,000 fund is a fine win, but \"done by lunch\" is a weak payoff. Beat 3 can say what it unlocks: \"Three more refunds and you're at $1,000\". Or frame it as \"$300 is a third of the way out of broke-before-payday.\" Keep it to one number.",
+      "Visuals: beats 1 and 4 have `visual: null`, so half the reel is text on a blank card. For beat 1, show a refund notification or a \"$400\" receipt stamped \"GUILT?\". For beat 4, use a checklist or a flip (\"guilt\" crossed out, \"split\" in its place). Beats 2 and 3 do work: the split and the count are different visual types, which is good.",
+      "Beat 3 line \"That's 30% of your fund, done by lunch.\" is a stretch because the draft never says it's lunchtime, and the caption then says \"one afternoon\", so \"lunch\" and \"afternoon\" are inconsistent. Pick one, or drop the time claim: \"That's 30% of your first $1,000. Today.\" Also, \"$300 / $1,000 = 30%\" is right, but the draft names $400 as a \"refund\" in the beat and \"found money\" in the hook. Keep the one word the viewer owns: \"refund\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Two different percentages. Beat 3 says '30% of the way there' and beat 4 says 'Rule: 75% to the fund, 25% to a treat'. Both are correct (300/1,000 and 300/400), but a sound-off viewer has to work out which is which. Keep one number that matters. Drop the 75/25 rule from beat 4 and show '$300 saved, $100 spent, $0 guilt'. Or cut the 30% beat and let the rule carry the payoff.",
+      "Beat 4 line 'A planned treat isn't guilt. A hidden one is.' is vague, because 'hidden' isn't shown anywhere. Write: 'A treat you planned feels different from one you regret by Sunday.' That loops back to the receipt in beat 1 ('Left by Sunday: $0') and closes the reel properly.",
+      "The flip myth 'Spending any of it is a guilt trip' is a strawman nobody says out loud. Use a line the viewer actually thinks: myth 'I shouldn't touch any of it', fact 'Plan $100 to enjoy, bank $300'. That takes the reader's side and gives people something to push back on.",
+      "There's no action for today. Add a few words to the last beat or caption: 'Move the $300 the day it lands.' Right now the reel explains the split but doesn't tell the viewer what to do. The caption question 'What's your split?' is also vague. Try 'What's your treat?', which is a 3-word answer.",
+      "Stakes and originality are modest. A $400 refund split is a common tip, and the receipt shows a spree with no real surprise. Sharpen the contrast in beat 1 to 'Refund lands Friday. Gone by Sunday.' Or add a one-line payoff in beat 3: '$300 is 3 weeks of an emergency fund started.' Only do this if the math holds for a stated cost, otherwise skip it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your $400 refund doesn't need a guilt trip.' is clear and has one number. But your own alt, 'Refund lands Friday. Gone by Sunday.', is a named scene that anyone who has blown a refund will recognise. It also sets up the receipt beat directly. Test it as the opener and keep the guilt line as the beat-4 payoff, so the ending loops back.",
+      "Shareability is weak because nothing names who should get this. Add a send line to the caption, e.g. 'Send this to the friend whose refund is gone by Sunday.' Use it only if you didn't use a send CTA on the last post.",
+      "Beats 3 and 4 both show the same $300/$100 split (split visual, then a flip that restates 'bank $300'). The flip adds no new information. Replace the beat-4 flip with a single big-number or rule card, e.g. text 'Plan the treat. Move the $300 first.' Or make the flip about guilt: myth 'Spending any of it is a mistake', fact 'An unplanned $170 is the mistake'. That turns the receipt's '$170 Treat myself' line into the payoff.",
+      "Beat 1 has no visual, so the first 2 seconds are text on a plain screen. Give it a visual that moves, such as a '$400' counting down to '$0' behind the hook line, or a count visual. The sound-off viewer then sees the problem before the receipt arrives. The receipt math is correct ($140 + $90 + $170 = $400), so reuse those figures.",
+      "Stakes and talkability are modest. $300 is 30% of the first $1,000, which is a stronger single number than the $400. Say it in beat 3: '$300 = a third of your first $1,000'. For replies, make the caption's last line bolder, e.g. 'Is $100 enough for a treat? Yes or no.' That gives people something to answer in 3 words, and something to argue with."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy and clarity: 'A third of it' in beat 3 and the caption ('$300 goes to your first $1,000, a third of it') can be read as a third of the $400. $300 is 75% of the refund, and it is 30% of the $1,000. Cut the phrase and write 'That's 30% of your first $1,000, done by Friday.' Use the same wording in the beat text ('$300 is a third of your $1,000') and the caption.",
+      "Accuracy: the flip says 'Unplanned $170 is the mistake', but the receipt shows all $400 unplanned (Target $140, takeout $90, 'Treat myself' $170). Change the fact to 'No plan is the mistake, not the treat' or 'Unplanned $400 vanishes. A planned $100 doesn't.' The flip text is also too long for a sound-off viewer.",
+      "Stakes: $400 and a 30% jump toward $1,000 is the real payoff, but it only shows as small math. Make the split visual or the last beat show progress: '$300 of $1,000 saved. Before Sunday.' That gives one big number that people feel.",
+      "Loop and rule: the closing line, 'Spending isn't the mistake. Unplanned is. Move the $300 first.', doesn't return to the hook. Try 'Plan it Friday, or it's gone by Sunday.' For saves, add a rule of thumb the reader can reuse, like 'Windfall rule: most to the fund, a little for you.' Frame it as an example, not advice.",
+      "Talkability: the caption question 'Is $100 enough for a treat? Yes or no.' is answerable in 3 words, which is good. A bolder stance would draw more replies, for example 'A planned $100 treat beats $170 of guilt.' Also check that 'Send this to the friend who...' hasn't run on the last post, since the guide says to use a send CTA at most every other post."
     ]
   }
 ]
