@@ -86,7 +86,7 @@
     ]
   },
   "scheduled_at": "2026-12-10T12:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -161,5 +161,6 @@
     "status": "queued"
   },
   "regen_tries": 2,
-  "upgrade": "scroll-stop-2026-12-08"
+  "upgrade": "scroll-stop-2026-12-08",
+  "cancelled_reason": "replaced (gate: Include at least one worked calculation with real example numbers (2+ numbers).)"
 }

@@ -1,17 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Accuracy, beat 4: '$40 x 12 months = $480 a year' assumes the reader cuts two $20 buys every single month, but the setup is one December haul. Fix: 'Say it's every month' needs a source in the setup, or use 'Say you do this five-buy haul monthly.' Better, cut the claim down to the real frame: 'Even 4 months of this is $160.'",
-      "Accuracy, final beat and visual: '$480 a year from cutting 2 of 5 each month' repeats the same unstated monthly assumption. Make the beat 1 line say 'every month' too, so hook, math and caption agree. Also caption 'almost half a first $1,000' is fine ($480 of $1,000 is 48%), but the brief's '$100 is 10% of a first $1,000' angle was dropped. Add 'That's 10% of your first $1,000' to beat 1 or 2, because it is the cleanest stake.",
-      "Clarity, beat 1: 'Paid monthly? That's $100 of your month, gone in five taps' is a second idea and has no $ baseline. Replace with a baseline line: 'On a $2,800 take-home, $100 is 3.6% gone in five taps.' Or cut it and move the paid-monthly line to the caption, per playbook (one idea per beat).",
-      "Hook: '\"It's only $20.\" Five is $100' is a solid cost reveal, but it's the known pattern for this niche. Sharpen the stakes with the yearly cost: '\"Only $20\" five times is $100. Monthly, $1,200 a year.' Also note the on-screen hook should match the first spoken words exactly; right now it does, good.",
-      "Visual, beat 3 'versus' shows buy all 5 $100 vs cut 2 $60 but the right-side note repeats the headline ('Cut 2, save $40'). Replace the note with the items kept ('keep case, candle, socks'). Beat 5 and 6 are both 'count' layouts with a big number and a short label, so vary beat 5 with a checklist: 'Scan 5 days / Circle 'only' buys / Cut 2' (but keep one action per beat, so put the single action 'Scroll 5 days' and drop the rest). Also 'bars' beat 4 has $1,000 next to $480 and $40, so $40 will be a sliver; drop the $40 bar."
-    ]
-  },
-  {
     "kind": "threads",
     "overall": 6.4,
     "pass": false,
@@ -3526,6 +3514,18 @@
       "Beat 3 gets the math right but doesn't land the real tension. $2,080 sounds like a lot to spend, which undercuts the permission message. Reframe the stake: $2,080 is about 6% of a $2,800 monthly take-home across the year ($33,600), or simply 'less than one month's pay for a whole year of fun'. That says the permission is small and safe, which is the emotional payoff.",
       "The caption's 'On a $2,800 take-home, plan the $40 first, then save the rest' adds a second idea and a number that never appears in the reel. Cut it, or put '$2,800 take-home' on screen. The reader's action today should be one step: 'Name your weekly fun number. Move it to its own account on payday.' Right now 'plan the fun' has no way to do it.",
       "The caption ends with a send CTA and a comment question, which is two asks. Pick one. Keep the comment 'What's your weekly fun number?' (answerable in 3 words) and drop the send line, or make the send line specific to a scene: 'Send to the friend who says sorry after every dinner.' The final beat is also text-heavy for sound-off; keep the versus visual but trim the notes to 2-3 words each, e.g. 'leaks later' vs 'no guilt'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Beats 2 and 3 say the same thing twice. The versus card already shows 17 vs 20 weeks, and the flip card repeats '$10 of fun, still $1,000 in 20 weeks'. Make the flip fact new, e.g. myth 'Cut all fun to hit $1,000' and fact 'Cut all fun and you quit by week 6'. Or merge beats 2 and 3 and spend the saved time on a real action beat.",
+      "Nothing for the reader to do today. All four beats have cta:false. Replace the last beat's rule with an action, e.g. 'Pick your weekly fun number' with the count visual showing '$10 = 3 weeks'. That is also the saveable rule, so the viewer has something to take away.",
+      "Shareability is weak. Nobody is named to send it to. Add one line to the caption, e.g. 'Send this to the friend who says fun money is why they're broke.' Use it only if it isn't repeated from the last post.",
+      "Beat 1 has no visual (visual: null), so the sound-off viewer gets only text. Give the hook a quick visual: a $60 weekly pot splitting into $50 and $10, or '3 weeks' appearing on a calendar strip. The $60 and $10 split is only implied now. It should be on screen before the versus card.",
+      "Accuracy nit: $1,000 / $60 is 16.7 weeks, so '17 weeks' is rounded up. Say 'about 17' in the caption or let the versus card read '17 weeks*'. Also state '$60 a week' as the pool on screen, because $50 + $10 = $60 is what makes the comparison fair."
     ]
   }
 ]

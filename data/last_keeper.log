@@ -17,3 +17,21 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-08 05:07:05.092670818 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 12.7s
+[autopilot] generate: 2026-12-10-1200-you-re-allowed-to-spend-40-a-week-on-fun-r3 (reel, editor 7, hook #20 score 84, grade 0.2, gate pass)
+[autopilot] keeper: replaced 2026-12-10-1200-the-easiest-savings-rule-i-know-25-out-t-r2 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-10-1200-you-re-allowed-to-spend-40-a-week-on-fun-r3
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beats 2 and 3 say the same thing twice. The versus card already shows 17 vs 20 weeks, and the flip card repeats '$10 of fun, still $1,000 in 20 weeks'. Make the flip fact new, e.g. myth 'Cut all fun to hit $1,000' and fact 'Cut all fun and you quit by week 6'. Or merge beats 2 and 3 and spend the saved time on a real action beat.", "Nothing for the reader to do today. All four beats have cta:false. Replace the last beat's rule with an action, e.g. 'Pick your weekly fun number' with the count visual showing '$10 = 3 weeks'. That is also the saveable rule, so the viewer has something to take away."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beats 2 and 3 say the same thing twice. The versus card already shows 17 vs 20 weeks, and the flip card repeats '$10 of fun, still $1,000 in 20 weeks'. Make the flip fact new, e.g. myth 'Cut all fun to hit $1,000' and fact 'Cut all fun and you quit by week 6'. Or merge beats 2 and 3 and spend the saved time on a real action beat.", "Nothing for the reader to do today. All four beats have cta:false. Replace the last beat's rule with an action, e.g. 'Pick your weekly fun number' with the count visual showing '$10 = 3 weeks'. That is also the saveable rule, so the viewer has something to take away."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beats 2 and 3 say the same thing twice. The versus card already shows 17 vs 20 weeks, and the flip card repeats '$10 of fun, still $1,000 in 20 weeks'. Make the flip fact new, e.g. myth 'Cut all fun to hit $1,000' and fact 'Cut all fun and you quit by week 6'. Or merge beats 2 and 3 and spend the saved time on a real action beat.", "Nothing for the reader to do today. All four beats have cta:false. Replace the last beat's rule with an action, e.g. 'Pick your weekly fun number' with the count visual showing '$10 = 3 weeks'. That is also the saveable rule, so the viewer has something to take away."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 11.5s

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "myth",
+  "hook_formula": 20,
+  "topic": "Fun money costs 3 weeks, not the plan",
+  "angle": "$60 a week with zero fun hits $1,000 in 17 weeks, $50 plus $25 fun takes 20; three weeks buys a plan you keep. (rewrite: previous version was weak: old content standard (bar 1 < 3))",
+  "hook": "You're allowed fun money. It costs ==3 weeks==.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed fun money. It costs ==3 weeks==.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Cutting all fun isn't ==discipline==.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "No fun vs $10 of fun: ==3 weeks== apart.",
+      "score": 70
+    },
+    {
+      "formula": 12,
+      "text": "\"Fun money slows me down.\" Only by ==3 weeks==.",
+      "score": 68
+    },
+    {
+      "formula": 14,
+      "text": "For everyone who feels ==guilty== buying a coffee.",
+      "score": 66
+    }
+  ],
+  "caption": "You're allowed fun money. It costs 3 weeks.\n$60 a week with zero fun hits $1,000 in 17 weeks. Save $50 and keep $10 for fun, and it takes 20. Three weeks buys a plan you'll actually keep.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 70,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 4,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beats 2 and 3 say the same thing twice. The versus card already shows 17 vs 20 weeks, and the flip card repeats '$10 of fun, still $1,000 in 20 weeks'. Make the flip fact new, e.g. myth 'Cut all fun to hit $1,000' and fact 'Cut all fun and you quit by week 6'. Or merge beats 2 and 3 and spend the saved time on a real action beat.",
+      "Nothing for the reader to do today. All four beats have cta:false. Replace the last beat's rule with an action, e.g. 'Pick your weekly fun number' with the count visual showing '$10 = 3 weeks'. That is also the saveable rule, so the viewer has something to take away.",
+      "Shareability is weak. Nobody is named to send it to. Add one line to the caption, e.g. 'Send this to the friend who says fun money is why they're broke.' Use it only if it isn't repeated from the last post.",
+      "Beat 1 has no visual (visual: null), so the sound-off viewer gets only text. Give the hook a quick visual: a $60 weekly pot splitting into $50 and $10, or '3 weeks' appearing on a calendar strip. The $60 and $10 split is only implied now. It should be on screen before the versus card.",
+      "Accuracy nit: $1,000 / $60 is 16.7 weeks, so '17 weeks' is rounded up. Say 'about 17' in the caption or let the versus card read '17 weeks*'. Also state '$60 a week' as the pool on screen, because $50 + $10 = $60 is what makes the comparison fair.",
+      "The stakes are modest, since 3 weeks is easy to shrug at. Consider framing it as '$10 a week for 3 weeks of delay, and you still have the fun.' Alternatively sharpen the hook's tension: 'Fun money costs 3 weeks. Quitting costs the whole plan.' Beat 3's 'a plan with no fun is one you quit' is bold and replyable, so keep that stance."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 48",
+  "beats": [
+    {
+      "line": "You're allowed fun money. It costs three weeks.",
+      "text": "You're allowed fun money. It costs ==3 weeks==.",
+      "label": "permission",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Save sixty with no fun: seventeen weeks. Save fifty, keep ten: twenty.",
+      "text": "==17== weeks vs 20 weeks",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no fun",
+          "value": "17 weeks",
+          "note": "$60 saved a week"
+        },
+        "right": {
+          "label": "$10 fun",
+          "value": "20 weeks",
+          "note": "$50 saved a week"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A plan with no fun is one you quit.",
+      "text": "Zero fun is a ==quit== plan",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Cut all fun to hit $1,000",
+        "fact": "$10 of fun, still $1,000 in 20 weeks",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Three weeks buys a plan you'll keep.",
+      "text": "Fun money costs ==3 weeks==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "3 weeks",
+        "label": "the price of a plan you ==keep=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Fun money costs 3 weeks",
+  "cover_sub": "smaller than you'd guess",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.536
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}
