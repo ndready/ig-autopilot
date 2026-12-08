@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-14",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Tracking every penny is why you quit budgeting",
+  "angle": "Trial of the not-your-fault opener: flip 'track every penny' into 3 numbers (bills, savings, left to spend), then count the left-to-spend number.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "You didn't quit budgeting. ==Penny-tracking== did.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "You didn't quit budgeting. ==Penny-tracking== did.",
+      "score": 88
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==stop== tracking every penny.",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"I'm bad at budgeting.\" No, ==tracking== is.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you budgets die from ==too much== tracking.",
+      "score": 62
+    },
+    {
+      "formula": 2,
+      "text": "Stop logging every coffee if you want a ==budget== that lasts.",
+      "score": 60
+    }
+  ],
+  "caption": "You didn't quit budgeting. Penny-tracking did.\nOn an example $2,400 a month paycheck, bills are $1,400, savings are $400 and $600 is left to spend. That's $4,800 saved in a year, no receipts.\nSet a $400 transfer for payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 98,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 6,
+    "numbers": 5,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 4 voiceover, 'Past $1,000 by month three. $4,800 a year, no receipts. Set a $400 transfer for payday.': it has four numbers and three ideas in one breath. Keep one payoff number. Suggested: 'That's $1,200 by month three. Set a $400 transfer for payday.' Drop the $4,800 line. It competes with the $600 shown big in beat 3.",
+      "The ending doesn't loop back to the hook. The hook says penny-tracking made you quit, but the last line is a generic 'Pay yourself first. Spend the rest.' Suggested closing text: 'Three numbers. Zero receipts.' The final beat then answers the opening myth, and the on-screen rule is easier to remember.",
+      "Beats 2 and 3 repeat each other. The split shows $400 and $600, then the count restates $400 and $600 in the voiceover. Make the voiceover do something different in beat 3. Suggested: 'Spend it however you like. No receipts, no guilt.' That adds the permission-to-enjoy-money feeling and lets the count visual carry the number alone.",
+      "The growth visual in beat 4 is busy. It has a long title, '$400 a month, ==$1,000== passed by Mo 3', plus four rows. Cut it to a short title like '$400 a month' and 2-3 rows (Mo 1 $400, Mo 3 $1,200, Mo 12 $4,800), with the Mo 3 row highlighted. A sound-off viewer should read it in about 2 seconds.",
+      "The caption has no reply prompt, and the 'no receipts' claim is a little loose. Bills still need paying, so say 'no tracking' or 'no penny-counting' instead. Add a 3-word question to the caption, such as 'What's your left-to-spend?', and the follow line 'Follow for one money page a day'. Keep 'penny-tracking' as the hook word, but make sure it reads cleanly aloud."
+    ]
+  },
+  "scheduled_at": "2026-12-14T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 68",
+  "beats": [
+    {
+      "line": "You didn't quit budgeting. Penny-tracking did.",
+      "text": "You didn't quit budgeting. ==Penny-tracking== did.",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Track every single penny",
+        "fact": "3 numbers: bills, savings, left",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Three numbers: bills, savings, what's left.",
+      "text": "Bills, savings, what's left",
+      "label": "the swap",
+      "visual": {
+        "type": "split",
+        "title": "Example: ==$2,400== a month",
+        "items": [
+          [
+            "Bills",
+            "$1,400"
+          ],
+          [
+            "Savings",
+            "$400"
+          ],
+          [
+            "Left to spend",
+            "$600"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay yourself $400 first. $600 left to spend.",
+      "text": "$600 left to spend",
+      "label": "yours to spend",
+      "visual": {
+        "type": "count",
+        "number": "$600",
+        "label": "left to spend, ==no receipts=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Past $1,000 by month three. $4,800 a year, no receipts. Set a $400 transfer for payday.",
+      "text": "Pay yourself first. Spend the rest.",
+      "label": "remember",
+      "visual": {
+        "type": "growth",
+        "title": "$400 a month, ==$1,000== passed by Mo 3",
+        "items": [
+          [
+            "Mo 1",
+            "$400"
+          ],
+          [
+            "Mo 3",
+            "$1,200"
+          ],
+          [
+            "Mo 6",
+            "$2,400"
+          ],
+          [
+            "Mo 12",
+            "$4,800"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "You didn't quit budgeting. ==Penny-tracking== did.",
+  "cover_sub": "not your fault",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.872
+  }
+}

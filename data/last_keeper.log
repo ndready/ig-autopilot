@@ -264,3 +264,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.8s
+[autopilot] generate: 2026-12-14-1830-the-forgotten-subscription-guess-the-5-y (reel, editor 6.8, hook #14 score 82, grade 1.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-14 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ['Hook "Tracking every penny is why you quit." is a clear belief flip with zero math, which is good. But it blames the method without naming the scene. Try "You didn\'t quit budgeting. Tracking every penny made you." to take the reader\'s side more directly (the not-your-fault trial). Keep it at 10 words or fewer.', 'Accuracy: the numbers hold ($2,400 - $1,400 - $400 = $600), but the receipt shows only two deductions and the beat 3 voiceover says "Take $2,400. Minus $1,400 bills, minus $400 savings" while the beat text says "two lines". That\'s fine. The problem is that bills at $1,400 plus savings at $400 leave $600 for ALL variable spending (food, gas, fun). Calling it "left to spend" with "zero receipts" oversells it. Add a caveat on screen or in the caption, e.g. "Spend it however you like, stop at $0." Also "Three numbers" is slightly off: the example only shows two inputs plus the result, so say "three numbers: bills, savings, left" consistently.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Hook is strong: feeling first, no math, takes the reader\'s side. On screen, "Tracking made you." drops the word that completes the thought. Write "You didn\'t quit budgeting. Penny-tracking did." or keep "Tracking every penny" in full.', 'Stakes are thin. $400 and $1,000 are fine, but nothing makes the viewer feel it. Beat 3 could end on one bigger number: "$400 a month = $4,800 a year, no receipts." Keep $1,000 as the first milestone and make the yearly total the payoff.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Beat 4 voiceover, 'Past $1,000 by month three. $4,800 a year, no receipts. Set a $400 transfer for payday.': it has four numbers and three ideas in one breath. Keep one payoff number. Suggested: 'That's $1,200 by month three. Set a $400 transfer for payday.' Drop the $4,800 line. It competes with the $600 shown big in beat 3.", "The ending doesn't loop back to the hook. The hook says penny-tracking made you quit, but the last line is a generic 'Pay yourself first. Spend the rest.' Suggested closing text: 'Three numbers. Zero receipts.' The final beat then answers the opening myth, and the on-screen rule is easier to remember."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.9s
