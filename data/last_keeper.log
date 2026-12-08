@@ -196,3 +196,21 @@
 [autopilot] generate: editor 6.3 (best 6.5) -> rewrite: ["Slide 3 big number: '$150' is the smallest figure in the post, so the big-number slot is wasted. Make it '$1,285' with the label 'due in January before you buy groceries'. Move the $150 to the bars slide, where it is already shown.", "Cover: 'January is just ==loud==' is cute but abstract, and nothing on it is a thing the reader owns or does. Try 'Pay-in-four doesn't end in December.' with the sub 'Your January list, $1,285 before groceries.' That is a belief flip with one number, and the number is the stakes."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-13-1000-january-pile-up-checklist-list-every-pay-r1 (carousel, editor 6.5, hook #22 score 84, grade 5.5, gate pass)
+[autopilot] keeper: replaced 2026-12-13-1000-january-pile-up-checklist-list-every-pay (old content standard (bar 2 < 3)) -> 2026-12-13-1000-january-pile-up-checklist-list-every-pay-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-13 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-13 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Hook: 'December isn't a surprise. It's $15 a week.' is clean and has one number. But it lectures the reader instead of taking their side, and 'it' is vague on first read. Try 'December keeps ambushing your card. It's $15 a week.' or 'Your December card shock has a $15 a week fix.' That gives the feeling first and the number second.", "Talkability: nothing here invites 'this is me' or an argument. Add a stance people can push back on, e.g. 'You don't have a December problem. You have a January problem.' For the comment prompt, ask 'What did you spend this year?' (answerable in 3 words) in the caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.3) -> rewrite: ['Beat 2 versus visual: both sides show "$783", so nothing contrasts and a sound-off viewer sees the same number twice. Set the right side\'s big value to "$15" with the note "a week, 52 times". Keep left as "$783" with "one December hit".', 'Beat 3 bars: "Wing it 76%" isn\'t in the source. Bankrate said 24% expected to budget, not that the other 76% wing it. Relabel it "Don\'t plan" or "No budget". Say "expected to budget" in the spoken line too, and name the survey year (2025) in the caption. As written, the invented label and the vague date both hurt accuracy.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.1 (best 6.3) -> rewrite: ['Beat 2 versus visual: both sides show "$783", so nothing contrasts and a sound-off viewer sees the same number twice. Set the right side\'s big value to "$15" with the note "a week, 52 times". Keep left as "$783" with "one December hit".', 'Beat 3 bars: "Wing it 76%" isn\'t in the source. Bankrate said 24% expected to budget, not that the other 76% wing it. Relabel it "Don\'t plan" or "No budget". Say "expected to budget" in the spoken line too, and name the survey year (2025) in the caption. As written, the invented label and the vague date both hurt accuracy.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.2s

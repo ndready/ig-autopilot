@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-13",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "notebook",
+  "hook_formula": 12,
+  "topic": "Next year's holiday fund is $15 a week. Only 24% of holiday shoppers b",
+  "angle": "Example: Americans expect to spend an average of $783 this season (KPMG). $783 divided by 52 weeks = $15 a week. Hook: 'Next year's holiday costs ==$15== a week'. Table: $783 a year [-$783], per week [+$15], per month about $65. Habit: start the holiday fund the first week of January. | lead with: Next year's holiday costs $15 a week, about $783 a year | lead with: Next year's holiday costs $15 a week, about $783 a year | lead with: Next year's holiday costs $15 a week, about $783 a year | lead with: Next year's holiday costs $15 a week, about $783 a year",
+  "hook": "December isn't a ==surprise==. It's $15 a week.",
+  "source": "daily-scan",
+  "why_now": "The Washington Post ran 'How to break the holiday debt cycle' on Dec 1. It cites a 2025 Bankrate survey where only 24% of holiday shoppers expected to budget, and a YouGov survey where 21% borrowed for Christmas in 2025. The KPMG $783 average comes from Newsweek's roundup.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "December isn't a ==surprise==. It's $15 a week.",
+      "score": 84
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to plan for ==December== in January.",
+      "score": 72
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop letting ==December== ambush your card.",
+      "score": 70
+    },
+    {
+      "formula": "13 Before And After",
+      "text": "$783 in December, or ==$15== a week",
+      "score": 68
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you the holidays have a ==weekly== price.",
+      "score": 66
+    }
+  ],
+  "caption": "December isn't a surprise. It's $15 a week.\nThe average holiday costs about $783 (KPMG). $783 ÷ 52 weeks = $15, so start the first week of January and December's already paid.\nSave this for payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 100,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.5,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Hook: 'December isn't a surprise. It's $15 a week.' is clean and has one number. But it lectures the reader instead of taking their side, and 'it' is vague on first read. Try 'December keeps ambushing your card. It's $15 a week.' or 'Your December card shock has a $15 a week fix.' That gives the feeling first and the number second.",
+      "Talkability: nothing here invites 'this is me' or an argument. Add a stance people can push back on, e.g. 'You don't have a December problem. You have a January problem.' For the comment prompt, ask 'What did you spend this year?' (answerable in 3 words) in the caption.",
+      "Accuracy/logic: the versus beat sets '$783 all in December' against '$15 a week', which is a total against a rate. Make both the same unit: '$783 on a card in December' vs '$783 over 52 weeks at $15'. 'One big card hit' also assumes everyone puts it on a card, so say 'one big December hit' unless you have a source. Say the source in the voiceover too: 'The average is $783 (KPMG).'",
+      "Usefulness: it's Dec 13 and the only action is 'start in January', so the reader can't do anything today. Make the action concrete and immediate: 'Set a $15 weekly transfer for the first Monday of January. Schedule it today.' Also swap 'Save this for payday', which doesn't fit a January start, for something tied to the action.",
+      "Originality/shareability: 'divide the holiday total by 52' is a common tip. Your best fresh fact is that only 24% of holiday shoppers budget (Bankrate), or that 21% borrowed (YouGov), and the draft drops it. Use it as the turn ('Only 24% budget. Be one.'), and name who to send it to: 'Send this to the friend who says January's problem is future you's problem.' Use that at most every other post.",
+      "Visual: beats 1 and 4 are text only, so the open and close don't show anything. Beat 1 highlights 'surprise' when the focal point should be '$15'. Give beat 1 a calendar or a big '$15/wk' count, and beat 4 a small checklist or a 'Jan 1 → Dec: $780' growth line. Counts and versus are good, but the 3-beat middle needs a different visual for the final rule, and the on-screen text should end on one rule, such as '$15 a week from January'."
+    ]
+  },
+  "scheduled_at": "2026-12-13T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 62",
+  "beats": [
+    {
+      "line": "December isn't a surprise. It's fifteen dollars a week.",
+      "text": "December isn't a ==surprise==. It's $15 a week.",
+      "label": "holiday fund",
+      "cta": false
+    },
+    {
+      "line": "$783 divided by 52 weeks is $15.",
+      "text": "$783 ÷ 52 weeks = ==$15==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$15",
+        "label": "a week: ==$783== ÷ 52 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "One card hit in December, or a small weekly habit.",
+      "text": "One big hit or a small habit",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "all in December",
+          "value": "$783",
+          "note": "one big card hit"
+        },
+        "right": {
+          "label": "from January",
+          "value": "$15",
+          "note": "a week, about $65 a month"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Start in January. December's already paid. Save this for payday.",
+      "text": "==$15== a week, starting January",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "December isn't a ==surprise==. It's $15 a week.",
+  "cover_sub": "start in January",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.163
+  }
+}
