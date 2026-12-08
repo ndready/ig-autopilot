@@ -69,3 +69,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.8s
+[autopilot] generate: 2026-12-11-2045-you-re-allowed-to-spend-40-on-fun-while-r2 (reel, editor 6.9, hook #22 score 82, grade -0.1, gate pass)
+[autopilot] keeper: replaced 2026-12-11-2045-pre-approved-little-treat-list-r1 (old content standard (bar 2 < 3)) -> 2026-12-11-2045-you-re-allowed-to-spend-40-on-fun-while-r2
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Hook: \'$28 of every Target run wasn\'t on the list\' opens with a number and has no feeling or side-taking. \'Of every run\' also states as fact something that is only your example. Try \'Nobody goes to Target for just the snacks.\' or use the stronger alt, "You\'re allowed the candle. Just know the number." Its permission angle fits the \'no guilt\' voice, and beat 1 can show the $28 right after it.', "Beat 3 line: 'Every week, that's $1,456 a year' is clumsy and a little confusing, because it says weekly and yearly in one breath. Write 'Every week. $28 x 52 = $1,456.' That is the one math line that is the payoff, and the on-screen count should land when the voice says it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Beat 1 and the receipt disagree. The hook says paper towels, but the receipt's planned line is 'On the list: snacks $12'. Make the receipt's first line 'On the list: paper towels' at a believable price (for example $12), so the story stays one thing.", "The receipt hides the best detail. 'Not on the list [-$28]' is one grey line, but the brief had the candle $18 and the while-I'm-here $10. Show both as cut lines ('candle $18', 'while-I'm-here $10'). Then the viewer sees the trap instead of being told about it, and it feels like a real receipt, not a stat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.6) -> rewrite: ["Accuracy: the third beat labels $1,456 as 'a year of ==while-I'm-here=='. But $28 is the candle ($18) plus while-I'm-here ($10), and the snacks line from the brief has vanished. Relabel it 'a year of unplanned Target' or 'a year of not-on-the-list'. Also decide whether the paper towels are $12 or the snacks are $12, and keep it the same on every beat.", "Accuracy: the brief says $40 a week and $2,080 a year, but the draft's headline number is $1,456. Both are defensible, but the screen shows $40 and then jumps to $1,456 with no bridge. The viewer has to do 40 - 12 = 28, then 28 x 52, in their head. Fix: add a total line to beat 2 such as ['Not on the list', '[-$28]'], so $28 is on screen before $1,456 appears."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.9s
