@@ -129,3 +129,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.0s
+[autopilot] generate: 2026-12-12-1830-0-to-1-000-in-50-weeks-at-20-a-week-no-a-r1 (reel, editor 6.9, hook #20 score 84, grade 2.3, gate pass)
+[autopilot] keeper: replaced 2026-12-12-1830-0-to-1-000-in-50-weeks-at-20-a-week-no-a (old content standard (bar 2 < 3)) -> 2026-12-12-1830-0-to-1-000-in-50-weeks-at-20-a-week-no-a-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 54/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.4 (best 5.4) -> rewrite: ["Accuracy/audience: the math is right ($50 x 26 = $1,300), but our reader is paid monthly (niche profile). For them it's 12 paychecks, not 26, so the number reads as not mine. Either pick the monthly version ('$100 on payday x 12 = $1,200') or name the group in the hook ('Paid every two weeks? Do this'). The monthly version also sits closer to the $1,000 promise.", 'Hook: "Can\'t save? Start with ==$50== on payday." is correct but bland, and nobody replies \'this is me\' to it. Swap in the permission hook already in the draft, "You\'re allowed to save just ==$50== a payday". It takes the reader\'s side, needs no math, and gives people something to push back on. Avoid the generic \'easiest savings rule\' framing from the brief.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Brief mismatch: the brief says $50 x 26 biweekly paychecks = $1,300. The draft switched to $100 x 12 paydays = $1,200 and never says the audience is paid monthly. Either go back to the brief, or add 'paid monthly?' to beat 1 or the caption so '12 paydays' makes sense. The math is correct, but the premise is now unexplained.", "Beat 2, checklist item 'Run payday morning' contradicts the line 'it moves itself'. Replace it with 'Name it: First $1,000'. The three items would then be 'Pick account', 'Set $100 on payday', 'Name it: First $1,000'. Naming the account makes the transfer feel like progress."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Audience is paid monthly, but the math assumes biweekly pay. Monthly readers hit $600 a year and need 20 months to reach $1,000, so the 'twenty paydays' payoff doesn't fit them. Add a short line such as 'Paid monthly? Make it $100.' or open on the biweekly case: 'If you're paid every two weeks, $50 a payday is $1,300.'", "Two competing numbers: $1,300 and $1,000. The promise is the first $1,000, so make that the one number that matters. Make the count visual '$1,000 in 20 paydays' and move $1,300 to a small footnote. Alternatively drop the 20-payday beat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 12.2s

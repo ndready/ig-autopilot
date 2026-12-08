@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-12",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "checklist",
+  "hook_formula": 14,
+  "topic": "Pay yourself $50 on payday",
+  "angle": "$50 x 26 biweekly paychecks = $1,300 a year; open your bank app and set a payday-morning transfer in under 10 minutes. (rewrite: previous version was weak: old content standard (bar 1 < 3))",
+  "hook": "$50 a payday feels ==too small==",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "$50 a payday feels ==too small==",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to save just ==$50== a payday",
+      "score": 78
+    },
+    {
+      "formula": 10,
+      "text": "Broke by the 20th? ==Start== with $50",
+      "score": 74
+    },
+    {
+      "formula": 2,
+      "text": "Stop saving what's left. Pay ==$50== first.",
+      "score": 72
+    },
+    {
+      "formula": 26,
+      "text": "The ==easiest== savings rule: $50 a payday",
+      "score": 70
+    }
+  ],
+  "caption": "$50 a payday feels too small. It isn't.\nPaid every two weeks, 20 paydays is your first $1,000. Paid monthly, make it $100.\nIs $50 too small, or too much? Tell me your payday number.\nSend this to the friend who says $50 won't matter.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 6,
+    "numbers": 0,
+    "humanizer": 68,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1's flip fact ('$50 first: $1,000 in 20 paydays') gives away the payoff, and beat 2 repeats it in a count visual. Keep the flip to the feeling ('too small' becomes 'it adds up') and let beat 2 deliver $1,000 as the reveal. Right now the number lands twice before beat 3.",
+      "The audience is paid monthly, but the whole reel is built for biweekly pay, and the monthly fix ('Make it a hundred') is squeezed into the last line. Pick one. Either say the biweekly person in the hook ('Paid every two weeks? $50 feels too small.') or build it around monthly pay: '$100 a payday feels too small. $1,200 a year.'",
+      "Beat 4's voiceover is cluttered: 'Too small? That's your first thousand. Paid monthly? Make it a hundred.' It repeats beat 2 and adds a second idea. Cut it to 'Set it up tonight. Payday morning, $50 moves before you can spend it.' Keep the monthly variant only as a checklist item.",
+      "The yearly number is weak. The brief's strongest stat, $1,300 a year, only shows up in the growth list. Make beat 3 the payoff: 'A year of paydays = $1,300.' Cutting the '$500 halfway' beat would also tighten the reel and loop it back to 'too small'.",
+      "The caption has two asks, a question and a send CTA ('Send this to the friend who says $50 won't matter'), and the question ('too small, or too much?') is vague. Keep one. A stronger reply prompt is 'What's your payday number?', or a stance such as 'Small and automatic beats big and someday.' The angle is also generic pay-yourself-first. A fresher line would be 'You'll miss $50 less than you think', with a named scene such as the Friday takeout order."
+    ]
+  },
+  "scheduled_at": "2026-12-12T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 54",
+  "beats": [
+    {
+      "line": "Fifty bucks a payday feels too small.",
+      "text": "$50 a payday feels ==too small==",
+      "label": "be honest",
+      "visual": {
+        "type": "flip",
+        "myth": "$50 a payday is too small",
+        "fact": "$50 first: $1,000 in 20 paydays",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid every two weeks? Twenty paydays is your first thousand.",
+      "text": "20 paydays = ==$1,000==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "in 20 paydays of ==$50=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Halfway is five hundred. You'll barely feel it.",
+      "text": "Halfway is ==$500==",
+      "label": "the ladder",
+      "visual": {
+        "type": "growth",
+        "title": "$50 each payday",
+        "items": [
+          [
+            "Pay 10",
+            "$500"
+          ],
+          [
+            "Pay 20",
+            "$1,000"
+          ],
+          [
+            "Pay 26",
+            "$1,300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Too small? That's your first thousand. Paid monthly? Make it a hundred.",
+      "text": "Pay yourself ==$50== first",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Pick a savings account",
+          "Set $50 for payday morning",
+          "Paid monthly? Make it $100"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "$50 a payday feels ==too small==",
+  "cover_sub": "Small is the point",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.219
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T20:30:00-05:00",
+    "status": "queued"
+  }
+}
