@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-14",
+  "time": "17:33",
+  "scheduled_at": "2026-12-14T17:33:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "'save whatever's left' is how left ends up being $0.\n\nwhere does your first transfer go?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "Bills first",
+    "Savings first"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'your paycheck lands.' is a neutral setup, not a feeling or belief-flip. Open with the take instead.",
+      "The bold claim 'the first transfer matters more than the whole budget' is buried mid-post. Move it up, or flip it into 'save whatever's left' ending up at $0.",
+      "'so which one goes first?' is soft. Use 'where does your first transfer go?' to match the poll options."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-14-1733-save-whatever-s-left-is.jpg",
+  "card": "Payday: bills first or ==savings== first?"
+}

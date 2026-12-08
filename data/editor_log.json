@@ -1,90 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Accuracy: 'Pay ÷ 30 = daily number' is wrong for this example. The $1,400 is what's left after bills, not pay. On $2,800 pay, ÷30 gives about $93 a day, which would empty the account. Change the line and on-screen text to 'Money left after bills ÷ 30'. Change the checklist item 'Take your pay' to 'Take what's left after bills'.",
-      "Accuracy: the count visual says '11 days left empty after the 20th'. If the money is gone on day 20 of a 30-day month, that's 10 empty days (21st to 30th). Write '10 days ==empty==' or 'Last 10 days: $0'.",
-      "Logic gap: the hook blames 'week one' and beat 3 says 'you overspend on the 2nd'. But the math shows a flat $70 a day all month, not a heavy first week. Either show the early spike (e.g. $70 a day for the first 20 days vs $45 steady) or reframe the hook around the daily number. As it stands, beat 3 is a claim the math didn't prove and reads like a different video. Make the beat 2 line 'Spend $70 a day from the 1st and it's gone by the 20th' so the twist lands.",
-      "Numbers drift from the brief and across beats: the brief says $50 a day, the draft uses $45. $1,400 ÷ 30 is about $47, and the caption says a $25 gap. Pick one pair ($70 vs $45 is fine), then say the stake once in a single number, such as 'a $25 gap, every day' or '$750 a month'. Cut the 'lasts / lasts the whole month' repetition across the versus note and caption.",
-      "Talkability and loop: the last beat is a formula plus a generic send CTA, and the caption repeats it word for word. End on a line that loops to the hook, such as 'Week one decides day 20.' Make the send line more specific: 'Send this to the friend who says payday is a fresh start.' Alternatively, drop the CTA this time and end on the stance, since the caption already says 'Send this to the friend...'. Also trim the beat 2 voice line to fit 10-18 seconds."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Beat 1 never says the setup. 'Broke by the 20th' lands, but the $1,400 only appears in beat 2. Change the beat 1 line to 'Paid on the 1st. Broke by the 20th. Same $1,400.' so the scene and the money show up in one second.",
-      "The hook claims 'timing', but the fix is a daily spending pace. A reader may expect 'get paid later'. Either keep it as a deliberate flip and pay it off in beat 2 ('It's not what you earn. It's day 1 spending.'), or switch to the permission hook 'You're not bad with money. Your ==payday== is.' (78), which takes the reader's side more clearly.",
-      "Beat 3 repeats beat 2 as a second math beat ('$25 gap, ten broke days'). Merge it into beat 2, or make it the emotional stakes: '10 days of $0. Every month.' Then show 10 empty day boxes instead of the '10 days of $0 from a $25 a day gap' label, which is a chain of math. If you want one big yearly number, use 10 broke days x 12 months = 120 broke days a year. That is a stronger single stake.",
-      "The last beat is a formula ('Money left after bills ÷ 30') and the reel never returns to the hook. Make the final screen a loop: '$45 a day. Day 30 still has $50.' The remember-rule can stay as a small label. Also, $1,400 ÷ 30 is $46.67, so say 'about $45' on screen, not only in the checklist, so nobody checks the math and doubts it.",
-      "The caption CTA 'Send this to the friend who says payday is a fresh start' is the template the playbook says reads like a bot. Name a sharper person: 'the friend who's 'fine' until the 20th'. Or end on a three-word comment prompt: 'What's your daily number?' Don't use a send CTA if the last post used one."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Beat 2 voice line: 'It's not what you earn. It's day one spending. $70 is gone by the 20th.' This is muddled. The idea is daily pace, not day-one spending, and '$70 is gone' reads as if $70 total vanished. Rewrite: 'Same paycheck. Spend $70 a day and it's gone by the 20th. Spend $45 and you make it to the 30th.' Say 'pace' or 'timing' so the reel matches the topic.",
-      "The $1,400 only appears in the voice line of beat 1, and the on-screen text never shows it. A sound-off viewer won't know what 'same paycheck' means. Put '$1,400 to spend' on screen in beat 1, e.g. 'Paid on the 1st. $1,400. Broke by the ==20th==.' That is still only one number plus the date.",
-      "Beats 3 and 4 both use the 'count' visual back to back, and beat 1 is text only, so the reel looks flat. Make beat 3 a calendar strip (days 1-20 filled, days 21-30 red 'broke') so the 10 broke days are seen rather than told. Keep the big '$50 left on day 30' count only for the final beat.",
-      "Beat 3's '120 broke days a year' is a stretch. It's 10 x 12 and assumes you repeat the pattern every month. The line 'Ten broke days a month. That's 120 a year.' also has no units on the 120. Pick one number. 'Ten broke days. Every month.' is stronger, and it's the one the viewer feels. Drop the 120, or say '4 months a year' (120 days is about 4 months), which lands harder.",
-      "The takeaway 'Spend about $45 a day' gives the reader no way to get their own number. Make the rule the final beat and the save line: 'Rule: money left / 30 = your daily number.' The caption question is good, but add the rule in the caption so people save it. It also gives a reason to send this to the friend who's broke by the 20th."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Accuracy and logic: the hook says prices outran your raise, but the big number ($1,440) is the full cost of 4% creep, not the gap between 4% and 3%. A 3% raise covers most of it, so the reel overstates the damage. Fix: say 'Even with a raise, 4% creep on $3,000 of bills is $1,440 a year' (or 'before your raise'), and make the caption match.",
-      "The rule beat is too absolute. '$40 a month per $1,000 of bills' is just 4% of the bills, so it only holds if prices keep rising 4%. Change the line to 'If prices keep rising 4%, set aside $40 a month per $1,000 of bills.' That's the one caveat that matters, and it keeps the post clear of advice-style claims.",
-      "$3,000 a month in bills is above the persona's $2,800 take-home, so the example doesn't fit this audience. Use $2,000 of bills ($80 a month, $960 a year) or tie it to a $2,800 paycheck. If you keep $3,000 for the brief's angle, drop the 'ordinary salary' feel and say 'bills' only once.",
-      "The last beat on screen, 'Not you. ==Price creep==.', just repeats the hook and gives the viewer no rule to remember. Make the final on-screen text the rule ('$40 per $1,000 of bills'). Keep the voice line 'That's not you. That's price creep.' to loop back to the hook, then add the send CTA.",
-      "Shareability is weak, because 'Save this for payday' names nobody. Use 'Send this to the friend who thinks a 3% raise means they're ahead.' That invites a reply or a tag. Also fix the bars title 'Set aside a ==month== for price creep': the highlight on 'month' is odd and the title is unclear. Use '==$40== a month per $1,000 of bills'. Beats 1 and 4 are plain text, so give beat 1 a quick A-vs-B visual (prices +4% vs raise +3%) for sound-off viewers."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Accuracy and clarity, beat 2: \"4% on $2,000 of bills is $960 a year, before your raise.\" The math is right ($80 x 12), but it isn't the gap in the topic. A 3% raise offsets part of it, and \"before your raise\" confuses the reader. Say plainly that this is what the price rise adds to your bills. Write: \"Same bills, 4% more: $80 a month. $960 a year.\" Keep one framing across beat 2, the rule and the caption.",
-      "Stakes: $960 is a fair number, but the brief's own example ($3,000 of bills, $1,440 a year) hits harder and is the planned lead. Switch beat 2 to \"$1,440 a year from 4% on $3,000 of bills\". Then the rule bars become $1,000/$40, $2,000/$80, $3,000/$120, and $120 is the payoff number.",
-      "Beat 4 is the weakest. \"Not you. Price creep.\" is vague and doesn't loop back to the hook. The visual is null, so a sound-off viewer gets a repeat of beat 3's $40. Give it a visual, such as a flip or split card: \"Your raise: +3%. Your bills: +4%.\" Voice it as \"Your raise didn't fail. Prices just ran faster.\" That loops to the hook and takes the reader's side.",
-      "Shareability: \"Send it to the friend who thinks 3% means ahead\" is awkward, since nobody thinks that. The send CTA is also the template the playbook calls overused. Either drop it for a save line (\"Rule: $40 a month per $1,000 of bills\") or name a real person: \"Send it to whoever just got a 3% raise.\" Don't send and save both in the caption.",
-      "Usefulness and talkability: the rule says what to set aside but not what to do today. Add a 5-word action as the last line: \"Add up bills. Multiply by 4%.\" For replies, end the caption on a 3-word question like \"What's your bills number?\". Or take a bolder stance in beat 1: \"A 3% raise is a pay cut right now.\" Say this only if the beat 2 math backs it."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Accuracy and framing: the math is right (4% x $3,000 = $120 a month, $1,440 a year). But the topic is the GAP between 3% raises and 4% prices, and the reel treats the full 4% as the loss. A 3% raise offsets most of that. Either reframe it honestly ('Prices rose 4% on your $3,000 of bills. That's $1,440 a year you now have to cover'), or show the real gap with a line like 'Your raise covers 3 of those 4 points'. As it stands, 'Your raise didn't fail' contradicts the opening line.",
-      "Beat 4 is overloaded: 'Your raise didn't fail. Prices ran faster. Add up bills. Multiply by 4%.' That's three ideas, and the on-screen text 'Prices ran faster' isn't the rule to remember. Cut the voice line to 'Add up your bills. Multiply by 4%. Set that aside.' Put 'Bills x 4% = your price creep' on screen, and drop the flip visual or shorten it.",
-      "The rule is stated two ways: '$40 a month per $1,000' in beat 3 and 'multiply by 4%' in beat 4. Pick one. Keep the $40 per $1,000 rule, since it's the saveable one, and make the closing action 'Add up your bills. Set aside $40 per $1,000.' The viewer then has one thing to do today.",
-      "Hook: 'Your 3% raise feels like nothing. Prices crept 4%.' is feeling-first, but the viewer has to hold 3 against 4. Make the contradiction land without math: 'Your raise got eaten, and here's the number.' Or lead with the named scene and keep a single figure: 'Your 3% raise lost to your grocery bill.' The more reader-side line is 'You didn't get worse with money. Prices got faster.' (Hook 2, formula 20, is arguably the stronger opener for the 'not your fault' test.)",
-      "Beat 1 has no visual (null), so the first 2 seconds are text only. Give it a simple A-vs-B split (3% raise vs 4% prices) so the contrast shows sound-off. The caption also repeats the hook line word for word. Use the caption for the one extra detail, e.g. the source note that average hourly earnings are up about 3% while prices are up near 4%. Keep the send CTA, since it names who ('whoever just got a 3% raise')."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Accuracy: the caption says 'Your raise covers most of it, so think of $40 per $1,000 as a cushion.' Nothing in the reel supports that. Whether a 3% raise covers 4% price creep depends on income versus bills, and it undercuts the $1,440 stakes. Cut the sentence. Write instead: 'The gap is small per month. Over a year it adds up, so give it a line in your budget.'",
-      "Framing mismatch: the topic is the gap between 4% prices and 3% raises, but beat 1 shows 3% vs 4% and beat 2 then uses the full 4% ($1,440). The gap itself is only 1 point. Either relabel beat 2 as 'what 4% price creep costs' and drop the raise comparison, or add a line saying the raise offsets about three quarters of it. As written, a viewer who does the math will think the number is overstated.",
-      "Redundancy: beats 3 and 4 both say '$40 per $1,000'. The bars slide is just a linear 1x, 2x, 3x scale, so it teaches nothing new. Merge them into one rule beat. Use the freed time to loop back to the hook, for example a final beat 'Not bad with money. Just priced in.' with the rule underneath.",
-      "Checklist: 'Call it price creep money' is filler, and 'Add up your bills' with no example is vague. Use 'Add up your monthly bills ($3,000)', 'Multiply by 4% ($120)', 'Move $120 to savings on payday'. That ties back to the one number and gives a concrete action.",
-      "Shareability: 'Send this to whoever just got a 3% raise' is too loose. Name a person: 'Send this to the friend who says their raise should have fixed it.' Also check the hook text against the brief's lead (4% on $3,000 is $1,440). The cover feeling is good but abstract. Putting '$1,440' into the first beat's supporting text, not only beat 2, would raise the stakes in the first second."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.1,
     "pass": false,
     "notes": [
@@ -3532,6 +3448,85 @@
       "The final on-screen text, \"Three numbers. Zero penny-counting.\", only repeats the hook. The last beat should be the rule to remember, e.g. \"Save first. Spend the rest, guilt-free.\" That loops back to the hook with something new.",
       "The caption says \"you're past $1,200 saved by month three\", but the math gives exactly $1,200 at month three ($400 x 3). Write \"you've saved $1,200 by month three\" so it matches the beat. Also state that the $1,400 covers rent, groceries and everything else fixed. Otherwise a viewer wonders whether the $600 is meant to cover food.",
       "The stakes are small. $1,200 by month three is fine but doesn't land. Use one bigger number, \"$4,800 a year, without tracking one coffee\", or lean on the payoff in beat 3 and drop the savings growth entirely. Shareability is also weak: add a named recipient to the caption, e.g. \"Send this to the friend who quit their budgeting app in week two.\" The caption's follow line is fine, but the question \"What's your left-to-spend?\" is the only hook for engagement."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "The opener works: 'you didn't fail at budgeting' takes the reader's side. Keep it.",
+      "The post ends on 'a bad system, not a bad you', which sounds nice but gives the reader nothing to do. Replace it with the fix: 'it's one $25 transfer on payday.'",
+      "The $4 coffee is a small stake and pulls attention to a latte. Drop the $4 so the $25 transfer is the only number.",
+      "'not a bad you' is slightly twee. Use a plainer line such as 'the fix isn't more discipline.'",
+      "The line is close to our proven 'Budgeting apps don't fail because you're lazy.' Make sure the payoff differs from it."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The scene is relatable, but 'the account says \"hmm.\"' is cute and slows the first second. Say plainly that being broke before payday is normal.",
+      "Add a stance so the reader feels taken care of: 'being broke 9 days before payday isn't a character flaw.'",
+      "A fill-in-the-blank is weaker than a direct question. Replace '___' with 'what's the first thing you stop buying?', which is answerable in 3 words.",
+      "The post has no payoff. The stance line gives it some without turning it into a lesson."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "The $72 depends on an unstated fee. The reader can't check the math, so state the $3 fee. Without it, accuracy takes a hit.",
+      "'that ATM fee feels like nothing' is a decent feeling opener. A cleaner $3 vs $72 contrast makes it land without math.",
+      "'the dumbest bill you have' shames the reader a little. Put the blame on the fee, not on them.",
+      "Put the frequency last ('you pay it twice a month') so the punchline is the $72."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.2,
+    "pass": false,
+    "notes": [
+      "'in one 2026 survey, about 65%...' cites an unnamed source and a statistic we can't verify. Remove it, because we never invent facts.",
+      "'everyone blames the gifts' is a good contradiction setup, but the post then leans on the fake stat. Make the take stand on named things people actually pay for: flights, hosting, extra dinners.",
+      "The 'about 65% of the average holiday bill' phrasing is hard to parse. Use no numbers at all rather than a vague percentage.",
+      "Holiday posts are capped at 2 a day. Check that no other post today is on the same sub-theme."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "The opener is the best line in the batch: instantly relatable and no math. Keep it.",
+      "The post is purely engagement bait with no value and no stance. Add one line that gives the reply a point: 'it's usually the one you could fix first.'",
+      "'which one's yours?' is a good 3-word-answer closer. Keep it.",
+      "Specificity is thin. If the first line stays generic, the replies will be too, so the stance line should name why the bill is dreaded."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'your paycheck lands.' is a neutral setup, not a feeling or belief-flip. Open with the take instead.",
+      "The bold claim 'the first transfer matters more than the whole budget' is buried mid-post. Move it up, or flip it into 'save whatever's left' ending up at $0.",
+      "'so which one goes first?' is soft. Use 'where does your first transfer go?' to match the poll options.",
+      "Poll options are fine (short, clear). Keep 'Bills first' and 'Savings first'.",
+      "Add one concrete number so it isn't abstract: '$0' left works."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'three months of bills sounds impossible' is a decent feeling, but the reader has to decode what it refers to. Name the thing: 'a three-month emergency fund.'",
+      "Add the consequence that matches the felt problem: 'so most people never start.'",
+      "'don't start there' is a mild command. Frame it as the carousel's angle: 'today's carousel starts with one week instead.'",
+      "The three months vs one week contrast is the only pair of numbers. Keep it that way and add no others."
     ]
   }
 ]

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "time": "21:07",
+  "scheduled_at": "2026-12-14T21:07:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "a three-month emergency fund feels impossible, so most people never start.\n\ntoday's carousel starts with one week instead.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 67,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'three months of bills sounds impossible' is a decent feeling, but the reader has to decode what it refers to. Name the thing: 'a three-month emergency fund.'",
+      "Add the consequence that matches the felt problem: 'so most people never start.'",
+      "'don't start there' is a mild command. Frame it as the carousel's angle: 'today's carousel starts with one week instead.'"
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-14-1000-one-week-of-bills-as-the-first-emergency/slide_01.jpg"
+}

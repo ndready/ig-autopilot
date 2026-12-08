@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-14",
+  "time": "10:53",
+  "scheduled_at": "2026-12-14T10:53:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "a $3 ATM fee feels like nothing.\n\n$72 a year to touch your own money doesn't.\n\nyou pay it twice a month.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "The $72 depends on an unstated fee. The reader can't check the math, so state the $3 fee. Without it, accuracy takes a hit.",
+      "'that ATM fee feels like nothing' is a decent feeling opener. A cleaner $3 vs $72 contrast makes it land without math.",
+      "'the dumbest bill you have' shames the reader a little. Put the blame on the fee, not on them."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-14-1053-a-3-atm-fee-feels-like-n.jpg",
+  "card": "A $3 ATM fee isn't nothing. It's ==$72== a year."
+}
