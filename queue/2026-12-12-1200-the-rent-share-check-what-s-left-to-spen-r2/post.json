@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-12",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "breakdown",
+  "hook_formula": 20,
+  "topic": "The rent-share check: what's left to spend after rent takes 55%.",
+  "angle": "Say your take-home is $2,800 a month and rent is [-$1,540], which is 55%. That leaves $1,260 for everything else, about $291 a week. Divide your own rent by take-home, then work out your weekly left to spend. Label it an example. No blame. | lead with: 55% rent on $2,800 leaves $1,260, about $291 a week | lead with: 55% rent on $2,800 leaves $1,260, about $291 a week",
+  "hook": "Rent eats 55%? You're not ==bad== with money.",
+  "source": "daily-scan",
+  "why_now": "A viral clip from the Nov 15 'Surrounded' episode features a worker saying he spends 55% of his income on rent. It drew more than 15M impressions on X and 13,000+ comments on the full episode. The cost-of-living argument kept spreading for days.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Rent eats 55%? You're not ==bad== with money.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"I'm bad with money.\" Or rent is ==55%== of your pay.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If rent takes half your paycheck, ==read this==.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes won't fix ==55%== rent.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what's left after ==rent==.",
+      "score": 62
+    }
+  ],
+  "caption": "Example: $2,800 take-home, $1,540 rent. That leaves $1,260 a month for everything else, about $291 a week. Divide your own rent by your take-home to see your share.\nSend this to the friend who thinks they're bad with money.\nWhat's your rent share?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 8,
+    "numbers": 5,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy checks out: $2,800 - $1,540 = $1,260, 1,540 / 2,800 = 55%, and $1,260 x 12 / 52 = $291. The 'Example' label is there and nothing is blamed. No fixes needed on the math.",
+      "'Not bad with money' appears in the hook, in beat 4 ('Big share, not bad with money') and in the caption send line. It's a good permission line, but it's said three times. Keep it in the hook and the caption. Change beat 4's line to something that loops back and gives the action, like 'Your share is a number, not a verdict. Go find yours.'",
+      "Stakes are soft. $291 a week is relatable, but the screen never shows what it has to cover. Change beat 3's line to 'That's $291 a week for food, gas, phone and everything else.' Put the pain in plain words and keep the number big.",
+      "Beat 3's count visual crams a formula under the number ('$1,260 x 12 / 52 = $291'). It reads as a worksheet to a sound-off viewer. Drop the formula from the screen and keep the big '$291 a week left'. The formula is already in the beat 4 checklist and the caption.",
+      "The beat 4 checklist repeats the on-screen text word for word and has only 2 items. It's also the least useful frame for a save. Add a rule of thumb they'd need again, such as 'Rent under 40% of take-home is easier to live with' (label it a rough guide, not advice). Make the last beat text 'Rent / take-home = your share'.",
+      "The caption closes with both a send CTA and a comment question. Use one. 'What's your rent share?' is answerable in a number and will pull more replies, so cut the send line this post. That also keeps the 'Send this to the friend who...' template from becoming a pattern."
+    ]
+  },
+  "scheduled_at": "2026-12-12T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 53",
+  "beats": [
+    {
+      "line": "Rent eats 55%? You're not bad with money.",
+      "text": "Rent eats 55%? You're not ==bad== with money.",
+      "label": "first, breathe",
+      "visual": {
+        "type": "count",
+        "number": "55%",
+        "label": "of take-home goes to ==rent=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Example: $2,800 in, $1,540 rent, $1,260 left.",
+      "text": "Rent takes ==$1,540==",
+      "label": "an example",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,800== paycheck",
+        "items": [
+          [
+            "Rent",
+            "$1,540"
+          ],
+          [
+            "Everything else",
+            "$1,260"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's about $291 a week. Tight, not a flaw.",
+      "text": "==$291== a week left",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$291",
+        "label": "a week left after ==rent==\n$1,260 x 12 / 52 = $291"
+      },
+      "cta": false
+    },
+    {
+      "line": "Divide rent by take-home. Big share, not bad with money.",
+      "text": "Rent / take-home = your share",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Your ==rent share==",
+        "items": [
+          "Rent / take-home = your share",
+          "Take-home - rent, x 12, / 52 = weekly left"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Rent eats 55%?",
+  "cover_sub": "most never check",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.043
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T14:00:00-05:00",
+    "status": "queued"
+  }
+}
