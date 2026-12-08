@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-10",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "quiz",
+  "hook_formula": 20,
+  "topic": "You're allowed to spend $40 a week on fun. It's in the plan.",
+  "angle": "lead with: $40 a week of fun is $2,080 a year, still in the plan | lead with: $40 a week of fun is $2,080 a year, still in the plan",
+  "hook": "You're allowed ==$40== a week of fun.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r3",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed ==$40== a week of fun.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Guilt isn't a ==budget==. A fun line is.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If you feel guilty after every treat, ==watch this==.",
+      "score": 68
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way: hide the fun money. Right way: ==plan== it.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==apologizes== for a night out.",
+      "score": 63
+    }
+  ],
+  "caption": "You're allowed $40 a week of fun. It's in the plan.\nThat's $2,080 a year, written down on purpose. A line, not a leak.\nWhat's your weekly fun number?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 73,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"You're allowed $40 a week of fun.\" takes the reader's side and reads in one second, which is good. It's a flat statement, though. Add the tension it answers: \"Guilt after every night out? You're allowed $40 a week of fun.\" Keep it near 10 words, or keep the current line and let the cover carry the guilt.",
+      "Beat 2 asks the viewer to guess a yearly number. The quiz option \"$800\" is too obviously wrong and \"$4,000\" is too high, so the guess is easy and the reveal doesn't surprise. Use options that tempt people, like \"$1,200\", \"$2,080\" and \"$2,600\", so the reveal feels like a small 'no way'. Better still, write the line as \"Guess the year.\" so it doesn't spend a beat on a question.",
+      "Beat 3 line: \"$40 times 52 is $2,080. A line, not a leak.\" is spoken math and reads slowly aloud. Say \"That's $2,080 a year. On purpose.\" and leave the multiplication to the on-screen \"$40 x 52 = $2,080\". The voice stays short and the screen carries the proof.",
+      "Beat 4 packs two ideas into the voiceover: hidden fun becomes guilt, and planned fun is a bill. \"Planned fun is a bill\" is also odd, since a bill is something you dread. Cut it to one loop-back line: \"Planned fun has no guilt. It's in the plan.\" The on-screen rule \"Fun is a line item\" is fine, but \"Plan your fun. Skip the guilt.\" is clearer for the save.",
+      "Shareability and stakes: nothing tells the viewer who to send this to, and $2,080 is a modest stake for a guilt-relief post. Make the caption's send line specific: \"Send this to the friend who apologizes for every dinner out.\" Add the useful half of the permission: where the $40 comes from, e.g. \"Take it from your $2,800 take-home first, then save.\" That gives readers something to do today. Also reconsider the end question \"What's your weekly fun number?\", because it's answerable in 3 words and works. Keep it, and make it the last caption line only."
+    ]
+  },
+  "scheduled_at": "2026-12-10T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 41",
+  "beats": [
+    {
+      "line": "You're allowed $40 a week of fun.",
+      "text": "You're allowed ==$40== a week of fun.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "What's that in a year?",
+      "text": "Fun money, one year",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$40 a week of fun, one year?",
+        "options": [
+          "$800",
+          "$2,080",
+          "$4,000"
+        ],
+        "answer": "$2,080"
+      },
+      "cta": false
+    },
+    {
+      "line": "$40 times 52 is $2,080. A line, not a leak.",
+      "text": "$40 x 52 = ==$2,080==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$2,080",
+        "label": "a year of ==fun==, on purpose"
+      },
+      "cta": false
+    },
+    {
+      "line": "Hidden fun turns into guilt. Planned fun is a bill. It's in the plan.",
+      "text": "Fun is a ==line item==",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "hidden fun",
+          "value": "guilt",
+          "note": "leaks out later"
+        },
+        "right": {
+          "label": "planned fun",
+          "value": "$40",
+          "note": "no guilt, in the plan"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "You're allowed ==$40== a week of fun.",
+  "cover_sub": "most people guess wrong",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.709
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-10T14:00:00-05:00",
+    "status": "queued"
+  }
+}
