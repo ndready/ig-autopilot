@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": 20,
+  "topic": "Cyber Week receipt check: scroll back through the last 5 days of charg",
+  "angle": "Example receipt: 5 purchases of $20 over 5 days, each labelled 'it was only $20'. Items: Deal 1 [-$20], Deal 2 [-$20], Deal 3 [-$20], Deal 4 [-$20], Deal 5 [-$20] (cut: 2 of them). Total [-$100]. Then count: $100 is 10% of a $1,000 first goal. Send to whoever just said 'it's only $20'. | lead with: Five 'only $20' buys is $100, 10% of your first $1,000 | lead with: Five 'only $20' buys is $100, 10% of your first $1,000 | lead with: Five 'only $20' buys is $100, 10% of your first $1,000 | lead with: Five 'only $20' buys is $100, 10% of your first $1,000",
+  "hook": "You're allowed to shop. Just ==count== the 'only $20s'.",
+  "source": "daily-scan",
+  "why_now": "Adobe says Cyber Monday was a record $15.6B online, up 9.5%, and Cyber Week hit $48.6B online. 59% of Cyber Monday sales came through phones. Many people will see these charges on statements this week. The purchases here are my example.",
+  "variant": "r3",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to shop. Just ==count== the 'only $20s'.",
+      "score": 82
+    },
+    {
+      "formula": 12,
+      "text": "'It's only $20' is how ==$100== disappears.",
+      "score": 78
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who said =='it was only $20'==.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you how fast =='only $20'== stacks up.",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If your card statement looks ==scary==, watch this.",
+      "score": 60
+    }
+  ],
+  "caption": "You're allowed to shop. Just count the 'only $20s'.\nExample: five 'only $20' buys is $100, 10% of a first $1,000. Which two would you cut?\nSend this to whoever just said 'it's only $20'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 9,
+    "numbers": 0,
+    "humanizer": 68,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"You're allowed to shop. Just count the 'only $20s'.\" is a good permission opener and has no math. But \"$20s\" reads awkwardly and \"count\" is vague. Try \"'It's only $20' is how $100 disappears.\" on screen, or \"You're allowed to shop. Watch the 'only $20' buys.\" Keep the permission line as the spoken voiceover.",
+      "Stakes are weak. $100 is 10% of a first $1,000, which is fine but small. Don't invent a yearly figure. Instead land the 10% harder, with \"5 buys = 10% of your first $1,000\" as the one big number. Put the $40 from the voiceover (\"Skip two, save forty\") on screen too, so the two cuts pay off visibly.",
+      "Beat 2: the on-screen text \"Which two would you skip?\" is a question, not a number or result. Make it \"Skip 2. Keep $40.\" and let the receipt cut animation show it. Move \"Which two would you cut?\" to the caption, which already has it, as the comment prompt. Make it 3-word-answerable: \"Which two?\"",
+      "Timing: Cyber Week is the reason to post now (record $15.6B online per Adobe), but the reel never says so. Change beat 1's label from \"scroll back\" to \"Cyber Week receipt\" or \"your last 5 days\". The hook then feels current and names a scene the viewer is in.",
+      "Beat 4: the checklist has a title plus 3 items, which is a lot of text for the final beat of a 10-18s reel. It also repeats beat 1 and reads like advice. Replace it with one rule line, such as \"Count the 'only $20s' before payday.\" Keep the send CTA naming \"whoever just said 'it's only $20'\". The receipt brackets \"[-$20]\" should be plain \"-$20\" unless the renderer needs them."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 48",
+  "beats": [
+    {
+      "line": "You're allowed to shop. Just count the only twenties.",
+      "text": "You're allowed to shop. Just ==count== the 'only $20s'.",
+      "label": "scroll back",
+      "visual": {
+        "type": "flip",
+        "myth": "\"It's only $20.\"",
+        "fact": "Five of them is ==$100==.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Five buys, none felt big. Skip two, save forty.",
+      "text": "Which two would you ==skip==?",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: five =='only $20'== buys",
+        "items": [
+          [
+            "Phone case",
+            "[-$20]"
+          ],
+          [
+            "Candle set",
+            "[-$20]",
+            "cut"
+          ],
+          [
+            "Hoodie",
+            "[-$20]"
+          ],
+          [
+            "Charger",
+            "[-$20]"
+          ],
+          [
+            "Sneaker deal",
+            "[-$20]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's a hundred. Ten percent of your first thousand.",
+      "text": "==$100== is 10% of $1,000",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "10% of your first ==$1,000=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Count them first. Send this to whoever said it.",
+      "text": "Count the =='only $20s'== first",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you tap buy",
+        "items": [
+          "Count the 'only $20s'",
+          "Add up the total",
+          "Skip the two you'd regret"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "You're allowed to shop. Just count the 'only $20s'.",
+  "cover_sub": "which two would you skip?",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.579
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}
