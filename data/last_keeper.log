@@ -165,3 +165,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 11.4s
+[autopilot] generate: 2026-12-12-2045-hook-the-job-market-got-shakier-a-1-000-r2 (reel, editor 6.7, hook #Feeling first, not-your-fault score 82, grade 2.2, gate FLAGGED 1)
+[autopilot] keeper: replaced 2026-12-12-2045-guess-how-many-bnpl-users-paid-late-r1 (old content standard (bar 2 < 3)) -> 2026-12-12-2045-hook-the-job-market-got-shakier-a-1-000-r2
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-13 gate failed (1): ["Hook is too close to a recent post ('==$3,000== card, $100 a month. Guess how long.'). Find a fresh angle and fresh words."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Accuracy checks out. $3,000 at 24% APR and $100 a month takes about 46 months and about $1,630 interest. At $125 it's about 33 months and roughly $500 less interest, so 13 months saved is right. The fix is labelling: put 'example 24% APR' on the quiz card, not just in the caption. Many viewers won't know what APR means, so use 'yearly interest rate' on screen.", "Beat 1 text 'Paying $100 a month feels ==responsible==.' is a flat statement, not a contradiction, and the visual is null, so the sound-off viewer gets a text-only opening. Add a visual, such as a card statement showing a $3,000 balance with a '$100 paid' stamp. Sharpen the line to take their side: 'Paying $100 a month isn't the problem. The 24% is.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 6) -> rewrite: ["Hook 'Paying $100 a month isn't the problem. The 24% is.' has two numbers that aren't an A-vs-B, and a tired thumb has to know what 24% refers to. It also doesn't name a thing they own. Try 'Your card payment isn't the problem. The interest is.' and put the 24% on the first receipt. Or keep the brief's quiz hook, 'Got a $3,000 card balance? Guess the years.', which is clearer and sets up the quiz.", "Accuracy: the quiz marks '4 years' as the answer, but the text says '3 yrs 10 mo'. At 2% a month, $3,000 with $100 payments takes 46.3 months, so the 47th payment is a small one. Say 'almost 4 years' and '3 yrs 11 mo' (or '47 months') on screen so the quiz answer and reveal match. Keep '$1,630' only as 'about $1,630'. Call the quiz answer 'almost 4 years' instead of '4 years'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Hook: 'Got a $3,000 card balance? Guess the years.' is a question a tired thumb can answer 'no' to. It also names no feeling. Lead with the false comfort instead: '$100 a month on a $3,000 card feels safe. Guess the years.' That is feeling first, with two numbers that need no math.", "Beats 1 and 2 repeat each other. Both set up the same quiz, and 'Pick one before it ends' adds nothing. Merge the hook and the question into one beat that shows the quiz card immediately. Then the reveal gets more room, and the reel stays at 3-4 beats and about 12-15 seconds."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 17.4s

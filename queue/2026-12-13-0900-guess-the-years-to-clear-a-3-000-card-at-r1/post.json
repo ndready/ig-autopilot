@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-13",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "quiz",
+  "hook_formula": 10,
+  "topic": "Guess the years to clear a $3,000 card at $100 a month",
+  "angle": "At an example 24% APR (the yearly interest rate), about 46 months and $1,630 interest; options 2, 4, 6 years, then one extra $25 a month. (rewrite: previous version was weak: old content standard (bar 1 < 3))",
+  "hook": "Got a $3,000 card balance? Guess the ==years==.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Got a $3,000 card balance? Guess the ==years==.",
+      "score": 80
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your card payment isn't the problem. The ==interest== is.",
+      "score": 74
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're not bad with money. Your ==interest rate== is.",
+      "score": 68
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone who only pays the ==minimum==.",
+      "score": 62
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "$100 vs $125 a month on your card: ==13 months== apart.",
+      "score": 58
+    }
+  ],
+  "caption": "Got a $3,000 card balance? Guess the years.\nOn an example 24% card, $100 a month takes almost 4 years and about $1,630 in interest. Add $25 a month and you're done 13 months sooner.\nSend this to the friend who only pays the minimum. What's your APR?\n24% is just an example rate.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 8,
+    "numbers": 7,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Got a $3,000 card balance? Guess the years.' is a question a tired thumb can answer 'no' to. It also names no feeling. Lead with the false comfort instead: '$100 a month on a $3,000 card feels safe. Guess the years.' That is feeling first, with two numbers that need no math.",
+      "Beats 1 and 2 repeat each other. Both set up the same quiz, and 'Pick one before it ends' adds nothing. Merge the hook and the question into one beat that shows the quiz card immediately. Then the reveal gets more room, and the reel stays at 3-4 beats and about 12-15 seconds.",
+      "The biggest number is hidden. $1,630 in interest on a $3,000 card is the real gut punch, but it only appears in the voice line and a small note. Put '$1,630 interest' large on the reveal beat, e.g. text '==Almost 4 years.== $1,630 in interest.' Keep the 13 months sooner for the last beat.",
+      "The final beat has a good rule but a weak payoff. 'Add $25 on payday' should loop back to the hook. Write something like '$25 more. Done 13 months sooner.' A saving of about $500 in interest (roughly $1,630 down to $1,130) is a stronger line if you want one more number. Check it before use.",
+      "The caption stacks two asks: 'Send this to the friend who only pays the minimum' and 'What's your APR?'. Pick one. 'What's your APR?' fits better here, since people will answer in 3 words. Drop the send line, or use it only on the next post.",
+      "Accuracy nit: the brief says about 46 months, but the draft says 47 payments and shows '47 mo' and '34 mo'. The real figures are about 46.3 and 33.0 months, so the last payment is partial. Use 'about 46 months' or 'almost 4 years' consistently, and use 33/34 and 13 months the same way in every place. Keep the 'example 24%' disclaimer visible on screen, not just in the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-13T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 57",
+  "beats": [
+    {
+      "line": "Got a $3,000 card balance? Guess the years.",
+      "text": "Got a $3,000 card balance? Guess the ==years==.",
+      "label": "your statement",
+      "cta": false
+    },
+    {
+      "line": "Example card: 24% interest, $100 a month. Pick one.",
+      "text": "Pick one before it ends",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Example: $3,000 card, 24% yearly interest, $100 a month. How long?",
+        "options": [
+          "2 years",
+          "3 years",
+          "Almost 4 years"
+        ],
+        "answer": "Almost 4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "Almost four years. That's 47 payments.",
+      "text": "==Almost 4 years==",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "Example: $3,000 card, 24% yearly interest, $100 a month. How long?",
+        "options": [
+          "2 years",
+          "3 years",
+          "Almost 4 years"
+        ],
+        "answer": "Almost 4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "About $1,630 in interest. Add $25 a month, finish 13 months sooner.",
+      "text": "Add ==$25== on payday",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$100 a month",
+          "value": "47 mo",
+          "note": "about $1,630 interest"
+        },
+        "right": {
+          "label": "$125 a month",
+          "value": "34 mo",
+          "note": "13 months sooner"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Guess the years",
+  "cover_sub": "most people guess wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.403
+  }
+}
