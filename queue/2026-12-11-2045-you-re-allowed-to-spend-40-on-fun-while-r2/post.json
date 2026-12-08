@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-11",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "checklist",
+  "hook_formula": 22,
+  "topic": "You're allowed to spend $40 on fun while saving $1,000.",
+  "angle": "lead with: $40 of fun fits inside saving your first $1,000 | lead with: Needs a number: $40 of fun, how many weeks to $1,000 | lead with: $40 of fun a week is $2,080 a year, still saving $1,000 | lead with: $40 of fun a week is $2,080 a year, still saving $1,000",
+  "hook": "Cutting all fun isn't discipline. It's a ==splurge== countdown.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Cutting all fun isn't discipline. It's a ==splurge== countdown.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed ==$40== of fun a week.",
+      "score": 80
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "Guilty about a ==$40== night out? Don't be.",
+      "score": 76
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop cutting all ==fun== if you want $1,000.",
+      "score": 72
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you ==fun money== is part of saving.",
+      "score": 70
+    }
+  ],
+  "caption": "Cutting all fun isn't discipline. It's a splurge countdown.\nSave $50 a week first, then spend $40 guilt-free. That's $2,080 of fun a year, $2,600 saved, and your first $1,000 by week 20.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.1,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 hook works: it takes the reader's side, has no math, and flips a belief. 'Splurge countdown' is a little abstract, though. Try 'Cutting all fun isn't discipline. It's a splurge waiting to happen.' That is clearer in one second and says the same thing.",
+      "Too many numbers for a 10-18 second reel: $50, $40, $2,080, $2,600, $1,000 and week 20. The number that matters is $2,080 of guilt-free fun while still saving. Drop '$2,600 saved' from the count visual and the spoken line. Make beat 3 say 'That's $2,080 of fun a year. Still saving your $1,000.' Keep 'week 20' only in the caption.",
+      "Beat 4 repeats beat 2 ('Save first, then spend'), so the reel feels like 3 ideas stretched into 4 beats. Make the last beat the one rule to remember, such as 'Pay your savings first. Fun gets the rest.', and cut the versus panel's extra notes so it reads at a glance. Alternatively, merge beats 2 and 4 and let beat 4 loop back to 'splurge': 'Planned fun isn't a splurge.'",
+      "The $50 save plus $40 fun is $90 a week, which is a lot for someone broke before payday. The fallback 'Save $10, spend $8' is the more relatable version, so put it first or make it the default. For example, lead with 'Save $25, spend $20' to match the $25 payday transfer used elsewhere in the account. Keep the 5:4 ratio visible so the rule is the thing people save.",
+      "The caption has no reason to send or comment, and it repeats every number from the reel. Cut it to the hook plus one line. Add a 3-word question such as 'What's your fun number?' or a named send, such as 'Send this to the friend who says no to every dinner.' Keep 'Follow for one money page a day.' Beat 1 is also text only, with no visual. Add a bold on-screen number or a simple crossed-out 'No fun' vs '$40 fun' split so the cover holds a sound-off viewer."
+    ]
+  },
+  "scheduled_at": "2026-12-11T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 50",
+  "beats": [
+    {
+      "line": "Cutting all fun isn't discipline. It's a splurge countdown.",
+      "text": "Cutting all fun isn't discipline. It's a ==splurge== countdown.",
+      "label": "the truth",
+      "cta": false
+    },
+    {
+      "line": "Save $50 a week first. Then spend $40, guilt-free.",
+      "text": "Save first, then spend",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Move ==$50== a week to savings",
+          "Then spend $40 on fun",
+          "No $50? Save $10, spend $8"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $2,080 of fun a year, and $2,600 saved.",
+      "text": "$2,080 of fun, $2,600 saved",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$2,080",
+        "label": "of fun a year, and ==$2,600== saved"
+      },
+      "cta": false
+    },
+    {
+      "line": "Save first. Spend the rest. Planned fun isn't a splurge.",
+      "text": "Save first. Spend the ==rest==.",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "save first",
+          "value": "$50",
+          "note": "$1,000 by week 20"
+        },
+        "right": {
+          "label": "spend after",
+          "value": "$40",
+          "note": "fun, no guilt"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Cutting all fun isn't discipline. It's a ==splurge== countdown.",
+  "cover_sub": "fun still fits the plan",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.781
+  }
+}
