@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-13",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "checklist",
+  "hook_formula": 22,
+  "topic": "January pile-up checklist: list every payment due after the holidays",
+  "angle": "Define BNPL (pay-in-four) first, then say $150 pay-in-four + $1,100 rent + $35 card minimum = $1,285 due before groceries; one action: open your BNPL app and list every due date. (rewrite: previous version was weak: old content standard (bar 2 < 3))",
+  "hook": "Your December pay-in-four is ==January's== problem.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your December pay-in-four is ==January's== problem.",
+      "score": 84
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you pay-in-four ==comes due== in January.",
+      "score": 80
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're not bad with money. January is just ==loud==.",
+      "score": 77
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you used pay-in-four this month, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "6 The Receipt",
+      "text": "Every payment due in January, ==line by line==.",
+      "score": 70
+    }
+  ],
+  "caption": "Your December pay-in-four is January's problem.\nIn this example, rent, pay-in-four and a card minimum add up to $1,285 before groceries. List every due date now.\nSend this to the friend who split every gift in four.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.5,
+    "hook_words": 6,
+    "numbers": 11,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Slides 3, 4 and 7 all show the same $1,285 breakdown (big number, split, table). Cut the split slide, or turn it into bars where the $150 pay-in-four is visibly tiny next to rent. That is the real surprise: the small stuff stacks on top of rent.",
+      "Stakes are weak. $1,100 of the $1,285 is rent, which nobody forgot, so the pile-up isn't news. Make the big_number slide about the part people do forget, e.g. '$150 in pay-in-four, due the same week as rent'. Keep $1,285 as the total on the math or table slide.",
+      "The versus slide has no real contrast. 'December: feels small' isn't a number, so the bars can't draw. Use real values, e.g. left 'Paid in December: $0 today' (or $37.50 first payment) against right 'Due in January: $1,285'. Otherwise replace the slide with a math slide: '$1,100 rent + $150 pay-in-four + $35 card = $1,285'.",
+      "The $150 is ambiguous. Is it one installment or the whole purchase? Say '$150 left on pay-in-four' on the big and table slides so the sum is clear. Also change the big slide's title 'due in January, before groceries. Example numbers.' to 'due in January before groceries' and keep the disclaimer in the CTA only. The brackets in the table rows ('[-$1,100]') look like placeholders, so drop them and write '-$1,100'.",
+      "The cover is clear but reads as a statement, not a feeling. Test 'You're not bad with money. January is just ==loud==.' as the cover. It takes the reader's side, matches the playbook's 'not your fault' opener, and invites a 'this is me' reply. If you keep the current cover, add a number to the sub, e.g. 'One list. $1,285 lands in January.' The CTA 'Send this to the friend who split every gift in four' is fine (named, and not on Threads), but use it only if the last post didn't."
+    ]
+  },
+  "scheduled_at": "2026-12-13T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 58",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your December pay-in-four is ==January's== problem.",
+      "sub": "One list. Before the bills land.",
+      "kicker": "january checklist"
+    },
+    {
+      "template": "step",
+      "label": "what it is",
+      "title": "Pay-in-four is ==BNPL==",
+      "body": "Buy now, pay later. You get the item today. You pay in 4 parts. Some parts are due in January."
+    },
+    {
+      "template": "big",
+      "number": "$1,285",
+      "title": "due in January, before groceries. Example numbers."
+    },
+    {
+      "template": "split",
+      "title": "Where the ==$1,285== goes",
+      "items": [
+        [
+          "Rent",
+          "$1,100"
+        ],
+        [
+          "Pay-in-four",
+          "$150"
+        ],
+        [
+          "Card minimum",
+          "$35"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "December",
+        "value": "feels small",
+        "note": "Small payments are easy to ignore"
+      },
+      "right": {
+        "label": "January",
+        "value": "$1,285",
+        "note": "Everything lands in the same weeks"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this ==tonight==",
+      "items": [
+        "Open your BNPL app",
+        "List every due date",
+        "Add rent and card minimum",
+        "Write the total by payday"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "January pile-up list",
+      "rows": [
+        [
+          "Rent (due ___)",
+          "[-$1,100]"
+        ],
+        [
+          "Pay-in-four (due ___)",
+          "[-$150]"
+        ],
+        [
+          "Card minimum (due ___)",
+          "[-$35]"
+        ]
+      ],
+      "total": [
+        "Due before groceries",
+        "[-$1,285]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who split every gift in four",
+      "body": "Examples, not advice. Your numbers will differ."
+    }
+  ],
+  "alt_text": "Carousel about the January pile-up. It explains pay-in-four (BNPL), shows an example of $1,285 due in January (rent $1,100, pay-in-four $150, card minimum $35), gives a four-item checklist to list every due date, and ends with a table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T12:00:00-05:00",
+    "status": "queued"
+  }
+}

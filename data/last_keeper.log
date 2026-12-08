@@ -181,3 +181,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 17.4s
+[autopilot] generate: 2026-12-13-0900-guess-the-years-to-clear-a-3-000-card-at-r1 (reel, editor 6.6, hook #10 score 80, grade 2.6, gate pass)
+[autopilot] keeper: replaced 2026-12-13-0900-guess-the-years-to-clear-a-3-000-card-at (old content standard (bar 1 < 3)) -> 2026-12-13-0900-guess-the-years-to-clear-a-3-000-card-at-r1
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-13 gate failed (1): ['Reading level is grade 7.4; rewrite in shorter sentences and plainer words (grade 6 or lower).']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Slides 3, 4 and 7 all show the same $1,285 breakdown (big number, split, table). Cut the split slide, or turn it into bars where the $150 pay-in-four is visibly tiny next to rent. That is the real surprise: the small stuff stacks on top of rent.', "Stakes are weak. $1,100 of the $1,285 is rent, which nobody forgot, so the pile-up isn't news. Make the big_number slide about the part people do forget, e.g. '$150 in pay-in-four, due the same week as rent'. Keep $1,285 as the total on the math or table slide."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.3 (best 6.5) -> rewrite: ["Slide 3 big number: '$150' is the smallest figure in the post, so the big-number slot is wasted. Make it '$1,285' with the label 'due in January before you buy groceries'. Move the $150 to the bars slide, where it is already shown.", "Cover: 'January is just ==loud==' is cute but abstract, and nothing on it is a thing the reader owns or does. Try 'Pay-in-four doesn't end in December.' with the sub 'Your January list, $1,285 before groceries.' That is a belief flip with one number, and the number is the stakes."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.3 (best 6.5) -> rewrite: ["Slide 3 big number: '$150' is the smallest figure in the post, so the big-number slot is wasted. Make it '$1,285' with the label 'due in January before you buy groceries'. Move the $150 to the bars slide, where it is already shown.", "Cover: 'January is just ==loud==' is cute but abstract, and nothing on it is a thing the reader owns or does. Try 'Pay-in-four doesn't end in December.' with the sub 'Your January list, $1,285 before groceries.' That is a belief flip with one number, and the number is the stakes."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
