@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-12",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "notebook",
+  "hook_formula": "Feeling first, not-your-fault",
+  "topic": "Hook: 'The job market got shakier. A $1,000 buffer is still a small wi",
+  "angle": "Example: $50 a week is $1,000 in 20 weeks. Show the weekly line, not the lump sum. Feeling first (the news makes you nervous), then the one number. | lead with: $50 a week builds a $1,000 buffer in 20 weeks",
+  "hook": "Job news makes you ==nervous==. Start with $50.",
+  "source": "daily-scan",
+  "why_now": "Dec 7 coverage of the Fed meeting notes the November jobs report showed a loss of 6,000 jobs, and rates are rising. This comes from one aggregator, so use it as context only and don't quote the jobs number on screen without a second source.",
+  "variant": "r2",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "Feeling first, not-your-fault",
+      "text": "Job news makes you ==nervous==. Start with $50.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to feel ==nervous== and still start small.",
+      "score": 72
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "$1,000 won't make you rich. It'll make you ==calm==.",
+      "score": 78
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop waiting for a ==lump sum== to start saving.",
+      "score": 62
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If job news makes you nervous, ==read this==.",
+      "score": 66
+    }
+  ],
+  "caption": "Nervous is normal. A small weekly transfer turns it into a plan.\n$50 every Friday is $1,000 in 20 weeks, enough to make one car repair boring.\nSend this to the friend who's refreshing job news at 2am.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.2,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 71,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Hook 'Job news makes you nervous. Start with $50.' is fine but reads like a bulletin. Cut the news framing and name the scene: 'Nervous about your job? Start with $50 a Friday.' Or take the reader's side: 'Job news makes you nervous. That's normal.' Then land the $50 in beat 2, so the hook carries one feeling and no instruction.",
+      "Accuracy: the screen says '$1,000 by ==May==', but 20 weeks from a Dec 12 post is not May. If you start Friday Dec 18, week 20 is the first week of May, so it's right only if the viewer starts that exact week. Safer: '$1,000 in 20 weeks' on screen, or 'by May if you start this Friday'. Also the caption says 'enough to make one car repair boring' while beat 2 says 'covered'. A $1,000 repair is not always covered. Say 'most car repairs'.",
+      "Accuracy: the why_now note says to use the jobs figure only as context and not quote it without a second source. The draft doesn't quote it, which is good. Keep it that way, and don't imply layoffs are 'worse'. 'Job news' is safe.",
+      "Beat 1 visual is a flip with the myth 'I need a big lump sum first', and beat 4's line is 'You don't need a lump sum.' That's the same idea twice, and hook option 4 is built on it too. Drop the lump-sum repeat in beat 4. Loop back to the hook instead: 'Nervous? Fifty a Friday.' That closes the loop and keeps one idea.",
+      "Beat 4's checklist has 4 items, including 'Send this to a 2am scroller', which is a CTA mixed in with action steps, and the caption repeats the 2am send. Make the checklist 3 action items and keep the send in the caption only. Name the sender more plainly: 'the friend who says they're fine but keeps refreshing job news'. Also the stakes are small ($1,000 total). Give one felt number, like 'One bad month, covered', to raise them without hype.",
+      "Originality is middling: '$50 a week is $1,000 in 20 weeks' is the standard savings-math reel. A fresher angle is the 'calm over rich' contrast from hook option 3 ('$1,000 won't make you rich. It'll make you calm.'). That's the strongest line in the draft, and it's currently buried in beat 2. Consider using it as the hook (score 78 in your own list), since it's a clear contradiction and has one number."
+    ]
+  },
+  "scheduled_at": "2026-12-12T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 56",
+  "beats": [
+    {
+      "line": "Job news makes you nervous. Start with fifty a week.",
+      "text": "Job news makes you ==nervous==. Start with $50.",
+      "label": "the feeling",
+      "visual": {
+        "type": "flip",
+        "myth": "I need a big lump sum first",
+        "fact": "==$50== a Friday is a real start",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "A thousand won't make you rich. It makes a car repair boring.",
+      "text": "One car repair, ==covered==",
+      "label": "what it buys",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "one car repair, ==covered=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty every Friday. Twenty weeks.",
+      "text": "==20== Fridays",
+      "label": "20 Fridays",
+      "visual": {
+        "type": "growth",
+        "title": "$50 every Friday",
+        "items": [
+          [
+            "wk 5",
+            "$250"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 15",
+            "$750"
+          ],
+          [
+            "wk 20",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You don't need a lump sum. You need a Friday.",
+      "text": "Fifty a week. $1,000 by ==May==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Pick one Friday",
+          "Move $50 to savings",
+          "Repeat 20 times",
+          "Send this to a 2am scroller"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Job news makes you ==nervous==.",
+  "cover_sub": "smaller than you'd guess",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.429
+  }
+}

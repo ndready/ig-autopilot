@@ -147,3 +147,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 12.2s
+[autopilot] generate: 2026-12-12-1830-pay-yourself-50-on-payday-r1 (reel, editor 6.7, hook #14 score 82, grade 2.3, gate FLAGGED 1)
+[autopilot] keeper: replaced 2026-12-12-1830-pay-yourself-50-on-payday (old content standard (bar 1 < 3)) -> 2026-12-12-1830-pay-yourself-50-on-payday-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 54/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (2): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.', 'Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Hook 'Job news got you nervous? Try $50 a week.' is a yes/no question and reads like an ad. It also names no scene. Try a belief-flip that takes their side: 'Job news makes everyone nervous. Your buffer can start at $50.' Or drop the question: 'Nervous about your job? Start with $50 a week.' Cut 'Try'.", "Talkability is low. The script is correct but bland, with no line anyone would argue with or tag a friend over. Add a stance in the last beat, e.g. 'You don't need a lump sum. You need a Friday.' Or name a sharper truth: 'A $1,000 buffer won't make you rich. It'll make you calm.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Hook 'Job news makes you nervous. Start with $50.' is fine but reads like a bulletin. Cut the news framing and name the scene: 'Nervous about your job? Start with $50 a Friday.' Or take the reader's side: 'Job news makes you nervous. That's normal.' Then land the $50 in beat 2, so the hook carries one feeling and no instruction.", "Accuracy: the screen says '$1,000 by ==May==', but 20 weeks from a Dec 12 post is not May. If you start Friday Dec 18, week 20 is the first week of May, so it's right only if the viewer starts that exact week. Safer: '$1,000 in 20 weeks' on screen, or 'by May if you start this Friday'. Also the caption says 'enough to make one car repair boring' while beat 2 says 'covered'. A $1,000 repair is not always covered. Say 'most car repairs'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.7) -> rewrite: ["Accuracy: 'That covers most car repairs' is an unsupported claim. Repair costs vary a lot and plenty run past $1,000. Write 'That covers a lot of surprise bills' or name one concrete case, such as 'a $600 brake job, handled'. Change the caption to match.", "Hook: '$1,000 won't make you rich. It'll make you calm.' is a decent contrarian line, but it never names the nervous feeling or the job-news scene. The brief says feeling first. Try 'Job news making you nervous? $1,000 helps.' or keep the flip and show 'job news' as on-screen context in beat 1. The audience is also still pre-first-$1,000, so 'calm' can read as a promise."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 11.4s
