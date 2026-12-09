@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-12",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "notebook",
+  "hook_formula": "Feeling + contrast",
+  "topic": "If your raise feels tiny, it's because it is. Here's how to keep half ",
+  "angle": "Example: a 3% raise on a $50,000 salary is $1,500 a year, about $29 a week before tax. Send half to savings, about $14 a week or $750 a year, and live on the rest. Habit: decide before the first bigger paycheck lands. | lead with: A 3% raise is $1,500 a year; keep half, $750",
+  "hook": "Your raise feels tiny, but half of it is ==$750==",
+  "source": "daily-scan",
+  "why_now": "The Dec 4 jobs report showed payrolls fell by 6K and November pay growth slowed to 0.2% m/m, or 3.0% y/y. Pay is rising slowly while people watch costs. The salary and the 3% are examples, not sourced figures.",
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "Feeling + contrast",
+      "text": "Your raise feels tiny, but half of it is ==$750==",
+      "score": 86
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to ==keep half== your raise",
+      "score": 72
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "Your next raise will ==vanish== unless you decide first",
+      "score": 76
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your first bigger paycheck adds ==$29== a week",
+      "score": 70
+    },
+    {
+      "formula": "Contrarian flip",
+      "text": "A raise is not ==extra== money until you save it",
+      "score": 68
+    }
+  ],
+  "caption": "Your raise feels tiny, but half of it is $750.\nExample: 3% on a $50,000 salary is $1,500 a year, about $29 a week before tax. Decide before the bigger paycheck lands, send half to savings, and live on the rest.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 10,
+    "numbers": 6,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 4,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 6
+    },
+    "notes": [
+      "Hook: \"Your raise feels tiny, but half of it is $750\" makes the viewer work out that $750 is half of a $1,500 raise before they feel anything. It also drops the not-your-fault line the brief promised, so the 'not your fault' label on beat 1 has nothing behind it. Use the brief's honest version: \"Your raise feels tiny because it is.\" Put the $750 on beat 2 or 3.",
+      "Beat 2 text \"3% of $50,000 is $1,500\" is a math-first beat, which the playbook says to avoid. Keep $50,000 and $1,500 on the receipt. Make the beat text a feeling plus one number, e.g. \"$29 a week. You won't miss half.\" Or let $1,500 carry the beat and cut the 3%.",
+      "Too many numbers: $50,000, 3%, $1,500, $29, $750. The one number that matters is $750 a year. Cut the weekly $29 from the voiceover and caption, or from the receipt. Delete the receipt's duplicate \"Raise a year +$1,500\" total, since it repeats the row above.",
+      "Talkability and shareability are weak, because nothing is bold enough to answer and no one is named to send it to. Make beat 3 a stance, e.g. \"A raise you don't plan for is gone by March.\" Then end the caption with a 3-word question (\"What's your raise?\") or a named send line (\"Send this to the friend who just got a raise\"). Use only one of the two.",
+      "Beat 3 says \"Decide before it lands\" but gives no action to take today. Make the habit concrete, e.g. \"Set a $14 weekly transfer before the new pay hits.\" Beat 1 has no visual and is plain text, so give the cover a count or flip visual, e.g. \"$1,500 raise\" shown next to \"$750 yours\", so it reads sound-off in one second. The final beat then loops back to it."
+    ]
+  },
+  "scheduled_at": "2026-12-12T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 56",
+  "beats": [
+    {
+      "line": "Your raise feels tiny, but half of it is $750.",
+      "text": "Your raise feels tiny, but half of it is ==$750==",
+      "label": "not your fault",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "3% of $50,000 is $1,500 a year. About $29 a week.",
+      "text": "3% of $50,000 is ==$1,500==",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "A ==3%== raise",
+        "items": [
+          [
+            "Old pay a year",
+            "$50,000"
+          ],
+          [
+            "Raise at 3%",
+            "[+$1,500]"
+          ],
+          [
+            "Before tax, a week",
+            "[+$29]"
+          ]
+        ],
+        "total": [
+          "Raise a year",
+          "[+$1,500]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Decide before it lands. Half goes to savings.",
+      "text": "Half goes ==first==",
+      "label": "the habit",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$1,500== raise",
+        "items": [
+          [
+            "Future you",
+            "$750"
+          ],
+          [
+            "Left to spend",
+            "$750"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The raise is tiny. The $750 isn't.",
+      "text": "The ==$750== isn't tiny",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$750",
+        "label": "a year kept from a ==tiny== raise"
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Your raise feels tiny",
+  "cover_sub": "most people spend it",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.296
+  }
+}

@@ -55,3 +55,22 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 12.4s
+[autopilot] generate: 2026-12-12-1830-hook-the-job-market-got-shakier-a-1-000-r2 (reel, editor 6.6, hook #22 score 82, grade 2.4, gate FLAGGED 1)
+[autopilot] keeper: replaced 2026-12-12-1830-pay-yourself-50-on-payday-r1 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-12-1830-hook-the-job-market-got-shakier-a-1-000-r2
+[autopilot] keeper: 2026-12-12-2045-hook-the-job-market-got-shakier-a-1-000-r2 still weak after 2 tries (gate: Include at least one worked calculation with real example numbers (2+ numbers).); holding it and filling the slot from the bank
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 57/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Hook: "Your raise feels tiny, but half of it is $750" makes the viewer work out that $750 is half of a $1,500 raise before they feel anything. It also drops the not-your-fault line the brief promised, so the \'not your fault\' label on beat 1 has nothing behind it. Use the brief\'s honest version: "Your raise feels tiny because it is." Put the $750 on beat 2 or 3.', 'Beat 2 text "3% of $50,000 is $1,500" is a math-first beat, which the playbook says to avoid. Keep $50,000 and $1,500 on the receipt. Make the beat text a feeling plus one number, e.g. "$29 a week. You won\'t miss half." Or let $1,500 carry the beat and cut the 3%.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Hook: "Your raise feels tiny, but half of it is $750" makes the viewer work out that $750 is half of a $1,500 raise before they feel anything. It also drops the not-your-fault line the brief promised, so the \'not your fault\' label on beat 1 has nothing behind it. Use the brief\'s honest version: "Your raise feels tiny because it is." Put the $750 on beat 2 or 3.', 'Beat 2 text "3% of $50,000 is $1,500" is a math-first beat, which the playbook says to avoid. Keep $50,000 and $1,500 on the receipt. Make the beat text a feeling plus one number, e.g. "$29 a week. You won\'t miss half." Or let $1,500 carry the beat and cut the 3%.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Hook: "Your raise feels tiny, but half of it is $750" makes the viewer work out that $750 is half of a $1,500 raise before they feel anything. It also drops the not-your-fault line the brief promised, so the \'not your fault\' label on beat 1 has nothing behind it. Use the brief\'s honest version: "Your raise feels tiny because it is." Put the $750 on beat 2 or 3.', 'Beat 2 text "3% of $50,000 is $1,500" is a math-first beat, which the playbook says to avoid. Keep $50,000 and $1,500 on the receipt. Make the beat text a feeling plus one number, e.g. "$29 a week. You won\'t miss half." Or let $1,500 carry the beat and cut the 3%.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 17.3s
