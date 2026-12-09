@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-15",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Permission to spend less on gifts",
+  "angle": "Eight gifts at $25 is $200 against the $879 average (NerdWallet), so $679 you don't owe anyone: set the total first, then divide.",
+  "pillar": "guilt_free",
+  "score": 76,
+  "hook_formula": 20,
+  "hook": "You're allowed to spend ==less== on gifts.",
+  "style": "versus",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to spend ==less== on gifts.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "Cutting gift lists isn't the fix. A ==total== is.",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop picking gifts first. Pick the ==total==.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you gifts need a ==total==.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If gift season makes you ==dread== your card, watch this.",
+      "score": 62
+    }
+  ],
+  "caption": "You're allowed to spend less on gifts.\nThe average is $879 (NerdWallet). Eight gifts at $25 is $200, so that's $679 you don't owe anyone. Set the total first, then divide.\nWhat's your total?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 7,
+    "numbers": 6,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "The reel carries four numbers ($600, $200, $879, $25) and two different comparisons. $600 vs $200 is the split, then $879 vs $200 is the twist, and the $679 gap only shows up in the caption. Pick one contrast. Either cut $600 and make beat 2 'Same eight gifts. $75 each or $25 each.', or cut the $879 bars. Keeping $879 vs $200 matches the angle and is the bigger gap.",
+      "Beat 3 compares apples to oranges. 'The average is $879. Yours is $200.' sets a national average holiday spend (NerdWallet) against eight gifts. If the $879 covers more than gifts, the comparison overstates the gap. I can't verify the figure, so either name what it covers ('average holiday spend') or drop the 'you don't owe anyone' framing. Label the bar 'Average holiday spend (NerdWallet)' so it can't be read as the average for eight gifts.",
+      "'Nobody checks the tag.' is a good dry line, but it's a claim with no setup, and the twist beat spends its screen time on a statistic. Make the voice line the permission: 'Nobody checks the tag. They check the thought.' Or say plainly that $200 is still a real gift budget. That gives people something to tag a friend over.",
+      "Shareability is weak because no beat names who to send it to. In the caption, replace 'What's your total?' with a line that works as a send, or put a stance above it. For example: 'Send this to the friend who says gifts are the one place you don't count.' Use it only if the last few posts didn't have a send CTA.",
+      "The last beat's checklist has a flat item. 'Stop shopping' is vague and can read as a command to stop buying anything. Use 'Split it by names' and 'Cap it on payday', or end the voiceover on the rule: 'Total first. Then names.' The hook 'You're allowed to spend less on gifts' is solid and loops back with 'You're allowed.', but permission-to-spend-less posts are common. A sharper first line would be 'Gift season doesn't need a $879 budget.'"
+    ]
+  },
+  "scheduled_at": "2026-12-15T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 72",
+  "beats": [
+    {
+      "line": "You're allowed to spend less on gifts.",
+      "text": "You're allowed to spend ==less== on gifts.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "Same eight gifts. $600 or $200.",
+      "text": "Same eight gifts, ==two== totals",
+      "label": "the split",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "gifts first",
+          "value": "$600",
+          "note": "$75 each"
+        },
+        "right": {
+          "label": "total first",
+          "value": "$200",
+          "note": "$25 each"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "The average is $879. Yours is $200. Nobody checks the tag.",
+      "text": "==Nobody== checks the tag.",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Average vs ==yours==",
+        "items": [
+          [
+            "Average",
+            "$879"
+          ],
+          [
+            "Yours",
+            "$200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pick the total first. $200 over eight is $25. You're allowed.",
+      "text": "Pick the ==total== first.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "$200 / 8 = $25",
+        "items": [
+          "Pick the total",
+          "Divide by names",
+          "Stop shopping"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "You're allowed to spend ==less== on gifts.",
+  "cover_sub": "most people start backwards",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.592
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T20:30:00-05:00",
+    "status": "queued"
+  }
+}
