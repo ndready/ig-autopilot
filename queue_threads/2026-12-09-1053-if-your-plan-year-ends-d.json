@@ -22,8 +22,9 @@
     "rewritten": true
   },
   "style": "bridge",
-  "status": "queued",
-  "attempts": 0,
+  "status": "error",
+  "attempts": 1,
   "image": "queue/2026-12-09-1000-fsa-use-it-or-lose-it-check/slide_01.jpg",
-  "upgrade": "scroll-stop-2026-12-08"
+  "upgrade": "scroll-stop-2026-12-08",
+  "error": "me: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190)"
 }
