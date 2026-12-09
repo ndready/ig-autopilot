@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-13",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "versus",
+  "hook_formula": 12,
+  "topic": "Permission to enjoy money: the $15 your parents called a waste",
+  "angle": "Say you've got $85 left this week: $15 treat plus $70 saved is $1,050 in 15 weeks, so planned fun doesn't break the plan (hypothetical); action: open your bank app and set a $70 transfer. (rewrite: previous version was weak: old content standard (bar 2 < 3))",
+  "hook": "Your parents called a ==$15== treat a waste.",
+  "source": "reddit",
+  "variant": "r1",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "Your parents called a ==$15== treat a waste.",
+      "score": 90
+    },
+    {
+      "formula": 22,
+      "text": "Cutting all fun isn't the plan. ==Planned== fun is",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==$15== treat every week",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you fun can be ==in== the plan",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If treats make you feel ==guilty==, watch this",
+      "score": 66
+    }
+  ],
+  "caption": "Your parents called a $15 treat a waste.\nExample, not a promise: say you've got $85 left each week after bills. $15 is the treat, and $70 moves every Friday. That's $1,050 in 15 weeks, treats included.\nSend this to the friend who feels guilty over a $15 treat.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 8,
+    "numbers": 6,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 2 line has three numbers: \"You've got $85 left. $15 is fun, $70 gets saved.\" The on-screen text is fine at two. Cut the spoken line to \"$15 for fun. $70 saved. Same week.\" and keep $85 only in the label.",
+      "\"$1,050 by spring\" and the caption's \"15 weeks\" don't match. Put the math on screen as \"$70 x 15 weeks = $1,050\", which is the one line where math is the payoff. Or change the count label to \"in 15 weeks, treats included\" so the number is the same everywhere.",
+      "Stakes are modest: $1,050 is a one-off total after 15 weeks. Add a one-line yearly frame, such as \"$3,640 a year\" ($70 x 52), as the count number. Then it ties to the \"first $1,000\" promise and feels bigger.",
+      "The caption's \"Send this to the friend who feels guilty over a $15 treat\" is vague and close to the template the playbook retires. Make it specific: \"Send this to the friend whose parents say a $15 treat is a waste.\" Or swap in a stance people can argue with: \"Planned fun isn't a leak. Disagree?\" The caption also has no follow line. Add \"Follow for one money page a day.\"",
+      "The receipt beat ($6 coffee, $5 pastry, $4 fries) is the weakest visual. It repeats the hook and doesn't show the \"waste\" label flipping. Show the $15 stamped \"WASTE\" and then crossed out to \"PLANNED\" on beat 1 or 2. Also drop the bracket formatting in values like \"[-$6]\", which may render as literal brackets. The final CTA action \"Set $70 to move Fridays\" is good and specific."
+    ]
+  },
+  "scheduled_at": "2026-12-13T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 59",
+  "beats": [
+    {
+      "line": "Your parents called a $15 treat a waste.",
+      "text": "Your parents called a ==$15== treat a waste.",
+      "label": "the 'waste'",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$15== 'waste'",
+        "items": [
+          [
+            "Iced coffee",
+            "[-$6]"
+          ],
+          [
+            "Pastry",
+            "[-$5]"
+          ],
+          [
+            "Fries",
+            "[-$4]"
+          ]
+        ],
+        "total": [
+          "Treat",
+          "[-$15]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You've got $85 left. $15 is fun, $70 gets saved.",
+      "text": "$15 treat. $70 still saved.",
+      "label": "left after bills: $85",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "planned treat",
+          "value": "$15",
+          "note": "fun, on purpose"
+        },
+        "right": {
+          "label": "still saved",
+          "value": "$70",
+          "note": "same $85, plan holds"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $1,050 by spring. Treats included.",
+      "text": "$1,050 by spring",
+      "label": "the math, hypothetical",
+      "visual": {
+        "type": "count",
+        "number": "$1,050",
+        "label": "by spring, treats included"
+      },
+      "cta": false
+    },
+    {
+      "line": "Set $70 to move every Friday. The treat was never the waste.",
+      "text": "The treat was ==never== the waste",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this once",
+        "items": [
+          "Set $70 to move Fridays",
+          "Pick this week's treat"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your parents called $15 a waste",
+  "cover_sub": "and you still save",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.675
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T14:00:00-05:00",
+    "status": "queued"
+  }
+}
