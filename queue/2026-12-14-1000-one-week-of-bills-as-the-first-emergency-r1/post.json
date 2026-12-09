@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-14",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "checklist",
+  "hook_formula": 12,
+  "topic": "One week of bills as the first emergency fund goal",
+  "angle": "Say bills are $2,000 a month: one week is about $460, and $50 a week gets you there in about 10 weeks, one checklist step at a time. (rewrite: previous version was weak: design lint error)",
+  "hook": "Three months of bills sounds ==impossible==. Start with a week.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "Three months of bills sounds ==impossible==. Start with a week.",
+      "score": 88
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to start your emergency fund with ==one week==.",
+      "score": 84
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop chasing three months of bills. Try ==one week==.",
+      "score": 80
+    },
+    {
+      "formula": "22 Contrarian Flip (not-your-fault)",
+      "text": "Emergency funds feel ==impossible== because the goal is too big.",
+      "score": 78
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For anyone who ==skipped== saving because the goal felt huge.",
+      "score": 72
+    }
+  ],
+  "caption": "Three months of bills sounds impossible. Start with a week.\nIf your bills are $2,000 a month, one week is about $460. $50 a week gets you there in about 10 weeks.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.8,
+    "hook_words": 10,
+    "numbers": 28,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 8 (table 'One-week plan') only repeats $460, $50 and 10 weeks from slides 3, 5 and 6. Cut it, or turn it into the payoff: 'What $460 buys: a missed paycheck, covered for a week.' End on the feeling, not a recap.",
+      "Stakes are thin. $460 and $50 a week don't hit hard. Put one felt line on the big_number or payoff slide, e.g. 'One week covered means one bad week isn't a card balance.' Keep the $2,600-a-year total as the single big number, but label it clearly as what $50 a week becomes, not the goal.",
+      "'Times 12, divide by 52' is on slide 5 and again in checklist item 2, and it's the least friendly step. Replace the checklist item with 'Check your bills total' and give a shortcut on slide 5, e.g. 'Monthly bills / 4.3 = one week'. The checklist then carries different actions than the math slide.",
+      "Checklist item 'Tick a box weekly' is vague and has no box to tick. Write 'Move $50 every payday week' or 'Mark off week 1 of 10'. In the bars slide, 10 weeks at $50 is $500, not $460. Add a note like 'Week 10 passes $460' so the numbers match.",
+      "Talkability and the CTA are generic. The 'friend who says they can't save' CTA is fine, but add a save prompt ('Save this for payday'). Add a 3-word comment question to the caption such as 'What's your number?'. Make slide 2 bolder: 'Three months isn't a goal. It's a reason to quit.' Also check the renderer supports the templates step, big, versus and table. The skill list names bars, compare, math and big_number, so these may be what caused the earlier design lint error."
+    ]
+  },
+  "scheduled_at": "2026-12-14T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 64",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Three months of bills sounds ==impossible==. Start with a week.",
+      "sub": "One checklist. About 10 weeks.",
+      "kicker": "first emergency fund"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "It's not you. The goal is huge.",
+      "body": "Three months of bills looks like a mountain. One week is a hill."
+    },
+    {
+      "template": "big",
+      "number": "$460",
+      "title": "One week of bills, if you spend $2,000 a month",
+      "body": "Example numbers. Plug in yours."
+    },
+    {
+      "template": "versus",
+      "kicker": "which one do you start?",
+      "left": {
+        "label": "3 months",
+        "value": "$6,000",
+        "note": "a mountain, so you skip it"
+      },
+      "right": {
+        "label": "1 week",
+        "value": "$460",
+        "note": "a hill, so you start"
+      }
+    },
+    {
+      "template": "step",
+      "label": "step 1",
+      "title": "Find your one-week number",
+      "math": [
+        "Bills a month [-$2,000]",
+        "Times 12, divide by 52",
+        "= about $460 a week"
+      ]
+    },
+    {
+      "template": "bars",
+      "kicker": "step 2",
+      "title": "$50 a week ==adds up==",
+      "items": [
+        [
+          "4 weeks",
+          "$200"
+        ],
+        [
+          "10 weeks",
+          "$500"
+        ],
+        [
+          "1 year",
+          "$2,600"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "On payday",
+      "items": [
+        "Add up monthly bills",
+        "Times 12, divide by 52",
+        "Open a savings account",
+        "Set a $50 weekly transfer",
+        "Tick a box weekly"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "One-week plan",
+      "rows": [
+        [
+          "Bills a month",
+          "[-$2,000]"
+        ],
+        [
+          "One week",
+          "$460"
+        ],
+        [
+          "Weekly transfer",
+          "[+$50]"
+        ],
+        [
+          "Weeks to go",
+          "10"
+        ]
+      ],
+      "total": [
+        "A year",
+        "[+$2,600]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says they can't save",
+      "body": "One week of bills is a real first goal. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on starting an emergency fund with one week of bills. Example: $2,000 a month in bills is about $460 a week, and saving $50 a week reaches it in about 10 weeks, with a payday checklist and a summary table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 1 (cover)",
+      "msg": "hook has 11 words (max 10)"
+    },
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-14T12:00:00-05:00",
+    "status": "queued"
+  }
+}

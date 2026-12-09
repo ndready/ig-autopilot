@@ -146,3 +146,22 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 11.6s
+[autopilot] generate: 2026-12-14-0900-what-1-000-actually-covers-r1 (reel, editor 6.4, hook #20 score 82, grade 1.5, gate FLAGGED 1)
+[autopilot] keeper: replaced 2026-12-14-0900-what-1-000-actually-covers (old content standard (bar 1 < 3)) -> 2026-12-14-0900-what-1-000-actually-covers-r1
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-14 gate failed (1): ['Slides [8] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Slide 8 (table 'One-week plan') only repeats $460, $50 and 10 weeks from slides 3, 5 and 6. Cut it, or turn it into the payoff: 'What $460 buys: a missed paycheck, covered for a week.' End on the feeling, not a recap.", "Stakes are thin. $460 and $50 a week don't hit hard. Put one felt line on the big_number or payoff slide, e.g. 'One week covered means one bad week isn't a card balance.' Keep the $2,600-a-year total as the single big number, but label it clearly as what $50 a week becomes, not the goal."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.9 (best 7.1) -> rewrite: ["The hook works: a feeling first ('sounds impossible'), no math, 10 words. Keep it. The sub 'One checklist. About 10 weeks.' is flat. Cut it or use a tension line like 'a smaller goal you'll actually start'.", "Too many numbers compete: $6,000, $460, $50, 10 weeks, $500 and $2,600. The one number that matters is $460. Cut the $2,600 'what $50 a week becomes in a year' slide. It's a different idea (a yearly total) and it dilutes the payoff. Use a big_number slide of '$460' labelled 'one week of bills at $2,000 a month' instead."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 7.1) -> rewrite: ["Accuracy, timeline: the audience is paid monthly, so 'Move $200 on payday' reaches $460 on payday 3, which is three months. The carousel says three months is too big, then asks for three months to reach a week. Fix: use a weekly amount from the angle. Slide 6: 'Move $50 every week, automatically'. Slide 7 table rows: 'Week 4 [+$200]', 'Week 8 [+$400]', 'Week 10 [+$500]'. Caption: 'Put $50 a week away and you're past it in about 10 weeks.' (460 / 50 is about 9.2 weeks.)", "Accuracy, math: '$2,000 / 4.3' is about $465, not $460. Either write '$2,000 x 12 / 52 = about $460' or switch every slide to $465. Keep one number everywhere."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 1 (cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
