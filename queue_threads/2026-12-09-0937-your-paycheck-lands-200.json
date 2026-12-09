@@ -21,7 +21,8 @@
     ],
     "rewritten": true
   },
-  "status": "queued",
-  "attempts": 0,
-  "upgrade": "scroll-stop-2026-12-08"
+  "status": "error",
+  "attempts": 1,
+  "upgrade": "scroll-stop-2026-12-08",
+  "error": "me: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190)"
 }
