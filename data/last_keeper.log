@@ -112,3 +112,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 11.7s
+[autopilot] generate: 2026-12-13-1830-a-rent-hike-as-a-yearly-and-weekly-numbe-r1 (reel, editor 7, hook #22 score 86, grade 0.7, gate FLAGGED 1)
+[autopilot] keeper: replaced 2026-12-13-1830-a-rent-hike-as-a-yearly-and-weekly-numbe (old content standard (bar 2 < 3)) -> 2026-12-13-1830-a-rent-hike-as-a-yearly-and-weekly-numbe-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['Beat 3 is ambiguous. "At $1,500 a check, that\'s $3,000 a year" reads as if each check is $1,500 and the yearly total is $3,000. Rewrite: "Two extra $1,500 checks. That\'s $3,000 you didn\'t plan on." Keep "take-home" in the caption: "$1,500 take-home checks".', 'The opener "Paid every other Friday?" is a yes/no question. The playbook discourages those. It does name a specific person, so it mostly works, but a statement is safer: "If you\'re paid every other Friday, two checks are hiding." It also takes the reader\'s side better than "extra", which is loose. The money isn\'t extra, it\'s unplanned.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Beats 1 and 2 show the same idea twice (split 24 vs 2, then versus 26 vs 24). Merge them into one beat and use the saved seconds to reach the $3,000 payoff sooner. Beat 1 stays the hook. Beat 2 can become the 3-check-month calendar: 'Two months a year you get 3 checks.' That is the real surprise and it is not shown anywhere.", "Beat 1 line, 'two checks are hiding': the checks aren't hiding, you just never budgeted them. This reads as slightly clickbaity and is vague. Try 'If you're paid every other Friday, you get two bonus checks a year.' or keep 'hiding' but have the next beat say where they are."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 7) -> rewrite: ["Accuracy and clarity: the last beat, 'Every other Friday, $3,000 is already yours', is wrong. The $3,000 is two checks spread over a year, not something you get every other Friday. Replace it with 'Budget on 24 checks. Bank the 2 extra: $3,000 a year.' Make the on-screen rule 'Bills on 24 checks. Bank the 2.'", "The draft contradicts itself on 'bonus'. Beat 1 and the hook call the 2 checks a 'bonus', but the caption says 'shouldn't be a bonus'. The 2 extra checks aren't extra pay. Your yearly pay is the same as a monthly worker's, and the calendar just splits it differently. Fix the hook to something like 'Paid every other Friday? Two checks are ==already spoken for==.' or 'Two of your 26 checks ==aren't for bills==.' Keep the idea consistent from hook to caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.5s
+[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]

@@ -82,7 +82,7 @@
     ]
   },
   "scheduled_at": "2026-12-13T18:30:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 2,
@@ -196,5 +196,6 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-13T20:30:00-05:00",
     "status": "queued"
-  }
+  },
+  "cancelled_reason": "replaced (old content standard (bar 2 < 3))"
 }
