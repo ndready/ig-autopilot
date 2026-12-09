@@ -128,3 +128,21 @@
 [autopilot] voice: 4 lines, 15.5s
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] generate: 2026-12-13-1830-biweekly-pay-has-2-extra-checks-r1 (reel, editor 7, hook #10 score 84, grade 0.4, gate pass)
+[autopilot] keeper: replaced 2026-12-13-1830-biweekly-pay-has-2-extra-checks (old content standard (bar 1 < 3)) -> 2026-12-13-1830-biweekly-pay-has-2-extra-checks-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-14 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 58/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-14 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 1 has visual null, so the hook is plain text on screen. Give it a visual that shows the idea, like a versus or split of '$1,000' against '12 days', or a big '12 days' count. The cover is where a sound-off viewer decides.", "Beats 2 and 4 are both 'count' visuals. Vary them. Make beat 2 a receipt or bar showing 30 days with 12 filled in, and keep beat 4 as the one big-number payoff."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ['Hook: \'"$1,000 is plenty." It\'s 12 days of bills.\' has no $2,500 anchor, so \'12 days\' lands as a riddle. It also quotes a line few people in this audience say. Try a feeling-first version that names the reader\'s scene: \'Saved $1,000? Cute. That\'s 12 days of rent and bills.\' Or use your own formula 20 line, \'You\'re allowed to feel ==proud== of $1,000.\', as the opener and let 12 days be the turn.', "The tone drifts against the account promise ('Save your first $1,000'). 'A start, not plenty' and the caption's 'Not your fault it feels small' contradict each other and deflate the reader. Rewrite the last beat as 'Twelve days is the first real target. Hit it, then stack more.' Keep the number and drop the downer."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ['Keep "You\'re allowed to feel ==proud== of $1,000." as the cover. It\'s a feeling plus one number, readable in a second with no math. Drop the brief hook ("Only $1,000? It covers 12 days of $2,500-a-month bills."), which has 3 numbers and needs math. Also drop "Saved $1,000? Cute.", which is condescending and not calm-older-sibling.', 'The ending doesn\'t loop back to the hook. The reel opens with pride, then lands on a deflating number, then ends flat on "12 days is the first target". Make the last beat resolve the feeling, for example line: "Proud is fair. Twelve days is just the first step." text: "Proud, and ==12 days== in." That gives the viewer permission and the number together.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 11.6s

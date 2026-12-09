@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-14",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "countup",
+  "hook_formula": 20,
+  "topic": "What $1,000 actually covers",
+  "angle": "Say essentials are $2,500 a month: $1,000 / $2,500 x 30 = 12 days of breathing room, the first target worth hitting. (rewrite: previous version was weak: old content standard (bar 1 < 3))",
+  "hook": "You're allowed to feel ==proud== of $1,000.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to feel ==proud== of $1,000.",
+      "score": 82
+    },
+    {
+      "formula": 10,
+      "text": "Saved $1,000? Cute. That's ==12 days== of bills.",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $1,000.\" It covers ==12 days== of bills.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $1,000 is ==12 days== of bills.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "$1,000 isn't a ==cushion== yet. It's 12 days.",
+      "score": 68
+    }
+  ],
+  "caption": "Proud of your first $1,000? Good. Here's what it buys you.\nIf your bills are $2,500 a month, that's $83 a day, so $1,000 covers 12 days. That's the first real target. Three months of bills is $7,500.\nThe rule: savings ÷ (bills ÷ 30) = days covered.\nSend this to the friend who says it's only $1,000.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 7,
+    "numbers": 0,
+    "humanizer": 69,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Keep \"You're allowed to feel ==proud== of $1,000.\" as the cover. It's a feeling plus one number, readable in a second with no math. Drop the brief hook (\"Only $1,000? It covers 12 days of $2,500-a-month bills.\"), which has 3 numbers and needs math. Also drop \"Saved $1,000? Cute.\", which is condescending and not calm-older-sibling.",
+      "The ending doesn't loop back to the hook. The reel opens with pride, then lands on a deflating number, then ends flat on \"12 days is the first target\". Make the last beat resolve the feeling, for example line: \"Proud is fair. Twelve days is just the first step.\" text: \"Proud, and ==12 days== in.\" That gives the viewer permission and the number together.",
+      "Beat 2's bars don't show the point. The title says $83 a day, but the bars compare $2,500 with $1,000, so the daily figure never appears in the bars. Either make the bars $1,000 (savings) vs $2,500 (a month of bills) with the title \"Your $1,000 vs one month of bills\", and move the $83 into the voice only, or drop the $83 entirely. Beat 2's on-screen text also carries two numbers (\"$2,500 a month = $83 a day\"). Cut it to \"Bills: ==$83== a day\".",
+      "Nothing here is doable today. \"Hit it, then stack more\" is vague, and the last beat should hold the rule or the action. Replace it with: line \"Divide your monthly bills by 30. Then divide your savings by that.\" text \"Savings ÷ daily bills = ==days==\". That's the saveable formula. The caption already has it, so put it on screen too.",
+      "The caption CTA doesn't fit. \"Send this to the friend who says it's only $1,000\" conflicts with the proud tone and reuses the overused 'Send this to the friend who...' template. Try a 3-word comment prompt instead: \"How many days do you have?\" It's easy to answer and invites replies. Also trim \"Three months of bills is $7,500\" from the caption. It's a second goal that blurs the one idea and edges toward advice.",
+      "Visuals: beats 1 and 4 have no visual and are just text cards, so the sound-off viewer gets only 2 real visuals out of 4. Give beat 1 a count-up from $0 to $1,000 (this is a countup style). Give beat 4 a simple days meter or a checklist: \"12 days ✓ / 30 days / 90 days\". Show the number changing when the voice says it."
+    ]
+  },
+  "scheduled_at": "2026-12-14T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 63",
+  "beats": [
+    {
+      "line": "You're allowed to feel proud of your first thousand.",
+      "text": "You're allowed to feel ==proud== of $1,000.",
+      "label": "you earned it",
+      "cta": false
+    },
+    {
+      "line": "Bills run twenty-five hundred a month. That's eighty-three a day.",
+      "text": "$2,500 a month = ==$83== a day",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "$2,500 a month is ==$83== a day",
+        "items": [
+          [
+            "A month of bills",
+            "$2,500"
+          ],
+          [
+            "Your savings",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Your thousand covers twelve days.",
+      "text": "$1,000 = ==12 days== of bills",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "12 days",
+        "label": "of bills from ==$1,000=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Twelve days is the first real target. Hit it, then stack more.",
+      "text": "12 days is the ==first target==",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "You're allowed to feel ==proud== of $1,000.",
+  "cover_sub": "then do the math",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.643
+  }
+}
