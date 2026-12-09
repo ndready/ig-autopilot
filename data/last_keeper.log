@@ -226,3 +226,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 14.7s
+[autopilot] generate: 2026-12-15-1830-hook-most-people-who-use-bnpl-have-paid-r3 (reel, editor 6.8, hook #12 score 78, grade 0.3, gate pass)
+[autopilot] keeper: replaced 2026-12-15-1830-the-yearly-bills-that-ambush-you-cost-16-r2 (old content standard (bar 2 < 3)) -> 2026-12-15-1830-hook-most-people-who-use-bnpl-have-paid-r3
+[autopilot] llm[plan] ok
+[autopilot] plan: 3 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The $600 rent jump is a strawman. Most ordinary-salary readers haven't had a $600 a month hike, and the lunch is the only thing they control, so the comparison can feel like a dodge. Use a smaller, believable line such as a $150 rent rise ($1,800 a year) or a $90 car insurance bill. Or reframe the contrast as 'lunch $1,456 vs your rent $14,400' so every viewer already owns the big number.", "Beat 4's 'Find your biggest yearly line' is the weakest line, and it's vague. Write a concrete action: 'Multiply your 3 biggest bills by 12.' Or give a rule: 'Check the yearly total before you feel guilty.' Reel 4's visual should be a checklist or a 'x12' flip, not plain text."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The math is right ($28 x 52 = $1,456, $1,200 x 12 = $14,400, and the receipt adds to $28), but the draft drops the brief's rent jump. 'Lunch vs rent' is obvious, since nobody thinks lunch costs more than rent. Use the $600 rent rise. Beat 2 could read '$1,456 lunch vs $7,200 rent jump', which is a real surprise and a fresher angle. Make the bars those two numbers.", "Beat 4 line 'Aim the guilt at the rent, not lunch' and the checklist item 'Guilt goes to the biggest' contradict the brand. Our audience's pain is guilt, and the voice never shames. Rent is also not something most people can cut tonight. Rewrite to 'Find your biggest yearly line first. Then decide what's worth fighting.' Checklist item 3 could be 'Start with the biggest one'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.3 (best 7.3) -> rewrite: ["Beat 4 adds a third idea: 'Delivery is $364.' The post is about finding your biggest yearly line. Delivery turns it back into a small-leak lesson and brings in a third number. Cut it from the line, the checklist and the caption. Replace it with a loop back to the hook, e.g. 'Lunch isn't the leak. Find the $7,200 line.'", "Checklist item 'Delivery and tip: $364 a year' is a stat, not an action. Replace it with 'Lunch x 52, rent x 12' or 'Circle the biggest number'. Keep 'Multiply each bill by 12', but add that weekly spending is x52. Otherwise the lunch can't be compared with rent."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.9s

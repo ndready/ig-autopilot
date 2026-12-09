@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-15",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "A $28 weekly lunch vs a rent jump, as yearly numbers",
+  "angle": "Example: a $28 lunch a week is $1,456 a year, while a $600 rent rise is $7,200 a year, so find your biggest yearly line before you feel guilty about the small ones.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "Your $28 lunch isn't why you're ==broke==.",
+  "style": "showdown",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your $28 lunch isn't why you're ==broke==.",
+      "score": 84
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==buy lunch==.",
+      "score": 72
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"It's the little lunches.\" ==Check the yearly math.==",
+      "score": 66
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you feel ==guilty== about lunch, watch this.",
+      "score": 70
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone who feels ==guilty== about lunch.",
+      "score": 68
+    }
+  ],
+  "caption": "Your $28 lunch isn't why you're broke.\nExample: $28 a week is $1,456 a year. If rent jumps $600 a month, that's $7,200 a year. Guilt about lunch is the wrong bill to worry about.\nSend this to the friend who feels guilty about every lunch.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.6,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Beats 3 and 4 say the same thing. 'Guilt about lunch is the wrong bill to worry about' and 'Lunch isn't the leak. Find the $7,200 line.' both repeat the hook. Cut the flip beat, or replace it with a new turn such as 'Rent is a yearly bill you pay monthly.' Then the reel is a tighter 3-4 beats and fits 10-18 seconds.",
+      "Beat 3 line 'Guilt about lunch is the wrong bill to worry about' is clunky, because you don't worry about a bill. It also moves from taking the reader's side to a mild lecture. Write: 'Lunch isn't what's draining you. Say it out loud.' Or better, give permission: 'You can keep the lunch.'",
+      "The $600 rent jump is hypothetical and large for an ordinary salary, so some viewers will think 'that's not me'. Label it on screen as 'If rent jumps $600' (the bars title does this). Or use a $200 jump, which is $2,400 a year, so the gap is still clear and more believable. Keep the on-screen label the same as the voiceover so the number doesn't change between hook, body and caption.",
+      "The caption closes with 'Send this to the friend who feels guilty about every lunch.' This is the exact template the playbook says reads like a bot. Swap for a stance people can argue with, or a 3-word question: 'What's your biggest yearly bill?' Also drop the stiff 'Example:' prefix, and don't open the caption by repeating the hook word for word.",
+      "The action is a little vague for tonight. 'Circle the biggest number' works, but make it concrete: 'Rent x 12. Circle it.' The checklist tick-boxes also stack three steps. Reduce to two items so the save line is one rule: 'Check the yearly number before the guilt.'"
+    ]
+  },
+  "scheduled_at": "2026-12-15T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 71",
+  "beats": [
+    {
+      "line": "Your $28 lunch isn't why you're broke.",
+      "text": "Your $28 lunch isn't why you're ==broke==.",
+      "label": "the guilt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$28== weekly lunch",
+        "items": [
+          [
+            "Bowl",
+            "[-$20]"
+          ],
+          [
+            "Drink",
+            "[-$4]"
+          ],
+          [
+            "Tip",
+            "[-$4]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$28]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Lunch is $1,456 a year. A $600 rent jump is $7,200.",
+      "text": "$1,456 vs ==$7,200== a year",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "If rent jumps ==$600== a month",
+        "items": [
+          [
+            "Lunch, $28 a week",
+            "$1,456"
+          ],
+          [
+            "Rent jump, $600 a month",
+            "$7,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Guilt about lunch is the wrong bill to worry about.",
+      "text": "Wrong bill to ==worry== about",
+      "label": "hot take",
+      "visual": {
+        "type": "flip",
+        "myth": "Lunch is the bill to worry about",
+        "fact": "The ==$7,200== line is the one that matters",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Lunch isn't the leak. Find the $7,200 line.",
+      "text": "Find the ==$7,200== line",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Weekly spending x 52",
+          "Monthly bills x 12",
+          "Circle the biggest number"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "Your $28 lunch isn't why you're ==broke==",
+  "cover_sub": "the bigger line is hiding",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.869
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T14:00:00-05:00",
+    "status": "queued"
+  }
+}
