@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-15",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": 22,
+  "topic": "Hook: 'Four payments of $50 is not a small purchase.' Receipt-check re",
+  "angle": "Example: three $200 gifts, each split into four $50 payments, bought the same day. The first $150 hits at checkout, then $150 every two weeks for the next 4 weeks, so $600 leaves your account in about six weeks. The payoff line is '3 x $200 = $600 out, not $50 out.' Cite the source's $200 gift as four $50 payments, with the last about six weeks after purchase. | lead with: Three $200 gifts in four payments: $600 out in six weeks | lead with: Three $200 gifts in four payments: $600 out in six weeks",
+  "hook": "Four payments of $50 is ==not== a small purchase",
+  "source": "daily-scan",
+  "why_now": "Adobe forecasts a record $21.3B of BNPL holiday spending in Nov-Dec 2026, up 6.6%. Cyber Monday BNPL spend hit about $1.1B. USA Today and Inc. ran BNPL debt-trap pieces on Dec 6-7.",
+  "variant": "r3",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Four payments of $50 is ==not== a small purchase",
+      "score": 86
+    },
+    {
+      "formula": "6 The Receipt",
+      "text": "Three $200 gifts. ==$600== out in six weeks",
+      "score": 76
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you 'only $50' comes ==four times==",
+      "score": 70
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to say no to ==only $50==",
+      "score": 68
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you split gifts in four, ==watch this==",
+      "score": 64
+    }
+  ],
+  "caption": "'Only $50' shows up four times.\nThree $200 gifts in pay in four is $150 at checkout, then $150 every two weeks. That's $600 out in six weeks.\nSend this to the friend who says 'it's only $50'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 9,
+    "numbers": 8,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy and consistency: the payoff line '3 x $200 = $600 out, not $50 out' uses the wrong comparison. Your receipt shows $150 due today, and beat 3 says 'Feels like $150.' Change the payoff to '3 x $200 = $600 out, not $150 out' so one number anchors the whole reel. Also keep the brief's 'next 4 weeks' wording out of the copy, because the last payment lands at week 6.",
+      "Beat 4 line 'Only $50 is how $600 leaves. Add up your open plans today.' is clunky as spoken audio. Rewrite it as 'It's never 'only $50.' It's $600 over six weeks.' Then give a concrete action: 'List every open payment plan before payday.' Keep the on-screen text as the rule to remember, e.g. ''Only $50' is how $600 leaves'.",
+      "Beat 3 'the twist' implies a hidden cost, but $600 is just the normal price of three gifts. Add a plain clause so nobody thinks there are fees: 'Same $600 price. It just leaves in pieces.' This keeps the reel honest and gives it a calmer older-sibling tone.",
+      "The hook is clear, but it lectures. Make it take the reader's side before the contrast, e.g. 'Pay in four makes $200 feel like $50.' That is a feeling first, then one number. Or keep the current hook and make beat 2 funnier and drier, e.g. 'Three gifts, one cart, zero panic. For now.' There is currently no humour anywhere.",
+      "Visuals: the last beat has no visual, so a sound-off viewer gets a text wall at the key moment. Add a split or checklist showing 'Plan 1, Plan 2, Plan 3' with a due date each, or loop back to the receipt with the total stamped '$600'. In the receipt, put '$200' on each line item (e.g. 'Gift 1, $200, 1 of 4') so the 'four payments of $50' contrast reads in 1 second without math.",
+      "Caption: 'Send this to the friend who says it's only $50' is fine here, but use it only if the last reel didn't end the same way. Consider a 3-word comment question instead: 'How many plans open?' It invites replies, and replies are our weakest metric."
+    ]
+  },
+  "scheduled_at": "2026-12-15T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 69",
+  "beats": [
+    {
+      "line": "Four payments of $50 is not a small purchase.",
+      "text": "Four payments of $50 is ==not== small",
+      "label": "pay in four",
+      "visual": {
+        "type": "receipt",
+        "title": "Three $200 gifts, ==one== cart",
+        "items": [
+          [
+            "Gift 1, payment 1 of 4",
+            "[-$50]"
+          ],
+          [
+            "Gift 2, payment 1 of 4",
+            "[-$50]"
+          ],
+          [
+            "Gift 3, payment 1 of 4",
+            "[-$50]"
+          ]
+        ],
+        "total": [
+          "Due today",
+          "[-$150]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Three $200 gifts, each only $50. Then $150 every two weeks.",
+      "text": "$150 more every two weeks",
+      "label": "the turn",
+      "visual": {
+        "type": "growth",
+        "title": "Total ==out== of your account",
+        "items": [
+          [
+            "Now",
+            "$150"
+          ],
+          [
+            "Wk 2",
+            "$300"
+          ],
+          [
+            "Wk 4",
+            "$450"
+          ],
+          [
+            "Wk 6",
+            "$600"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Feels like $150. It's $600.",
+      "text": "Feels like $150. It's $600.",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$600",
+        "label": "3 x $200 = ==$600== out, not $50 out"
+      },
+      "cta": false
+    },
+    {
+      "line": "Only $50 is how $600 leaves. Add up your open plans today.",
+      "text": "'Only $50' is how ==$600== leaves",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Four payments of $50 is ==not== small",
+  "cover_sub": "it's never just $50",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.32
+  }
+}
