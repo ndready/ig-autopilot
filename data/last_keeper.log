@@ -195,3 +195,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.3s
+[autopilot] generate: 2026-12-15-0900-hook-four-payments-of-50-is-not-a-small-r3 (reel, editor 6.6, hook #22 score 86, grade 1.5, gate pass)
+[autopilot] keeper: replaced 2026-12-15-0900-the-fed-meets-dec-8-9-and-a-rate-hike-is-r2 (old content standard (bar 2 < 3)) -> 2026-12-15-0900-hook-four-payments-of-50-is-not-a-small-r3
+[autopilot] keeper: 2026-12-15-1000-split-a-400-holiday-budget-in-4-lines-on-r2 still weak after 2 tries (editor 6.9 < 7.0); holding it and filling the slot from the bank
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Timing check: the brief says the Fed decision is Wed Dec 9, but this post is dated Dec 15. 'The Fed hike isn't your problem' and 'dreading the Fed news' will read as stale, or as if the hike hasn't happened. Either move the post to Dec 8-9 or reword it as past tense: 'The Fed raised rates. Your card's rate was already the problem.' Do the same in the CTA.", "Cover: 'The Fed hike isn't your problem. Your card's rate is.' has no number and leans on jargon ('rate'). A tired thumb isn't thinking about the Fed. Use the contrast already in your own hook list: 'Your card costs $1,118 a year. The Fed hike? $12.' Cut 'statement', since a statement doesn't cost anything. That's a clean A-vs-B with 2 numbers. Swap the sub 'Example: a $5,000 card balance' for a tension line like 'on a $5,000 balance'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.6) -> rewrite: ["Accuracy, timing: the slide says 'Prime went from 7.00% to 7.25%' as settled fact. The brief only says the hike was 'widely expected', and the decision date (Dec 9) is before the post date (Dec 15). Confirm the actual outcome before publishing. If it happened, write 'Prime is now 7.25%'. If it didn't, rewrite the whole angle around 'if the Fed hikes'. Don't ship a past-tense claim you haven't checked.", "Accuracy, rounding: $5,000 x 0.25% is $12.50, and the brief says about $12. The draft says '$13' everywhere. Pick one and keep it consistent: either '$12.50' on the math slide and 'about $13' on the cover, or '$12' throughout. Also call the $1,118 'about' once (on the 'big' slide), since card interest compounds daily and the simple figure understates it a little."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.6) -> rewrite: ["Cover: 'You're not bad with money. Your card's interest is.' takes the reader's side, but it has no number, the sentence ends on a limp 'is', and it never says what the post is about. The versus slide ($1,118 vs $13) is the real hook and it's buried on slide 3. Try 'Your card costs $1,118 a year. The hike? $13.' or 'The Fed hike isn't costing you. Your card's rate is.' Cut the sub 'the rate that matters isn't in the news' to 3-5 tension words, such as 'check your APR tonight'.", "Timing is wrong. The brief says the Fed decision was Dec 9 and this posts Dec 15. 'A quarter-point rate hike would add about $13' (caption) and 'the news moves one number' read as if the hike is still coming. Change to 'The hike added about $13 a year' or 'the quarter-point hike adds', and drop any wording that implies it's pending. Also say 'simple interest' somewhere, since real cards compound and the true cost is a bit higher."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

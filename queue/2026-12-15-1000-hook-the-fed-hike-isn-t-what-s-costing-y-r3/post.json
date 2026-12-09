@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-15",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook_formula": 22,
+  "topic": "Hook: 'The Fed hike isn't what's costing you. Your card's rate already",
+  "angle": "Example $5,000 card balance. At the 22.36% average card APR, simple interest is about $1,118 a year. A quarter-point hike adds about $12 a year ($25 per $10,000, halved). So '$1,118 vs $12' makes the hike look small next to the rate you're already paying. Prime is 7.00% today and would be 7.25% after the hike. | lead with: $1,118 a year in card interest vs $12 from the hike | lead with: $1,118 a year in card interest vs $12 from the hike",
+  "hook": "The Fed hike isn't your problem. Your card's ==rate== is.",
+  "source": "daily-scan",
+  "why_now": "The Fed decision is Wednesday Dec 9 at 2 p.m. ET and is widely expected to be a quarter-point hike to 4.00%-4.25%. Cards tend to reprice within one or two billing cycles. Coverage is heavy on Dec 7.",
+  "variant": "r3",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "The Fed hike isn't your problem. Your card's ==rate== is.",
+      "score": 88
+    },
+    {
+      "formula": "Permission / not your fault",
+      "text": "You're not bad with money. Your card's ==rate== is.",
+      "score": 74
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your card statement costs ==$1,118== a year. The hike? $12.",
+      "score": 71
+    },
+    {
+      "formula": "Nobody Tells You (#3)",
+      "text": "Nobody tells you which ==rate== actually hurts.",
+      "score": 66
+    },
+    {
+      "formula": "Head To Head (#17)",
+      "text": "$1,118 vs $12: the ==Fed== isn't your big bill.",
+      "score": 62
+    }
+  ],
+  "caption": "The Fed hike isn't your problem. Your card's rate is.\nOn a $5,000 balance at 22.36% APR, that's about $1,118 a year in interest. A quarter-point hike adds about $12.\nSend this to whoever's dreading the Fed news.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.9,
+    "hook_words": 10,
+    "numbers": 28,
+    "humanizer": 93,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Timing check: the brief says the Fed decision is Wed Dec 9, but this post is dated Dec 15. 'The Fed hike isn't your problem' and 'dreading the Fed news' will read as stale, or as if the hike hasn't happened. Either move the post to Dec 8-9 or reword it as past tense: 'The Fed raised rates. Your card's rate was already the problem.' Do the same in the CTA.",
+      "Cover: 'The Fed hike isn't your problem. Your card's rate is.' has no number and leans on jargon ('rate'). A tired thumb isn't thinking about the Fed. Use the contrast already in your own hook list: 'Your card costs $1,118 a year. The Fed hike? $12.' Cut 'statement', since a statement doesn't cost anything. That's a clean A-vs-B with 2 numbers. Swap the sub 'Example: a $5,000 card balance' for a tension line like 'on a $5,000 balance'.",
+      "Redundancy and focus: $1,118 vs $12 appears on the big slide, the versus slide, the table and the caption. The bars slide ($2,500 and $1,000 balances) adds a second idea, 'balance moves the bill'. Cut the bars slide and the table, or fold the table into one 'math' slide. Keep one idea: the rate you already pay dwarfs the hike. 6 or 7 slides will hold better than 9. Also drop '$93 a month' from the big slide, since it's a third number.",
+      "Accuracy: $5,000 x 0.25% is $12.50, so write 'about $12.50' or 'about $13', not '$12'. The $1,118 figure assumes the balance stays flat and is only simple interest. Add 'if you carry the full $5,000 all year' to the big slide or the table so nobody reads it as a guarantee. The 'Your card follows it up' line should say 'most cards reprice within a cycle or two', as the brief does.",
+      "Action and CTA: the checklist has 4 generic items, and 'Pause new swipes for now' comes close to advice. Cut it to one clear action: 'Find your APR on the statement tonight', which is the one thing that makes the example personal. Make the CTA name the person ('Send this to the friend who says the rate hike is what's killing them') and add the 'Follow for one money page a day' line to the caption. The 'Send this to' opener is a template the playbook warns about."
+    ]
+  },
+  "scheduled_at": "2026-12-15T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 70",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "The Fed hike isn't your problem. Your card's ==rate== is.",
+      "sub": "Example: a $5,000 card balance",
+      "kicker": "card math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Headlines scare you. Your statement ==already== did.",
+      "body": "Most cards follow the prime rate, so a hike nudges yours up a little. The big part is already there."
+    },
+    {
+      "template": "big",
+      "kicker": "example",
+      "number": "$1,118",
+      "title": "a year in card interest on $5,000 at 22.36% APR",
+      "body": "That's about $93 a month."
+    },
+    {
+      "template": "versus",
+      "title": "Same $5,000, two numbers",
+      "left": {
+        "label": "your card now",
+        "value": "$1,118",
+        "note": "a year at 22.36% APR"
+      },
+      "right": {
+        "label": "the Fed hike",
+        "value": "$12",
+        "note": "extra a year on $5,000"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "A quarter point is ==small== money",
+      "body": "Prime goes from 7.00% to 7.25%. Your card follows it up.",
+      "math": [
+        "$5,000 x 0.25%",
+        "= about [-$12] a year"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Your ==balance== moves the bill",
+      "items": [
+        [
+          "$5,000 balance",
+          "$1,118"
+        ],
+        [
+          "$2,500 balance",
+          "$559"
+        ],
+        [
+          "$1,000 balance",
+          "$224"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "What you ==can== move",
+      "items": [
+        "Find your APR on the statement",
+        "Pay more than the minimum",
+        "Schedule the extra for payday",
+        "Pause new swipes for now"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "$5,000 card, one year (example)",
+      "rows": [
+        [
+          "Interest on $5,000 a year",
+          "[-$1,118]"
+        ],
+        [
+          "Quarter-point hike adds",
+          "[-$12]"
+        ],
+        [
+          "Interest on $2,500 a year",
+          "[-$559]"
+        ]
+      ],
+      "total": [
+        "Halving the balance saves",
+        "[+$559]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever's dreading the Fed news",
+      "body": "Your balance moves your bill more than the headline does. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel comparing $1,118 a year in interest on a $5,000 card balance at 22.36% APR with about $12 extra from a quarter-point Fed hike, then showing how a smaller balance cuts the bill, with a checklist and a screenshot table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 2 (step)",
+      "msg": "slide has 27 words (max 25)"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T12:00:00-05:00",
+    "status": "queued"
+  }
+}
