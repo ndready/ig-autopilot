@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-15",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "quiz",
+  "hook_formula": 12,
+  "topic": "Hook: 'Most people who use BNPL have paid one late.' A 'guess the numb",
+  "angle": "Quiz options: 34%, 47%, 61%. The answer is 47% in the LendingTree survey (March 2026). The why: 63% have held more than one BNPL loan at once, and 25% have had three or more. Takeaway is a feeling first (it's the setup, not you), then one habit: put every payment date on one page. | lead with: 47% of BNPL users paid late; 63% held two loans at once | lead with: 47% of BNPL users paid late; 63% held two loans at once",
+  "hook": "\"I'd never pay BNPL late.\" ==Nearly half== did.",
+  "source": "daily-scan",
+  "why_now": "The USA Today BNPL debt-trap story went out Dec 7 and was rewritten by other outlets the same day. The late-payment share rose from 34% in 2024 to 41% in 2025 and 47% in 2026.",
+  "variant": "r3",
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"I'd never pay BNPL late.\" ==Nearly half== did.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "Paying BNPL late doesn't make you ==bad== with money.",
+      "score": 74
+    },
+    {
+      "formula": 23,
+      "text": "==47%== of BNPL users paid late at least once.",
+      "score": 70
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone with ==3== BNPL due dates.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you how easy BNPL is to ==miss==.",
+      "score": 64
+    }
+  ],
+  "caption": "I'd never pay BNPL late. Nearly half did.\n47% of BNPL users have paid at least one late, and 63% have held more than one loan at once (LendingTree survey, March 2026). It's easy to miss with three apps and three due dates. Every date on one page helps.\nHow many loans open?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.3,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 66,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The hook gives away the quiz answer. 'Nearly half did.' is followed by 'Guess: 34, 47 or 61?', so the guess has no tension and 47% looks obvious. Make the hook the belief and hold back the number: '\"I'd never pay BNPL late.\" Most people say that.' Then let the quiz and bars reveal 47%.",
+      "The quiz beat text 'Guess: 34, 47 or 61?' is a chain of three bare numbers, and the % sign is missing. Write 'Guess the late %' and let the quiz visual show the three options as cards with %. Keep the on-screen text to one idea.",
+      "The brief promises a feeling first ('it's the setup, not you'), but the draft never says it. The last beat jumps to a task. Add a take-your-side line, e.g. 'Three apps, three dates. That's the setup, not you.' Use it on the final beat and in the caption. Without it the reel is correct but bland, and it gives viewers little to reply to.",
+      "The final beat's spoken line is too long: 'Three apps, three due dates, $25 each. Easy to miss. Every date on one page.' The '$25 each' example appears nowhere on screen. Cut it to 'Three apps, three dates. Put them on one page.' The checklist visual can carry the 'List every app' steps.",
+      "Shareability is weak because nothing names who to send it to. The caption ends on 'How many loans open?', which is fine for comments, but add a send line for this reel, since a send CTA is only used every other post: 'Send to the friend with Klarna and Afterpay.' Also make the caption's 'Every date on one page helps.' firmer: 'Rule: every BNPL date on one page.' That gives people something to save.",
+      "Accuracy is fine, but the 'Mar 2026' source is on the bars slide only. The hook claim should carry it too. Keep 'nearly half' only if it appears after the reveal, and say '47% of BNPL users in a LendingTree survey' once in the caption. Keep the 25% with three or more loans out of the reel to hold to one number, or use it as the single stakes line instead of 63%."
+    ]
+  },
+  "scheduled_at": "2026-12-15T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 71",
+  "beats": [
+    {
+      "line": "I'd never pay BNPL late. Nearly half did.",
+      "text": "\"I'd never pay BNPL late.\" ==Nearly half== did.",
+      "label": "be honest",
+      "cta": false
+    },
+    {
+      "line": "Guess: how many paid late?",
+      "text": "Guess: 34, 47 or 61?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "BNPL users with at least one late payment?",
+        "options": [
+          "34%",
+          "47%",
+          "61%"
+        ],
+        "answer": "47%"
+      },
+      "cta": false
+    },
+    {
+      "line": "47% paid late. 63% held two loans at once.",
+      "text": "==47%== paid late, 63% held 2+",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "LendingTree survey, Mar 2026",
+        "items": [
+          [
+            "Paid late at least once",
+            "47%"
+          ],
+          [
+            "Held 2+ loans at once",
+            "63%"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Three apps, three due dates, $25 each. Easy to miss. Every date on one page.",
+      "text": "Every date on ==one page==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Tonight",
+        "items": [
+          "List every BNPL app",
+          "Copy each due date",
+          "Put them on one page"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "\"I'd never pay ==BNPL== late.\"",
+  "cover_sub": "most guess wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.651
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-15T20:30:00-05:00",
+    "status": "queued"
+  }
+}

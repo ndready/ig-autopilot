@@ -211,3 +211,18 @@
 [autopilot] generate: editor 6.5 (best 6.6) -> rewrite: ["Cover: 'You're not bad with money. Your card's interest is.' takes the reader's side, but it has no number, the sentence ends on a limp 'is', and it never says what the post is about. The versus slide ($1,118 vs $13) is the real hook and it's buried on slide 3. Try 'Your card costs $1,118 a year. The hike? $13.' or 'The Fed hike isn't costing you. Your card's rate is.' Cut the sub 'the rate that matters isn't in the news' to 3-5 tension words, such as 'check your APR tonight'.", "Timing is wrong. The brief says the Fed decision was Dec 9 and this posts Dec 15. 'A quarter-point rate hike would add about $13' (caption) and 'the news moves one number' read as if the hike is still coming. Change to 'The hike added about $13 a year' or 'the quarter-point hike adds', and drop any wording that implies it's pending. Also say 'simple interest' somewhere, since real cards compound and the true cost is a bit higher."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-15-1000-hook-the-fed-hike-isn-t-what-s-costing-y-r3 (carousel, editor 6.6, hook #22 score 88, grade 3.9, gate pass)
+[autopilot] keeper: replaced 2026-12-15-1000-split-a-400-holiday-budget-in-4-lines-on-r2 (editor 6.9 < 7.0) -> 2026-12-15-1000-hook-the-fed-hike-isn-t-what-s-costing-y-r3
+[autopilot] keeper: 2026-12-15-1830-the-yearly-bills-that-ambush-you-cost-16-r2 still weak after 2 tries (old content standard (bar 2 < 3)); holding it and filling the slot from the bank
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 3 puts two stats on screen: '==47%== paid late. 63% held two loans.' That breaks the 'one number that matters' rule and the 2-number cap. Show only '47% paid late' on the reveal. Say the 63% in the voiceover, or give it its own count visual.", "Accuracy: the source says 63% have held MORE THAN ONE BNPL loan at once. The draft says 'held two loans' and 'juggled two loans at once', which is narrower than the survey. Write 'more than one loan at once' in the line, the on-screen text and the caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['Hook: "Late on BNPL? You\'re not bad with money." opens with a question a non-user answers "no" to, and then they scroll. Either state it as a plain truth ("Paying BNPL late doesn\'t make you bad with money.") or use your #2 hook, "I\'d never pay BNPL late." Nearly half did. It names an identity and a contradiction in one second, and I\'d test it on the next reel.', 'Beats 2 and 3 are the same quiz component, so the visuals barely change. Keep the quiz on beat 2 with the text "Guess: 34, 47 or 61?" instead of "Guess before the reveal", which highlights the wrong word. Make beat 3 a different visual, such as bars or a count-up, showing 47% next to 63% ("held 2+ loans at once"). That way the twist is seen, not just read.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['The hook gives away the quiz answer. \'Nearly half did.\' is followed by \'Guess: 34, 47 or 61?\', so the guess has no tension and 47% looks obvious. Make the hook the belief and hold back the number: \'"I\'d never pay BNPL late." Most people say that.\' Then let the quiz and bars reveal 47%.', "The quiz beat text 'Guess: 34, 47 or 61?' is a chain of three bare numbers, and the % sign is missing. Write 'Guess the late %' and let the quiz visual show the three options as cards with %. Keep the on-screen text to one idea."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 14.7s
