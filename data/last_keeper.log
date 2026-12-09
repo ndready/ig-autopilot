@@ -255,3 +255,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.6s
+[autopilot] generate: 2026-12-15-1830-permission-to-spend-less-on-gifts (reel, editor 6.4, hook #20 score 82, grade 1.5, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Accuracy: 'If $200 is left, that's your paycheck, gone' is loose and overstated. FSA rules vary: some plans have a grace period or a carryover, and some forfeit the balance. The hook says 'might vanish' but beat 2 says 'gone'. Rewrite beat 2 as: 'Unused FSA money can be forfeited. It's already your pay.' Make the on-screen text match: 'Your $200, taken back' or 'Pay you already earned'.", "Accuracy/consistency: the final beat says 'your $200 won't vanish' after a 10-minute check. A check alone doesn't guarantee that, because the money is only safe if you spend it or your plan carries it over. Change the line to: 'Ten minutes tonight. Then spend it, or know it carries over.' The caption says 'unless your plan carries it over' while the beats never say so. Put the caveat in the beats too."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: Beat 1 versus says 'Dec 31: $0, no carryover' as if that's universal. Many FSAs have a grace period into March or a carryover (up to a set amount), and some plan years don't end Dec 31. Change the right note to 'if your plan has no carryover' and add the line 'Some plans give extra months. Check yours.' to the beat 3 or 4 voiceover.", "Accuracy: 'two weeks of groceries' for $500 is an invented equivalence. It's labeled example, but it's shaky for a single person versus a family. Drop it, or use something checkable like 'a $500 dental bill you'd pay anyway'. Also the brief said $200 and the draft uses $500. Pick one number and keep it identical in hook, visual and caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.4) -> rewrite: ["Accuracy: 'Your own paycheck can expire' and the beat 1 versus ('FSA Dec 31: $0') state a loss as if it were certain. Some plans give a grace period or a carryover (up to a capped amount), and you can't reverse a forfeit. Right now the draft hedges only in the 'if your plan has no carryover' note and in beat 4. Rewrite the hook as 'Your FSA can quietly expire on Dec 31.' and put the 'check your plan' caveat in beat 1, not the last beat.", "Beat 4 contradicts itself. Its versus shows 'lost: $0 / Dec 31 can't touch it', which is wrong. Dec 31 can touch it if your plan has no carryover. Replace the visual with a clear rule to remember, e.g. a checklist or big text: 'Check the rule. Spend it by Dec 31 if there's no carryover.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.4s

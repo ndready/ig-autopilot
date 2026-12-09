@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-15",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Year-end FSA check before Dec 31",
+  "angle": "Say $200 is left in your FSA: open your benefits portal tonight, check the balance and the plan's carryover rules, then book the dentist or glasses.",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": 19,
+  "hook": "Your FSA could take back ==$500== on Dec 31.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your FSA could take back ==$500== on Dec 31.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "Use-it-or-lose-it money is still your ==paycheck==.",
+      "score": 74
+    },
+    {
+      "formula": 20,
+      "text": "Spending your FSA isn't ==splurging==. It's your pay.",
+      "score": 71
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your FSA can ==expire==.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you have an FSA, ==check it tonight==.",
+      "score": 62
+    }
+  ],
+  "caption": "Your FSA could take back $500 on Dec 31.\nExample: $500 left unspent is two weeks of groceries you already earned. Letting it expire is the most boring way to lose money, so check your plan's carryover rule tonight.\nSend this to the coworker who never checks their benefits portal. What's your balance?\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.0,
+    "hook_words": 9,
+    "numbers": 2,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: Beat 1 versus says 'Dec 31: $0, no carryover' as if that's universal. Many FSAs have a grace period into March or a carryover (up to a set amount), and some plan years don't end Dec 31. Change the right note to 'if your plan has no carryover' and add the line 'Some plans give extra months. Check yours.' to the beat 3 or 4 voiceover.",
+      "Accuracy: 'two weeks of groceries' for $500 is an invented equivalence. It's labeled example, but it's shaky for a single person versus a family. Drop it, or use something checkable like 'a $500 dental bill you'd pay anyway'. Also the brief said $200 and the draft uses $500. Pick one number and keep it identical in hook, visual and caption.",
+      "Talkability: the post is correct but bland, and nothing takes the reader's side or can be argued with. Add a stance line to the caption or beat 4, such as 'Losing your own pay to a calendar is the dumbest fee there is.' That gives people something to agree with or push back on.",
+      "Scroll-stop: 'FSA' only lands for people who have one, and many 22-35 year olds on a first job don't know what it is. Make the hook name the feeling or the loss without jargon, for example 'Your own paycheck can expire on Dec 31.' Keep 'FSA' for beat 1's text.",
+      "Structure: beats 3 and 4 both say 'tonight' and repeat the same instruction, and beat 4's split ('Spent $500 / Forfeited $0') is a weak, abstract visual. Loop back to the hook instead. Show the Dec 30 versus Dec 31 balance again with the result flipped ('$500 used, $0 lost'), or end on a rule: 'Check your FSA before Dec 31.'",
+      "Visual and pacing: the 4-item checklist with a title and a separate text line is a lot to read in a 10-18 second reel. Cut it to 3 items ('Open portal', 'Check carryover rule', 'Book dentist or glasses'). Drop the 'Dental, glasses, copays often qualify' item and say it in the voiceover.",
+      "Caption: it has two asks plus the follow line ('Send this to...' and 'What's your balance?'). Keep one, and make the send target more specific, for example 'the friend who says they'll deal with benefits in January'."
+    ]
+  },
+  "scheduled_at": "2026-12-15T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 74",
+  "beats": [
+    {
+      "line": "Your FSA could take back $500 on December 31.",
+      "text": "Your FSA could take back ==$500== on Dec 31.",
+      "label": "dec 31",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Dec 30",
+          "value": "$500",
+          "note": "still yours to spend"
+        },
+        "right": {
+          "label": "Dec 31",
+          "value": "$0",
+          "note": "if unspent, no carryover"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Unused FSA money can be forfeited. It's already your pay.",
+      "text": "Pay you already ==earned==",
+      "label": "the catch",
+      "visual": {
+        "type": "count",
+        "number": "$500",
+        "label": "two weeks of groceries, ==forfeited== (example)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Check your balance and carryover rule tonight.",
+      "text": "Ten minutes, four checks",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your benefits portal",
+          "Check balance and carryover rule",
+          "Dental, glasses, copays often qualify",
+          "Book it before Dec 31"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Ten minutes tonight. Spend it, or know it carries over.",
+      "text": "Check it ==tonight==",
+      "label": "remember",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$500== FSA (example)",
+        "items": [
+          [
+            "Spent on dental, glasses",
+            "$500"
+          ],
+          [
+            "Forfeited",
+            "$0"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Your FSA could take back ==$500==",
+  "cover_sub": "check it tonight",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.435
+  }
+}
