@@ -165,3 +165,18 @@
 [autopilot] llm[carousel] ok
 [autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 1 (cover)', 'msg': 'hook has 11 words (max 10)'}]
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] generate: 2026-12-14-1000-one-week-of-bills-as-the-first-emergency-r1 (carousel, editor 7.1, hook #12 score 88, grade 2.8, gate pass)
+[autopilot] keeper: replaced 2026-12-14-1000-one-week-of-bills-as-the-first-emergency (design lint error) -> 2026-12-14-1000-one-week-of-bills-as-the-first-emergency-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Beat 3 receipt: 'Travel, hosting, decor [-$1,646]' / 'Trim a quarter [+$411]' / 'Still to spend [-$1,235]' puts three money numbers on one screen. It reads like a worksheet and the signs are confusing. Cut it to two lines: 'Non-gift costs $1,646' and 'Trim 25% = $411 saved'. Drop 'Still to spend', which only adds math.", "Usefulness: 'Trim a quarter' never says what to trim. Name one concrete cut the viewer can make today, for example 'Skip one flight, host a potluck, buy half the decor'. Then end with an action in a few words: 'Cap hosting at $300 this year'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ['Beat 1 hook "It\'s never the gifts that break December." is a clean belief flip with no math, which is good. "Never" is a bit absolute and the line has no number. Put the number in the on-screen subline so the one-second read is feeling plus $1,646, e.g. "$1,646 of the average holiday isn\'t gifts." Or try the bolder "\\"I\'ll buy fewer gifts.\\" That\'s not the fix." (formula 12), which invites pushback.', 'Beats 2 and 3 show the same $1,646 twice: the split visual and then the receipt. Merge them into one beat (gifts $879 vs everything else $1,646). Use the freed beat for the specific cut, e.g. a receipt with "Flights $700 / Hosting $500 / Decor $446" shown as examples and trimmed. That makes the reel 3 tight beats of about 12-15 seconds.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Hook 'Buying fewer gifts won't fix December.' needs no math, which is good. But it's a correct statement, not a feeling, and nobody will reply to it. Try a reader-side line like 'December isn't expensive because of gifts.' Or lead with the surprise: 'Gifts are the cheap part of Christmas.' That's bolder and easier to argue with.", 'Beat 1 (versus $879 vs $1,646) already shows the whole idea. Beat 2 (receipt) then repeats the same $1,646 as three invented line items. Make the receipt the new information, or drop it and use a bigger turn. For example, show the receipt as a full $2,525 with gifts as the smallest line, so the reader sees what they never budgeted for.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 3 lines, 19.7s

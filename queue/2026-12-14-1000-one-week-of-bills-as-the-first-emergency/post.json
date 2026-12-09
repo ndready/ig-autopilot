@@ -83,7 +83,7 @@
     ]
   },
   "scheduled_at": "2026-12-14T10:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -200,5 +200,6 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-14T12:00:00-05:00",
     "status": "queued"
-  }
+  },
+  "cancelled_reason": "replaced (design lint error)"
 }

@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-14",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 22,
+  "topic": "Holiday costs that aren't gifts",
+  "angle": "$2,525 average total minus $879 gifts leaves $1,646 for travel, hosting and decor; trim that part 25% to save about $411. (rewrite: previous version was weak: old content standard (bar 1 < 3))",
+  "hook": "Buying fewer ==gifts== won't fix December.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Buying fewer ==gifts== won't fix December.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"I'll buy fewer ==gifts==.\" That's not the fix.",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==gifts== are the small part of December.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If December leaves you broke, ==check this==.",
+      "score": 62
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way to save: ==fewer gifts==. Right way: the rest.",
+      "score": 58
+    }
+  ],
+  "caption": "Buying fewer gifts won't fix December.\nA typical holiday runs about $2,525, and only $879 of that is gifts. Trim the other $1,646 by 25% and you keep about $410. Flights, hosting and decor are examples.\nSend this to the friend who says \"I'll just buy fewer gifts.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.8,
+    "hook_words": 6,
+    "numbers": 4,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook 'Buying fewer gifts won't fix December.' needs no math, which is good. But it's a correct statement, not a feeling, and nobody will reply to it. Try a reader-side line like 'December isn't expensive because of gifts.' Or lead with the surprise: 'Gifts are the cheap part of Christmas.' That's bolder and easier to argue with.",
+      "Beat 1 (versus $879 vs $1,646) already shows the whole idea. Beat 2 (receipt) then repeats the same $1,646 as three invented line items. Make the receipt the new information, or drop it and use a bigger turn. For example, show the receipt as a full $2,525 with gifts as the smallest line, so the reader sees what they never budgeted for.",
+      "The receipt splits ($700 flights, $500 hosting, $446 decor) are made up, and the odd $446 looks like it was backed into to hit $1,646. The 'Example:' title helps, but the caption says 'typical holiday runs about $2,525' with no source. Reword to 'One survey puts the average at...' only if a real source exists. Otherwise say 'Say your holiday costs $2,525'. Use rounder, less reverse-engineered numbers.",
+      "Numbers are inconsistent: the brief and angle say about $411 (25% of $1,646 = $411.50), but the beat and caption say $410. Pick one and use it everywhere. '$410' is fine if the voice says 'about $410'. Don't mix the two.",
+      "The action is vague and probably too late. 'Cut one cost before Friday' doesn't say which cost. Flights are usually booked by mid-December, so trimming 25% of the total isn't realistic. End on one concrete move, such as 'Pick one: cheaper hosting or no new decor. Save $410.' Also tighten the beat 2 voice line, which chains three numbers ($2,525, $879, rest). Say 'Gifts are $879. The other $1,646 is the part nobody plans.'"
+    ]
+  },
+  "scheduled_at": "2026-12-14T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 66",
+  "beats": [
+    {
+      "line": "Buying fewer gifts won't fix December.",
+      "text": "Buying fewer ==gifts== won't fix December.",
+      "label": "december",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "gifts",
+          "value": "$879",
+          "note": "the part you plan for"
+        },
+        "right": {
+          "label": "everything else",
+          "value": "$1,646",
+          "note": "travel, hosting, decor"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A typical holiday runs about $2,525. Gifts are $879. The rest is travel, hosting, decor.",
+      "text": "The part nobody budgets",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: the ==$1,646== that isn't gifts",
+        "items": [
+          [
+            "Flights",
+            "[-$700]"
+          ],
+          [
+            "Hosting",
+            "[-$500]"
+          ],
+          [
+            "Decor",
+            "[-$446]"
+          ]
+        ],
+        "total": [
+          "Not gifts",
+          "[-$1,646]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Trim that part 25%: about $410 back. Cut one cost before Friday. Gifts weren't the problem.",
+      "text": "Trim the non-gift part 25%.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$410",
+        "label": "back from trimming ==25%== of the non-gift part"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Buying fewer ==gifts== won't fix December.",
+  "cover_sub": "$1,646 of it isn't gifts",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.74
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-14T20:30:00-05:00",
+    "status": "queued"
+  }
+}
