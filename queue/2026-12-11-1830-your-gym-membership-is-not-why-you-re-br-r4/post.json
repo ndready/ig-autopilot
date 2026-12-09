@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "showdown",
+  "hook_formula": 20,
+  "topic": "Your gym membership is not why you're broke. Your rent is. Here's the ",
+  "angle": "Example: a $28 lunch once a week is $1,456 a year. If your rent went up $600 a month, that's $7,200 a year. Both matter, but only one is a lunch. Habit: find your biggest yearly line before you feel guilty about the small ones. | lead with: A $600 rent jump is $7,200 a year; lunches are $1,456",
+  "hook": "You're allowed to buy the ==$28== lunch.",
+  "source": "daily-scan",
+  "why_now": "A column published today says median asking rent is up 50% since 2019 and home prices are up about 60%. Separately, an AOL piece from about 6 weeks ago covers the viral clip of Kevin O'Leary saying Gen Z stays poor by spending $28 on lunch on a $70,000 salary. That clip is older than 72 hours, so the debate may be fading. The $600 rent rise is an illustrative example, not a sourced figure.",
+  "variant": "r4",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to buy the ==$28== lunch.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Your gym card isn't why you're broke. Your ==rent== is.",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"Skip the lunch.\" Here's why that's ==wrong==.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If a $28 lunch makes you ==guilty==, watch this.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "Weekly lunch vs rent hike: the ==yearly== gap",
+      "score": 62
+    }
+  ],
+  "caption": "You're allowed to buy the $28 lunch.\nExample: a $28 lunch once a week is $1,456 a year. A $600 rent hike is $7,200 a year. Find your biggest yearly line before you feel guilty about the small ones.\nRent is the real lunch. What's your rent?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.4,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 82,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The hook \"You're allowed to buy the $28 lunch.\" works: it gives permission and uses one number. To make it more contrarian, add a 3-5 word tension line on the cover, e.g. \"Your rent is the real bill.\" Don't use \"the math in 30 seconds.\"",
+      "Beat 2 compares a weekly lunch ($1,456) with a rent HIKE ($7,200). The hike is a made-up scenario, and most viewers' rent didn't jump $600. Either say it out loud, \"Say your rent went up $600\", or compare lunch with total rent: \"$1,800 rent = $21,600 a year\". The bars label \"Rent hike, $600 a month\" should match whichever you pick.",
+      "Beat 4 text \"Buy the lunch\" is the line they're meant to remember, but it's a spending instruction and doesn't carry the habit. Replace it with the rule: \"Biggest yearly line first.\" Keep \"Buy the lunch\" as the closing spoken line so it loops back to the hook.",
+      "Beat 3 is crowded: the line asks for 3 bills and a x12 multiplication, and the checklist has 3 items. Cut to one action: \"Multiply your biggest bill by 12.\" The checklist can be 2 short items. That keeps the reel near 15s and gives one thing to do today.",
+      "The caption's last line, \"Rent is the real lunch.\", is vague and confusing. Replace it with a stance people can push back on: \"Your lunch isn't the leak. Your rent is.\" Then ask \"What's your rent?\", or better, \"Biggest bill: rent, car or debt?\". Also use only one \"Example:\" and add the \"Follow for one money page a day\" line.",
+      "Shareability is weak because nothing names who to send it to. Add a send line only if it fits: \"Send to the friend who says skip the lunch.\" Also make sure the flip beat shows the myth first, then the fact at about 1.4s, so a sound-off viewer gets it."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 48",
+  "beats": [
+    {
+      "line": "You're allowed to buy the $28 lunch.",
+      "text": "You're allowed to buy the ==$28== lunch.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "A $600 rent hike is $7,200 a year. Lunches: $1,456.",
+      "text": "$7,200 vs $1,456",
+      "label": "same year",
+      "visual": {
+        "type": "bars",
+        "title": "Same ==year==, two lines",
+        "items": [
+          [
+            "Lunch, weekly",
+            "$1,456"
+          ],
+          [
+            "Rent hike, $600 a month",
+            "$7,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "List your three biggest bills. Multiply by twelve.",
+      "text": "Biggest bills x 12",
+      "label": "do this",
+      "visual": {
+        "type": "checklist",
+        "title": "Find the ==big== line",
+        "items": [
+          "List your 3 biggest bills",
+          "Multiply each by 12",
+          "Look at the biggest first"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Lunch isn't the problem. The $7,200 line is. Buy the lunch.",
+      "text": "Buy the lunch",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "Skip the lunch and you'll fix it",
+        "fact": "Lunch isn't the problem. The $7,200 line is.",
+        "flip_at": 1.4
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "You're allowed to buy the ==$28== lunch.",
+  "cover_sub": "most people blame lunch",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.957
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}
