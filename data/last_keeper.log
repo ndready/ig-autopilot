@@ -93,3 +93,22 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.7s
+[autopilot] generate: 2026-12-13-1200-permission-to-enjoy-money-the-15-your-pa-r1 (reel, editor 7.3, hook #12 score 90, grade 1.4, gate pass)
+[autopilot] keeper: replaced 2026-12-13-1200-permission-to-enjoy-money-the-15-your-pa (old content standard (bar 2 < 3)) -> 2026-12-13-1200-permission-to-enjoy-money-the-15-your-pa-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-13 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-13 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 61/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Usefulness: the brief's action (move $23 a week from wants) never appears. The last beat 'Plan ==$23== a week' is vague. Replace it with a concrete step on screen and in voice: 'Move $23 a week from fun money.' If you want to keep the weekly framing, say it's $23 x 52 = $1,196, roughly the $1,200.", "Pay-cycle mismatch: the audience is paid monthly, and rent is due monthly. A weekly transfer is awkward for them. Either tie it to payday ('Set aside $100 on payday, before the rent hits') or explain that $23 a week is just a way to feel the size of the hike. Right now the weekly framing feels contrived."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["The weekly number and the action don't match. Beat 3 sells '$23 a week', but beat 4 and the checklist say 'move $100 aside' on payday. The brief's action was $23 a week from wants. Pick one. Since pay is monthly, keep $100 on payday and reframe $23 as the feel-it number. Change beat 3's line to 'About $23 a week. Rent's monthly, so plan it monthly.' Otherwise the viewer is left holding two numbers and one task.", "Beat 3's versus card sets '$100 once a month' against '$23 a week' as if they were two options, and the bigger number reads as the bigger cost. The point is that they're the same hike. Use a count visual that lands on '$23 a week' with the label 'same hike, smaller bite'. Or relabel the card 'same $100, split by week'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 7) -> rewrite: ["The action is muddled. Beat 4 says 'Cut a hundred of wants before rent's due', but the checklist adds 'Feel it as $23 a week'. The brief's action was to move $23 a week from wants. Pick one. Suggested: change the line to 'Move $23 a week from wants' and the checklist item to 'Payday: set up $100 for rent', or drop the weekly framing and keep the monthly one. Right now the viewer gets two different instructions.", "Beat 3 contradicts itself. 'About twenty-three dollars a week. Rent's monthly, so plan it monthly.' makes the weekly number the twist, then tells the viewer to ignore it. Rewrite as: 'That's about $23 a week. Small enough to find, big enough to miss.' Then move the 'plan it on payday' point to the final beat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 11.7s

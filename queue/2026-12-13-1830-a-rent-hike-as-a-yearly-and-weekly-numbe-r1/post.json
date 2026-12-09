@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-13",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "countup",
+  "hook_formula": 22,
+  "topic": "A rent hike as a yearly and weekly number",
+  "angle": "A $100 monthly rent rise is $100 x 12 = $1,200 a year, about $23 a week; paid monthly, plan it on payday; action: open your bank app and move $23 a week from wants. (rewrite: previous version was weak: old content standard (bar 2 < 3))",
+  "hook": "Rent went up $100. Your ==pay== didn't.",
+  "source": "remix",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Rent went up $100. Your ==pay== didn't.",
+      "score": 86
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to be ==annoyed== about your rent hike.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If your rent just went up, ==read this==.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a $100 rent hike is ==$1,200==.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "$100 a month vs $23 a week: the ==same== hike.",
+      "score": 70
+    }
+  ],
+  "caption": "Rent went up $100. Your pay didn't.\nThat's $1,200 a year, about $23 a week. Move $100 from fun money on payday and the hike stops being a surprise.\nSend this to the friend whose lease renews in January.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.7,
+    "hook_words": 7,
+    "numbers": 0,
+    "humanizer": 70,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The weekly number and the action don't match. Beat 3 sells '$23 a week', but beat 4 and the checklist say 'move $100 aside' on payday. The brief's action was $23 a week from wants. Pick one. Since pay is monthly, keep $100 on payday and reframe $23 as the feel-it number. Change beat 3's line to 'About $23 a week. Rent's monthly, so plan it monthly.' Otherwise the viewer is left holding two numbers and one task.",
+      "Beat 3's versus card sets '$100 once a month' against '$23 a week' as if they were two options, and the bigger number reads as the bigger cost. The point is that they're the same hike. Use a count visual that lands on '$23 a week' with the label 'same hike, smaller bite'. Or relabel the card 'same $100, split by week'.",
+      "'Under 2 takeout dinners' is vague, and the on-screen note repeats it. Replace it with a concrete scene: 'two $12 lunches' or 'one Friday takeout order and a coffee'. Name the thing they own or do, and the math checks out ($23 is about two $12 lunches).",
+      "Beats 2 and 3 both compare two amounts, and the bars at $100 vs $1,200 only show 1 vs 12. Since the style is countup, make beat 2 a count-up from $100 to $1,200 with the line '$100 x 12 = $1,200'. That's the payoff math line. Keep versus or bars for only one beat, so the visuals vary more.",
+      "The stance is soft. 'Your plan can' is cute but not arguable, and the caption just repeats the hook. Give beat 4 a bolder take: 'Don't wait for the raise. Cut $100 of wants before rent's due.' End the caption with a 3-word question such as 'What's your new rent?' alongside the send line, to get replies as well as sends."
+    ]
+  },
+  "scheduled_at": "2026-12-13T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 60",
+  "beats": [
+    {
+      "line": "Rent went up a hundred. Your pay didn't.",
+      "text": "Rent went up $100. Your ==pay== didn't.",
+      "label": "ouch",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "more rent every ==month==, same paycheck"
+      },
+      "cta": false
+    },
+    {
+      "line": "Twelve hundred a year. A pay cut.",
+      "text": "That's a ==$1,200== pay cut",
+      "label": "the real number",
+      "visual": {
+        "type": "bars",
+        "title": "Same hike, ==one year==",
+        "items": [
+          [
+            "One month",
+            "$100"
+          ],
+          [
+            "Whole year",
+            "$1,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twenty-three dollars a week. Under two takeout dinners.",
+      "text": "About ==$23== a week",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "once a month",
+          "value": "$100",
+          "note": "hits the day rent's due"
+        },
+        "right": {
+          "label": "a week",
+          "value": "$23",
+          "note": "under 2 takeout dinners"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Move it from fun money on payday. Your pay didn't rise. Your plan can.",
+      "text": "Plan the hike on ==payday==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Plan the hike on payday",
+        "items": [
+          "Payday: move $100 aside",
+          "Take it from fun money",
+          "Rent hits. Plan's ready."
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Rent went up $100. Your ==pay== didn't.",
+  "cover_sub": "",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.685
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T20:30:00-05:00",
+    "status": "queued"
+  }
+}
