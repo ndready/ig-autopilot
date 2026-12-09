@@ -22,9 +22,10 @@
     "rewritten": true
   },
   "style": "receipt",
-  "status": "queued",
-  "attempts": 0,
+  "status": "error",
+  "attempts": 1,
   "image": "queue_threads/img/2026-12-09-0713-say-takeout-is-400-a-mon.jpg",
   "card": "$400 a month is ==$4,800== a year",
-  "upgrade": "scroll-stop-2026-12-08"
+  "upgrade": "scroll-stop-2026-12-08",
+  "error": "me: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190)"
 }
