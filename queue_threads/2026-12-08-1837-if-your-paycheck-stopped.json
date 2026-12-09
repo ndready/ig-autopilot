@@ -14,8 +14,8 @@
     "score": 88,
     "verdict": "PASS"
   },
-  "status": "queued",
-  "attempts": 0,
+  "status": "error",
+  "attempts": 1,
   "editor": {
     "overall": 5.5,
     "pass": false,
@@ -26,5 +26,6 @@
     ],
     "rewritten": true
   },
-  "upgrade": "scroll-stop-2026-12-08"
+  "upgrade": "scroll-stop-2026-12-08",
+  "error": "me: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given. (code 190)"
 }
