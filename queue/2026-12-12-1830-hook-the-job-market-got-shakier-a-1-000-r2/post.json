@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-12",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "notebook",
+  "hook_formula": 22,
+  "topic": "Hook: 'The job market got shakier. A $1,000 buffer is still a small wi",
+  "angle": "Example: $50 a week is $1,000 in 20 weeks. Show the weekly line, not the lump sum. Feeling first (the news makes you nervous), then the one number. | lead with: $50 a week builds a $1,000 buffer in 20 weeks | lead with: $50 a week builds a $1,000 buffer in 20 weeks",
+  "hook": "==Doomscrolling== won't fill your balance. $50 a week will.",
+  "source": "daily-scan",
+  "why_now": "Dec 7 coverage of the Fed meeting notes the November jobs report showed a loss of 6,000 jobs, and rates are rising. This comes from one aggregator, so use it as context only and don't quote the jobs number on screen without a second source.",
+  "variant": "r2",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "==Doomscrolling== won't fill your balance. $50 a week will.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to feel ==nervous== and start small.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If the news makes you nervous, ==watch this==.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==$50== a Friday counts.",
+      "score": 62
+    },
+    {
+      "formula": 2,
+      "text": "Stop waiting to feel ==safe== before you save.",
+      "score": 70
+    }
+  ],
+  "caption": "Doomscrolling won't fill your balance. $50 a week will.\nA small buffer beats waiting to feel safe. $50 every Friday, set up as a standing transfer, is $1,000 in 20 weeks, most of a month's rent. Miss one and it's just a week late.\nSend this to the friend who says savings can wait until things calm down.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.4,
+    "hook_words": 9,
+    "numbers": 0,
+    "humanizer": 71,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Hook drifts from the brief. The brief says feeling first (the news makes you nervous), but 'Doomscrolling won't fill your balance' scolds the viewer, and the calm-older-sibling voice takes the reader's side. Try 'Scary news doesn't mean you're behind. $50 a Friday still helps.' or 'Nervous about your job? Start with $50 a Friday.' Keep one number.",
+      "Beat 3 (the twist) is a reassurance, not a surprise. The bars '20 wks' vs '21 wks' look almost identical, and the renderer needs real numbers, not strings like '20 wks'. Use values 20 and 21 with a label, or swap the beat for a visual that is actually surprising, such as a Friday calendar with 20 ticks filling in toward $1,000.",
+      "Beats 1 and 4 have no visual, so the cover and the closer are text only. Give beat 1 a visual (a balance ticking $0 to $50 to $100, or a phone with a notification and a $50 transfer). Give beat 4 a checklist or flip: 'Scroll' crossed out, '$50 first' ticked. Right now only 2 of 4 beats show the idea.",
+      "The reel never loops back to the hook's feeling. The nervousness from the brief appears nowhere after beat 1. Make the last line pay it off, for example 'Nervous is fine. $50 first, then scroll.' The VO line 'Next time you doomscroll, move fifty' reads as a trigger-habit tip but doesn't land as a rule to remember.",
+      "'Most of a month's rent' quietly assumes about $1,200 rent, and it's said twice (VO and on-screen label). Cut it from one place or make it exact ('$1,000 covers rent for most people'). Also check the sends CTA: 'Send this to the friend who says savings can wait until things calm down' is fine, but if the last post used a send CTA, swap it for a 3-word comment question like 'What's your Friday number?'"
+    ]
+  },
+  "scheduled_at": "2026-12-12T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 54",
+  "beats": [
+    {
+      "line": "Doomscrolling won't fill your balance. Fifty a week will.",
+      "text": "==Doomscrolling== won't fill your balance. $50 a week will.",
+      "label": "sound familiar",
+      "cta": false
+    },
+    {
+      "line": "Fifty every Friday, twenty weeks. A thousand, most of a month's rent.",
+      "text": "$50 x 20 = $1,000",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "==$50== every Friday, 20 weeks. Most of a month's rent."
+      },
+      "cta": false
+    },
+    {
+      "line": "Miss a week? Your thousand's a week late, not gone.",
+      "text": "Miss one? Still ==on track==",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Miss one, your ==$1,000== is a week late",
+        "items": [
+          [
+            "no misses",
+            "20 wks"
+          ],
+          [
+            "miss one",
+            "21 wks"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Next time you doomscroll, move fifty.",
+      "text": "==$50== first. Then scroll.",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "==Doomscrolling== won't fill your balance. $50 a week will.",
+  "cover_sub": "",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.389
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-12T20:30:00-05:00",
+    "status": "queued"
+  }
+}

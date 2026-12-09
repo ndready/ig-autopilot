@@ -35,3 +35,23 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.1s
+[autopilot] generate: 2026-12-11-1830-you-re-allowed-to-spend-40-a-week-on-fun-r2 (reel, editor 6.4, hook #20 score 88, grade 0.9, gate pass)
+[autopilot] keeper: replaced 2026-12-11-1830-fun-money-costs-3-weeks-not-the-plan-r1 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-11-1830-you-re-allowed-to-spend-40-a-week-on-fun-r2
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (3): ["Hook is too close to a recent post ('Job news makes you ==nervous==. Start with $50.'). Find a fresh angle and fresh words.", 'Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 60/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-12 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ['Hook "You don\'t need a raise to feel safer." is clear but abstract. It names no scene, and "raise" is an odd fit for a post about job-market nerves. The runner-up "For everyone who doomscrolls, then checks their balance." is a named scene a tired thumb recognizes in one second. Lead with that, or open on the brief\'s own feeling: "The news got scarier. Your balance didn\'t."', 'Spoken line 3, "That\'s nine fifty, not zero," will be heard as $9.50. Say "That\'s nine hundred fifty dollars, not zero." Also drop "still yours" from the on-screen note; it\'s filler. Use "19 x $50" only.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Weekly vs monthly pay: our reader is paid monthly, but 'Fifty out on payday, before rent' and '$50 a week' don't fit together. Pick one. Either write '$50 every Friday, set up as a standing transfer' or '$217 on payday = $1,000 in 5 months'. Otherwise the 'week 21' idea only works if they save weekly.", "Hook 'For everyone who doomscrolls, then checks their balance.' is a clear scene, but 'For everyone who...' is a generic opener and has no number or stake. Try 'Doomscrolling won't fill your balance. $50 will.' or 'The news got scarier. Your balance didn't.' (the draft's own #2, which takes the reader's side with a contrast). It is easier to read in one second."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Hook drifts from the brief. The brief says feeling first (the news makes you nervous), but 'Doomscrolling won't fill your balance' scolds the viewer, and the calm-older-sibling voice takes the reader's side. Try 'Scary news doesn't mean you're behind. $50 a Friday still helps.' or 'Nervous about your job? Start with $50 a Friday.' Keep one number.", "Beat 3 (the twist) is a reassurance, not a surprise. The bars '20 wks' vs '21 wks' look almost identical, and the renderer needs real numbers, not strings like '20 wks'. Use values 20 and 21 with a label, or swap the beat for a visual that is actually surprising, such as a Friday calendar with 20 ticks filling in toward $1,000."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 12.4s
