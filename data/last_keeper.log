@@ -16,3 +16,22 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-09 05:06:09.561023067 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 18.0s
+[autopilot] generate: 2026-12-11-1830-your-gym-membership-is-not-why-you-re-br-r4 (reel, editor 6.9, hook #20 score 84, grade 0.4, gate pass)
+[autopilot] keeper: replaced 2026-12-11-1830-cyber-week-receipt-check-scroll-back-thr-r3 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-11-1830-your-gym-membership-is-not-why-you-re-br-r4
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-11 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Usefulness: the reel gives permission but no action. 'So yes, you're allowed.' is a dead-end. Replace the last beat with one thing to do today, e.g. 'Name a $40 fun line in your budget before payday.' Keep the text on screen to 'Give fun a $40 line.'", "Hook: 'It's in the plan' is a claim, not a feeling, and the reader has no plan yet. Try a feeling-first version that takes their side: 'Spending on fun isn't the money mistake.' Then land the $40 as the proof, not the opener."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: '$2,080 a year ... 6% of a $2,800 paycheck' compares a yearly total to one monthly paycheck. $2,080 is about 74% of $2,800. The 6% only works as $40 a week (about $173 a month) against monthly take-home. Fix the beat 3 line to '$40 a week is $2,080 a year.' and cut the 6% from the visual. Or write 'about $173 a month, 6% of a $2,800 paycheck' as a separate point. Don't mix the two in one line. The caption has the same error.", "Too many numbers in beat 3: $40, 52, $2,080, 6%, $2,800. The brief's one number is $2,080. Make it a big count with the label 'a year of guilt-free fun. $40 x 52.' and drop the paycheck comparison. The stakes then land in one number."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ['Hook: "You\'re allowed to spend $40 a week on fun." is clear in one second and gives permission, which is good. It\'s a little soft, though. It doesn\'t name a feeling or a scene. Try "Fun money isn\'t why you\'re broke." or "Spending $40 on fun isn\'t a failure." Keep $40 as the one number, then show it on screen.', 'Beat 2 repeats the myth label. The caption says "Fun money isn\'t what\'s wrecking your budget" while the beat says "Fun isn\'t the leak. Surprise spending is." That\'s two phrasings of one idea. Pick one. Cut the caption\'s first line and open it on the guilt feeling instead: "Guilt after dinner out isn\'t a budget problem."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.1s

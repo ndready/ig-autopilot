@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-11",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "myth",
+  "hook_formula": 20,
+  "topic": "You're allowed to spend $40 a week on fun. It's in the plan.",
+  "angle": "lead with: $40 a week of fun is $2,080 a year, still in the plan | lead with: $40 a week of fun is $2,080 a year, still in the plan | lead with: $40 a week of fun is $2,080 a year, still in the plan",
+  "hook": "Spending ==$40== on fun isn't a failure.",
+  "source": "outlier",
+  "why_now": null,
+  "variant": "r2",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Spending ==$40== on fun isn't a failure.",
+      "score": 88
+    },
+    {
+      "formula": 22,
+      "text": "Fun money isn't why you're ==broke==.",
+      "score": 80
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==feels guilty== after dinner out.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you fun money can be ==planned==.",
+      "score": 64
+    },
+    {
+      "formula": 2,
+      "text": "Stop hiding your ==fun money== from your budget.",
+      "score": 62
+    }
+  ],
+  "caption": "Guilt after dinner out isn't a budget problem.\nBills first, then $40 a week for fun. That's $2,080 a year, and it's already in the plan.\nSend this to the friend who feels guilty over one cocktail.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 82,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 4,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Hook 'Spending $40 on fun isn't a failure.' is missing the cadence of the brief. It's missing 'a week', so the $40 reads as one-off and the later $40 x 52 math feels like it comes from nowhere. Write: \"You're allowed to spend $40 a week on fun.\" (9 words, one number, takes their side, matches the brief). Also, 'isn't a failure' is a bit soft and abstract, whereas 'allowed' is the permission the reader actually wants.",
+      "Beat 1 and the hook are the same line, and beat 2 ('Fun isn't the leak') opens on a claim. It's a generic belief-flip you've seen 100 times. Make the turn specific and scene-based: \"It's the $18 delivery fee you didn't plan.\" Showing one named unplanned leak against the planned $40 gives the myth flip a real contradiction instead of a slogan.",
+      "Stakes are weak. $2,080 is shown as a cost of fun, which is a scary number that can undercut the permission message and makes the viewer feel the opposite of guilt-free. Reframe it as what the plan already covers: \"$2,080 a year. Already in the plan.\" Or tie it to the goal: the same plan still saves the first $1,000. The loop-back to the hook should land on the permission, not the total.",
+      "Beat 4 is a 3-item checklist with text 'Set it on payday', and the spoken line repeats the hook word for word. Good loop, but the on-screen rule is process, not memorable. Change the last-beat text to a rule to remember: \"Plan the fun. Skip the guilt.\" Keep 'Bills paid first' and 'Savings moved' items, but make sure order matches what the reader does today: \"Set a $40 weekly fun transfer\".",
+      "Caption CTA 'Send this to the friend who feels guilty over one cocktail' is a decent named-friend send, but the playbook says the 'Send this to the friend who...' template is overused. Swap for a 3-word comment question: \"What's your fun number?\" It invites 'this is me' replies with a number answerable in seconds and breaks the template. Also drop the caption's first line, which repeats the hook idea. Flag the visual set: flip, count, checklist is fine variety, but beat 1 has no visual spec, so add one (e.g. a big '$40 / week' card) so the first second has an image, not just text."
+    ]
+  },
+  "scheduled_at": "2026-12-11T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 48",
+  "beats": [
+    {
+      "line": "Spending $40 on fun isn't a failure.",
+      "text": "Spending ==$40== on fun isn't a failure.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "Fun isn't the leak. Surprise spending is.",
+      "text": "Fun isn't the leak",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Fun spending is why you're broke",
+        "fact": "Surprise spending is. Planned $40 is fine.",
+        "flip_at": 1.4
+      },
+      "cta": false
+    },
+    {
+      "line": "$40 a week is $2,080 a year. On purpose.",
+      "text": "$2,080 a year",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$2,080",
+        "label": "a year. On purpose. ==$40 x 52=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Set it on payday. You're allowed to spend $40 a week on fun.",
+      "text": "Set it on payday",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this on ==payday==",
+        "items": [
+          "Bills paid first",
+          "Savings moved",
+          "$40 fun transfer set"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "$40 of fun isn't a failure",
+  "cover_sub": "Guilt not required",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.072
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-11T20:30:00-05:00",
+    "status": "queued"
+  }
+}
