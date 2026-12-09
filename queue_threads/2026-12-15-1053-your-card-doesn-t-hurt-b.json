@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-15",
+  "time": "10:53",
+  "scheduled_at": "2026-12-15T10:53:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your card doesn't hurt because of the news.\n\nit hurts because of the 24% it was already charging. you're allowed to be mad at that.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "'the fed hike' assumes a news event the reader is tracking and that we haven't verified. It needs outside context to land and risks an invented or outdated claim. Drop it.",
+      "'a tired thumb' won't get 'fed hike' in one second. Lead with the felt problem: your card hurting.",
+      "'the number worth arguing with' is vague. Say 'you're allowed to be mad at 24%'."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-15-1053-your-card-doesn-t-hurt-b.jpg",
+  "card": "The Fed hike isn't why your card hurts. Your ==rate== is."
+}

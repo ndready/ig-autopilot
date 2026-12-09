@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-15",
+  "time": "07:43",
+  "scheduled_at": "2026-12-15T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "free shipping isn't free if you added a $9 thing to get it.\n\nwhat was your last filler item?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "The scene is relatable, but there's no number, so nothing feels big. Add one: 'a $9 candle'.",
+      "'you know exactly what you added' sounds accusing. Take the reader's side: 'free shipping isn't free if you added filler'.",
+      "The fill-in-the-blank '___' ending feels like a template. Close with a plain question people can answer in a few words: 'what was yours?'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

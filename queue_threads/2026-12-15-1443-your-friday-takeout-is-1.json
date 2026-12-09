@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-15",
+  "time": "14:43",
+  "scheduled_at": "2026-12-15T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your friday takeout is $1,300 a year.\n\nkeep it if it's worth it. just don't pretend it's free.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "$25 x 52 = $1,300 is correct. But 'your friday $25 takeout order' puts two numbers in the hook, and the weekly habit is only implied. Lead with 'friday takeout' and one number.",
+      "'not a crime. just a number you get to pick.' is good permission-giving, but it's soft. End on a stance people can push back on.",
+      "Takeout math is common. The permission angle is what makes it yours, so lean on it."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-15-1443-your-friday-takeout-is-1.jpg",
+  "card": "Friday order [-$25] x 52 = [-$1,300]"
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "time": "17:33",
+  "scheduled_at": "2026-12-15T17:33:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "holiday guilt is mostly not knowing your number.\n\ntoday's carousel splits a $400 budget on one page. no spreadsheet.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.2,
+    "pass": false,
+    "notes": [
+      "'your holiday budget fits on 4 lines' is a format claim, not a feeling. Open with the feeling: 'holiday guilt is mostly not knowing your number'.",
+      "Two numbers ('4 lines' and '$400') break the one-number rule. Keep the $400.",
+      "'today's carousel shows the split' sounds like an ad. Say what the reader gets."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-15-1000-split-a-400-holiday-budget-in-4-lines-on-r2/slide_01.jpg"
+}

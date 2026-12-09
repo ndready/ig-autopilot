@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "time": "13:37",
+  "scheduled_at": "2026-12-15T13:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "the $120 thing you want today will still be for sale in two weeks.\n\npay in 4 or wait: which one are you?",
+  "topic_tag": "Personal Finance",
+  "poll": [
+    "Pay in 4",
+    "Wait two weeks"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Strong stance, but 'most things you want' is vague. Name a thing with a price: 'the $120 thing you want today'.",
+      "There's no number the reader can feel. One price makes the BNPL temptation concrete.",
+      "'which one are you?' works and the poll options are fine and under 25 characters. Keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-15-1337-the-120-thing-you-want-t.jpg",
+  "card": "Pay in 4, or ==wait== two weeks?"
+}

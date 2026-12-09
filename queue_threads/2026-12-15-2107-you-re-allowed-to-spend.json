@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-15",
+  "time": "21:07",
+  "scheduled_at": "2026-12-15T21:07:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "you're allowed to spend what's left after bills and savings.\n\n$50 to savings on payday, the rest is yours. too simple?",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "'rate this plan from 1 to 10' is engagement bait with no feeling in line one. Lead with permission: 'you're allowed to spend what's left'.",
+      "Then give the plan in a line, not as a worksheet.",
+      "The plan is generic. Its guilt-free spending angle is the fresh part, so make that the hook."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
