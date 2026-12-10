@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Accuracy: the receipt shows 'Balance before $3', coffee -$4, fee -$35, and the total is 'Coffee + fee -$39'. That's right as a cost. But the line 'a $4 coffee cost $39' is really 'a $4 coffee that overdrafts costs $39'. Fix: make beat 1 line 'This $4 coffee cost $39 because my balance was $3' is not allowed (no made-up personal results), so use 'When your balance is $3, a $4 coffee costs $39.' That keeps the condition attached.",
-      "Accuracy/clarity: beat 3 says 'Once a month, that's $420 a year' but $35 x 12 = $420 counts only the fees, not the coffees. It's fine, but the on-screen label '$420 in fees' needs the math shown once. Add one line: '$35 x 12 = $420'. Also the caption says 'Typical fee, just an example', so keep 'typical' in the beat 3 text too. Some banks charge $0 or decline the card, so don't imply it's universal.",
-      "Hook: 'This $4 coffee cost $39.' is a decent contradiction, but 'This' points at nothing sound-off and the feeling comes late. Try 'Your $4 coffee can cost $39.' or lead with the feeling: 'Broke before payday? That coffee costs $39.' Two numbers are OK here as an A-vs-B contrast, so keep both.",
-      "Talkability/voice: 'Your bank profits when you're broke' is the boldest line but it's buried in the last beat's voiceover and isn't on screen. Put a stance on screen, such as 'Overdraft fees punish being broke', and make the caption question easier to answer. 'What's your bank's fee?' is OK, but 'What's your bank's fee? $0, $25 or $35?' gets 3-word replies.",
-      "Shareability/CTA: 'Send this to the friend who checks their balance with one eye closed' is the same send-to-friend template the playbook says reads like a bot, and the line comes from a rejected hook, not the beat. Replace it with a save-based rule such as 'Save this: alert at $50, not $0.' Also the reel's 'Check yours' appears twice in the same short reel, so cut one."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Hook: \"Broke before payday? A $4 coffee can cost $39.\" The feeling comes first, which is good, but it's a question a stranger can answer \"no\" to, and \"can cost\" is soft. Try a statement: \"Broke before payday? That $4 coffee just cost $39.\" Or take the reader's side: \"Your coffee isn't the problem. The $35 fee is.\"",
-      "Stakes: the $420 beat depends on \"if it hits monthly\", which most readers won't believe about themselves. Stay with the one contrast that does land, $4 vs $39. Alternatively, state the $420 plainly as \"3 overdrafts = $105 for $12 of coffee\", or cut the beat and give the reel more room. Right now the stakes number carries a caveat and a multiplication on the same screen.",
-      "Beat 2 on-screen text, \"Typical fee, not every bank\", is a disclaimer used as the headline. The receipt visual carries the beat, so make the text the payoff: \"$3 balance. $4 coffee. $39.\" Move the caveat into the caption, where it already sits.",
-      "Shareability: \"Save this\" is the only reason given to share. Name who it's for, e.g. \"Send this to the friend who lives at $3 before payday.\" A line this specific would work better than a generic save prompt. Don't use it two posts in a row.",
-      "Length and loop: the voiceover runs about 50 words, which is around 20 seconds and over the 10-18s target. Trim beat 4 from \"Overdraft fees punish being broke. Alert at fifty, and the coffee stays four. Save this.\" to \"Set an alert at $50. The coffee stays $4.\" That also loops back to the hook. Also give beat 1 an actual visual, such as a receipt stamp or a $4 to $39 flip, instead of text alone."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Beat 3 repeats the receipt. The bars show $4 vs $39 right after the receipt showed $4 + $35 = $39, and the flip in beat 1 showed it before that. The same number appears three times. Replace the bars with something new, such as a stake that scales: '$35 fee x 6 a year = $210' or 'Fees cost U.S. households $___ a year' (only if you can source it). If you keep the bars, use the real contrast, $4 coffee vs $35 fee, and say 'nearly nine times' on screen. Right now that line is only spoken.",
-      "The fix is thin and slightly off. 'Alert at $50' is arbitrary, and someone who is 'broke before payday' may sit under $50 all month, so the alert would fire constantly. Change it to 'Alert at $25, the day before rent hits' or 'Alert when you drop under your weekly spend'. Add one how-to step, e.g. 'Bank app > Alerts > Low balance'. That makes it doable tonight.",
-      "The beat 4 checklist wastes its slot. 'Coffee stays $4' is not an action, it's a repeat of the line. Make the three items real steps: 'Open alerts in your bank app', 'Set low-balance at $25', 'Turn off overdraft on your debit card (if you can)'. Last item only if accurate for most US banks. That gives people a save-worthy slide.",
-      "Accuracy and overclaim: 'Coffee stays $4' and 'A low-balance alert keeps the coffee at $4' promise too much. An alert warns you, but it doesn't block the charge. Say 'An alert gives you time to move $20 in first.' The caption caveat about fees varying and banks declining is good, so keep it. Also make clear on screen that the $35 only hits if overdraft coverage is on.",
-      "Talkability and originality are middling. Overdraft fees are a well-worn tip. Take the reader's side more boldly in the last beat or caption, e.g. 'A $35 fee for being $1 short isn't a mistake, it's their business model.' Close with a stance or 3-word question, e.g. 'Ever paid one?'. The send CTA ('the friend living at three dollars') names a person, which is good, but use it only if the last few posts didn't."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Beat 1 has `visual: null`, so the opening is only text. Give it a picture, such as a split with a crossed-out 'no fun' plan next to a 'plan you quit' tag, or a tiny week counter stalling. The cover beat carries the hook, so it shouldn't be the plainest frame.",
-      "Beats 3 and 4 both say '4 weeks' and both end on 'a plan you keep'. The flip and the count repeat each other and the reel feels padded. Merge them. Beat 3 would be the flip (myth: 'Fun ruins the plan', fact: 'Costs 4 weeks'). Beat 4 would be the rule, with no new number, for example: 'Budget the fun or you'll quit the plan.'",
-      "The math moved from the brief's $60 vs $50+$25 (3 weeks) to $100 spare vs $75 (4 weeks). A $100 weekly surplus is unrealistic for an audience on an ordinary salary trying to save their first $1,000. Use the brief's numbers: '$60 a week: 17 weeks. $50 a week plus $25 fun: 20 weeks.' That gives 3 weeks, matching the topic and a more believable budget.",
-      "Accuracy is shaky on rounding. $1,000 / $75 is 13.3 weeks, shown as 14. That only holds if you say 'done by week 14'. Either add 'about' or 'by week 14' to the line, or switch to numbers that divide cleanly. Make sure the voice line, on-screen text and caption all say the same thing.",
-      "There's no action to take today. Add a last line such as 'Pick your fun number before payday', and put it on screen as the rule. Right now the reel ends on a mood ('a plan you keep') instead of something to do."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 5.6,
     "pass": false,
     "notes": [
@@ -3521,6 +3473,54 @@
       "The plan is generic. Its guilt-free spending angle is the fresh part, so make that the hook.",
       "'$50' is fine as the one number. Keep it as the single figure.",
       "End on a short question people can answer in a few words, like 'too simple?' That invites pushback."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Beat 1 has no visual (null). A sound-off viewer sees only text for the most important second. Add a simple 'flip' or 'versus' visual, such as a small lunch receipt crossed out next to a big RENT tag, so the hook is shown and not just read.",
+      "Usefulness is the weak spot. 'Find your biggest yearly bill' is vague, and the action only lives in the caption. Change the last beat to a concrete step: 'Multiply your rent by 12. Look at that number first.' That also gives a bigger, more personal number than the $5,744 gap.",
+      "The $5,744 gap adds a third number to a 3-beat reel. It's correct (7,200 - 1,456), but it's math on top of math. Make the count visual $7,200 ('a year in rent increase') and let the bars show the contrast. Then the payoff is one number: '$7,200 is not a lunch problem.'",
+      "The hook assumes the viewer's rent went up. Readers whose rent didn't rise won't feel seen. Widen it: 'Guilt about lunch hides the bigger bill.' Or keep the current hook and name the scene in beat 2: 'Your lease renewal letter.' It's a concrete thing people own and dread.",
+      "Talkability and originality are middling, because lunch vs rent is the familiar response to the Kevin O'Leary clip. Take a firmer stance in the last line, for example 'Skipping lunch won't fix a rent hike.' Then end the caption with a 3-word question, like 'What's your rent number?', to draw replies."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy/clarity: the comparison is apples to oranges. Lunch is $1,456 a year, but the rent number is an INCREASE ($600 a month, $7,200 a year), not total rent. The closing line 'Multiply your rent by 12' switches to total rent, and a viewer can't tell which is meant. Pick one. Best: 'Your rent is $1,200 a month. That's $14,400 a year. Lunch is $1,456.' Or keep the hike, and end with 'Multiply your rent increase by 12'.",
+      "Hook: 'Guilt about lunch hides the bigger bill.' is abstract. 'Bigger bill' doesn't name anything until beat 2, so the stranger has to wait. Try: 'Your lunch isn't why you're broke. Your lease is.' It names two things they own, takes their side, and has a clear contradiction. It is also closer to the brief's own hook. Keep 'lunch' and 'rent/lease' in the first line.",
+      "Beat 3 is the weak spot. The line 'Multiply your rent by 12. Look at that first.' is spoken, but the screen shows only '$7,200' again, with no new idea. The payoff doesn't loop back to the hook. Make the on-screen rule the takeaway: 'Check the biggest yearly bill first' (6 words), and have the voice end with 'Lunch was never the big one.' to close the loop.",
+      "Beat 2 text 'Lease letter vs lunch' is a label, not a result. Put the number in it: '$7,200 vs $1,456'. That's a clean A-vs-B contrast, within the 2-number limit, and it works with sound off. The bars visual is good; keep it.",
+      "Shareability and talkability: nothing in the caption names who to send this to or gives a stance to argue with. Add a send line to the caption, such as 'Send this to the friend who feels guilty about lunch.' Also replace the closing question 'What's your rent number?' with a stance people can push back on, like 'Skipping lunch is the wrong fight.' If you keep the question, ask for a 3-word answer, e.g. 'Rent up or flat?'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy/clarity: the comparison is rigged. Beat 2 sets a $600 rent HIKE ($7,200) against the whole gym card ($480). Rent going up $600 is not the same as rent. Say the plain A-vs-B: 'Rent is $1,200 a month. Gym is $40.' Then '$14,400 vs $480'. Or keep the hike but name it in the hook: 'A rent hike costs more than the gym.' Right now the hook says 'rent gets a pass' and the math is about a raise in rent.",
+      "Beat 2 line: 'Say rent jumps $600 a month.' The skill and playbook ban 'Say...' setups, and Threads already overuses them. Rewrite as 'Your rent went up $600 a month. That's $7,200 a year. Your gym is $480.' It names a scene the viewer has lived.",
+      "Beat 3 'That's $6,720 more.' repeats the bars with a third number ($6,720). The post needs one number that matters. Cut the count beat or turn it into the payoff, 'Rent is 15x the gym', then use the freed beat to show the habit. Three numbers ($7,200, $480, $6,720) in 10 seconds is more than a tired thumb holds.",
+      "Usefulness: the action is vague. 'Check the biggest yearly bill first' doesn't say how. Make it a 5-second task: 'Multiply each bill by 12. Start guilt-free with the biggest.' Put it as the final on-screen line, e.g. 'Multiply by 12. Fix the biggest.' It's also a better save rule than the current text.",
+      "Hook is good, but the loop is weak. The final beat should return to the gym/guilt image, e.g. 'Keep the gym. Fix the lease.' That gives a replyable stance (people will argue 'but rent isn't optional'), and it matches the permission framing. Also make the caption CTA less generic: 'Send this to the friend who cancelled the gym but kept the $2,000 apartment', or drop the send CTA, since it's the same 'Send this to the friend who...' pattern the playbook calls a bot tell."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Originality is the weak spot. Rent costing more than a $40 gym card is obvious, so there's no surprise. The brief's sharper angle was a $600 rent jump ($7,200 a year) against a $28 weekly lunch ($1,456 a year), which answers the Kevin O'Leary lunch debate. Rebuild the math beat around that: 'A $600 rent jump is $7,200 a year. Your lunches: $1,456.' It's an A-vs-B with one big number and a real tension.",
+      "Beat 3 ('Rent is thirty times the gym', flip visual) repeats what the bars in beat 2 already showed. It isn't a twist. Make the turn something new, such as 'You can't skip rent, so the small stuff feels like the only lever. That's why you feel guilty about the wrong bill.' That names the feeling and takes the reader's side.",
+      "Accuracy is fine on the math ($1,200 x 12 = $14,400, $40 x 12 = $480, 30x), but the headline is an overclaim. 'Rent is why you're broke' states a cause you can't know for this viewer. Soften the line to 'Rent is the bigger bill' or 'Your rent is the bigger number'. Also, the brief's $600 rent rise is illustrative, so don't present it as a sourced fact.",
+      "Beat 4 tells a tired renter to 'Fix the biggest', but most people can't cut rent this month. Give a doable action in the voiceover, like 'Write each bill x12. Start guilt-free with the biggest.' Cut the checklist from 4 items to 3 and drop the redundant 'Keep the gym card', which the voiceover already says. 4 lines in a 3-4 second beat is too dense for sound-off.",
+      "The hook line is repeated three times (hook, beat 1 line, caption line 1), and the reel never loops back to it. Make the last beat's text land on the hook, e.g. 'Keep the gym. Check the rent.' Give beat 1 a visual, such as a gym card crossed out beside a rent receipt, instead of plain text. Rewrite the caption's first line so it isn't a copy of the hook, and add a named send prompt: 'Send this to the friend who feels guilty about the gym card.'"
     ]
   }
 ]
