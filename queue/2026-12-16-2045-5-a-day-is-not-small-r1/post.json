@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-16",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "first_1000",
+  "style": "countup",
+  "hook_formula": "not_your_fault",
+  "topic": "$5 a day is not small",
+  "angle": "$5 x 365 = $1,825 a year; $5 x 7 = $35 a week, so $1,000 in about 29 weeks; end with a $35 weekly auto-transfer. (rewrite: previous version was weak: old content standard (bar 1 < 3))",
+  "hook": "You're not bad at saving. $5 just feels ==small==.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "not_your_fault",
+      "text": "You're not bad at saving. $5 just feels ==small==.",
+      "score": 86
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to start ==small==.",
+      "score": 71
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you $5 a day is ==not== small.",
+      "score": 69
+    },
+    {
+      "formula": 23,
+      "text": "Move $5 a day. That's ==$1,825== a year.",
+      "score": 64
+    },
+    {
+      "formula": "per_day",
+      "text": "Saving $5 a day is ==not== small.",
+      "score": 66
+    }
+  ],
+  "caption": "You're not bad at saving. $5 just feels small.\n$5 a day is $1,825 a year, and at $35 a week your first $1,000 is about 29 weeks away. Small isn't the same as pointless.\nSend this to the friend who says $5 doesn't count.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 100,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 9,
+    "numbers": 5,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The hook is a feeling plus one small number, so it passes the no-math test. But \"You're not bad at saving\" is mild. Make it bolder and take the reader's side harder, e.g. \"$5 isn't nothing. Your bank just makes it feel that way.\" That is more arguable and more likely to get a reply.",
+      "The number story drifts. Beats 1-2 push $1,825 a year, then beats 3-4 switch to $35 a week and 29 weeks. That's four numbers plus $1,000, with no single number that matters. Pick the 29 weeks to $1,000 as the payoff, since it matches the promise of a first $1,000. Keep $1,825 as the one-line contrast only.",
+      "Small accuracy mismatch: $35 a week is $1,820 a year, not $1,825, and the draft moves from daily to weekly without saying so. Fix beat 3's line to \"$5 a day is $35 a week.\" Or make beat 4 say \"$5 a day, set up as $35 every Friday\" so the viewer sees it's the same money.",
+      "The \"twist\" beat is flat. \"$5 x 365 = $1,825\" is the standard latte-factor math, so originality is low. Give it a named scene: \"The Target run you forget by Friday is $1,825 a year.\" Or contrast what $5 buys today with where it goes if saved. A concrete thing people own makes the $5 feel real.",
+      "Visuals repeat: count, versus, count, checklist. The checklist beat is also busy, with a headline, a text line and three items. Make beat 3 a growth or bars visual (week 1 to week 29 filling toward $1,000) so it differs from beat 1. Cut the checklist to two items or drop the \"Not small\" text line.",
+      "The ending \"It only feels small\" repeats the hook and loops well. But the caption's \"Send this to the friend who says $5 doesn't count\" is the same send template the playbook flags as overused. Rewrite it as a stance, e.g. \"$5 a day is a decision, not a rounding error.\", or end on a three-word question like \"What's your five?\""
+    ]
+  },
+  "scheduled_at": "2026-12-16T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 79",
+  "beats": [
+    {
+      "line": "You're not bad at saving. Five dollars just feels small.",
+      "text": "You're not bad at saving. $5 just feels ==small==.",
+      "label": "the feeling",
+      "visual": {
+        "type": "count",
+        "number": "$5",
+        "label": "the amount you ==ignore== every day"
+      },
+      "cta": false
+    },
+    {
+      "line": "Saved daily, that coffee-run five is $1,825 a year.",
+      "text": "$5 a day = ==$1,825==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "a day",
+          "value": "$5",
+          "note": "feels like nothing"
+        },
+        "right": {
+          "label": "a year",
+          "value": "$1,825",
+          "note": "$5 x 365"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $35 a week. $1,000 takes about 29 weeks.",
+      "text": "about ==29 weeks==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "about 29 weeks",
+        "label": "to your first ==$1,000== at $35 a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Automate $35 a week. It only feels small.",
+      "text": "Set ==$35== a week. Not small.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Set it once",
+        "items": [
+          "$35 out every Friday",
+          "Name it: first $1,000",
+          "Don't touch it"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "You're not bad at saving. $5 just feels ==small==.",
+  "cover_sub": "most people shrug it off",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.315
+  }
+}

@@ -133,3 +133,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.3s
+[autopilot] generate: 2026-12-16-1830-gifts-get-their-own-line-not-rent-s-r1 (reel, editor 6, hook #2 score 82, grade 1.2, gate pass)
+[autopilot] keeper: replaced 2026-12-16-1830-gifts-get-their-own-line-not-rent-s (old content standard (bar 1 < 3)) -> 2026-12-16-1830-gifts-get-their-own-line-not-rent-s-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Beat 3 on-screen text '$35 a week, $1,000 soon' uses the vague word 'soon', and the count visual already says '29 weeks'. Change the text to '$35 a week = $1,000 by summer' or just '29 weeks'. Don't show 3 numbers in one line.", "Beat 4 on-screen text '==$35== a week adds up' is a generic filler line. The last beat should be the rule to remember and loop back to the hook. Write 'Set $35 a week. Not small.' so it also closes the 'pointless' feeling from beat 1."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ['The hook is a feeling plus one small number, so it passes the no-math test. But "You\'re not bad at saving" is mild. Make it bolder and take the reader\'s side harder, e.g. "$5 isn\'t nothing. Your bank just makes it feel that way." That is more arguable and more likely to get a reply.', "The number story drifts. Beats 1-2 push $1,825 a year, then beats 3-4 switch to $35 a week and 29 weeks. That's four numbers plus $1,000, with no single number that matters. Pick the 29 weeks to $1,000 as the payoff, since it matches the promise of a first $1,000. Keep $1,825 as the one-line contrast only."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.7) -> rewrite: ["Numbers don't match. The hook and beat 2 say $5 a day is $1,825 a year (365 days). Beat 3 switches to $35 every Friday, which is 52 x $35 = $1,820. Pick one frame. Either say 'about $1,800 a year' or make the whole reel weekly: '$35 a week is $1,820 a year'. The 29 weeks is correct (29 x $35 = $1,015), but make it clear that it's the weekly version.", 'Hook: "$5 isn\'t ==nothing==. Your balance makes it look small." The double negative (\'isn\'t nothing\') takes a beat to parse, and the second sentence is a bit abstract. Try "$5 a day feels like nothing. It\'s $1,825." That gives the feeling first and one number second, understood without doing math. Or keep the not-your-fault angle: "Saving $5 feels pointless. It isn\'t."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.3s
