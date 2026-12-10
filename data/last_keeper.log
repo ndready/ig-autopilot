@@ -147,3 +147,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.3s
+[autopilot] generate: 2026-12-16-2045-5-a-day-is-not-small-r1 (reel, editor 6.7, hook #not_your_fault score 86, grade 1.3, gate pass)
+[autopilot] keeper: replaced 2026-12-16-2045-5-a-day-is-not-small (old content standard (bar 1 < 3)) -> 2026-12-16-2045-5-a-day-is-not-small-r1
+[autopilot] llm[plan] ok
+[autopilot] plan: 1 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook: 'If your cart is full at 11pm, wait a day.' is an instruction, and the brief says to take the reader's side first. The 'not willpower' line is the stronger opener but sits in beat 2. Try 'Your 11pm cart isn't a willpower problem.' or 'Late-night carts aren't a character flaw.' Keep 'wait a day' for the turn.", "Stakes: the single number is $30 on one cart, which is small. Add one line of payoff in the last beat, such as '$30 x 24 = $720 a year' (about two carts a month), labelled as an example. Only put the math on screen if it replaces the beat-4 count, so the reel stays at one number."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Beat 4 and the versus card both use 'keep' for two different things. 'Keep the three you want' means keep the items. 'Keep $30 twice a month' means keep the money. Change beat 4's line and the count label to 'Save $30 twice a month: $720 a year', or 'Skip $30 twice a month'. The versus note can stay 'you still buy the three you want'.", "The caption says 'Send this to whoever just said 'it's only $30'.' The brief's send line is 'it's only $20'. Every item in the cart costs $30, so '$30' also adds another number to the caption. Write 'Send this to whoever just said 'it's only $20'.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 7.1) -> rewrite: ["Beat 4 mixes two ideas. The on-screen text says 'Sleep on it. Cut 25%.' but the visual is '$360 a year', and the voice adds a third instruction. Pick one. Suggested text: 'Wait a day. Keep what you still want.' Keep $360 as the visual, and drop 'Cut 25%' since beat 3 already said it.", "'Cut a quarter, not everything' reads like a fixed rule, but 25% only comes from this example (1 of 4 items dropped). Say so, or reframe the verdict as 'Most carts lose an item or two. Not all of them.' That's safer and more honest. The voice line in beat 4 ('One cart a month saves $360 a year') also assumes every cart sheds $30. Add 'if one cart a month loses $30'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.7s

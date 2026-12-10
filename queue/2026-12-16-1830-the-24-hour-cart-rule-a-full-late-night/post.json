@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-16",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "The 24-hour cart rule: a full late-night cart, wait a day, keep $30 of a $120 cart",
+  "angle": "Take the reader's side first: late carts are one-tap shopping, not a willpower flaw. Example $120 cart, 4 items at $30, 3 still wanted after 24 hours. Verdict: cut 25%, not 100%. Send line: whoever just said 'it's only $20'.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "Your 11pm cart isn't a ==willpower== problem.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your 11pm cart isn't a ==willpower== problem.",
+      "score": 82
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone with a full cart at ==11pm==.",
+      "score": 70
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==sleep on== the cart.",
+      "score": 66
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you late-night carts are ==built== to win.",
+      "score": 60
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "11pm cart vs next-day cart: ==$30== apart.",
+      "score": 58
+    }
+  ],
+  "caption": "Late-night carts are one-tap shopping, not a flaw.\nExample: a $120 cart, 4 items at $30. After 24 hours you still want 3, so you cut 25% and keep $30. Do that twice a month and it's $720 a year.\nSend this to whoever just said 'it's only $30'.\nWhat's your 11pm buy?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.2,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 4 and the versus card both use 'keep' for two different things. 'Keep the three you want' means keep the items. 'Keep $30 twice a month' means keep the money. Change beat 4's line and the count label to 'Save $30 twice a month: $720 a year', or 'Skip $30 twice a month'. The versus note can stay 'you still buy the three you want'.",
+      "The caption says 'Send this to whoever just said 'it's only $30'.' The brief's send line is 'it's only $20'. Every item in the cart costs $30, so '$30' also adds another number to the caption. Write 'Send this to whoever just said 'it's only $20'.'",
+      "There is no action for today. The reel ends on a feeling ('needed a day'), not something to do tonight. Replace beat 4's on-screen text 'Your 11pm cart needed a ==day==' with the rule: 'Sleep on it. Cut ==25%==.' Add a spoken line like 'Tonight, close the app. Look again tomorrow.'",
+      "The receipt in beat 2 is confusing. Showing '[-$30]' on each row and 'Now [-$90]' reads like refunds, and the bracket marks may render literally. Use plain '$30' rows, strike through the cut row, and make the total '$120 -> $90'. The twist then reads in one second sound-off. The caption ending 'What's your 11pm buy?' is a good 3-word-style question and can stay.",
+      "The $720 stake rests on an assumed '24 carts a year', which is shaky. The '(example)' label helps but the idea feels invented. Make it honest and bolder: 'One cart a month: $360 a year. Two: $720.' Alternatively, put the single $30 big on screen and let the yearly total be the caption line."
+    ]
+  },
+  "scheduled_at": "2026-12-16T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 78",
+  "beats": [
+    {
+      "line": "Your 11pm cart isn't a willpower problem.",
+      "text": "Your 11pm cart isn't a ==willpower== problem.",
+      "label": "late night",
+      "visual": {
+        "type": "count",
+        "number": "$120",
+        "label": "cart at ==11:04 pm=="
+      },
+      "cta": false
+    },
+    {
+      "line": "It's one-tap shopping. Tomorrow, one item stops feeling needed.",
+      "text": "Three still ==worth it==",
+      "label": "the twist",
+      "visual": {
+        "type": "receipt",
+        "title": "Same cart, ==next day==",
+        "items": [
+          [
+            "Sweater",
+            "[-$30]"
+          ],
+          [
+            "Candle set",
+            "[-$30]"
+          ],
+          [
+            "Headphones",
+            "[-$30]"
+          ],
+          [
+            "Desk gadget",
+            "[-$30]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Now",
+          "[-$90]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Cut a quarter, not everything.",
+      "text": "Cut ==25%==, not 100%",
+      "label": "the verdict",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "cut it all",
+          "value": "100%",
+          "note": "all guilt, no treat"
+        },
+        "right": {
+          "label": "24-hour rule",
+          "value": "25%",
+          "note": "keep the three you want"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep $30 twice a month: $720 a year. Your 11pm cart just needed a day.",
+      "text": "Your 11pm cart needed a ==day==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$720",
+        "label": "a year, ==$30== x 24 carts (example)"
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your 11pm cart isn't a ==willpower== problem.",
+  "cover_sub": "",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.696
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T20:30:00-05:00",
+    "status": "queued"
+  }
+}

@@ -69,7 +69,7 @@
     ]
   },
   "scheduled_at": "2026-12-16T20:45:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "ground": "paper",
@@ -132,5 +132,6 @@
   "voice": {
     "voice": "af_heart",
     "duration": 49.405
-  }
+  },
+  "cancelled_reason": "replaced (old content standard (bar 1 < 3))"
 }
