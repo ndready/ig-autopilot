@@ -84,7 +84,7 @@
     ]
   },
   "scheduled_at": "2026-12-10T10:00:00-05:00",
-  "status": "error",
+  "status": "published",
   "attempts": 1,
   "design": "onepage.habits",
   "bar": 3,
@@ -190,5 +190,10 @@
   },
   "regen_tries": 3,
   "upgrade": "scroll-stop-2026-12-08",
-  "error": "17841411891304923/media_publish: Application request limit reached (code 4)"
+  "published": {
+    "id": "18244812106319142",
+    "permalink": "https://www.instagram.com/p/Dgxb2eNlF1H/",
+    "at": "2026-12-10T10:35:21.618784-05:00",
+    "recovered": true
+  }
 }
