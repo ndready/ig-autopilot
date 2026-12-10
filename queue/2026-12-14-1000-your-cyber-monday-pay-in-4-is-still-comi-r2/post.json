@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-14",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "receipt",
+  "hook_formula": 12,
+  "topic": "Your Cyber Monday 'pay in 4' is still coming out of your paycheck",
+  "angle": "Example: four $200 orders on pay-in-four. Each splits into 4 payments of $50, so that's [-$200] every two weeks, $800 total over about 6 weeks, and the last payment lands around Jan 11 if the first was due at checkout. Receipt style: list the 4 orders, then a total, then 'what's due on each payday'. Label as an example. | lead with: Four $200 pay-in-4 orders is $800 out in six weeks",
+  "hook": "\"It's only $50\" is how you owe ==$800==.",
+  "source": "daily-scan",
+  "why_now": "BNPL hit a record $1.1B online on Cyber Monday, up 6%. Pay-in-four is typically 4 payments every two weeks, so the second payment on a Nov 30 order falls around Monday Dec 14 and the plan runs into January.",
+  "variant": "r2",
+  "hook_score": 87,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"It's only $50\" is how you owe ==$800==.",
+      "score": 87
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "You're not bad with money. Pay in 4 is ==built== this way.",
+      "score": 79
+    },
+    {
+      "formula": "Contrarian Flip (#22)",
+      "text": "Pay in 4 is ==not== free. It's just quiet.",
+      "score": 77
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your Cyber Monday cart is still ==$600== from your paycheck.",
+      "score": 74
+    },
+    {
+      "formula": "Identity call-out",
+      "text": "If you used pay in 4 last week, ==read this==.",
+      "score": 68
+    }
+  ],
+  "caption": "\"It's only $50\" is how you owe $800.\nExample: four $200 orders on pay in 4. $200 left at checkout, and $600 is still coming by Jan 11.\nScreenshot the due dates and put each one on your calendar.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.8,
+    "hook_words": 8,
+    "numbers": 37,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the cover says \"'It's only $50' is how you owe $800\", but slide 4 says $200 already left at checkout, so only $600 is still owed. Fix the hook so it matches the body. Either use \"'It's only $50' is how you spend $800 in six weeks.\" or \"'It's only $50' is how you owe $600.\" The first matches the brief's lead line and keeps the $800 receipt total. Use the same number in the caption.",
+      "Cover sub: \"Four pay-in-4 orders, one example.\" is flat and explains nothing. Swap it for a 3-5 word tension line such as \"Check your Dec 14 payment\" or \"It's still coming out\". The playbook says to test that kind of line against the generic sub.",
+      "Slide 5 (versus) is the weakest slide. $50 vs $200 is the same fact as slide 2 and slide 7, and the two columns don't clash. Replace it with a bars slide showing what leaves on each payday (Nov 30 $200, Dec 14 $200, Dec 28 $200, Jan 11 $200). Or cut it and let the arc run table, big number, math. As written, $600 and the due dates appear on slides 4, 7 and in the caption.",
+      "Slide 6 says \"if you're paid monthly\" and shows $400 leaving in December. That is the strongest feeling slide ('broke before rent'), but it is buried at slide 6. Move it to slide 4, right after the receipt. Make the title a feeling first, e.g. \"December rent just got $400 smaller.\" Keep the math lines as they are, since $2,800 - $400 = $2,400 is correct.",
+      "Slides 3 and 7 are both tables with the same four-row shape, so the visuals feel repetitive. Make slide 7 a timeline or checklist-style 'payday by payday' card with the Dec 14 row highlighted. Also soften \"Pause new pay in 4 until done\" to a plain example action, like \"Hold off on new pay in 4 until these clear\", to stay clear of advice language."
+    ]
+  },
+  "scheduled_at": "2026-12-14T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 64",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "\"It's only $50\" is how you owe ==$800==.",
+      "sub": "Four pay-in-4 orders, one example.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Each order felt like ==$50==.",
+      "body": "Example: four $200 orders, each split into 4 payments of $50, two weeks apart."
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt (example)",
+      "title": "Four ==$200== orders, pay in 4",
+      "rows": [
+        [
+          "Sneakers",
+          "[-$200]"
+        ],
+        [
+          "Air fryer",
+          "[-$200]"
+        ],
+        [
+          "Gift for mom",
+          "[-$200]"
+        ],
+        [
+          "Hoodie",
+          "[-$200]"
+        ]
+      ],
+      "total": [
+        "All four orders",
+        "[-$800]"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$600",
+      "title": "still to come by Jan 11",
+      "body": "Three payments of $200 are left. The first $200 already left at checkout."
+    },
+    {
+      "template": "versus",
+      "title": "What you see. What leaves.",
+      "left": {
+        "label": "One order",
+        "value": "$50",
+        "note": "each payment, every two weeks"
+      },
+      "right": {
+        "label": "Four orders",
+        "value": "$200",
+        "note": "every two weeks, same days"
+      }
+    },
+    {
+      "template": "step",
+      "label": "if you're paid monthly",
+      "title": "December takes ==$400== before rent.",
+      "math": [
+        "Take-home, example [+$2,800]",
+        "Pay-in-4 due in December [-$400]",
+        "= [+$2,400] left before rent"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "List every pay-in-4 order",
+        "Calendar every due date",
+        "Set $200 aside before each one",
+        "Pause new pay in 4 until done"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "What's due, payday by payday",
+      "rows": [
+        [
+          "Nov 30, at checkout",
+          "paid"
+        ],
+        [
+          "Dec 14, today",
+          "[-$200]"
+        ],
+        [
+          "Dec 28",
+          "[-$200]"
+        ],
+        [
+          "Jan 11, last one",
+          "[-$200]"
+        ]
+      ],
+      "total": [
+        "Still due",
+        "[-$600]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever just said 'it's only $50'",
+      "body": "Examples, not advice. Follow for one money page a day. @onepage.habits"
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits showing an example of four $200 pay-in-4 orders totaling $800. The first $200 was paid at checkout, so $600 is still due on Dec 14, Dec 28 and Jan 11. Includes a receipt, a due-date table, a monthly paycheck example and a short to-do list.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-14T12:00:00-05:00",
+    "status": "queued"
+  }
+}

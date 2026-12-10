@@ -48,3 +48,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.1s
+[autopilot] generate: 2026-12-14-0900-threads-take-you-re-not-behind-because-y-r2 (reel, editor 6.5, hook #20 score 85, grade 3.8, gate pass)
+[autopilot] keeper: replaced 2026-12-14-0900-what-1-000-actually-covers-r1 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-14-0900-threads-take-you-re-not-behind-because-y-r2
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-14 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: the $800 framing is wrong for a Dec 14 post. The Nov 30 payment was already made at checkout, so only $600 is still coming (Dec 14, Dec 28, Jan 11). Slide 4 says '$800 out of your paychecks by about Jan 11', and slide 8's total says '[-$800]'. Fix: big number '$600' with 'still to come by Jan 11'. Keep $800 only as the full cost of the orders. On slide 8, mark the Nov 30 row 'paid' and make the total 'Still due [-$600]'.", "Accuracy and usefulness: the checklist says 'Set aside $200 every two weeks'. Three payments remain, which is $600 total. Change it to 'Set aside $200 before each due date: Dec 14, Dec 28, Jan 11'. Slide 6 says 'Every other payday, $200 is spoken for' and assumes a biweekly $1,400 paycheck. Your audience is paid monthly. Use a monthly example such as 'Take-home $2,800, pay-in-4 due $400 this month, $2,400 left before rent', or say 'if you're paid every two weeks'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ['Accuracy: the cover says "\'It\'s only $50\' is how you owe $800", but slide 4 says $200 already left at checkout, so only $600 is still owed. Fix the hook so it matches the body. Either use "\'It\'s only $50\' is how you spend $800 in six weeks." or "\'It\'s only $50\' is how you owe $600." The first matches the brief\'s lead line and keeps the $800 receipt total. Use the same number in the caption.', 'Cover sub: "Four pay-in-4 orders, one example." is flat and explains nothing. Swap it for a 3-5 word tension line such as "Check your Dec 14 payment" or "It\'s still coming out". The playbook says to test that kind of line against the generic sub.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.9 (best 7) -> rewrite: ['Slide 4 title "December rent just got $400 smaller" doesn\'t match its math. The math says "$2,400 left before rent", so rent hasn\'t come out yet, and December rent was probably paid on the 1st. Retitle it "December just got $400 smaller." Then change the last line to "= [+$2,400] left for everything else" and drop the rent framing.', 'Slide 5 (big $600) and slide 6 (split, four $200 rows) say the same thing. Merge them: keep the split as the payoff, with the $600 still to come highlighted, or cut slide 5. Use the freed slot for a compare or bars slide, "$50 at checkout vs $200 every payday". That is the real aha, and it also fixes the visual repetition.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

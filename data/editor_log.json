@@ -1,53 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Hook \"Your card balance isn't growing because of the ==Fed==.\" is a flat denial of something the viewer hasn't said. It names no feeling and no scene, and \"Fed\" is jargon for a tired thumb. Try a feeling first, with the number second: \"Your card isn't expensive because of the Fed.\" Or: \"The Fed isn't what's costing you. Your card is.\" Keep it under 10 words.",
-      "Accuracy: the Fed does influence card APRs, so \"isn't growing because of the Fed\" is too absolute. It also hides your own caveat that card rates follow within a cycle or two. Soften it to \"mostly isn't the Fed.\" Add one plain line: \"A hike nudges your rate. Your rate is still the bill.\" The $12.50 and $1,000 math is right. The $83 a month is a rounded simple-interest figure, so write \"about $83.\"",
-      "Beat 1 has `visual: null`, so the opening is only text, and that is the beat that decides the scroll. Give it a visual. Use a quick versus or count showing \"$12.50\" next to \"$1,000\" on screen in the first second. Then the numbers hit sound-off, and the hook loops to the payoff.",
-      "The flip beat's myth, \"Rates are going up, so I'm doomed\", is a strawman, and nobody says it out loud. Swap in something a real person thinks: \"The Fed hike will wreck my card balance.\" Beat 2's voice line (\"Even if the Fed hikes a quarter point, that's $12.50 a year on $5,000\") is long. Cut it to \"A quarter-point hike? $12.50 a year.\"",
-      "The last beat stacks two asks (find your APR, then send to a friend) and introduces a third number ($83) in the final visual. Pick one action. Keep \"Find your APR tonight\" on screen and move the send ask to the caption only. Make the closing visual loop back to the hook: \"Your APR is the bill, not the Fed.\" Also check total runtime against the 10-18 second target, because the beat 2 and beat 4 lines are long."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Hook: \"The Fed isn't what's costing you. Your card is.\" is a clear contradiction but has no felt moment. \"Your card\" is vague, and a tired thumb doesn't know what's costing them. Open on the worry instead: \"Everyone's panicking about the Fed. Your card's rate costs more.\" It's 10 words, takes their side and has no math.",
-      "Redundancy: beat 1 (versus $12.50 vs $1,000), beat 3 (bars with the same two numbers) and beat 4 (count $1,000) show the same comparison three times. Use beat 1 for the full versus, then make beat 2 the flip. Cut the bars beat, or make it a new fact: $1,000 a year is about $83 a month, and the hike adds about $1 a month. The monthly number is more relatable for people paid monthly.",
-      "Beat 3 voice line is 21 words (\"A hike nudges your rate. Your rate is still the bill. On $5,000 at 20%, that's $1,000 a year.\"). Together the beats run about 48 words, which pushes past 18 seconds. Cut it to \"Same $5,000. Your rate costs $83 a month. The hike adds $1.\" This also fixes the repeated \"the bill\" phrasing.",
-      "The comparison is slightly apples to oranges: $12.50 is the extra cost of the hike, $1,000 is the total interest. Label it clearly, e.g. \"hike adds $12.50 a year\" vs \"20% APR costs $1,000 a year\". The beat 1 notes (\"a year, on $5,000\") do this partly. Spell out APR once, as in \"APR (your card's yearly interest rate)\", since not everyone knows it. Alternate \"rate\" and \"APR\" less, to keep it to one idea.",
-      "Caption and CTA: the action (\"find your APR tonight\") is only on screen, and the caption just says \"Send this to the friend carrying a balance.\" Add the action to the caption, e.g. \"Open your card app tonight. Your APR is on the first screen.\" Also add a 3-word comment prompt such as \"What's your APR?\", which is more likely to draw replies than a send CTA alone. The final beat's text (\"Find your APR tonight\") is fine, but make it the rule to remember, e.g. \"Know your APR.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Hook: \"Everyone's panicking about the Fed. Your card's rate costs more.\" is news jargon aimed at someone else's panic. It also asserts a public mood we can't back up. Start on the reader's own feeling or card instead, e.g. \"Your card's APR hurts more than any Fed headline.\" Or use the playbook 'not your fault' opener: \"The Fed isn't what's draining your paycheck.\"",
-      "Scroll-stop: beat 1 is a versus card with two big values, two notes and a hook line, so the viewer has to do math to get it. Show one big number on screen ($1,000 a year in interest) with the hook line, and save the $12.50 comparison for beat 2.",
-      "Redundancy: beat 1 (versus) already shows $12.50 vs $1,000. Beat 2 (flip) repeats $12.50. Beat 3 (count) repeats $83 and $1. That's six numbers for one idea, which breaks 'one number that matters'. Make beat 1 the feeling plus $1,000, beat 2 the flip with $12.50, beat 3 the payoff (about $83 a month, already costing you). Cut the extra $1 a month, or keep it only in the caption.",
-      "Weak lines: beat 2 text \"The hike is small\" tells the viewer nothing and the myth/fact wording is flat. Write \"A hike adds $12.50 a year. Your APR costs $1,000.\" Beat 4 line \"It's your card's yearly rate, and it beats the Fed\" is long and vague, because \"beats the Fed\" means nothing on screen. Replace with \"Find your APR tonight. That's your real number.\"",
-      "Accuracy and framing: the math checks out ($5,000 x 20% = $1,000; $5,000 x 0.25% = $12.50). But \"rounding error\" in the brief hook and \"Everyone's panicking\" slightly overstate things, and the hike is still real money, since card APRs are variable and follow the Fed. Add a light caveat in the caption: \"Rates usually follow the Fed within a billing cycle or two.\" Treat the expected hike as expected, not certain, and call the $5,000 balance an example, not the viewer's. Consider anchoring to the 22.36% average card rate from the Fed report instead of a made-up 20%."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Slides 4 (split), 5 (math), 8 (checklist) and 9 (table) all show the same $1,400 / $560 / $840 split. A sound-off viewer sees the same facts four times. Cut slide 9 or slide 4, and let the table be the only 'screenshot this' slide. Use the freed slot for something new, like the first-$1,000 payoff in the next note.",
-      "Missing payoff for the account promise. Add a big_number or math slide: '$560 x 2 months = $1,120. Your first $1,000 in under 10 weeks.' It connects the split to a visible win and gives the carousel a reason to be saved. Right now the only stakes are '$10,080 to spend', which is half the story.",
-      "Slide 6 bars: Bills at $16,800 towers over 'Yours' at $10,080, so the visual says 'bills win'. Either drop this slide or swap it for 'Guilt-free $840 a month vs the $0 you plan for now'. Bars should make the felt point, not restate the table in yearly numbers.",
-      "Slide 7 versus: 'Guilt' vs '$840' compares a feeling with a number, so it reads as filler. Make both sides the same kind of thing. Left: 'No plan: $840 gone by the 12th, guilt all month'. Right: '3 lines: $840 spent on purpose, no apology'. Also, slide 5's body 'Order matters.' is empty. Replace it with 'Bills and future you get paid first. Yours is what's left.'",
-      "Usefulness and originality are thin. The 50/30/20-style split is the 100th version of this tip, and nothing helps a reader whose pay isn't $2,800. Add one rule to the checklist or table, e.g. 'Rule: bills under 50% of take-home, future you 20%, the rest is yours.' Also fix the awkward slide 3 title: '$10,080 a year that's yours. No guilt. That's $840 a month.' For the CTA, name a sharper who: 'the friend who says sorry after every Target run'. It also needs a 3-word comment prompt, e.g. 'What's your number?'"
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 7.2,
     "pass": false,
@@ -3521,6 +3473,54 @@
       "Consistency: 'Wealth fell 20%. A dip, not a grade.' is a good line, but the on-screen flip says 'Down 20% means I'm failing' / 'A dip. Not a grade on you.' Beat 4 then repeats the myth/flip format (flip, flip). Two flips with the same idea feels repetitive. Swap beat 4 for a 'checklist' or a growth/bars visual of $25 → $1,300, or a single big-number loop back to the hook.",
       "Stakes and usefulness: $1,300 a year is the right single number, but '$25 a week' is introduced and finished in one beat with no action. The reel needs one thing to do today. Replace 'Emergency fund, started.' with 'Set a $25 weekly transfer for payday.' and put that on screen as the final rule. The brief says no CTA, so frame it as the rule to remember, not a follow-style CTA.",
       "Format and hook: this is a Threads take turned into a reel, but the brief wanted a stance people argue with. Beat 4 should end on a bolder line like 'Stop waiting for a better economy.' Also check the first-1-second read: the hook has no number, which is good, but the count visual '-20%' fires at the same moment. Show the number after the line lands, or the cover may feel like two competing focal points. Also, the hook 'You're not behind because you're bad with money' is close to the playbook's 'not your fault' opener, so it's strong. Keep it."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the $800 framing is wrong for a Dec 14 post. The Nov 30 payment was already made at checkout, so only $600 is still coming (Dec 14, Dec 28, Jan 11). Slide 4 says '$800 out of your paychecks by about Jan 11', and slide 8's total says '[-$800]'. Fix: big number '$600' with 'still to come by Jan 11'. Keep $800 only as the full cost of the orders. On slide 8, mark the Nov 30 row 'paid' and make the total 'Still due [-$600]'.",
+      "Accuracy and usefulness: the checklist says 'Set aside $200 every two weeks'. Three payments remain, which is $600 total. Change it to 'Set aside $200 before each due date: Dec 14, Dec 28, Jan 11'. Slide 6 says 'Every other payday, $200 is spoken for' and assumes a biweekly $1,400 paycheck. Your audience is paid monthly. Use a monthly example such as 'Take-home $2,800, pay-in-4 due $400 this month, $2,400 left before rent', or say 'if you're paid every two weeks'.",
+      "Hook: the cover is decent, but 'still paying' is soft and reads as a statement. The brief's lead ('Four $200 pay-in-4 orders is $800 out in six weeks') and the formula-12 objection hook ('\"It's only $50\" is how you owe $800') are punchier and more likely to get a 'this is me' reply. Consider the objection line as the cover. Also, 'Four orders. One quiet bill.' is vague; 'Pay in 4 doesn't feel like $800' would hit harder. The hook labels in the hooks list (#22 vs the brief's #12) are inconsistent.",
+      "Redundancy: slides 3, 4, 5 and 8 all restate 'four $200 orders = $800' in four different layouts. Slide 5 (versus) and slide 4 (big) say almost the same thing. Cut slide 5 or turn it into the real surprise: '$50 per order at checkout, $200 per payday across four'. Two near-identical tables (slides 3 and 8) also feel padded. Merge them or make slide 3 the orders and slide 8 the due dates only, with the paid row greyed.",
+      "Talkability and CTA: the 'Send this to whoever just said it's only $50' CTA is good, but the caption repeats the cover and gives no action. Add one action line to the caption, such as 'Screenshot the due dates and put each one on your calendar.' The CTA slide also drops the 'Follow for one money page a day' line. 'No new pay in 4 until Jan 11' reads slightly like a rule. Soften to 'Pause new pay in 4 until these are done' so it stays an example, not advice."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Accuracy: the cover says \"'It's only $50' is how you owe $800\", but slide 4 says $200 already left at checkout, so only $600 is still owed. Fix the hook so it matches the body. Either use \"'It's only $50' is how you spend $800 in six weeks.\" or \"'It's only $50' is how you owe $600.\" The first matches the brief's lead line and keeps the $800 receipt total. Use the same number in the caption.",
+      "Cover sub: \"Four pay-in-4 orders, one example.\" is flat and explains nothing. Swap it for a 3-5 word tension line such as \"Check your Dec 14 payment\" or \"It's still coming out\". The playbook says to test that kind of line against the generic sub.",
+      "Slide 5 (versus) is the weakest slide. $50 vs $200 is the same fact as slide 2 and slide 7, and the two columns don't clash. Replace it with a bars slide showing what leaves on each payday (Nov 30 $200, Dec 14 $200, Dec 28 $200, Jan 11 $200). Or cut it and let the arc run table, big number, math. As written, $600 and the due dates appear on slides 4, 7 and in the caption.",
+      "Slide 6 says \"if you're paid monthly\" and shows $400 leaving in December. That is the strongest feeling slide ('broke before rent'), but it is buried at slide 6. Move it to slide 4, right after the receipt. Make the title a feeling first, e.g. \"December rent just got $400 smaller.\" Keep the math lines as they are, since $2,800 - $400 = $2,400 is correct.",
+      "Slides 3 and 7 are both tables with the same four-row shape, so the visuals feel repetitive. Make slide 7 a timeline or checklist-style 'payday by payday' card with the Dec 14 row highlighted. Also soften \"Pause new pay in 4 until done\" to a plain example action, like \"Hold off on new pay in 4 until these clear\", to stay clear of advice language."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Slide 4 title \"December rent just got $400 smaller\" doesn't match its math. The math says \"$2,400 left before rent\", so rent hasn't come out yet, and December rent was probably paid on the 1st. Retitle it \"December just got $400 smaller.\" Then change the last line to \"= [+$2,400] left for everything else\" and drop the rent framing.",
+      "Slide 5 (big $600) and slide 6 (split, four $200 rows) say the same thing. Merge them: keep the split as the payoff, with the $600 still to come highlighted, or cut slide 5. Use the freed slot for a compare or bars slide, \"$50 at checkout vs $200 every payday\". That is the real aha, and it also fixes the visual repetition.",
+      "Clarity gap between slides 2 and 3. Slide 2 says each order is $50 per payment, then slide 3 lists four $200 orders. The reader has to work out that four $50s land on the same day, which makes $200 per payday. Add one line on slide 2 or 3: \"4 orders x $50 = $200 out every two weeks.\" That is the sentence that makes the point.",
+      "Checklist item \"Set $200 aside each payday\" doesn't fit a monthly-paid audience. Write \"Set aside $400 before the 1st\", or \"Set $200 aside every two weeks\". Also soften \"Hold off on new ones\" into \"Pause new pay-in-4 until January\", so it is a concrete action and not a vague scold.",
+      "The cover sub \"It's still coming out\" is vague and repeats the topic. Replace it with a 3-5 word tension line such as \"most people count $50, not $800\", or remove it. The hook line already carries the cover."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Accuracy and clarity: the $ figures don't line up. Slide 5 says Dec 14 and Dec 28 total $400. Slide 6 says '$600 still to come' and counts Dec 14 as still to come. Anyone who reads both asks which is right. Fix slide 6 to '$200 paid, $600 left' and mark Nov 30 as 'paid' and Dec 14 as 'due today'. Alternatively keep slide 5 as is and add 'incl. today' to the $600.",
+      "Accuracy: the cover sub 'Most people count one order' is an unsupported claim about 'most people'. Replace it with a tension line that makes no statistical claim, such as 'Four orders. Four paydays.' or 'the receipt nobody adds up'.",
+      "Clarity: slide 2 body is a math paragraph ('Each is four $50 payments. 4 orders x $50 = $200 out every two weeks.'), and slide 4 repeats the same $50 vs $200 point. Merge them. Make slide 2 a short feeling line such as 'Each order only asked for $50 at checkout.' and let the versus slide carry the math. That also frees a slide to show the Nov 30 first payment.",
+      "Specificity: the table slide never says all four orders were placed on Nov 30. The $200-per-payday math only works if they were, so add 'all placed Nov 30' to the kicker or title. Also show '$50 x 4 payments' once on the receipt, so each $200 row isn't read as paid at checkout.",
+      "Tone and advice: 'Pause new pay-in-4 until January' reads as an instruction. Soften it to something like 'Add up what's already due before the next cart', which fits 'examples, not advice'. The cta line 'Examples, not advice' also sits oddly next to a 4-item to-do list, so keep only one of the two framings."
     ]
   }
 ]
