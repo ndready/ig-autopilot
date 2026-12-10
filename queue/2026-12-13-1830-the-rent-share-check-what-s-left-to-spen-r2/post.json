@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-13",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "breakdown",
+  "hook_formula": 22,
+  "topic": "The rent-share check: what's left to spend after rent takes 55%.",
+  "angle": "Say your take-home is $2,800 a month and rent is [-$1,540], which is 55%. That leaves $1,260 for everything else, about $291 a week. Divide your own rent by take-home, then work out your weekly left to spend. Label it an example. No blame. | lead with: 55% rent on $2,800 leaves $1,260, about $291 a week | lead with: 55% rent on $2,800 leaves $1,260, about $291 a week | lead with: 55% rent on $2,800 leaves $1,260, about $291 a week | lead with: 55% rent on $2,800 leaves $1,260, about $291 a week",
+  "hook": "Rent at ==55%== isn't bad budgeting. It's hard mode.",
+  "source": "daily-scan",
+  "why_now": "A viral clip from the Nov 15 'Surrounded' episode features a worker saying he spends 55% of his income on rent. It drew more than 15M impressions on X and 13,000+ comments on the full episode. The cost-of-living argument kept spreading for days.",
+  "variant": "r2",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Rent at ==55%== isn't bad budgeting. It's hard mode.",
+      "score": 88
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to feel ==squeezed== when rent takes 55%.",
+      "score": 72
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If rent takes half your pay, ==watch this==.",
+      "score": 70
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you what's ==left== after 55% rent.",
+      "score": 66
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone whose rent eats the ==paycheck==.",
+      "score": 64
+    }
+  ],
+  "caption": "Rent at 55% isn't bad budgeting. It's hard mode.\nExample numbers: $2,800 take-home, $1,540 rent, $1,260 left. That's about $291 a week. Even $25 of it, moved on payday, counts.\nRent share? Drop your %.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.5,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out: 1,540/2,800 = 55%, 2,800 - 1,540 = 1,260, and 1,260 / 4.33 = $291. The checklist item 'Left ÷ 4 and a bit' is fuzzy. Change it to 'Left ÷ 4.3' so the viewer lands on $291, not $315.",
+      "Beat 3 line: 'Even $25, moved on payday, counts.' adds a second idea (saving) to a reel about what's left to spend. It also dilutes the $291 payoff. Cut it from the voiceover and the caption, and end the beat on 'That's your real weekly number.'",
+      "Beat 1 on-screen text is 8 words ('Rent at 55% isn't bad budgeting. It's hard mode.'). The limit is 7. Shorten it to 'Rent at ==55%== isn't bad budgeting.' and let the voice say 'It's hard mode.' The screen then reads in 1 second.",
+      "Beat 4 doesn't loop back to the hook or give a rule to save. 'Hard mode? Plan by the week.' is soft. Use a remember-line like 'Rent ÷ take-home. Then ÷ 4.3.' as the on-screen text. Or close the loop with 'Hard mode = a $291 week.' The saveable formula is the reason to save, and right now it's buried in a small checklist.",
+      "Shareability and talkability need a named target. The caption ends 'Rent share? Drop your %.' Make it 'Send this to the friend whose rent is over 50%.' Keep the % comment prompt too. Also consider a bolder stance in the hook, e.g. 'Rent at 55% isn't your fault.' It gives viewers something to agree with out loud.",
+      "Check the renderer handles the bracket tokens '[+$2,800]', '[-$1,540]' and '[+$1,260]' in the receipt visual. If they're meant as colour markup, fine. If not, they'll show as literal brackets on screen."
+    ]
+  },
+  "scheduled_at": "2026-12-13T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 60",
+  "beats": [
+    {
+      "line": "Rent at 55% isn't bad budgeting. It's hard mode.",
+      "text": "Rent at ==55%== isn't bad budgeting. It's hard mode.",
+      "label": "the feeling",
+      "visual": {
+        "type": "split",
+        "title": "Rent takes ==55%==",
+        "items": [
+          [
+            "Rent",
+            "55%"
+          ],
+          [
+            "The rest",
+            "45%"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Example: $2,800 in, $1,540 to rent.",
+      "text": "$2,800 in, $1,540 out",
+      "label": "an example",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$2,800== paycheck",
+        "items": [
+          [
+            "Take-home",
+            "[+$2,800]"
+          ],
+          [
+            "Rent",
+            "[-$1,540]"
+          ]
+        ],
+        "total": [
+          "Left to spend",
+          "[+$1,260]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,260 left is about $291 a week. Even $25, moved on payday, counts.",
+      "text": "==$291== a week left",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$291",
+        "label": "a week to spend after rent"
+      },
+      "cta": false
+    },
+    {
+      "line": "Hard mode isn't failing. It's a smaller weekly number.",
+      "text": "Hard mode? Plan by the ==week==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Check yours",
+        "items": [
+          "Rent ÷ take-home",
+          "Left ÷ 4 and a bit"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Rent at ==55%== isn't bad budgeting",
+  "cover_sub": "most people blame themselves",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 20.347
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-13T20:30:00-05:00",
+    "status": "queued"
+  }
+}

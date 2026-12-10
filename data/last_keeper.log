@@ -19,3 +19,17 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-10 05:06:30.140349681 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 3 lines, 17.4s
+[autopilot] generate: 2026-12-12-1830-your-gym-membership-is-not-why-you-re-br-r3 (reel, editor 6.5, hook #22 score 82, grade 1.3, gate pass)
+[autopilot] keeper: replaced 2026-12-12-1830-hook-the-job-market-got-shakier-a-1-000-r2 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-12-1830-your-gym-membership-is-not-why-you-re-br-r3
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Usefulness gap: the brief says 'divide your own rent by take-home', but no beat tells the viewer to do that. Replace beat 4 'Not bad with money. Just hard mode. Save this for payday.' with 'Your rent ÷ take-home. Over 50%? Check what's left a week.' The viewer then has one action and a reason to save.", "'Save this for payday' has nothing to save. Put a rule on screen, e.g. 'Rent ÷ take-home = your number', and make that the last-beat text instead of 'Hard mode, not bad with money'. Keep 'hard mode' in the voiceover as the reassurance."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Accuracy: the checklist says 'Left after rent ÷ 4.3', but $1,260 ÷ 4.3 = $293, not the $291 shown. Use 4.33 (what $291 actually comes from) or say 'about $290 a week' on screen, and make the checklist match.", "Beat 2 on-screen text '$2,800 in, [-$1,540] rent' leaks the brief's bracket notation. Write '$2,800 in. $1,540 to rent.' or '$2,800 - $1,540 = $1,260'. A sound-off viewer should see the math line that IS the payoff."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Beat 1 has no visual, only a line of text. For a sound-off viewer, show a big '55%' with a simple rent-vs-rest bar (55 / 45) behind the hook. Right now the cover is a sentence, not a picture.", "The ending doesn't loop back to the hook. Beat 4 ('Rent over 50%? Budget the weekly number.') drops the 'hard mode' idea. Rewrite the last beat's text as a rule to remember that echoes the hook, e.g. 'Hard mode? Plan by the week.' Then the spoken line can close with 'Hard mode isn't failing. It's just a smaller weekly number.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 20.3s
