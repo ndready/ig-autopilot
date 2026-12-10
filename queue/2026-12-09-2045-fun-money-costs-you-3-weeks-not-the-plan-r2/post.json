@@ -168,7 +168,12 @@
   },
   "facebook": {
     "attempts": 1,
-    "status": "error",
-    "error": "1159214990035348: Unsupported get request. Object with ID '1159214990035348' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100)"
+    "status": "published",
+    "error": "1159214990035348: Unsupported get request. Object with ID '1159214990035348' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100)",
+    "published": {
+      "id": "1688022876195213",
+      "permalink": "https://www.facebook.com/reel/1688022876195213/",
+      "at": "2026-12-09T22:04:14.239043-05:00"
+    }
   }
 }
