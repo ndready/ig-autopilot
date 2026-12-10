@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-16",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "breakdown",
+  "hook_formula": 23,
+  "topic": "The holiday BNPL hangover: 38% are still paying off LAST Christmas.",
+  "angle": "Define BNPL in one line first. Then work the numbers: of those still paying, 28% are carrying it on a credit card and 21% on BNPL. The fix is a rule: no new installment plan until last year's is at $0. Name the screen: open your BNPL app and add up what's left. | lead with: 38% are still paying off last Christmas | lead with: 38% are still paying off last Christmas | lead with: 38% are still paying off last Christmas",
+  "hook": "Christmas is over. ==38%== are still paying.",
+  "source": "weekly-research",
+  "why_now": "A November 2026 survey found 38% of Americans are still paying for last holiday's purchases, and 21% plan to use buy now, pay later (BNPL) again. BNPL means splitting a purchase into installments.",
+  "variant": "r3",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "Christmas is over. ==38%== are still paying.",
+      "score": 84
+    },
+    {
+      "formula": 14,
+      "text": "==Last Christmas== is still on your card.",
+      "score": 80
+    },
+    {
+      "formula": 22,
+      "text": "Small payments aren't ==small==.",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to skip the new payment plan.",
+      "score": 64
+    },
+    {
+      "formula": 2,
+      "text": "Stop adding payment plans until last year's is $0.",
+      "score": 60
+    }
+  ],
+  "caption": "Christmas is over. But 38% are still paying.\nOne survey this fall put it at 38% of Americans still paying for last holiday. BNPL (buy now, pay later) splits a purchase into installments. Example: three plans of $150, $90 and $60 take $300 a month out of your pay. The rule: no new plan until last year's is at $0.\nSend this to the friend who says 'it's only $50 a payment'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.3,
+    "hook_words": 7,
+    "numbers": 3,
+    "humanizer": 70,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the survey says 38% of Americans are still paying for last holiday's purchases, but the closing beat says '38% start the year behind. Don't.' That is a different claim. Either keep the survey wording ('38% are still paying for last Christmas') or drop the 'start the year behind' framing. Also the beat 2 line says 'Three plans is $300 a month' while the on-screen text is only 'Small payments stack.' Make the spoken and on-screen number match: '3 plans = $300 a month'.",
+      "Accuracy/clarity: the brief's real numbers (28% carry it on a credit card, 21% on BNPL, 21% plan to use BNPL again) are all missing. The $300 receipt is invented as an 'Example', which is OK, but the 38% hook then rests on a single stat with no tie to the example. Add one real contrast, e.g. beat 2 'Still paying: 21% on BNPL, 28% on a credit card', or drop the extra stats and keep only 38%. Don't leave a half-used survey.",
+      "Hook: 'Christmas is over. 38% are still paying.' is clear, but it is a news line and not on the reader's side. Try a feeling-first version: 'Last Christmas is still on your card.' (formula 14, already drafted, and more personal) with '38%' as the on-screen number in beat 1. Currently the weaker-scoring hook is the one used, and the beat-1 line repeats the hook word for word in the caption.",
+      "Talkability/shareability: the stance is bland ('No new plan until $0') and the closing line 'Don't.' is flat. Give people something to argue with: 'If last year's isn't paid, you can't afford this year's.' The CTA 'Send this to the friend who says it's only $50 a payment' is the same template the playbook flags as botlike, and its $50 doesn't match any number in the reel ($150/$90/$60). Change it to the real scene, e.g. 'Send this to whoever has 3 payment plans open', or drop the send CTA and ask a 3-word comment question: 'How many plans open?'",
+      "Structure/visual: three beats is fine, but the last beat's count visual repeats beat 1's 38%, so the loop works but adds no new info. Replace it with the rule on screen as the payoff: 'No new plan until $0' as the big text, and move the checklist's three steps so the 'Open your BNPL app, add up what's left' action is the visual. Also define BNPL on screen ('Buy now, pay later = bills in pieces') in beat 2, since the brief asks for the definition first and the on-screen text 'Small payments stack.' never defines it. Reel length: keep spoken lines to about 12 seconds total."
+    ]
+  },
+  "scheduled_at": "2026-12-16T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 77",
+  "beats": [
+    {
+      "line": "Christmas is over. But 38% are still paying.",
+      "text": "Christmas is over. ==38%== are still paying.",
+      "label": "the hangover",
+      "cta": false
+    },
+    {
+      "line": "Buy now, pay later splits gifts into bills. Three plans is $300 a month.",
+      "text": "Small payments stack.",
+      "label": "the stack",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: ==3 plans== at once, a month",
+        "items": [
+          [
+            "Gift plan",
+            "[-$150]"
+          ],
+          [
+            "Shoe plan",
+            "[-$90]"
+          ],
+          [
+            "Dinner plan",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "Leaves your pay",
+          "[-$300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Add up what's left. No new plan until zero.",
+      "text": "No new plan until $0.",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Before ==any== new plan",
+        "items": [
+          "Open your BNPL app",
+          "Add up what's left",
+          "No new plan until $0"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "38% start the year behind. Don't.",
+      "text": "Don't start the year behind.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "38%",
+        "label": "start the year ==behind==. Don't."
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Christmas is over. ==38%== are still paying.",
+  "cover_sub": "you're not the only one",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.032
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T14:00:00-05:00",
+    "status": "queued"
+  }
+}

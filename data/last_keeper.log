@@ -100,3 +100,19 @@
 [autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ['Accuracy: slide 2 says "0.38% big-bank savings average", but the angle calls 0.38% the FDIC national average. Write "the 0.38% national average" on slide 2 so the label matches the caption and the table. The math itself is right: $3.80 rounds to $4, $47, $38, $470 and a $432 gap all check out.', 'Slides 2 and 3 repeat each other. Slide 2 already says "$4 a year", so the versus slide has no reveal. Cut the number from slide 2 and make it the felt scene instead: "Your emergency fund is on the clock. It\'s earning you coffee money." Then let the versus slide land $4 vs $47 as the first time the numbers appear.']
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-16-1000-your-savings-account-might-be-paying-you-r3 (carousel, editor 6.7, hook #3 score 88, grade 4.1, gate pass)
+[autopilot] keeper: replaced 2026-12-16-1000-move-50-on-payday-before-you-see-it-r2 (old content standard (bar 2 < 3)) -> 2026-12-16-1000-your-savings-account-might-be-paying-you-r3
+[autopilot] keeper: 2026-12-16-1200-gift-budget-per-week-turn-the-average-ch-r2 still weak after 2 tries (editor 6.3 < 7.0); holding it and filling the slot from the bank
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Accuracy: the 21% appears to be two different stats. The brief's why_now says 21% PLAN to use BNPL again. The draft says 21% of those still paying owe on BNPL. Check the source. If it's the 'plan to use again' figure, rewrite beat 2 as 'Still paying: 28% on a card. And 21% plan to do it again.' Otherwise say 'of those still paying' on screen, so the bars read as shares of the 38%, not of everyone.", "Hook: 'Still paying off last Christmas? 38% are.' is a question a viewer can answer 'no' and scroll past, which the copywriting rules ban. Drop the question mark and lead with the feeling: 'Last Christmas is still on your card.' Or use the plain stat: '38% are still paying off last Christmas.' Keep it to one number. The beat 1 on-screen text should match."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Hook 'Small payments aren't ==small==. 38% still owe.' is a belief-flip, but it's abstract and 'still owe' has no object. The strongest line sits one slot lower: '38% are still paying off last Christmas.' It names a scene and has one number. Use that as the hook, or: 'Last Christmas is still on your statement.' The feeling comes first, then 38%.", "Accuracy: the 38% claim is cited without a source, and the angle's 28% credit card and 21% BNPL split was dropped. The caption says '21% plan to use BNPL again', which is a different stat from the 21% in the angle (carrying it on BNPL). Fix: pick one of those, label it clearly, and add 'in a Nov 2026 survey' in the caption. Don't leave the brief's numbers contradicting each other."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Hook '==38%== are still paying off last Christmas.' is a stat, not a feeling. It's clear without math, but the playbook says feeling first, number second. Try: 'Last Christmas is still on your card.' with 38% as the big on-screen number beat. Or keep the stat but add a tension line like 'You're not the only one.'", "Beat 2 line 'one gift, four payments of $150. That's $600.' is a chain of numbers read aloud, and BNPL is never defined plainly. Rewrite the voice line as 'Buy now, pay later splits one $600 gift into four $150 bills.' and keep the on-screen text to '$600 = 4 x $150'. The beat text 'BNPL = one gift, four payments' still leans on the jargon."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.0s
