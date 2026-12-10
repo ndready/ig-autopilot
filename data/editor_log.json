@@ -1,54 +1,6 @@
 [
   {
     "kind": "carousel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Slide 3 (versus) is broken. Both sides show \"$840\", so the contrast shows nothing, and \"gone by the 12th, guilt all month\" is an invented claim. Change it to a real contrast, e.g. left \"No plan\" / \"$0 left, guilt by the 12th\" and right \"3 lines\" / \"$840 spent, no apology\". Or replace the slide with bars of bills $1,400, future you $560, yours $840.",
-      "The split slide (5) labels a line \"Future you and debt\", but the rule slide and the table say \"Future you 20%\". Use one label everywhere: \"Future you\" or \"Future you + debt\". Also put \"Yours $840\" first or highlight it, since it's the hook number and should be the focal point, not bills.",
-      "Table slide (9): the \"[+$600]\" bracket syntax looks like a rendering glitch, so write \"$600\". The total row (\"Bills 50%, future you 20%\" / \"Yours 30%\") is clumsy. Make the column headers \"Take-home\" and \"Yours (30%)\", with rows $2,000 -> $600, $2,800 -> $840, $4,000 -> $1,200, and put the 50 / 20 / 30 split in the title or a footnote.",
-      "Slide 7: \"first $1,000 in under 10 weeks\" is loose. $560 x 2 = $1,120 is about 8.7 weeks, and $1,000 takes about 1.8 months. Say \"Your first $1,000 in under 2 months\" so the number matches the math. Keep it consistent in the caption.",
-      "The cover and the whole deck lean on the generic 50/20/30 rule, so originality is low. Rename it your own way, e.g. \"The 3-line paycheck\", and give the cover a sub line that sets up the example, like \"On a $2,800 paycheck\", instead of \"Plan fun money like a bill.\". Otherwise a stranger may read $840 as a claim about their own pay."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "The math checks out: 1,400 + 840 + 560 = 2,800, 840 x 12 = 10,080, and the $600/$840/$1,200 table rows are right. Slide 7 is the only shaky line. 'Save it all and hit your first $1,000 in under 2 months' could be read as saving the whole $840. Write: '$560 a month is $1,120 in 2 months. Your first $1,000 lands before month 2 ends.' That also drops the 'x 2 months' math from the title.",
-      "Slide 7 starts a second idea (first $1,000) in a post about guilt-free spending. Either cut it and let the $10,080 slide be the payoff, or tie it back with a short line like 'Future you gets paid first. You still get $840.' One idea per post.",
-      "The same 3-way split shows up on slides 5, 6, 8 and 9 (split, math, checklist, table). Cut slide 5, since slide 6 already has the numbers and the table has them again. Put the saved slot after slide 4 to add something new, such as a bars slide of $840 against a typical $300 'guilty' spend, or one line on what $840 buys in a month (a trip, a concert plus dinners).",
-      "Slide 3's versus ('$0 planned' vs '$840 planned') is abstract and almost circular. Swap it for a felt scene. Left: 'Target run, no plan: sorry, swipe, regret.' Right: 'Target run, $840 line: swipe, done.' It stays on the same idea and does the Target hook's work.",
-      "The CTA slide and caption stack too much: a send prompt, a question, a follow line and a disclaimer. 'What's your \"yours\" number?' reads awkwardly. Pick one action, such as 'Send this to the friend who says sorry at Target.' Make the comment prompt 'What's your number?' and drop the repeated send line in the caption. Also expect 'isn't this 50/30/20?' replies. Add a quick line saying you flipped it so fun money is a planned slot, not leftover. That also makes it fresher."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "Slide order: the $10,080 big number (slide 4) lands before the reader has seen the $2,800 split (slide 5). Swap them. Put split, then the 'not new math' step, then big_number '$10,080 a year' as the payoff, so the stakes come after the proof.",
-      "The versus slide is weak. 'Sorry' vs 'Done' has no number and shows nothing new. Make it a real A-vs-B: 'No plan: spend $840, feel guilty all month' vs 'Planned: spend $840, feel fine'. Or replace it with bars showing the 50/30/20 shares ($1,400 / $560 / $840). A proportional bars visual would hold a sound-off viewer far better.",
-      "The 'not new math' step says 'It's 50/30/20 with one change', and the label says the same. This is the 100th 50/30/20 post. The fresh angle is 'fun money gets a name and a number'. Lead with that: 'Most budgets call this leftovers. Call it yours.' Then mention 50/30/20 in one clause.",
-      "Two splits (slides 5 and 7) plus the table all read as lists of numbers, with a lot of $ on screen. Cut the dinners/treats/concert split, or turn it into a 4-item mini receipt with one punchy line like 'Target runs $150, no apology'. The table rows show '[+$600]' with brackets, so check how the renderer draws that. If the brackets are literal, drop them and write '$600'.",
-      "The caption ends on 'What's your number?', which is unclear. Use 'What's your 30%?' or 'Your yours-number?' so it can be answered in 3 words. Add 'Follow for one money page a day' as the last line, since there's no offer and the goal is traffic. The 'Send this to the friend who says sorry at Target' CTA slide is good and names who, so keep it."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Slides 7 and 8 repeat each other. The checklist (reminder 2 days before, cancel same day, screenshot) and the 'The free trial plan' table hold the same three items. Cut the table. Use the slot for one new proof point, such as a big_number slide: '3 trials forgotten = $468 a year' (3 x $155.88 = $467.64, so say 'about $468').",
-      "The cover is a feeling with no number, so the strongest stake ($156) doesn't appear until slide 3. Either give the cover a 3-5 word tension line instead of 'Even the $12.99 one you forgot about.' or put the number in the sub: 'A forgotten $12.99 trial costs $156 a year.' The cover would then read feeling first, number second.",
-      "Slide 8's total row '[+$156] kept' is fuzzy. It reads as if you gain $156 rather than avoid a charge. Write 'One trial cancelled = $156 not spent', or use 'stays in your pocket'. Make that its own line, not a green plus.",
-      "Slide 2 says 'Day 7 lands in the middle of work.' That states a 7-day trial as fact, but trial lengths vary, and 'you don't notice' is flat. Write: 'The trial ends on a random Tuesday. The charge hits quietly, and you don't open the app.' It's more vivid and doesn't assume 7 days.",
-      "The CTA body 'Examples, not advice.' is a weak disclaimer and wastes the save moment. The send line is good and specific, so keep it as the title. Change the body to 'Save this for your next free trial.' so the post asks for both a send and a save."
-    ]
-  },
-  {
-    "kind": "carousel",
     "overall": 6.9,
     "pass": false,
     "notes": [
@@ -3521,6 +3473,54 @@
       "Clarity: slide 2 body is a math paragraph ('Each is four $50 payments. 4 orders x $50 = $200 out every two weeks.'), and slide 4 repeats the same $50 vs $200 point. Merge them. Make slide 2 a short feeling line such as 'Each order only asked for $50 at checkout.' and let the versus slide carry the math. That also frees a slide to show the Nov 30 first payment.",
       "Specificity: the table slide never says all four orders were placed on Nov 30. The $200-per-payday math only works if they were, so add 'all placed Nov 30' to the kicker or title. Also show '$50 x 4 payments' once on the receipt, so each $200 row isn't read as paid at checkout.",
       "Tone and advice: 'Pause new pay-in-4 until January' reads as an instruction. Soften it to something like 'Add up what's already due before the next cart', which fits 'examples, not advice'. The cta line 'Examples, not advice' also sits oddly next to a 4-item to-do list, so keep only one of the two framings."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy and timing: the draft treats 'the Fed hike' as settled. The brief says the outcome was unconfirmed, and its why_now date (Dec 9) doesn't match the post date (Dec 16). Don't publish until the decision is verified. If it wasn't a hike, reword to 'A quarter-point move adds about $2.50 a year per $1,000' and drop 'hike' from the hook and caption.",
+      "Beat 1, 'The Fed hike is not why your card hurts.': this is bold, but it's slightly overstated, since Fed rates feed into card APRs. A safer version: 'The Fed hike isn't what's draining your card.' Keep the claim about the size of the effect, not the cause.",
+      "Beats 2 and 3 repeat each other. The flip shows $2.50 and then the bars show $2.50 again. Cut the flip, or fold it into the bars beat. Use the freed time to give the 22% a feeling ('The real hike is the 22% you already signed') so the loop back to the hook lands.",
+      "Usefulness: 'Read your statement' is a vague action. Write 'Find the APR on your statement. Pay that card first.' Make the last beat text 'Know your APR' or 'Check your own rate', and put that same action in the caption. Keep it an example, not advice.",
+      "Shareability: there is no reason to send or save this. Add a caption send line that names who it's for, e.g. 'Send this to the friend who panics at every Fed headline.' Or end on a 3-word comment prompt: 'What's your APR?' That's easy to answer and gets replies."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Hook: \"The Fed isn't what's draining your card.\" is clean, but it names no feeling and no thing the viewer owns. A tired thumb may not care about the Fed. Try the A-vs-B form, which the playbook allows: \"The Fed hike costs $2.50. Your card costs $224.\" Or lead with the feeling: \"Fed headlines scare you. Your card's rate is the real bill.\"",
+      "Beat 3 (\"The big number is 22%\") repeats beat 2 instead of adding a twist. Use the beat for the surprise: \"The hike adds $2.50. Your own rate already took $224.\" Or drop it and make the reel 3 beats (hook, math, action), which fits the 10-18s target and loops back to the hook better.",
+      "Accuracy and timing: $1,000 x 22.36% = $223.60, so $224 is right, and $2.50 per quarter-point is right. But the brief's why_now says the Fed outcome is unconfirmed and dated Dec 9, while the post date is Dec 16. Don't state or imply that a hike happened. \"A quarter-point move\" is safe, so keep it. Verify the decision before posting, and if it is a week stale, drop the timeliness and frame the post as evergreen.",
+      "Caption: the first line repeats the hook and the second starts with \"Example:\", which sounds like a worksheet. Open with a feeling (\"Rate headlines feel scary. Your statement is scarier.\"). End on a stance people can argue with or a 3-word question (\"What's your APR?\"). \"Send this to the friend who panics at every Fed headline\" is fine, but the send CTA should run at most every other post, so check the last post's CTA first.",
+      "Visuals: beat 1 is text only while beats 2-4 each have a visual, so the opener is the weakest frame. Put a tiny split on it, such as \"Fed +$2.50\" next to \"Your card $224\". The count visual's label (\"the rate you already signed, every single year\") is too long for sound-off, so cut it to \"the rate you signed\". The last beat text should be a rule to remember, e.g. \"Know your APR\", instead of \"Check your own rate\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook, 'A Fed move costs $2.50. Your card costs $224.': it's a clean A-vs-B, but it opens on a news item, not a feeling or a thing the reader owns. A tired thumb has to work out what 'a Fed move' is and that the $224 assumes a $1,000 balance. Try a feeling or scene first: 'The Fed isn't why your card balance hurts.' Keep $2.50 vs $224 for beat 2, where the split visual already supplies the '$1,000' context.",
+      "Beats 1 and 2 say the same thing (the $2.50 Fed cost) and beat 3 repeats the $224. That's 4 beats for about 2 ideas. Merge beats 1 and 2 into a single beat, then use the freed beat for something new, like what the reader does with their own APR. Or loop the ending back to the hook: 'Your rate is the headline.'",
+      "Accuracy: 'Your card costs $224' (beat 1 and the hook) reads as true for everyone, but it only holds for someone carrying $1,000 at 22.36%. Say 'On $1,000 owed' in the spoken line. Also, $224 is simple interest. Real cards compound daily, so say 'about $224' out loud, not just in the caption. The brief says the Fed outcome is unconfirmed, so 'A Fed move' is the safe wording. Don't write 'the hike' or state a decision as fact until it's checked.",
+      "Talkability and shareability are weak. The post is correct but bland, and it never takes the reader's side or names who to send it to. Add a not-your-fault line, such as 'The news isn't your problem. Your statement is.' Add a send line in the caption: 'Send this to the friend who's doomscrolling Fed news but never opened their card app.' The caption's 'What's your APR?' is a good 3-word comment prompt, so keep it.",
+      "Beat 4 shows where to look but gives no action. The receipt shows '[-$224]' as 'Find this line', yet real statements list the APR and often a projected interest figure. Change the on-screen text from 'Know your APR' to a rule people can save, such as 'Check your APR today.' Voice it as one concrete step: 'Open your latest statement. Find the APR.' Also tidy the bracket markup in the receipt ('[-$224]') so it renders cleanly."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Beat 3 on-screen text 'Not your ==fault==' doesn't match the flip visual. The flip is about Fed news versus your APR, not blame. Change the text to 'Wrong ==villain==' or 'Blame the ==statement==', or make the flip myth 'It's the Fed's fault' and the fact 'It's your 22%'.",
+      "The flip fact line 'Your APR is: about $224 a year per $1,000' is clunky and repeats beat 2. Cut it to 'Your 22% is. $224 a year.' A sound-off viewer should read it in under a second.",
+      "The hook is clear but leans on the Fed, which many 22-35 readers don't think about, and it has no number. Try putting the gap in the cover: 'The Fed adds $2.50. Your card costs $224.' That is a clean A-vs-B with 2 numbers and no math. Alternatively keep the current hook and show '$2.50 vs $224' on the cover frame as well.",
+      "Beat 1 is text only, so the first frame shows nothing. Add a visual under the hook, such as a small headline card 'Fed +0.25' beside a card statement, or a count-up of '$224' on a card balance. That also keeps the reel varied.",
+      "Caption: 'Send this to the friend who's doomscrolling Fed news but never opened their card app' is long and a bit snarky. Shorten to 'Send this to the friend who reads Fed news but never opens their statement.' Then keep 'What's your APR?' as the 3-word question. Check your last post before reusing a send CTA, since the rule is at most every other post. Also verify the Fed outcome before publishing. The draft stays neutral ('a Fed move'), which is right, so keep it that way if the decision differs."
     ]
   }
 ]

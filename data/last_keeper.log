@@ -64,3 +64,21 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-14-1000-your-cyber-monday-pay-in-4-is-still-comi-r2 (carousel, editor 7, hook #12 score 87, grade 5.8, gate pass)
+[autopilot] keeper: replaced 2026-12-14-1000-one-week-of-bills-as-the-first-emergency-r1 (design lint error) -> 2026-12-14-1000-your-cyber-monday-pay-in-4-is-still-comi-r2
+[autopilot] keeper: 2026-12-16-0900-guess-the-number-3-000-card-100-a-month-r2 still weak after 2 tries (old content standard (bar 2 < 3)); holding it and filling the slot from the bank
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-16 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy and timing: the draft treats 'the Fed hike' as settled. The brief says the outcome was unconfirmed, and its why_now date (Dec 9) doesn't match the post date (Dec 16). Don't publish until the decision is verified. If it wasn't a hike, reword to 'A quarter-point move adds about $2.50 a year per $1,000' and drop 'hike' from the hook and caption.", "Beat 1, 'The Fed hike is not why your card hurts.': this is bold, but it's slightly overstated, since Fed rates feed into card APRs. A safer version: 'The Fed hike isn't what's draining your card.' Keep the claim about the size of the effect, not the cause."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Hook: "The Fed isn\'t what\'s draining your card." is clean, but it names no feeling and no thing the viewer owns. A tired thumb may not care about the Fed. Try the A-vs-B form, which the playbook allows: "The Fed hike costs $2.50. Your card costs $224." Or lead with the feeling: "Fed headlines scare you. Your card\'s rate is the real bill."', 'Beat 3 ("The big number is 22%") repeats beat 2 instead of adding a twist. Use the beat for the surprise: "The hike adds $2.50. Your own rate already took $224." Or drop it and make the reel 3 beats (hook, math, action), which fits the 10-18s target and loops back to the hook better.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.8) -> rewrite: ["Hook, 'A Fed move costs $2.50. Your card costs $224.': it's a clean A-vs-B, but it opens on a news item, not a feeling or a thing the reader owns. A tired thumb has to work out what 'a Fed move' is and that the $224 assumes a $1,000 balance. Try a feeling or scene first: 'The Fed isn't why your card balance hurts.' Keep $2.50 vs $224 for beat 2, where the split visual already supplies the '$1,000' context.", "Beats 1 and 2 say the same thing (the $2.50 Fed cost) and beat 3 repeats the $224. That's 4 beats for about 2 ideas. Merge beats 1 and 2 into a single beat, then use the freed beat for something new, like what the reader does with their own APR. Or loop the ending back to the hook: 'Your rate is the headline.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.8s

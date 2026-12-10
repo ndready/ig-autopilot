@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-16",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "myth",
+  "hook_formula": 22,
+  "topic": "The Fed hike is pocket change on your credit card. The 22% you started",
+  "angle": "Example: a $1,000 card balance at 22.36% APR costs about $224 a year in interest. A quarter-point hike adds about $2.50 a year on that same $1,000. Habit: stop watching the headline rate and look at the rate on your own statement. | lead with: A card at 22% costs $224 a year; the Fed hike adds $2.50 | lead with: A card at 22% costs $224 a year; the Fed hike adds $2.50",
+  "hook": "The ==Fed== isn't why your card balance hurts.",
+  "source": "daily-scan",
+  "why_now": "The Fed announces its final 2026 decision today (Dec 9, 2:00 pm ET) and a 0.25-point hike to 4.00%-4.25% was widely expected. I couldn't confirm the actual outcome, so check it before posting. CNBC quotes an analyst calling the hike about $2.50 a year per $1,000 owed, and the Fed's G.19 data puts the average card APR at 22.36%. November CPI also lands Dec 10.",
+  "variant": "r3",
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "The ==Fed== isn't why your card balance hurts.",
+      "score": 80
+    },
+    {
+      "formula": 17,
+      "text": "A Fed move vs your card: the ==yearly== math",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ignore the ==Fed== headline.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your card's ==22%== is the real rate.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for anyone who ==flinches== at Fed headlines.",
+      "score": 62
+    }
+  ],
+  "caption": "The Fed isn't why your card balance hurts.\nOn $1,000 owed, a quarter-point move adds about $2.50 a year. A card at 22.36% APR costs about $224 on that same $1,000.\nSend this to the friend who's doomscrolling Fed news but never opened their card app.\nWhat's your APR?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 on-screen text 'Not your ==fault==' doesn't match the flip visual. The flip is about Fed news versus your APR, not blame. Change the text to 'Wrong ==villain==' or 'Blame the ==statement==', or make the flip myth 'It's the Fed's fault' and the fact 'It's your 22%'.",
+      "The flip fact line 'Your APR is: about $224 a year per $1,000' is clunky and repeats beat 2. Cut it to 'Your 22% is. $224 a year.' A sound-off viewer should read it in under a second.",
+      "The hook is clear but leans on the Fed, which many 22-35 readers don't think about, and it has no number. Try putting the gap in the cover: 'The Fed adds $2.50. Your card costs $224.' That is a clean A-vs-B with 2 numbers and no math. Alternatively keep the current hook and show '$2.50 vs $224' on the cover frame as well.",
+      "Beat 1 is text only, so the first frame shows nothing. Add a visual under the hook, such as a small headline card 'Fed +0.25' beside a card statement, or a count-up of '$224' on a card balance. That also keeps the reel varied.",
+      "Caption: 'Send this to the friend who's doomscrolling Fed news but never opened their card app' is long and a bit snarky. Shorten to 'Send this to the friend who reads Fed news but never opens their statement.' Then keep 'What's your APR?' as the 3-word question. Check your last post before reusing a send CTA, since the rule is at most every other post. Also verify the Fed outcome before publishing. The draft stays neutral ('a Fed move'), which is right, so keep it that way if the decision differs."
+    ]
+  },
+  "scheduled_at": "2026-12-16T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 75",
+  "beats": [
+    {
+      "line": "The Fed isn't why your card balance hurts.",
+      "text": "The ==Fed== isn't why your card balance hurts.",
+      "label": "myth or math",
+      "cta": false
+    },
+    {
+      "line": "On $1,000 owed, a Fed move adds $2.50. Your 22% costs about $224.",
+      "text": "$2.50 vs ==$224==",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Fed move",
+          "value": "$2.50",
+          "note": "a year, per $1,000"
+        },
+        "right": {
+          "label": "your card",
+          "value": "$224",
+          "note": "about, at 22.36%"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "The news isn't your problem. Your statement is.",
+      "text": "Not your ==fault==",
+      "label": "the flip",
+      "visual": {
+        "type": "flip",
+        "myth": "Fed news is why I'm paying",
+        "fact": "Your APR is: about $224 a year per $1,000",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Open it. Find your APR. That's the headline.",
+      "text": "Check your ==APR== today",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Check your ==APR== today",
+        "items": [
+          "Open your latest statement",
+          "Find the APR line",
+          "Know your yearly cost"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "The ==Fed== isn't why your card balance hurts.",
+  "cover_sub": "wrong thing to watch",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.824
+  }
+}
