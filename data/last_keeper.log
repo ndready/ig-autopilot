@@ -116,3 +116,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.0s
+[autopilot] generate: 2026-12-16-1200-the-holiday-bnpl-hangover-38-are-still-p-r3 (reel, editor 6.1, hook #23 score 84, grade 0.3, gate pass)
+[autopilot] keeper: replaced 2026-12-16-1200-gift-budget-per-week-turn-the-average-ch-r2 (editor 6.3 < 7.0) -> 2026-12-16-1200-the-holiday-bnpl-hangover-38-are-still-p-r3
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-16 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Hook: 'Gifts get their own $200, not rent's.' is clear but reads like a rule, not a feeling. Your own playbook says to lead with the feeling. Use the draft's formula 22 hook: 'Gift guilt isn't a spending problem. It's a missing line.' It names the guilt, takes the reader's side, and is 10 words. Put $200 in beat 2.", "Rent vs bills mismatch: the hook and beat 1 say 'rent's', while the split and flip say 'bills'. Pick one word. 'Rent' is more concrete and easier to picture. Change the split label to 'Rent and bills $1,500' and the flip fact to 'Rent stays $1,500. Gifts get their own $200.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 6) -> rewrite: ["Beat 1 hook, 'Gift guilt isn't a spending problem. It's a ==missing line==.': it takes the reader's side, but 'missing line' is abstract and a tired thumb has to decode it. Name the scene and put the number in: 'Buying gifts from rent money? Give them their own ==$200==.' (the brief's hook), or 'Stop paying for gifts with ==rent== money.' Both land in one second.", "Beats 1 and 3 say the same thing: gifts take $200 out of rent. The 'twist' ('Rent comes up $200 short') isn't a surprise. Make beat 3 the actual turn, for example the same $2,400 with and without a gift line. Without the line, the $500 'left to spend' quietly pays for gifts and rent gets raided in the last week. With the line, rent stays $1,500 and nothing is raided. Show that on screen."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 6) -> rewrite: ["Hook: 'Gifts from rent money? Give them their own $200.' opens with a question most people would answer 'no, I don't', and it gives an instruction before it names a feeling. Lead with the scene instead, e.g. 'December gifts shouldn't come out of rent.' or 'Gift shopping shouldn't make you nervous about rent.' Keep the ==$200== for beat 2. Or try the myth flip: 'Gifts aren't extra. They're a bill you forgot.'", "Closing line: 'Gifts aren't extra. They're December rent you forgot to plan.' mixes up gifts and rent, so the metaphor muddles the idea. Write 'Gifts aren't a surprise. They show up every December.' Then end on the rule: 'Give gifts their own line.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.3s

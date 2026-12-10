@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-16",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "notebook",
+  "hook_formula": 2,
+  "topic": "Gifts get their own line, not rent's",
+  "angle": "Example $2,400 paycheck: bills $1,500, future you $200, gifts and treats $200, left to spend $500; gifts never come out of line 1. (rewrite: previous version was weak: old content standard (bar 1 < 3))",
+  "hook": "Stop paying for December gifts with ==bill== money.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Stop paying for December gifts with ==bill== money.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "Gifts aren't extra. They're a ==bill== you forgot.",
+      "score": 76
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way: gifts from bills. Right way: their own ==line==.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to buy gifts ==guilt-free==.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you gifts need their own ==line==.",
+      "score": 68
+    }
+  ],
+  "caption": "Stop paying for December gifts with bill money.\nOn an example $2,400 paycheck: bills $1,500, future you $200, gifts and treats $200, left to spend $500. Skip the gifts line and bills come up $200 short.\nSend this to the friend who says gifts are 'just this once'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Hook: \"Stop paying for December gifts with ==bill== money.\" is a command with no feeling and no number. The brief's hook, \"Gifts from rent money? Give them their own ==$200==.\", is stronger because it names the scene and the number. Better still, lead with the feeling: \"December gifts shouldn't eat your rent.\" Keep $200 for beat 2.",
+      "Stakes are low. $200 once is a small number, so nothing makes the viewer flinch. Add one stake that lands without extra math, e.g. \"Gifts aren't a surprise. They hit every December.\" Put that on screen in beat 4, or show what $200 short means: \"a late rent fee\". Don't invent a fee amount.",
+      "Beat 1 has only text and no visual. A sound-off viewer sees a plain sentence. Give it a visual, e.g. a 'count' or 'receipt' showing \"Gifts: $200\" being pulled out of \"Bills: $1,500\". The viewer then gets the problem in one second.",
+      "Beat 4's line, \"Gifts aren't a surprise. They show up every December. Give them their own line.\", is 14 words and too long for the final beat. The screen text repeats the hook idea without a new payoff. Shorten the line to \"Gifts show up every December. Give them a line.\" Make the on-screen rule number-led: \"Gifts: $200, before December\".",
+      "The caption's first line copies the hook, and \"Send this to the friend who says gifts are 'just this once'\" is the same template the playbook calls bot-like. Replace the first line with the example, then end on a 3-word comment prompt such as \"What's your gift number?\" This also invites replies. The post has no tangible take-away action either. Add \"Open your notes and write one gifts line today.\"",
+      "The naming is inconsistent. The hook says \"bill money\", beat 2 says \"Gifts and treats\", and the beat 4 count says \"gifts line\". The brief says rent. Pick one pair of words, e.g. \"bills\" and \"gifts line\", and use it everywhere. Also say once that the $200 covers gifts and treats, so the math reads as plain and honest."
+    ]
+  },
+  "scheduled_at": "2026-12-16T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 78",
+  "beats": [
+    {
+      "line": "Stop paying for December gifts with bill money.",
+      "text": "Stop paying for December gifts with ==bill== money.",
+      "label": "december",
+      "cta": false
+    },
+    {
+      "line": "On $2,400, gifts get their own $200 line.",
+      "text": "Gifts get their own ==line==",
+      "label": "the page",
+      "visual": {
+        "type": "split",
+        "title": "Example ==$2,400== paycheck",
+        "items": [
+          [
+            "Bills",
+            "$1,500"
+          ],
+          [
+            "Future you",
+            "$200"
+          ],
+          [
+            "Gifts and treats",
+            "$200"
+          ],
+          [
+            "Left to spend",
+            "$500"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "No line? Bills come up $200 short.",
+      "text": "No line, bills come up ==$200== short",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "no gifts line",
+          "value": "$1,300",
+          "note": "gifts took $200 from bills"
+        },
+        "right": {
+          "label": "gifts line",
+          "value": "$1,500",
+          "note": "bills stay whole"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Gifts aren't a surprise. They show up every December. Give them their own line.",
+      "text": "Give gifts their own ==line==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$200",
+        "label": "gifts line, ==before== December hits"
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Stop paying for December gifts with ==bill== money.",
+  "cover_sub": "",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.309
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-16T20:30:00-05:00",
+    "status": "queued"
+  }
+}
