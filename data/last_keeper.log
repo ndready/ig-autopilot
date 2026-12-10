@@ -82,3 +82,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.8s
+[autopilot] generate: 2026-12-16-0900-the-fed-hike-is-pocket-change-on-your-cr-r3 (reel, editor 7, hook #22 score 80, grade 0.5, gate pass)
+[autopilot] keeper: replaced 2026-12-16-0900-guess-the-number-3-000-card-100-a-month-r2 (old content standard (bar 2 < 3)) -> 2026-12-16-0900-the-fed-hike-is-pocket-change-on-your-cr-r3
+[autopilot] keeper: 2026-12-16-1000-move-50-on-payday-before-you-see-it-r2 still weak after 2 tries (old content standard (bar 2 < 3)); holding it and filling the slot from the bank
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-16 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["The same numbers appear four times: versus ($4/$47), big ($432), math ($38/$470/$432) and table. Slides 4 and 5 add nothing the versus slide hasn't shown. Cut the 'big' slide or the 'math' slide and use the freed slot for a new idea, such as what 5 minutes is worth ('$43 a year for 5 minutes, about $8 a minute') or a 'what to ask' slide.", "Slide 2 title 'Your savings aren't lazy. They're underpaid.' repeats the cover idea almost word for word. Make slide 2 the felt scene instead, for example 'Your savings account has never once texted you about its rate.' Keep 'underpaid' for the cover only."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.4 (best 6.7) -> rewrite: ["Stakes are the weak spot. $43 a year on $1,000 doesn't sting. Use the emergency-fund size the brief points to: change the big slide to '$432' with the title 'a year, on a $10,000 emergency fund, for a 5-minute check.' Keep $4 vs $47 as the simple versus slide.", "Table slide: 'Further along? $10,000 gap [+$432]' is vague and breaks the table's own title ('What savings earn in a year'), because it shows a gap, not earnings. Rewrite the rows as '$10,000 at 0.38% [+$38]' and '$10,000 at 4.70% [+$470]', with the total 'Gap [+$432]'. Right now the table mostly repeats the versus slide and adds a third number set."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ['Accuracy: slide 2 says "0.38% big-bank savings average", but the angle calls 0.38% the FDIC national average. Write "the 0.38% national average" on slide 2 so the label matches the caption and the table. The math itself is right: $3.80 rounds to $4, $47, $38, $470 and a $432 gap all check out.', 'Slides 2 and 3 repeat each other. Slide 2 already says "$4 a year", so the versus slide has no reveal. Cut the number from slide 2 and make it the felt scene instead: "Your emergency fund is on the clock. It\'s earning you coffee money." Then let the versus slide land $4 vs $47 as the first time the numbers appear.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

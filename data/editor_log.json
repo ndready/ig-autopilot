@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Accuracy: the table says '3 forgotten trials: about [-$468]' but '2 forgotten trials: [-$312]' has no 'about'. Both are rounded (311.76 and 467.64). Use the same style on both rows, e.g. '~$312' and '~$468', or drop 'about'. The math slide also shows '$155.88' in the body and '$156' in the line below it. Keep that, but say 'about $156' once so it reads as a deliberate round-off.",
-      "Versus slide: 'Day 1 $0 vs month 6 $78' adds a second number ($78) that the cover, big-number slide, caption and table never use. It dilutes the one number that matters ($156) and turns a 'forgot' story into a half-year story. Either use a compare with bars that lands on $156 (day 1 $0 vs month 12 $156), or swap this slide for something about the feeling, like 'Trial ends Tuesday. You're at work.'",
-      "The cover permission hook ('You're not careless. Free trials bet you'll forget.') takes the reader's side and is easy to read, which fits the playbook. But the brief's own line, 'A free trial is a $156 bill with a delay', is the more original and quotable idea. It is buried as a hook option and only appears in the title, so it never shows up on a slide. Put it on the big-number slide, e.g. number '$156' with the title 'a free trial is a bill with a delay'. That gives the carousel a fresher angle than 'cancel your subscriptions'.",
-      "Ending: two asks stack up, 'Send this to the friend who says...' plus 'Save this for your next free trial. Examples, not advice.' Pick one. The checklist is the save slide, so make the CTA only the send line and move 'Examples, not advice' to the caption, or cut it. The table with the 'screenshot this' kicker also competes with the checklist as the save slide. Fold the 'one cancelled = $156 not spent' payoff into the CTA or the big-number slide and drop the table. That also fixes the arc, since the table repeats the $156 for the third time (cover sub, big number, math, table).",
-      "Slide 2 body ('You signed up Sunday night for one show. The trial ends on a random Tuesday. The charge hits quietly, and you don't open the app.') runs about 26 words, which is heavy for a sound-off swipe. Cut to something like 'Sunday you sign up. Tuesday it ends. You never open the app.' Also swap the cover sub for a short tension line ('it's built to be forgotten') instead of repeating $156, as the playbook suggests. The stakes also stay modest at $156, so after the big number, add the one yearly gut-punch, e.g. 'That's 3 months of a streaming plan for something you never opened.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Slides 6 and 7 are the same content twice. The checklist (reminder, cancel, screenshot) is repeated as a table. Cut the table, or turn it into the payoff slide: 'Charge dodged: $155.88 a year'. Right now the second pass adds nothing and makes the deck feel padded.",
-      "$156 appears on slides 3, 4 and 5. The bars slide ('Day 1 $0 vs Month 12 $156') is a trivial comparison and the math slide repeats it. Replace the bars with something that shows a different idea, such as '$12.99 a month vs $156 a year, for an app you opened once'. Alternatively, drop the bars and keep the big number plus the math.",
-      "Slide 2 has a timeline inconsistency: 'Sunday you sign up' and 'Trial ends Tuesday' makes a 2-day trial. Most trials run 7 or 30 days, and the reminder rule says '2 days before'. Write 'Trial ends Tuesday. You're at work.' with the body 'You signed up a week ago. Forgot it by Wednesday.' Also keep the Sunday-night idea out of any hook alternatives, because a free trial doesn't bill while it's running.",
-      "Stakes are modest: a single $12.99 charge is a $156 year. Lead the stakes slide with the felt version ('$156 for an app you never opened'). If you want a bigger number, add an example like three forgotten trials, clearly labeled as an example, rather than a repeated $156.",
-      "The CTA is a good named-friend send line, but the body 'Examples, not advice.' is dead space. Replace it with 'Follow for one money page a day' (the account's cta_line). The caption also just repeats the cover; end it with a 3-word comment question like 'Which app got you?' so people have something to reply to."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Slide 3 says \"an app you never ==opened==\", slide 4 says \"opened once\", and the cover and slide 2 are about forgetting to cancel. Pick one story. Use \"an app you forgot about\" on slide 3 and \"a year, forgotten\" on slide 4, so the hook, body and caption all describe the same mistake.",
-      "The $156 figure appears on slides 3, 4 and 7, and again in the caption. Slide 7 (the table) repeats the checklist and the versus slide, so it adds nothing new. Cut it, or swap it for a slide that raises the stakes, such as 'Most people run 3 trials a year: $467'. The save slide should be the checklist, not a recap table.",
-      "The stakes are modest. $156 is a number people shrug at, and the stronger $467.64 sits mid-deck on a dense math slide. Move the 3-trial total into a big_number slide: '$468 a year. Three forgotten trials.' Keep the one-line math as support. The cover could pair it with the feeling: 'Three forgotten trials cost $468 a year.'",
-      "The cover sub \"that's the business model\" is a flat claim about how companies work, and nothing in the deck backs it up. Soften it to a tension line like 'they count on your Tuesday', or tie it to the reader: 'you're not the problem'. This also helps originality. The angle is the familiar 'free trials are traps' tip, so the fresh part has to be the reminder system and the 'bill with a delay' line. That line is your best phrase and currently only appears in the unused hooks.",
-      "The CTA 'Send this to the friend who says \"I'll cancel it later\"' is a good, specific send prompt, but check that the last post didn't use a send CTA as well. The caption ending 'Which app got you?' is fine, but 'Which app?' or 'Your worst trial?' is easier to answer in 3 words. The slide 2 body is also slightly muddled. Try 'Signed up Friday. Forgot by Monday. Charged Tuesday.' to make the timeline obvious at a glance."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Accuracy: $1,100 + $220 = $1,320 and $1,320 - $1,250 = $70, so $840 a year is right. But the hook 'That cheap apartment costs more than the pricey one' is a claim the viewer can't check yet. It's fine, but beat 1 should show 'cheap' and 'pricey' as two cards (e.g. '$1,100' vs '$1,250') so the contradiction lands in one second without reading the line.",
-      "Beat 2 works as a quiz, but the voice line reads 'Rent's $1,100 plus a $220 commute. Or $1,250, no commute. Which costs less?' Most viewers will do the sum and the answer is easy, so there's little tension. Add a 'most people pick the $1,100' line, or give a real pause before the reveal. Also drop the third option 'Exactly the same', which is a throwaway and clutters sound-off viewing.",
-      "Beat 3 reveal repeats the same quiz visual as beat 2, so the visuals don't vary. Make beat 3 a two-bar versus ($1,320 vs $1,250), with the $70 gap highlighted, instead of re-showing the options list. Then keep the count visual for beat 4 so the sequence is quiz, versus, count.",
-      "Stakes: $840 a year is okay but not shocking, and $70 a month is thin. Make it feel bigger by naming the hidden cost in a human way ('that's a month of groceries' or '$840 for a seat on the train'), or compare it to the rent gap of $150 so the reader sees you pay $150 more to save $220. Keep it as one number, not a chain.",
-      "Shareability is the weak spot. There's no send or save reason and no named person. The last beat is a statement and no one is told to act. End with the rule 'Rent + commute, not rent alone' as the on-screen text, and add a CTA like 'Send this to the friend apartment hunting' in the caption (this is the first send CTA, so it's fine). Add a one-day action: 'Add your commute to the listing price before you tour.'"
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.7,
     "pass": false,
@@ -3521,6 +3473,54 @@
       "The hook is clear but leans on the Fed, which many 22-35 readers don't think about, and it has no number. Try putting the gap in the cover: 'The Fed adds $2.50. Your card costs $224.' That is a clean A-vs-B with 2 numbers and no math. Alternatively keep the current hook and show '$2.50 vs $224' on the cover frame as well.",
       "Beat 1 is text only, so the first frame shows nothing. Add a visual under the hook, such as a small headline card 'Fed +0.25' beside a card statement, or a count-up of '$224' on a card balance. That also keeps the reel varied.",
       "Caption: 'Send this to the friend who's doomscrolling Fed news but never opened their card app' is long and a bit snarky. Shorten to 'Send this to the friend who reads Fed news but never opens their statement.' Then keep 'What's your APR?' as the 3-word question. Check your last post before reusing a send CTA, since the rule is at most every other post. Also verify the Fed outcome before publishing. The draft stays neutral ('a Fed move'), which is right, so keep it that way if the decision differs."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "The same numbers appear four times: versus ($4/$47), big ($432), math ($38/$470/$432) and table. Slides 4 and 5 add nothing the versus slide hasn't shown. Cut the 'big' slide or the 'math' slide and use the freed slot for a new idea, such as what 5 minutes is worth ('$43 a year for 5 minutes, about $8 a minute') or a 'what to ask' slide.",
+      "Slide 2 title 'Your savings aren't lazy. They're underpaid.' repeats the cover idea almost word for word. Make slide 2 the felt scene instead, for example 'Your savings account has never once texted you about its rate.' Keep 'underpaid' for the cover only.",
+      "The $10,000 example doesn't fit this audience, whose promise is 'save your first $1,000'. The $432 headline is a number most of them don't have. Lead with the $1,000 case and write the $43 gap as 'free money for a 5-minute check'. Keep $10,000 as one line in the table for people further along.",
+      "The 4.70% is a top advertised rate, but the caveat appears only on the versus slide, the CTA and the caption. The big, math and table slides present it as a plain fact. Add 'top advertised rate' to the labels on slides 4 and 7, or change the table row to '$1,000 at 4.70% (top rate)'. Checklist item 2 says 'Compare it to 0.38%'. Better: 'Compare it to the best rate you can find', because 0.38% is the weak benchmark.",
+      "The cover sub 'The same $1,000 earns $4 or $47 a year' is a full sentence stacked under a hook, and it's the same text as the fourth hook option. The playbook says to try a 3-5 word tension line or no sub. Try the sub 'Most savers never check' or drop it, and let slide 3 deliver the $4 vs $47 reveal so the contrast lands there."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Stakes are the weak spot. $43 a year on $1,000 doesn't sting. Use the emergency-fund size the brief points to: change the big slide to '$432' with the title 'a year, on a $10,000 emergency fund, for a 5-minute check.' Keep $4 vs $47 as the simple versus slide.",
+      "Table slide: 'Further along? $10,000 gap [+$432]' is vague and breaks the table's own title ('What savings earn in a year'), because it shows a gap, not earnings. Rewrite the rows as '$10,000 at 0.38% [+$38]' and '$10,000 at 4.70% [+$470]', with the total 'Gap [+$432]'. Right now the table mostly repeats the versus slide and adds a third number set.",
+      "Cover sub 'Most savers never check' is an unsupported claim, close to an invented stat. Replace it with a tension line like 'Same $1,000. Very different year.' or drop the sub. The hook itself is good, but 'underpaid' is the only strong word. 'Your savings are underpaid. Nobody told you.' puts the feeling first.",
+      "Slide 4 title 'free money' is hype-adjacent and wrong, because interest isn't free and the rate can change. Write 'a year in extra interest' instead. Slide 2's 'has never once texted you about its rate' is cute but vague. Show the pain: 'Your emergency fund is working for $4 a year.' The 0.38% belongs in the body as the one number.",
+      "Checklist is mushy. 'Compare it to the best rate' doesn't say where, and 'Move it only if it fits' is empty. Try: 'Find the APY on your emergency fund', 'Compare it to a top high-yield rate (no names)', 'Confirm it's FDIC insured', 'Move it only if the gap beats the hassle'. The CTA body ends on 'Examples, not advice.', which is stiff. Put that in the caption and give the CTA a stance: 'Loyalty pays $4. Rates pay $47.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy: slide 2 says \"0.38% big-bank savings average\", but the angle calls 0.38% the FDIC national average. Write \"the 0.38% national average\" on slide 2 so the label matches the caption and the table. The math itself is right: $3.80 rounds to $4, $47, $38, $470 and a $432 gap all check out.",
+      "Slides 2 and 3 repeat each other. Slide 2 already says \"$4 a year\", so the versus slide has no reveal. Cut the number from slide 2 and make it the felt scene instead: \"Your emergency fund is on the clock. It's earning you coffee money.\" Then let the versus slide land $4 vs $47 as the first time the numbers appear.",
+      "Slide 4 (big $432) and slide 7 (table $38 / $470 / gap $432) show the same number twice. Drop one. Keep the big number and replace the table with a slide the reader hasn't seen. For example: \"What to say when you check: 'What's my APY?'\" or a short 'where to look' list. If you keep the table, change slide 4 to the 5-minute habit.",
+      "Stakes: the audience is saving its first $1,000, so $4 vs $47 is small and the $10,000 fund in slide 4 isn't their reality. Keep $1,000 as the hero example. If you scale up, use a believable $3,000 cushion ($11 vs $141) or reframe slide 4 as \"$432 a year on $10,000, once you've built it\". Say it in one line without piling on extra numbers.",
+      "Talkability and hook: \"Nobody told you\" is a stock phrase and the cover takes no real side. Try \"Your bank pays you $4 to hold your emergency fund.\" That names the thing they own and a clear contradiction. Alternatively keep \"underpaid\" and change the sub to \"Your savings account. Same $1,000, $4 or $47.\" The CTA \"Send this to the friend whose savings just sit there\" is fine here, but don't reuse the send CTA on the next post."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Cover hook 'Your bank pays you $4 to hold your emergency fund.' states as fact something that only holds for a 0.38% account, and it never says $4 on what. Try 'Your emergency fund earns $4 a year. It could earn $47.' It's an A-vs-B contrast, it has two numbers, and it's still understood in one second. If you keep the original, change the sub to 'On $1,000 at the national average rate' so the $4 has a base.",
+      "Slide 2 ('Your emergency fund is on the ==clock==. And it's earning you coffee money.') is filler. 'On the clock' is a muddled metaphor, and $4 isn't coffee money, it's one coffee. Replace it with a felt line that takes the reader's side, such as 'Your savings are working. Just not very hard.' Or cut the slide and move the versus slide to position 2 so the contrast lands sooner.",
+      "Stakes are weak. $43 of difference on $1,000 doesn't hit, and the $432 big-number slide assumes $10,000, which this audience (saving their first $1,000) doesn't have. Frame it at their scale in one concrete comparison, for example '$43 a year is a free streaming sub'. Then use the $432 line as the 'later' payoff and tie it to the reader: 'Build it to $10,000 and the gap is $432.' The current 'once you've built it' is clumsy.",
+      "Checklist (slide 6) and table (slide 7) say nearly the same thing: check your APY, check the variable rate, check fees. Merge them. Keep one save slide and make its items specific: 'Log in, find the APY', 'Compare to the 4.70% top rate', 'Check it's FDIC insured', 'Move the money only if the gap beats the hassle'. Use the freed slide for something new, such as a math slide ('$1,000 x 0.38% = $3.80, $1,000 x 4.70% = $47').",
+      "The CTA is send-only and gives no action for today. Add one 3-word action on the cta slide, 'Check your APY tonight', then the send line naming the friend ('the one who says savings are fine'). Add a bolder stance to the caption to prompt replies, such as 'Your bank isn't loyal to your emergency fund either.' Keep the 'rates are variable, top advertised rate, no advice' caveat. It's good."
     ]
   }
 ]
