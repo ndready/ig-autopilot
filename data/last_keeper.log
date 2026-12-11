@@ -65,3 +65,16 @@
 [autopilot] voice: 4 lines, 14.9s
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] generate: 2026-12-17-1200-a-paycheck-needs-4-lines-not-40-categori (reel, editor 7.1, hook #3 score 84, grade 3.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Hook: 'Pay in 4 and pay monthly aren't the same.' is a correct statement, not a feeling or a scene. A tired thumb has no reason to stop. Try a named scene plus a flip, e.g. 'That checkout button says pay later. Not all of them are free.' Or take the reader's side: 'Nobody explains the two buttons at checkout.' Keep it at 10 words or fewer, with no jargon in the first second.", 'Beat 3 repeats beat 2. The versus visual already shows $0 vs $82, then the count card shows $82 again. Cut the $82 from the beat 2 versus (keep only the A-vs-B labels) and let beat 3 be the reveal. Or merge them into one versus beat and use the saved time to loop back to the hook.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ['Hook "That pay later button isn\'t always free." is mild and generic. It names a thing people use but takes no side and has no feeling or number. Try "Pay in 4 is free. The 12-month button isn\'t." That gives a clean A-vs-B contrast a tired thumb gets in one second. Or use the draft\'s own "Nobody explains the two buttons at checkout.", which takes the reader\'s side.', 'The $482 figure is correct: $400 at 35.99% APR over 12 months is about $40.16 a month, or about $482 total. But the stake is only $82, and the 35.99% is a ceiling the draft itself calls not typical. Make that number the payoff. Put "$82 extra on a $400 gift" on screen as the big count, since the interest is the surprise, and drop 35.99% from the main frame. Keep the ceiling note in the caption.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Accuracy: the 12-month math checks out. $400 at 35.99% APR is about $40.19 a month, roughly $482 total, so $82 extra is right. But beat 1 shows '$40 x 12', which is $480 and implies $80. Change it to '$40.19 x 12' or '~$482 total' so the screen matches the $82 on beat 2 and in the caption.", "Accuracy: 'The 12-month button isn't [free]' overclaims. Plenty of 12-month plans are 0% APR. Use 'The 12-month button might not be.' or 'Check the 12-month button.' Beat 2 should say 'up to $82 more', not 'costs $82 more'. The 35.99% figure is a ceiling, and the screen never says so."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.4s

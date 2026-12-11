@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-17",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Pay in 4 vs pay monthly are not the same thing",
+  "angle": "Example $400 gift: four $100 payments cost $0 interest, while a longer monthly loan can reach 35.99% APR (a ceiling, not typical), so ask which one it is before you tap.",
+  "pillar": "debt_basics",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "Both checkout buttons look ==harmless==. One might not be.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Both checkout buttons look ==harmless==. One might not be.",
+      "score": 84
+    },
+    {
+      "formula": 17,
+      "text": "Pay in 4 and ==pay monthly== aren't the same.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ask if pay later has ==interest==.",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"It's just pay later.\" ==Not always==.",
+      "score": 68
+    },
+    {
+      "formula": 19,
+      "text": "Do this before you tap ==pay later==.",
+      "score": 62
+    }
+  ],
+  "caption": "Both checkout buttons look harmless. One might not be.\nExample: four $100 payments can cost $0 in interest. A 12-month loan at the 35.99% APR ceiling (not typical) turns a $400 gift into about $482. That's up to $82 extra.\nSend this to the friend who taps pay later on everything.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the math holds. $400 at 35.99% APR over 12 months is about $40.17 a month, so roughly $482 total and $82 interest. Keep 'about' or 'up to' everywhere. Also say once, in caption or voice, that pay in 4 can still carry late fees, so '$0' means $0 interest only.",
+      "Beat 2 on-screen text 'Same gift. ==$0== or $82' drops the 'up to'. A sound-off viewer reads $82 as the normal cost. Change it to 'Same gift. $0 or up to $82' or put 'max' on screen. The versus visual already says 'not typical', but the headline text is what people read.",
+      "Beat 4 'Pay later isn't ==free== until you ask' is illogical, because asking doesn't make it free. It also isn't a rule people can save. Write a concrete rule instead: 'Ask: interest, yes or no?' or 'Four payments, $0 interest. Twelve months, ask.'",
+      "Hook 'Both checkout buttons look harmless. One might not be.' is vague. 'One might not be' hedges, and it never says what the two buttons are. Name them so the scene is clear in one second: 'Pay in 4 and pay monthly look identical. They're not.' Or take the reader's side: 'Checkout buttons are designed to look the same.' Rotate the 'not your fault' pattern here.",
+      "Beats 2 and 3 repeat the same $82 point, and the reel then shows two different numbers ($82 and $482). Pick one number that matters. Cut the count beat, or make it the single payoff, '$82 extra on a $400 gift', and use the freed beat or time to land the rule. Beat 3 is also a worst-case figure, so it may feel scary rather than useful. The caption's send CTA is fine, but 'friend who taps pay later on everything' is generic. Try 'the friend who says it's only four payments'.",
+      "Visual: beats 1 and 4 are plain text, and only beats 2 and 3 show anything. Give beat 1 a visual, such as two identical checkout buttons side by side that split on 'one might not be'. Make the last beat a checklist-style card, 'Ask before you tap: interest? APR? late fee?', rather than a text line."
+    ]
+  },
+  "scheduled_at": "2026-12-17T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 85",
+  "beats": [
+    {
+      "line": "Both checkout buttons look harmless. One might not be.",
+      "text": "Both checkout buttons look ==harmless==. One might not be.",
+      "label": "checkout",
+      "cta": false
+    },
+    {
+      "line": "Same gift. Four payments can be $0. Twelve months, up to $82.",
+      "text": "Same gift. ==$0== or $82",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "pay in 4",
+          "value": "$0",
+          "note": "4 x $100, no interest"
+        },
+        "right": {
+          "label": "12 months",
+          "value": "up to $82",
+          "note": "35.99% max, not typical"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "At the max rate, that's $482 total. Not typical.",
+      "text": "The max: ==$482== total",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$482",
+        "label": "for a $400 gift: 12 x $40.19 at the ==35.99%== max"
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay later isn't free until you ask.",
+      "text": "Pay later isn't ==free== until you ask",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Both checkout buttons look ==harmless==. One might not be.",
+  "cover_sub": "same look, different cost",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.416
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-17T20:30:00-05:00",
+    "status": "queued"
+  }
+}
