@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-17",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Move your bill due dates to just after payday",
+  "angle": "A checklist: list each bill's due date, ask each company to move it to the day after payday (many allow it, check yours), then save the new dates as a one-page table.",
+  "pillar": "paycheck_math",
+  "score": 83,
+  "hook_formula": "timing (Broke by the {day}th is a timing problem)",
+  "hook": "Broke by the 20th is a ==timing== problem.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 91,
+  "hooks": [
+    {
+      "formula": "timing (Broke by the {day}th is a timing problem)",
+      "text": "Broke by the 20th is a ==timing== problem.",
+      "score": 91
+    },
+    {
+      "formula": "permission / not-your-fault flip",
+      "text": "It's not your spending. It's ==when== bills hit.",
+      "score": 86
+    },
+    {
+      "formula": "10 If This, Then Watch (identity call-out)",
+      "text": "If you're broke by the 20th, ==move== your due dates.",
+      "score": 84
+    },
+    {
+      "formula": "named scene + A-vs-B contrast",
+      "text": "Rent's due the 1st. Payday's the ==5th==.",
+      "score": 81
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop paying bills on ==their== schedule.",
+      "score": 74
+    }
+  ],
+  "caption": "Broke by the 20th is a timing problem.\nBills that land before payday get paid from money you don't have yet. Move them to the day after. In our example, one $35 late fee a month adds up to $420 a year.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 8,
+    "numbers": 27,
+    "humanizer": 95,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: slide 2 says 'You pay with money you don't have yet.' The versus slide says a bill due the 1st is 'Paid with leftovers.' These contradict each other. If rent is due the 1st and payday is the 5th, you pay from last month's leftovers, not money you don't have. Rewrite slide 2 to: 'Rent hits the 1st. Payday's the 5th. You pay from last month's leftovers, so you can't see what's really left.'",
+      "Logic gap: the cover says 'Broke by the 20th is a timing problem,' but moving dates doesn't add money on a monthly paycheck. It stops late fees and overdrafts and lets you see what's left after bills. Soften the claim without losing the hook. Try the sub line 'Bills before payday make the month look worse than it is.' Add one honest line to the caption: 'It won't add money. It stops the fees and the surprise.'",
+      "Stakes: the 'big' slide ('$420 a year from one $35 late fee a month') is a hypothetical, and the link to moving due dates is thin. The '$4,200 over 10 years' in the body is a second number competing with the first. Cut the 10-year line, keep one number, and say what it is: 'A $35 late fee, 12 months in a row = $420.' Or make the real number the hero: '$1,500 of bills, all moved to one day.'",
+      "Visual: the table slide has four rows that all say '6th', so it shows nothing new. Change the rows to old to new (e.g. 'Rent [-$1,100]   1st to 6th'). The screenshot then shows the change and is something to save. Also drop the [-$] brackets if the renderer doesn't style them. The 'Future you $300' line on the split slide is unexplained, so label it 'Savings' or cut that slide, since it is a different idea (budget split) from due dates.",
+      "Talkability: the cover is a good hook but a bit agreeable. Make slide 6 ('Not every bill will move') the stance: 'Landlords say no more than you think. Ask anyway.' For the CTA, replace the plain send line with a prompt that invites replies in 3 words, e.g. 'What day are you paid?' The caption is flat. Open it with the feeling ('Rent due the 1st, payday the 5th. Sound familiar?') rather than repeating the cover."
+    ]
+  },
+  "scheduled_at": "2026-12-17T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 83",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Broke by the 20th is a ==timing== problem.",
+      "sub": "Your bills land on the wrong days.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Bills don't care when you get paid.",
+      "body": "Rent hits the 1st. Payday's the 5th. You pay with money you don't have yet."
+    },
+    {
+      "template": "big",
+      "number": "$420",
+      "title": "a year from one $35 late fee a month",
+      "body": "Example numbers. Over 10 years, that's $4,200."
+    },
+    {
+      "template": "versus",
+      "title": "Payday lands on the ==5th==",
+      "left": {
+        "label": "Due the 1st",
+        "value": "4 days early",
+        "note": "Paid with leftovers"
+      },
+      "right": {
+        "label": "Due the 6th",
+        "value": "1 day after",
+        "note": "Paid from new paycheck"
+      }
+    },
+    {
+      "template": "split",
+      "title": "Your ==$2,800== paycheck, bills first",
+      "body": "Bills first. The rest is yours, guilt-free.",
+      "items": [
+        [
+          "Bills",
+          "$1,500"
+        ],
+        [
+          "Future you",
+          "$300"
+        ],
+        [
+          "Left to spend",
+          "$1,000"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the catch",
+      "title": "Not every bill will ==move==",
+      "body": "Many companies allow it. Some don't. Check the app or call."
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "List each bill's due date",
+        "Circle the day after payday",
+        "Ask each company to move it",
+        "Save the new dates"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "New due dates",
+      "rows": [
+        [
+          "Rent [-$1,100]",
+          "6th"
+        ],
+        [
+          "Phone [-$60]",
+          "6th"
+        ],
+        [
+          "Car insurance [-$140]",
+          "6th"
+        ],
+        [
+          "Card minimum [-$200]",
+          "6th"
+        ]
+      ],
+      "total": [
+        "Due the 6th",
+        "[-$1,500]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's broke by the 20th.",
+      "body": "Examples, not advice. Check each company's rules before you move a date."
+    }
+  ],
+  "alt_text": "Nine-slide carousel from onepage.habits about moving bill due dates to the day after payday. It shows an example $420 yearly late-fee cost, a before-and-after comparison, a $2,800 paycheck split, a four-step checklist and a table of new due dates.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-17T12:00:00-05:00",
+    "status": "queued"
+  }
+}

@@ -35,3 +35,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.6s
+[autopilot] generate: 2026-12-17-0900-your-gym-membership-costs-96-a-visit (reel, editor 6.8, hook #14 score 84, grade 1.2, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-17 gate failed (1): ['Slides [8] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Accuracy: slide 2 says 'You pay with money you don't have yet.' The versus slide says a bill due the 1st is 'Paid with leftovers.' These contradict each other. If rent is due the 1st and payday is the 5th, you pay from last month's leftovers, not money you don't have. Rewrite slide 2 to: 'Rent hits the 1st. Payday's the 5th. You pay from last month's leftovers, so you can't see what's really left.'", "Logic gap: the cover says 'Broke by the 20th is a timing problem,' but moving dates doesn't add money on a monthly paycheck. It stops late fees and overdrafts and lets you see what's left after bills. Soften the claim without losing the hook. Try the sub line 'Bills before payday make the month look worse than it is.' Add one honest line to the caption: 'It won't add money. It stops the fees and the surprise.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.9) -> rewrite: ["Accuracy: the cover promises a fix for 'broke by the 20th', but the caption says 'won't add money'. Change the cover sub 'Bills before payday make the month look worse.' to something like 'Same money. Fewer surprise overdrafts.' so the promise matches the payoff. Also change the caption's 'It stops the fees and the surprise' to 'It can help you dodge overdraft fees', since 'stops' is a guarantee.", "Accuracy/clarity: the table row 'Total moved [-$1,500]' has stray brackets and a minus sign, which reads like money leaving. Write 'Total moved | $1,500'. The 'Insurance 15th to 6th' and 'Card 22nd to 6th' rows are ambiguous because the new date could be earlier or later. Add 'next month' or note the shift, e.g. 'Card: 22nd to 6th (later)', and drop the examples where the date moves earlier."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.9) -> rewrite: ["The hook and body don't match. The cover says 'broke by the 20th', but the whole carousel is about the 4 days before the 5th payday, and moving due dates won't fix a month-end squeeze. Change the cover to 'If rent hits before payday, ==move== it.' or 'Your rent clears before your paycheck does.' That names the actual scene and still needs no math.", "Slide 3 ('$420 a year from one $35 overdraft fee a month') makes the reader assume the fee happens every month. Make it a clear example and put the felt version first. For instance, title it '$420 a year for being paid ==4 days late==' and make the body 'Example: one $35 overdraft fee a month.' That keeps one big number and states the assumption plainly."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
