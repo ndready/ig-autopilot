@@ -50,3 +50,18 @@
 [autopilot] generate: editor 6.7 (best 6.9) -> rewrite: ["The hook and body don't match. The cover says 'broke by the 20th', but the whole carousel is about the 4 days before the 5th payday, and moving due dates won't fix a month-end squeeze. Change the cover to 'If rent hits before payday, ==move== it.' or 'Your rent clears before your paycheck does.' That names the actual scene and still needs no math.", "Slide 3 ('$420 a year from one $35 overdraft fee a month') makes the reader assume the fee happens every month. Make it a clear example and put the felt version first. For instance, title it '$420 a year for being paid ==4 days late==' and make the body 'Example: one $35 overdraft fee a month.' That keeps one big number and states the assumption plainly."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-17-1000-move-your-bill-due-dates-to-just-after-p (carousel, editor 6.9, hook #timing (Broke by the {day}th is a timing problem) score 91, grade 3.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Hook: 'Your paycheck needs ==4 lines==, not 40 categories.' is a tidy A-vs-B, but it opens as an instruction, not a feeling. The playbook says to try 'not your fault' openers. Try 'Budgeting apps don't fail because you're lazy. 40 categories do.' or lead with the callout 'This is for everyone who quit a budgeting app' (your own hook #5). Either one makes a tired viewer feel seen in the first second.", 'Beat 1 and beat 4 have no visual, so they are text only. For beat 1, show a messy 40-row category list collapsing into 4 lines (a flip or versus visual). That makes the contrast visible sound-off and gives the hook something to loop back to.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ['Beats 3 and 4 both use the `count` visual, so the last half of the reel looks the same. Swap beat 4 for a `bars` or `compare` visual: Bills $1,200, Everyday $700, Future you $300, Fun $200, with Bills highlighted as half. Then the 50% rule is shown, not just stated.', "The reel never loops back to the hook. The last beat text 'Bills at half your pay' is a new idea. Make the final beat text 'Four lines. Not forty.' and keep the 50% as a small label or a caption line. That gives one idea, a loop, and a stronger rewatch."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 7.1) -> rewrite: ["BLOCKER, the math is wrong: $1,200 + $700 + $300 + $200 = $2,600, not $2,400. This appears in beat 2, beat 4 and the caption. Fix: keep the $2,400 paycheck and change Everyday to $600 and Fun to $300 (1,200 + 600 + 300 + 300 = 2,400). Future you stays $300, so $3,600 a year and 'bills are half' stay true. Update the split items, the bars items and the caption to match.", "Beat 4 repeats the same four items in `bars` that beat 2 already showed in `split`. A sound-off viewer sees the same data twice. Replace beat 4 with a flip or versus visual: '40 categories' crossed out against '4 lines', with the text 'Four lines. Not forty.' That loops back to the hook. Or use bars that show only Bills at $1,200 vs the rest at $1,200 to make 'half' the payoff."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.9s
+[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]

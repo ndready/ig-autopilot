@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-17",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "A paycheck needs 4 lines, not 40 categories",
+  "angle": "Example $2,400 paycheck: bills $1,200, everyday $700, future you $300, fun $200, which is a simpler page than an app you quit.",
+  "pillar": "paycheck_math",
+  "score": 78,
+  "hook_formula": 3,
+  "hook": "Budgeting apps don't fail because you're ==lazy==. 40 categories do.",
+  "style": "breakdown",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 3,
+      "text": "Budgeting apps don't fail because you're ==lazy==. 40 categories do.",
+      "score": 84
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone who ==quit== a budgeting app.",
+      "score": 76
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your paycheck needs ==4 lines==, not 40 categories.",
+      "score": 72
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==simplify== your budget to 4 lines.",
+      "score": 70
+    },
+    {
+      "formula": "4 The Replacement",
+      "text": "I replaced 40 categories with ==4 lines==.",
+      "score": 55
+    }
+  ],
+  "caption": "Budgeting apps don't fail because you're lazy. 40 categories do.\nExample only: a $2,400 paycheck in 4 lines. Bills $1,200, everyday $700, future you $300, fun $200. Paid monthly, that's $3,600 a year for future you, and fun is in the plan on purpose.\nSend this to the friend who quit their budgeting app.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.1,
+    "hook_words": 10,
+    "numbers": 2,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 6
+    },
+    "notes": [
+      "Beats 3 and 4 both use the `count` visual, so the last half of the reel looks the same. Swap beat 4 for a `bars` or `compare` visual: Bills $1,200, Everyday $700, Future you $300, Fun $200, with Bills highlighted as half. Then the 50% rule is shown, not just stated.",
+      "The reel never loops back to the hook. The last beat text 'Bills at half your pay' is a new idea. Make the final beat text 'Four lines. Not forty.' and keep the 50% as a small label or a caption line. That gives one idea, a loop, and a stronger rewatch.",
+      "The 'Send this to the friend who quit.' send CTA is in both the beat 4 voiceover and the caption. Playbook says that line reads like a bot and send CTAs should run at most every other post. Replace the spoken CTA with a 3-word comment prompt such as 'How many categories?', or make the send line more specific: 'Send it to whoever has 40 categories.'",
+      "Beat 2 line says 'bills, groceries and gas, future you, fun', but the visual says 'Everyday: food, gas', and the line starts with 'Example:'. Make the spoken line match the screen: 'Bills. Everyday. Future you. Fun.' Also, beat 1 on-screen 'That's the whole page' and beat 2 'That's the page' say the same thing. Change beat 2's text to the split's payoff, for example 'Every dollar gets one of four jobs.'",
+      "Nothing tells the viewer what to do today, so usefulness is low. Add a one-line action in beat 4 or the caption: 'Take your pay. Make four lines tonight.' Also say 'monthly paycheck' once in the voiceover, because $3,600 a year only works if the $300 is monthly. The caption says it but the spoken line doesn't.",
+      "'Budgeting apps don't fail because you're lazy' is already a proven line from your Threads posts. It works, but it is not fresh for followers who saw it. Keep it, but make the second half carry the originality: '40 categories do. A tired brain can't.' Or open with the callout 'This is for everyone who quit a budgeting app.' and test it against this hook."
+    ]
+  },
+  "scheduled_at": "2026-12-17T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 84",
+  "beats": [
+    {
+      "line": "Budgeting apps don't fail because you're lazy. Forty categories do.",
+      "text": "Budgeting apps don't fail because you're lazy. ==40 categories== do.",
+      "label": "not your fault",
+      "visual": {
+        "type": "flip",
+        "myth": "40 categories, every dollar tracked",
+        "fact": "4 lines. That's the whole page.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Example: bills, groceries and gas, future you, fun.",
+      "text": "Four lines. That's the page.",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Example paycheck: ==$300== is future you",
+        "items": [
+          [
+            "Bills",
+            "$1,200"
+          ],
+          [
+            "Everyday: food, gas",
+            "$700"
+          ],
+          [
+            "Future you",
+            "$300"
+          ],
+          [
+            "Fun",
+            "$200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Fun gets $200 on purpose. Future you: $3,600 a year.",
+      "text": "$3,600 for future you",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$3,600",
+        "label": "a year for ==future you== at $300 a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Bills at half. Send this to the friend who quit.",
+      "text": "Bills at half your pay",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "50%",
+        "label": "bills at ==half== your pay: $1,200 of $2,400"
+      },
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Budgeting apps don't fail because you're ==lazy==. 40 categories do.",
+  "cover_sub": "",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.949
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-17T14:00:00-05:00",
+    "status": "queued"
+  }
+}
