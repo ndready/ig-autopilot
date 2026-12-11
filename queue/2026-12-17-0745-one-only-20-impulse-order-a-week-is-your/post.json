@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-17",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "One 'only $20' impulse order a week is your first $1,000",
+  "angle": "Example: $20 x 52 = [-$1,040] a year, shown as a weekly leak to plan for, with no shame.",
+  "pillar": "first_1000",
+  "score": 80,
+  "hook_formula": 20,
+  "hook": "You're allowed to spend ==$20==. Just see the total.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to spend ==$20==. Just see the total.",
+      "score": 82
+    },
+    {
+      "formula": 12,
+      "text": "'It's only ==$20==.' Sure. Add it up.",
+      "score": 78
+    },
+    {
+      "formula": 14,
+      "text": "This is for the 'it's only ==$20==' orderer.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes is wrong. The ==$20 order== is the leak.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what 'only ==$20==' adds up to.",
+      "score": 74
+    }
+  ],
+  "caption": "You're allowed to spend $20. Just see the total.\nOne $20 delivery or Target run a week adds up to $1,040 a year. No guilt, it's just a weekly leak you can plan for, and the treat stays.\nSend this to the friend who says 'it's only $20'.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 93,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: \"You're allowed to spend $20. Just see the total.\" is kind, but \"see the total\" is vague and names no scene. The brief's hook, \"'It's only $20' is your first $1,000.\", has more tension and a clearer contradiction. Try \"'It's only $20' is how $1,040 leaves.\" or \"'It's only $20.' Every week. That's $1,040.\" Either keeps one number and a recognisable phrase people say out loud.",
+      "Mixed message: beat 1 says spend the $20 guilt-free, beat 3 says move the same $20 on Friday and call it \"$1,040 saved\", and beat 4 says to do either. A tired viewer can't tell which one to do. Pick one idea, e.g. \"Keep the treat, just pay yourself first.\" Change beat 3 to \"Move $20 first. Order with what's left.\" so the treat and the saving both survive.",
+      "\"Same $20, moved on Friday. That's $1,040 saved.\" repeats $1,040 for the third time (beat 2, beat 3, caption). Beat 3 should add something new, like a time frame (\"By next December, $1,040 is sitting there\") or a smaller step (\"Start with $10 a week: $520\"). Right now the flip reads as filler.",
+      "The caption \"No guilt, it's just a weekly leak\" works against the no-shame tone, because \"leak\" and \"surprise goes\" imply a mistake. Use \"a weekly habit you can plan for\". Also the caption's first line copies the hook and its send CTA is a standard template. Add a 3-word comment prompt such as \"What's your 'only' order?\" and keep the send line only if you haven't used it in the last post.",
+      "Talkability is the weak spot. Nothing here is bold enough to argue with. Add a stance in the last beat, e.g. \"Your 'only $20' is the biggest bill you never see.\" The receipt is a good concrete scene. Make it more recognisable (\"Friday night delivery, 'just this once'\") so viewers say \"this is me\"."
+    ]
+  },
+  "scheduled_at": "2026-12-17T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 81",
+  "beats": [
+    {
+      "line": "You're allowed to spend $20. Just see the total.",
+      "text": "You're allowed to spend ==$20==. Just see the total.",
+      "label": "the usual suspect",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$20== 'only' order",
+        "items": [
+          [
+            "Burrito bowl",
+            "[-$12]"
+          ],
+          [
+            "Chips",
+            "[-$3]"
+          ],
+          [
+            "Delivery fee",
+            "[-$2]"
+          ],
+          [
+            "Tip",
+            "[-$3]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$20]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One $20 delivery or Target run a week: $1,040 a year.",
+      "text": "$20 x 52 = ==$1,040==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,040",
+        "label": "a year of ==one== 'only $20' a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Same $20, moved on Friday. That's $1,040 saved.",
+      "text": "Same $20, ==saved==",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "$20 on Friday: ordered, gone",
+        "fact": "Same $20 moved on Friday: $1,040 saved",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Still your first $1,000. Just on purpose.",
+      "text": "Plan the $20, keep the treat",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Plan the ==$20==, keep the treat",
+        "items": [
+          "Budget one $20 treat a week",
+          "Or move $20 on order day",
+          "Treat stays. Surprise goes."
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "You're allowed to spend $20",
+  "cover_sub": "most people guess low",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.059
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-17T09:45:00-05:00",
+    "status": "queued"
+  }
+}
