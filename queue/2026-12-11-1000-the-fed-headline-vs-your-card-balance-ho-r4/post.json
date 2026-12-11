@@ -85,8 +85,8 @@
     ]
   },
   "scheduled_at": "2026-12-11T10:00:00-05:00",
-  "status": "queued",
-  "attempts": 0,
+  "status": "error",
+  "attempts": 1,
   "design": "onepage.habits",
   "bar": 3,
   "ground": "cobalt",
@@ -202,5 +202,6 @@
     "status": "queued"
   },
   "regen_tries": 4,
-  "upgrade": "scroll-stop-2026-12-08"
+  "upgrade": "scroll-stop-2026-12-08",
+  "error": "17841411891304923/media_publish: Application request limit reached (code 4)"
 }
