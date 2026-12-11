@@ -78,3 +78,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.4s
+[autopilot] generate: 2026-12-17-1830-pay-in-4-vs-pay-monthly-are-not-the-same (reel, editor 6.1, hook #22 score 84, grade 1.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Usefulness: nothing the viewer can do today. Change the last beat from 'Judge the ==month==' to a rule plus action, e.g. 'Set a fun-money number on payday' or 'Fun money: pick a number, spend it guilt-free'. The caption needs one action line too.", "Caption: 'Say your fun money is $200 a month (just an example).' This is the 'Say...' setup the playbook says to stop using. Write 'Picture $200 a month of fun money. A $90 weekend leaves $110.' Also put 'example' into the voiceover beat 2: 'Let's use $200 of fun money as an example.' Right now only the caption says it's hypothetical."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ['Accuracy: beat 3 says "$110 left, about $37 a week". $110 over a 4-week month is $27.50 a week. $37 only works if you split it over the 3 weeks after the weekend, and the reel never says that. The angle is a 4-week average, so pick one framing. Write "==$110== left, about $27 a week" with the line "That leaves $110 for the other 3 weeks, about $37 a week" only if you add "other 3 weeks" on screen. Simplest fix is to drop the weekly figure and keep "$110 left for the month".', 'Hook: "One $90 weekend didn\'t wreck your month" is clear, but the brief is a myth flip and this is a flat statement. Make it take the reader\'s side and name the feeling, e.g. "Stop feeling guilty about one $90 weekend." Or keep it and cut the receipt\'s "Wrecked? No." total so the first beat doesn\'t answer itself.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: the brief says '$90 weekend', the line says 'You spent 45% of it' and then 'That leaves $110 for the month'. $90 of $200 is 45%, so the math holds. But the example only works if $200 is the monthly fun budget, and the beats never say 'a month' until the caption. Beat 2: change 'Say your fun money is $200.' to 'Your fun money is $200 a month.' (and drop 'Say', a flagged opener). Beat 2's on-screen text should read '$200 a month, 45% spent'.", "Voice: beat 2 line 'Say your fun money is $200' and the caption 'Say your fun line is $200' repeat the 'Say...' setup the playbook calls a bot tell. Rewrite as 'Your fun money is $200 a month. This weekend took $90.' Same fix in the caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.2s

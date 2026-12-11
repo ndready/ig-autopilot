@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-17",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "One $90 weekend doesn't wreck your month",
+  "angle": "Myth flip: with an example $200 fun line, a $90 weekend leaves $110 for the rest of the month, so judge the 4-week average, not one weekend.",
+  "pillar": "guilt_free",
+  "score": 77,
+  "hook_formula": 2,
+  "hook": "Stop feeling ==guilty== about one $90 weekend.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Stop feeling ==guilty== about one $90 weekend.",
+      "score": 80
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==$90== weekend.",
+      "score": 74
+    },
+    {
+      "formula": 22,
+      "text": "One ==$90== weekend didn't wreck your month.",
+      "score": 72
+    },
+    {
+      "formula": 12,
+      "text": "\"I blew it this weekend.\" ==Did== you?",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==regrets== one good weekend.",
+      "score": 63
+    }
+  ],
+  "caption": "Stop feeling guilty about one $90 weekend.\nSay your fun line is $200 a month (an example). A $90 weekend leaves $110 for the rest of the month. Judge the month, not the weekend.\nFollow for one money page a day\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 62,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 4,
+      "stakes": 4,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the brief says '$90 weekend', the line says 'You spent 45% of it' and then 'That leaves $110 for the month'. $90 of $200 is 45%, so the math holds. But the example only works if $200 is the monthly fun budget, and the beats never say 'a month' until the caption. Beat 2: change 'Say your fun money is $200.' to 'Your fun money is $200 a month.' (and drop 'Say', a flagged opener). Beat 2's on-screen text should read '$200 a month, 45% spent'.",
+      "Voice: beat 2 line 'Say your fun money is $200' and the caption 'Say your fun line is $200' repeat the 'Say...' setup the playbook calls a bot tell. Rewrite as 'Your fun money is $200 a month. This weekend took $90.' Same fix in the caption.",
+      "Hook: the chosen hook 'One $90 weekend didn't wreck your month' is not the draft's beat 1 text. Beat 1 and the caption both open with 'Stop feeling guilty about one $90 weekend.' Pick one. The guilt line is more direct, but 'Stop feeling...' tells the reader what to do. A reader-side flip lands better: 'Guilt about one $90 weekend is the real overspend.' Or keep the myth flip and put it on beat 1 so the brief, hook and video match.",
+      "Stakes and shareability are weak. $90 vs $110 is small and there's no one to send it to. Add a tag-worthy line in the caption: 'Send this to the friend who says they blew it after one dinner out.' Use it only if the last post didn't use a send CTA. Better still, add a payoff number that bites: 'Guilt costs you the fun you already budgeted.'",
+      "Ending: beat 4 'Judge the month, not the weekend' is a fine rule, but the loop back to the hook is soft and there's no action for today. Add a 3-word comment prompt or a one-step action: 'Set a monthly fun number. What's yours?' Also the brief mentions a '4-week average' that never appears. Either show '4 weeks' on screen or cut it. Beat 4's count visual repeats beat 3's $110, so show a new element, such as a weekly row ('Week 1: $90, Weeks 2-4: $110 total') instead of the same number twice."
+    ]
+  },
+  "scheduled_at": "2026-12-17T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 86",
+  "beats": [
+    {
+      "line": "Stop feeling guilty about one $90 weekend.",
+      "text": "Stop feeling ==guilty== about one $90 weekend.",
+      "label": "the myth",
+      "cta": false
+    },
+    {
+      "line": "Say your fun money is $200. You spent 45% of it, on purpose.",
+      "text": "$200 fun money, ==45%== spent",
+      "label": "example",
+      "visual": {
+        "type": "flip",
+        "myth": "Blew my month",
+        "fact": "Spent 45% of my fun money, on purpose",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "That leaves $110 for the month. Planned fun isn't a leak.",
+      "text": "==$110== left for the month",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$200== fun money",
+        "items": [
+          [
+            "Weekend",
+            "$90"
+          ],
+          [
+            "Left",
+            "$110"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Judge the month, not the weekend.",
+      "text": "Judge the ==month==, not the weekend",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$110",
+        "label": "left of $200 after the ==weekend=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Stop feeling ==guilty== about one $90 weekend.",
+  "cover_sub": "you didn't blow it",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.224
+  }
+}
