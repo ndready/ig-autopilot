@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "time": "14:43",
+  "scheduled_at": "2026-12-17T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "$1,000 feels tiny when the news is loud.\n\nit can still buy a bare-bones month. that's not nothing.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'the news is loud' is vague. Open with the feeling: a $1,000 cushion feels tiny.",
+      "The division line is a worked example, which Threads shouldn't have. Say 'a bare-bones month' instead.",
+      "Three numbers in a chain ($1,000, $250, 4 weeks) fail the one-number rule. Keep $1,000 only."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-17-1443-1-000-feels-tiny-when-th.jpg",
+  "card": "$1,000 ÷ [-$250] a week = ==4 weeks=="
+}

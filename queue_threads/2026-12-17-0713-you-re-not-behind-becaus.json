@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "time": "07:13",
+  "scheduled_at": "2026-12-17T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you're not behind because you're bad at money.\n\nwhen rent eats 43% of your paycheck, anyone would feel behind. that's math, not character.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Strong not-your-fault opener, but there's no number or concrete noun. 'the math got harder' is vague.",
+      "Replace 'the math got harder' with one example figure, such as rent eating 43% of a paycheck.",
+      "End on the stance ('that's math, not character') so there's something to push back on."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-17-0713-you-re-not-behind-becaus.jpg",
+  "card": "Not bad at money. The ==math== got harder."
+}

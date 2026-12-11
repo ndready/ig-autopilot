@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-17",
+  "time": "19:47",
+  "scheduled_at": "2026-12-17T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the app that scolded you over a $6 coffee wasn't helping.\n\nwhich one was it?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "Same '___' template as post 1, down to the 'no shame / no judgment' closer. Rewrite one of them.",
+      "'the budgeting app you quit after a week' is generic. Name the scene: the app that scolded you over a $6 coffee.",
+      "End on a short question people can answer by naming an app."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-17",
+  "time": "07:43",
+  "scheduled_at": "2026-12-17T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "there's a subscription charging you right now that you forgot you have.\n\nwhat is it?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "The fill-in-the-blank '___' format is the same one used in post 10. Two posts with one template read like a bot.",
+      "'no judgment, just curious' is filler. Replace it with a 3-word question.",
+      "Open on the scene, not the prompt: 'there's a subscription charging you right now that you forgot you have.'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

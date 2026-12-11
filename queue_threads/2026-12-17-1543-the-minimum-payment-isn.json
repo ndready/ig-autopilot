@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "time": "15:43",
+  "scheduled_at": "2026-12-17T15:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "the minimum payment isn't a plan. it's the card's favorite number.\n\npay only that and a $3,000 balance can follow you for years. that's the design.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "'about 9 years' is unsupported. Payoff time depends on APR and the card's minimum formula, and no rate is given. It's an invented fact.",
+      "Say 'for years' and keep the $3,000 as the one number.",
+      "'the card's favorite number' is a good line. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-17-1543-the-minimum-payment-isn.jpg",
+  "card": "The minimum isn't a plan. It's the card's ==favorite== number."
+}

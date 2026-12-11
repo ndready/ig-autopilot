@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "time": "08:33",
+  "scheduled_at": "2026-12-17T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "a savings account isn't always just a savings account.\n\nsame money, one drawer pays ten times more than the other. most people never check which one they're in.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 62,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Lint fail: three dollar amounts and a worked example. Threads allows one number.",
+      "Opening on a quoted generic line gives no feeling and no side to take. Open with the contradiction.",
+      "Say 'ten times more' instead of the $4 vs $41 chain. The gap is the point."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-17-0833-a-savings-account-isn-t.jpg",
+  "card": "Same $1,000: ==$4== a year or $41"
+}

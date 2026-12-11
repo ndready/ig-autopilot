@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-17",
+  "time": "12:13",
+  "scheduled_at": "2026-12-17T12:13:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a $1,800 refund isn't a bonus. it's your own money coming back late.\n\nwhat does yours do?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "Straight to savings",
+    "Straight to spending"
+  ],
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Good belief-flip, but with no number the stakes are invisible.",
+      "Add one example figure, like a $1,800 refund, so the choice feels real.",
+      "The poll options are clear and under 25 characters. Keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-17-1213-a-1-800-refund-isn-t-a-b.jpg",
+  "card": "A refund: ==save== it or spend it?"
+}
