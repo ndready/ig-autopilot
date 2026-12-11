@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-17",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Your gym membership costs $96 a visit",
+  "angle": "Example: $40 a month at 5 visits a year is $96 a visit, versus $10 a visit at 4 visits a month; the verdict is to keep it only if you go.",
+  "pillar": "spending_traps",
+  "score": 72,
+  "hook_formula": 14,
+  "hook": "Your gym membership costs ==$96== a visit.",
+  "style": "versus",
+  "source": "remix",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Your gym membership costs ==$96== a visit.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==quit== a gym you never use.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes won't fix it. Your ==gym card== might.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your January gym card ==keeps billing==.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If you pay for a gym you skip, ==watch this==.",
+      "score": 64
+    }
+  ],
+  "caption": "Your gym membership costs $96 a visit.\n$40 a month is $480 a year. At 5 visits a year, that's $96 a visit. Go twice a month and it's $20.\nSend this to the friend who still pays for January.\nYour visits a month?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 line, \"Five visits a year? You're paying $480 for guilt.\" The line repeats beat 2's setup, and \"paying for guilt\" slightly shames the viewer. Rewrite as: \"That's $480 a year. For a card in your wallet.\" It takes their side and keeps the one number big.",
+      "Beat 2 line, \"Pricey treadmill nap.\" The joke is confusing and uses up the viewer's attention. Cut it. Try: \"Same $40 card. Go 4 times a month and it's $10 a visit.\" That's clearer, and the dry humour can go in one clean place only.",
+      "The hook names $96 but never says '5 visits a year' until beat 2. Viewers who don't see the premise may think it's clickbait. Put 'at 5 visits a year' in the beat 1 sub-text or on-screen label, so the number is believable in one second.",
+      "Beat 4 adds a third scenario (2 a month = $20) after the A-vs-B contrast. That blurs the one idea. Either drop the bars to the same two items and end on the rule, or make the last beat text a rememberable rule: \"Under $20 a visit, or cancel.\" That gives a save-worthy rule of thumb instead of a vague \"go twice a month or cancel\".",
+      "Caption: the first line repeats the hook word for word and the send CTA is generic. Make it specific, e.g. \"Send this to the friend who says 'I'll start Monday.'\" Keep the 3-word question ('Your visits a month?'). It's good. Also note this reel is a remix of our best hook, so give the angle one fresh twist, such as the cancel-fee or 'pause membership' option, to stand out from our earlier posts."
+    ]
+  },
+  "scheduled_at": "2026-12-17T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 82",
+  "beats": [
+    {
+      "line": "Your gym membership costs $96 a visit.",
+      "text": "Your gym membership costs ==$96== a visit.",
+      "label": "ouch",
+      "cta": false
+    },
+    {
+      "line": "Five visits a year? Pricey treadmill nap. Four a month? $10 each.",
+      "text": "Same card. ==Different== visits.",
+      "label": "this or that",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "5 a year",
+          "value": "$96",
+          "note": "a visit"
+        },
+        "right": {
+          "label": "4 a month",
+          "value": "$10",
+          "note": "a visit"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Five visits a year? You're paying $480 for guilt.",
+      "text": "$480 for guilt",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$480",
+        "label": "a year for ==guilt==, at $40 a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Go twice a month and $96 becomes $20. Or cancel.",
+      "text": "Go twice a month or ==cancel==",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Cost per ==visit==",
+        "items": [
+          [
+            "5 a year",
+            "$96"
+          ],
+          [
+            "2 a month",
+            "$20"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "$96 a visit",
+  "cover_sub": "do you actually go?",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.568
+  }
+}

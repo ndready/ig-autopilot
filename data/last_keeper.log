@@ -22,3 +22,16 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-11 05:09:28.808894658 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 16.1s
+[autopilot] generate: 2026-12-17-0745-one-only-20-impulse-order-a-week-is-your (reel, editor 6.7, hook #20 score 82, grade 2.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Beat 2 says "Same $40. Different math." but the $40 a month never appeared on screen. Beat 1 only shows $96. Add "$40 a month" to the beat 2 text, e.g. "$40 a month. Two ways to use it.", so a sound-off viewer can follow the versus without having heard the voiceover.', 'Beat 3 ("$480 a year either way") repeats beat 2 instead of adding a turn. The reel runs 4 beats with only 2 ideas. Make the turn the one surprising thing: "You\'re paying $480 a year to feel guilty." Or cut beat 3 and keep 3 tight beats at about 12 seconds.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beat 3 is muddled: 'Skip it, and $480 a year buys guilt.' The twist has no clear referent, because beat 2 was about going 5 times a year, not skipping. Write: 'Five visits a year? You're paying $480 for guilt.' Change the on-screen text to '$480 for guilt', which keeps the count visual.", "The reel doesn't loop back to the hook. The brief's verdict is 'keep it only if you go', but the last beat is a to-do list. Make the final line and on-screen rule echo the opener, e.g. 'Go twice a month or cancel it.' Then add a closing beat or caption line saying the $96 visit becomes $20 if you go twice a month."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Beat 3 line, "Five visits a year? You\'re paying $480 for guilt." The line repeats beat 2\'s setup, and "paying for guilt" slightly shames the viewer. Rewrite as: "That\'s $480 a year. For a card in your wallet." It takes their side and keeps the one number big.', 'Beat 2 line, "Pricey treadmill nap." The joke is confusing and uses up the viewer\'s attention. Cut it. Try: "Same $40 card. Go 4 times a month and it\'s $10 a visit." That\'s clearer, and the dry humour can go in one clean place only.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.6s
