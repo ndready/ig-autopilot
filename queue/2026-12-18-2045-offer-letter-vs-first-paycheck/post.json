@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-18",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Offer letter vs first paycheck",
+  "angle": "Example: a $48,000 offer is $4,000 a month before tax. Say it lands near $3,150, so $850 a month, or $10,200 a year, never arrives. Plan on the smaller number.",
+  "pillar": "paycheck_math",
+  "score": 73,
+  "hook_formula": 22,
+  "hook": "Your offer letter isn't your ==paycheck==.",
+  "style": "breakdown",
+  "source": "remix",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your offer letter isn't your ==paycheck==.",
+      "score": 80
+    },
+    {
+      "formula": "13 Before And After",
+      "text": "$4,000 on the offer. ==$3,150== in your account.",
+      "score": 76
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "Offer letter vs paycheck: the ==$850== gap",
+      "score": 72
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Just got a job offer? ==Read this== first.",
+      "score": 66
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==plan== on the smaller number.",
+      "score": 63
+    }
+  ],
+  "caption": "Your offer letter isn't your paycheck.\nExample: a $48,000 offer is $4,000 a month before tax. It lands near $3,150, so $850 a month, or $10,200 a year, doesn't hit your account. Depends on your state and benefits.\nSend this to the friend with a new offer letter.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 6,
+    "numbers": 5,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beats 1 and 2 show the same $4,000 vs $3,150 idea twice (versus, then split), so the viewer sees nothing new for the first half of the reel. Merge them. Beat 1 is the hook with the versus visual. Beat 2 should show the $48,000 yearly offer turning into $4,000 a month (flip or receipt), so the viewer sees where the number comes from.",
+      "Beat 2's voice line 'Your rent disagrees.' has no visual and no number behind it. Cut it, or write 'Your rent is due on the $3,150, not the $4,000.' That takes the reader's side and gives them a scene.",
+      "Beat 3 on-screen text '$850 a month adds up' is vague, and the visual already carries the point. Change the text to '$10,200 a year' or 'A year of pay you never see'. The count visual is your strongest beat, so make it hit harder: '$850 x 12 = $10,200' on one line.",
+      "The reel ends on a checklist with three items, so it doesn't loop back to the hook. Change the last beat's text to 'Plan on the smaller number', which matches the brief and the Permission hook, and cut the checklist to two items. 'Skip the $4,000 number' repeats 'Budget off $3,150', so drop it.",
+      "The caption opens by repeating the hook, then 'Example:' reads like a worksheet. Open with a new line, e.g. 'That raise you celebrated? Check the take-home.' Say 'taxes and benefits' instead of 'never arrives', since benefits like health insurance or a 401(k) aren't lost. Keep the state caveat. For talkability, add a question answerable in 3 words, such as 'What's your take-home?', next to the send CTA."
+    ]
+  },
+  "scheduled_at": "2026-12-18T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 92",
+  "beats": [
+    {
+      "line": "Your offer letter isn't your paycheck.",
+      "text": "Your offer letter isn't your ==paycheck==.",
+      "label": "offer vs real",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "offer letter",
+          "value": "$4,000",
+          "note": "a month, before tax"
+        },
+        "right": {
+          "label": "paycheck",
+          "value": "$3,150",
+          "note": "what lands in your account"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A $48,000 offer feels like $4,000. Your rent disagrees.",
+      "text": "$4,000 offer, $3,150 paycheck",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "A ==$4,000== month",
+        "items": [
+          [
+            "Lands in your account",
+            "$3,150"
+          ],
+          [
+            "Taxes and benefits",
+            "$850"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $850 a month. $10,200 a year, not in your account.",
+      "text": "$850 a month adds up",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$10,200",
+        "label": "a year that ==doesn't== hit your account"
+      },
+      "cta": false
+    },
+    {
+      "line": "Budget off $3,150. Ask HR for your take-home first.",
+      "text": "Budget off ==$3,150==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you say yes",
+        "items": [
+          "Ask HR for take-home",
+          "Budget off $3,150",
+          "Skip the $4,000 number"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Your offer letter isn't your ==paycheck==.",
+  "cover_sub": "before you say yes",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.915
+  }
+}

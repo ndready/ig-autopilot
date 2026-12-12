@@ -80,3 +80,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 12.6s
+[autopilot] generate: 2026-12-18-1830-a-used-gift-isn-t-a-cheap-gift (reel, editor 6.1, hook #22 score 82, grade 0.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Hook: 'Nobody tells you your paycheck is smaller than the offer.' is 11 words and a stale 'Nobody tells you' opener. It has a clear contradiction, but it doesn't take the reader's side. Use the permission or flip version: 'Your offer letter isn't your paycheck.' (7 words). Or use the A-vs-B hook '$4,000 on the offer. $3,150 in your account.', which is a clean contrast and works sound-off.", "Number overload: the reel carries $48,000, $4,000, $3,150, $850 and $10,200. The one number that matters is $10,200. Cut $48,000 from the on-screen text and keep it in the voice line. Beat 2 text 'Example: a $48,000 offer' is a label, not a beat. Change it to '$4,000 offer, $3,150 paycheck'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ['Beats 1 and 2 show the same $4,000 vs $3,150 idea twice (versus, then split), so the viewer sees nothing new for the first half of the reel. Merge them. Beat 1 is the hook with the versus visual. Beat 2 should show the $48,000 yearly offer turning into $4,000 a month (flip or receipt), so the viewer sees where the number comes from.', "Beat 2's voice line 'Your rent disagrees.' has no visual and no number behind it. Cut it, or write 'Your rent is due on the $3,150, not the $4,000.' That takes the reader's side and gives them a scene."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.9) -> rewrite: ['Hook: "Nobody tells you your paycheck is smaller than the offer." is a stock opener, and it has no number or scene. The writer\'s own A-vs-B option, "$4,000 on the offer. $3,150 in your account.", is the clearer contradiction and matches the playbook\'s best-performing pattern. Use it as the spoken hook and the on-screen versus. If you want a feeling first, try "That offer letter number isn\'t what you\'ll get paid."', 'Talkability is weak because the reel explains and doesn\'t take a side. Add one line that is a little bold, such as "The offer is a sales number. Rent is paid in take-home." Or open on the moment of the first paycheck: "Your first paycheck will feel like a mistake." Readers will reply "this is me" to that, not to a neutral fact.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.9s
