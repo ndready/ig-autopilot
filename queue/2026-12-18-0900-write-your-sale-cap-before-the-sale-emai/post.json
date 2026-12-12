@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-18",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Write your sale cap before the sale email",
+  "angle": "Checklist for the week of 40% off emails: pick a $50 cap, write it in your notes, mute one sender, then open the email.",
+  "pillar": "spending_traps",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "40% off isn't ==saving==. It's spending.",
+  "style": "checklist",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "40% off isn't ==saving==. It's spending.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==skip== the 40% off email.",
+      "score": 72
+    },
+    {
+      "formula": 19,
+      "text": "Write your ==$50== cap before the sale email.",
+      "score": 66
+    },
+    {
+      "formula": 2,
+      "text": "Stop opening the sale email ==first==.",
+      "score": 62
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==just== opened a sale email.",
+      "score": 58
+    }
+  ],
+  "caption": "40% off isn't saving. It's spending.\nThree $40 orders is still $120 gone. Write a $50 cap in your notes before you open the email, and bonus points if you mute one sender this week.\nWhat's your cap?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 6,
+    "numbers": 0,
+    "humanizer": 68,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 6,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 4,
+      "stakes": 4,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: The post's core claim is muddled. 'Three $40 orders is $120 gone' doesn't show anything about 40% off, and the $50 cap is never tied back to it. $120 of spending blows through a $50 cap, but the draft never says so. Fix the flip: myth 'It's 40% off, so I saved' / fact 'You still spent $120'. Or drop the 3-orders math and use one line: '$50 cap. Anything past it waits 24 hours.' The numbers $120, 40% and $50 all appear, which is too many for the idea.",
+      "Idea drift: the brief is 'write your cap before the sale email' (checklist), but the first two beats argue 'sale isn't saving'. That's two ideas. Pick one. Recommended: keep the hook as the cap, and cut the 'isn't saving' lecture to a single beat that supports it.",
+      "Hook mismatch: the brief hook was 'Sale email incoming. Write your $50 cap first.' The draft's top-scored hook (formula 22, '40% off isn't saving. It's spending.') is a correct but bland lecture and is mildly preachy. It doesn't take the reader's side. Try 'Sale emails are built to beat your willpower.' or 'You're allowed to skip the 40% off email.' (already in the list, and it's the better permission opener). Lead beat 1 with that, then show the $50 cap in beat 3.",
+      "Caption: 'bonus points if you mute one sender' sounds jokey and adds a second action to a post with one idea. Either make muting a checklist item (the brief had it) or cut it. The caption also repeats the video word for word. Replace it with a rule people will save: 'Rule: decide the cap before you see the discount.' End with a 3-word question that's easy to answer: 'What's your cap?' (keep it).",
+      "Shareability and stakes are weak. There's no named person to send it to and no real stake, since $50 is small and $120 is a one-off. Add a send line: 'Send this to the friend who forwards you every sale.' Or give one stake that lands, e.g. 'Four sale weeks a year, $120 each, is $480.' Only do that if you show it plainly and keep it to a single number.",
+      "Visual: the flip, checklist and count variety is good and the reel is 4 beats, which fits. But the checklist beat's title ('Before you open it') and its 3 items duplicate the voiceover almost word for word, and the final count beat repeats '$50' a third time. Merge the last two beats, or make the final beat the rule ('Cap first. Email second.'). Put the mute-a-sender step in the checklist if you keep it. Also confirm the first frame shows the hook alone with no extra sub line."
+    ]
+  },
+  "scheduled_at": "2026-12-18T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 88",
+  "beats": [
+    {
+      "line": "Forty percent off isn't saving. It's still spending.",
+      "text": "40% off isn't ==saving==. It's spending.",
+      "label": "sale season",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Three forty dollar orders is a hundred twenty dollars gone.",
+      "text": "Three $40 orders is $120 gone",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "It's 40% off, so I saved",
+        "fact": "Three $40 orders is still $120 gone",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Pick a fifty dollar cap. Write it in notes. Then open it.",
+      "text": "Do these 3, then open it",
+      "label": "do this tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you open it",
+        "items": [
+          "Pick a ==$50== cap",
+          "Write it in your notes",
+          "Then open the email"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty dollars first, email second.",
+      "text": "$50 first, email second",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$50",
+        "label": "decided ==before== the email"
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "40% off isn't ==saving==",
+  "cover_sub": "you still paid",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.941
+  }
+}
