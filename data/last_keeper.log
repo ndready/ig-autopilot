@@ -1,99 +1,20 @@
-[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 6864 chars), retrying with 12000
 [autopilot] llm[daily-scan] ok
-[autopilot] keeper: daily scan +7 ideas
+[autopilot] keeper: daily scan +9 ideas
 [autopilot] llm[rescore] ok
 [autopilot] keeper: rescored 80 ideas
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
 [autopilot] llm[plan] ok
 [autopilot] plan: 6 posts, 3 accounts to engage
 [autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-17 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
-[autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-17 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: 'The 15% you quit never reaches $1,000' is an overclaim. Someone who saves 15% for 9 weeks does hit $1,000. Say what you mean: 'The 15% you quit stops at $450. The 5% you keep gets to $1,000.' ($112 x 4 weeks is about $450, so pick one quit point and keep it identical in the line, the on-screen text and the caption.)", "Specificity: '$750 a week' is stated only as a label on beat 3, and the brief says 'take-home'. A tired viewer could read it as $750 a month, which would make $112 a week impossible. Say 'Take-home $750 a week' in the beat 3 label and the caption's first line so there's no doubt."]
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Beat 3 ('You hit $1,000 by week 50' with bars of 1, 26 and 50 weeks) repeats the $20 x 52 math from beat 2. It isn't a twist, so the reel stalls. Replace it with a real flip: show the same $20 moving from 'order' to 'payday transfer', e.g. 'Same $20. Move it on Friday and it's $1,040 saved by December.' That also gives the reader something to do.", "The reel has no action. 'Plan for it, and 'only $20' becomes a treat' never says how. Make the last beat text a concrete rule: 'Move $20 the day you'd order' or 'Budget one $20 treat a week'. Then end the voice line by looping back: 'Still your first thousand. Just on purpose.'"]
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Pay cadence is wrong for this audience. They're paid monthly, but the reel uses a weekly take-home ('$750 a week') and then says 'Set $38 on payday'. A weekly $38 transfer on a monthly payday doesn't work. Switch to monthly: '$3,000 take-home: 15% is $450, 5% is $150', and end with 'Set a $150 transfer on payday'. Or keep weekly and say 'every Friday'. Don't mix the two.", "Beat 3 repeats beat 1. Both show $112 vs $38 (bars, then versus), so the viewer sees the same data twice and the reel feels padded. Make beat 1 the hook only, with a big '15%' vs '5%' and no dollar amounts. Let beat 3 carry the $ comparison with the time-to-$1,000 (9 weeks if you stay, 27 weeks and you stay)."]
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ['Hook: "You\'re allowed to spend $20. Just see the total." is kind, but "see the total" is vague and names no scene. The brief\'s hook, "\'It\'s only $20\' is your first $1,000.", has more tension and a clearer contradiction. Try "\'It\'s only $20\' is how $1,040 leaves." or "\'It\'s only $20.\' Every week. That\'s $1,040." Either keeps one number and a recognisable phrase people say out loud.', 'Mixed message: beat 1 says spend the $20 guilt-free, beat 3 says move the same $20 on Friday and call it "$1,040 saved", and beat 4 says to do either. A tired viewer can\'t tell which one to do. Pick one idea, e.g. "Keep the treat, just pay yourself first." Change beat 3 to "Move $20 first. Order with what\'s left." so the treat and the saving both survive.']
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The bars undercut the point. Quitting 15% at month 2 leaves $900, which is almost the $1,000 goal, while 5% takes 7 months. A skeptic will say 'the quitter got there faster.' Change the comparison to a fixed time, such as 12 months: 'Quit 15% after 2 months: $900. Kept 5%: $1,800.' Now the gap is real and the claim 'the one you keep wins' is true.", "Beat 3 line, 'Quit 15%, you're stuck at $900. Keep 5%, it's $1,000 by month seven.', gives the reader two timelines to hold in their head. Use one gap and one number: 'A year from now: $900 or $1,800.' Show the 'by month seven' detail only in the count visual, if at all."]
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.7) -> rewrite: ['Accuracy: "It\'s the biggest bill you never see." is false, since rent and car payments are bigger, and the line is a hype claim. Replace it with something checkable, e.g. "One order. Fifty-two Fridays. Same $20." Or cut it and go straight to the action.', 'Logic gap in the versus beat. "order first: $0, nothing left to save" against "move first: $20, saved, then order anyway" implies you keep the order and also save $20 from nowhere. The $1,040 is what the orders cost, not what you\'d save. Fix the right-hand note to "$20 saved, order what\'s left", or make the caption say plainly that the $20 has to come out of something else, e.g. "Pay yourself $20 on payday. Order with the rest."']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[0;93m2026-12-11 05:09:28.808894658 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] voice: 4 lines, 16.1s
-[autopilot] generate: 2026-12-17-0745-one-only-20-impulse-order-a-week-is-your (reel, editor 6.7, hook #20 score 82, grade 2.3, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Beat 2 says "Same $40. Different math." but the $40 a month never appeared on screen. Beat 1 only shows $96. Add "$40 a month" to the beat 2 text, e.g. "$40 a month. Two ways to use it.", so a sound-off viewer can follow the versus without having heard the voiceover.', 'Beat 3 ("$480 a year either way") repeats beat 2 instead of adding a turn. The reel runs 4 beats with only 2 ideas. Make the turn the one surprising thing: "You\'re paying $480 a year to feel guilty." Or cut beat 3 and keep 3 tight beats at about 12 seconds.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beat 3 is muddled: 'Skip it, and $480 a year buys guilt.' The twist has no clear referent, because beat 2 was about going 5 times a year, not skipping. Write: 'Five visits a year? You're paying $480 for guilt.' Change the on-screen text to '$480 for guilt', which keeps the count visual.", "The reel doesn't loop back to the hook. The brief's verdict is 'keep it only if you go', but the last beat is a to-do list. Make the final line and on-screen rule echo the opener, e.g. 'Go twice a month or cancel it.' Then add a closing beat or caption line saying the $96 visit becomes $20 if you go twice a month."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Beat 3 line, "Five visits a year? You\'re paying $480 for guilt." The line repeats beat 2\'s setup, and "paying for guilt" slightly shames the viewer. Rewrite as: "That\'s $480 a year. For a card in your wallet." It takes their side and keeps the one number big.', 'Beat 2 line, "Pricey treadmill nap." The joke is confusing and uses up the viewer\'s attention. Cut it. Try: "Same $40 card. Go 4 times a month and it\'s $10 a visit." That\'s clearer, and the dry humour can go in one clean place only.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 15.6s
-[autopilot] generate: 2026-12-17-0900-your-gym-membership-costs-96-a-visit (reel, editor 6.8, hook #14 score 84, grade 1.2, gate pass)
-[autopilot] llm[carousel] ok
-[autopilot] generate: 2026-12-17 gate failed (1): ['Slides [8] have more than 30 words; max 25 per slide.']
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Accuracy: slide 2 says 'You pay with money you don't have yet.' The versus slide says a bill due the 1st is 'Paid with leftovers.' These contradict each other. If rent is due the 1st and payday is the 5th, you pay from last month's leftovers, not money you don't have. Rewrite slide 2 to: 'Rent hits the 1st. Payday's the 5th. You pay from last month's leftovers, so you can't see what's really left.'", "Logic gap: the cover says 'Broke by the 20th is a timing problem,' but moving dates doesn't add money on a monthly paycheck. It stops late fees and overdrafts and lets you see what's left after bills. Soften the claim without losing the hook. Try the sub line 'Bills before payday make the month look worse than it is.' Add one honest line to the caption: 'It won't add money. It stops the fees and the surprise.'"]
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.6 (best 6.9) -> rewrite: ["Accuracy: the cover promises a fix for 'broke by the 20th', but the caption says 'won't add money'. Change the cover sub 'Bills before payday make the month look worse.' to something like 'Same money. Fewer surprise overdrafts.' so the promise matches the payoff. Also change the caption's 'It stops the fees and the surprise' to 'It can help you dodge overdraft fees', since 'stops' is a guarantee.", "Accuracy/clarity: the table row 'Total moved [-$1,500]' has stray brackets and a minus sign, which reads like money leaving. Write 'Total moved | $1,500'. The 'Insurance 15th to 6th' and 'Card 22nd to 6th' rows are ambiguous because the new date could be earlier or later. Add 'next month' or note the shift, e.g. 'Card: 22nd to 6th (later)', and drop the examples where the date moves earlier."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.7 (best 6.9) -> rewrite: ["The hook and body don't match. The cover says 'broke by the 20th', but the whole carousel is about the 4 days before the 5th payday, and moving due dates won't fix a month-end squeeze. Change the cover to 'If rent hits before payday, ==move== it.' or 'Your rent clears before your paycheck does.' That names the actual scene and still needs no math.", "Slide 3 ('$420 a year from one $35 overdraft fee a month') makes the reader assume the fee happens every month. Make it a clear example and put the felt version first. For instance, title it '$420 a year for being paid ==4 days late==' and make the body 'Example: one $35 overdraft fee a month.' That keeps one big number and states the assumption plainly."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: 2026-12-17-1000-move-your-bill-due-dates-to-just-after-p (carousel, editor 6.9, hook #timing (Broke by the {day}th is a timing problem) score 91, grade 3.0, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Hook: 'Your paycheck needs ==4 lines==, not 40 categories.' is a tidy A-vs-B, but it opens as an instruction, not a feeling. The playbook says to try 'not your fault' openers. Try 'Budgeting apps don't fail because you're lazy. 40 categories do.' or lead with the callout 'This is for everyone who quit a budgeting app' (your own hook #5). Either one makes a tired viewer feel seen in the first second.", 'Beat 1 and beat 4 have no visual, so they are text only. For beat 1, show a messy 40-row category list collapsing into 4 lines (a flip or versus visual). That makes the contrast visible sound-off and gives the hook something to loop back to.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ['Beats 3 and 4 both use the `count` visual, so the last half of the reel looks the same. Swap beat 4 for a `bars` or `compare` visual: Bills $1,200, Everyday $700, Future you $300, Fun $200, with Bills highlighted as half. Then the 50% rule is shown, not just stated.', "The reel never loops back to the hook. The last beat text 'Bills at half your pay' is a new idea. Make the final beat text 'Four lines. Not forty.' and keep the 50% as a small label or a caption line. That gives one idea, a loop, and a stronger rewatch."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.4 (best 7.1) -> rewrite: ["BLOCKER, the math is wrong: $1,200 + $700 + $300 + $200 = $2,600, not $2,400. This appears in beat 2, beat 4 and the caption. Fix: keep the $2,400 paycheck and change Everyday to $600 and Fun to $300 (1,200 + 600 + 300 + 300 = 2,400). Future you stays $300, so $3,600 a year and 'bills are half' stay true. Update the split items, the bars items and the caption to match.", "Beat 4 repeats the same four items in `bars` that beat 2 already showed in `split`. A sound-off viewer sees the same data twice. Replace beat 4 with a flip or versus visual: '40 categories' crossed out against '4 lines', with the text 'Four lines. Not forty.' That loops back to the hook. Or use bars that show only Bills at $1,200 vs the rest at $1,200 to make 'half' the payoff."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 14.9s
-[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
-[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
-[autopilot] generate: 2026-12-17-1200-a-paycheck-needs-4-lines-not-40-categori (reel, editor 7.1, hook #3 score 84, grade 3.1, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Hook: 'Pay in 4 and pay monthly aren't the same.' is a correct statement, not a feeling or a scene. A tired thumb has no reason to stop. Try a named scene plus a flip, e.g. 'That checkout button says pay later. Not all of them are free.' Or take the reader's side: 'Nobody explains the two buttons at checkout.' Keep it at 10 words or fewer, with no jargon in the first second.", 'Beat 3 repeats beat 2. The versus visual already shows $0 vs $82, then the count card shows $82 again. Cut the $82 from the beat 2 versus (keep only the A-vs-B labels) and let beat 3 be the reveal. Or merge them into one versus beat and use the saved time to loop back to the hook.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ['Hook "That pay later button isn\'t always free." is mild and generic. It names a thing people use but takes no side and has no feeling or number. Try "Pay in 4 is free. The 12-month button isn\'t." That gives a clean A-vs-B contrast a tired thumb gets in one second. Or use the draft\'s own "Nobody explains the two buttons at checkout.", which takes the reader\'s side.', 'The $482 figure is correct: $400 at 35.99% APR over 12 months is about $40.16 a month, or about $482 total. But the stake is only $82, and the 35.99% is a ceiling the draft itself calls not typical. Make that number the payoff. Put "$82 extra on a $400 gift" on screen as the big count, since the interest is the surprise, and drop 35.99% from the main frame. Keep the ceiling note in the caption.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Accuracy: the 12-month math checks out. $400 at 35.99% APR is about $40.19 a month, roughly $482 total, so $82 extra is right. But beat 1 shows '$40 x 12', which is $480 and implies $80. Change it to '$40.19 x 12' or '~$482 total' so the screen matches the $82 on beat 2 and in the caption.", "Accuracy: 'The 12-month button isn't [free]' overclaims. Plenty of 12-month plans are 0% APR. Use 'The 12-month button might not be.' or 'Check the 12-month button.' Beat 2 should say 'up to $82 more', not 'costs $82 more'. The 35.99% figure is a ceiling, and the screen never says so."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 14.4s
-[autopilot] generate: 2026-12-17-1830-pay-in-4-vs-pay-monthly-are-not-the-same (reel, editor 6.1, hook #22 score 84, grade 1.0, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6 (best 6) -> rewrite: ["Usefulness: nothing the viewer can do today. Change the last beat from 'Judge the ==month==' to a rule plus action, e.g. 'Set a fun-money number on payday' or 'Fun money: pick a number, spend it guilt-free'. The caption needs one action line too.", "Caption: 'Say your fun money is $200 a month (just an example).' This is the 'Say...' setup the playbook says to stop using. Write 'Picture $200 a month of fun money. A $90 weekend leaves $110.' Also put 'example' into the voiceover beat 2: 'Let's use $200 of fun money as an example.' Right now only the caption says it's hypothetical."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ['Accuracy: beat 3 says "$110 left, about $37 a week". $110 over a 4-week month is $27.50 a week. $37 only works if you split it over the 3 weeks after the weekend, and the reel never says that. The angle is a 4-week average, so pick one framing. Write "==$110== left, about $27 a week" with the line "That leaves $110 for the other 3 weeks, about $37 a week" only if you add "other 3 weeks" on screen. Simplest fix is to drop the weekly figure and keep "$110 left for the month".', 'Hook: "One $90 weekend didn\'t wreck your month" is clear, but the brief is a myth flip and this is a flat statement. Make it take the reader\'s side and name the feeling, e.g. "Stop feeling guilty about one $90 weekend." Or keep it and cut the receipt\'s "Wrecked? No." total so the first beat doesn\'t answer itself.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: the brief says '$90 weekend', the line says 'You spent 45% of it' and then 'That leaves $110 for the month'. $90 of $200 is 45%, so the math holds. But the example only works if $200 is the monthly fun budget, and the beats never say 'a month' until the caption. Beat 2: change 'Say your fun money is $200.' to 'Your fun money is $200 a month.' (and drop 'Say', a flagged opener). Beat 2's on-screen text should read '$200 a month, 45% spent'.", "Voice: beat 2 line 'Say your fun money is $200' and the caption 'Say your fun line is $200' repeat the 'Say...' setup the playbook calls a bot tell. Rewrite as 'Your fun money is $200 a month. This weekend took $90.' Same fix in the caption."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 14.2s
-[autopilot] generate: 2026-12-17-2045-one-90-weekend-doesn-t-wreck-your-month (reel, editor 6.3, hook #2 score 80, grade 1.6, gate pass)
-[autopilot] llm[threads] ok
-[autopilot] llm[editor-threads] ok
-[autopilot] editor: threads reviewed 12, rewrote 12
-[autopilot] threads: 12 posts queued
-[autopilot] keeper: {"at": "2026-12-11T00:02:48.933816-05:00", "fresh_ideas": 93, "filled_ig": 6, "filled_threads": 12, "replaced": [], "timely": null}
+[0;93m2026-12-12 05:10:42.311477845 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 15.2s

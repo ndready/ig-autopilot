@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-18",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "15% vs 5%: the saving rate you keep wins",
+  "angle": "Say $750 take-home: 15% is $112 a week ($1,000 in 9 weeks), 5% is $38 ($1,000 in 27 weeks). The one you keep beats the one you quit. Cash savings only.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "Saving 15% sounds great until ==month two==.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Saving 15% sounds great until ==month two==.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to save ==5%== and call it a win.",
+      "score": 76
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way: 15% you quit. Right way: ==5%== you keep.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If saving 15% never lasts, ==watch this==.",
+      "score": 70
+    },
+    {
+      "formula": 17,
+      "text": "15% vs 5%: only one survives a ==bad month==.",
+      "score": 68
+    }
+  ],
+  "caption": "Saving 15% sounds great until month two.\nA plan you drop at month two is a plan you never had. On a $3,000 take-home, 5% kept all year is $1,800. 15% quit after two months is $900.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Shareability: there's no send or save reason. Add a named-person line to the last beat or the caption, e.g. 'Send this to the friend who sets a 20% goal every January.' Or give a saveable rule such as 'Pick the rate you'd keep in your worst month.'",
+      "Stakes: $900 vs $1,800 is a modest gap, and it rests on a made-up 'quit after month 2' scenario. Make the payoff the reader's own milestone: 'On $3,000 take-home, 5% is $150 a month. Your first $1,000 by July.' That ties to the account promise and the brief's first_1000 pillar, which the draft dropped.",
+      "Talkability: the hook is correct but gentle. 'Saving 15% sounds great until month two' takes the reader's side, but it never says the bold part. Try the line 'A savings goal you quit is just a guilt trip.' Or end the caption with a 3-word question, 'What's your number?', so people reply with their rate.",
+      "Beat 4 spoken line is too long: 'The 5% you keep beats the 15% you quit in month two. Set it on payday.' Cut it to 'The rate you keep beats the rate you quit. Set 5% on payday.' The count visual's label ('a year of ==5%==. On $3,000, that's $150 a month') is also crowded for a sound-off viewer. Keep the big '$1,800' and the short label 'a year of 5%'. Move the $150 to the bars or the caption.",
+      "Caption: the first line repeats the hook word for word, and the second line repeats the bars. Replace it with something new, like the '$150 a month, first $1,000 in about 7 months' line, so the caption adds information. 'A plan you drop at month two is a plan you never had' is a good line to keep. The $3,000 take-home is fine, but keep it identical everywhere, as it is now.",
+      "Beat 2 text 'Rent hits. Cancelled.' is a good scene, but name the thing people own: 'Rent hits. Transfer cancelled.' The flip visual's myth and fact text is also wordy. Shorten it to 'Plan: 15% every payday' vs 'Reality: cancelled by the 3rd.'"
+    ]
+  },
+  "scheduled_at": "2026-12-18T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 87",
+  "beats": [
+    {
+      "line": "Saving 15% sounds great until month two.",
+      "text": "Saving 15% sounds great until ==month two==.",
+      "label": "the plan",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the plan",
+          "value": "15%",
+          "note": "sounds great"
+        },
+        "right": {
+          "label": "the habit",
+          "value": "5%",
+          "note": "what you keep"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Second paycheck, rent hits, transfer cancelled.",
+      "text": "Rent hits. ==Cancelled==.",
+      "label": "month two",
+      "visual": {
+        "type": "flip",
+        "myth": "15% survives the second paycheck",
+        "fact": "Rent hits, the transfer gets cancelled",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "A year from now: $900 or $1,800.",
+      "text": "A year later: $900 or ==$1,800==",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "Same ==$3,000== a month take-home",
+        "items": [
+          [
+            "15%, quit after month 2",
+            "$900"
+          ],
+          [
+            "5%, kept all year",
+            "$1,800"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The 5% you keep beats the 15% you quit in month two. Set it on payday.",
+      "text": "Set ==5%== on payday",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,800",
+        "label": "a year of ==5%==. On $3,000, that's $150 a month"
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Saving 15% sounds great until ==month two==.",
+  "cover_sub": "most people quit here",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.163
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-18T09:45:00-05:00",
+    "status": "queued"
+  }
+}
