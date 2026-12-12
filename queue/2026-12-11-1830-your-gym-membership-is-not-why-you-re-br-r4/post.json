@@ -85,7 +85,7 @@
     ]
   },
   "scheduled_at": "2026-12-11T18:30:00-05:00",
-  "status": "queued",
+  "status": "published",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -163,5 +163,16 @@
     "scheduled_at": "2026-12-11T20:30:00-05:00",
     "status": "queued"
   },
-  "regen_tries": 4
+  "regen_tries": 4,
+  "published": {
+    "id": "18382461568209192",
+    "permalink": "https://www.instagram.com/reel/Dg0-TsYA8hF/",
+    "trial": false,
+    "at": "2026-12-11T19:04:48.079965-05:00"
+  },
+  "facebook": {
+    "attempts": 1,
+    "status": "error",
+    "error": "1709245060832709: Unsupported get request. Object with ID '1709245060832709' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100)"
+  }
 }
