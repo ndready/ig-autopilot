@@ -62,3 +62,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.0s
+[autopilot] generate: 2026-12-18-1200-guess-the-monthly-interest-on-a-3-000-ca (reel, editor 6.9, hook #12 score 80, grade 1.4, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-18 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-18 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ['Hook \'A used gift isn\'t a cheap gift.\' is clear but a little defensive and abstract. It doesn\'t name a feeling or scene. Try the permission/feeling version: "You\'re allowed to give a used gift." Or open on the scene: "Giving a used gift feels like cheating." Then the receipt pays it off.', 'Stakes are low. $100 across 4 gifts is a fine example, but there\'s no number that surprises. Add one contrast beat instead of a math chain, e.g. "New: $160. Used: $100." Or use the pain: "$60 saved before December 25th." Pick one real, believable gap, and don\'t invent personal results.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 6) -> rewrite: ["Accuracy: the receipt adds up ($12+$30+$18+$40 = $100), but 'Vintage mug and candy' is two things at $40, and candy can't be secondhand. The caption says 'Four secondhand gifts', so this contradicts it. Make it one item, e.g. 'Vintage mug [-$40]', or 'Used candle tin'. Better still, split into $25 each to match the brief's '$100 across 4 people'.", "Accuracy: the $160 'bought new' figure isn't backed by anything on screen. The caption admits 'Example numbers' but the reel doesn't. Add a small on-screen label like 'example prices' on the versus beat, or drop the $160 comparison and keep the receipt as the payoff."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Hook 'Used gifts aren't cheating.' only half works. It's clear, but 'cheating' is an odd word choice because nobody thinks used gifts are cheating, so the reader's feeling isn't named. Try the brief's 'A used gift isn't a cheap gift.' or a scene: 'Giving a used gift feels like a confession.' That names the guilt and the reader nods in one second.", "Stakes are weak. $25 x 4 = $100 is a trivial, flat amount and there's no gap to react to. Add one contrast number, e.g. beat 2 shows '$25 used' next to '$25 new = one candle', or show what the same $100 buys new (2 gifts vs 4). Still one number that matters, but a visible gap."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 12.6s

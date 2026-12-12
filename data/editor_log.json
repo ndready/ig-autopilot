@@ -1,52 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "340 characters and 5 lines. Cut to 2-3 lines.",
-      "Keep 'Boring means nothing's on fire.' It's the best line and the stance. Make it the closer.",
-      "Delete 'Say a flat tire costs $400', the app instruction and the 'Send this to' line. Each one breaks a rule.",
-      "Pick one number. $1,000 is the one that matters."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "The hook is a real scene and the question is easy to answer. This is the strongest of the batch.",
-      "The bill list adds six dollar amounts, and the lint flags it. Cut it. The reader fills in their own bills.",
-      "Keep '$200 short' as the single number. The math ($1,435) adds up, so there's no accuracy issue.",
-      "'One word is fine' is a good low-friction closer."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "'Check it before Dec 31' is a to-do, not a feeling. Lead with the unfairness of losing your own pay.",
-      "'FSA' needs a plain-words gloss right away or a tired reader bounces. The explainer paragraph is too long for Threads.",
-      "'Open your FSA app and check your balance' is step-by-step. Let the carousel carry the how-to.",
-      "Add a stance people can argue with, like 'your own pay shouldn't expire.'",
-      "This duplicates post 7. Run only one FSA bridge a day."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "Line one is a calculation ('$400 a month is $4,800 a year'). Open on the feeling instead.",
-      "Seven dollar amounts. Cut to the $400 habit and the $1,200 result.",
-      "The math is right ($4,800, $1,200). It just doesn't belong in a Threads post.",
-      "'Friday pizza' is a good concrete detail. Keep it.",
-      "Remove the 'Today: search your bank app...' step and the 'Send this to' line."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 5.8,
     "pass": false,
     "notes": [
@@ -3518,6 +3472,54 @@
       "Quiz design: $50 sits in the middle and is the answer, and middle options tend to get picked as the safe guess, so the reveal is no surprise. Reorder to \"$20 / $90 / $50\", or use $30 / $50 / $120 so more people guess wrong. A wrong guess drives the 'no way' reaction.",
       "Final beat: the on-screen text says \"Find your APR on the statement\" while the count visual shows $594. That's two focal points. Make $594 the big number, with the label \"a year to just carry it\". Put the action in the voiceover and caption, or on a separate end card. The beat should end with one rule to remember, e.g. \"Balance x APR / 12 = monthly interest\".",
       "Shareability and talkability are weak: there's no send or comment prompt. The CTA is only \"find your APR\", and the caption ends with the generic follow line. Add a 3-word comment prompt to the caption, such as \"What's your APR?\", or a named send line (\"Send to the friend who says 'I'm just carrying it'\"). Use only one of the two, and don't repeat the \"Send this to the friend who...\" template the playbook flags."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Hook 'A used gift isn't a cheap gift.' is clear but a little defensive and abstract. It doesn't name a feeling or scene. Try the permission/feeling version: \"You're allowed to give a used gift.\" Or open on the scene: \"Giving a used gift feels like cheating.\" Then the receipt pays it off.",
+      "Stakes are low. $100 across 4 gifts is a fine example, but there's no number that surprises. Add one contrast beat instead of a math chain, e.g. \"New: $160. Used: $100.\" Or use the pain: \"$60 saved before December 25th.\" Pick one real, believable gap, and don't invent personal results.",
+      "The last beat repeats the hook word for word in spirit (\"a used gift isn't cheap. It's twenty-five dollars of thought.\"). It's a loop, but flat. Make the payoff the rule to remember: \"Thoughtful beats expensive\" or \"$25 each, zero guilt.\" Also 'twenty-five dollars of thought' is a bit greeting-card for a dry older-sibling voice.",
+      "The receipt shows four identical '-$25' lines, so it looks like filler and nothing is surprising. Vary the prices (cookbook $12, scarf $30, board game $18, mug and candy $40), still totalling $100. Then beat 3 '$25 each' becomes an average, so say 'about $25 each' or cut that beat. As written the beat 2 and beat 3 visuals both say the same thing, so one idea is shown twice.",
+      "Talkability and shareability are weak. There's no CTA, no 'send to' and no question, and the caption is just the hook restated. Add a 3-word comment prompt, e.g. \"Ever gifted used?\", or a send line naming who: \"Send this to the friend who says used is tacky.\" Hook option 5 (\"Used gifts are tacky\" myth flip) has more argument in it and would earn more replies."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Accuracy: the receipt adds up ($12+$30+$18+$40 = $100), but 'Vintage mug and candy' is two things at $40, and candy can't be secondhand. The caption says 'Four secondhand gifts', so this contradicts it. Make it one item, e.g. 'Vintage mug [-$40]', or 'Used candle tin'. Better still, split into $25 each to match the brief's '$100 across 4 people'.",
+      "Accuracy: the $160 'bought new' figure isn't backed by anything on screen. The caption admits 'Example numbers' but the reel doesn't. Add a small on-screen label like 'example prices' on the versus beat, or drop the $160 comparison and keep the receipt as the payoff.",
+      "Beat 1 text 'Giving a ==used== gift feels like cheating. It isn't.' is 9 words. The design rule is max 7 words per beat. Shorten to 'Used gifts aren't cheating.' The flip visual already carries the feeling, and the cover reads faster.",
+      "Stakes and shareability are weak. $60 saved is small and there's no one to send it to. Replace the closing line 'Ever gifted used? Tell me in the comments.' with a named send and a stance, e.g. 'Send this to the friend who thinks used is tacky.' or a 3-word question like 'Would you gift used?'. The current question is a yes/no that invites little.",
+      "Beat 3 voice packs four sentences into one beat and ends on a cliché ('Thoughtful beats expensive'). It also doesn't loop back to the hook. Cut to: 'Same four gifts. $60 still in your account. Used isn't cheap. It's chosen.' Then give one action for today: 'Check your local thrift shop before Friday.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Hook 'Used gifts aren't cheating.' only half works. It's clear, but 'cheating' is an odd word choice because nobody thinks used gifts are cheating, so the reader's feeling isn't named. Try the brief's 'A used gift isn't a cheap gift.' or a scene: 'Giving a used gift feels like a confession.' That names the guilt and the reader nods in one second.",
+      "Stakes are weak. $25 x 4 = $100 is a trivial, flat amount and there's no gap to react to. Add one contrast number, e.g. beat 2 shows '$25 used' next to '$25 new = one candle', or show what the same $100 buys new (2 gifts vs 4). Still one number that matters, but a visible gap.",
+      "Usefulness is thin. The viewer leaves reassured but with nothing to do today. Add a concrete action in beat 3, e.g. 'Set a $25 cap per person, then shop used first.' Right now the 'rule to remember' text 'Used isn't cheap. It's chosen.' is a slogan, not a rule.",
+      "Beat 3 voiceover has too much: the total, the slogan and the send CTA are all in one beat and the CTA sentence is long. Cut 'That's $100 total, zero guilt.' since the receipt already shows it. Keep: 'Used isn't cheap. It's chosen. Send this to the friend who thinks used is tacky.' The on-screen count visual then isn't repeating the receipt.",
+      "Receipt items show '[-$25]' with brackets and minus signs, which look like template leftovers and read as spending rather than gifting. Use plain '$25' per line. Also the beat 2 voiceover just lists items and the total, which the screen already shows. Say something with a feeling instead, e.g. 'Same $25. One of these has a story.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Accuracy/consistency: beat 2 says 'new, $25' vs 'used, $25' (same price), but beat 3 line says 'A used gift says you looked. A new one says you clicked.' That's a judgment line that contradicts the 'not cheap' point and quietly shames online shoppers. The price is the same in both, so the real point is 'same $25, more thought'. Replace with: 'Same $25. One came with a story.' and keep the receipt as proof.",
+      "Stakes are weak: $25 a person is a trivial number and nothing is saved. The post never says what the reader gains. Add one number that matters, e.g. new gifts at $40 each would be $160 vs $100, so 'used saved $60 and nobody noticed' on the receipt total or last beat. Pick one number to carry, not three.",
+      "Receipt is the right visual but too neat and flat: four identical $25 lines feel staged and invented. Vary the prices ($12 cookbook, $30 scarf, $28 board game, $30 mug = $100) so it reads like a real receipt, and the total still lands on $100. Also the receipt title 'Example: 4 gifts, $100' repeats the beat text on the same screen. Cut one.",
+      "Shareability: the caption CTA 'Send this to the friend who thinks used is tacky' is okay but is the same 'Send this to the friend who...' template the playbook says reads like a bot. Swap for a 3-word comment question ('Ever gifted used?') or a stance like 'Used is a flex. Argue with me.' Do not use the send line.",
+      "Voice and clarity: beat 4 line 'Cap it at $25 a person. Shop used first. Chosen, not cheap.' is a 3-part checklist in a 10-18s reel, and the checklist has 3 items plus the 'remember' text, which is crowded. Reduce to one rule on screen: 'Spend thought, not money.' or 'Used + chosen beats new + rushed.' The hook also loops best if the last beat answers it: 'Used isn't cheap. Unthought is.'"
     ]
   }
 ]

@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-18",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "A used gift isn't a cheap gift",
+  "angle": "Example: $100 across 4 people is $25 each. A nice used book or item in great condition spends on thoughtfulness, not a price tag. Receipt of 4 gifts with a $100 total, no guilt.",
+  "pillar": "guilt_free",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "A used gift isn't a ==cheap== gift.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A used gift isn't a ==cheap== gift.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to give a ==used== gift.",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"Used gifts are ==tacky==.\" Wrong.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you used gifts can be ==thoughtful==.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If gifting used feels weird, ==watch this==.",
+      "score": 66
+    }
+  ],
+  "caption": "A used gift isn't a cheap gift.\nFour used gifts at $25 each came to $100, and the same $25 new can be one candle. Cap it per person, shop used first.\nSend this to the friend who thinks used is tacky.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 7,
+    "numbers": 2,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 3,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy/consistency: beat 2 says 'new, $25' vs 'used, $25' (same price), but beat 3 line says 'A used gift says you looked. A new one says you clicked.' That's a judgment line that contradicts the 'not cheap' point and quietly shames online shoppers. The price is the same in both, so the real point is 'same $25, more thought'. Replace with: 'Same $25. One came with a story.' and keep the receipt as proof.",
+      "Stakes are weak: $25 a person is a trivial number and nothing is saved. The post never says what the reader gains. Add one number that matters, e.g. new gifts at $40 each would be $160 vs $100, so 'used saved $60 and nobody noticed' on the receipt total or last beat. Pick one number to carry, not three.",
+      "Receipt is the right visual but too neat and flat: four identical $25 lines feel staged and invented. Vary the prices ($12 cookbook, $30 scarf, $28 board game, $30 mug = $100) so it reads like a real receipt, and the total still lands on $100. Also the receipt title 'Example: 4 gifts, $100' repeats the beat text on the same screen. Cut one.",
+      "Shareability: the caption CTA 'Send this to the friend who thinks used is tacky' is okay but is the same 'Send this to the friend who...' template the playbook says reads like a bot. Swap for a 3-word comment question ('Ever gifted used?') or a stance like 'Used is a flex. Argue with me.' Do not use the send line.",
+      "Voice and clarity: beat 4 line 'Cap it at $25 a person. Shop used first. Chosen, not cheap.' is a 3-part checklist in a 10-18s reel, and the checklist has 3 items plus the 'remember' text, which is crowded. Reduce to one rule on screen: 'Spend thought, not money.' or 'Used + chosen beats new + rushed.' The hook also loops best if the last beat answers it: 'Used isn't cheap. Unthought is.'",
+      "Hook is fine (feeling/identity, 6 words, no math) but it's a statement of a belief the reader may not hold yet. Consider a more reader-side opener, 'Gifting used isn't tacky.' or 'You're allowed to give a used gift.' (your formula 20, permission), which takes their side and invites 'finally someone said it'. Also the label 'gift guilt' helps; keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-18T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 91",
+  "beats": [
+    {
+      "line": "A used gift isn't a cheap gift.",
+      "text": "A used gift isn't a ==cheap== gift.",
+      "label": "gift guilt",
+      "cta": false
+    },
+    {
+      "line": "Same $25. One has a story.",
+      "text": "Same ==$25==, different gift",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "new, $25",
+          "value": "$25",
+          "note": "one candle"
+        },
+        "right": {
+          "label": "used, $25",
+          "value": "$25",
+          "note": "a book with a story"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A used gift says you looked. A new one says you clicked.",
+      "text": "4 gifts, ==$100== total",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: 4 gifts, ==$100==",
+        "items": [
+          [
+            "Used cookbook",
+            "$25"
+          ],
+          [
+            "Thrifted scarf",
+            "$25"
+          ],
+          [
+            "Secondhand board game",
+            "$25"
+          ],
+          [
+            "Vintage mug",
+            "$25"
+          ]
+        ],
+        "total": [
+          "Total",
+          "$100"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Cap it at $25 a person. Shop used first. Chosen, not cheap.",
+      "text": "Cap it. Shop ==used== first.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you shop",
+        "items": [
+          "Cap it at $25 a person",
+          "Shop used first",
+          "Pick one with a story"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "A used gift isn't a ==cheap== gift",
+  "cover_sub": "you're not being cheap",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.645
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-18T20:30:00-05:00",
+    "status": "queued"
+  }
+}
