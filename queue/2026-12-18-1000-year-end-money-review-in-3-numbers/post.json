@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-18",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Year-end money review in 3 numbers",
+  "angle": "Skip the spreadsheet: what you saved, what you still owe on cards or pay-later, and one bill you'd drop. Example: $25 a week saved is $1,300 a year.",
+  "pillar": "paycheck_math",
+  "score": 75,
+  "hook_formula": "Not-your-fault flip (feeling-first)",
+  "hook": "You're not avoiding money. You're avoiding the ==spreadsheet==.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Not-your-fault flip (feeling-first)",
+      "text": "You're not avoiding money. You're avoiding the ==spreadsheet==.",
+      "score": 88
+    },
+    {
+      "formula": "Quiet truth (feeling-first)",
+      "text": "Skipping the year-end money check? ==Same==.",
+      "score": 79
+    },
+    {
+      "formula": "Negative Command (#2)",
+      "text": "Skip the ==spreadsheet==. Do 3 numbers.",
+      "score": 74
+    },
+    {
+      "formula": "Permission (#20, feeling-first)",
+      "text": "You're allowed to ==skip== the spreadsheet.",
+      "score": 72
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your December review is ==3 numbers==, not 30 tabs.",
+      "score": 70
+    }
+  ],
+  "caption": "You're not avoiding money. You're avoiding the spreadsheet.\nWhat you saved, what you still owe on cards or pay-later, and one bill to drop. Example: $25 a week is $1,300 a year.\nWhat's your number?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.6,
+    "hook_words": 8,
+    "numbers": 18,
+    "humanizer": 95,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Number order is inconsistent. The cover promises 'three numbers', the slides run bill, owed, saved, and the table runs saved, owed, bill. Pick one order everywhere. Saved, owed, one bill matches the brief and the table. Retitle slide 3 'Number 1: what you saved', slide 4 'Number 2: what you owe' and slide 5 'Number 3: one bill to drop'.",
+      "Slide 3 says 'a year back from one ==forgotten== plan'. The brief says 'one bill you'd drop', so 'forgotten' narrows it and reads like a subscription tip. Write 'a year back from dropping one bill' and use the '$45 a month x 12 = $540' line as the payoff.",
+      "The bars slide body 'Card interest costs more than savings earns' is a general claim with no number, and it adds a second idea. Cut it. Replace it with a feeling line such as 'That's the number people avoid looking at.' Keep '$900 owed' as the only figure.",
+      "The talkability and share hooks are mild. The cover is good, but the CTA 'Send this to the friend who says they're fine' is the usual template. Make it bolder and name the person: 'Send this to the friend who says they're fine but never checks.' Also add the account line 'Follow for one money page a day' to the CTA body, since there is no other offer.",
+      "Slide 2 is a text slide, and 'It's a reason to quit by January' is the best line in the deck. Cut the second sentence, 'Three numbers are enough to see where you stand', so it hits harder. Check that 'step' and 'big' map to renderer layouts (text, big_number). 'table' isn't in the layout list, so confirm it renders. The '[+$1,300]' brackets may print literally, so confirm the markup. The table total of +$400 leaves out the $540, so label it 'Saved minus owed (before the dropped bill)' or the reader will try to add it."
+    ]
+  },
+  "scheduled_at": "2026-12-18T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 89",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You're not avoiding money. You're avoiding the ==spreadsheet==.",
+      "sub": "Three numbers. That's the whole review.",
+      "kicker": "year-end check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "A spreadsheet isn't ==discipline==.",
+      "body": "It's a reason to quit by January. Three numbers are enough to see where you stand.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "kicker": "number 1: one bill",
+      "number": "$540",
+      "title": "a year back from one ==forgotten== plan",
+      "body": "Example: a $45 a month plan, times 12. Use yours."
+    },
+    {
+      "template": "bars",
+      "title": "Number 2: what you ==owe==",
+      "items": [
+        [
+          "Credit card",
+          "$600"
+        ],
+        [
+          "Pay-later plans",
+          "$300"
+        ]
+      ],
+      "body": "$900 owed in total. Card interest costs more than savings earns."
+    },
+    {
+      "template": "step",
+      "label": "number 3",
+      "title": "What you ==saved==",
+      "body": "Check your balance against January. Example numbers, use yours.",
+      "math": [
+        "Per week [+$25]",
+        "x 52 weeks",
+        "= $1,300 saved"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this ==tonight==",
+      "items": [
+        "Pick one bill to drop",
+        "Add up cards and pay-later",
+        "Check savings balance vs January",
+        "Write all 3 in your notes"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your year-end ==page==",
+      "rows": [
+        [
+          "Saved this year",
+          "[+$1,300]"
+        ],
+        [
+          "Owed on cards",
+          "[-$600]"
+        ],
+        [
+          "Owed pay-later",
+          "[-$300]"
+        ],
+        [
+          "One bill dropped, a year",
+          "[+$540]"
+        ]
+      ],
+      "total": [
+        "Saved minus owed",
+        "[+$400]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says they're fine",
+      "body": "Examples, not advice. One page, three numbers, no spreadsheet."
+    }
+  ],
+  "alt_text": "Carousel with 8 slides on a paper-style background: a year-end money review in 3 numbers, no spreadsheet. It shows a forgotten $45 a month plan worth $540 a year, $900 owed across a credit card and pay-later plans, $1,300 saved from $25 a week, a tonight checklist, a screenshot-ready table with saved minus owed of $400, and a send-to-a-friend slide. All numbers are examples.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-18T12:00:00-05:00",
+    "status": "queued"
+  }
+}
