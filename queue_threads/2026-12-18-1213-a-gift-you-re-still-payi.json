@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "time": "12:13",
+  "scheduled_at": "2026-12-18T12:13:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a gift you're still paying for in february is a loan with a bow.\n\nbe honest, what's your move this december?",
+  "topic_tag": "Debt",
+  "poll": [
+    "Buy now, pay later",
+    "Spend only what I have"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The belief-flip speaks directly to the buy-now-pay-later pain. Keep the idea, but sharpen it into an image: 'a loan with a bow.'",
+      "'still paying in february' depends on the plan. Pay-in-4 usually ends in about six weeks. 'a loan with a bow' avoids a claim you can't back up.",
+      "No number anywhere. Fine for a poll, but a stance in line one has to carry the post."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-18-1213-a-gift-you-re-still-payi.jpg",
+  "card": "A gift still being paid for in ==February=="
+}

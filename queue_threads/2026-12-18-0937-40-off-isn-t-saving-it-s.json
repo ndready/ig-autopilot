@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "time": "09:37",
+  "scheduled_at": "2026-12-18T09:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'40% off' isn't saving.\n\nit's spending $60 you weren't planning to spend. the only saving is the money you left alone.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "The belief-flip works and takes the reader's side. Keep line one.",
+      "'$60' only makes sense if the item was $100, and the post never says so. A reader may not get the 40%/$60 link. Make the second line say what you're really buying.",
+      "'spending $60 you weren't planning to spend' is a lesson. End on a stance the reader can argue with: 'the only saving is the money you left alone.'"
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-18-0937-40-off-isn-t-saving-it-s.jpg",
+  "card": "==40% off== is still spending"
+}

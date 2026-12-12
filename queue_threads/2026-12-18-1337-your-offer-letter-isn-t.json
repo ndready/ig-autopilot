@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "time": "13:37",
+  "scheduled_at": "2026-12-18T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your offer letter isn't your paycheck.\n\n$60,000 a year sounds like $5,000 a month. your bank account disagrees. budget the smaller number.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Good hook. $60,000 / 12 = $5,000 is correct, and the two numbers work as a contrast.",
+      "'taxes and insurance get their cut first' is correct but flat, and it never shows the gap. Let the reader feel it: 'your bank account disagrees.'",
+      "It stops short of a stance. Add one a reader can push back on: 'budget the smaller number.'"
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-18-1337-your-offer-letter-isn-t.jpg",
+  "card": "$60,000 is ==not== $5,000 a month"
+}

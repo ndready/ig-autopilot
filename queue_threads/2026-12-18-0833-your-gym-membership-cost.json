@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "time": "08:33",
+  "scheduled_at": "2026-12-18T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your gym membership costs $96 a visit.\n\n$40 a month, five visits a year. go more or cancel. guilt isn't a workout.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'$96 a visit' only checks out with a $40 monthly fee and five visits a year. The post gives neither the fee nor the yearly cost, so the reader can't verify it. Show the $40 so the math is checkable.",
+      "'five times a year' is a second number floating alone. Pair it with the monthly fee in one line.",
+      "'keep it or cancel it, but know which' is correct but bland. Take a side: 'guilt isn't a workout.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-18-0833-your-gym-membership-cost.jpg",
+  "card": "Your gym membership costs ==$96== a visit"
+}

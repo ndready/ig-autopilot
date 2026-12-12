@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "time": "15:43",
+  "scheduled_at": "2026-12-18T15:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "a small raise feels like nothing, so it disappears.\n\non $50,000, 3% is $1,500 a year before tax. keep half and you won't miss it.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'$29 a week' is correct (3% of $50,000 = $1,500 / 52 = about $28.85) but small. The stronger number is the yearly one: $1,500.",
+      "Four numbers in one post (3%, $50,000, $29, half) is a worked example. Threads allows one. Lead with the feeling, then give one yearly figure.",
+      "'keep half of it and you'll never miss it' is a promise you can't guarantee. Say 'you probably won't miss it.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-18-1543-a-small-raise-feels-like.jpg",
+  "card": "A 3% raise is ==$29== a week"
+}

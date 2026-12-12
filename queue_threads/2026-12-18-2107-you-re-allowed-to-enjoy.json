@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "time": "21:07",
+  "scheduled_at": "2026-12-18T21:07:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "you're allowed to enjoy $20.\n\nwhat was the best $20 you spent this month? no guilt allowed.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "'the best $20 i spent this month was ___' sets up a personal result the account never gave. Switch to 'you' and ask the question.",
+      "Permission to enjoy money is on-brand, but the post never says it. Open with it: 'you're allowed to enjoy $20.'",
+      "'fill it in' is a command with no payoff. Ask: 'what was the best $20 you spent this month?'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
