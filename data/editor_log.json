@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "The guilt-free spending idea is on brand and takes the reader's side. Lead with the belief: 'Spending shouldn't need an explanation.'",
-      "'Say that's your plan' is banned phrasing. Cut it.",
-      "Two questions at the end ('Too much, too little, or fine?' and 'What's your weekly number?') split the replies. Keep one.",
-      "Drop the $1,300 and keep $25 as the single number."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.2,
-    "pass": false,
-    "notes": [
-      "Line 1 is a calculation. Lead with the belief-flip: 'Your first $1,000 doesn't need a raise.'",
-      "Near-duplicate of post 9 (same $25 a week, 40 weeks). Run only one.",
-      "'$1,300 at 52 weeks' adds a second number. Cut it.",
-      "'Today: open your bank app and set...' is a step instruction. End on the question: 'What's your weekly number?'"
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "The $4,800 a year is real stakes. Keep that number only; the $400 and the rent comparison are a chain.",
-      "'Say that's close to yours' is a banned opener.",
-      "'Open your bank app, search delivery...' is step-by-step. Cut it.",
-      "Open on the contradiction: 'Takeout doesn't feel like a big expense. Until it's $4,800 a year.'"
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.5,
-    "pass": false,
-    "notes": [
-      "Cut the 'Say it's $600 a month' worked example. Six dollar amounts on Threads reads like homework.",
-      "'Open your bank app and check...' is a step-by-step instruction. End on the question alone.",
-      "Line one has no feeling in it. Try 'Payday shows up and the money's already spoken for.'",
-      "Keep one number or none. The question works because it's easy to answer in 3 words."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.3,
     "pass": false,
     "notes": [
@@ -3514,6 +3470,54 @@
       "Slide 5 uses the 'step' template for a worked calculation and its body is vague: 'A year back from dropping one bill.' Switch it to the `math` layout with the lines '$45 a month bill', 'x 12 months', '= $540 back', so the last line is highlighted. Cut the body or make it concrete, such as 'The streaming plan you forgot about.' Naming the bill makes it feel like theirs.",
       "Slide 2 ('A spreadsheet isn't discipline.') is a text-only slide, and it's the weakest visual. Either merge it into the cover and use the slot for a compare or bars slide (e.g. '30 tabs' vs '3 numbers'), or keep it as the one text slide and don't add more. Also check that the bars slide gets real numeric values (600, 300). The draft passes them as '$600' strings, and the renderer needs numbers to draw proportional bars.",
       "The ending is generic. 'Send this to the friend who says they're fine but never checks' is the stock send template the playbook flags as overused (14 uses). Make it sharper: 'Send this to the friend who says they'll sort money in January.' The caption has no 3-word comment prompt either. Add 'What's your owed number?' before the follow line to give people something to reply with. The table's example numbers also appear as the reader's own ('Your year-end page'). Label it 'Example page' or add 'Fill in yours', so the $400 isn't read as a claim about them."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook: \"Carry a $3,000 card balance?\" can be answered \"no\", and the skill bans openers like that. Lead with the feeling or the person, then the quiz. Try: \"That $3,000 on your card isn't free. Guess the monthly cost.\" Or: \"If you carry $3,000 on a card, guess this.\" Both take the reader's side and keep the number.",
+      "Stakes: $50 a month is easy to shrug off. Make the payoff the yearly figure. Change beat 3 or 4 to \"$49.50 x 12 = $594 a year\" and use $594 as the big count number. That's a real gap, and it loops back to the hook as \"the price of a $3,000 balance.\"",
+      "Beats 3 and 4 say the same thing. The reveal shows \"About $50 a month\" and the count then repeats \"$50 a month\". Merge them, or make the last beat the rule to remember, not a repeat. Beat 3 could show $49.50 and the 19.8% APR. Beat 4 could show $594 a year and \"Find your APR tonight\". That gives a new number on screen at each beat.",
+      "Shareability and talkability are weak: there's no reason to send it and nothing to answer. Add a 3-word comment prompt in the caption, such as \"What's your APR?\". Also name a recipient for a send: \"Send this to the friend who says 'it's only a small balance.'\" Use only one of the two.",
+      "Accuracy is fine: $3,000 x 19.8% / 12 = $49.50. Say \"about\" and \"example APR\" once on screen so nobody thinks 19.8% is their rate. Add \"before you pay anything down\" or similar in the caption so it doesn't read as a guarantee. Avoid repeating \"Carry a $3,000 card balance? Guess the monthly interest.\" verbatim in the caption. Write a different line, such as \"Your APR is on your card statement. Go look tonight.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook: \"That $3,000 on your card isn't ==free==. Guess the cost.\" is clear but flat. It names a thing they own and has one number, but no feeling and nothing on the reader's side. Try a not-your-fault or quiet-truth opener: \"Your card balance has a monthly price. Guess it.\" Or keep $3,000 and add the feeling: \"That $3,000 you're 'just carrying' costs money every month.\" The quiz setup still works.",
+      "Beat 4 line: \"That's $594 a year, the price of that balance. Find your APR tonight.\" \"The price of that balance\" is vague and clunky. Write \"That's $594 a year, just for carrying it.\" Then make the on-screen text a rule people can save: \"Balance x APR / 12 = monthly interest\", or keep \"Find your APR tonight\". Right now the last beat is an action with no memorable rule.",
+      "Beat 3 text: \"==$49.50== at an example 19.8% APR\" crowds the reveal. The reveal should show only the big $49.50 with a small \"at 19.8% APR\" label. Say \"example\" once, in the caption, not in all three places. It reads hedgy on screen and dilutes the stakes.",
+      "Talkability and shares are weak: there's no send line and nothing bold. Add a send line that names a person, such as \"Send this to the friend who says 'I'll just carry it.'\" Also change the caption comment prompt from \"What's your APR? Comment it.\" to a 3-word guess prompt such as \"Which did you pick?\", so people comment their quiz answer before checking the statement.",
+      "Beat 1 has no visual, while beats 2 to 4 are quiz, reveal and count. Give beat 1 a visual, such as a card-statement mock showing $3,000 with a blinking '?' on the interest line, so the cover shows the idea sound-off. Also keep the hook text and the first-beat text from repeating word for word. The quiz and reveal screens both show the same question, which is fine, but make sure the reveal visibly highlights $50 so the payoff lands in one second."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Beat 1 hook \"has a monthly price\" is vague, and a tired thumb has to translate it. Name the feeling or the quiz up front: \"Guess what your $3,000 card balance costs monthly.\" It's still under 10 words and one number. Or keep the current hook and let beat 2 carry the guess.",
+      "The payoff is split. The reveal screen shows $49.50, but the number that hits hardest is $594 a year, and it's buried in the last beat. Make $594 the loud number on the final frame and loop it back to the hook: \"$594 a year to 'just carry it'.\" Drop the $49.50 math from the on-screen text if you need space.",
+      "Beat 4 text \"==APR== x balance / 12 = interest\" is a formula over a $594 count visual. That's two ideas on one screen, and it reads like a worksheet. Pick one. Either show the $594 count alone, or show the rule as the saved line. Then put the action in the last on-screen text: \"Find your APR on the statement.\" Right now the action is only in the voiceover, and the beat is marked cta:false, so a sound-off viewer never sees it.",
+      "Accuracy and honesty: the 19.8% appears on screen as a plain fact (\"at 19.8% APR\"). Change the label to \"example APR\" so nobody thinks it's their rate. Say \"about $49.50\" and \"roughly APR x balance / 12\", because real card interest compounds daily and the exact figure will differ slightly. The math itself checks out: $3,000 x 19.8% = $594, and $594 / 12 = $49.50.",
+      "Talkability is mild. It's a correct lesson that doesn't take the reader's side. Add one line of permission or a mild stance, such as \"Not your fault, nobody reads the APR line.\" That gives people something to reply \"this is me\" to. The caption's \"Which did you pick?\" is fine for comments, but the send line is a stock template. Make it more specific: \"Send this to the friend who says 'it's only $50 a month.'\" Use it only if you didn't use a send CTA on the last post."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook: \"Guess what your $3,000 card balance costs monthly.\" is clear, with one number and no math. But it opens on a task, not a feeling. Try the 'not your fault' angle you already have in beat 3: \"Your $3,000 card balance costs more than you think.\" Or keep the quiz and open on the scene: \"Your card balance has a monthly price tag.\" Either way, don't go back to the brief's \"Carry a $3,000 card balance?\", which a reader can answer with \"no\".",
+      "Beat 3: \"Not your fault, nobody reads the APR line\" is the best line in the draft (permission, takes the reader's side), but it's buried in the reveal. Say it in the voiceover on beat 1 or 2 so it works as a hook. Keep the reveal on-screen text short and punchy.",
+      "Quiz design: $50 sits in the middle and is the answer, and middle options tend to get picked as the safe guess, so the reveal is no surprise. Reorder to \"$20 / $90 / $50\", or use $30 / $50 / $120 so more people guess wrong. A wrong guess drives the 'no way' reaction.",
+      "Final beat: the on-screen text says \"Find your APR on the statement\" while the count visual shows $594. That's two focal points. Make $594 the big number, with the label \"a year to just carry it\". Put the action in the voiceover and caption, or on a separate end card. The beat should end with one rule to remember, e.g. \"Balance x APR / 12 = monthly interest\".",
+      "Shareability and talkability are weak: there's no send or comment prompt. The CTA is only \"find your APR\", and the caption ends with the generic follow line. Add a 3-word comment prompt to the caption, such as \"What's your APR?\", or a named send line (\"Send to the friend who says 'I'm just carrying it'\"). Use only one of the two, and don't repeat the \"Send this to the friend who...\" template the playbook flags."
     ]
   }
 ]

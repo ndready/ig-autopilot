@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-18",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Guess the monthly interest on a $3,000 card balance",
+  "angle": "Quiz with options $20, $50, $90. Answer about $50 ($3,000 at an example 19.8% APR is $49.50 a month). Then one action: find your APR on the statement.",
+  "pillar": "debt_basics",
+  "score": 72,
+  "hook_formula": 12,
+  "hook": "That $3,000 you're 'just carrying' has a ==monthly== price.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "That $3,000 you're 'just carrying' has a ==monthly== price.",
+      "score": 80
+    },
+    {
+      "formula": 10,
+      "text": "Carry a $3,000 card balance? Guess the ==monthly== interest.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what a $3,000 balance ==costs== each month.",
+      "score": 68
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who's 'just ==carrying== it' on a card.",
+      "score": 62
+    },
+    {
+      "formula": 22,
+      "text": "'Just carrying it' isn't ==free==. $3,000 has a monthly price.",
+      "score": 66
+    }
+  ],
+  "caption": "That $3,000 you're 'just carrying' has a monthly price.\nAt an example 19.8% APR, it's $49.50 a month, or $594 a year. The rule: APR x balance / 12. Your APR is on your card statement.\nSend this to the friend who says 'I'll just carry it.'\nWhich did you pick?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 70,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 hook \"has a monthly price\" is vague, and a tired thumb has to translate it. Name the feeling or the quiz up front: \"Guess what your $3,000 card balance costs monthly.\" It's still under 10 words and one number. Or keep the current hook and let beat 2 carry the guess.",
+      "The payoff is split. The reveal screen shows $49.50, but the number that hits hardest is $594 a year, and it's buried in the last beat. Make $594 the loud number on the final frame and loop it back to the hook: \"$594 a year to 'just carry it'.\" Drop the $49.50 math from the on-screen text if you need space.",
+      "Beat 4 text \"==APR== x balance / 12 = interest\" is a formula over a $594 count visual. That's two ideas on one screen, and it reads like a worksheet. Pick one. Either show the $594 count alone, or show the rule as the saved line. Then put the action in the last on-screen text: \"Find your APR on the statement.\" Right now the action is only in the voiceover, and the beat is marked cta:false, so a sound-off viewer never sees it.",
+      "Accuracy and honesty: the 19.8% appears on screen as a plain fact (\"at 19.8% APR\"). Change the label to \"example APR\" so nobody thinks it's their rate. Say \"about $49.50\" and \"roughly APR x balance / 12\", because real card interest compounds daily and the exact figure will differ slightly. The math itself checks out: $3,000 x 19.8% = $594, and $594 / 12 = $49.50.",
+      "Talkability is mild. It's a correct lesson that doesn't take the reader's side. Add one line of permission or a mild stance, such as \"Not your fault, nobody reads the APR line.\" That gives people something to reply \"this is me\" to. The caption's \"Which did you pick?\" is fine for comments, but the send line is a stock template. Make it more specific: \"Send this to the friend who says 'it's only $50 a month.'\" Use it only if you didn't use a send CTA on the last post."
+    ]
+  },
+  "scheduled_at": "2026-12-18T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 90",
+  "beats": [
+    {
+      "line": "Just carrying $3,000 on a card? That has a monthly price.",
+      "text": "That $3,000 you're 'just carrying' has a ==monthly== price.",
+      "label": "your statement",
+      "visual": {
+        "type": "receipt",
+        "title": "Your card ==statement==",
+        "items": [
+          [
+            "Balance",
+            "$3,000"
+          ],
+          [
+            "APR",
+            "?"
+          ],
+          [
+            "Interest this month",
+            "?"
+          ]
+        ],
+        "total": [
+          "Interest",
+          "?"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twenty, fifty, or ninety?",
+      "text": "Monthly interest on $3,000?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Monthly interest on $3,000?",
+        "options": [
+          "$20",
+          "$50",
+          "$90"
+        ],
+        "answer": "$50"
+      },
+      "cta": false
+    },
+    {
+      "line": "About fifty. $49.50 a month at 19.8%.",
+      "text": "==$49.50== a month",
+      "label": "at 19.8% APR",
+      "visual": {
+        "type": "reveal",
+        "question": "Monthly interest on $3,000?",
+        "options": [
+          "$20",
+          "$50",
+          "$90"
+        ],
+        "answer": "$50"
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $594 a year, just for carrying it. Check your APR tonight.",
+      "text": "==APR== x balance / 12 = interest",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$594",
+        "label": "a year, just for ==carrying== it"
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Guess the monthly interest",
+  "cover_sub": "most people guess wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.995
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-18T14:00:00-05:00",
+    "status": "queued"
+  }
+}
