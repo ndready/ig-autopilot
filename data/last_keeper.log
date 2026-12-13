@@ -96,3 +96,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.2s
+[autopilot] generate: 2026-12-19-1830-which-debt-gets-your-extra-money-first (reel, editor 6.4, hook #22 score 84, grade 2.7, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-19 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-19 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', 'Reading level is grade 6.9; rewrite in shorter sentences and plainer words (grade 6 or lower).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: the brief's own '26 paydays' only holds for biweekly pay, and the audience is 'paid monthly' (12 paydays, so $300). Also, a transfer set up in the third week of December can't make 26 paydays by January, so '$650 is already waiting' (beat 4) is false. Fix: either say '$25 every payday for a year is $650' and drop 'already waiting', or use '$25 every two weeks' and name it. Better for this audience: '$50 on payday, set in December' with a number that matches monthly pay. Replace beat 4 with 'By next December: $650'.", "Accuracy/stakes: beat 4 says 'January you starts with $650', and the caption repeats it. Both are the same false claim. In January you'd have about $25 to $50. Rewrite the payoff so the number is a true year-end total, and keep it identical in the voice line, on-screen text and caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: the brief's example was $25 every payday (26 paydays = $650). The draft switches to $50 x 12 = $600. The math is right, but $50 is a bigger ask for a first-$1,000 audience, and 'every payday' is only 12 if they're paid monthly. Pick one. Either keep $25 and say '$25 x 26 paydays = $650', or keep $50 and write 'every month on payday' in the line, the on-screen text and the caption.", "Versus visual: 'Jan 1 plan $0' against 'autopay $50' compares a total with a per-payday amount. Make both sides the same unit. For example, left: 'Jan 1 plan: $0 saved by Jan 15, 'tired you, still planning''. Right: 'Autopay: $50 already moved'. Or contrast willpower and autopay by what's in the account on Jan 31."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy and timing: the last beat says 'January you did nothing. $650 saved.' But a transfer set in December has only run a payday or two by January. $650 is the full-year total. Change the text to 'Set it once. ==$650== by next December.' Change the line to 'Set it in December. January you can stay as tired as you are. By next December that's $650.'", "Audience mismatch: our reader is paid monthly, but '26 paydays' only works for biweekly pay. Either say 'paid every two weeks' in beat 3 ('$25 x 26 = $650, if you're paid every two weeks'), or use the monthly version '$25 x 12 = $300'. The caption already hedges, but the voiced line doesn't."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.5s

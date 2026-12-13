@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-19",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Set up the January you before January",
+  "angle": "Example: set a $25 every-payday transfer in December, so January needs no willpower (26 paydays is $650).",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "January you won't be ==more disciplined==.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "January you won't be ==more disciplined==.",
+      "score": 88
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to make ==January== easier.",
+      "score": 71
+    },
+    {
+      "formula": 2,
+      "text": "Stop waiting for ==January== to save.",
+      "score": 66
+    },
+    {
+      "formula": 19,
+      "text": "Do this before ==payday==, not New Year's.",
+      "score": 62
+    },
+    {
+      "formula": 10,
+      "text": "If January always gets you, ==read this==.",
+      "score": 58
+    }
+  ],
+  "caption": "January you won't be more disciplined.\nExample: set a $25 transfer for every payday in December. Paid every two weeks? That's 26 transfers and $650 by next December. Paid monthly? $25 x 12 is $300.\nNew Year's resolutions are just December's homework.\nSend this to the friend who says \"I'll start in January.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.9,
+    "hook_words": 6,
+    "numbers": 4,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Audience check: the niche reader is paid monthly, but the reel's whole math assumes biweekly pay (26 paydays = $650). Monthly readers get $300, and that only appears in the caption. Either open beat 3 with 'Paid monthly? $25 x 12 = $300', or switch the example to a monthly-friendly one such as '$50 on payday x 12 = $600'. Then the on-screen number fits most viewers.",
+      "Beat 1 has no visual, just text, and beat 4 repeats text. Add a visual to beat 1, such as a calendar flipping to Jan 1 with a tired face or a '0% willpower' bar. Make beat 4 a growth or count visual (a $25 stack climbing to $650) so a sound-off viewer sees the payoff. Right now only 2 of 4 beats show anything, and they're both the middle beats.",
+      "Beat 4 line 'Set it in December. January you can stay tired. Next December: $650.' doesn't loop back to the hook. Rewrite it as 'January you stays exactly as tired. The money still moves.' End on-screen text with the one action, 'Set the $25 transfer today', instead of repeating '$650'.",
+      "Stakes are modest: $650 is the only number and it takes a full year to reach. Add a felt anchor in one line, for example '$650 is a real emergency fund start' or 'That's 65% of your first $1,000'. This ties the post to the account's promise without adding a second math chain.",
+      "The versus beat 'Jan 1 plan: $0 moved' is a slightly odd comparison because a plan that hasn't started hasn't moved anything. Make it 'Willpower in January: $0' vs 'Autopay in December: $25', or use 'Resolution' vs 'Autopay', so the contrast reads in one second.",
+      "The caption line 'New Year's resolutions are just December's homework' is cute but vague. Replace it with a stance people can argue with, such as 'Resolutions are for people with spare energy. Autopay is for the rest of us.' That should earn more replies than 'send this' alone."
+    ]
+  },
+  "scheduled_at": "2026-12-19T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 98",
+  "beats": [
+    {
+      "line": "January you won't be more disciplined.",
+      "text": "January you won't be ==more disciplined==.",
+      "label": "the catch",
+      "cta": false
+    },
+    {
+      "line": "Don't ask January you for willpower. Autopay moves $25 each payday.",
+      "text": "Willpower loses. ==Autopay== wins.",
+      "label": "the swap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Jan 1 plan",
+          "value": "$0 moved",
+          "note": ""
+        },
+        "right": {
+          "label": "autopay",
+          "value": "$25 moved",
+          "note": ""
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid every two weeks? That's 26 transfers. $650.",
+      "text": "$25 x 26 = ==$650==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$650",
+        "label": "$25 x 26 paydays"
+      },
+      "cta": false
+    },
+    {
+      "line": "Set it in December. January you can stay tired. Next December: $650.",
+      "text": "Set it once. ==$650== by next December.",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "January you won't be ==more disciplined==",
+  "cover_sub": "so set it up now",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.509
+  }
+}

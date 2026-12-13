@@ -1,54 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.3,
-    "pass": false,
-    "notes": [
-      "First line \"$480 of holiday card debt is $40 a week for 12 weeks.\" is a calculation. Open on the feeling instead: \"Holiday card debt feels endless.\"",
-      "Three dollar amounts plus 12 and 20 weeks make a worked example. Keep $480 only.",
-      "Cut \"Open your bank app and set the weekly card payment...\". End on a stance such as \"Boring beats scary.\"",
-      "The interest caveat is honest but clutters the post. Drop it, since the post no longer shows a payoff schedule.",
-      "Nothing here takes the reader's side. Say the debt feels bigger than it is."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.4,
-    "pass": false,
-    "notes": [
-      "Line one is a calculation. Lead with the belief-flip: \"'It's only 4%' is how bills quietly grow.\"",
-      "Seven dollar amounts and a rule of thumb is a carousel, not a Threads post. Keep $1,440 a year.",
-      "Five lines is too long. Cut to 2 lines.",
-      "Remove both \"Open your bank app...\" and \"Send this to the friend...\". Both are the bot template the playbook says to stop.",
-      "End on a stance: \"Small isn't the same as harmless.\""
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "\"Rent went up $100. Payday didn't.\" is a good, relatable opener. Keep the idea but drop the $100 so one number remains.",
-      "Drop \"$2,800 a month\". It turns the post into a worked example.",
-      "Cut \"Open your bank app and pick one spending line...\". It's step-by-step.",
-      "Cut \"Send this to a friend whose lease renews soon.\" On Threads, end on a stance.",
-      "Take the reader's side: it isn't a budgeting failure, it's a squeeze they didn't choose."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "\"A planned $15 treat isn't a leak.\" is a strong belief-flip that takes the reader's side. Keep it.",
-      "\"$15 a week is $780 a year\" is a second number plus extra math. Drop it.",
-      "Cut \"Open your bank app and find one charge...\". It's step-by-step.",
-      "Cut \"Send this to the friend who feels guilty about coffee.\"",
-      "The last line should be a stance: spend on purpose, save the guilt for the charge you can't place."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 5.9,
     "pass": false,
     "notes": [
@@ -3539,6 +3491,54 @@
       "Stakes are modest. $300 a year is real but not startling. Say it as a monthly or lifetime figure the viewer feels, such as \"$25 a month you're giving away\". Alternatively, show the gap over 3 years (about $900) as a single big number.",
       "The last beat's line, \"Check yours tonight.\", is vague. Replace it with a concrete step: \"Find the % rate on your card statement tonight.\" The on-screen text \"Highest rate first\" works well as the rule to remember. Keep it.",
       "The caption opens by repeating the hook and ends with \"Send this to the friend who...\". The playbook flags that closer as a bot tell. Vary it, e.g. \"Send this to whoever's paying off the biggest balance first.\" Cut the repeated hook line and open with the $600 vs $300 contrast. The caption also advises \"send the extra to the highest rate\". Frame it as the example's logic, not an instruction, to stay clear of advice language. The \"simple yearly interest, rough math\" caveat is good, so keep it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: the brief's own '26 paydays' only holds for biweekly pay, and the audience is 'paid monthly' (12 paydays, so $300). Also, a transfer set up in the third week of December can't make 26 paydays by January, so '$650 is already waiting' (beat 4) is false. Fix: either say '$25 every payday for a year is $650' and drop 'already waiting', or use '$25 every two weeks' and name it. Better for this audience: '$50 on payday, set in December' with a number that matches monthly pay. Replace beat 4 with 'By next December: $650'.",
+      "Accuracy/stakes: beat 4 says 'January you starts with $650', and the caption repeats it. Both are the same false claim. In January you'd have about $25 to $50. Rewrite the payoff so the number is a true year-end total, and keep it identical in the voice line, on-screen text and caption.",
+      "Hook: 'January you won't be more disciplined.' is a good quiet truth and fits the playbook. But the highlight on 'more disciplined' puts the emphasis on the wrong thing. Highlight 'January you' or 'won't'. Also add a tension line to beat 1's label, e.g. 'so stop relying on it' instead of 'heads up', so a sound-off viewer gets the fix is coming.",
+      "Talkability and shareability: it's correct but bland, and nothing says who to send it to. Take a stance people can argue with, e.g. 'Willpower is a terrible January plan.' Or use a send line once: 'Send to the friend who starts saving on Jan 1.' Don't use 'Follow for one money page a day' as the only CTA. The reel has no action line at all (every beat has cta:false), so add one on the last beat: 'Set a $25 transfer for payday'.",
+      "Visual and structure: beats 2 and 3 are fine, but beat 3's 'count' and beat 4's text repeat the same $650 on screen. Merge them: make beat 3 the payoff with the single big number, and give beat 4 a rule to remember ('Automate it before you need it'). The versus 'willpower: maybe' vs '$25' compares unlike things. Use 'willpower: $0 saved' or 'Jan 1 plan: $0' vs 'autopay: $25 a payday' so the contrast is a real A-vs-B."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: the brief's example was $25 every payday (26 paydays = $650). The draft switches to $50 x 12 = $600. The math is right, but $50 is a bigger ask for a first-$1,000 audience, and 'every payday' is only 12 if they're paid monthly. Pick one. Either keep $25 and say '$25 x 26 paydays = $650', or keep $50 and write 'every month on payday' in the line, the on-screen text and the caption.",
+      "Versus visual: 'Jan 1 plan $0' against 'autopay $50' compares a total with a per-payday amount. Make both sides the same unit. For example, left: 'Jan 1 plan: $0 saved by Jan 15, 'tired you, still planning''. Right: 'Autopay: $50 already moved'. Or contrast willpower and autopay by what's in the account on Jan 31.",
+      "Loop-back: the last beat ('Automate it before you need it') drops the hook. End on the hook's idea, e.g. text 'January you did nothing. $600 saved.' Spoken: 'Set it in December. January you can stay exactly as tired as you are.' This closes the loop and adds dry humour.",
+      "Beats 1 and 4 have no visual, and beat 4 is just a text line. The reel is thin on visuals, so sound-off viewers get only two real visuals. Give beat 1 a flip or split (e.g. 'New Year you' crossed out, 'December you' ticked) and make beat 4 a short checklist: 'Open bank app / Set $50 transfer / Pick payday'. That's the action and the save.",
+      "Shareability: 'Send this to the friend who starts saving on Jan 1' is generic and the same send template as other posts. Name a sharper person: 'Send this to the friend whose plan starts Jan 1.' Or swap to a save CTA: 'Save this for payday.' Don't run a send CTA two posts in a row."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy and timing: the last beat says 'January you did nothing. $650 saved.' But a transfer set in December has only run a payday or two by January. $650 is the full-year total. Change the text to 'Set it once. ==$650== by next December.' Change the line to 'Set it in December. January you can stay as tired as you are. By next December that's $650.'",
+      "Audience mismatch: our reader is paid monthly, but '26 paydays' only works for biweekly pay. Either say 'paid every two weeks' in beat 3 ('$25 x 26 = $650, if you're paid every two weeks'), or use the monthly version '$25 x 12 = $300'. The caption already hedges, but the voiced line doesn't.",
+      "Number chain in beat 3: the line 'Twenty-six paydays: $650. That's 65% of your first $1,000.' packs $25, 26, $650, 65% and $1,000 into one beat. Keep $650 as the one number that matters. Cut '65%' from the count label and say 'Two-thirds of your first $1,000' in the voice only. Make the label just '$25 x 26 paydays'.",
+      "Beat 2 line: 'So don't ask them to be.' The 'them' is unclear and the tone is stiff. Write 'So don't ask January you for willpower. Autopay moves $25 each payday.' On screen, the versus visual's notes ('tired you, still planning' and the other) add text. Drop the notes and keep only $0 moved vs $25 moved, so a sound-off viewer reads it in a second.",
+      "Shareability and talk: there's no reason to send or tag. Change the caption's last line from 'Save this for payday.' to 'Send this to the friend who says \"I'll start in January.\"' (use a send CTA, since the last post probably didn't). Also make the final line a stance people can argue with, for example 'New Year's resolutions are just December's homework.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Audience check: the niche reader is paid monthly, but the reel's whole math assumes biweekly pay (26 paydays = $650). Monthly readers get $300, and that only appears in the caption. Either open beat 3 with 'Paid monthly? $25 x 12 = $300', or switch the example to a monthly-friendly one such as '$50 on payday x 12 = $600'. Then the on-screen number fits most viewers.",
+      "Beat 1 has no visual, just text, and beat 4 repeats text. Add a visual to beat 1, such as a calendar flipping to Jan 1 with a tired face or a '0% willpower' bar. Make beat 4 a growth or count visual (a $25 stack climbing to $650) so a sound-off viewer sees the payoff. Right now only 2 of 4 beats show anything, and they're both the middle beats.",
+      "Beat 4 line 'Set it in December. January you can stay tired. Next December: $650.' doesn't loop back to the hook. Rewrite it as 'January you stays exactly as tired. The money still moves.' End on-screen text with the one action, 'Set the $25 transfer today', instead of repeating '$650'.",
+      "Stakes are modest: $650 is the only number and it takes a full year to reach. Add a felt anchor in one line, for example '$650 is a real emergency fund start' or 'That's 65% of your first $1,000'. This ties the post to the account's promise without adding a second math chain.",
+      "The versus beat 'Jan 1 plan: $0 moved' is a slightly odd comparison because a plan that hasn't started hasn't moved anything. Make it 'Willpower in January: $0' vs 'Autopay in December: $25', or use 'Resolution' vs 'Autopay', so the contrast reads in one second."
     ]
   }
 ]
