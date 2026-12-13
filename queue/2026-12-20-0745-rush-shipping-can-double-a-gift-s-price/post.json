@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-20",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Rush shipping can double a gift's price before the Dec 23 cutoff",
+  "angle": "A $20 gift plus $25 rush shipping is a $45 gift, so if shipping costs more than half the gift, buy local.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 19,
+  "hook": "Your $20 gift just became a ==$45== gift.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your $20 gift just became a ==$45== gift.",
+      "score": 78
+    },
+    {
+      "formula": 22,
+      "text": "Rush shipping isn't a deal. It's a ==second gift==.",
+      "score": 68
+    },
+    {
+      "formula": 17,
+      "text": "Rush online vs local: the ==$25== gap.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to buy the ==local== one.",
+      "score": 58
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone clicking ==rush shipping==.",
+      "score": 55
+    }
+  ],
+  "caption": "Paying $25 to ship a $20 gift isn't being thoughtful.\nRush shipping turns a $20 gift into $45 before the Dec 23 cutoff. If shipping's over half the price, buy local.\nSend this to the friend who's about to click rush shipping.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.1,
+    "hook_words": 8,
+    "numbers": 6,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 line, 'Shipping over half the price? Buy local. On a $20 gift, that's $10.', crams the rule and the example into one breath, and the on-screen '$10 shipping is the line' is cryptic. Split it. Voice: 'Shipping over half the price? Buy local.' On screen: 'Over half? Buy local.' Let the versus card carry the $10 and $25 numbers.",
+      "The rule doesn't match the example, and the framing is loose. The $25 shipping is 125% of the gift, so the '$10 line' is a lot of extra math for a gift that blew past it. The topic says 'double', but $45 is more than double $20. Either change the example to a $20 gift with $20 rush (a true double) or drop 'double' everywhere. Keep one number story: $25 shipping on a $20 gift.",
+      "The last beat, 'Your $20 gift stays a $20 gift.', loops back to the hook, but the on-screen text isn't the rule to remember. The design guide wants the last beat to be the rule. Change the text to 'Shipping over half? Buy local.' and keep 'stays a $20 gift' as the spoken dry-humour line. The 'count' visual just repeats a number, so a checklist or a simple 'rush $45 vs local $20' flip would hold attention better.",
+      "The caption opener, 'Paying $25 to ship a $20 gift isn't being thoughtful.', edges into shaming the reader, and the brand never shames. Take their side: 'Rush shipping is how a $20 gift quietly costs $45.' The send CTA naming the friend is good. Add a 3-word comment prompt in place of a second send ask, such as 'What's your shipping line?'.",
+      "The receipt items show '[-$20]' with brackets and minus signs. If the renderer prints these literally it looks like a glitch and the numbers read as negatives. Use plain '$20', '$25', '$0' and '$45' unless the brackets are a known renderer syntax. Keep the 'Tracking number $0' joke, it's the best dry-humour line. Also give beat 1 a visual (a cart total flipping $20 to $45) so the hook isn't text only."
+    ]
+  },
+  "scheduled_at": "2026-12-20T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 99",
+  "beats": [
+    {
+      "line": "Your $20 gift just became a $45 gift.",
+      "text": "Your $20 gift just became a ==$45== gift.",
+      "label": "Dec 23 rush",
+      "cta": false
+    },
+    {
+      "line": "Rush shipping costs more than the gift.",
+      "text": "Shipping costs more than the gift",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Dec 23 rush order: ==$45==",
+        "items": [
+          [
+            "The gift",
+            "[-$20]"
+          ],
+          [
+            "Rush shipping",
+            "[-$25]"
+          ],
+          [
+            "Tracking number",
+            "[-$0]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$45]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Shipping over half the price? Buy local. On a $20 gift, that's $10.",
+      "text": "$10 shipping is the line",
+      "label": "the rule",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "rush online",
+          "value": "$45",
+          "note": "$25 shipping. Line is $10."
+        },
+        "right": {
+          "label": "buy local",
+          "value": "$20",
+          "note": "about $20, no shipping fee"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Your $20 gift stays a $20 gift.",
+      "text": "Your ==$20== gift stays $20",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$20",
+        "label": "your gift stays a ==$20== gift"
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your $20 gift just became a ==$45== gift.",
+  "cover_sub": "Dec 23 rush order trap",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.264
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-20T09:45:00-05:00",
+    "status": "queued"
+  }
+}

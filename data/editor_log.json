@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "$25 x 52 = $1,300 is correct, but the worked line doesn't belong on Threads. Cut '$25 x 52 weeks = $1,300 a year.'",
-      "Cut 'Open your bank app and set a $25 weekly auto-transfer.' It's a step-by-step instruction, not a stance.",
-      "Cut the 'Send this to...' closer. Make the 'saving what's left' idea the point instead.",
-      "Lead with the belief-flip ('Willpower isn't a savings plan'), then give one number."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.4,
-    "pass": false,
-    "notes": [
-      "Line one has $19 vs $4 plus two APRs and two balances. You have to do math to get it. Open on the real tension: the smart debt order vs the one you'll stick with.",
-      "Cut 'Say you owe $800 at 29%...'. It's a 'Say...' setup and a worked example.",
-      "'Avalanche' and 'Snowball' are jargon for a tired reader. Use plain poll options: 'Highest rate first' and 'Smallest balance first'.",
-      "Cut 'Open your card app and check your rates.' The poll question should be the only ask."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "The math is right ($50 x 20 = $1,000, about $217 a month), but the extra monthly figure adds a number nobody needs. Cut '$217 a month'.",
-      "Cut 'Open your bank app and set it up today.' and the 'Send this to...' line. Both are template closers.",
-      "'No 10-step plan. One transfer.' is the best line in the post. Make it the stance and end there.",
-      "'Your first $1,000 is 20 weeks away' needs the $50 to make sense, so fold the idea into a belief-flip."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "'Fun money is allowed' is a strong, permission-giving opener. Keep it.",
-      "Cut 'Say $50 a week goes to savings and $40 a week to fun.' It's a 'Say...' setup, and the two worked lines push the post past 3 lines.",
-      "Cut 'Open your bank app and name one account Fun' and the 'Send this to...' CTA. End on a stance people can argue with.",
-      "Seven dollar amounts is too many. Keep only the $1,000."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.6,
     "pass": false,
     "notes": [
@@ -3527,6 +3483,54 @@
       "'sleep is a money habit' is a broad claim without evidence. Replace it with something they can do tomorrow.",
       "No number, so stakes are low. It's fine for a take, but the last line should be a stance with a tiny action.",
       "'if it's still good at 9am, buy it' is dry and arguable."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The hook names a thing they own and one A-vs-B contrast, which is good. But the viewer has to add $20 and $25 to feel the jump. Keep it, and give it a feeling to land on. Beat 2 could be 'Rush shipping costs more than the gift.' Then the shock arrives by the second beat.",
+      "The rule doesn't match the example. 'Shipping over half? Buy local' is the rule, but the receipt shows shipping at 125% of the gift. Either use a case that fits ($30 gift + $18 rush, so shipping is 60%) or state the rule as 'Shipping over half the price? Buy local.' with '$25 vs $10 is the line' on screen. The rule should be what people remember.",
+      "The 'the cutoff' label on beat 1 promises a deadline that never appears. The brief's hook for the day is the Dec 23 cutoff. Add 'Dec 23 rush' to the beat 1 sub-line or the receipt title ('Dec 23 rush order'). That gives the viewer a reason to watch today and raises the stakes.",
+      "The versus beat says local is '$20, same price, pick up today'. That is an assumption presented as fact. Change the note to 'about the same price' or 'no shipping fee'. Then change the last beat from 'keep the $25' to something dryer that loops back to the hook: 'Your $20 gift stays a $20 gift.' That is a stronger and more consistent closer.",
+      "There is no send or save CTA, so shareability is weak. Add one that names a person to the caption, such as 'Send this to the friend who's about to click rush shipping.' Also open the caption with a stance people can argue with, like 'Paying $25 to ship a $20 gift isn't being thoughtful.' That would draw replies from people who push back."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Beat 3 line, 'Shipping over half the price? Buy local. On a $20 gift, that's $10.', crams the rule and the example into one breath, and the on-screen '$10 shipping is the line' is cryptic. Split it. Voice: 'Shipping over half the price? Buy local.' On screen: 'Over half? Buy local.' Let the versus card carry the $10 and $25 numbers.",
+      "The rule doesn't match the example, and the framing is loose. The $25 shipping is 125% of the gift, so the '$10 line' is a lot of extra math for a gift that blew past it. The topic says 'double', but $45 is more than double $20. Either change the example to a $20 gift with $20 rush (a true double) or drop 'double' everywhere. Keep one number story: $25 shipping on a $20 gift.",
+      "The last beat, 'Your $20 gift stays a $20 gift.', loops back to the hook, but the on-screen text isn't the rule to remember. The design guide wants the last beat to be the rule. Change the text to 'Shipping over half? Buy local.' and keep 'stays a $20 gift' as the spoken dry-humour line. The 'count' visual just repeats a number, so a checklist or a simple 'rush $45 vs local $20' flip would hold attention better.",
+      "The caption opener, 'Paying $25 to ship a $20 gift isn't being thoughtful.', edges into shaming the reader, and the brand never shames. Take their side: 'Rush shipping is how a $20 gift quietly costs $45.' The send CTA naming the friend is good. Add a 3-word comment prompt in place of a second send ask, such as 'What's your shipping line?'.",
+      "The receipt items show '[-$20]' with brackets and minus signs. If the renderer prints these literally it looks like a glitch and the numbers read as negatives. Use plain '$20', '$25', '$0' and '$45' unless the brackets are a known renderer syntax. Keep the 'Tracking number $0' joke, it's the best dry-humour line. Also give beat 1 a visual (a cart total flipping $20 to $45) so the hook isn't text only."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Beat 2 repeats beat 1. The flip already shows $20 becoming $45, and the receipt shows the same sum. Make the receipt the new information: add a line like 'Gift wrap $5', or cut the flip's second line. Right now the viewer sees $45 twice before the turn.",
+      "Beat 2 line: 'The tracking number? Zero.' The joke is muddy because it reads as if tracking is free, not as if rush buys you nothing. Write instead: 'Rush shipping costs $25. The gift doesn't get any better.' Change the receipt row to 'Better gift: $0'.",
+      "The rule is 'over half, buy local', but the example is shipping at 125% of the price ($25 on $20). So the example never tests the rule. Either use a rule the example proves ('Shipping over the gift price? Buy local.') or change the example to $20 plus $12 so that 'over half' actually applies. Also add 'same price' to beat 3's local side, since 'buy local $20' quietly assumes the local gift costs the same.",
+      "Beats 3 and 4 both end on 'Over half? Buy local' and the checklist repeats it again, so the last beat has no new job. The checklist is also three lines to read in a few seconds. Make beat 4 the dry-humour loop-back instead: on-screen 'Shipping over half? Buy local.' with the line 'Your $20 gift stays a $20 gift. The tracking number stays zero.' Or cut the checklist to two short items.",
+      "Caption closer 'What's your shipping line?' is vague and won't get three-word answers. Use 'What's your rush limit?' or 'Rush or local?'. The send CTA naming the friend clicking rush shipping is good, so keep it. Also add the one-line rule to the caption as the save hook: 'Rule: shipping over half the price, go local.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: 'Rush buys you nothing' (beat 2 text) and 'Better gift $0' aren't true. Rush buys arrival by Dec 23, and a viewer will say so in the comments. Change the on-screen text to 'Rush buys speed, not a better gift'. Change the receipt line to 'Better gift: $0'. The 'of nothing' framing in beat 3 should go too.",
+      "Beat 3 ('Three rushes is $75 of nothing') only repeats beat 2 and assumes a person places three $25 rush orders. It adds a second number to a one-number idea and dilutes the stakes. Replace it with the feeling, in the calm-sibling voice: 'Panic shopping is how $20 becomes $45.' Show a stack climbing from $20 to $45. Or use the viewer's own list: 'Rush on 3 gifts = $75 in shipping alone.'",
+      "The hook is good and follows the playbook ('Your [named thing]' + one $ number). But the reel never gives permission or takes the reader's side. Add a dry loop-back as the last line: 'Your $20 gift stays a $20 gift. The panic can stay home.' Your own 'You're allowed to buy the local one' angle (hook 4) could be the last beat's text.",
+      "The versus beat assumes the same gift is available locally at $20. Make the assumption explicit: 'same gift, $20 at the store down the street' or 'if it's there'. Also clarify the rule: 'shipping over half the gift price' (half of $20 is $10). Put that on screen as 'Rule: shipping over half the price = buy local' so it's saveable.",
+      "Add one action for today to the caption and the last beat: 'Before you tap rush, check what's on the shelf nearby.' The send CTA is well targeted ('the friend about to click rush shipping'). Keep it, but make the final question more answerable in 3 words: 'Rush or local?' is fine, so keep it and drop the extra recap lines in the caption."
     ]
   }
 ]

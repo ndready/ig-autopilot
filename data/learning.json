@@ -1,6 +1,8 @@
 {
   "strikes": {
-    "10": 1
+    "10": 0,
+    "20": 1,
+    "Not-your-fault flip": 1
   },
   "banned": {},
   "followers": [
@@ -27,37 +29,113 @@
     {
       "date": "2026-12-06",
       "ig": 0
+    },
+    {
+      "date": "2026-12-13",
+      "ig": 0
     }
   ],
-  "ad_candidates": [],
+  "ad_candidates": [
+    {
+      "permalink": "https://www.instagram.com/reel/DgxU2LFBKMs/",
+      "views": 83.0,
+      "multiple": 27.7
+    }
+  ],
   "remix": [
     {
       "format": "reel",
-      "hook_formula": 14,
-      "hook": "Rent went up $100. Payday didn't.",
-      "permalink": "https://www.instagram.com/reel/DgghFqbhc0H/",
-      "caption": "Your daily number has an expiry date. A rent hike is one way it runs out.\n\nTake what's left after bills. Divide it by 30. That's your safe daily number.\n\n$600 l"
+      "hook_formula": 20,
+      "hook": "You're not bad with money. You ==save last==.",
+      "permalink": "https://www.instagram.com/reel/DgynO9-gqHe/",
+      "caption": "You're not bad with money. You just save last.\n$25 moved every Friday, before you can spend it, is $1,300 a year from now. Same paycheck, different order.\nFollo"
+    },
+    {
+      "format": "reel",
+      "hook_formula": 22,
+      "hook": "Pay in 4 feels like nothing. Until you have ==three==.",
+      "permalink": "https://www.instagram.com/reel/DgyZ2WeBRJZ/",
+      "caption": "Pay in 4 feels like nothing. Until you have three.\nThree plans, $100 payments each, all land together: $300 every two weeks. That's $600 a month, or 30% of an e"
+    },
+    {
+      "format": "reel",
+      "hook_formula": "Permission",
+      "hook": "You're not bad with money. Your ==due dates== are.",
+      "permalink": "https://www.instagram.com/reel/DgyWZ26xn-2/",
+      "caption": "You're not bad with money. Your due dates are.\nPhone, internet and insurance hit on the 3rd, 8th and 12th. That's $270 you cover before a payday on the 15th. As"
+    },
+    {
+      "format": "reel",
+      "hook_formula": 20,
+      "hook": "You're allowed ==$40== a week of fun.",
+      "permalink": "https://www.instagram.com/reel/Dgxpu9BOUIO/",
+      "caption": "You're allowed $40 a week of fun. It's in the plan.\nThat's $2,080 a year, written down on purpose. A line, not a leak.\nWhat's your weekly fun number?\nExamples, "
     }
   ],
   "scorecard": {
-    "week": "2026-12-06",
-    "posts_ranked": 4,
-    "median_reel_views": 4.0,
+    "week": "2026-12-13",
+    "posts_ranked": 18,
+    "median_reel_views": 2.0,
     "share_save_rate": 0.0,
     "followers_ig": 0,
     "followers_ig_week_delta": 0
   },
   "winners": [
     {
-      "id": "18145968796612389",
-      "permalink": "https://www.instagram.com/reel/DgghFqbhc0H/",
+      "id": "18099384305663142",
+      "permalink": "https://www.instagram.com/reel/DgynO9-gqHe/",
       "format": "reel",
-      "hook_formula": 14,
-      "hook": "Rent went up $100. Payday didn't.",
-      "caption": "Your daily number has an expiry date. A rent hike is one way it runs out.\n\nTake what's left after bills. Divide it by 30. That's your safe daily number.\n\n$600 left is $20 a day. After a $100 rent rise, $500 left is about $17 a day.\n\nSmall drop. But keep spending the old number and you're out of money by day 25.\nFollow for one money habit a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+      "hook_formula": 20,
+      "hook": "You're not bad with money. You ==save last==.",
+      "caption": "You're not bad with money. You just save last.\n$25 moved every Friday, before you can spend it, is $1,300 a year from now. Same paycheck, different order.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
       "media_product_type": "REELS",
       "reach": 4.0,
       "views": 4.0,
+      "shares": 0.0,
+      "saved": 0.0,
+      "share_save_rate": 0.0,
+      "follows_per_1k": null
+    },
+    {
+      "id": "18115809929185487",
+      "permalink": "https://www.instagram.com/reel/DgyZ2WeBRJZ/",
+      "format": "reel",
+      "hook_formula": 22,
+      "hook": "Pay in 4 feels like nothing. Until you have ==three==.",
+      "caption": "Pay in 4 feels like nothing. Until you have three.\nThree plans, $100 payments each, all land together: $300 every two weeks. That's $600 a month, or 30% of an example $2,000 paycheck.\nSave this before your next paycheck.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+      "media_product_type": "REELS",
+      "reach": 2.0,
+      "views": 2.0,
+      "shares": 0.0,
+      "saved": 0.0,
+      "share_save_rate": 0.0,
+      "follows_per_1k": null
+    },
+    {
+      "id": "17968907988210558",
+      "permalink": "https://www.instagram.com/reel/DgyWZ26xn-2/",
+      "format": "reel",
+      "hook_formula": "Permission",
+      "hook": "You're not bad with money. Your ==due dates== are.",
+      "caption": "You're not bad with money. Your due dates are.\nPhone, internet and insurance hit on the 3rd, 8th and 12th. That's $270 you cover before a payday on the 15th. Ask each one for a date after payday, or a one-time move if there's no setting.\nSend this to the friend who's broke by the 10th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+      "media_product_type": "REELS",
+      "reach": 0.0,
+      "views": 0.0,
+      "shares": 0.0,
+      "saved": 0.0,
+      "share_save_rate": 0.0,
+      "follows_per_1k": null
+    },
+    {
+      "id": "18123702629323411",
+      "permalink": "https://www.instagram.com/reel/Dgxpu9BOUIO/",
+      "format": "reel",
+      "hook_formula": 20,
+      "hook": "You're allowed ==$40== a week of fun.",
+      "caption": "You're allowed $40 a week of fun. It's in the plan.\nThat's $2,080 a year, written down on purpose. A line, not a leak.\nWhat's your weekly fun number?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+      "media_product_type": "REELS",
+      "reach": 0.0,
+      "views": 0.0,
       "shares": 0.0,
       "saved": 0.0,
       "share_save_rate": 0.0,
@@ -66,15 +144,60 @@
   ],
   "losers": [
     {
-      "id": "18101658488446623",
-      "permalink": "https://www.instagram.com/reel/Dgdr2pKhHvc/",
+      "id": "18240020077325129",
+      "permalink": "https://www.instagram.com/reel/DgtMgz-Twdo/",
       "format": "reel",
-      "hook_formula": 10,
-      "hook": "Paid monthly and broke by the 20th? Watch this.",
-      "caption": "Your paycheck isn't the problem. Not knowing your daily number is.\n\nSay you take home $2,400. Bills are $1,500 and savings are $300. That leaves $600, which is $20 a day to spend without guilt.\n\nSpend less today and the extra rolls into tomorrow. No spreadsheet, just one number to check each morning.\n\nSend this to the friend who's always broke by the 20th.\n\nNumbers are examples, not advice.\n\nFollow for one money habit a day.\n\n#moneyhabits #budgetingtips #paycheck #savemoney #personalfinance",
+      "hook_formula": "Not-your-fault flip",
+      "hook": "You're not bad with money. Your ==$6== afternoon habit is.",
+      "caption": "You're not bad with money. Your $6 afternoon habit is.\n$6 a day is $2,190 a year. Send half of it to savings instead and $3 a day clears your first $1,000 in a year.\nWhat's your $6? Comment it.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
       "media_product_type": "REELS",
-      "reach": 5.0,
-      "views": 5.0,
+      "reach": 2.0,
+      "views": 2.0,
+      "shares": 0.0,
+      "saved": 0.0,
+      "share_save_rate": 0.0,
+      "follows_per_1k": null
+    },
+    {
+      "id": "18099674615262895",
+      "permalink": "https://www.instagram.com/p/DgsjfhvDJG2/",
+      "format": "carousel",
+      "hook_formula": 20,
+      "hook": "You're ==allowed== a $28 lunch. Just know the number.",
+      "caption": "You're allowed a $28 lunch. Just know the number.\nOnce a week is $1,456 a year. Every workday is $7,280. Neither breaks you alone, but a number you picked beats a guess.\nHow many lunches a week?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+      "media_product_type": "FEED",
+      "reach": 0.0,
+      "views": 0.0,
+      "shares": 0.0,
+      "saved": 0.0,
+      "share_save_rate": 0.0,
+      "follows_per_1k": null
+    },
+    {
+      "id": "17943023826407052",
+      "permalink": "https://www.instagram.com/reel/Dgsf9XIhkdG/",
+      "format": "reel",
+      "hook_formula": 20,
+      "hook": "If rent eats 43%, you're not ==bad with money==.",
+      "caption": "If rent eats 43%, you're not bad with money.\nExample: $1,200 rent on a $2,800 paycheck is $14,400 a year and leaves $1,600 to spend. A common rule of thumb is rent under 30%. Divide your rent by your take-home to find your number.\nSend this to the friend who thinks they're just bad with money. What's your rent %?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+      "media_product_type": "REELS",
+      "reach": 0.0,
+      "views": 0.0,
+      "shares": 0.0,
+      "saved": 0.0,
+      "share_save_rate": 0.0,
+      "follows_per_1k": null
+    },
+    {
+      "id": "18292737616291854",
+      "permalink": "https://www.instagram.com/reel/DgsLb5ghqWe/",
+      "format": "reel",
+      "hook_formula": 20,
+      "hook": "You're not bad with money. ==Prices== got faster.",
+      "caption": "A 3% raise can still feel like a pay cut.\nAverage pay is up about 3% over the year and prices are up near 4%. On $3,000 a month of bills, 4% is $1,440 a year. Your raise covers most of it, so think of $40 per $1,000 as a cushion.\nSend this to whoever just got a 3% raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+      "media_product_type": "REELS",
+      "reach": 3.0,
+      "views": 3.0,
       "shares": 0.0,
       "saved": 0.0,
       "share_save_rate": 0.0,
