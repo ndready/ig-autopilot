@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-20",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Five-gift rule: want, need, wear, read, do",
+  "angle": "Five gifts at $10 is $50 a person with the cap built in, vs one panic buy on Dec 23.",
+  "pillar": "guilt_free",
+  "score": 77,
+  "hook_formula": 19,
+  "hook": "Your Dec 23 ==panic buy== costs $80.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your Dec 23 ==panic buy== costs $80.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Gift budgets don't fail. ==Dec 23== does.",
+      "score": 76
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==cap== gifts at $10.",
+      "score": 71
+    },
+    {
+      "formula": 14,
+      "text": "For everyone still gift shopping on ==Dec 23==.",
+      "score": 68
+    },
+    {
+      "formula": 17,
+      "text": "One big gift vs five small: the ==cap== wins.",
+      "score": 66
+    }
+  ],
+  "caption": "Your Dec 23 panic buy costs about $80.\nExample math: five $10 gifts caps it at $50 a person. Want, need, wear, read, do. A $10 book you picked beats an $80 guess.\nSend this to the friend who shops on Dec 23.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 7,
+    "numbers": 2,
+    "humanizer": 65,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 4,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy and logic: the draft compares $80 for one gift with $50 for five gifts, but then calls $50 'cap per person' as if a person gets five gifts. For a whole list that is more shopping, not less. Fix the frame. Make it one hard-to-shop-for person: 'Five $10 gifts for one person. $50, done.' Then compare against the $80 panic buy for that same person.",
+      "Accuracy: the $80 is invented, yet the hook states it as fact: 'Your Dec 23 panic buy costs $80.' The beat label says 'example', but the hook doesn't. Soften it to 'A Dec 23 panic buy easily hits $80.' Make the caption match: replace 'costs about $80' and 'about eighty dollars' with that same wording. Drop 'an $80 guess' as a fixed figure.",
+      "Stakes: the gap is $30 for one person, which is too small to feel. Don't add more math. Pick one bigger number and say it once, for example 'Eight people on your list: $240 less on Dec 23.' Or keep one person and let the cap be the payoff. Right now the cap is the only point, and it is weak.",
+      "Beat 3 mixes two ideas. The spoken line says 'A book you picked beats a guess' while the screen shows the five-item checklist. Change the on-screen text to 'Want. Need. Wear. Read. Do.' so it matches the checklist, and cut the book line from this beat. Five checklist rows in a few seconds is a lot to read, so keep each item to two words ('Want', 'Need', 'Wear', 'Read', 'Do').",
+      "Ending and caption: the reel names no single action for today, and the caption has no easy comment prompt. Make the last beat text 'Pick one person. Write five words.' Add a 3-word comment question to the caption, such as 'Hardest person to shop for?' Keep the send CTA to the friend who shops on Dec 23. It is good, but don't reuse it if the last post used a send CTA. Loop back to the hook with a dry line like 'Dec 23 stays calm. Your card too.'"
+    ]
+  },
+  "scheduled_at": "2026-12-20T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 100",
+  "beats": [
+    {
+      "line": "Your Dec 23 panic buy costs about eighty dollars.",
+      "text": "Your Dec 23 ==panic buy== costs $80.",
+      "label": "example",
+      "visual": {
+        "type": "count",
+        "number": "$80",
+        "label": "example Dec 23 ==panic buy=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Five ten-dollar gifts cap it at fifty.",
+      "text": "$80 guess vs ==$50== cap",
+      "label": "the swap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Dec 23 panic buy",
+          "value": "$80",
+          "note": "example, whatever's left"
+        },
+        "right": {
+          "label": "five small gifts",
+          "value": "$50",
+          "note": "5 x $10, cap built in"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Want, need, wear, read, do. A book you picked beats a guess.",
+      "text": "A book you ==picked== beats a guess.",
+      "label": "the rule",
+      "visual": {
+        "type": "checklist",
+        "title": "Five gifts, ==$10== each",
+        "items": [
+          "Something they want",
+          "Something they need",
+          "Something to wear",
+          "Something to read",
+          "Something to do"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Five gifts. Ten dollars each. Dec 23 stays calm.",
+      "text": "Five gifts. ==$10== each. Done.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$50",
+        "label": "cap per person, ==5== x $10"
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your Dec 23 ==panic buy== costs $80",
+  "cover_sub": "five small gifts fix it",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.709
+  }
+}

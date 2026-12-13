@@ -1,39 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "No lint, but line one is two bare numbers and you have to compute the percent to feel anything. Open on the feeling: 'Your rent feels fine until you do the percent.'",
-      "'Guess the percent below' is a good reply prompt and answerable in one number. Keep it.",
-      "$1,200 vs $2,800 is fine as a contrast, but name the scene (rent day) so it isn't just arithmetic.",
-      "Check the carousel gives 43% (1,200 / 2,800) so the bridge stays consistent."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "Line one is a calculation. Lead with the belief people hold: 'Saving takes forever' isn't true.",
-      "Cut 'Month 3: $300. Month 6: $600. Month 10: $1,000.' It's a worked example, and six amounts are too many.",
-      "Cut 'Open your bank app...' and 'Send this to the friend who...'. End on a short question people can answer.",
-      "'Months, not years' is the real punchline. Make it the stance."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "'Say $40 a week is your fun money' is a 'Say...' opener and a calculation. Open with the leak problem instead.",
-      "Cut '$2,080 a year ($40 x 52)'. It's correct, but it's a worked example the poll doesn't need.",
-      "Cut 'Open your bank app and see if you can add a second account.' It's a step, and it answers the poll for the reader.",
-      "Put a view in the question: fun money in your main account is a leak."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.4,
     "pass": false,
     "notes": [
@@ -3531,6 +3498,42 @@
       "The hook is good and follows the playbook ('Your [named thing]' + one $ number). But the reel never gives permission or takes the reader's side. Add a dry loop-back as the last line: 'Your $20 gift stays a $20 gift. The panic can stay home.' Your own 'You're allowed to buy the local one' angle (hook 4) could be the last beat's text.",
       "The versus beat assumes the same gift is available locally at $20. Make the assumption explicit: 'same gift, $20 at the store down the street' or 'if it's there'. Also clarify the rule: 'shipping over half the gift price' (half of $20 is $10). Put that on screen as 'Rule: shipping over half the price = buy local' so it's saveable.",
       "Add one action for today to the caption and the last beat: 'Before you tap rush, check what's on the shelf nearby.' The send CTA is well targeted ('the friend about to click rush shipping'). Keep it, but make the final question more answerable in 3 words: 'Rush or local?' is fine, so keep it and drop the extra recap lines in the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Hook 'Five gifts at $10 beat one panic buy.' is headline-first and makes the reader weigh '5 x $10' against an unnamed alternative. The playbook says feeling first. Try 'Your Dec 23 panic buy costs $80.' (named scene + one number), then let the five-gift fix be the turn. Or lead with the feeling: 'Gift shopping on Dec 23 is how $80 happens.' That also follows the 'Your [named thing]' test.",
+      "The caption has 'Say the Dec 23 panic buy hits $80.' 'Say...' setups are banned in the copywriting rules and the playbook. Write it flat instead: 'A Dec 23 panic buy runs about $80. Five $10 gifts is $50, so you keep $30 a person.' Also cut the 'Examples, not your exact prices.' hedge to a shorter caveat.",
+      "Too many numbers: $10, $80, $50 and $30 across four beats. One number should matter. Make $50 per person the cap and drop the 'kept $30' beat, or keep only $80 vs $50 as the versus. The last beat's 'a minus b is c' is a worksheet line and not a memorable rule. Change the final text to 'Five gifts. $10 each. Done.' and loop back to the panic buy: 'Dec 23 stays calm.'",
+      "The $80 panic buy is an assumption presented as the default, and '$30 you keep' only holds if you'd really have spent $80. The 'per person' framing also hides the bigger number: with 6 people, that's $300 vs $480. Pick one honest frame, for example 'a $50 cap per person', and label the $80 on screen as 'typical panic buy' so the claim isn't invented.",
+      "No reason to reply or send. Add a named send line on the last beat or in the caption: 'Send to the friend who shops on Dec 23.' Add a 3-word comment prompt: 'Who's hardest to shop for?' Also the content is neutral. Take a side with something like 'A $10 book you picked beats an $80 guess.' People will agree or push back on that."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy and logic: the draft compares $80 for one gift with $50 for five gifts, but then calls $50 'cap per person' as if a person gets five gifts. For a whole list that is more shopping, not less. Fix the frame. Make it one hard-to-shop-for person: 'Five $10 gifts for one person. $50, done.' Then compare against the $80 panic buy for that same person.",
+      "Accuracy: the $80 is invented, yet the hook states it as fact: 'Your Dec 23 panic buy costs $80.' The beat label says 'example', but the hook doesn't. Soften it to 'A Dec 23 panic buy easily hits $80.' Make the caption match: replace 'costs about $80' and 'about eighty dollars' with that same wording. Drop 'an $80 guess' as a fixed figure.",
+      "Stakes: the gap is $30 for one person, which is too small to feel. Don't add more math. Pick one bigger number and say it once, for example 'Eight people on your list: $240 less on Dec 23.' Or keep one person and let the cap be the payoff. Right now the cap is the only point, and it is weak.",
+      "Beat 3 mixes two ideas. The spoken line says 'A book you picked beats a guess' while the screen shows the five-item checklist. Change the on-screen text to 'Want. Need. Wear. Read. Do.' so it matches the checklist, and cut the book line from this beat. Five checklist rows in a few seconds is a lot to read, so keep each item to two words ('Want', 'Need', 'Wear', 'Read', 'Do').",
+      "Ending and caption: the reel names no single action for today, and the caption has no easy comment prompt. Make the last beat text 'Pick one person. Write five words.' Add a 3-word comment question to the caption, such as 'Hardest person to shop for?' Keep the send CTA to the friend who shops on Dec 23. It is good, but don't reuse it if the last post used a send CTA. Loop back to the hook with a dry line like 'Dec 23 stays calm. Your card too.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Accuracy: the comparison is rigged. '$80 panic buy' is labelled 'example' but it's an invented number, while the five-gift side is $50 for ONE person, so it only wins if you ignore that the five gifts are for one person and the panic buy is also one gift. The brief's angle ('cap built in') is the real point. Fix: drop the claim that 'five beat one' and say 'Five $10 gifts. Cap is $50. Done.' Or label $80 clearly as 'a typical panic-buy total' on screen without 'easily hits', which sounds like a stat.",
+      "Hook: 'A Dec 23 panic buy easily hits $80' opens on a date and a number, not a feeling. It reads like a headline. Use the playbook pattern 'Your [named thing] ...' or a scene: 'Your Dec 23 gift run costs $30 more than it should.' Even better and one number: 'Dec 23 you will overspend. Dec 20 you can fix it.' Keep it under 10 words and no math.",
+      "Stakes: $80 vs $50 is a $30 gap, which is small and doesn't hit. Scale it with something the viewer cares about: 'Five people, $50 each is $250. That's the whole list, capped.' One number that feels like a real budget total beats a per-person saving.",
+      "Beat 2 voiceover 'Five ten-dollar gifts for one person is fifty. Done.' is flat and the on-screen text '$50 total' repeats the visual. Add dry humour or the viewer's side: 'Fifty dollars. Your card is still speaking to you.' Also the versus note 'example, one gift' hedges on screen. Cut it and keep one clean label.",
+      "Beat 3 is the idea (want, need, wear, read, do) but it flashes as a checklist with no payoff. Give each word a tiny example gift for sound-off viewers (Want: candle, Read: paperback). The rule is the save-worthy part, so make it the last beat's on-screen text instead of 'Pick one person. Write five words.', which is vague. Replace with 'Want. Need. Wear. Read. Do.' as the remember line."
     ]
   }
 ]
