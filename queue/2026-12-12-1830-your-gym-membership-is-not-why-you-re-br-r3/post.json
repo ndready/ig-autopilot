@@ -146,7 +146,8 @@
   "story": {
     "file": "story.jpg",
     "scheduled_at": "2026-12-12T20:30:00-05:00",
-    "status": "queued"
+    "status": "error",
+    "error": "17841411891304923/media_publish: The requested resource does not exist (code 24)"
   },
   "regen_tries": 3,
   "published": {
