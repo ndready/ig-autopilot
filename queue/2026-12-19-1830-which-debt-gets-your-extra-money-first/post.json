@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-19",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Which debt gets your extra money first",
+  "angle": "Example: $2,000 at 25% is about $42 a month in interest, $5,000 at 6% is about $25, so the smaller debt costs more.",
+  "pillar": "debt_basics",
+  "score": 75,
+  "hook_formula": 22,
+  "hook": "Your biggest debt isn't your most ==expensive== one.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your biggest debt isn't your most ==expensive== one.",
+      "score": 84
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you the small card ==costs== more.",
+      "score": 68
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "Big loan vs small card: one ==costs== more.",
+      "score": 72
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"Pay the biggest first.\" ==Not always.==",
+      "score": 66
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you've got a loan and a card, ==watch== this.",
+      "score": 62
+    }
+  ],
+  "caption": "Your biggest debt isn't your most expensive one.\nExample: $5,000 at 6% is about $300 a year in interest. $2,500 at 24% is about $600, so the smaller debt costs about $300 more. Cover every minimum first, then send the extra to the highest rate.\nSimple yearly interest, rough math.\nSend this to the friend who pays the biggest balance first.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.7,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook \"Your biggest debt isn't your most expensive one.\" is clean and has no math, but it is abstract. \"Biggest\" and \"expensive\" read as the same thing to a tired thumb. Name something they own: \"Your credit card costs more than your loan.\" Or take their side: \"Paying the biggest debt first isn't smart. It's just habit.\"",
+      "Beats 2 and 3 say the same thing. Bars already show $300 vs $600, and the count beat repeats \"$300 more\". Drop the count beat, or use it for a new number. Use the one that hits hardest: \"$600 a year to the card, on half the balance.\" That also makes the stakes feel bigger than $300.",
+      "Stakes are modest. $300 a year is real but not startling. Say it as a monthly or lifetime figure the viewer feels, such as \"$25 a month you're giving away\". Alternatively, show the gap over 3 years (about $900) as a single big number.",
+      "The last beat's line, \"Check yours tonight.\", is vague. Replace it with a concrete step: \"Find the % rate on your card statement tonight.\" The on-screen text \"Highest rate first\" works well as the rule to remember. Keep it.",
+      "The caption opens by repeating the hook and ends with \"Send this to the friend who...\". The playbook flags that closer as a bot tell. Vary it, e.g. \"Send this to whoever's paying off the biggest balance first.\" Cut the repeated hook line and open with the $600 vs $300 contrast. The caption also advises \"send the extra to the highest rate\". Frame it as the example's logic, not an instruction, to stay clear of advice language. The \"simple yearly interest, rough math\" caveat is good, so keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-19T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 97",
+  "beats": [
+    {
+      "line": "Your biggest debt isn't your most expensive one.",
+      "text": "Your biggest debt isn't your most ==expensive== one.",
+      "label": "guess which",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Loan",
+          "value": "$5,000",
+          "note": "the biggest"
+        },
+        "right": {
+          "label": "Card",
+          "value": "$2,500",
+          "note": "the smaller"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Interest a year: about $300 on the loan, $600 on the card.",
+      "text": "The small card costs ==more==",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "Interest in a year (about)",
+        "items": [
+          [
+            "Loan at 6%",
+            "$300"
+          ],
+          [
+            "Card at 24%",
+            "$600"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "So the smaller debt costs about $300 more.",
+      "text": "About $300 more on the ==smaller== debt",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$300",
+        "label": "about ==more== a year on the smaller debt"
+      },
+      "cta": false
+    },
+    {
+      "line": "Highest rate first, not biggest. Check yours tonight.",
+      "text": "Highest ==rate== first",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "Pay the biggest debt first",
+        "fact": "Pay the highest rate first",
+        "flip_at": 1.6
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Biggest debt, not priciest",
+  "cover_sub": "most people guess wrong",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.224
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-19T20:30:00-05:00",
+    "status": "queued"
+  }
+}
