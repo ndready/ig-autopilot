@@ -16,3 +16,24 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.3s
+[autopilot] generate: 2026-12-18-0900-write-your-sale-cap-before-the-sale-emai-r1 (reel, editor 7.1, hook #22 score 84, grade 0.6, gate pass)
+[autopilot] keeper: replaced 2026-12-18-0900-write-your-sale-cap-before-the-sale-emai (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-18-0900-write-your-sale-cap-before-the-sale-emai-r1
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-19 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Pay-frequency mismatch: the audience is paid monthly, but the draft says '$25 a payday' and 'twice a month' to reach $600. A monthly-paid reader gets $300. Either write '$25 a week = $1,300' (a bigger, cleaner number) or use '$50 a month = $600' and drop 'payday' and 'twice a month' from the versus card and caption. Keep the math consistent across the voiceover, the card and the caption.", "The raise has no frame. '$500 raise' could read as $500 a year, and the brief says $500 a month. Write 'A $500 monthly raise' in beat 1 or beat 2. Then beat 2's 'all spent: $0 saved' lands as the real claim. Soften it to 'usually spent' or show it as the typical case, because 'all spent' for everyone is an overreach. The caption's 'tends to get spent' also contradicts the flip card's flat '$0'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Number mismatch across the reel. The brief angle says '$25 a payday' (the account is paid monthly), but the draft switches to '$25 a week' and $1,300. That's $100+ a month, a different habit from the one in the playbook ('$25 automatic transfer on payday'). Pick one. Safer: '$25 on payday' and show '$25 x 12 = $300', or make it '$25 a week = $1,300' everywhere and drop 'payday'. Right now the brief and the draft disagree.", 'Hook: \'"I\'ll save when I make more." But spending grows too.\' is a good named-scene line, but it runs 11 words and \'But\' is soft. Use the brief\'s sharper version: \'"I\'ll save when I make more." Your spending will too.\' It takes the reader\'s side with a little dry bite and sits at 10 words.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Cadence mismatch: the brief and brand say '$25 a payday', and this audience is paid monthly. The draft switches to '$25 a week' and '52 weeks'. Weekly saving is a different habit and a bigger ask ($100 a month). Either rewrite as '$25 a payday' and show the true yearly total, or say 'about $100 a month' so it matches the audience's pay rhythm.", "Beat 3 (versus) and beat 4 (growth) both show the $25 a week to $1,300 idea, so the last beat adds no new information. Cut the growth visual, or make beat 4 the payoff that loops back to the hook. For example: text 'Raise or not, $25 goes first', and show a $0 vs $1,300 count-up."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.3s

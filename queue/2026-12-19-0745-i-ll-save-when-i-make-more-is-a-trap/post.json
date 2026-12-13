@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-19",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "'I'll save when I make more' is a trap",
+  "angle": "Example: a $500 monthly raise gets spent, but $25 a payday started now is real.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 12,
+  "hook": "\"I'll save when I make more.\" Your ==spending== never waits.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "\"I'll save when I make more.\" Your ==spending== never waits.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "A ==$500== raise is not a savings plan.",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a ==raise== gets spent first.",
+      "score": 68
+    },
+    {
+      "formula": 2,
+      "text": "Stop waiting for a ==raise== to start saving.",
+      "score": 66
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to save ==$25== now, not later.",
+      "score": 60
+    }
+  ],
+  "caption": "\"I'll save when I make more.\" Your spending never waits.\nA $500 raise can turn into bigger rent and more takeout. $25 a week starting now is $1,300 in a year, no raise needed.\nSend this to the friend who says \"after my next raise.\" What's your number?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 10,
+    "numbers": 5,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Cadence mismatch: the brief and brand say '$25 a payday', and this audience is paid monthly. The draft switches to '$25 a week' and '52 weeks'. Weekly saving is a different habit and a bigger ask ($100 a month). Either rewrite as '$25 a payday' and show the true yearly total, or say 'about $100 a month' so it matches the audience's pay rhythm.",
+      "Beat 3 (versus) and beat 4 (growth) both show the $25 a week to $1,300 idea, so the last beat adds no new information. Cut the growth visual, or make beat 4 the payoff that loops back to the hook. For example: text 'Raise or not, $25 goes first', and show a $0 vs $1,300 count-up.",
+      "Last beat text 'Start ==small== first' is vague and isn't a rule to remember. Replace it with something concrete and a little bold: 'Save before the raise lands.' or 'Raises get spent. $25 gets saved.' Say it on screen in 7 words or fewer.",
+      "Beat 2 line 'Bigger rent, more takeout, same $0 saved' is asserted as fact, and the visual sets $0 against a $500 raise with no numbers behind it. Show one concrete split instead, e.g. '$500 raise: $300 rent bump, $200 takeout, $0 saved'. That makes the 'gone' claim feel real and adds a second visual-friendly number.",
+      "Caption ends with two asks: 'Send this to the friend who says...' and 'What's your number?'. 'Your number' is unclear after a post about a raise. Pick one. Better is 'Send this to the friend who says \"after my next raise.\"' Also don't paste the hook verbatim as the caption's first line. Open with a different angle so it adds something.",
+      "Originality is low because 'I'll save when I make more' is a common money trope. Sharpen it with a specific, slightly bold stance. For example, 'Your last raise is already gone. Where did it go?' makes the reader audit their own life and is more likely to draw replies."
+    ]
+  },
+  "scheduled_at": "2026-12-19T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 93",
+  "beats": [
+    {
+      "line": "I'll save when I make more. Your spending never waits.",
+      "text": "\"I'll save when I make more.\" Your ==spending== never waits.",
+      "label": "you've said it",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "$500 raise. Bigger rent, more takeout, same $0 saved.",
+      "text": "Raise in. ==Gone==.",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "I'll save when I make more",
+        "fact": "$500 raise, bigger rent, ==$0 saved==",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "$25 times 52 is $1,300. No raise needed.",
+      "text": "==$25== x 52 weeks",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Wait for the raise",
+          "value": "$0",
+          "note": "still waiting"
+        },
+        "right": {
+          "label": "$25 a week",
+          "value": "$1,300",
+          "note": "in one year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Start small before the raise does.",
+      "text": "Start ==small== first",
+      "label": "remember",
+      "visual": {
+        "type": "growth",
+        "title": "$25 a week, no raise",
+        "items": [
+          [
+            "Wk 13",
+            "$325"
+          ],
+          [
+            "Wk 26",
+            "$650"
+          ],
+          [
+            "Wk 39",
+            "$975"
+          ],
+          [
+            "Wk 52",
+            "$1,300"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "\"I'll save when I make more.\" Your ==spending== never waits.",
+  "cover_sub": "most people wait",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.312
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-19T09:45:00-05:00",
+    "status": "queued"
+  }
+}

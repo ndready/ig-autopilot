@@ -86,7 +86,7 @@
     ]
   },
   "scheduled_at": "2026-12-18T09:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -150,5 +150,6 @@
   "voice": {
     "voice": "af_heart",
     "duration": 11.941
-  }
+  },
+  "cancelled_reason": "replaced (gate: Include at least one worked calculation with real example numbers (2+ numbers).)"
 }
