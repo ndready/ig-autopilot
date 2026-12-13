@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-20",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Gas costs more per tank than last year",
+  "angle": "About $0.50 more a gallon on a 12-gallon fill-up is $6 a time, and four fill-ups a month over a year is $288.",
+  "pillar": "spending_traps",
+  "score": 75,
+  "hook_formula": 24,
+  "hook": "Your same tank of gas costs ==$6== more.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 24,
+      "text": "Your same tank of gas costs ==$6== more.",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only ==$6==.\" Over a year, that's $288.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody mentions the ==$288== hiding in your gas tank.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Your latte isn't the leak. Your ==gas tank== is.",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If you fill up every week, ==read this==.",
+      "score": 60
+    }
+  ],
+  "caption": "Your same tank of gas costs $6 more.\nThat's about $0.50 more a gallon than last year, on a 12-gallon tank, four fill-ups a month. It adds up to $288 a year. Your pump's numbers may differ.\nRule: add $25 to your gas line before the card statement does it for you.\nSend this to the friend who says gas is only a few bucks. How many fill-ups?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 64,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers).",
+      "Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."
+    ]
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 5,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beats 2 and 3 repeat the same idea. The receipt already ends on '$24 a month', and the bars then restate it with '$24' and '$72'. Cut the three-month bar and 'Seventy-two in three months', which is an extra number nobody needs. Use beat 3 for something new, for example bars of $6 / $24 / $288 so the jump to a year is the only surprise.",
+      "The reel has no stance. The hook is correct but bland, and nobody would reply 'no way'. Add one dry, side-taking line in beat 4, such as 'Gas didn't get dramatic. It just got $6 pricier, four times a month.' Keep the loop-back to 'same tank'.",
+      "The last on-screen text, 'Same tank. $288 a year.', is a restatement, not the rule to remember. The design skill wants the final beat to hold the rule. Change it to 'Add $25 to your gas line', which matches the $24 math. At the moment the rule appears only in the caption.",
+      "The caption asks for three things: a rule, a send, and a question. Keep the send CTA and cut or merge the rest. Replace 'How many fill-ups?' with a 3-word question people can answer in the comments, like 'Fill-ups a month?'. Also tighten 'before the card statement does it for you', which is vague. Try 'so payday isn't the surprise'.",
+      "The stakes are modest, and the hook leads with the smallest number, $6. The $288 payoff is fine but 'a cheap flight home' is a vague comparison. Swap it for a concrete noun the viewer owns, like 'two months of streaming plus a few Target runs'. Or put the stakes on screen as 'about $0.50 a gallon, 4 tanks a month' so '4 fill-ups' reads as an assumption they can change. The receipt has 5 rows, so trim it to 3-4 lines for sound-off readability."
+    ]
+  },
+  "scheduled_at": "2026-12-20T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 102",
+  "beats": [
+    {
+      "line": "Your same tank of gas costs six dollars more.",
+      "text": "Your same tank of gas costs ==$6== more.",
+      "label": "gas check",
+      "visual": {
+        "type": "count",
+        "number": "$6",
+        "label": "more every ==tank=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty cents times twelve gallons. Four tanks a month.",
+      "text": "50¢ x 12 gallons = $6",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$6== extra per tank",
+        "items": [
+          [
+            "Extra per gallon",
+            "[+$0.50]"
+          ],
+          [
+            "Gallons in a tank",
+            "12"
+          ],
+          [
+            "Extra per tank",
+            "[+$6]"
+          ],
+          [
+            "Fill-ups a month",
+            "x 4"
+          ]
+        ],
+        "total": [
+          "Extra a month",
+          "[+$24]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twenty-four a month. Seventy-two in three months.",
+      "text": "$24 a month, quietly",
+      "label": "the pile-up",
+      "visual": {
+        "type": "bars",
+        "title": "Same tank, ==longer== look",
+        "items": [
+          [
+            "One tank",
+            "$6"
+          ],
+          [
+            "A month",
+            "$24"
+          ],
+          [
+            "Three months",
+            "$72"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Same tank, two hundred eighty-eight a year. The pump won't remind you.",
+      "text": "Same tank. ==$288== a year.",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one tank",
+          "value": "$6",
+          "note": "feels like nothing"
+        },
+        "right": {
+          "label": "one year",
+          "value": "$288",
+          "note": "a cheap flight home"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Same tank. $6 more.",
+  "cover_sub": "quietly adding up",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.453
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-20T14:00:00-05:00",
+    "status": "queued"
+  }
+}
