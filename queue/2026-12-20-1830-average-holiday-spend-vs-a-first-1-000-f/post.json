@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-20",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Average holiday spend vs a first $1,000 fund",
+  "angle": "No wonder January feels tight: a $1,076 average holiday (ABC/Ipsos), and $90 a month from January covers next year's.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 23,
+  "hook": "Your ==December== costs more than your first $1,000.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 23,
+      "text": "Your ==December== costs more than your first $1,000.",
+      "score": 82
+    },
+    {
+      "formula": 22,
+      "text": "Your January budget isn't the problem. ==December== is.",
+      "score": 69
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you why ==January== feels so tight.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who dreads the ==January== card statement.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==enjoy== the holidays. Just pay early.",
+      "score": 62
+    }
+  ],
+  "caption": "Your December costs more than your first $1,000.\nABC/Ipsos has Americans planning to spend an average of $1,076 on the holidays. About $90 a month from January would cover it. No wonder January feels tight.\nSend this to the friend who says January will be different.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.6,
+    "hook_words": 8,
+    "numbers": 2,
+    "humanizer": 72,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your December costs more than your first $1,000.' states a flat fact about the reader, but $1,076 is an average planned spend, not their bill. The slight overreach could draw 'not me' replies. A tweak like 'Your holiday spending costs more than your first $1,000' names a thing they do, and it stays defensible if the beat 1 note says 'average planned spend (ABC/Ipsos)'.",
+      "Idea drift: the brief is 'holiday vs first $1,000 fund', but the payoff is 'save $90 a month for next December'. That's a holiday-fund tip, not a first-$1,000 tip. Tie it back in the last beat, for example 'A holiday fund is your first $1,000 fund', or drop the first-$1,000 framing and open with 'Your holidays cost $1,076.' Pick one idea.",
+      "Beat 2: the line 'How much a month covers it?' is vague because 'it' isn't named. Write 'How much a month covers a $1,076 holiday?' so the quiz reads sound-off. Beat 3 then reuses the same quiz question as its reveal visual. Swap in a different visual, such as a $90 stack climbing to $1,080 or 12 monthly boxes ticking, so the screen changes.",
+      "Beat 4: the final on-screen text 'No wonder January feels tight.' is a feeling, not the rule to remember. Use 'Move $90 every payday' or 'Start in January: $90 a month.' The line 'Move $90 on the 2nd' is also ambiguous. Say 'Move $90 on payday' so the action is clear for a monthly-paid viewer. 'January you stays tired. The money still moves.' is a good dry loop-back. Keep it, but make sure it lands on the action.",
+      "Caption: it repeats the hook word for word and then explains the math again. Put the feeling first ('Why does January always feel tight?'), keep one number, add the source in brief, and end with a named send CTA. The 'friend who says January will be different' line is good. Add 'Set a $90 transfer for payday' as the single action."
+    ]
+  },
+  "scheduled_at": "2026-12-20T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 103",
+  "beats": [
+    {
+      "line": "Your December costs more than your first thousand.",
+      "text": "Your ==December== costs more than your first $1,000.",
+      "label": "holiday math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "December",
+          "value": "$1,076",
+          "note": "planned holiday spend"
+        },
+        "right": {
+          "label": "first fund",
+          "value": "$1,000",
+          "note": "your first goal"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "How much a month covers it?",
+      "text": "Guess before you hear it",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "How much a month would've covered it?",
+        "options": [
+          "$25",
+          "$90",
+          "$300"
+        ],
+        "answer": "$90"
+      },
+      "cta": false
+    },
+    {
+      "line": "About ninety dollars a month. That's the whole holiday.",
+      "text": "$90 x 12 = ==$1,080==",
+      "label": "the math",
+      "visual": {
+        "type": "reveal",
+        "question": "How much a month would've covered it?",
+        "options": [
+          "$25",
+          "$90",
+          "$300"
+        ],
+        "answer": "$90"
+      },
+      "cta": false
+    },
+    {
+      "line": "Move $90 on the 2nd. January you stays tired. The money still moves.",
+      "text": "No wonder ==January== feels tight.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$90",
+        "label": "a month covers next ==December=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Your ==December== costs more than $1,000",
+  "cover_sub": "most people guess wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.432
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-20T20:30:00-05:00",
+    "status": "queued"
+  }
+}
