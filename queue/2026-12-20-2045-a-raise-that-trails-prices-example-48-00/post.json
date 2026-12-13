@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-20",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "A raise that trails prices (example $48,000 salary)",
+  "angle": "Example: 3% raise is $1,440, prices up 3.7% need $1,776 to stay even, so you're $336 behind. Verify CPI against BLS before posting.",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "Your $1,440 raise is a ==pay cut==.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your $1,440 raise is a ==pay cut==.",
+      "score": 84
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a ==raise== can be a pay cut.",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"At least I got a ==raise==.\" Check this first.",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to feel ==cheated== by a 3% raise.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you just got a ==3% raise==, watch this.",
+      "score": 64
+    }
+  ],
+  "caption": "Your $1,440 raise is a pay cut.\nExample: a 3% raise on $48,000 is $1,440. If prices rise 3.7%, staying even takes $1,776, so you're $336 short, about $28 a month. Rule: raise % minus price % = your real raise.\nSend this to the friend who just got a raise. What was your raise?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.4,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 5,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: 'Your $1,440 raise is a pay cut' overstates it. They still earn $1,440 more, and what they lose is buying power. The $336 is also pre-tax and assumes all spending rises 3.7%. Change the hook to 'Your 3% raise just bought you less.' Or keep the pay-cut line and add 'in buying power' on screen in beat 3 (e.g. 'A $336 pay cut in buying power').",
+      "The brief says to verify CPI against BLS before posting, and the draft doesn't show that happened. Check the latest 12-month CPI figure. If 3.7% isn't current, swap the number or keep the 'example rate' label visible through the whole reel, not just beat 1.",
+      "Hook: '$1,440' means nothing until the viewer learns it's 3% of $48,000. A tired thumb can't tell whose raise it is. Try 'If you got a 3% raise, you probably took a pay cut.' That is the 'specific person' pattern, with one number and no setup. It also makes the $1,440 land in beat 2.",
+      "Usefulness: the reel ends on a formula and gives no action for today. Add a final line such as 'Check your raise % against last month's inflation number.' Put 'Raise % minus price %' on screen as the save line.",
+      "Beat 2 voice line 'Say prices rise 3.7%...' uses the 'Say...' setup the playbook wants gone. Write 'Prices are up 3.7%. Staying even takes $1,776.' Also give the beat-1 versus the same number as the hook: either show '$1,440 vs $1,776' there, or keep % in the hook so the units don't switch.",
+      "Caption has two asks: send to a friend, then 'What was your raise?'. Pick one. Better: 'Send this to the friend who's celebrating a 3% raise.' It names a person. Save the comment question for the next post. Add a dry loop-back as the last voice line, like 'Congrats on the raise. Prices say thanks.', so the ending returns to the hook."
+    ]
+  },
+  "scheduled_at": "2026-12-20T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 104",
+  "beats": [
+    {
+      "line": "Your $1,440 raise is a pay cut.",
+      "text": "Your $1,440 raise is a ==pay cut==.",
+      "label": "the myth",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your raise",
+          "value": "+3%",
+          "note": "what you got"
+        },
+        "right": {
+          "label": "prices",
+          "value": "+3.7%",
+          "note": "example rate"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say prices rise 3.7%. Staying even takes $1,776.",
+      "text": "Staying even takes $1,776",
+      "label": "the math",
+      "visual": {
+        "type": "bars",
+        "title": "On ==$48,000==, one year",
+        "items": [
+          [
+            "Your raise",
+            "$1,440"
+          ],
+          [
+            "To stay even",
+            "$1,776"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You're $336 short. That's $28 a month.",
+      "text": "That's $28 a month you don't get",
+      "label": "the gap",
+      "visual": {
+        "type": "count",
+        "number": "$336",
+        "label": "short in a year (example)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rule: raise percent minus price percent is your real raise. Here, that's a pay cut.",
+      "text": "Raise minus prices = real raise",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "A 3% raise means you're ahead",
+        "fact": "3% minus 3.7% = a ==pay cut==",
+        "flip_at": 1.6
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your $1,440 raise",
+  "cover_sub": "prices may have won",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.813
+  }
+}
