@@ -1,52 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 4.8,
-    "pass": false,
-    "notes": [
-      "'Say you take home $2,800...' is the banned opener and a calculation chain. The best line is hidden at the end: 'broke by the 20th'. Lead with that feeling.",
-      "Four dollar amounts. A bridge post should tease, not give the split.",
-      "Take the reader's side: broke by the 20th isn't a character flaw, it's a missing plan.",
-      "Cut 'Send it to the friend who's broke by the 20th.' It reads as a bot template and can sting."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Line 1 is the strongest hook in this batch. 'A one-page budget beats a 12-tab spreadsheet you opened once.' is a clear contradiction people recognise. Keep it.",
-      "'Say you take home $2,200...' is the banned setup and a worked example. Cut the three amounts.",
-      "Cut 'Open your notes app and type your three numbers tonight. Takes 5 minutes.' It's step-by-step.",
-      "Cut 'Send this to the friend with the 12-tab spreadsheet.' Close on a stance people can argue with.",
-      "Add a stance: if it needs more than three lines, you'll quit it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.5,
-    "pass": false,
-    "notes": [
-      "'3 lunches out at $18 is $2,808 a year.' needs math to land. Lead with the feeling: lunch out never feels like a bill.",
-      "The calculation is stated twice ('$18 x 3 x 52 weeks = $2,808'). Cut the repeat.",
-      "The $936 saving line adds a fifth number. Drop it.",
-      "Cut 'Open your bank app and count last week's lunches.' Keep a question as the closer.",
-      "'What's your number?' is vague here. Ask 'How many lunches?', which is answerable in 3 words."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "'$1,000 covers about 2 weeks of a $2,000 month.' is math-first. The best line is 'a flat tire is an annoyance, not a crisis'. Move it up and use it.",
-      "Cut 'Open your bank app and set a $25 weekly auto-transfer. $25 x 40 weeks = $1,000.' It's step-by-step, and it adds a math chain.",
-      "Cut 'Send this to the friend who says $1,000 is too small to bother.' Turn that idea into the opening stance.",
-      "Six dollar amounts. Keep $1,000 only."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6,
     "pass": false,
     "notes": [
@@ -3519,6 +3473,54 @@
       "Permission to enjoy money is on-brand, but the post never says it. Open with it: 'you're allowed to enjoy $20.'",
       "'fill it in' is a command with no payoff. Ask: 'what was the best $20 you spent this month?'",
       "'no guilt allowed' is good, so keep it as the closer."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Stakes are weak. A single $72 jacket is a small number. Add one total the reader feels, for example: \"Four 'deals' like this in December = $288 gone.\" Use it as the payoff number instead of just $72.",
+      "The worked example never states the sum. Beat 2 says \"$120 jacket, $72 gone\" but the calculation isn't shown. Add one math line, \"$120 x 40% = $48 off, you still pay $72\", so the brief's 2+ number gate is clearly met.",
+      "Logic gap: the $50 cap is never tied to the $72 jacket. Make the payoff explicit: \"With a $50 cap, the $72 jacket is a no. Or a pause.\" Right now the example and the fix feel like two separate ideas.",
+      "\"Mute one sender. Then open the email.\" is confusing, because muting a sender and then opening their email contradicts itself. Change to \"Mute the other senders\" or \"Unsubscribe from one store first\", and make the checklist item match.",
+      "The versus note \"money you never had\" is vague and a bit smug. Swap in something plainer: \"$48 off a thing you didn't plan to buy\". The $48 \"you saved\" also needs a clear reason it isn't saving."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Stakes are thin. '4 deals = $288' uses an arbitrary '4' and is a small total. Anchor it to something the reader recognizes, like 'One sale email a week in December: $72 x 4 = $288 you never planned'. Or reframe the count as 'You didn't save $48. You spent $72.' so the single number is the $72 they didn't plan.",
+      "The last beat should be the rule to remember, and it isn't. Beat 4 ends on '4 deals = $288 gone', while the rule 'Cap first, email second' is stuck in beat 3. Move 'Cap first, email second' (or 'Write the cap before the email') to the final beat text so the reel loops back to the hook.",
+      "Beat 2 text '$120 x 40% = $48 off' is a lot of math on one screen (3 numbers) when the spoken line says the payoff is $72. Change the on-screen text to '$120 jacket. You still pay $72.' and let the receipt carry the $48. That keeps the one number that matters big.",
+      "The draft drifts from the brief. The brief says 'mute one sender', but the checklist says 'Unsubscribe from one store'. Muting is the lower-friction step, because people won't unsubscribe from a store they like. Use 'Mute one sender for the week'.",
+      "The hook overclaims. '40% off isn't saving' is false if the jacket was already on their list, and a pedant will say so in the comments. Tighten the receipt row 'Was it planned? nope' to 'Planned? No', and add the caveat in the caption: 'If it wasn't on your list, 40% off isn't saving.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Stakes are weak. A single $72 jacket doesn't hit hard. In beat 4, change the count visual from '$72 you didn't plan to spend' to a yearly figure, e.g. '$864 a year' with the label 'one 'deal' a month at $72'. $72 x 12 = $864 is correct, and the one-line math is the payoff.",
+      "The $50 cap never meets the $72 jacket. Add one line in beat 2 or 3: 'Cap $50. Jacket $72. That's a no.' It shows the cap working and fills the 'worked calculation' gate better than a receipt alone. Replace 'Planned? No' with 'Over your $50 cap by $22'.",
+      "'Mute one sender' then 'open the email' is confusing. If you mute the sender, why are you opening it? Change it to 'Mute the other senders for the week' or 'Unsubscribe from one sender', so the steps make sense in order.",
+      "The hook claim is absolute and the line is a familiar one. Keep it, but add the caveat in the caption: 'If it was already on your list, it's a real saving.' It protects accuracy and invites pushback. Also consider a more personal, feeling-first hook such as 'The sale email isn't doing you a favor.'",
+      "Shareability is weak because nothing says who to send this to. Change the caption close to: 'Send this to the friend who has 14 sale emails unread. What's your sale cap?' Use a send CTA only if the previous post didn't."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Accuracy and logic: the $864 payoff contradicts the $50 cap. A $50 cap would block the $72 jacket, so the reel ends on a total for something the rule already stopped. Either reframe the count as 'a $72 deal a month you didn't need = $864' and say plainly it's what the cap saves, or drop the yearly total and use the $22 gap. Keep the caption caveat ('if it was already on your list') on screen too, because the hook alone overclaims.",
+      "Brief mismatch: the brief says 'mute one sender' but the checklist says 'Mute the other senders' and the voiceover says 'Mute other senders'. Pick one and use it everywhere: 'Mute one sender' on screen, in the line, and in the caption. It's also easier to do today.",
+      "Beat 3 does too much. The voiceover has three actions and the checklist adds a fourth ('Over the cap? Pause.'). Cut it to the three steps from the brief: write the $50 cap in notes, mute one sender, then open the email. The checklist is the save slide, so it needs to read in 2 seconds.",
+      "Stakes are soft. $22 over a cap or $864 a year doesn't land hard. Show the $864 as the one big number, not '$72' twice in the same beat, and say what it could be instead: 'Twelve 'deals' = $864. That's most of an emergency fund start.' (A feeling, not a hype claim.) Avoid stacking a second number in that label.",
+      "The caption has two asks: the send line and 'What's your sale cap?'. Keep one. The comment question is the better one, since it's answerable in 3 words. Or name the sender: 'Send this to the friend who says 'but it's 40% off'', and drop the made-up '14 unread' number."
     ]
   }
 ]

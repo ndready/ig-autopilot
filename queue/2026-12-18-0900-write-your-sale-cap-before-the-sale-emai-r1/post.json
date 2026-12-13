@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-18",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "checklist",
+  "hook_formula": 22,
+  "topic": "Write your sale cap before the sale email",
+  "angle": "Checklist for the week of 40% off emails: pick a $50 cap, write it in your notes, mute one sender, then open the email. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "40% off isn't ==saving==. It's spending.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "40% off isn't ==saving==. It's spending.",
+      "score": 84
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"But it's ==40% off==.\" Still your money.",
+      "score": 72
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==skip== the sale email.",
+      "score": 70
+    },
+    {
+      "formula": "7 Wrong Way, Right Way",
+      "text": "Wrong way: open the email first. Right way: ==cap== first.",
+      "score": 69
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For everyone who ==opens== every sale email.",
+      "score": 66
+    }
+  ],
+  "caption": "40% off isn't saving. It's spending.\nA $120 jacket at 40% off still costs $72. One 'deal' like that a month is $864 a year. If it was already on your list, it's a real saving.\nSend this to the friend who has 14 sale emails unread. What's your sale cap?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 6,
+    "numbers": 7,
+    "humanizer": 82,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy and logic: the $864 payoff contradicts the $50 cap. A $50 cap would block the $72 jacket, so the reel ends on a total for something the rule already stopped. Either reframe the count as 'a $72 deal a month you didn't need = $864' and say plainly it's what the cap saves, or drop the yearly total and use the $22 gap. Keep the caption caveat ('if it was already on your list') on screen too, because the hook alone overclaims.",
+      "Brief mismatch: the brief says 'mute one sender' but the checklist says 'Mute the other senders' and the voiceover says 'Mute other senders'. Pick one and use it everywhere: 'Mute one sender' on screen, in the line, and in the caption. It's also easier to do today.",
+      "Beat 3 does too much. The voiceover has three actions and the checklist adds a fourth ('Over the cap? Pause.'). Cut it to the three steps from the brief: write the $50 cap in notes, mute one sender, then open the email. The checklist is the save slide, so it needs to read in 2 seconds.",
+      "Stakes are soft. $22 over a cap or $864 a year doesn't land hard. Show the $864 as the one big number, not '$72' twice in the same beat, and say what it could be instead: 'Twelve 'deals' = $864. That's most of an emergency fund start.' (A feeling, not a hype claim.) Avoid stacking a second number in that label.",
+      "The caption has two asks: the send line and 'What's your sale cap?'. Keep one. The comment question is the better one, since it's answerable in 3 words. Or name the sender: 'Send this to the friend who says 'but it's 40% off'', and drop the made-up '14 unread' number.",
+      "The flip beat is strong, but the voiceover repeats the hook word for word in beat 1. Fine for a loop. Make the last beat close it, e.g. 'Cap first. Then it's saving, not spending.', so the end answers the opening claim instead of restating the checklist."
+    ]
+  },
+  "scheduled_at": "2026-12-18T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 88",
+  "beats": [
+    {
+      "line": "40% off isn't saving. It's spending.",
+      "text": "40% off isn't ==saving==. It's spending.",
+      "label": "sale email week",
+      "visual": {
+        "type": "flip",
+        "myth": "40% off = saving",
+        "fact": "40% off = still spending",
+        "flip_at": 1.4
+      },
+      "cta": false
+    },
+    {
+      "line": "Jacket $120, now $72. Your cap's $50. That's a no.",
+      "text": "Cap $50. Jacket ==$72==.",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$120== jacket",
+        "items": [
+          [
+            "Jacket",
+            "[-$120]"
+          ],
+          [
+            "40% off",
+            "[+$48]"
+          ],
+          [
+            "Over your $50 cap by",
+            "$22"
+          ]
+        ],
+        "total": [
+          "You still pay",
+          "[-$72]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Write a $50 cap. Mute other senders. Then open the email.",
+      "text": "Cap, mute, then open",
+      "label": "do this first",
+      "visual": {
+        "type": "checklist",
+        "title": "Before the sale email",
+        "items": [
+          "Write a ==$50== cap in notes",
+          "Mute the other senders",
+          "Then open the email",
+          "Over the cap? Pause."
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twelve $72 deals is $864 of spending. Cap first.",
+      "text": "Cap first. Then the email.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$864",
+        "label": "a year, one ==$72== 'deal' a month"
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "40% off isn't ==saving==",
+  "cover_sub": "most people open first",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.32
+  }
+}
