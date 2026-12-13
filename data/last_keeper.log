@@ -68,3 +68,18 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-19-1000-biweekly-pay-has-2-bonus-checks-a-year (carousel, editor 7.1, hook #10 score 86, grade 4.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-19 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ['Accuracy: beat 4 says "The payment was the cheap part." That\'s wrong. The $450 payment is the biggest line, about 62% of the $730. Change the line to "That\'s $8,760 a year. The payment is just the part you see." Also drop the \'cheap part\' hook option (formula 3) so it can\'t leak in.', 'Accuracy and framing: "not the whole bill" overclaims, because maintenance, tires and registration aren\'t counted. Keep the example as is, but in the caption add one honest caveat: "And that\'s before repairs and registration." That also makes the $8,760 feel like a floor.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.4 (best 7.4) -> rewrite: ['Math checks out and is consistent everywhere: $450 + $160 + $120 = $730, and $730 x 12 = $8,760. The hook is a clean two-number A-vs-B, so it passes. It is still number-led. Consider putting the feeling first: "Car months feel tight for a reason. It\'s $730, not $450." Keep it to 10 words or fewer.', 'Beat 3 line: "The payment is just the part you see." Gas and insurance are bills people see too, so this is slightly off. Write: "The payment is just the part you plan for."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 7.4) -> rewrite: ['Hook: "Car months feel tight." is not a phrase people say, so the feeling is vague. Try "Your car payment isn\'t your car cost." It names a thing they own and states a clear contradiction. Or keep the A-vs-B but name the thing: "Your $450 car is really $730." The reader gets it in one second without doing math.', 'Beats 2 and 4 repeat each other. Both list payment, gas and insurance and both land on $730. Cut beat 4\'s checklist. Use the slot for the one new idea, e.g. "Add gas + insurance to your car line today", and end on a loop back to the hook, like "$730, not $450."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.4s

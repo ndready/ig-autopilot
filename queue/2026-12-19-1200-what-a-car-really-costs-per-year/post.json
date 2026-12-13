@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-19",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "What a car really costs per year",
+  "angle": "Example: $450 payment, $120 insurance, $160 gas is $730 a month, $8,760 a year, so look at the whole bar chart.",
+  "pillar": "spending_traps",
+  "score": 77,
+  "hook_formula": 22,
+  "hook": "You budget $450 for your car. It costs ==$730==.",
+  "style": "showdown",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "You budget $450 for your car. It costs ==$730==.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only a $450 payment.\" ==It's not.==",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop budgeting just the ==car payment==.",
+      "score": 66
+    },
+    {
+      "formula": 20,
+      "text": "You're not bad with money. Your car is ==sneaky==.",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If car months feel tight, ==read this==.",
+      "score": 60
+    }
+  ],
+  "caption": "Budgeting for the payment only is why car months feel tight.\n$450 + $160 + $120 = $730 a month, or $8,760 a year. And that's before repairs and registration.\nAdd up payment + gas + insurance. That's your real number.\nSend this to the friend who says 'it's only the payment'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 9,
+      "visual": 8
+    },
+    "notes": [
+      "Math checks out and is consistent everywhere: $450 + $160 + $120 = $730, and $730 x 12 = $8,760. The hook is a clean two-number A-vs-B, so it passes. It is still number-led. Consider putting the feeling first: \"Car months feel tight for a reason. It's $730, not $450.\" Keep it to 10 words or fewer.",
+      "Beat 3 line: \"The payment is just the part you see.\" Gas and insurance are bills people see too, so this is slightly off. Write: \"The payment is just the part you plan for.\"",
+      "The final beat repeats beat 2 as a checklist, so it adds nothing new. Turn it into a saveable formula: \"Real car cost = payment + gas + insurance.\" Put that line on screen and keep the checklist items short.",
+      "Talkability is the weak spot, because the lesson is correct but bland. Add a 3-word comment prompt to the caption, such as \"What's your car number?\" The send line to the friend who says 'it's only the payment' is good, so keep it. Do not use a send CTA again on the next post.",
+      "The caption says budgeting for the payment only \"is why\" car months feel tight. That overclaims. Write \"is often why\". The \"before repairs and registration\" line is a good honest caveat, so keep it. The angle is also a common money tip. For a fresher take, name the yearly number against something relatable, e.g. \"$8,760 a year. That's a used car every 12 months.\" Only use that if you're sure the comparison is true.",
+      "Visuals are strong. They run versus, bars, count and checklist, in 4 beats and about 15 seconds, and each one shows its idea with the screen text alone. Make sure the count in beat 3 lands on screen exactly when the voice says $8,760, and that the bars in beat 2 are drawn proportional to $450, $160 and $120."
+    ]
+  },
+  "scheduled_at": "2026-12-19T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 96",
+  "beats": [
+    {
+      "line": "You budget $450 for your car. It costs $730.",
+      "text": "You budget $450 for your car. It costs ==$730==.",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "you plan for",
+          "value": "$450",
+          "note": "just the payment"
+        },
+        "right": {
+          "label": "it costs",
+          "value": "$730",
+          "note": "the whole car"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Payment, gas, insurance. That's $730 a month.",
+      "text": "==$730== a month, not $450",
+      "label": "the pieces",
+      "visual": {
+        "type": "bars",
+        "title": "Your car, ==one month==",
+        "items": [
+          [
+            "Payment",
+            "$450"
+          ],
+          [
+            "Gas",
+            "$160"
+          ],
+          [
+            "Insurance",
+            "$120"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $8,760 a year. The payment is just the part you see.",
+      "text": "==$8,760== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$8,760",
+        "label": "a year for the ==whole car=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Budget the whole car, not the payment.",
+      "text": "Budget the ==whole car==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Your real car number",
+        "items": [
+          "Payment",
+          "Gas",
+          "Insurance",
+          "Add them up"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "You budget $450. It costs $730.",
+  "cover_sub": "",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.4
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-19T14:00:00-05:00",
+    "status": "queued"
+  }
+}

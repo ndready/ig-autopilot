@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "Line 1 is math-first. Open on the feeling: a $5 snack run feels like nothing.",
-      "'Say it's a snack run' is a banned setup. Name the scene directly.",
-      "'$5 x 365', '$1.25' and '$456' are too much math for Threads. Keep $5 and $1,825.",
-      "'Open your bank app...' and 'Send this to the friend...' are two banned closers. Cut both and end on a stance."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "'Free shipping isn't free when it costs you $17.' is a good belief-flip. The $17 needs the setup to land, though.",
-      "Ten dollar amounts and a 'Say your cart's $12...' setup is a full worked example. Cut it.",
-      "Keep only the $6 vs $17 contrast: dodging a $6 fee by spending $17 more.",
-      "'Open your last online order and check...' is a step-by-step instruction. Replace it with a short 3-word question."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "The fill-in-the-blank opener 'My first $1,000 covers ___ weeks of bills.' makes people stop and do work. Lead with the feeling: $1,000 feels like safety.",
-      "'Say your bills run $2,000 a month. Divide by 4.3...' is a banned setup and a worked example. Cut it.",
-      "'Open your bank app, add up last month's bills...' is a step-by-step instruction. Remove it.",
-      "Keep one reveal: about 2 weeks. That's the surprise."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "'Fun money isn't a leak.' is a good, clear belief-flip. Keep it.",
-      "Cut 'Say you set aside $40...'. It's a banned setup and the math adds nothing.",
-      "The $40, $10 and $480 chain is too many numbers. Keep one: $10.",
-      "The closing question 'What was the best $10 you spent this month?' is strong. Make it the ending."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6,
     "pass": false,
     "notes": [
@@ -3531,6 +3487,54 @@
       "Slide 3 shows a bare \"$3,000 a year your budget never counted\" as if it applies to everyone. It only holds for $1,500 checks. Change the label to \"extra on $1,500 checks\" or \"on a $1,500 paycheck\". Also cut or soften the \"$30,000 in 10 years\" line. It's just 3,000 x 10 and adds a second number to the one that matters, so end on the $3,000.",
       "Slide 2 says \"Two months a year, a third check lands.\" That's right for most years but not guaranteed, and it's only shown later in the table. Add \"most years\" or \"usually\" to the slide, so it matches the \"Your pay dates will differ\" caveat on the CTA slide.",
       "Caption and CTA: it stacks a send CTA, a comment question and a follow line, so the reader has three jobs. Keep the send line, because it names who to send it to, and drop \"What day do you get paid?\" or move it to a pinned comment. For originality, swap the \"Send this to the friend who...\" template for a save CTA tied to the table, like \"Screenshot the table, then find your two 3-check months.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: beat 4 says \"The payment was the cheap part.\" That's wrong. The $450 payment is the biggest line, about 62% of the $730. Change the line to \"That's $8,760 a year. The payment is just the part you see.\" Also drop the 'cheap part' hook option (formula 3) so it can't leak in.",
+      "Accuracy and framing: \"not the whole bill\" overclaims, because maintenance, tires and registration aren't counted. Keep the example as is, but in the caption add one honest caveat: \"And that's before repairs and registration.\" That also makes the $8,760 feel like a floor.",
+      "Hook: \"Your car payment is not the whole bill\" is a correct but bland lesson, and it has no number or feeling. Make it a named scene plus one number, e.g. \"You budget $450 for your car. It costs $730.\" That's an A-vs-B contrast, reads in 1 second, and takes the reader's side.",
+      "Beats 2 and 3 repeat each other. Both show $450 against $730. Merge them into one beat: bars for the three parts with $730 as the result. Then use the freed beat for a payoff that loops back to the hook. Land on $8,760 a year as the single big number. A 4-beat reel with 3 near-identical visuals will lose people by beat 3.",
+      "Usefulness and shareability: nothing to do today and no one to send it to. Add a last-beat rule like \"Budget the whole car, not the payment\" and one action in the caption: \"Add up payment + gas + insurance. That's your real number.\" Name who should get it: \"Send this to the friend who says 'it's only the payment'.\" Use that send line only if the last post didn't."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "Math checks out and is consistent everywhere: $450 + $160 + $120 = $730, and $730 x 12 = $8,760. The hook is a clean two-number A-vs-B, so it passes. It is still number-led. Consider putting the feeling first: \"Car months feel tight for a reason. It's $730, not $450.\" Keep it to 10 words or fewer.",
+      "Beat 3 line: \"The payment is just the part you see.\" Gas and insurance are bills people see too, so this is slightly off. Write: \"The payment is just the part you plan for.\"",
+      "The final beat repeats beat 2 as a checklist, so it adds nothing new. Turn it into a saveable formula: \"Real car cost = payment + gas + insurance.\" Put that line on screen and keep the checklist items short.",
+      "Talkability is the weak spot, because the lesson is correct but bland. Add a 3-word comment prompt to the caption, such as \"What's your car number?\" The send line to the friend who says 'it's only the payment' is good, so keep it. Do not use a send CTA again on the next post.",
+      "The caption says budgeting for the payment only \"is why\" car months feel tight. That overclaims. Write \"is often why\". The \"before repairs and registration\" line is a good honest caveat, so keep it. The angle is also a common money tip. For a fresher take, name the yearly number against something relatable, e.g. \"$8,760 a year. That's a used car every 12 months.\" Only use that if you're sure the comparison is true."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Hook: \"Car months feel tight.\" is not a phrase people say, so the feeling is vague. Try \"Your car payment isn't your car cost.\" It names a thing they own and states a clear contradiction. Or keep the A-vs-B but name the thing: \"Your $450 car is really $730.\" The reader gets it in one second without doing math.",
+      "Beats 2 and 4 repeat each other. Both list payment, gas and insurance and both land on $730. Cut beat 4's checklist. Use the slot for the one new idea, e.g. \"Add gas + insurance to your car line today\", and end on a loop back to the hook, like \"$730, not $450.\"",
+      "Usefulness: the reel shows the cost but gives no action for today. Make the last beat text a rule or action, such as \"Budget the car at $730\" or \"Car line = payment + gas + insurance\". Put it on screen and in the caption.",
+      "Caption stacks two CTAs: \"What's your car number?\" and \"Send this to the friend who says 'it's only the payment'.\" Pick one. The 3-word question is the better fit here, so drop the send line. The same send template is flagged as overused elsewhere.",
+      "Caption: \"Budgeting for the payment alone is often why car months feel tight\" is an unsupported claim. Replace it with \"Most of us budget the payment and forget the rest.\" It takes the reader's side and doesn't assert a cause. Also drop the repeat of the hook as the first caption line. Open with a new line, e.g. \"$8,760 a year, and the payment is just over half.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook 'Your $450 car is really $730.' is a clean A-vs-B and reads fast. But '$450 car' sounds like the car's price, not the monthly payment. Try 'Your $450 car payment is really $730.' Or lead with the feeling: 'Why is your car always more than the payment?'",
+      "Beat 3 line 'a car you planned at $450' is vague about what was planned. Write 'That's $8,760 a year. The payment alone is $5,400.' That puts the gap in one beat and matches the caption.",
+      "Nothing here makes anyone reply or send it. Add a stance, such as 'The payment is the cheap part of owning a car', or a named target in the caption: 'Send to the friend who says they can afford the payment.' The reel has no send or save prompt, and the end beat is only a rule.",
+      "Beats 1 and 4 are text only, and beat 1 repeats the hook. Give beat 1 a versus visual ($450 payment vs $730 real) or a flip. Give the final beat a checklist or a one-line formula card: 'Car line = payment + gas + insurance'. That would also make it more saveable.",
+      "The angle is the common 'true cost of a car' tip, and the example leaves out repairs, registration and maintenance. Either say 'before repairs' in the caption or add a fresh twist, like '$730 is before the first repair'. That keeps '$730' honest and the reel less generic."
     ]
   }
 ]
