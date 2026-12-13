@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "time": "14:43",
+  "scheduled_at": "2026-12-20T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "a raise can still be a pay cut.\n\nwhen prices climb faster than it, you can lose $336 a year and never feel it.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.2,
+    "pass": false,
+    "notes": [
+      "\"3% against 3.7% on $48,000\" is a chain of numbers and fails the no-math test. Lead with the feeling instead: a raise that's a pay cut.",
+      "\"about $6 a week\" understates it and hides the real figure. 0.7% of $48,000 is $336 a year, so say $336.",
+      "Use one number. Cut the percentages and keep $336."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-20-1443-a-raise-can-still-be-a-p.jpg",
+  "card": "\"A raise is a raise.\" ==Not== when prices win."
+}

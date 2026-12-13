@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "time": "12:13",
+  "scheduled_at": "2026-12-20T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "payday feels rich for about an hour.\n\nthen the bills land. how sure are you what's left, 1 to 10?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.2,
+    "pass": false,
+    "notes": [
+      "\"how well do you know what's left after bills hit on payday?\" is a clunky survey question. Open with the felt scene.",
+      "The \"1 is i check and hope\" joke is good. Move it into the question.",
+      "A 1-10 rating is easy to answer. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

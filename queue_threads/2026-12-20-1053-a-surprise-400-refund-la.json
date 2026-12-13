@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-20",
+  "time": "10:53",
+  "scheduled_at": "2026-12-20T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a surprise $400 refund lands. you don't owe all of it to your savings.\n\nsplit it or lock it away? be honest.",
+  "topic_tag": "Saving Money",
+  "poll": [
+    "Save all of it",
+    "Spend some, save some"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "\"the version most people stick with\" is an invented stat. Cut it.",
+      "The question has no point of view, so a poll vote won't turn into replies. Say what you think.",
+      "Poll options are weak. \"Save it all\" and \"Split it\" aren't distinct enough. Try \"Save all of it\" vs \"Spend some, save some\"."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-20-1053-a-surprise-400-refund-la.jpg",
+  "card": "$400 refund: ==split== it or save it all?"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-20",
+  "time": "13:37",
+  "scheduled_at": "2026-12-20T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a $20 gift is never $20.\n\nshipping, wrap and one add-on make it $45. the cap has to include those.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 59,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "\"a gift is never just the gift\" is abstract. Open with the $20 gift, which is the thing they know.",
+      "\"the cap is the plan\" is unclear. Say what the cap has to include.",
+      "$20 vs $45 is a fine A-vs-B contrast. Keep it to those two numbers."
+    ],
+    "lint": [
+      "3 dollar amounts; keep one (two only as an A-vs-B contrast). No worked examples on Threads."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-20-1337-a-20-gift-is-never-20-sh.jpg",
+  "card": "A $20 gift is really ==$45==."
+}

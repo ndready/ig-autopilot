@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-20",
+  "time": "19:47",
+  "scheduled_at": "2026-12-20T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "on payday, the loudest bill gets paid first. it always does.\n\nrent, card or phone: which one first?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 52,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Easy to answer, but the opening question is generic. Lead with the loudest-bill idea.",
+      "\"the order says a lot\" is vague. Either say what it says or cut it.",
+      "End on a 3-word question: \"which one first?\""
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

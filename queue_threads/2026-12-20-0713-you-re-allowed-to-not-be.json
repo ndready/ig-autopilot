@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "time": "07:13",
+  "scheduled_at": "2026-12-20T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": 20,
+  "text": "you're allowed to not be ahead this year.\n\nbills paid on time and $50 left over is a real win. it counts.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Warm and on voice, but there's no number or named thing. Add one: \"a little left over\" -> \"$50 left over\".",
+      "\"small ones count.\" is a soft closer. End on a stance, e.g. \"it counts.\"",
+      "Nobody has to act or argue, so replies will be thin. Name a concrete win people can claim."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-20-0713-you-re-allowed-to-not-be.jpg",
+  "card": "You're allowed to ==not== be ahead this year."
+}

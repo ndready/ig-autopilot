@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-20",
+  "time": "15:43",
+  "scheduled_at": "2026-12-20T15:43:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "you didn't overspend. rent landed on the 1st and your paycheck on the 15th.\n\ntoday's carousel shows how to see that gap before it bites.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "The hook is the best of the batch: it gives permission and names a real scene. Keep it.",
+      "\"two weeks before your paycheck\" is vague. Use dates: rent on the 1st, pay on the 15th.",
+      "\"how to see the calendar before it bites\" is abstract. Name the gap."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-20-1000-christmas-and-new-year-s-land-on-fridays/slide_01.jpg"
+}

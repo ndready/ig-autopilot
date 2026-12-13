@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-20",
+  "time": "08:33",
+  "scheduled_at": "2026-12-20T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "nobody feels $6 more at the pump.\n\nthey'd feel $312. it's the same thing, once a week for a year.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "\"is how a tank of gas gets you\" is awkward and unclear on the first read. Say what the $6 is, in plain words.",
+      "$6 x 52 = $312 is correct. Lead with the thing they own (the pump) and land on $312.",
+      "\"nobody feels it, which is the problem\" is a good line. Keep that idea."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-20-0833-nobody-feels-6-more-at-t.jpg",
+  "card": "\"Just $6 more\" a week is ==$312== a year."
+}
