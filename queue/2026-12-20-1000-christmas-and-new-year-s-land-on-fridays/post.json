@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-20",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Christmas and New Year's land on Fridays, so check when pay and rent settle",
+  "angle": "Nothing is wrong with your bank, it's the calendar: send rent by Dec 30, check the grace period, keep a $100 buffer.",
+  "pillar": "paycheck_math",
+  "score": 80,
+  "hook_formula": "Not-your-fault flip (feeling first)",
+  "hook": "Your bank isn't broken. The ==calendar== is.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Not-your-fault flip (feeling first)",
+      "text": "Your bank isn't broken. The ==calendar== is.",
+      "score": 88
+    },
+    {
+      "formula": "#3 Nobody Tells You / named scene",
+      "text": "Christmas lands on a Friday. Your ==payday== moves.",
+      "score": 80
+    },
+    {
+      "formula": "#19 The Deadline",
+      "text": "Send rent by ==Dec 30==, not Jan 1.",
+      "score": 74
+    },
+    {
+      "formula": "Contradiction (feeling first)",
+      "text": "Two Friday holidays. One ==rent== problem.",
+      "score": 72
+    },
+    {
+      "formula": "Identity call-out (feeling first)",
+      "text": "If your rent feels ==late== this week, read this.",
+      "score": 70
+    }
+  ],
+  "caption": "Your bank isn't broken. The calendar is.\nChristmas and New Year's Day are both Fridays. Send rent by Dec 30 and keep a $100 buffer. Two days early costs you nothing. A $50 late fee costs $50.\nRent due when?\nSend this to the friend whose rent is due Jan 1.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.6,
+    "hook_words": 7,
+    "numbers": 19,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 3 ('Send Dec 30, not Jan 1. That's your cushion') misses the real stake. Jan 1 is a bank holiday, so rent sent that day waits until Monday Jan 4. Change the big number to '3 days' with the label 'Rent sent Jan 1 lands Jan 4'. Put the Dec 30 advice on the next line. That gives the post a real reason to act.",
+      "The versus slide is vague ('Can add a day or two', 'Holidays wait their turn') and reads as filler. Make it a concrete date contrast: left 'Sent Fri Jan 1' / 'Lands Mon Jan 4', right 'Sent Wed Dec 30' / 'Lands Thu Dec 31'. Hedge it ('usually') and keep it to a few words.",
+      "Slides 6 (table) and 7 (checklist) repeat each other: Dec 24 pay, Dec 30 send rent, the $100 buffer. Cut the table, or give it new info, such as 'Pay due Jan 1? Expect Dec 31'. Right now only Dec 25 pay is covered, but both holidays move pay. Keep the checklist as the single save slide.",
+      "Caption: 'Two days early costs you nothing. A $50 late fee costs $50.' The line is circular, and the $50 fee is an invented figure that appears nowhere else in the deck. Replace it with 'Late fees are in your lease. Look up yours.' Or label it as an example: 'Say your lease charges $50 on day 2.' Keep to one number that matters, the $100 buffer.",
+      "Talkability is flat. The post is correct but nobody argues with it. Add a stance to the caption or the cta slide, for example 'Rent on the 1st is a bad idea in a Friday-holiday week.' Keep the 3-word question 'Rent due when?'. For shares, name the second friend as well: 'the one who pays rent on the 1st and on payday'."
+    ]
+  },
+  "scheduled_at": "2026-12-20T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 101",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your bank isn't broken. The ==calendar== is.",
+      "sub": "Rent due Jan 1? Send it Dec 30.",
+      "kicker": "holiday paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Holidays shuffle ==pay== and rent",
+      "body": "Holiday pay often lands early. A transfer sent on a bank holiday waits for the next business day."
+    },
+    {
+      "template": "big",
+      "number": "2 days",
+      "title": "Send Dec 30, not Jan 1. That's your ==cushion==.",
+      "body": "Check your lease for when late starts."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "Regular Friday",
+        "value": "Usually next business day",
+        "note": "Banks open, not instant"
+      },
+      "right": {
+        "label": "Holiday week",
+        "value": "Can add a day or two",
+        "note": "Holidays wait their turn"
+      }
+    },
+    {
+      "template": "step",
+      "label": "example",
+      "title": "Rent sent ==early==, cushion intact",
+      "math": [
+        "$1,300 in checking",
+        "Rent sent Dec 30 [-$1,200]",
+        "= $100 buffer left"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Holiday week",
+      "rows": [
+        [
+          "Dec 24",
+          "Pay may be early"
+        ],
+        [
+          "Dec 25",
+          "Bank holiday"
+        ],
+        [
+          "Dec 30",
+          "Send rent"
+        ],
+        [
+          "Jan 1",
+          "Rent due"
+        ]
+      ],
+      "total": [
+        "Buffer",
+        "$100"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "This week",
+      "items": [
+        "Pay on Dec 25? Expect Dec 24.",
+        "Send rent by Dec 30",
+        "Check when late fees start",
+        "Keep a $100 buffer"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend whose rent is due Jan 1",
+      "body": "Check your pay date. Your lease has the final word."
+    }
+  ],
+  "alt_text": "Carousel for onepage.habits on holiday pay timing. Christmas and New Year's Day both fall on Fridays, so pay may come early and a transfer sent on a bank holiday waits for the next business day. Sending rent on Dec 30 instead of Jan 1 gives you 2 days of cushion. Slides show a regular Friday versus holiday week comparison, an example where $1,300 in checking minus $1,200 rent leaves a $100 buffer, a holiday week calendar from Dec 24 to Jan 1, and a checklist: expect pay on Dec 24, send rent by Dec 30, check when late fees start, keep a $100 buffer.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 4 (versus)",
+      "msg": "text still overflows after shrinking: value value"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-20T12:00:00-05:00",
+    "status": "queued"
+  }
+}

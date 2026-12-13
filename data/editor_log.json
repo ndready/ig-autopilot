@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "$20 x 52 = $1,040 is correct, but 'a year in a just in case fund' reads like a calculator. Open on the belief: 'I'll figure it out' works until the car breaks.",
-      "Cut 'Open your bank app, name a savings account...'. It's step-by-step.",
-      "Cut 'Send this to the friend who always says...'. It's the bot closer and it's stacked with a second question.",
-      "Keep one number ($1,040) and show what it buys you, which is a boring Tuesday instead of a crisis."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "Line one packs a balance, a rate and an interest total. Open with the sentence people actually say: 'I'll pay it down later.'",
-      "Cut 'Say you pay $100 a month...'. It's a 'Say...' setup and a mini amortization lesson. The 46-month figure is also a rounded estimate (about 47 payments), so don't state it as exact.",
-      "'APR (yearly interest rate)' is jargon in the middle of a post. Ask 'Know your rate?' instead.",
-      "Cut 'Open your card app...' and 'Send this to...'. End on a short question."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "The math is correct ($47.63 x 52 = $2,477, $50 x 52 = $2,600, a $123 gap), but nine dollar amounts is a worksheet. Cut the yearly comparison.",
-      "The stake is small: $2.37 a week. The real point is that a number you remember is a number you keep. Say that.",
-      "Cut 'Open your bank app and round your transfer up...'. It's a step.",
-      "'What's your number?' is a good 3-word closer. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "'It's only $20.' is a strong, recognisable opener. Keep it.",
-      "Cut 'Say it happens 3 times a month: $60. That's $720 a year.' It's a 'Say...' setup and a chain of numbers. Make the point in words.",
-      "Cut 'Open your bank app and find your last only $20' and the 'Send this to...' line. A question post needs one ask, not three.",
-      "Finish on 'What was yours?', which is answerable in three words."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 5.7,
     "pass": false,
     "notes": [
@@ -3534,6 +3490,54 @@
       "Stakes: $80 vs $50 is a $30 gap, which is small and doesn't hit. Scale it with something the viewer cares about: 'Five people, $50 each is $250. That's the whole list, capped.' One number that feels like a real budget total beats a per-person saving.",
       "Beat 2 voiceover 'Five ten-dollar gifts for one person is fifty. Done.' is flat and the on-screen text '$50 total' repeats the visual. Add dry humour or the viewer's side: 'Fifty dollars. Your card is still speaking to you.' Also the versus note 'example, one gift' hedges on screen. Cut it and keep one clean label.",
       "Beat 3 is the idea (want, need, wear, read, do) but it flashes as a checklist with no payoff. Give each word a tiny example gift for sound-off viewers (Want: candle, Read: paperback). The rule is the save-worthy part, so make it the last beat's on-screen text instead of 'Pick one person. Write five words.', which is vague. Replace with 'Want. Need. Wear. Read. Do.' as the remember line."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Stakes are the weak spot. Nothing on screen says what a late rent costs. Add one number to the 'why' or 'big' slide, e.g. 'A late fee: $50' or 'Rent lands Monday, grace ends Saturday'. Replace the big '2' (Friday holidays) with that, because a count of holidays doesn't make anyone feel anything.",
+      "Slide 6 ('Example: a $3,000 paycheck' split) is off-idea. It is a budget breakdown in a post about the calendar, and it lists the $100 buffer as if it were spending. Cut it, or turn it into 'Rent $1,200 sent Dec 30, $100 buffer left in checking'. That keeps one idea and makes the $100 buffer matter.",
+      "The table slide repeats the checklist (Dec 30 send rent, buffer). The table's 'total: Buffer [+$100]' row is also odd. Merge them: keep the checklist as the save slide and turn the table into a dated 3-line 'screenshot this' calendar with no total, or drop it so the carousel has 8 slides.",
+      "Accuracy: 'Pay and rent can post a business day late' and 'Posts Monday' are stated flatly. Many employers pay early when payday lands on a holiday, so your pay may arrive Thursday instead of Monday. Soften the versus slide to 'Transfers started Friday usually post Monday' and add one line: 'Pay often lands a day early. Rent often lands a day late.' That also explains the hook's 'payday moves'.",
+      "'Ask about the grace period' is the only checklist item the reader can't act on. Rewrite it as 'Find your grace period in your lease' or 'Text your landlord: when does late start?'. Also add 'Jan 1' to the cover sub so a stranger knows which rent: 'Rent due Jan 1? Send it Dec 30.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy, caption: 'An example late fee of $50 costs more than the extra two days.' This compares a fee to days, and the days cost nothing. Rewrite: 'Two days early costs you nothing. A $50 late fee costs $50.' Also drop 'Examples, not advice.' from the CTA body. It reads like a legal tag. Let the example labels do that job.",
+      "Accuracy, versus slide: 'Regular Friday: Posts today' and 'Holiday Friday: Often Monday' overstate things. Many transfers don't post same-day even on a normal Friday. Soften to 'Regular Friday: usually next business day' vs 'Holiday week: can add a day or two'. Also 'Rent often lands a day late' on slide 2 is a loose claim. Say 'A transfer sent on a bank holiday waits for the next business day.'",
+      "Math slide ends flat. The highlighted last line, '= Rent on time, cushion intact', has no number. Use lines like '$1,300 in checking', '- $1,200 rent sent Dec 30', '= $100 buffer left'. The result then shows the $100 buffer instead of describing it.",
+      "Stakes and the big_number slide are weak. '$50' with 'Example late fee' is a trivial figure that is also hypothetical. Make the one number the thing the reader controls: '2 days' (send Dec 30, not Jan 1), or '$100 buffer'. If you keep $50, label it 'Typical late fee' only if you can stand behind it, and keep the line about checking the lease.",
+      "The table slide (slide 7) repeats the checklist and adds no new info, so the carousel has two near-identical save slides. Cut the table, or merge it into the checklist. Add 'Thu, Dec 24: pay may land early' to the calendar, since the pay-moves hook is never paid off visually. Also make 'Check your pay date' concrete: 'Pay on Dec 25? Expect Dec 24.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Slide 3 ('Send Dec 30, not Jan 1. That's your cushion') misses the real stake. Jan 1 is a bank holiday, so rent sent that day waits until Monday Jan 4. Change the big number to '3 days' with the label 'Rent sent Jan 1 lands Jan 4'. Put the Dec 30 advice on the next line. That gives the post a real reason to act.",
+      "The versus slide is vague ('Can add a day or two', 'Holidays wait their turn') and reads as filler. Make it a concrete date contrast: left 'Sent Fri Jan 1' / 'Lands Mon Jan 4', right 'Sent Wed Dec 30' / 'Lands Thu Dec 31'. Hedge it ('usually') and keep it to a few words.",
+      "Slides 6 (table) and 7 (checklist) repeat each other: Dec 24 pay, Dec 30 send rent, the $100 buffer. Cut the table, or give it new info, such as 'Pay due Jan 1? Expect Dec 31'. Right now only Dec 25 pay is covered, but both holidays move pay. Keep the checklist as the single save slide.",
+      "Caption: 'Two days early costs you nothing. A $50 late fee costs $50.' The line is circular, and the $50 fee is an invented figure that appears nowhere else in the deck. Replace it with 'Late fees are in your lease. Look up yours.' Or label it as an example: 'Say your lease charges $50 on day 2.' Keep to one number that matters, the $100 buffer.",
+      "Talkability is flat. The post is correct but nobody argues with it. Add a stance to the caption or the cta slide, for example 'Rent on the 1st is a bad idea in a Friday-holiday week.' Keep the 3-word question 'Rent due when?'. For shares, name the second friend as well: 'the one who pays rent on the 1st and on payday'."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Accuracy: the dates check out (Dec 25 and Jan 1 are Fridays, Dec 30 is Wednesday, Jan 4 is Monday). But 'Sent Wed Dec 30, lands Thu Dec 31' assumes next-day delivery, and a standard transfer can take 1-3 business days. Change the right-hand value to 'Lands by Dec 31 or Jan 4' or drop the claim. Better: 'Send Dec 28 to be safe', so the advice holds even if the transfer is slow.",
+      "Redundancy: slides 3 (big '3 days'), 4 (versus) and 6 (table row 'Sent Jan 1 / Mon Jan 4') all say the same thing. Cut the big_number slide, or turn it into the stakes slide (e.g. 'Late fee: $50' as a clearly labeled example). Remove the 'Sent Jan 1' row from the table.",
+      "Stakes are weak. The cost of paying late never shows up as a number, and the 'Look up your late fee' item doesn't make anyone feel it. The brief's angle was the grace period, which is missing. Add one example slide: 'Rent due Jan 1, 3-day grace period, lands Jan 4 = a $50 late fee' (label it an example). Then the checklist item becomes 'Check your grace period'.",
+      "Confusing lines: the CTA body 'Rent on the 1st? Bad idea this week.' and the caption 'Rent on the 1st is a bad idea in a Friday-holiday week' sound like paying rent on the 1st is the mistake. Write 'Rent due the 1st? Send it by Dec 30.' Also, the cover says 'bank isn't broken' while the brief's hook says 'payday moves'. Pick one story: the calendar shifts both pay and rent.",
+      "Talkability and shares: the CTA 'friend who pays rent on the 1st or payday' is clunky, and the caption ends with two send CTAs plus a question. Use one: 'Send this to the friend who pays rent on the 1st.' Keep the 3-word comment question ('Rent due when?'). Drop the 'Examples, not advice.' line from the CTA slide body and keep it in the caption only."
     ]
   }
 ]
