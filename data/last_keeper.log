@@ -50,3 +50,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 12.6s
+[autopilot] generate: 2026-12-19-0900-feel-behind-this-year-tick-what-you-did (reel, editor 6.5, hook #20 score 82, grade 0.8, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-19 gate failed (1): ['Slides [5] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Cover hook: "Your pay calendar is ==sneaky==." is vague, and "sneaky" doesn\'t tell a stranger who this is for or what the surprise is. Use the named scene plus the number: "Paid every two weeks? You get ==2 extra paychecks==." The reader sees themselves and gets the number with no math. That is also stronger than the alternate hook "Nobody tells you...", which leans on the "Nobody tells you" formula the playbook warns about.', 'Accuracy: slide 2 states "Your monthly budget counts 24 paychecks" as fact. It\'s only true if the reader budgets 2 checks a month. Rewrite it as "If you budget 2 checks a month, you\'re counting 24. Paid every two weeks, you get 26." Also soften "bonus checks" in the brief. Annual pay doesn\'t grow, so the $3,000 is only \'extra\' against a 24-check budget. Add one line on the math slide: "Same yearly pay. Just two months with 3 checks."']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.8) -> rewrite: ["Accuracy and clarity: the cover and caption say '2 extra paychecks' and '$3,000 a year on top', but slide 4 says 'Same yearly pay'. A tired reader can't tell whether this is free money. Fix: say it plainly once, e.g. 'It's not a raise. It's 2 months with a third check your 24-check budget never counted.' Keep 'bonus' wording out of the body, since the pay is the same.", "Hook: 'Paid every two weeks? You get ==2 extra paychecks==.' is fine, but 'extra' overpromises. Try 'Paid every two weeks? Two months have ==3 paychecks==.' That names the reader and gives one number without doing any math. Or open on the feeling: 'Broke before payday? Your budget skipped ==2 paychecks==.'"]
+[autopilot] llm[carousel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ['Cover sub: "Your budget is missing two." is vague after "Two months have 3 paychecks." The reader has to work out that two 3-check months means two missing checks. Use a feeling or tension line instead, e.g. "That\'s two free checks you never planned for." Or drop the sub, as the playbook suggests for covers.', 'Cover hook: it carries "two" and "3" and then the sub repeats "two". The first-second feeling is weak because "Paid every two weeks?" is a plain filter. Try a version that takes the reader\'s side and says "extra" outright: "Paid every two weeks? You get 2 extra checks a year." Also test the \'not your fault\' option from your own list: "You\'re not bad with money. Your budget skipped 2 paychecks."']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

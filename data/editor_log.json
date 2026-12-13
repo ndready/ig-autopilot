@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "'Payday's 5 days late and you've got $300.' is a good named scene. Add the feeling: late payday makes every bill feel like an emergency.",
-      "The $60, $100 and $180 breakdown is a worked example. Keep only $300 vs $340 as the A-vs-B contrast.",
-      "Cut 'That's $340, so you're $40 short.' The reader doesn't need the subtraction.",
-      "The 'which one do you push back first?' question is good. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Line 1 opens on a calculation. 'So why doesn't it feel like one?' is the real hook. Open on that feeling.",
-      "'Send it to the friend who got a raise...' is a banned Threads closer. End on a stance instead.",
-      "$90 and $1,080 are two numbers for one fact. Keep only $90.",
-      "Name the bridge to the carousel in one line, without a link."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "Line 1 '$400 a month on eating out is $4,800 a year.' opens on math. Lead with the belief-flip: cutting dinner out isn't the fix, trimming a quarter is.",
-      "Five dollar amounts is too many. Keep $400 and $1,200.",
-      "'Open your bank app, add up last month's restaurants...' is a step-by-step instruction. Cut it.",
-      "'Send this to the friend who says \"it's just dinner.\"' is a banned Threads closer. End on a stance or a short question."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "'Fun money doesn't ruin the plan. It costs 3 weeks.' is a strong belief-flip. Keep it.",
-      "The $60, $50, $10, $200 and 17 vs 20 weeks lines are a worked example. Cut them and keep one number.",
-      "'Send this to the friend who thinks fun money means failing.' is banned on Threads. End on a stance people can argue with.",
-      "Anchor the 3 weeks to a goal like $1,000 so it feels real."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 5.8,
     "pass": false,
     "notes": [
@@ -3527,6 +3483,54 @@
       "Structure: the checklist beat is the best idea in the reel, and the turn from it to a money fix feels abrupt. 'Behind? Not if you move $25 on payday' also contradicts beat 1, which gave permission to be behind. Rewrite the last line so it keeps the permission and adds a small step: 'Still behind? Fine. Move $25 on payday.' Then the final on-screen rule could be 'Move $25 on payday'.",
       "Stakes and shareability: $300 is a modest number and nothing names who to send this to. Don't inflate it. Add a send line in the caption instead: 'Send this to the friend who says she's failing at money.' The closing question 'How many ticks?' is fine, but make it answerable in 3 words and tie it to the visual: 'Did you tick all three?'",
       "Hook: 'You're allowed to be behind this year' is the strongest option. It takes the reader's side with no math and fits the 'not your fault' playbook test. Keep it, and make sure the brief's weaker 'read this' hook isn't used. To add a little boldness for replies, consider 'Behind isn't the same as failing.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Cover hook: \"Your pay calendar is ==sneaky==.\" is vague, and \"sneaky\" doesn't tell a stranger who this is for or what the surprise is. Use the named scene plus the number: \"Paid every two weeks? You get ==2 extra paychecks==.\" The reader sees themselves and gets the number with no math. That is also stronger than the alternate hook \"Nobody tells you...\", which leans on the \"Nobody tells you\" formula the playbook warns about.",
+      "Accuracy: slide 2 states \"Your monthly budget counts 24 paychecks\" as fact. It's only true if the reader budgets 2 checks a month. Rewrite it as \"If you budget 2 checks a month, you're counting 24. Paid every two weeks, you get 26.\" Also soften \"bonus checks\" in the brief. Annual pay doesn't grow, so the $3,000 is only 'extra' against a 24-check budget. Add one line on the math slide: \"Same yearly pay. Just two months with 3 checks.\"",
+      "Redundancy: the $3,000 gap is shown three times (big number, math slide, table), and the table adds nothing new. Cut the table or the big-number slide. Use the freed slot for the felt problem, for example a text slide: \"Month 3 of the year, a third check lands and it just disappears into the group chat dinner.\"",
+      "The split slide hands out $1,000 each to emergency fund, card/BNPL and treats. That drifts toward advice and away from the promise of a first $1,000. Make it one action: \"Put the first extra check ($1,500) toward your $1,000 emergency fund. Keep the rest guilt-free.\" Better still, tie it to the actual two 3-check months so it's something the reader does.",
+      "Talkability and the CTA: the cover and caption say \"not bad with money\" but nothing invites a reply. End the caption with a 3-word question: \"Which months are yours?\" Keep \"Send this to the friend who's paid every two weeks\", since it's specific. Don't pair it with a second ask on the same slide. The CTA body \"Examples, not advice.\" is a disclaimer and doesn't need to take the slot of a real prompt."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy and clarity: the cover and caption say '2 extra paychecks' and '$3,000 a year on top', but slide 4 says 'Same yearly pay'. A tired reader can't tell whether this is free money. Fix: say it plainly once, e.g. 'It's not a raise. It's 2 months with a third check your 24-check budget never counted.' Keep 'bonus' wording out of the body, since the pay is the same.",
+      "Hook: 'Paid every two weeks? You get ==2 extra paychecks==.' is fine, but 'extra' overpromises. Try 'Paid every two weeks? Two months have ==3 paychecks==.' That names the reader and gives one number without doing any math. Or open on the feeling: 'Broke before payday? Your budget skipped ==2 paychecks==.'",
+      "Stakes: the $3,000 yearly total appears only in the caption, and slide 5 shows $1,500. Put one big number on a slide, e.g. a big_number slide '$3,000 a year your 24-check budget never counted'. Then let the 'first $1,000' payoff follow from it.",
+      "Redundancy: the checklist and the table repeat the same $1,000 / $500 split that slide 5 already shows, so three slides carry one idea. Cut the table, or turn it into a calendar-style slide showing which two months have 3 checks, and add a line on how to find them ('check your pay dates on the calendar'). That is the actually useful part.",
+      "CTA and cover sub: 'Send this to the friend who's paid every two weeks' is generic. Name the person: 'Send this to the friend who's broke on the 20th.' The cover sub '26 checks a year, not the 24 you budget' is OK, but a tension line like 'your budget is missing two' would be punchier, or drop the sub. The caption's closing question is fine, but it also repeats the hook word for word."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Cover sub: \"Your budget is missing two.\" is vague after \"Two months have 3 paychecks.\" The reader has to work out that two 3-check months means two missing checks. Use a feeling or tension line instead, e.g. \"That's two free checks you never planned for.\" Or drop the sub, as the playbook suggests for covers.",
+      "Cover hook: it carries \"two\" and \"3\" and then the sub repeats \"two\". The first-second feeling is weak because \"Paid every two weeks?\" is a plain filter. Try a version that takes the reader's side and says \"extra\" outright: \"Paid every two weeks? You get 2 extra checks a year.\" Also test the 'not your fault' option from your own list: \"You're not bad with money. Your budget skipped 2 paychecks.\"",
+      "Slide 5 math lines: \"24 checks x $1,500 [+$36,000]\" uses odd bracket notation that reads like a glitch. Write \"24 checks x $1,500 = $36,000\", \"26 checks x $1,500 = $39,000\", \"$39,000 - $36,000 = $3,000\". Slide 4's big $3,000 and slide 5 also say the same thing back to back. Cut the \"Example: two $1,500 checks.\" duplicate, or merge them so the math is the payoff.",
+      "Slide 8 title \"Your 3-check months\" claims the dates are the reader's, but they are a made-up example starting Jan 8. Retitle it \"Example: 3-check months if you start Jan 8\" or \"Find yours like this\". Then the \"Your pay dates will differ\" disclaimer on the last slide isn't the only thing protecting accuracy. I checked these dates and they are correct for a Jan 8 start.",
+      "Caption and CTA: \"Send this to the friend who's broke on the 20th.\" doesn't match the idea, which is about extra checks, not being broke on the 20th. Use \"Send this to the friend who gets paid every other Friday.\" It's also missing the account line and a 3-word comment prompt. Add \"What day do you get paid?\" and \"Follow for one money page a day.\" Don't repeat the cover line verbatim in the caption."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Cover: \"Your budget skipped ==2 paychecks==.\" can read as \"I missed paychecks\", so line one isn't instant. Try \"Paid every two weeks? Your budget is missing 2 paychecks.\" It names the reader and the gap in one beat, and it keeps the permission angle without the vague \"not bad with money\" lead-in.",
+      "Accuracy and framing: the cover sub says \"Those checks are extra\" and the hook says \"bonus\", but slide 2 says \"Not a raise.\" Pick one story. Change the cover sub to \"Paid every two weeks? Two checks never made your budget.\" The honest version is \"uncounted\", not \"extra income\".",
+      "Slide 3 shows a bare \"$3,000 a year your budget never counted\" as if it applies to everyone. It only holds for $1,500 checks. Change the label to \"extra on $1,500 checks\" or \"on a $1,500 paycheck\". Also cut or soften the \"$30,000 in 10 years\" line. It's just 3,000 x 10 and adds a second number to the one that matters, so end on the $3,000.",
+      "Slide 2 says \"Two months a year, a third check lands.\" That's right for most years but not guaranteed, and it's only shown later in the table. Add \"most years\" or \"usually\" to the slide, so it matches the \"Your pay dates will differ\" caveat on the CTA slide.",
+      "Caption and CTA: it stacks a send CTA, a comment question and a follow line, so the reader has three jobs. Keep the send line, because it names who to send it to, and drop \"What day do you get paid?\" or move it to a pinned comment. For originality, swap the \"Send this to the friend who...\" template for a save CTA tied to the table, like \"Screenshot the table, then find your two 3-check months.\""
     ]
   }
 ]

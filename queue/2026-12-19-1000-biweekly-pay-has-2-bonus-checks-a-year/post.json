@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-19",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Biweekly pay has 2 bonus checks a year",
+  "angle": "Example: a $1,500 check, 26 a year vs 24 you budget for, so two extra checks of $3,000 can fund your first $1,000.",
+  "pillar": "paycheck_math",
+  "score": 78,
+  "hook_formula": 10,
+  "hook": "Paid every two weeks? Two months have ==3 paychecks==.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Paid every two weeks? Two months have ==3 paychecks==.",
+      "score": 86
+    },
+    {
+      "formula": "14 The Callout (feeling-first)",
+      "text": "Broke before payday? Your budget skipped ==2 paychecks==.",
+      "score": 84
+    },
+    {
+      "formula": "20 Permission / not your fault (feeling-first)",
+      "text": "You're not bad with money. Your ==budget== skipped 2 paychecks.",
+      "score": 80
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you some months have ==3 paychecks==.",
+      "score": 78
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Biweekly isn't twice a month. It's ==26== checks.",
+      "score": 66
+    }
+  ],
+  "caption": "Paid every two weeks? Two months have 3 paychecks.\nIt's not a raise. Your 24-check budget never counted two checks, and on $1,500 checks that's $3,000 a year.\nSend this to the friend who's broke on the 20th.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.6,
+    "hook_words": 9,
+    "numbers": 34,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Cover sub: \"Your budget is missing two.\" is vague after \"Two months have 3 paychecks.\" The reader has to work out that two 3-check months means two missing checks. Use a feeling or tension line instead, e.g. \"That's two free checks you never planned for.\" Or drop the sub, as the playbook suggests for covers.",
+      "Cover hook: it carries \"two\" and \"3\" and then the sub repeats \"two\". The first-second feeling is weak because \"Paid every two weeks?\" is a plain filter. Try a version that takes the reader's side and says \"extra\" outright: \"Paid every two weeks? You get 2 extra checks a year.\" Also test the 'not your fault' option from your own list: \"You're not bad with money. Your budget skipped 2 paychecks.\"",
+      "Slide 5 math lines: \"24 checks x $1,500 [+$36,000]\" uses odd bracket notation that reads like a glitch. Write \"24 checks x $1,500 = $36,000\", \"26 checks x $1,500 = $39,000\", \"$39,000 - $36,000 = $3,000\". Slide 4's big $3,000 and slide 5 also say the same thing back to back. Cut the \"Example: two $1,500 checks.\" duplicate, or merge them so the math is the payoff.",
+      "Slide 8 title \"Your 3-check months\" claims the dates are the reader's, but they are a made-up example starting Jan 8. Retitle it \"Example: 3-check months if you start Jan 8\" or \"Find yours like this\". Then the \"Your pay dates will differ\" disclaimer on the last slide isn't the only thing protecting accuracy. I checked these dates and they are correct for a Jan 8 start.",
+      "Caption and CTA: \"Send this to the friend who's broke on the 20th.\" doesn't match the idea, which is about extra checks, not being broke on the 20th. Use \"Send this to the friend who gets paid every other Friday.\" It's also missing the account line and a 3-word comment prompt. Add \"What day do you get paid?\" and \"Follow for one money page a day.\" Don't repeat the cover line verbatim in the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-19T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 95",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Paid every two weeks? Two months have ==3 paychecks==.",
+      "sub": "Your budget is missing two.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why it matters",
+      "title": "Two months a year, a third check lands.",
+      "body": "It's not a raise. Your 24-check budget never counted it."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "you budget",
+        "value": "24 checks",
+        "note": "2 a month, every month"
+      },
+      "right": {
+        "label": "you get",
+        "value": "26 checks",
+        "note": "paid every two weeks"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$3,000",
+      "title": "a year your 24-check budget never counted",
+      "body": "Example: two $1,500 checks."
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "Where the $3,000 comes from",
+      "math": [
+        "24 checks x $1,500 [+$36,000]",
+        "26 checks x $1,500 [+$39,000]",
+        "= $3,000 your budget missed"
+      ]
+    },
+    {
+      "template": "split",
+      "title": "Where the ==$3,000== could go",
+      "items": [
+        [
+          "Emergency fund",
+          "$1,000"
+        ],
+        [
+          "Guilt-free treat",
+          "$500"
+        ],
+        [
+          "Bills or next goal",
+          "$1,500"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Before payday",
+      "items": [
+        "Check pay dates on a calendar",
+        "Find the two 3-check months",
+        "Budget on 2 checks a month",
+        "Send the third to savings"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your 3-check months",
+      "rows": [
+        [
+          "Start",
+          "Jan 8"
+        ],
+        [
+          "3 checks",
+          "Apr 2, 16, 30"
+        ],
+        [
+          "3 checks",
+          "Oct 1, 15, 29"
+        ]
+      ],
+      "total": [
+        "Checks a year",
+        "26"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's broke on the 20th.",
+      "body": "Your pay dates will differ. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel for onepage.habits about biweekly pay. If you're paid every two weeks you get 26 paychecks a year, but a budget built on 2 checks a month counts only 24. Using $1,500 checks as an example, that's $3,000 a year the budget never counted: $36,000 budgeted versus $39,000 paid. A split shows the $3,000 could be $1,000 for an emergency fund, $500 for a guilt-free treat and $1,500 for bills or the next goal. A checklist says to check pay dates on a calendar, find the two 3-check months, budget on 2 checks a month and send the third check to savings. A table shows an example calendar with first payday Jan 8: three checks in April (2, 16, 30) and October (1, 15, 29), 26 checks in the year.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-19T12:00:00-05:00",
+    "status": "queued"
+  }
+}
