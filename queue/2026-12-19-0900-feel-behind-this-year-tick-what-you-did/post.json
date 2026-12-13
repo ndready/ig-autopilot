@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-19",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Feel behind this year? Tick what you did do",
+  "angle": "A quiet checklist (paid rent on time, skipped one impulse buy, still here) ending on one real number, $25 x 12 = $300.",
+  "pillar": "guilt_free",
+  "score": 77,
+  "hook_formula": 20,
+  "hook": "You're allowed to ==not== be ahead this year.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to ==not== be ahead this year.",
+      "score": 82
+    },
+    {
+      "formula": 14,
+      "text": "If you feel behind this year, ==read this==.",
+      "score": 70
+    },
+    {
+      "formula": 22,
+      "text": "Feeling behind isn't a ==money== problem.",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"I'm behind on everything.\" ==Count== this first.",
+      "score": 63
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==behind== is mostly a feeling.",
+      "score": 60
+    }
+  ],
+  "caption": "You're allowed to not be ahead this year.\nRent paid. Still here. That counts. And one skipped $25 impulse buy a month adds up to $300, nearly a third of your first $1,000.\nWhich tick is yours?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Stakes: $300 is the weakest number in the reel, and the closing bars slide shrinks it further against $1,000. Lead with the feeling and keep one number. Either add a sharper contrast, for example 'A $25 transfer a month is $300 by next December', or drop the $1,000 bars so the payoff is one big number, not two.",
+      "Beat 4 repeats beat 3. The bars slide ($0 / $300 / $1,000) adds a third number and restates the math, so the reel ends on a chart instead of the rule. Swap it for a simple 'Set a $25 transfer for payday' text card, or make the bars one clear before/after, so the last beat is the single action.",
+      "Beat 4 voice line, 'Not ahead, not behind. Set a $25 transfer for payday.', is flat. The 'not ahead, not behind' line adds no meaning. Try 'Skip one impulse buy a month. Move the $25 on payday.'. That ties it back to the checklist, so the action isn't a new idea.",
+      "Talkability: the hook is kind but bland, and nobody will argue with it. Add a dry, relatable line to the checklist, e.g. 'Did not rage-quit your budget' or 'Answered the group chat dinner with a no', so people comment 'this is me'. The caption question 'Which tick is yours?' is fine, but it needs a 3-word variant like 'Your tick?' and a send target such as 'Send to the friend who says she's behind'.",
+      "Hook: it opens with permission and a feeling, which fits the playbook. But the on-screen text '==not==' stresses the wrong word. Highlight 'ahead' or 'behind' so the thumb catches the feeling in the first second. Also confirm this is not the third 'not your fault' opener in a row, since the brief's draft hook formula 14 'read this' was dropped, which is right.",
+      "Caption: 'nearly a third of your first $1,000' is accurate ($300 is 30%), but it adds a second number to a reel built on one. Cut it, or move it to a caption-only line, so the reel's one number stays $300. 'Still here' as a tick is also a little vague for specificity. Use a concrete scene, such as 'Paid the card on time'."
+    ]
+  },
+  "scheduled_at": "2026-12-19T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 94",
+  "beats": [
+    {
+      "line": "You're allowed to not be ahead this year.",
+      "text": "You're allowed to ==not== be ahead this year.",
+      "label": "for you",
+      "cta": false
+    },
+    {
+      "line": "Rent paid. Still here. That counts.",
+      "text": "Rent paid. Still here. That counts.",
+      "label": "the quiet wins",
+      "visual": {
+        "type": "checklist",
+        "title": "Tick what you did",
+        "items": [
+          "Rent paid",
+          "Skipped one impulse buy",
+          "Still here"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Skip one $25 impulse buy a month. That's $300.",
+      "text": "$25 x 12 = ==$300==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$300",
+        "label": "a year from ==$25== skipped monthly"
+      },
+      "cta": false
+    },
+    {
+      "line": "Not ahead, not behind. Set a $25 transfer for payday.",
+      "text": "Set a ==$25== transfer for payday",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Toward your first ==$1,000==",
+        "items": [
+          [
+            "Today",
+            "$0"
+          ],
+          [
+            "12 months of $25",
+            "$300"
+          ],
+          [
+            "First $1,000",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "You're allowed to not be ahead",
+  "cover_sub": "tick what you did",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.56
+  }
+}
