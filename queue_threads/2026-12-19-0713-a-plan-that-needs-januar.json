@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "time": "07:13",
+  "scheduled_at": "2026-12-19T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a plan that needs january-you to be a different person isn't a plan.\n\nautomate $25 on payday while you're still you.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Line 1 is strong: it names the january-you feeling and takes the reader's side. Keep it.",
+      "'set it up now' doesn't say what to set up. Name the thing: 'automate $25 on payday while you're still you.'",
+      "There's no number, so the stakes are invisible. One small $ figure makes it concrete."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-19-0713-a-plan-that-needs-januar.jpg",
+  "card": "A plan that needs a new you isn't a ==plan==."
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "time": "07:43",
+  "scheduled_at": "2026-12-19T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "everybody budgets the car payment. nobody budgets the yearly stuff.\n\nwhat ambushed you last: insurance, gifts, or the vet?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 56,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "The 'nobody budgets the ___' frame is good, but the blank has no scene. Name the usual suspects (insurance, gifts, the vet) so people have something to answer.",
+      "'what got you?' is vague. Ask something answerable in 3 words.",
+      "No number, so nothing is at stake. That's fine for a question, but the question must be easy to answer in a reply."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

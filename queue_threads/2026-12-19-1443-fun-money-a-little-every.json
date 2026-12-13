@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-19",
+  "time": "14:43",
+  "scheduled_at": "2026-12-19T14:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "fun money: a little every week, or a chunk once a month?\n\nthe weekly one survives a bad week better. argue with me.",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "A little every week",
+    "A chunk once a month"
+  ],
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy: '$15 every week' vs '$60 once a month' isn't 'same money'. $15 x 52 is $780 and $60 x 12 is $720. Drop the claim and the dollar amounts.",
+      "Poll options with dollar figures invite math. Make the options about the behavior instead.",
+      "'one survives a bad week better' is the stance. Make it explicit so people argue with it."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-19-1443-fun-money-a-little-every.jpg",
+  "card": "$15 a week vs $60 a month: ==same== money"
+}

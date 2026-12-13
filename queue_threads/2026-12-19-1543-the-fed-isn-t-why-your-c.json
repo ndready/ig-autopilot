@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "time": "15:43",
+  "scheduled_at": "2026-12-19T15:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "the fed isn't why your card hurts.\n\nyour own rate is. 20% on a two-grand balance is $400 a year.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'the fed hike' is a news hook that needs context. Name the thing they feel: 'your card hurts.'",
+      "Four numbers in two lines ($5, two-grand, 20%, $400) is a calculation chain. Keep one clear gap.",
+      "The $5 figure adds nothing once you have $400. Cut it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-19-1543-the-fed-isn-t-why-your-c.jpg",
+  "card": "Fed hike: [-$5]. Your card's ==rate==: [-$400]."
+}

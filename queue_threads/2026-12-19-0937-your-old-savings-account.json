@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "time": "09:37",
+  "scheduled_at": "2026-12-19T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your old savings account might be paying you ten times less than it could.\n\nnobody told you to check.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Lint: 3 dollar amounts. Cut the $1,000 / $4 / $40 chain; it's a worked example, which Threads doesn't want.",
+      "Line 1 'same $1,000, one year.' needs math to land. Start with the feeling: your old account may be underpaying you.",
+      "'a lot of' and 'some' are vague. Replace with one clear gap: 'ten times less'."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-19-0937-your-old-savings-account.jpg",
+  "card": "Same $1,000 for a year: [+$4] or [+$40]"
+}

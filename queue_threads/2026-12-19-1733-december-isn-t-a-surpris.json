@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "time": "17:33",
+  "scheduled_at": "2026-12-19T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "december isn't a surprise. it's been on the calendar since last december.\n\nyour plan never had a line for it. $50 a month is one.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'the december surprise has been on the calendar since last december' is a good belief-flip. Make it cleaner: 'december isn't a surprise.'",
+      "'a line for it' is a nice idea but there's no number. Add one: '$50 a month'.",
+      "The post names the problem but gives no fix. One small number turns it into a plan."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-19-1733-december-isn-t-a-surpris.jpg",
+  "card": "December isn't a surprise. It's a ==missing line==."
+}

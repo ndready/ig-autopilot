@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "time": "12:13",
+  "scheduled_at": "2026-12-19T12:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'spend $15 more for free shipping' is a polite way to overspend.\n\nthe shipping was $6.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 68,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Lint: 3 dollar amounts. $15 appears twice. Keep $15 vs $6 as the A-vs-B contrast and drop the repeat.",
+      "'a very polite way to spend $15' is a great voice. Keep the dry joke.",
+      "The $6 shipping is an invented example. Fine as a clear example, but make 'free shipping' threshold wording match: 'spend $15 more'."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-19-1213-spend-15-more-for-free-s.jpg",
+  "card": "Spend $15 to dodge $6 shipping. ==Free== it isn't."
+}

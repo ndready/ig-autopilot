@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "time": "10:53",
+  "scheduled_at": "2026-12-19T10:53:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "be honest: is your money system in your head, or does it run without you?\n\nhead or autopilot?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "'rate your money system 1-10' is a generic engagement prompt. Open with the honest feeling instead: 'be honest: is it in your head?'",
+      "A 1-10 scale is bland and needs two explained endpoints. Ask a two-option question people answer in 3 words.",
+      "The 'in my head' vs 'runs without me' contrast is good. Keep it as the two options."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

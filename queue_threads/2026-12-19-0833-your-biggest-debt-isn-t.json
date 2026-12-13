@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "time": "08:33",
+  "scheduled_at": "2026-12-19T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your biggest debt isn't your most expensive one.\n\nthat 24% card is quietly outgrowing the loan you actually worry about.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Line 1 is abstract. 'biggest vs most expensive' takes a second to parse. Lead with the fear: 'the scariest debt isn't the biggest one.'",
+      "'a card at 24% can outrun a bigger loan at 5%' is two numbers as A-vs-B, which is allowed, but 'outrun' is fuzzy. Say 'outgrows'.",
+      "It reads like a lesson, not a person's view. Take a side."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-19-0833-your-biggest-debt-isn-t.jpg",
+  "card": "The scariest debt isn't the ==costliest== one."
+}
