@@ -86,7 +86,7 @@
     ]
   },
   "scheduled_at": "2026-12-20T12:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -196,5 +196,6 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-20T14:00:00-05:00",
     "status": "queued"
-  }
+  },
+  "cancelled_reason": "replaced (gate: Include at least one worked calculation with real example numbers (2+ numbers).; Reads machine-written (humanizer 64/100)"
 }
