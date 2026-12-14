@@ -19,3 +19,22 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-20-1000-christmas-and-new-year-s-land-on-fridays-r1 (carousel, editor 6.8, hook #Not-your-fault flip (feeling first) score 88, grade 3.5, gate pass)
+[autopilot] keeper: replaced 2026-12-20-1000-christmas-and-new-year-s-land-on-fridays (design lint error) -> 2026-12-20-1000-christmas-and-new-year-s-land-on-fridays-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-20 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 59/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-20 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 59/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 4 repeats beat 3. Both end on $288, and the receipt total already showed it, so the 'twist' isn't a twist. Make beat 3 the turn: '$288 a year is $24 a month you never notice leaving.' Show it as a versus, '$6 a tank' next to '$24 a month', and don't repeat the big count.", "Nothing for the viewer to do today. 'Plan for the two hundred eighty-eight' is vague. End with one action: 'Set a $24 transfer for payday.' Use the same $24 from the receipt so the numbers stay consistent."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Hook: 'Your same tank of gas can cost ==$6== more.' The 'can' hedges it. The brief had 'costs $6 more', which is firmer. Use 'Your same tank of gas costs $6 more.' and keep the 'example numbers' label on the receipt.", "Beat 3 repeats beat 2. The receipt already shows $24 a month, then the versus card ('$6 vs $24') says it again. Use that beat for the one surprise instead: 'Four tanks a month. $288 a year. For the same gas.' Put the yearly number in the versus (e.g. 'per tank $6' vs 'per year $288')."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beat 2 voice line 'Nobody budgets for gas creeping up.' is a stock phrase and the weakest line in the reel. Replace it with a scene: 'You fill up four times a month. That's $24 you never planned for.' On-screen text should then be '4 fill-ups = ==$24==' instead of 'gas creep', which is abstract jargon.", "Beat 3 is labelled 'the twist' but only repeats the same numbers ($6 then $288). The versus card's note 'same gas, same tank' adds nothing. Make the surprise something the viewer recognises: '$288 a year. That's a flight home.' Or '$288 is your whole phone bill for 4 months.' (pick one comparison that's true for a $70 bill). Keep to one number on screen."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[0;93m2026-12-14 05:13:11.986846428 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 12.2s

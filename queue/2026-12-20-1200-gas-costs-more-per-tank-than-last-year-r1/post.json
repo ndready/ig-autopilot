@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-20",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "countup",
+  "hook_formula": "named scene + one number",
+  "topic": "Gas costs more per tank than last year",
+  "angle": "About $0.50 more a gallon on a 12-gallon fill-up is $6 a time, and four fill-ups a month over a year is $288. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).; Reads machine-written (humanizer 64/100)",
+  "hook": "Your same tank of gas costs ==$6== more.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "named scene + one number",
+      "text": "Your same tank of gas costs ==$6== more.",
+      "score": 88
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Gas is the bill ==nobody== puts in a budget.",
+      "score": 72
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "It's not the latte. It's the ==gas==.",
+      "score": 68
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you fill up weekly, ==watch this==.",
+      "score": 62
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone who ==dreads== the pump.",
+      "score": 58
+    }
+  ],
+  "caption": "Your same tank of gas costs $6 more.\nGas is the bill nobody puts in a budget. About 50 cents more a gallon on a 12-gallon fill-up is $6, four fill-ups is $24 a month, and $288 a year, about four $70 phone bills. (Example numbers, check your own pump.)\nSend this to the friend who says they don't know where their money goes.\nHow often do you fill up? Weekly or twice a month?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 64,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers).",
+      "Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."
+    ]
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 never shows where the $6 comes from, and the gate asked for a worked calculation. Add a visual to beat 1, such as a versus of '$3.50 a gallon' and '$4.00 a gallon' with '12 gallons' underneath. Or put '50¢ x 12 gal = $6' on the receipt as its first line. The viewer should see the math, not take $6 on trust.",
+      "Beat 3's on-screen text 'It's only $6 a tank' is the myth, but it sits on the beat's headline, so the screen reads as if the reel is saying it. Change the text to 'A year of it: $288' and keep the myth only inside the flip visual. The twist line 'About four phone bills' is also invented on screen. Either show '$70 phone bill' in the visual or cut it. $288 is the stronger number alone.",
+      "The last beat doesn't loop back to the hook. The line says 'six more' but the visual says '$24 a month', so the eye lands on a different number. Pick one. Suggested line: 'Same tank. Same $6. Now it's in the plan.' Put '$6 x 4 = $24 on payday' on screen. That keeps the hook idea and still gives one action.",
+      "'Budgeted for it: $0' on the receipt is an assumption about the viewer, and 'weekly' fill-ups is a guess. Change it to 'Planned for it?' with 'Nope' and mark the 4 fill-ups as 'if you fill up weekly'. Also say '50¢ more a gallon (example)' on screen. Right now the reel states it as fact and only the caption admits it's an example.",
+      "The caption has two asks, a send CTA and a question, and the first line repeats the hook word for word. Drop the repeated line and keep one ask. Name the person more sharply: 'Send this to the friend who says gas is just $6.' That also pays off the myth beat. Keep the 3-word question ('Weekly or twice a month?') only if you cut the send line."
+    ]
+  },
+  "scheduled_at": "2026-12-20T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 102",
+  "beats": [
+    {
+      "line": "Your same tank of gas costs six dollars more.",
+      "text": "Your same tank of gas costs ==$6== more.",
+      "label": "your tank",
+      "cta": false
+    },
+    {
+      "line": "Four fill-ups a month is twenty-four dollars you never planned for.",
+      "text": "4 fill-ups = ==$24==",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "4 fill-ups = ==$24==",
+        "items": [
+          [
+            "Extra per fill-up",
+            "[-$6]"
+          ],
+          [
+            "Fill-ups a month (weekly)",
+            "4"
+          ],
+          [
+            "Budgeted for it",
+            "$0"
+          ]
+        ],
+        "total": [
+          "Surprise a month",
+          "[-$24]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Two hundred eighty-eight a year. About four phone bills.",
+      "text": "It's only ==$6== a tank",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "It's only $6 a tank",
+        "fact": "$288 a year. About four phone bills.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Same tank. Still six more. Just no surprise.",
+      "text": "Your tank: ==$6== more",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$24",
+        "label": "a month. Move it on ==payday=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your same tank of gas costs ==$6== more.",
+  "cover_sub": "nobody budgets for this",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.155
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-20T14:00:00-05:00",
+    "status": "queued"
+  }
+}
