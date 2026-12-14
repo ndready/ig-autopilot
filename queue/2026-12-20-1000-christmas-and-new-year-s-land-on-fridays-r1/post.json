@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-20",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "checklist",
+  "hook_formula": "Not-your-fault flip (feeling first)",
+  "topic": "Christmas and New Year's land on Fridays, so check when pay and rent settle",
+  "angle": "Nothing is wrong with your bank, it's the calendar: send rent by Dec 30, check the grace period, keep a $100 buffer. (rewrite: previous version was weak: design lint error)",
+  "hook": "Your bank isn't broken. The ==calendar== is.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Not-your-fault flip (feeling first)",
+      "text": "Your bank isn't broken. The ==calendar== is.",
+      "score": 88
+    },
+    {
+      "formula": "Permission (feeling first)",
+      "text": "You're not forgetful. The ==holiday== moved your payday.",
+      "score": 78
+    },
+    {
+      "formula": "Identity call-out (feeling first)",
+      "text": "If you pay rent by transfer, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "The Deadline",
+      "text": "Send rent by ==Dec 30== or it may land late.",
+      "score": 76
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your Dec 31 rent transfer may land ==Jan 4==.",
+      "score": 74
+    }
+  ],
+  "caption": "Your bank isn't broken. The calendar is.\nChristmas and New Year's both land on Fridays, so rent sent Dec 31 may not land until Jan 4. Send by Dec 30 and keep a $100 buffer.\nSend this to whoever pays rent on the 1st.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 95,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.5,
+    "hook_words": 7,
+    "numbers": 21,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your bank isn't broken' answers a worry the reader may not have. Name the scene they own: 'Rent due Jan 1? Your bank is closed that day.' or 'Your Dec 31 rent payment may land Jan 4.' The second is the sharper contradiction. Keep the feeling first and put one date in it.",
+      "Stakes: the $50 late fee is the only felt number, and it's invented. Label it 'Example late fee' on the slide, not only in the body, or swap in the real consequence: 'Rent lands Jan 4 instead of Jan 1 = 3 days late.' Pick one number and say it once.",
+      "Slide 2 body, 'Both holidays land on Fridays. Paid Dec 25 or Jan 1? Ask HR about early pay.', carries two ideas (why banks are closed, and pay timing). Cut it to 'Dec 25 and Jan 1 are both Fridays. Banks close. Rent is still due.' Keep the HR question for the checklist only.",
+      "Slides 6 and 7 repeat each other. The table restates 'Dec 30 plus $100 buffer', and the buffer has no stated purpose. Change the checklist item to 'Keep $100 spare in case a payment is slow' and make slide 7 the one save slide. Or drop the table and put a calendar-style versus up front. Also check the template names (step, big, versus, table). They don't match the design skill's layout list (steps, big_number, compare, math, checklist), and that mismatch could be the earlier design lint error.",
+      "Slide 5 mixes a question, a 'Some do. Some don't.' body and a three-line math block, and the last line '= 3 days late, minus grace' is clumsy. Use the math layout: 'Due Jan 1', 'Lands Jan 4', '= 3 days late', with a one-line body: 'Grace period: check your lease.' Add a bolder, replyable stance to the caption, such as 'A holiday is not a late fee excuse.' The CTA already names who to send it to, which is good."
+    ]
+  },
+  "scheduled_at": "2026-12-20T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 101",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your bank isn't broken. The ==calendar== is.",
+      "sub": "A holiday Friday can slow your rent.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Banks take the ==holiday== off. Rent doesn't.",
+      "body": "Both holidays land on Fridays. Paid Dec 25 or Jan 1? Ask HR about early pay.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$50",
+      "title": "Example late fee if rent lands ==Jan 4==",
+      "body": "Rent sent Dec 31 may land Mon, Jan 4. Fees vary."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "sent Dec 30",
+        "value": "On time",
+        "note": "Money moves before the holiday"
+      },
+      "right": {
+        "label": "sent Dec 31",
+        "value": "Jan 4",
+        "note": "Banks may wait until Monday"
+      }
+    },
+    {
+      "template": "step",
+      "label": "grace period",
+      "title": "Does your ==lease== give grace days?",
+      "body": "Some do. Some don't.",
+      "math": [
+        "Due Jan 1",
+        "Lands Jan 4",
+        "= 3 days late, minus grace"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this before ==Dec 30==",
+      "items": [
+        "Send rent by Dec 30",
+        "Read your lease's grace period",
+        "Keep a $100 buffer",
+        "Ask HR when pay lands"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Send by ==Dec 30==: holiday Friday plan (example)",
+      "rows": [
+        [
+          "Rent",
+          "$1,200"
+        ],
+        [
+          "Buffer",
+          "$100"
+        ]
+      ],
+      "total": [
+        "Have ready",
+        "$1,300"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever pays rent on the 1st",
+      "body": "Screenshot slide 7."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about holiday Fridays and rent. It shows an example $50 late fee if rent lands Jan 4, compares rent sent Dec 30 (on time) with rent sent Dec 31 (may land Jan 4), asks you to check your lease's grace period, and gives a checklist: send rent by Dec 30, read your lease's grace period, keep a $100 buffer, ask HR when pay lands. The last table shows $1,200 rent plus a $100 buffer, so $1,300 ready.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-20T12:00:00-05:00",
+    "status": "queued"
+  }
+}
