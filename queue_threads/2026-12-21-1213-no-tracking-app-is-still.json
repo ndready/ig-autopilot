@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-21",
+  "time": "12:13",
+  "scheduled_at": "2026-12-21T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "no tracking app is still a plan.\n\nbills on autopay, $25 to savings on payday, the rest is yours to spend. rate it 1-10. what's missing?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Lint: line one is an instruction, not a feeling or a belief. Lead with a take people can agree with.",
+      "'rate this plan 1-10' reads as a worksheet. Open with 'no tracking app is still a plan.'",
+      "$25 and $40 a week are two unrelated numbers. Keep only the $25."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

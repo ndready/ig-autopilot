@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "time": "14:43",
+  "scheduled_at": "2026-12-21T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "the january card-bill dread is a december problem.\n\ngifts feel like $879 in one month. across a year, they're about $17 a week.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 62,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "The dread line is a good feeling opener. Keep it.",
+      "There are 3 numbers ($879, 52, $17) and the reader does the division. Show only the A-vs-B contrast.",
+      "'next year's $879' reads like the reader's real total. Phrase it as an example."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-21-1443-the-january-card-bill-dr.jpg",
+  "card": "$879 of gifts is just ==$17== a week."
+}

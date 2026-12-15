@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-21",
+  "time": "08:33",
+  "scheduled_at": "2026-12-21T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your savings account is quietly losing an argument with your credit card.\n\non $1,000, savings earns about $40 a year. the card charges about $200.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'pull in opposite directions' is abstract. Open with a feeling or a vivid image instead.",
+      "There are 3 numbers ($1,000, $40, $198) and the reader has to do math. Use only the $40 vs $200 contrast.",
+      "'$40 earns' and '$198 costs' imply rates (about 4% and 20%) that aren't stated. Say 'about' and round to $200 so it reads as an example."
+    ],
+    "lint": [
+      "3 dollar amounts; keep one (two only as an A-vs-B contrast). No worked examples on Threads."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-21-0833-your-savings-account-is.jpg",
+  "card": "A thousand saved: [+$40]. A thousand owed: [-$198]."
+}

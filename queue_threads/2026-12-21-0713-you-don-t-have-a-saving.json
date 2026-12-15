@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "time": "07:13",
+  "scheduled_at": "2026-12-21T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you don't have a saving problem. you have an order problem.\n\nsavings goes last, so it gets 'whatever's left.' that's usually $0. move it to payday and it gets $25.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "The belief-flip opener is strong. Keep line one as it is.",
+      "'whatever's left is usually zero' has no number. Make it '$0' and set it against a real payday amount.",
+      "'Pay yourself first' is a familiar idea. The contrast between '$0 left over' and '$25 on payday' gives it a fresh, concrete angle."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-21-0713-you-don-t-have-a-saving.jpg",
+  "card": "You don't have a saving problem. You have an ==order== problem."
+}

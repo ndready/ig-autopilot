@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "time": "21:07",
+  "scheduled_at": "2026-12-21T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you don't need a big emergency fund to feel safer.\n\n$1,000 won't cover a layoff. it does cover the car repair without touching a card.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'a thin cushion still beats no cushion' is correct but bland. Make it a feeling, such as feeling safer.",
+      "'cover a bad month' is vague. Name a scene, such as the car repair or the vet bill.",
+      "Keep one number ($1,000) and the honest caveat about layoffs."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-21-2107-you-don-t-need-a-big-eme.jpg",
+  "card": "A thin cushion beats ==no cushion==."
+}

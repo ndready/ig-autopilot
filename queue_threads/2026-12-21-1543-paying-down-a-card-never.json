@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-21",
+  "time": "15:43",
+  "scheduled_at": "2026-12-21T15:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "paying down a card never feels like saving. it kind of is.\n\nwith an extra $100 this month, card or cushion?",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 55,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "'my extra money right now goes to ___' is a weak fill-in-the-blank, and the 'my' is odd for the brand voice.",
+      "'card or cushion?' is the real hook. Put it near the top with a stake.",
+      "'paying a card down is saving too' is close to advice. Soften it with 'kind of'."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

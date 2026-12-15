@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-21",
+  "time": "10:53",
+  "scheduled_at": "2026-12-21T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "pay in 4 is a loan that doesn't feel like one.\n\nthat's why it works on us. you're allowed to disagree. which is it?",
+  "topic_tag": "Debt",
+  "poll": [
+    "it's a loan",
+    "it's a payment plan"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "It takes a side on BNPL, which is a real pain point. Good bait for replies.",
+      "'is a loan' is stated as fact, but pay in 4 is often interest-free. Say it's a loan that doesn't feel like one so it's defensible.",
+      "'you're allowed to disagree' is fine, but it needs a reason. Add why it works on us."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-21-1053-pay-in-4-is-a-loan-that.jpg",
+  "card": "Pay in 4: ==loan== or payment plan?"
+}

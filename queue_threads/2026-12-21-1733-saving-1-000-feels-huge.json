@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "time": "17:33",
+  "scheduled_at": "2026-12-21T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "saving $1,000 feels huge until it's $50 a week.\n\nthe hard part is the first transfer, not the math.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Quoting the line ('saving $1,000 is huge' is a feeling) is clumsy. Say the feeling directly.",
+      "$1,000, $50 and 20 weeks make three numbers and a calculation. Use the $1,000 vs $50 contrast only.",
+      "The math is correct ($50 x 20 = $1,000), but you don't need to show it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-21-1733-saving-1-000-feels-huge.jpg",
+  "card": "Myth: $1,000 is huge. Math: ==$50== a week."
+}

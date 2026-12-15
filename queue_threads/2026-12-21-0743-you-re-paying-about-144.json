@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-21",
+  "time": "07:43",
+  "scheduled_at": "2026-12-21T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "you're paying about $144 a year for something you haven't opened since october.\n\nwhat is it? no judgment.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "The scene is relatable ('haven't opened since october'), but there's no number, so nothing is at stake.",
+      "Add one yearly figure, such as $144 a year, so the unused subscription feels costly.",
+      "'___' with 'no judgment. everybody has one.' reads as a template. Ask a direct question that can be answered in 3 words."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

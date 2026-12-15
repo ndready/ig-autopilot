@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "time": "13:37",
+  "scheduled_at": "2026-12-21T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a budget you have to check every day isn't a system. it's a second job.\n\nyou already have one of those. a $25 autopay on payday doesn't need you.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "'it's a second job' is a good line with dry humour. Keep line one.",
+      "'you already have one of those' lands, but there's no number or concrete example.",
+      "Add a payoff the reader can picture, such as a $25 autopay that doesn't need them."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-21-1337-a-budget-you-have-to-che.jpg",
+  "card": "A budget you check daily is a ==second job==."
+}
