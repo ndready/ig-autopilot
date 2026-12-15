@@ -45,3 +45,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 15.7s
+[autopilot] generate: 2026-12-21-0900-how-many-weeks-a-first-1-000-actually-co (reel, editor 6.2, hook #20 score 82, grade 0.8, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-21 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ['The same $879 / $1,646 split appears four times: the big_number slide, the split slide, the math slide and the table. Cut the math slide, or merge big_number and split into one. Cut the table too, or make it the only place the full math appears. Six slides with one new thing each will hold a thumb better than nine that repeat.', "Timing: it posts Dec 21, when most of this money is already spent. Checklist items like 'Pick one trip, not two' and 'Set the decor limit first' read like planning advice for next year. Reframe them as 'Before you book anything else this month' or 'Next December, set the cap in November'. The last slide could then carry one action to take today, e.g. 'Write down your travel + hosting number tonight'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 7.1) -> rewrite: ["Timing problem: this posts Dec 21, when most travel and hosting is already booked. 'Before you book anything else this month' and 'trim 25%' will feel too late. Change the checklist title to 'This week, before the last bills land' and make the items about what's still flexible: hosting food, decor, the extra trip. Keep the November cap as the main fix.", "Slides 4 and 6 repeat the same numbers, and the table has only 2 rows, so it reads as filler. Swap the table for a math slide: '$2,525 average December', '- $879 gifts', '= $1,646 everything else'. Put it right after the 65% big number, so the proof comes before the 'if you trimmed it' versus."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.6 (best 7.1) -> rewrite: ["Timing problem: this posts Dec 21, when most travel and hosting is already booked. 'Before you book anything else this month' and 'trim 25%' will feel too late. Change the checklist title to 'This week, before the last bills land' and make the items about what's still flexible: hosting food, decor, the extra trip. Keep the November cap as the main fix.", "Slides 4 and 6 repeat the same numbers, and the table has only 2 rows, so it reads as filler. Swap the table for a math slide: '$2,525 average December', '- $879 gifts', '= $1,646 everything else'. Put it right after the 65% big number, so the proof comes before the 'if you trimmed it' versus."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok

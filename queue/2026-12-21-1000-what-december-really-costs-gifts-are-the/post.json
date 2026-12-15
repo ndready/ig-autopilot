@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-21",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "What December really costs: gifts are the small part",
+  "angle": "Example from NerdWallet 2026: $2,525 average total minus $879 gifts leaves $1,646 (65%) on travel, hosting and decor; trim that part 25% to keep about $411.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": "Permission / not your fault",
+  "hook": "It's not the ==gifts== that wrecked your December.",
+  "style": "myth",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Permission / not your fault",
+      "text": "It's not the ==gifts== that wrecked your December.",
+      "score": 88
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "Stop blaming the ==gifts==. December costs more elsewhere.",
+      "score": 80
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you where December money ==really== goes.",
+      "score": 74
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "Gifts are not what makes January ==hard==.",
+      "score": 72
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your holiday gifts are only ==35%== of December.",
+      "score": 68
+    }
+  ],
+  "caption": "It's not the gifts that wrecked your December.\nIn this example from NerdWallet 2026, gifts were $879 of a $2,525 average. The other $1,646 went to travel, hosting and decor. Trim that part 25% and you keep about $411.\nSend this to the friend whose December budget broke.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 8,
+    "numbers": 23,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "The same $879 / $1,646 split appears four times: the big_number slide, the split slide, the math slide and the table. Cut the math slide, or merge big_number and split into one. Cut the table too, or make it the only place the full math appears. Six slides with one new thing each will hold a thumb better than nine that repeat.",
+      "Timing: it posts Dec 21, when most of this money is already spent. Checklist items like 'Pick one trip, not two' and 'Set the decor limit first' read like planning advice for next year. Reframe them as 'Before you book anything else this month' or 'Next December, set the cap in November'. The last slide could then carry one action to take today, e.g. 'Write down your travel + hosting number tonight'.",
+      "Stakes are modest. $411 saved by trimming 25% is a reasonable number but not a gut-punch. The strongest number is that 65% of the cost isn't gifts. Put '65%' on the big_number slide, not '$2,525', since the average total is just context. Or end on a 'you keep $411, that's a third of the way to $1,000' line to tie back to the account promise.",
+      "The cover hook is good (feeling-first, no math). 'wrecked your December' assumes the reader's budget broke. Soften it to match the CTA, e.g. 'It's not the gifts that made December hurt.' Also make the sub more specific than 'The gifts are the small part. Swipe.' Try '65% of December goes somewhere else.'",
+      "Myth slide: 'Nobody checks the rest' is a bit bland. Make it dry and sibling-like, e.g. 'Gifts get the blame because they come wrapped. The flights and the hosting don't.' This also gives people something to say 'this is me' about.",
+      "Add a three-word comment prompt in the caption, e.g. 'What's your biggest December cost?', since the only CTA is a send. Also keep the source line honest: 'average from NerdWallet 2026' should be attributed once on slide 3 and in the caption, not implied as the reader's own spend. The 25% trim is a hypothetical, so label it 'if you trimmed it'. All the math checks out: 2,525 - 879 = 1,646; 25% = about $411; 879 + 1,235 = 2,114."
+    ]
+  },
+  "scheduled_at": "2026-12-21T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 107",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "It's not the ==gifts== that wrecked your December.",
+      "sub": "The gifts are the small part. Swipe.",
+      "kicker": "december math"
+    },
+    {
+      "template": "step",
+      "label": "myth",
+      "title": "Myth: ==gifts== blow the budget.",
+      "body": "Gifts get the blame because you can see them. Nobody checks the rest.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$2,525",
+      "title": "The average December total. Gifts are only ==$879== of it.",
+      "body": "Example from NerdWallet 2026."
+    },
+    {
+      "template": "split",
+      "title": "Where the ==$2,525== goes",
+      "items": [
+        [
+          "Gifts",
+          "$879"
+        ],
+        [
+          "Travel, hosting, decor",
+          "$1,646"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "math",
+      "title": "Gifts are 35%. The other ==65%== is the bill.",
+      "body": "",
+      "math": [
+        "December total [-$2,525]",
+        "Gifts only [-$879]",
+        "= $1,646 on travel, hosting and decor"
+      ]
+    },
+    {
+      "template": "versus",
+      "kicker": "trim it 25%",
+      "left": {
+        "label": "as usual",
+        "value": "$1,646",
+        "note": "travel, hosting, decor"
+      },
+      "right": {
+        "label": "trim 25%",
+        "value": "$1,235",
+        "note": "you keep about $411"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Plan for the ==65%==, not the gifts",
+      "items": [
+        "Pick one trip, not two",
+        "Cap hosting at one dinner",
+        "Set the decor limit first",
+        "Move the $411 to savings"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "December, line by line",
+      "rows": [
+        [
+          "Gifts",
+          "[-$879]"
+        ],
+        [
+          "Travel, hosting, decor",
+          "[-$1,646]"
+        ],
+        [
+          "Trim 25% of that",
+          "[+$411]"
+        ]
+      ],
+      "total": [
+        "Spend with the trim",
+        "[-$2,114]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend whose December budget broke.",
+      "body": "The gifts were never the big part. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits on what December really costs. The cover reads: It's not the gifts that wrecked your December. Slides show a $2,525 average total, a split of $879 gifts and $1,646 travel, hosting and decor, a trim-25% comparison that keeps about $411, a checklist, and a table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-21T12:00:00-05:00",
+    "status": "queued"
+  }
+}
