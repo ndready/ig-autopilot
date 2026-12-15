@@ -75,3 +75,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.1s
+[autopilot] generate: 2026-12-21-1200-savings-earning-vs-a-card-balance-costin (reel, editor 6.7, hook #20 score 86, grade 1.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Accuracy and logic gap: the math checks out ($3,000 / 1.037 = $2,893, $107 x 12 = $1,284, $25 x 12 = $300). But beat 4's 'fights back' is false. $25 a month is $300 a year and doesn't offset a $1,284 loss. Change the text to '$25 on payday starts your cushion' and the line to 'You can't stop prices. You can pay yourself first. $25 a payday is $300 a year.' That keeps the fix honest.", "Unverified stat stated as fact: the brief says 'verify on BLS', yet the hook and beat 2 say 3.7% flatly. Check the Nov CPI figure first. If you can't confirm it, put 'say prices rise 3.7%' on screen in beat 2 so it reads as an example, matching the caption. The caption already hedges with 'if'. Also fix 'each month': it's 'in last year's prices', so say 'buys $107 less than last year' or keep the 'same paycheck' framing consistent."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Originality: the hook is nearly the 'Your same paycheck buys $114 less every month' reel that held 13.1s, with only the number changed. Keep the 'Your [thing] + one $ number' shape, but open on a different named thing or a dry line. Example: 'Your $3,000 paycheck quietly became $2,893.' If you keep the paycheck hook, drop 'than last year' and use 'every month', which matches the brief and the playbook.", "Beat 2 text 'Example: say prices rise 3.7%' is a 'Say...' setup and puts a hedge on screen. Write '$3,000 now buys $2,893' as the screen text and let the versus card carry the 3.7%. Keep the 'verify on BLS' check before publishing. If the Nov CPI figure isn't confirmed, label it 'if prices rise 3.7%' everywhere, including the caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 6) -> rewrite: ["Hook: 'Your $3,000 paycheck quietly became $2,893' has two near-identical numbers, so the viewer has to subtract to feel anything. It's also loose, because the paycheck didn't become $2,893, it buys less. The brief's one-number hook is the one that held 13s: 'Your same paycheck buys $107 less every month.' Use that, or 'Your $3,000 paycheck buys $107 less now.'", "Beats 1 and 2 say the same thing. Beat 1 shows $3,000 vs $2,893 and beat 2 shows $3,000 vs $2,893 again. Cut the repeat. Beat 1 should be the hook with a visual of a receipt or grocery cart. Beat 2 should be the one math line, '$3,000 / 1.037 = $2,893', or a concrete scene such as '$107 is two Target runs'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 19.1s

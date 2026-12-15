@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-21",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "What the same paycheck buys after a year of price rises",
+  "angle": "Example: $3,000 paycheck with prices up 3.7% (Nov CPI, verify on BLS) buys what $2,893 did, $107 less; fix is $25 more on the payday transfer.",
+  "pillar": "paycheck_math",
+  "score": 74,
+  "hook_formula": 13,
+  "hook": "Your same paycheck buys ==$107== less than last year.",
+  "style": "showdown",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Your same paycheck buys ==$107== less than last year.",
+      "score": 82
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your raise isn't a raise if ==prices== rose too.",
+      "score": 71
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you your paycheck ==shrinks== while it stays the same.",
+      "score": 66
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone whose ==payday== feels smaller lately.",
+      "score": 63
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to feel ==poorer== on the same paycheck.",
+      "score": 62
+    }
+  ],
+  "caption": "Your same paycheck buys $107 less than last year.\nExample: if prices rise 3.7%, a $3,000 paycheck buys what $2,893 did. You can't stop that, but $25 on payday adds up to $300 a year for future you.\nSend this to the friend who got a 3% raise and feels rich.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.4,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 4,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Originality: the hook is nearly the 'Your same paycheck buys $114 less every month' reel that held 13.1s, with only the number changed. Keep the 'Your [thing] + one $ number' shape, but open on a different named thing or a dry line. Example: 'Your $3,000 paycheck quietly became $2,893.' If you keep the paycheck hook, drop 'than last year' and use 'every month', which matches the brief and the playbook.",
+      "Beat 2 text 'Example: say prices rise 3.7%' is a 'Say...' setup and puts a hedge on screen. Write '$3,000 now buys $2,893' as the screen text and let the versus card carry the 3.7%. Keep the 'verify on BLS' check before publishing. If the Nov CPI figure isn't confirmed, label it 'if prices rise 3.7%' everywhere, including the caption.",
+      "Beat 3 mixes two ideas. The count label 'less stuff a year from $107 a month' is a chain of numbers. Make it a single clean number: '$1,284' with the label 'less stuff this year'. Delete '$107 a month' from the label, since the hook already says it.",
+      "Beat 4 breaks the fix. $25 a payday ($300 a year) doesn't cover a $1,284 loss, and 'Same paycheck. $25 now works for you.' doesn't loop back to the hook. Be honest: '$25 on payday won't fix $107. It's a start.' Then end on the hook's idea with a dry line: 'Prices moved without asking. Move $25 first.' Show '$25 x 12 = $300' as the payoff visual, not only a checklist.",
+      "Caption: it repeats the hook line, and 'feels rich' is odd next to a loss message. Use a feeling-first opener such as 'A raise under inflation is a pay cut with better PR.' Then use a send CTA with a named person: 'Send this to the friend who says their 3% raise is huge.' End with one action: 'Set a $25 payday transfer today.' Beat 1 is text only. Add a quick visual, such as a $3,000 paycheck card shrinking to $2,893, so the sound-off viewer gets it at once."
+    ]
+  },
+  "scheduled_at": "2026-12-21T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 109",
+  "beats": [
+    {
+      "line": "Your same paycheck buys $107 less than last year.",
+      "text": "Your same paycheck buys ==$107== less than last year.",
+      "label": "quiet leak",
+      "cta": false
+    },
+    {
+      "line": "Prices rose. Your $3,000 now buys what $2,893 did.",
+      "text": "Example: say prices rise ==3.7%==",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your paycheck",
+          "value": "$3,000",
+          "note": "if prices rise 3.7%"
+        },
+        "right": {
+          "label": "what it buys",
+          "value": "$2,893",
+          "note": "in last year's prices"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "No bill. Still $1,284 gone a year.",
+      "text": "No bill. Still ==$1,284== gone.",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$1,284",
+        "label": "less stuff a year from ==$107== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Can't stop prices. Pay yourself first. $25 a payday is $300.",
+      "text": "Same paycheck. ==$25== now works for you.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Payday order",
+        "items": [
+          "Bills",
+          "$25 to future you",
+          "Spend the rest"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "Your same paycheck buys ==$107== less than last year.",
+  "cover_sub": "example, not a bill",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.088
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-21T20:30:00-05:00",
+    "status": "queued"
+  }
+}
