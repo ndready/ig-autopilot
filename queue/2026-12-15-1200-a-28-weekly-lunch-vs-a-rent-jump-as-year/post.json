@@ -83,7 +83,7 @@
     ]
   },
   "scheduled_at": "2026-12-15T12:00:00-05:00",
-  "status": "queued",
+  "status": "published",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -182,5 +182,19 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-15T14:00:00-05:00",
     "status": "queued"
+  },
+  "published": {
+    "id": "18663902677014924",
+    "permalink": "https://www.instagram.com/reel/Dg-hnumNnyL/",
+    "trial": false,
+    "at": "2026-12-15T12:06:34.385810-05:00"
+  },
+  "facebook": {
+    "status": "published",
+    "published": {
+      "id": "2329946707862374",
+      "permalink": "https://www.facebook.com/reel/2329946707862374/",
+      "at": "2026-12-15T12:06:45.903605-05:00"
+    }
   }
 }
