@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-21",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "A budget that includes fun is not a no list",
+  "angle": "Example: $3,000 paycheck as bills $1,500, future you $600, fun $900; the fun line is planned, so it carries no guilt.",
+  "pillar": "guilt_free",
+  "score": 70,
+  "hook_formula": 22,
+  "hook": "Your budget needs a $300 line called ==fun==.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your budget needs a $300 line called ==fun==.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==fun== line in your budget.",
+      "score": 72
+    },
+    {
+      "formula": 2,
+      "text": "Stop treating fun like a ==leak==.",
+      "score": 70
+    },
+    {
+      "formula": 7,
+      "text": "Wrong budget: a ==no== list. Right budget: a planned treat.",
+      "score": 64
+    },
+    {
+      "formula": 12,
+      "text": "\"Fun money is ==guilt== money.\" It's not.",
+      "score": 66
+    }
+  ],
+  "caption": "Your budget needs a $300 line called fun.\nExample: on a $3,000 monthly paycheck, bills get $1,500, future you gets $1,200 and fun gets $300. That's $3,600 a year of guilt-free fun, because it was planned. Your numbers will differ.\nSend this to the friend who apologizes for every dinner.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 checklist is Rent / Bills / Future you / Fun, but the split calls the $1,500 'Bills'. A sound-off viewer will wonder where rent went. Use the same labels in both: 'Bills & rent', 'Future you', 'Fun'. Better, put '$300' next to Fun in the checklist so the hook's number is on screen at second 0.",
+      "Hook 'Your budget needs a $300 line called fun.' is clear and follows the 'Your [named thing] + one $ number' pattern from the playbook. But 'needs' is a bit instructional and not very bold. Try a belief flip with the same number: 'Fun isn't a leak. It's a $300 line in your budget.' It takes the reader's side and gives people something to argue with.",
+      "Beat 4 says 'Fun was never the leak. Surprise was.' The idea of surprise spending is never set up, so the line lands as a riddle. Either cut it, or add a short beat on screen: 'Unplanned $300 = guilt. Planned $300 = fun.' That is the real turn of the reel.",
+      "The last beat should loop back to the hook's words. Instead of '$3,600 a year, no guilt', end on a dry line such as '$3,600 a year of fun. Planned, so it's not a crime.' Then the 'line called fun' idea closes, and the playbook's loop-back test gets a fair run.",
+      "The $3,600 is a fine number but not a startling one. Put it side by side with the cost of guilt: 'Most people spend it anyway. Just with the guilt.' Also check the 40% to 'Future you' split: it is steep for an ordinary salary. Keep '$1,200' but the caption's 'Your numbers will differ' should say so, or drop to $900 future you / $600 fun. Note the brief's $600 / $900 numbers were changed, so make sure the team knows the example was rewritten."
+    ]
+  },
+  "scheduled_at": "2026-12-21T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 110",
+  "beats": [
+    {
+      "line": "Your budget needs a $300 line called fun.",
+      "text": "Your budget needs a $300 line called ==fun==.",
+      "label": "the myth",
+      "visual": {
+        "type": "checklist",
+        "title": "Your ==budget==",
+        "items": [
+          "Rent",
+          "Bills",
+          "Future you",
+          "Fun"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Fun feels sneaky until it's planned.",
+      "text": "Fun feels sneaky",
+      "label": "the flip",
+      "visual": {
+        "type": "flip",
+        "myth": "Fun money is a leak",
+        "fact": "Planned fun is $300, not guilt",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Out of $3,000 a month, $300 is just for fun.",
+      "text": "Fun gets a line",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Example: ==$3,000== a month",
+        "items": [
+          [
+            "Bills",
+            "$1,500"
+          ],
+          [
+            "Future you",
+            "$1,200"
+          ],
+          [
+            "Fun",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $3,600 a year, guilt-free. Fun was never the leak. Surprise was.",
+      "text": "$3,600 a year, no guilt",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$3,600",
+        "label": "a year of ==guilt-free== fun"
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "A $300 line called fun",
+  "cover_sub": "most budgets skip this",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.629
+  }
+}

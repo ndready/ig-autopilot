@@ -88,3 +88,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 19.1s
+[autopilot] generate: 2026-12-21-1830-what-the-same-paycheck-buys-after-a-year (reel, editor 6, hook #13 score 82, grade -0.4, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-21 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Hook and beat 1 are the same line, and the brief hook ('Your budget should have a line called fun.') differs from the draft's chosen one. Pick one. 'Your budget isn't a no list' is the stronger belief flip. Make the first beat that line alone and cut 'Give fun a line' so the flip beat can carry it.", "Accuracy: $1,500 + $600 + $600 is wrong. $1,500 + $600 + $900 = $3,000, so the split checks out. But $900 is 30% of pay for fun, which is a big share for the 'first $1,000' audience, and 'future you' gets less than fun-plus-bills would suggest. Either shrink fun to $300 and raise future you to $1,200 (a $3,000 example that actually builds the first $1,000 in under a month), or add a line like 'Your numbers will differ.' As written it reads as advice to spend $900 a month, which clashes with the account promise."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 1 has visual null, so the first second is text only. The playbook says every beat needs something to see. Show a budget list with 'Rent / Bills / Future you' and a new row 'Fun' sliding in, or a crossed-out 'NO' list turning into a row of line items.", "Hook 'Your budget isn't a ==no== list.' is clear but has no number, and the playbook's best hooks pair an owned thing with one $ number. Try 'Your budget needs a $300 line called ==fun==.' (8 words, one number, and it keeps the brief's hook idea). Don't use hook 4 ('This is for everyone who feels guilty...'). It's a generic setup that scores low."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 1 checklist is Rent / Bills / Future you / Fun, but the split calls the $1,500 'Bills'. A sound-off viewer will wonder where rent went. Use the same labels in both: 'Bills & rent', 'Future you', 'Fun'. Better, put '$300' next to Fun in the checklist so the hook's number is on screen at second 0.", "Hook 'Your budget needs a $300 line called fun.' is clear and follows the 'Your [named thing] + one $ number' pattern from the playbook. But 'needs' is a bit instructional and not very bold. Try a belief flip with the same number: 'Fun isn't a leak. It's a $300 line in your budget.' It takes the reader's side and gives people something to argue with."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.6s
