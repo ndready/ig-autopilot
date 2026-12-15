@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-21",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "How many weeks a first $1,000 actually covers",
+  "angle": "Example: a bare-bones week costs $250, so $1,000 covers 4 weeks and every extra $250 buys one more calm week.",
+  "pillar": "first_1000",
+  "score": 72,
+  "hook_formula": 20,
+  "hook": "Your first ==$1,000== covers 4 weeks. That's still a win.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Your first ==$1,000== covers 4 weeks. That's still a win.",
+      "score": 82
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you a first $1,000 is ==4 weeks==.",
+      "score": 70
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you're broke by the 20th, ==read this==.",
+      "score": 61
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop calling your first $1,000 ==enough==.",
+      "score": 66
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "$1,000 saved isn't ==safe==. It's a start.",
+      "score": 63
+    }
+  ],
+  "caption": "Four weeks of calm is still a win.\nExample: a bare-bones week with a roommate costs $250, so your first $1,000 covers 4 weeks. Every extra $250 buys one more. Save the rule: weekly bare-bones cost x 4 = first goal.\nWhat's your weekly number?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 10,
+    "numbers": 5,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 hook: 'That's still a win' is a soft, bland consolation and the line carries two numbers. It names no feeling the viewer already has. Lead with the scene: 'Your first $1,000 lasts about a month.' Then add the dry turn in the payoff, something like 'Enough to panic slower.' Or keep the 'Nobody tells you' hook from the brief, since it's the bolder, more arguable one.",
+      "Weekly math doesn't match this audience, who are paid monthly. A $250 week means $1,000 is about one month of bare-bones life. Say that on screen ('$1,000 = one month of bare-bones') or put '4 weeks' next to 'one paycheck'. Otherwise viewers have to convert weeks to months in their heads, and that's the math the hook is supposed to avoid.",
+      "Beats 3 and 4 repeat each other. Beat 3 reads 'Each $250 = 1 more week' and beat 4 reads 'Every $250 = 1 more week'. The last beat should loop back to the hook, not restate the twist. Change beat 4 text to 'Your first $1,000 = 4 calm weeks', or end on the dry line 'Four weeks. Enough to panic slower.' Keep the 5-week count visual, but cut the duplicate text.",
+      "Beat 4's voice line packs three ideas: 'Four weeks. Enough to panic slower. Add $250 a month.' The count visual also says '$1,000 + $250 a month = 5 weeks', which only holds after one month of saving, so it blurs the rule. Make it one action: 'Add $250 and you buy one more week.' Or use the visual '$1,250 = 5 weeks' so it matches the bars in beat 3.",
+      "Beat 2 mismatch: the voice says 'Example: $250 a week. Rent, food, getting to work.' but the screen title adds 'with a roommate', which is never spoken. That's the key reason rent is only $140. Say it aloud ('$250 a week with a roommate') or drop it from the screen. Also drop 'Example:' from the voice line, because it sounds like a worksheet. Show the $140 / $75 / $35 split and let it speak.",
+      "Shareability and CTA: nothing tells the viewer who to send this to, and the last beat gives no one thing to do today. The caption's question ('What's your weekly number?') is good. Add a named send or save line, such as 'Send to the friend who thinks $1,000 means they're set,' or the save-rule 'Weekly bare-bones x 4 = first goal'. Use only one of the two."
+    ]
+  },
+  "scheduled_at": "2026-12-21T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 106",
+  "beats": [
+    {
+      "line": "Your first $1,000 covers 4 weeks. That's still a win.",
+      "text": "Your first ==$1,000== covers 4 weeks. That's still a win.",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "4 weeks",
+        "label": "from your first ==$1,000=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Example: $250 a week. Rent, food, getting to work.",
+      "text": "A bare-bones week is ==$250==",
+      "label": "example week",
+      "visual": {
+        "type": "split",
+        "title": "A ==$250== week with a roommate",
+        "items": [
+          [
+            "Rent",
+            "$140"
+          ],
+          [
+            "Food",
+            "$75"
+          ],
+          [
+            "Getting to work",
+            "$35"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Each extra $250 buys one more week.",
+      "text": "Each $250 = ==1 more week==",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Every $250 adds ==one week==",
+        "items": [
+          [
+            "4 weeks",
+            "$1,000"
+          ],
+          [
+            "5 weeks",
+            "$1,250"
+          ],
+          [
+            "6 weeks",
+            "$1,500"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Four weeks. Enough to panic slower. Add $250 a month.",
+      "text": "Every ==$250== = 1 more week",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "5 weeks",
+        "label": "$1,000 + ==$250== a month"
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "$1,000 = ==4 weeks==",
+  "cover_sub": "smaller than you think",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.675
+  }
+}
