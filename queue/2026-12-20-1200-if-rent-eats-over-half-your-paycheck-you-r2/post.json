@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-20",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "versus",
+  "hook_formula": "named scene + one number",
+  "topic": "If rent eats over half your paycheck, you're not bad with money",
+  "angle": "Example: $3,000 take-home. Rent at 55% is $1,650, leaving $1,350. Rent at 30% is $900, leaving $2,100. The gap is $750 a month, or $9,000 a year. Habit: know your rent share as one number, then plan the rest around what's left. | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap",
+  "hook": "Rent takes ==$1,650== of your paycheck",
+  "source": "daily-scan",
+  "why_now": "The Gen Z affordability debate is still circulating. A viral clip from Jubilee's \"Surrounded\" had a worker saying 55% of his income goes to rent. The debate was reported Nov 16, so it's older than 72 hours but still running. On Dec 8, a column on the Fed's Survey of Consumer Finances said under-35 median wealth in 2025 was about 20% lower than in 2022.",
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "named scene + one number",
+      "text": "Rent takes ==$1,650== of your paycheck",
+      "score": 86
+    },
+    {
+      "formula": "permission",
+      "text": "Rent at ==55%== isn't you being bad with money",
+      "score": 84
+    },
+    {
+      "formula": "vs",
+      "text": "Rent at 55% vs 30%: the ==$9,000== gap",
+      "score": 74
+    },
+    {
+      "formula": "not_x_its_y",
+      "text": "Your latte is ==not== why you're broke. Rent is",
+      "score": 70
+    },
+    {
+      "formula": "quiet truth",
+      "text": "Your paycheck isn't small. Your ==rent share== is big",
+      "score": 66
+    }
+  ],
+  "caption": "Your rent share is one number, and it explains a lot.\nExample: on $3,000 take-home, 55% rent leaves $1,350. At 30% it leaves $2,100. That's a $9,000 a year gap.\nSend this to the friend signing a lease in January.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 6,
+    "numbers": 4,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 1 opens with the weakest of your five hooks. 'Rent takes $1,650 of your paycheck' is a flat statement. $1,650 means nothing until the $3,000 shows up in the visual, and a tired viewer can't tell if it's a lot. Open with your own 84-scored hook instead: 'Rent at 55% isn't you being bad with money.' It puts the feeling first. Or use the brief's version: 'If rent eats over half your paycheck, you're not bad with money.'",
+      "Don't spend the permission line on beat 2 after a numbers-first opener. Playbook: 'You're not bad with money' held under 1s in 2 of its 3 uses, so use it at most once. If the hook is the permission line, change beat 2 to something fresh like 'Same paycheck. Same you. $750 apart.' Don't say it twice.",
+      "The turn repeats itself. Beat 2 (versus 55% vs 30%) and beat 4 (bars 55% vs 30%) show the same contrast. Make beat 4 show the habit instead: a one-line formula card like '$1,650 ÷ $3,000 = 55%', or a checklist 'Find your rent share'. The payoff should also loop back to the hook's 'not bad with money' idea.",
+      "Beat 4 tells a 55% renter to 'aim under 30%', which can read as shaming. Many people can't move that fast. The brief's habit is 'know your rent share, then plan around what's left.' Say that. Suggested line: 'Know your rent share. Plan around what's left. Landlord still gets paid first.' Keep the on-screen text to 'Rent ÷ take-home = your number'. Drop 'aim for 30%' or soften it to 'Many people aim near 30%'.",
+      "Be consistent with 'take-home' versus 'paycheck'. Beat 4 says 'Rent ÷ pay', but the rule only works on take-home, as the caption says. Use 'take-home' in the beat 4 text and in beat 1's visual title ('Your $3,000 take-home'). Also add a short caveat that $9,000 is the gap between two rents, not savings you'd get by moving."
+    ]
+  },
+  "scheduled_at": "2026-12-20T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 102",
+  "beats": [
+    {
+      "line": "Rent takes $1,650 of your paycheck.",
+      "text": "Rent takes ==$1,650== of your paycheck",
+      "label": "paycheck math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$3,000== paycheck",
+        "items": [
+          [
+            "Rent",
+            "$1,650"
+          ],
+          [
+            "Left",
+            "$1,350"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You're not bad with money. Same paycheck, $750 apart.",
+      "text": "Same paycheck, ==$750== apart",
+      "label": "left to spend",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "rent at 55%",
+          "value": "$1,350",
+          "note": "$1,650 rent"
+        },
+        "right": {
+          "label": "rent at 30%",
+          "value": "$2,100",
+          "note": "$900 rent"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $9,000 a year.",
+      "text": "The gap adds up to ==$9,000==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$9,000",
+        "label": "a year from a ==$750== monthly gap"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent divided by take-home. Aim under 30%. Plan around what's left. Landlord still gets paid first.",
+      "text": "Rent ÷ pay. Aim for ==30%==",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Your ==rent== share of $3,000",
+        "items": [
+          [
+            "Now",
+            "55%"
+          ],
+          [
+            "Goal",
+            "30%"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Rent takes ==$1,650== of your paycheck",
+  "cover_sub": "most never check this",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.72
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-20T14:00:00-05:00",
+    "status": "queued"
+  }
+}
