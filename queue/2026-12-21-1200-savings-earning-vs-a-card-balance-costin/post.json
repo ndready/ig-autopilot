@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-21",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Savings earning vs a card balance costing, per $1,000",
+  "angle": "Example: $1,000 saved at about 4% earns $40 a year, $1,000 owed at 19.77% costs about $198 (simple interest), so spare dollars go to the card first.",
+  "pillar": "debt_basics",
+  "score": 72,
+  "hook_formula": 20,
+  "hook": "You're allowed to pay the ==card== before saving.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to pay the ==card== before saving.",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "Saving first isn't always the ==responsible== move.",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If you're saving while owing a card, ==read this==.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your card out-charges your ==savings==.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "Savings vs your card: only one ==earns== more.",
+      "score": 66
+    }
+  ],
+  "caption": "You're allowed to pay the card before saving.\nExample: $1,000 saved at about 4% earns $40 a year. $1,000 owed at 19.77% costs about $198 in simple interest if it sits all year. On $3,000 owed, that's about $593. Many people send spare dollars to the card first. Here's why.\nCard or savings first? Comment your APR.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 ('$3,000 owed costs $593 a year') starts a second example ($3,000, $593) after the $1,000 versus has already made the point, and beat 2 just restates the $158 gap. That's two ideas plus a number pile. Cut beat 3, or merge it into the beat 2 flip. The reel should end up as versus, flip, loop-back, in about 12-14 seconds. $198 vs $40 is the one number that matters.",
+      "Beat 1's versus shows 4 numbers: 4%, $40, 19.77%, $198. Round the rate to 'about 20%' and keep $40 and $198 big. Hold the 4% and 19.77% for the caption. A sound-off viewer should read 'card costs $198, savings earns $40' in one second.",
+      "Accuracy and safety: 'pay the card before saving' with no caveat reads as advice, and it clashes with the account's no-emergency-fund audience. The screen says 'if it sits' but not 'simple interest', and a real card compounds. Add a short caveat to the final beat or caption, such as 'Keep a small buffer first, then card.' Change 'Many people send spare dollars to the card first' to an example framing: 'In this example, the card wins.'",
+      "Beat 4 ('Not friends. Just math.') has no visual, so it's a bare text card while the others are versus, flip and count. The brief's own hook was 'aren't friends', so the loop-back doesn't land on the chosen hook ('allowed to pay the card'). Replace it with a closing shot that returns to the hook, for example the $198 vs $40 stack with a 'card first' stamp. Make the last line something like 'Permission granted. The math agrees.'",
+      "Caption: 'Here's why.' promises something that isn't there, and the opening line just repeats the hook. Open the caption with the feeling instead: 'Saving feels responsible. The card is quietly charging more.' End on one action for today: 'Find your card's APR. Comment it.' Add a send CTA that names someone: 'Send to the friend who saves $50 a month while carrying a balance.' That's the thing people would share."
+    ]
+  },
+  "scheduled_at": "2026-12-21T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 108",
+  "beats": [
+    {
+      "line": "You're allowed to pay the card before saving.",
+      "text": "You're allowed to pay the ==card== before saving.",
+      "label": "per $1,000",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "saved, about 4%",
+          "value": "$40",
+          "note": "earned in a year"
+        },
+        "right": {
+          "label": "owed, 19.77%",
+          "value": "$198",
+          "note": "charged if it sits a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Paying it off beats saving by $158 a year.",
+      "text": "Paying off wins by ==$158==",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Save every spare dollar first",
+        "fact": "Fact: you're ==$158== ahead",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "On $3,000 owed, the card charges $593 a year.",
+      "text": "$3,000 owed costs ==$593== a year",
+      "label": "your balance",
+      "visual": {
+        "type": "count",
+        "number": "$593",
+        "label": "a year on ==$3,000== owed, if it sits"
+      },
+      "cta": false
+    },
+    {
+      "line": "Spare dollars, card first. Not friends. Just math.",
+      "text": "Not friends. Just ==math==.",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "You're allowed to pay the card before saving.",
+  "cover_sub": "same $1,000, one year",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.053
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-21T14:00:00-05:00",
+    "status": "queued"
+  }
+}
