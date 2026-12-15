@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-21",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "The 10-second balance check: balance minus bills due before payday",
+  "angle": "Example: $1,240 in checking, $860 of bills due before payday, so $380 left to spend, about $95 a week.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 22,
+  "hook": "Your $1,240 balance isn't your ==spending== money.",
+  "style": "notebook",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your $1,240 balance isn't your ==spending== money.",
+      "score": 86
+    },
+    {
+      "formula": 8,
+      "text": "Your balance app is lying to you by ==$860==.",
+      "score": 80
+    },
+    {
+      "formula": 10,
+      "text": "Broke by the 20th? Check this ==first==.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to know your ==real== balance.",
+      "score": 70
+    },
+    {
+      "formula": 2,
+      "text": "Stop trusting your ==balance== before payday.",
+      "score": 68
+    }
+  ],
+  "caption": "Your $1,240 balance isn't your spending money.\n$1,240 minus $860 of bills due before payday leaves $380. That's about $95 a week to spend.\nSend this to the friend who says \"I'm fine, I think.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 7,
+    "numbers": 6,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Hook \"Your $1,240 balance isn't your spending money.\" is clear, has one number and names a thing they own. It's still a lesson, not a feeling. Try opening with the feeling and keep the number: \"That $1,240 in checking? Most of it's already spoken for.\" That's the same idea, with more 'this is me'.",
+      "The math is right: $600 + $150 + $110 = $860, $1,240 - $860 = $380, and $380 / 4 = $95. One gap: \"$95 a week to spend\" has to cover groceries and gas, and the receipt doesn't say so. Change the count label to \"a week for food, gas and fun\" so nobody reads it as pure fun money.",
+      "The last line, \"Check it before Friday night,\" is a vague action and \"Friday night\" is arbitrary. Replace it with the rule to remember, plus a dry loop-back: \"Balance minus bills due. That's your real number. The $1,240 was never all yours.\" The on-screen text can say \"Balance minus bills = your number.\"",
+      "Talkability is only middling because the draft teaches and never takes a side. Add one bold line in beat 1 or 4, such as \"Your banking app shows you the wrong number on purpose.\" Or end with a 3-word question in the caption: \"What's your real number?\" The caption already has a good named-friend send CTA, so use the question in a later post instead of stacking both.",
+      "Beat 1 has no visual defined, and the next three are receipt, count and flip. That's good variety, but beat 1 risks being plain text. Give it a versus: \"Balance $1,240\" next to a greyed-out \"Spendable ???\". Then the flip in beat 4 pays off a visible setup, so the loop is stronger for a sound-off viewer."
+    ]
+  },
+  "scheduled_at": "2026-12-21T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 105",
+  "beats": [
+    {
+      "line": "Your $1,240 balance isn't your spending money.",
+      "text": "Your $1,240 balance isn't your ==spending== money.",
+      "label": "sound familiar?",
+      "cta": false
+    },
+    {
+      "line": "Subtract bills due before payday. Here, $860.",
+      "text": "Balance minus bills due before payday",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Bills ==due before payday==",
+        "items": [
+          [
+            "Balance",
+            "[+$1,240]"
+          ],
+          [
+            "Rent",
+            "[-$600]"
+          ],
+          [
+            "Card payment",
+            "[-$150]"
+          ],
+          [
+            "Phone and wifi",
+            "[-$110]"
+          ]
+        ],
+        "total": [
+          "Left to spend",
+          "[+$380]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$380 left, four weeks to go. That's $95 a week.",
+      "text": "$95 a week to spend",
+      "label": "the number",
+      "visual": {
+        "type": "count",
+        "number": "$95",
+        "label": "a week to spend, if payday is ==4 weeks== out"
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,240 isn't spending money. $380 is. Check it before Friday night.",
+      "text": "Your real number: ==$380==",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "$1,240",
+        "fact": "==$380== is yours to spend",
+        "flip_at": 1.5
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Your balance isn't yours",
+  "cover_sub": "bills come out first",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 20.069
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-21T09:45:00-05:00",
+    "status": "queued"
+  }
+}

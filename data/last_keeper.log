@@ -16,3 +16,19 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-15 05:08:09.659441107 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 16.7s
+[autopilot] generate: 2026-12-20-1200-if-rent-eats-over-half-your-paycheck-you-r2 (reel, editor 6.9, hook #named scene + one number score 86, grade 1.5, gate pass)
+[autopilot] keeper: replaced 2026-12-20-1200-gas-costs-more-per-tank-than-last-year-r1 (gate: Include at least one worked calculation with real example numbers (2+ numbers).; Reads machine-written (humanizer 64/100) -> 2026-12-20-1200-if-rent-eats-over-half-your-paycheck-you-r2
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Beat 1 has no `visual`, so the hook is plain text on screen and a sound-off viewer gets nothing to look at. Add a versus or flip: a balance card reading '$1,240' on the left, 'what's really yours: ???' on the right. That also sets up the payoff, since the hook only has a feeling and no number.", "Beats 3 and 4 are both `count` visuals showing the same '$380'. That repeats the layout back to back and wastes the last beat. Keep the count on beat 3. Make beat 4 a loop-back visual such as a flip from 'one eye closed' to 'both eyes open' with '$380' inside it, or a before/after: 'Balance $1,240' crossed out, 'Real number $380' in accent."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook: 'You check your balance with one eye closed.' is relatable, but the image is a little fuzzy and has no $ number. The playbook's best opener is a thing the viewer owns plus one number. Try 'Your $1,240 balance isn't your spending money.' or 'Your balance app is lying to you by $860.' Avoid 'Nobody tells you...' style hooks.", "Beat 2 text 'Balance minus bills. That's it.' drops the key qualifier. A sound-off viewer will subtract ALL their bills, not just the ones due before payday. Change the text to 'Balance minus bills due before payday' or add that as the label or receipt title. The receipt's 'Rent / Card payment / Phone and wifi' rows should be framed as 'due before payday'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.3 (best 7.3) -> rewrite: ['Hook "Your $1,240 balance isn\'t your spending money." is clear, has one number and names a thing they own. It\'s still a lesson, not a feeling. Try opening with the feeling and keep the number: "That $1,240 in checking? Most of it\'s already spoken for." That\'s the same idea, with more \'this is me\'.', 'The math is right: $600 + $150 + $110 = $860, $1,240 - $860 = $380, and $380 / 4 = $95. One gap: "$95 a week to spend" has to cover groceries and gas, and the receipt doesn\'t say so. Change the count label to "a week for food, gas and fun" so nobody reads it as pure fun money.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 20.1s
