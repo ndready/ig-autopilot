@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-22",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Cash in a holiday card: spend half, move half toward your first $1,000",
+  "angle": "Permission to enjoy it: $100 split $50 and $50 is 5% of your first $1,000 done by Friday (example).",
+  "pillar": "first_1000",
+  "score": 72,
+  "hook_formula": 14,
+  "hook": "Your $100 holiday card? Spend ==half==.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Your $100 holiday card? Spend ==half==.",
+      "score": 80
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to spend ==half== the card cash.",
+      "score": 76
+    },
+    {
+      "formula": 22,
+      "text": "Saving all of it isn't ==discipline==.",
+      "score": 64
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you card cash can be ==both==.",
+      "score": 58
+    },
+    {
+      "formula": 13,
+      "text": "$100 card: ==$50== spent, $50 started.",
+      "score": 62
+    }
+  ],
+  "caption": "Your $100 holiday card? Spend half.\nOn a $100 card (example), $50 is a little treat and $50 is 5% of your first $1,000, done today.\nTreat or save?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 6,
+    "numbers": 4,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the brief says '5% of your first $1,000 done by Friday', the draft says 'done today' and 'Deposit the $50 today', and the caption says 'done today'. Pick one timeframe and use it everywhere. Today is simplest, so keep 'today' and drop 'by Friday'. Also, $50 into a deposit isn't 'done' on a $1,000 goal. Write '5% of your first $1,000 started' or '$50 down, $950 to go' so the claim is honest.",
+      "Accuracy/clarity: beat 1 says '$100 holiday card' as if everyone has one. Beat 1 visual label 'holiday card, ==half== is yours' is vague. Change it to '$100 card: $50 is yours to spend'. Add '(example)' on screen once, because the brief flags this as an example and the caption does it but the reel doesn't.",
+      "Stakes: $50 and 5% feel small. The payoff is a trivial progress bar. Add one bigger number that makes it matter, for example 'Do this with every gift and you hit $1,000 in 20 cards' or keep it honest with '$50 now, $950 to go', which at least shows the finish line. Don't invent a result. The last bars beat should end on a number the viewer cares about, not just 5%.",
+      "Shareability: there is no send or save CTA and no named person. Caption ends with 'Treat or save?', which is OK for comments but gives no reason to send. Add a line like 'Send this to the friend who says saving all of it is the only responsible option.' Use the send CTA here, since the playbook says to name one person, and keep it to a single ask.",
+      "Visual/loop: beat 4 text 'Half for ==fun==. Half for $1,000.' has too much in it for a 7-word cap, and it repeats the voice line. The checklist item 'Spend the other $50' is the permission payoff, so put it first or highlight it. End the last line with a dry loop-back to the hook, e.g. 'Fifty for fun counts. Spend ==half==.' Also vary beat 3: bars of $50 vs $950 are so lopsided the $50 sliver is barely visible, so show it as a '$50 / $1,000' progress meter or a split instead.",
+      "Originality: 'spend half, save half' is a common 50/50 tip. The fresh part is the permission to enjoy it. Lean harder into that in the hook or beat 2, for example 'Spending the first $50 isn't failing' or a dry line like 'The card said Happy Holidays, not Happy Budget', to set it apart from generic saving posts."
+    ]
+  },
+  "scheduled_at": "2026-12-22T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 114",
+  "beats": [
+    {
+      "line": "Your $100 holiday card? Spend half.",
+      "text": "Your $100 holiday card? Spend ==half==.",
+      "label": "the card",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "holiday card, ==half== is yours"
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty on something fun. Fifty toward your first thousand.",
+      "text": "Same ==$50==, two jobs",
+      "label": "this or that",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "spend",
+          "value": "$50",
+          "note": "a little treat, no guilt"
+        },
+        "right": {
+          "label": "move",
+          "value": "$50",
+          "note": "toward your first $1,000"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's 5% of your first thousand, done.",
+      "text": "==5%== of $1,000 done",
+      "label": "the progress",
+      "visual": {
+        "type": "bars",
+        "title": "Your first ==$1,000==",
+        "items": [
+          [
+            "Done today",
+            "$50"
+          ],
+          [
+            "To go",
+            "$950"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Deposit the $50 today. Half for fun, half for your first $1,000.",
+      "text": "Half for ==fun==. Half for $1,000.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Cash the card",
+          "Deposit $50 today",
+          "Spend the other $50"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your $100 holiday card? Spend ==half==.",
+  "cover_sub": "no guilt, still progress",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.373
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-22T14:00:00-05:00",
+    "status": "queued"
+  }
+}

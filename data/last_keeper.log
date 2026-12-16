@@ -49,3 +49,16 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
 [autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 3 (table)', 'msg': 'text still overflows after shrinking: table'}, {'level': 'error', 'at': 'item 5 (bars)', 'msg': 'text still overflows after shrinking: title'}]
+[autopilot] generate: 2026-12-22-1000-your-2026-money-wrapped-written-as-you-w (carousel, editor 7.3, hook #6 score 86, grade 4.5, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the brief says '$100 split $50 and $50' but the reel never states the $100 on screen or in the voice line. 'Spend half' and '$50' only connect if the viewer assumes $100. Beat 2 should read '$100 card: $50 to spend. $50 to move.' so the 5% math is checkable.", "Accuracy/wording: 'done by Friday' is unverified. 12:00 on Tue 2026-12-22 is a real date, but nothing explains what happens by Friday. Replace with a concrete action, e.g. 'Move $50 to savings today', so 5% is an action and not an unexplained deadline. Also 'Future you still gets paid' is vague; cut it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['Beats 1 and 2 say the same thing. The split visual and the versus visual both show $50 / $50, so the reel has no turn until beat 3. Merge them: make beat 1 the hook plus the split, and use beat 2 for something new, such as the guilt line on one side and the progress on the other.', "Hook: 'Cash in a holiday card? Spend half.' The question can be answered 'no', which the copywriting rules warn against. Try the statement 'Holiday card cash? Spend half. Yes, really.' or the formula 20 option, 'You're allowed to spend half the card cash.' It names the permission directly and is the stronger hook for a guilty reader."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Beat 1 hook 'You're allowed to spend half the card cash.' is clear and takes the reader's side, but the playbook's best hooks pair a thing they own with one $ number. Try 'Your $100 holiday card can be half fun.' or put '$100 card' on screen in the first second instead of only in the split title.", "No action for today. Cash in a card has to be deposited, and the draft never says so. Make the last beat 'Deposit $50 today' or 'Move $50 on payday'. Keep 'Half for fun. Half for $1,000.' as the line that loops back to the hook."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.4s
