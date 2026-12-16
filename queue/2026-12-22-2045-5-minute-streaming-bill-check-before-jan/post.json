@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-22",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "5-minute streaming bill check before January price creep",
+  "angle": "A $60 stack of subscriptions at a 7.7% median rise is about $55 a year (our math); cancel one and the rise is covered.",
+  "pillar": "spending_traps",
+  "score": 70,
+  "hook_formula": "Named scene + one number",
+  "hook": "Your $60 streaming stack is about to get ==pricier==.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Named scene + one number",
+      "text": "Your $60 streaming stack is about to get ==pricier==.",
+      "score": 84
+    },
+    {
+      "formula": "19 The Deadline",
+      "text": "Check your $60 streaming stack before ==January==.",
+      "score": 72
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Cancelling everything isn't the fix. Cancelling ==one== is.",
+      "score": 72
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you your streaming bill ==creeps==.",
+      "score": 66
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to keep just ==one== streaming app.",
+      "score": 60
+    }
+  ],
+  "caption": "If your streaming stack is $60 a month, it's about to get pricier.\nAn example 7.7% rise adds about $55 a year. Cancel one $15 app and you save $180, so the rise is covered.\nSend this to the friend who says 'it's only $15'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.5,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 70,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the math holds (7.7% of $60 = $4.62 a month, about $55 a year, and $15 x 12 = $180). The problem is the claim. 'Your $60 streaming stack is about to get pricier' and 'before the new prices land' state a price rise as fact, and we have no named source for it. Reword to 'Your $60 streaming stack gets pricier every year.' and 'Five minutes tonight, before prices creep.' Keep the '7.7%' tagged as an example, or drop it.",
+      "Stakes: the $55 rise is the hook's number but it's small, and the real payoff is $180. In beat 3, make $180 the big number and make $55 the small contrast. Try the line 'Prices rise $55. One cancel saves $180.' That's three times the rise, and a viewer gets it without doing math.",
+      "Number overload: beat 3 puts 7.7%, $60, $55, $15 and $180 on screen together. Drop '7.7%' from the visual note and keep 'example: $60 a month' only. The viewer needs the rise of $55 versus the $180 saved and nothing else. This follows the one-number rule.",
+      "Visual: beat 1 has no visual, so a sound-off viewer gets only text. Add a climbing stack of 3 streaming-app tiles that adds up to $60, then a small '+$55 a year' tag. Beat 2 (checklist) and beat 3 (versus) are good. Beat 4 (flip) works, but make the myth line punchier: 'I'll check it later' flips to '$180 a year'.",
+      "Ending and talkability: 'Prices creep. You can cancel faster.' is fine but flat. Use the playbook's dry-humour loop-back, for example 'Prices creep. Your cancel button doesn't.' or 'Streaming apps never forget to raise the price. Don't forget to cancel.' The send CTA naming the 'it's only $15' friend is good. Keep it, and make the caption's last line a three-word question as well, such as 'Which app first?'. Originality is the weak spot, since subscription audits are common. The 'cancel one and the rise is covered' framing is the fresh part, so lead with it."
+    ]
+  },
+  "scheduled_at": "2026-12-22T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 116",
+  "beats": [
+    {
+      "line": "Your $60 streaming stack is about to get pricier.",
+      "text": "Your $60 streaming stack is about to get ==pricier==.",
+      "label": "your stack (example)",
+      "cta": false
+    },
+    {
+      "line": "Five minutes tonight, before the new prices land.",
+      "text": "Five minutes tonight",
+      "label": "the check",
+      "visual": {
+        "type": "checklist",
+        "title": "The ==5-minute== bill check",
+        "items": [
+          "List every app you pay for",
+          "Check each price",
+          "Cancel what you skipped last month"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The rise is $55. One cancel saves $180.",
+      "text": "$55 rise vs $180 saved",
+      "label": "the math (example)",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the rise, a year",
+          "value": "$55",
+          "note": "example: 7.7% on $60 a month"
+        },
+        "right": {
+          "label": "one cancel, a year",
+          "value": "$180",
+          "note": "one $15 app, 12 months"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Prices creep. You can cancel faster.",
+      "text": "Cancel faster than prices ==creep==",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "I'll check it later",
+        "fact": "Example: 5 minutes saves $180 a year",
+        "flip_at": 1.6
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Your $60 streaming stack is about to get ==pricier==.",
+  "cover_sub": "before the new prices land",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.221
+  }
+}
