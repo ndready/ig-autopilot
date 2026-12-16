@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-22",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "A big tax refund is your own pay, not a bonus",
+  "angle": "Myth flips to math: a $1,200 refund is $100 a month you lent out interest-free (example, not advice).",
+  "pillar": "paycheck_math",
+  "score": 68,
+  "hook_formula": 22,
+  "hook": "Your $1,200 refund isn't a ==bonus==. It's your pay.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your $1,200 refund isn't a ==bonus==. It's your pay.",
+      "score": 80
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to enjoy your refund. It's still ==your pay==.",
+      "score": 64
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone spending the ==refund== like a bonus.",
+      "score": 57
+    },
+    {
+      "formula": 10,
+      "text": "If you love a big ==refund==, read this.",
+      "score": 61
+    },
+    {
+      "formula": 12,
+      "text": "\"A big refund is ==good luck==.\" It's a loan.",
+      "score": 66
+    }
+  ],
+  "caption": "Your $1,200 refund isn't a bonus. It's your pay.\nExample: $100 a month held back is $1,200 by December, lent to the IRS with $0 interest. Example, not advice.\nRefund or paycheck?\nSend this to the friend already planning the trip.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 2 on-screen text, \"$100 a month adds up\", is vague and a bit flat. The growth visual already shows the climb, so make the text the payoff: \"$100 a month. Gone till December.\" Then a sound-off viewer gets the point from the text alone.",
+      "Beats 3 and 4 say the same thing twice: \"You lent it. Interest: $0.\" and \"Not a gift. A late paycheck.\" Merge the idea into one beat. Use the freed beat for the felt side, a permission line such as \"Loving the refund isn't dumb. It just isn't free money.\" That puts the feeling before the lesson and takes the reader's side.",
+      "The last beat should loop back to the hook with dry humour, per the playbook's try-this list. Replace \"Not a gift. A late paycheck.\" with something like \"The IRS says thanks for the loan.\" or \"Not a bonus. Just your own money, late.\" The checklist can stay as the visual.",
+      "\"Check your W-4\" edges toward advice, and some people like a refund as forced savings. Add one light caveat on screen or in the caption: \"Some people like it as forced savings. Just choose it.\" It reads less preachy, gives disagreers something to reply to, and keeps it example-not-advice. Also swap the checklist item \"Look at your withholding\" for plainer words: \"See how much tax comes out of each paycheck.\"",
+      "Stakes are modest: $100 a month doesn't hit hard. Keep $1,200 as the single number, but frame it as \"$1,200 of your pay sat with the IRS for a year\" so the size is felt in one number. The send CTA is good because it names the friend planning the trip. Don't use another send CTA on the next post."
+    ]
+  },
+  "scheduled_at": "2026-12-22T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 115",
+  "beats": [
+    {
+      "line": "Your $1,200 refund isn't a bonus. It's your pay.",
+      "text": "Your $1,200 refund isn't a ==bonus==. It's your pay.",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "A refund is a ==bonus==",
+        "fact": "Your own ==pay==, held back all year",
+        "flip_at": 1.0
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $100 a month, held back.",
+      "text": "$100 a month adds up",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "==$100== a month, held back",
+        "items": [
+          [
+            "Jan",
+            "$100"
+          ],
+          [
+            "Mar",
+            "$300"
+          ],
+          [
+            "Jun",
+            "$600"
+          ],
+          [
+            "Sep",
+            "$900"
+          ],
+          [
+            "Dec",
+            "$1,200"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A big refund is a loan to the IRS. Zero interest.",
+      "text": "You lent it. Interest: $0.",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "interest paid to you on the ==$1,200== you lent out"
+      },
+      "cta": false
+    },
+    {
+      "line": "It's a late paycheck. Check your W-4 this January.",
+      "text": "Not a gift. A late paycheck.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "One check for ==January==",
+        "items": [
+          "Open your W-4",
+          "Look at your withholding",
+          "Ask: refund or paycheck?"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your refund isn't a bonus",
+  "cover_sub": "it's your own pay",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.627
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-22T20:30:00-05:00",
+    "status": "queued"
+  }
+}
