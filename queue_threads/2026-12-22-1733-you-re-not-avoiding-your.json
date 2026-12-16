@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "time": "17:33",
+  "scheduled_at": "2026-12-22T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you're not avoiding your bank app. you're avoiding the feeling it gives you.\n\ntwo minutes of looking usually hurts less than a month of not looking. which app are you avoiding?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "The first line is a good feeling-first flip, but it's a common therapy-style take. Make it more concrete.",
+      "'bank app' is a concrete noun. Use it instead of 'your money'.",
+      "'usually hurts less' is an unsupported claim. Soften it or frame it as a stance."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-22-1733-you-re-not-avoiding-your.jpg",
+  "card": "You're not avoiding money. You're avoiding the ==feeling==."
+}

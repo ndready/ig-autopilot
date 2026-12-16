@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "time": "08:33",
+  "scheduled_at": "2026-12-22T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your friday delivery isn't the problem. the fees on top are.\n\nthey add up to $416 a year. keep them or cut them?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 65,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "The myth flip works and the math is right ($8 x 52 = $416). But the worked 'x 52 =' line is the kind of example Threads shouldn't carry.",
+      "Lead with the yearly $416 only. Drop the chain of numbers.",
+      "The ending is just a result. Close on a stance or a 3-word question."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-22-0833-your-friday-delivery-isn.jpg",
+  "card": "==$8== of fees x 52 Fridays = [-$416]"
+}

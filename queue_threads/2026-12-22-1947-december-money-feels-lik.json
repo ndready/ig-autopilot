@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "time": "19:47",
+  "scheduled_at": "2026-12-22T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "december money feels like a group chat you muted.\n\nrate it 1 to 10. 10 is calm, 1 is hiding from the card statement.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Easy to answer, but it's a generic engagement prompt with no point of view.",
+      "Open with a vivid feeling, like muting a group chat, instead of an instruction ('rate your...').",
+      "The '1 is hiding from the card statement' line is good. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

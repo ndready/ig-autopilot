@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "time": "09:37",
+  "scheduled_at": "2026-12-22T09:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'too small to matter' is the sentence that keeps your savings at $0.\n\nthe first $10 isn't about the money. it's proof you're someone who does it.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "'most people never start' is an unsupported claim. Say it about the reader instead.",
+      "'it's too small to matter' is a good named thought. Tie it to a result, like staying at $0.",
+      "The $10 is too trivial to feel. Frame the stake as the habit, not the amount."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-22-0937-too-small-to-matter-is-t.jpg",
+  "card": "Too small to matter? ==Start== at $10."
+}

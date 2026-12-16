@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "time": "15:43",
+  "scheduled_at": "2026-12-22T15:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "nobody decides to pay $720 a year for apps they forgot about.\n\nit just arrives a month at a time. which one's yours?",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.2,
+    "pass": false,
+    "notes": [
+      "Math error: $10 at a time over 12 months is $120, not $720. $720 needs $60 a month. Fix the numbers.",
+      "'background noise' is vague. Name the thing: apps they forgot about.",
+      "'$10 at a time' doesn't connect to the $720 headline. Keep one number only."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-22-1543-nobody-decides-to-pay-72.jpg",
+  "card": "Six ==$10== plans = [-$720] a year"
+}

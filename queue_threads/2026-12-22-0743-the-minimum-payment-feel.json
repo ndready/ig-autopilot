@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "time": "07:43",
+  "scheduled_at": "2026-12-22T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the minimum payment feels responsible. it's built to last.\n\non a $3,000 card, is that months or years?",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "'how many years' with no APR or minimum stated is a guessing game with no checkable answer. Make the answer visible.",
+      "'guess: how many years...' is a long, clunky ask. Make it a quick two-option question.",
+      "The first line is strong: the 'feels responsible' contradiction works."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-22",
+  "time": "14:43",
+  "scheduled_at": "2026-12-22T14:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "rent over half your paycheck isn't a character flaw. it's hard mode.\n\nhard mode gets a smaller first goal, not a bigger guilt trip. $10 counts.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Strong take and the math holds ($1,650 / $3,000 = 55%). But it gives the reader nothing to do, so usefulness is below 7.",
+      "Two dollar figures is on the edge. State 'more than half' and skip the numbers.",
+      "The 'not bad with money' framing is on the playbook's use-sparingly list. Reword it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-22-1443-rent-over-half-your-payc.jpg",
+  "card": "[-$1,650] of $3,000 on rent is ==hard mode==."
+}

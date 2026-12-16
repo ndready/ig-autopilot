@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "time": "12:13",
+  "scheduled_at": "2026-12-22T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "everyone has one bill whose due date they only learned from a $35 late fee.\n\nwhich bill was yours?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'mine was ___' is a fill-in-the-blank gimmick. It also implies a personal story you don't have. Ask them directly.",
+      "There's no number, so the cost of the lesson is missing. Add the late fee.",
+      "'everyone' is a bit vague. 'whose due date' is slightly clunky."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
