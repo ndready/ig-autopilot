@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-22",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Pay in 4 on time probably doesn't build your credit",
+  "angle": "Myth flips to math on one $200 order: $50 x 4, most plans don't report on-time payments, and a missed one can reach collections.",
+  "pillar": "debt_basics",
+  "score": 74,
+  "hook_formula": 22,
+  "hook": "Your pay-in-4 streak probably built ==$0== of credit.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your pay-in-4 streak probably built ==$0== of credit.",
+      "score": 82
+    },
+    {
+      "formula": 12,
+      "text": "\"It builds my credit.\" Your pay-in-4 ==probably== doesn't.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you pay-in-4 is often ==unreported==.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==trusts== their pay-in-4 streak.",
+      "score": 58
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==doubt== your pay-in-4 credit boost.",
+      "score": 55
+    }
+  ],
+  "caption": "Your pay-in-4 streak probably built $0 of credit.\nOn a $200 order, that's $50 x 4. Many plans still don't report on-time payments, so check if yours does. A missed one can get sent to collections.\nSend this to the friend who says pay-in-4 is building their credit.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.5,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: '$0 of credit' is stated as fact in the hook, beat 4 line ('that streak is $0') and the caption, but the brief only says 'probably'. Some plans do report now. Keep the hedge everywhere. Beat 4 line: 'Check if yours reports. If it doesn't, that streak counts for nothing.' Drop the flat '$0'.",
+      "Accuracy: 'One miss can hurt more' plus 'collections' reads as if a missed payment will go to collections. Say what the brief says: 'A missed one can reach collections.' In the versus card, change the right note from 'can happen' to 'if it goes unpaid' or 'in some cases'. Don't claim collections is the likely outcome.",
+      "Accuracy: the versus card's 'paid on time: maybe $0' sets a vague 'maybe' against a hard word, 'collections'. Make it parallel and honest: left 'on time: often no credit', right 'missed: can hit collections'. Both sides then carry the same hedge.",
+      "Stakes and arc: the whole reel is a $200 order, so nothing feels big. Beat 1's receipt shows $50 x 4 = $200 but never links to the hook's '$0'. Add one line of consequence, for example 'Four on-time payments. Zero credit score change.' Make the payoff a clear contrast, not another restatement of the hook.",
+      "Hook: 'Your pay-in-4 streak probably built $0 of credit.' is a good thing-you-do plus one number, and it fits the playbook's 'Your [named thing]' test. 'Pay-in-4' is jargon, though. Try 'Your Klarna streak...' only if the brand naming is allowed. Otherwise keep it as is, and consider 'buy now, pay later' on screen once for clarity.",
+      "Last beat and CTA: the checklist ends on 'Pay on time anyway', which is a flat item. The playbook asks for a loop-back to the hook. Try a dry closer: 'Your streak may be perfect. The credit bureaus may never know.' The caption send CTA names the friend, which is good. Keep it, but make sure the previous post didn't use a send CTA too.",
+      "Visual: the four visuals (receipt, flip, versus, checklist) vary well. The receipt is just four identical $50 lines, so make it climb (running total $50, $100, $150, $200) to show the stack. The flip has the myth in a long sentence, so shorten the on-screen text to 6 words or fewer. The target is 10-18 seconds with 4 beats, so keep each beat tight."
+    ]
+  },
+  "scheduled_at": "2026-12-22T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 112",
+  "beats": [
+    {
+      "line": "Your pay-in-4 streak probably built $0 of credit.",
+      "text": "Your pay-in-4 streak probably built ==$0== of credit.",
+      "label": "the myth",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$200== order",
+        "items": [
+          [
+            "Payment 1 of 4",
+            "[-$50]"
+          ],
+          [
+            "Payment 2 of 4",
+            "[-$50]"
+          ],
+          [
+            "Payment 3 of 4",
+            "[-$50]"
+          ],
+          [
+            "Payment 4 of 4",
+            "[-$50]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$200]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Four $50 payments, on time. Many plans don't report them.",
+      "text": "On time. Often ==not reported==.",
+      "label": "the math",
+      "visual": {
+        "type": "flip",
+        "myth": "On-time pay-in-4 builds my credit",
+        "fact": "Many plans still don't report it.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Miss one, and it can go to collections.",
+      "text": "One miss can hurt ==more==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "paid on time",
+          "value": "maybe $0",
+          "note": "often not reported"
+        },
+        "right": {
+          "label": "one missed",
+          "value": "collections",
+          "note": "can happen"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Check if yours reports. If not, that streak is $0.",
+      "text": "Check if your plan ==reports==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before the next order",
+        "items": [
+          "Does your plan report?",
+          "Look in the plan's terms",
+          "Pay on time anyway"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Pay-in-4 streak? ==$0== credit.",
+  "cover_sub": "most people guess wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.691
+  }
+}

@@ -1,28 +1,5 @@
 [
   {
-    "kind": "threads",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "'three months of bills sounds impossible' is a decent feeling, but the reader has to decode what it refers to. Name the thing: 'a three-month emergency fund.'",
-      "Add the consequence that matches the felt problem: 'so most people never start.'",
-      "'don't start there' is a mild command. Frame it as the carousel's angle: 'today's carousel starts with one week instead.'",
-      "The three months vs one week contrast is the only pair of numbers. Keep it that way and add no others."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Accuracy is fine: $28 x 52 = $1,456, $600 x 12 = $7,200, and the gap is $5,744. The problem is the claim. 'Your rent is [why you're broke]' is stated as fact, but the body only covers a rent increase. Change the hook to 'That $28 lunch isn't why you're broke. Your rent hike is.' or soften the beat 2 line to 'If your rent went up $600 a month, that's $7,200 a year.' The $600 is illustrative, so keep it framed as an if.",
-      "The comparison is lopsided. A weekly lunch against a rent jump is a strawman, and it echoes the viral O'Leary debate that is already fading. Make it more personal and more universal: 'Rent at $1,200 a month is $14,400 a year. Lunch is $1,456.' That uses a number every viewer owns, so it needs no 'illustrative' caveat. It also gives you one bigger number, and the stakes get stronger.",
-      "Beats 2 and 3 say the same thing twice (the bars, then the $5,744 count). Cut the gap beat, or use it for the action. Beat 3 could be 'Rent x 12. That's your real number.' Beat 4 could then loop back to the hook with 'Now the lunch is just lunch.' The action is also vague. 'Find your biggest yearly line' needs to be something doable today, like 'Multiply your rent by 12.'",
-      "The visuals are weak. Beat 1 (the hook) and beat 4 have no visual. Give beat 1 a versus or split: a lunch receipt for $28 on one side and a rent line on the other, with the word 'rent' highlighted. Make beat 4 a checklist or flip, for example a lunch tick-box marked 'allowed'. Right now only 2 of 4 beats show anything, and one of those repeats the other.",
-      "Talkability and shareability are low. There is no send prompt and no named person, and the CTA is the generic follow line. Add a caption line such as 'Send this to the friend who says skip the lunch.' Also consider the alternate hook 'You're allowed to buy the lunch.' It takes the reader's side with a feeling first and may stop more thumbs. If you keep the current hook, the bold 'No. It's the rent.' energy is good, but add one comment prompt answerable in 3 words, like 'What's your rent?'"
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.7,
     "pass": false,
@@ -3509,6 +3486,30 @@
       "Math load: beat 2 text '$8 x 52 Fridays = $416 (example)' repeats the hook's $416 and adds $8 and 52 on one screen. Let the flip carry it: myth 'The burrito is the leak', fact 'The fees are. $8 a Friday.' Then show '$416' only in the final count beat. That keeps to one number that matters and makes the reveal land later.",
       "Talkability: the draft is correct but a bit bland. The reader needs something to argue with or tag. Add a gentle stance to beat 2's voice line: 'You don't need to stop ordering. You need to stop tipping the app.' Make the caption end on a 3-word question: 'What's your Friday order?' The send CTA to 'whoever orders every Friday' is good, but follow it with the comment question in the caption so replies have somewhere to go.",
       "Stakes and originality: $416 is fine but delivery-fee math is a well-worn angle. Give it a fresher frame: '$416 is a free month of groceries' or 'the fees alone are a $416 side order'. Use that in the last beat instead of just repeating '$416', so the final count shows what the money could have been. Keep it to one comparison, not a chain of numbers."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: 'Most plans report nothing' and 'probably $0 credit built' are stated as flat facts, and reporting is changing (some providers now report to bureaus). Add one caveat that matters on screen or in the caption, e.g. 'Check if yours reports' or 'Many plans still don't report.' Don't present 'it can hit collections' as typical. Say 'a missed one can get sent to collections' in the caption too.",
+      "Hook: 'Paid your pay-in-4 on time? It probably didn't count.' is a yes/no question up front, and the playbook says to open with a named thing the viewer owns or does plus one $ number. Try: 'Your pay-in-4 streak probably built $0 of credit.' It is one idea, one number, no setup, and it loops cleanly into the last beat.",
+      "Usefulness: the reel diagnoses but gives nothing to do today. The last beat is just '$0 built'. Replace it with a rule to remember, e.g. 'Credit builds on a card, not a pay-in-4' or 'Check if your plan reports.' That also gives you a save line. Keep it as an example, not advice language.",
+      "Shareability and talkability: there's no send or save prompt, and the caption ends on the generic follow line only. Add a named-person line in the caption, e.g. 'Send this to the friend who says pay-in-4 is building their credit.' It's a send CTA, so skip it on the next post and use a save CTA there.",
+      "Beat 2 and the on-screen text: 'Four payments. Nothing reported.' sits alongside a flip card that already says '$50 x 4 = $200. Most plans report nothing.' That's the same message three times (beat 2, flip, beat 4 '$200 paid. Probably $0 built'). Cut the repeat and use beat 4 for the new payoff, such as the rule above. Also make the stakes feel real: put the $200 order in beat 1 so the viewer sees the order they actually placed."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: '$0 of credit' is stated as fact in the hook, beat 4 line ('that streak is $0') and the caption, but the brief only says 'probably'. Some plans do report now. Keep the hedge everywhere. Beat 4 line: 'Check if yours reports. If it doesn't, that streak counts for nothing.' Drop the flat '$0'.",
+      "Accuracy: 'One miss can hurt more' plus 'collections' reads as if a missed payment will go to collections. Say what the brief says: 'A missed one can reach collections.' In the versus card, change the right note from 'can happen' to 'if it goes unpaid' or 'in some cases'. Don't claim collections is the likely outcome.",
+      "Accuracy: the versus card's 'paid on time: maybe $0' sets a vague 'maybe' against a hard word, 'collections'. Make it parallel and honest: left 'on time: often no credit', right 'missed: can hit collections'. Both sides then carry the same hedge.",
+      "Stakes and arc: the whole reel is a $200 order, so nothing feels big. Beat 1's receipt shows $50 x 4 = $200 but never links to the hook's '$0'. Add one line of consequence, for example 'Four on-time payments. Zero credit score change.' Make the payoff a clear contrast, not another restatement of the hook.",
+      "Hook: 'Your pay-in-4 streak probably built $0 of credit.' is a good thing-you-do plus one number, and it fits the playbook's 'Your [named thing]' test. 'Pay-in-4' is jargon, though. Try 'Your Klarna streak...' only if the brand naming is allowed. Otherwise keep it as is, and consider 'buy now, pay later' on screen once for clarity."
     ]
   }
 ]

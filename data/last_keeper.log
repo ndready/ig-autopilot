@@ -20,3 +20,16 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-16 05:12:17.991693925 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 15.6s
+[autopilot] generate: 2026-12-22-0745-delivery-fees-one-weekly-order-s-fees-ex (reel, editor 6.8, hook #18 score 85, grade 5.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: 'Most plans report nothing' and 'probably $0 credit built' are stated as flat facts, and reporting is changing (some providers now report to bureaus). Add one caveat that matters on screen or in the caption, e.g. 'Check if yours reports' or 'Many plans still don't report.' Don't present 'it can hit collections' as typical. Say 'a missed one can get sent to collections' in the caption too.", "Hook: 'Paid your pay-in-4 on time? It probably didn't count.' is a yes/no question up front, and the playbook says to open with a named thing the viewer owns or does plus one $ number. Try: 'Your pay-in-4 streak probably built $0 of credit.' It is one idea, one number, no setup, and it loops cleanly into the last beat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: '$0 of credit' is stated as fact in the hook, beat 4 line ('that streak is $0') and the caption, but the brief only says 'probably'. Some plans do report now. Keep the hedge everywhere. Beat 4 line: 'Check if yours reports. If it doesn't, that streak counts for nothing.' Drop the flat '$0'.", "Accuracy: 'One miss can hurt more' plus 'collections' reads as if a missed payment will go to collections. Say what the brief says: 'A missed one can reach collections.' In the versus card, change the right note from 'can happen' to 'if it goes unpaid' or 'in some cases'. Don't claim collections is the likely outcome."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: '$0 of credit' is stated as fact in the hook, beat 4 line ('that streak is $0') and the caption, but the brief only says 'probably'. Some plans do report now. Keep the hedge everywhere. Beat 4 line: 'Check if yours reports. If it doesn't, that streak counts for nothing.' Drop the flat '$0'.", "Accuracy: 'One miss can hurt more' plus 'collections' reads as if a missed payment will go to collections. Say what the brief says: 'A missed one can reach collections.' In the versus card, change the right note from 'can happen' to 'if it goes unpaid' or 'in some cases'. Don't claim collections is the likely outcome."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 13.7s
