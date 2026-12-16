@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-22",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Your 2026 money Wrapped, written as 'you' with illustrative numbers",
+  "angle": "A no-judgment recap that ends on one number: $25 on payday x 12 = $300, plus 3 things to carry into 2027.",
+  "pillar": "guilt_free",
+  "score": 70,
+  "hook_formula": 6,
+  "hook": "Your year had a ==$2,400== leak. No judgment.",
+  "style": "receipt",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Your year had a ==$2,400== leak. No judgment.",
+      "score": 86
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to open your ==statement==.",
+      "score": 80
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your card statement isn't a verdict. It's a ==receipt==.",
+      "score": 78
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you dread your card statement, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you a ==$300== year still counts.",
+      "score": 66
+    }
+  ],
+  "caption": "Your example year had a $2,400 leak. No judgment.\nOn $3,000 a month, that's about $200 slipping out each month. Moving $25 on payday, 12 times, is $300 by next December.\nFollow for one money page a day\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.5,
+    "hook_words": 8,
+    "numbers": 31,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 8,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Cover: 'Your year had a $2,400 leak' states an invented fact about the reader as if it were true. The sub 'An example year, so you can see yours.' carries too little weight at that size. Put the disclosure in the kicker ('example year, not yours') and open with the felt scene instead: 'Your 2026 money Wrapped. No judgment.' (the brief hook), with $2,400 as the first big number on slide 3. If you keep the leak hook, 'leak' needs a beat to land, so test 'Where did your $200 a month go?' as an alternative.",
+      "Slides 8 and 9 repeat each other: the checklist's 'Move $25 on payday' and the table's '$25 x 12 = $300' cover the same ground as slide 6 and slide 7. That's three slides on one idea. Cut slide 9 or turn it into the screenshot slide and remove the math from slide 6 so the $300 payoff lands once, with weight.",
+      "Slide 6: 'Plugging it all is a fantasy. $25 is Tuesday-proof.' is vague and the 'Tuesday' joke doesn't connect to payday. Write: 'You won't plug it all. $25 on payday is small enough to keep.' This keeps the dry humour and says what you mean.",
+      "Stakes are soft: the payoff is $300 against a $2,400 leak, so the fix recovers only 12% of it. Make that honest and appealing on the versus slide: 'It's 30% of your first $1,000, and you didn't track a single purchase.' Then the one number to remember is $300, not a chain of $2,400, $200 and $25.",
+      "Slide 5 bars: 'Delivery' and 'Impulse orders' overlap, and 'Little treats' on the receipt is a separate $3,600 line. Rename them so they are clearly different (e.g. 'Food delivery', 'Late-night add-to-carts'), and tag BNPL as 'Buy-now-pay-later fees' to match the audience's pain. Slide 2's 'Every month. That's not a character flaw.' is good, so keep it. Add one 'this is me' prompt in the caption, such as 'Which bar is yours?', because the current caption has no 3-word comment question."
+    ]
+  },
+  "scheduled_at": "2026-12-22T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 113",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your year had a ==$2,400== leak. No judgment.",
+      "sub": "An example year, so you can see yours.",
+      "kicker": "money wrapped"
+    },
+    {
+      "template": "step",
+      "label": "sound familiar?",
+      "title": "You paid rent, covered bills, and still hit ==$0==.",
+      "body": "Every month. That's not a character flaw."
+    },
+    {
+      "template": "table",
+      "kicker": "example year, not yours",
+      "title": "The year's ==receipt==",
+      "rows": [
+        [
+          "Money in ($3,000 a month)",
+          "[+$36,000]"
+        ],
+        [
+          "Rent, paid 12 of 12",
+          "[-$14,400]"
+        ],
+        [
+          "Food, bills",
+          "[-$15,600]"
+        ],
+        [
+          "Little treats",
+          "[-$3,600]"
+        ],
+        [
+          "Leaked",
+          "[-$2,400]"
+        ]
+      ],
+      "total": [
+        "Saved",
+        "$0"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$200",
+      "title": "a month, gone before you ==noticed==. Not a crime."
+    },
+    {
+      "template": "bars",
+      "title": "Where the leak ==went==",
+      "items": [
+        [
+          "Delivery",
+          "$900"
+        ],
+        [
+          "Impulse orders",
+          "$600"
+        ],
+        [
+          "Subscriptions",
+          "$480"
+        ],
+        [
+          "BNPL late fees",
+          "$420"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the fix",
+      "title": "Start with ==$25== from the leak.",
+      "body": "Plugging it all is a fantasy. $25 is Tuesday-proof.",
+      "math": [
+        "Payday transfer [+$25]",
+        "x 12 paydays",
+        "= [+$300] by December"
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Same paycheck, different ==December==",
+      "left": {
+        "label": "This year",
+        "value": "$0",
+        "note": "nothing left, no system"
+      },
+      "right": {
+        "label": "Next year",
+        "value": "$300",
+        "note": "30% of your first $1,000"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "3 things to carry into ==2027==",
+      "items": [
+        "Move $25 on payday",
+        "Keep one treat. No apology.",
+        "Open your statement monthly, with coffee"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The next-year ==plan==",
+      "rows": [
+        [
+          "Payday transfer",
+          "[+$25]"
+        ],
+        [
+          "Paydays in a year",
+          "12"
+        ],
+        [
+          "Treats kept",
+          "Yes"
+        ]
+      ],
+      "total": [
+        "Saved by next December",
+        "$300"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who's scared to open their statement.",
+      "body": "Examples, not advice. One page, one habit a day."
+    }
+  ],
+  "alt_text": "Ten-slide carousel titled Your year had a $2,400 leak, an example year. It shows a receipt for $3,000 a month with rent paid 12 of 12 months, a big $200 a month number, a bar chart of the leak (delivery, impulse orders, subscriptions, BNPL late fees), a $25 payday transfer times 12 equals $300, a this-year versus next-year comparison, a checklist of 3 things for 2027, a plan table and a send-to-a-friend slide.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 3 (table)",
+      "msg": "text still overflows after shrinking: table"
+    },
+    {
+      "level": "error",
+      "at": "item 5 (bars)",
+      "msg": "text still overflows after shrinking: title"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-22T12:00:00-05:00",
+    "status": "queued"
+  }
+}

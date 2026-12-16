@@ -33,3 +33,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 13.7s
+[autopilot] generate: 2026-12-22-0900-pay-in-4-on-time-probably-doesn-t-build (reel, editor 6.6, hook #22 score 82, grade 1.5, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-22 gate failed (1): ['Slides [6] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Cover: 'Your 2026 money ==Wrapped==. No judgment.' is clear and has no math, but the feeling is only implied. 'No judgment' is the permission, so lead with the thing they own. Try 'Your card statement has a 2026 story. No judgment.' Or keep 'Wrapped' and make the sub name the fear: 'For anyone who dreads opening their statement.' The current sub, 'Example numbers. Real feelings. Zero grades.', is cute but doesn't earn the swipe.", "Slide 2 says 'You remember the guilt, not the wins', but the receipt that follows has no wins. It ends at '$0 left'. Either add a line that is a win (for example 'Rent paid 12 of 12 months') or change the title to 'You remember the guilt. The receipt is calmer.' Right now the setup and the example don't match."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.9 (best 7.2) -> rewrite: ["Cover: 'Your card statement has a 2026 ==story==. No judgment.' leans on the abstract word 'story' and has no thing-plus-number, which the playbook says holds viewers poorly. Try 'Your card statement isn't a verdict. It's a ==receipt==.' or 'Your 2026 leaked ==$2,400==. No judgment.' The sub 'For anyone who dreads opening it' is good, so keep it.", "Stakes: the post ends on $300, which is small. The $2,400 leak is the number that stings. Make it the big_number or the bars headline and the cover hook, then land $300 as the fix. On the versus slide, change the note 'Almost a third of your first $1,000' to 'That's 30% of your first $1,000'. $300 is exactly 30%, so 'almost a third' overstates it."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.1 (best 7.2) -> rewrite: ['Math checks out. The receipt sums to $36,000 in and out, $2,400 is $200 a month, the bars add to $2,400, $25 x 12 is $300, and $300 is 30% of $1,000. No numbers to fix. Keep it that way if you edit the rows.', "Slide 2, 'Rent got ==paid== 12 of 12.' with the label 'start here', is the weakest slide. It's a lone line with nothing to see, and it doesn't set up the receipt. Replace it with a felt-problem slide, e.g. 'Every month you paid rent, covered bills, and still hit payday at $0.' Or cut it so the receipt comes straight after the cover."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 3 (table)', 'msg': 'text still overflows after shrinking: table'}, {'level': 'error', 'at': 'item 5 (bars)', 'msg': 'text still overflows after shrinking: title'}]
