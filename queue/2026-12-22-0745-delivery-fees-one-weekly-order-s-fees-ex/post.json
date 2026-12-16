@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-22",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Delivery fees: one weekly order's fees (example $8) add up to $416 a year",
+  "angle": "Feeling first: the food isn't the leak, the fees are. $8 x 52 = $416, labeled as an example, with the food on top.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 18,
+  "hook": "Your Friday delivery fees cost ==$416== a year.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "Your Friday delivery fees cost ==$416== a year.",
+      "score": 85
+    },
+    {
+      "formula": 22,
+      "text": "Your Friday burrito isn't the leak. The ==$8== fees are.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to love Friday delivery. Not the ==fees==.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you order every Friday, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what delivery ==fees== add up to.",
+      "score": 62
+    }
+  ],
+  "caption": "Your Friday delivery fees cost $416 a year.\nExample: $8 of fees on one weekly order, times 52 Fridays, is $416. The burrito was fine. The side order wasn't.\nSend this to the friend who orders every Friday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.3,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the hook 'Your Friday delivery fees cost $416 a year.' states an example as fact for everyone, and 'example' only shows up in beat 1's receipt title. Soften it to 'Friday delivery fees can cost $416 a year.' or 'An $8 Friday fee is $416 a year.' Keep '(example)' on screen in beat 1 and in the caption.",
+      "Usefulness: beat 3 says 'Keep the food. Trim the fees.' but gives no action. The versus shows food $18 vs fees $8, which is not a swap, and the label says 'the swap'. Show a real swap instead: left 'Delivery $8 fees', right 'Pickup, fees mostly gone'. Make the on-screen text 'Pick up this Friday.' Replace 'Pickup usually drops the delivery fee' with a line that is true as written, since pickup removes the $3 delivery fee but often not the service fee. Say 'pickup cuts the delivery fee', not 'drops $8'.",
+      "Math load: beat 2 text '$8 x 52 Fridays = $416 (example)' repeats the hook's $416 and adds $8 and 52 on one screen. Let the flip carry it: myth 'The burrito is the leak', fact 'The fees are. $8 a Friday.' Then show '$416' only in the final count beat. That keeps to one number that matters and makes the reveal land later.",
+      "Talkability: the draft is correct but a bit bland. The reader needs something to argue with or tag. Add a gentle stance to beat 2's voice line: 'You don't need to stop ordering. You need to stop tipping the app.' Make the caption end on a 3-word question: 'What's your Friday order?' The send CTA to 'whoever orders every Friday' is good, but follow it with the comment question in the caption so replies have somewhere to go.",
+      "Stakes and originality: $416 is fine but delivery-fee math is a well-worn angle. Give it a fresher frame: '$416 is a free month of groceries' or 'the fees alone are a $416 side order'. Use that in the last beat instead of just repeating '$416', so the final count shows what the money could have been. Keep it to one comparison, not a chain of numbers."
+    ]
+  },
+  "scheduled_at": "2026-12-22T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 111",
+  "beats": [
+    {
+      "line": "Your Friday delivery fees cost $416 a year.",
+      "text": "Your Friday delivery fees cost ==$416== a year.",
+      "label": "one order",
+      "visual": {
+        "type": "receipt",
+        "title": "One ==Friday== order (example)",
+        "items": [
+          [
+            "Burrito bowl",
+            "[-$18]"
+          ],
+          [
+            "Delivery fee",
+            "[-$3]"
+          ],
+          [
+            "Service fee",
+            "[-$3]"
+          ],
+          [
+            "Small order fee",
+            "[-$2]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$26]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The burrito's fine. It's $8 of fees, 52 Fridays.",
+      "text": "$8 x 52 Fridays = ==$416== (example)",
+      "label": "the turn",
+      "visual": {
+        "type": "flip",
+        "myth": "The burrito is the leak",
+        "fact": "$8 of fees x 52 Fridays = $416",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Pickup usually drops the delivery fee.",
+      "text": "Keep the food. ==Trim== the fees.",
+      "label": "the swap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "food",
+          "value": "$18",
+          "note": "keep it"
+        },
+        "right": {
+          "label": "fees",
+          "value": "$8",
+          "note": "pickup cuts some"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "The $416 was the side order. Send this to whoever orders every Friday.",
+      "text": "Burrito: fine. Side order: ==$416==.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$416",
+        "label": "the side order, every year"
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Friday fees: $416 a year",
+  "cover_sub": "it's not the burrito",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.632
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-22T09:45:00-05:00",
+    "status": "queued"
+  }
+}
