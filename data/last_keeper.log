@@ -33,3 +33,17 @@
 [autopilot] llm[reel] ok
 [0;93m2026-12-17 05:16:00.818363494 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 14.6s
+[autopilot] generate: 2026-12-23-0745-card-minimum-payments-guess-the-years-on (reel, editor 6.9, hook #3 score 78, grade 5.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Hook 'Your rent renewal is a quiet $900 pay cut.' makes the reader do the $75 x 12 step in their head, and the $75 is only revealed in beat 2. It does start with a thing they own (rent renewal) plus one number, which fits the playbook. Keep it, but make beat 2 land the reveal visibly. Don't add a second number to the hook.", "Beat 3 versus is empty: both sides show '$75' and the labels 'let it leak' / 'pick it first' don't contrast anything. Replace it with a real A-vs-B. Left: 'Rent up $75, no plan' with note 'gone by the 20th, no idea where'. Right: '$75 moved on payday' with note 'to a savings transfer'. Or show a climbing stack of $75 x 12 filling up to $900."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.3) -> rewrite: ['Accuracy, the versus beat: "Rent up $75, no plan = $0" against "$75 moved on payday = $900" implies saving $75 cancels the rent hike. It doesn\'t. The $75 already goes to the landlord, so a transfer means finding $75 somewhere else. Change the right side to "Find $75 elsewhere, move it on payday" with the value "$900 saved". Change the left side to "Rent up $75, nothing changed" with the value "$900 less a year". Drop the "$0 / gone, no idea where" framing.', 'Beat 4 and the caption: "The $900 just has a job now" and "give it a job" muddle the logic. The $900 went to rent, not to a job. Rewrite beat 4 as: "Rent took $900. Take $900 back, $75 a payday." It loops back to the hook\'s pay cut and the line is honest.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 3 'Find $75 elsewhere' is the whole action and it's vague. Name two or three places the $75 could come from, e.g. 'Cut one $45 subscription and $30 of delivery'. Then the viewer can act today. Keep it to one line on screen.", "Beat 3 right side says '$900 saved' and 'you take it back'. That's misleading. Finding $75 elsewhere offsets the rent rise, it doesn't save $900 extra, and the landlord still gets the $900. Write '$75 covered, paycheck whole' or 'Pay cut cancelled'. The viewer shouldn't think they've gained $900."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.7s

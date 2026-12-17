@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-23",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Rent renewal vs a salary that stayed put",
+  "angle": "Dry take on an example $75 a month rent rise: $75 x 12 = $900 a year, a quiet pay cut, then one move: decide where $75 a month goes before it leaks.",
+  "pillar": "paycheck_math",
+  "score": 70,
+  "hook_formula": "real_cost",
+  "hook": "Your rent renewal is a quiet ==$900== pay cut.",
+  "style": "countup",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "real_cost",
+      "text": "Your rent renewal is a quiet ==$900== pay cut.",
+      "score": 86
+    },
+    {
+      "formula": "the_objection",
+      "text": "\"It's only $75.\" That's ==$900== a year.",
+      "score": 74
+    },
+    {
+      "formula": "nobody_tells_you",
+      "text": "Nobody tells you a rent hike is a ==pay cut==.",
+      "score": 72
+    },
+    {
+      "formula": "contradiction",
+      "text": "Rent went up ==$75==. Your pay didn't.",
+      "score": 80
+    },
+    {
+      "formula": "the_callout",
+      "text": "If your lease renews soon, ==read this==.",
+      "score": 62
+    }
+  ],
+  "caption": "Your rent renewal is a quiet $900 pay cut.\nExample: rent up $75 a month is $900 a year on the same salary. On payday, move $75 first: a $45 subscription, $30 of delivery.\nSend this to the friend whose lease renews in January. What's your rent rise?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.1,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 3 is muddled. 'Move $75 first: a $45 subscription, $30 of delivery' doesn't say whether the $75 goes to savings or whether those two items are what you cut to find it. Rewrite the voice line as: 'On payday, send $75 to savings first. Cut a $45 subscription and $30 of delivery to cover it.' Or drop the $45/$30 split entirely.",
+      "Beat 3 has too many numbers: $75, $45, $30 in the voice line, plus $2,800, $1,275 and $1,450 on screen. The one number that matters is $900, with $75 as its source. Cut the $45/$30 breakdown from the voice line and keep the split visual to 'Rent / Moved first $75 / The rest'. Then a tired viewer isn't doing sums.",
+      "The last beat is the weakest. 'You decide where $75 goes' is flat and doesn't return to the hook's $900 or the dry tone. Try 'Rent raised it. Your $75 still gets a job.' Or loop back directly: 'Same salary. $900 that you choose, not your landlord.' The on-screen rule should be one short line to remember.",
+      "Beats 1 and 4 are text only, so a sound-off viewer gets two plain text cards out of four. Give beat 1 a visual, such as a lease line flipping from $1,200 to $1,275 beside an unchanged $2,800 paycheck. Give beat 4 a closing visual, such as the $900 count-up ending in a 'savings' stack. That also varies the screen, which is currently count then split.",
+      "The caption and CTA are good: a named friend and a 3-word question. Make it more talkable by using the objection in the caption: 'It's only $75' is what everyone says. Tie the stakes to the promise too, e.g. '$900 is almost your first $1,000.' Also say the action in the caption: 'send $75 to savings on payday'."
+    ]
+  },
+  "scheduled_at": "2026-12-23T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 118",
+  "beats": [
+    {
+      "line": "Your rent renewal is a quiet $900 pay cut.",
+      "text": "Your rent renewal is a quiet ==$900== pay cut.",
+      "label": "renewal day",
+      "cta": false
+    },
+    {
+      "line": "$75 times twelve. A pay cut with better manners.",
+      "text": "A pay cut with better ==manners==",
+      "label": "twelve months",
+      "visual": {
+        "type": "count",
+        "number": "$900",
+        "label": "a year from ==$75== a month, example"
+      },
+      "cta": false
+    },
+    {
+      "line": "On payday, move $75 first: a $45 subscription, $30 of delivery.",
+      "text": "Move ==$75== first",
+      "label": "payday",
+      "visual": {
+        "type": "split",
+        "title": "Example ==$2,800== payday",
+        "items": [
+          [
+            "Rent",
+            "$1,275"
+          ],
+          [
+            "Moved first",
+            "$75"
+          ],
+          [
+            "The rest",
+            "$1,450"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent raised it. You decide where the $75 goes.",
+      "text": "You decide where ==$75== goes",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Rent up. Pay flat.",
+  "cover_sub": "a quiet pay cut",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.723
+  }
+}
