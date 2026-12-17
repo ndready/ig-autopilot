@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-23",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Card minimum payments: guess the years on a $6,700 balance",
+  "angle": "Example from a debt analyst: about 21% APR, minimums only, roughly 18 years; options 5, 10, 18 years, reveal, then the minimum is built to last.",
+  "pillar": "debt_basics",
+  "score": 76,
+  "hook_formula": 3,
+  "hook": "Your $6,700 card minimum has a ==timer==.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 3,
+      "text": "Your $6,700 card minimum has a ==timer==.",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only the minimum.\" That's an ==18-year== plan.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "The minimum payment isn't ==help==. It's a timer.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If you only pay the ==minimum==, watch this.",
+      "score": 63
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who pays the ==minimum== and exhales.",
+      "score": 60
+    }
+  ],
+  "caption": "Your $6,700 card minimum has a timer.\nOne example: at 21% APR with a 3% minimum ($25 floor), minimums only take about 18 years and roughly $8,600 in interest. Your card's formula may differ, so minimums can stretch it past a decade.\nThe minimum is the card company's plan, not yours. Send this to the friend who says \"it's only the minimum.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.6,
+    "hook_words": 7,
+    "numbers": 3,
+    "humanizer": 65,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out. $6,700 x 21% / 12 = $117 interest, and a 3% minimum is $201, which leaves $84 principal. Run to payoff with a $25 floor, it comes to about 18 years and about $8,600 in interest. The $25 floor is what pushes it to 18 years, but it appears only in the caption. Put it on screen in beat 2's question: '21% APR, 3% minimum, $25 floor. How long?' so a sound-off viewer can trust the number.",
+      "Beat 1 hook 'has a timer' is a metaphor, and the viewer doesn't know what it means until beat 3. Make the feeling or the thing they own come first. Try 'Your card minimum is built to last 18 years.' or 'Paying only the minimum? Guess the years.' (the brief's hook, which names the viewer's own behaviour). If you keep 'timer', add a visible clock or countdown to beat 1 so the word has something to point at.",
+      "The quiz gives itself away. 3, 7 and 18 years makes 18 the obvious 'big scary' pick, so the reveal doesn't surprise anyone. Use the brief's 5, 10, 18, or put the answer in the middle (e.g. 8, 18, 30). A wrong guess creates the 'no way' reaction we want in the comments.",
+      "The last beat doesn't loop back to the hook. 'Minimum = the slowest exit' never mentions the timer. End on something like 'The timer starts at $201 a month. You can set the pace.' or the dry line 'Minimum payments: built to last longer than your couch.' Also, the beat 4 text is a rule, but the visual is the $8,600 count. Make the screen say 'Pay more than the minimum', the one thing the viewer can do today.",
+      "The receipt beat shows bracketed values like '[-$117]'. Check that the brackets are the renderer's highlight markup and not literal text on screen. Also trim the beat 2 voice line ('three years, seven, or eighteen?') so it fits the 10-18 second target, and add an engagement prompt that takes three words to answer, such as 'What did you guess?' in the caption."
+    ]
+  },
+  "scheduled_at": "2026-12-23T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 117",
+  "beats": [
+    {
+      "line": "Your $6,700 card minimum has a timer.",
+      "text": "Your $6,700 card minimum has a ==timer==.",
+      "label": "the card",
+      "visual": {
+        "type": "receipt",
+        "title": "Your card ==statement==",
+        "items": [
+          [
+            "Balance",
+            "$6,700"
+          ],
+          [
+            "Interest this month",
+            "[-$117]"
+          ],
+          [
+            "Principal this month",
+            "[-$84]"
+          ]
+        ],
+        "total": [
+          "Minimum due",
+          "[-$201]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "At 21%, paying only the minimum: three years, seven, or eighteen?",
+      "text": "Guess before it flips",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "21% APR, 3% minimum. How long?",
+        "options": [
+          "3 years",
+          "7 years",
+          "18 years"
+        ],
+        "answer": "18 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "Eighteen years. And about $8,600 in interest.",
+      "text": "==18 years==",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "The answer",
+        "options": [
+          "3 years",
+          "7 years",
+          "18 years"
+        ],
+        "answer": "18 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "Minimum payments are the slowest exit.",
+      "text": "Minimum = the ==slowest== exit",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$8,600",
+        "label": "interest on ==$6,700==. One example: 21% APR, 3% minimum"
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Your minimum has a ==timer==",
+  "cover_sub": "21% APR, 3% minimum",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.565
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-23T09:45:00-05:00",
+    "status": "queued"
+  }
+}

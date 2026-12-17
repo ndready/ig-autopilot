@@ -13,3 +13,23 @@
 [autopilot] generate: editor 7.3 (best 7.5) -> rewrite: ["Cover: 'Your 2026 felt expensive. Here's the receipt.' lands the feeling, but 'Here's the receipt' is filler and the cover has no number. Try 'Your 2026 felt expensive. It was $2,400 of leaks.' That's still under 10 words, keeps feeling first, and gives one number. Or keep the cover and put '$2,400 in leaks' in the sub instead of 'Your money Wrapped. Example numbers.' The example-numbers label can move to a small footer.", "Slides 2 and 5 use the 'step' template with no steps and an empty math array. They're really text slides, so switch them to 'text' or give the slide a visual. Slide 2 is a wall of words with no picture. Cut the body to 'Nobody budgets for tired Tuesdays.' and let that carry it."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-22-1000-your-2026-money-wrapped-written-as-you-w-r1 (carousel, editor 7.5, hook #6 score 91, grade 4.2, gate pass)
+[autopilot] keeper: replaced 2026-12-22-1000-your-2026-money-wrapped-written-as-you-w (design lint error) -> 2026-12-22-1000-your-2026-money-wrapped-written-as-you-w-r1
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-23 gate failed (1): ["Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.4 (best 5.4) -> rewrite: ["Accuracy: '18 years' depends on the card's minimum formula, and the draft never states one. A minimum of 1% plus interest, or 2-3% of the balance, gives very different timelines. The figure also comes from one analyst's example. Say the assumption on screen and in the caption, e.g. 'at 21%, minimums only, about 18 years (one example)'. Change 'The minimum is built to last' to something like 'Minimums can stretch it past a decade', so it doesn't claim a universal fact.", "Stakes: 18 years is big, but the dollar cost is missing, and that is the number that stings. If you can verify it, add one line to the reveal or the last beat, such as 'About $X in interest on a $6,700 card'. Don't make up an interest figure. Run the calculation with the same stated assumptions first."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["The math checks out. $6,700 x 21% / 12 = $117 interest, and a 3% minimum is $201, which leaves $84 principal. Run to payoff with a $25 floor, it comes to about 18 years and about $8,600 in interest. The $25 floor is what pushes it to 18 years, but it appears only in the caption. Put it on screen in beat 2's question: '21% APR, 3% minimum, $25 floor. How long?' so a sound-off viewer can trust the number.", "Beat 1 hook 'has a timer' is a metaphor, and the viewer doesn't know what it means until beat 3. Make the feeling or the thing they own come first. Try 'Your card minimum is built to last 18 years.' or 'Paying only the minimum? Guess the years.' (the brief's hook, which names the viewer's own behaviour). If you keep 'timer', add a visible clock or countdown to beat 1 so the word has something to point at."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["The math checks out. $6,700 x 21% / 12 = $117 interest, and a 3% minimum is $201, which leaves $84 principal. Run to payoff with a $25 floor, it comes to about 18 years and about $8,600 in interest. The $25 floor is what pushes it to 18 years, but it appears only in the caption. Put it on screen in beat 2's question: '21% APR, 3% minimum, $25 floor. How long?' so a sound-off viewer can trust the number.", "Beat 1 hook 'has a timer' is a metaphor, and the viewer doesn't know what it means until beat 3. Make the feeling or the thing they own come first. Try 'Your card minimum is built to last 18 years.' or 'Paying only the minimum? Guess the years.' (the brief's hook, which names the viewer's own behaviour). If you keep 'timer', add a visible clock or countdown to beat 1 so the word has something to point at."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[0;93m2026-12-17 05:16:00.818363494 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 14.6s

@@ -1,30 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Beat 1 hook \"It's never the gifts that break December.\" is a clean belief flip with no math, which is good. \"Never\" is a bit absolute and the line has no number. Put the number in the on-screen subline so the one-second read is feeling plus $1,646, e.g. \"$1,646 of the average holiday isn't gifts.\" Or try the bolder \"\\\"I'll buy fewer gifts.\\\" That's not the fix.\" (formula 12), which invites pushback.",
-      "Beats 2 and 3 show the same $1,646 twice: the split visual and then the receipt. Merge them into one beat (gifts $879 vs everything else $1,646). Use the freed beat for the specific cut, e.g. a receipt with \"Flights $700 / Hosting $500 / Decor $446\" shown as examples and trimmed. That makes the reel 3 tight beats of about 12-15 seconds.",
-      "\"One survey says the average is $2,525\" is an unnamed source. Either name it on screen in small text or soften to \"a typical holiday runs about $2,525\". A vague \"one survey\" reads like an invented stat and weakens trust.",
-      "The math is close but not clean. 25% of $1,646 is $411.50, so say \"about $410\" or \"over $400\" instead of $411. Also drop the last beat text \"Gifts are 1/3. Trim the other 2/3.\" It adds fractions (gifts are about 35%, not exactly 1/3) and \"trim 2/3\" can be misread as cutting two-thirds. Replace it with the rule to remember: \"Trim the non-gift part 25%.\"",
-      "The action is vague. \"Skip a flight. Host a potluck.\" is not a thing to do today. End on one concrete step, e.g. \"Pick one non-gift cost and cut it 25% before Friday.\" The final beat should also loop back to the hook, e.g. \"Gifts weren't the problem.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Hook 'Buying fewer gifts won't fix December.' needs no math, which is good. But it's a correct statement, not a feeling, and nobody will reply to it. Try a reader-side line like 'December isn't expensive because of gifts.' Or lead with the surprise: 'Gifts are the cheap part of Christmas.' That's bolder and easier to argue with.",
-      "Beat 1 (versus $879 vs $1,646) already shows the whole idea. Beat 2 (receipt) then repeats the same $1,646 as three invented line items. Make the receipt the new information, or drop it and use a bigger turn. For example, show the receipt as a full $2,525 with gifts as the smallest line, so the reader sees what they never budgeted for.",
-      "The receipt splits ($700 flights, $500 hosting, $446 decor) are made up, and the odd $446 looks like it was backed into to hit $1,646. The 'Example:' title helps, but the caption says 'typical holiday runs about $2,525' with no source. Reword to 'One survey puts the average at...' only if a real source exists. Otherwise say 'Say your holiday costs $2,525'. Use rounder, less reverse-engineered numbers.",
-      "Numbers are inconsistent: the brief and angle say about $411 (25% of $1,646 = $411.50), but the beat and caption say $410. Pick one and use it everywhere. '$410' is fine if the voice says 'about $410'. Don't mix the two.",
-      "The action is vague and probably too late. 'Cut one cost before Friday' doesn't say which cost. Flights are usually booked by mid-December, so trimming 25% of the total isn't realistic. End on one concrete move, such as 'Pick one: cheaper hosting or no new decor. Save $410.' Also tighten the beat 2 voice line, which chains three numbers ($2,525, $879, rest). Say 'Gifts are $879. The other $1,646 is the part nobody plans.'"
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.2,
     "pass": false,
     "notes": [
@@ -3498,6 +3474,30 @@
       "Slide 2: 'Nobody budgets for ==tired Tuesdays==.' is a warm line but it adds nothing the cover didn't. It's a slow slide right before the number. Either make it name a concrete scene ('The 9pm delivery order. The Target run for one thing.') or cut it, and let the big number follow the cover directly.",
       "The payoff is weaker than the setup. The post builds a $2,400 leak and then offers a $300 fix, which is 1/8 of it. Say so on the bars slide or the versus slide. For example: 'That's $300 you didn't have before. And it actually happens.' That keeps the tone honest and calm, and it makes the $25 feel earned rather than small.",
       "CTA slide: the title is a long sentence and the body stacks three things (a tagline, a disclaimer and a follow). Shorten the title to 'Send this to the friend whose delivery app has their card saved.' and move 'Examples, not advice' to a small label. The caption has no 3-word comment prompt, so add 'Which row is yours?' near the top, since that line already works on the table slide."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: '18 years' depends on the card's minimum formula, and the draft never states one. A minimum of 1% plus interest, or 2-3% of the balance, gives very different timelines. The figure also comes from one analyst's example. Say the assumption on screen and in the caption, e.g. 'at 21%, minimums only, about 18 years (one example)'. Change 'The minimum is built to last' to something like 'Minimums can stretch it past a decade', so it doesn't claim a universal fact.",
+      "Stakes: 18 years is big, but the dollar cost is missing, and that is the number that stings. If you can verify it, add one line to the reveal or the last beat, such as 'About $X in interest on a $6,700 card'. Don't make up an interest figure. Run the calculation with the same stated assumptions first.",
+      "Quiz weakness: options '5, 10, 18' make 18 the obvious odd one out, and viewers will tap it without thinking. Use options that tempt a wrong answer, like '3 years, 7 years, 18 years', or let the reveal be the surprise. Also don't repeat the full question text on the reveal beat. Show the three options with the wrong ones fading out and 18 growing.",
+      "Hook: 'Minimum on $6,700?' is a thing they own, but it carries no feeling and 'Guess the years' is a bit flat. The playbook favours 'Your [named thing] ...' plus one number. Try 'Your card minimum is a timer. Guess how long.' or 'Your $6,700 card minimum has a timer.' It's shorter, takes the reader's side, and loops into the 'built to last' ending. Drop the 'Only paying...' spoken line, which repeats the hook in different words.",
+      "Visual: beat 1 has text only and no visual. Show a card statement with 'Balance $6,700' and 'Minimum due' highlighted, so a sound-off viewer sees the stakes. Beat 2 (quiz), beat 3 (reveal) and beat 4 (count) are good variety. Beat 4 repeats '18 years', so end on a rule they'll remember, like 'Minimum = the slowest exit'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "The math checks out. $6,700 x 21% / 12 = $117 interest, and a 3% minimum is $201, which leaves $84 principal. Run to payoff with a $25 floor, it comes to about 18 years and about $8,600 in interest. The $25 floor is what pushes it to 18 years, but it appears only in the caption. Put it on screen in beat 2's question: '21% APR, 3% minimum, $25 floor. How long?' so a sound-off viewer can trust the number.",
+      "Beat 1 hook 'has a timer' is a metaphor, and the viewer doesn't know what it means until beat 3. Make the feeling or the thing they own come first. Try 'Your card minimum is built to last 18 years.' or 'Paying only the minimum? Guess the years.' (the brief's hook, which names the viewer's own behaviour). If you keep 'timer', add a visible clock or countdown to beat 1 so the word has something to point at.",
+      "The quiz gives itself away. 3, 7 and 18 years makes 18 the obvious 'big scary' pick, so the reveal doesn't surprise anyone. Use the brief's 5, 10, 18, or put the answer in the middle (e.g. 8, 18, 30). A wrong guess creates the 'no way' reaction we want in the comments.",
+      "The last beat doesn't loop back to the hook. 'Minimum = the slowest exit' never mentions the timer. End on something like 'The timer starts at $201 a month. You can set the pace.' or the dry line 'Minimum payments: built to last longer than your couch.' Also, the beat 4 text is a rule, but the visual is the $8,600 count. Make the screen say 'Pay more than the minimum', the one thing the viewer can do today.",
+      "The receipt beat shows bracketed values like '[-$117]'. Check that the brackets are the renderer's highlight markup and not literal text on screen. Also trim the beat 2 voice line ('three years, seven, or eighteen?') so it fits the 10-18 second target, and add an engagement prompt that takes three words to answer, such as 'What did you guess?' in the caption."
     ]
   }
 ]
