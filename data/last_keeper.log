@@ -1,100 +1,15 @@
-[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 4684 chars), retrying with 12000
 [autopilot] llm[daily-scan] ok
 [autopilot] keeper: daily scan +10 ideas
 [autopilot] llm[rescore] ok
 [autopilot] keeper: rescored 80 ideas
-[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
-[autopilot] llm[plan] ok
-[autopilot] plan: 6 posts, 3 accounts to engage
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Hook: 'Your Friday delivery fees cost $416 a year.' is clean. It names a thing they own and gives one number, and it follows the playbook's 'Your [named thing]' pattern. But it opens on a number, not a feeling, and it states $416 as fact when $8 is only an example. Either add 'at $8 a order' to beat 1's on-screen text, or open with 'Your Friday takeout isn't the leak. The fees are.' (formula 22) and save $416 for beat 3, where the payoff lands.", "Usefulness is the weak spot. The reel says fees are the leak but gives no action. Change the last beat text from 'The fees are the leak' to a rule or action they can use today, such as 'Check the fee line before you tap'. The voiceover could add: 'Pick up Friday's order, keep the burrito, drop the $8.' That gives a save-worthy rule and still loops back to the hook."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Beat 1 text 'Your Friday takeout isn't the leak. The fees are.' has no number, and the playbook's best-holding hooks pair a thing you own or do with one $ number. The brief's hook was 'Your Friday delivery fees cost $416 a year.' Try 'Your Friday takeout fees cost $416 a year.' on beat 1, with the receipt underneath. The 'isn't the leak' contrast then becomes the turn in beat 2. Alternatively, keep the contrast and add the number: 'Your Friday burrito isn't the leak. The $8 fees are.'", "Beat 4 on-screen text 'Check the fee line before you tap' is a how-to, not the loop-back. The spoken line 'The burrito was fine. The $416 was the side order.' is the dry-humour closer the playbook wants, and it's hidden. Put it on screen: 'The burrito was fine. The $416 was the side order.' That returns to the hook's idea, and a sound-off viewer still gets it."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.8) -> rewrite: ["Word clash: the hook says 'takeout fees' but beat 3 says 'Pick it up'. Takeout usually means pickup, so the fix contradicts the hook. Use the brief's word in the hook and on the receipt: 'Your Friday delivery fees cost $416 a year.' It also names the actual leak.", "Beat 4 is the weakest. The count visual ('23 burritos' worth of fees ($416 ÷ $18)') adds a third and fourth number and a division the viewer has to do. The reel is clean up to that point. Replace it with a one-number visual that loops back to the hook, such as a $416 stack next to a burrito. Keep the line 'The $416 was the side order.' and cut the 23 and the ÷ math."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[0;93m2026-12-16 05:12:17.991693925 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] voice: 4 lines, 15.6s
-[autopilot] generate: 2026-12-22-0745-delivery-fees-one-weekly-order-s-fees-ex (reel, editor 6.8, hook #18 score 85, grade 5.3, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: 'Most plans report nothing' and 'probably $0 credit built' are stated as flat facts, and reporting is changing (some providers now report to bureaus). Add one caveat that matters on screen or in the caption, e.g. 'Check if yours reports' or 'Many plans still don't report.' Don't present 'it can hit collections' as typical. Say 'a missed one can get sent to collections' in the caption too.", "Hook: 'Paid your pay-in-4 on time? It probably didn't count.' is a yes/no question up front, and the playbook says to open with a named thing the viewer owns or does plus one $ number. Try: 'Your pay-in-4 streak probably built $0 of credit.' It is one idea, one number, no setup, and it loops cleanly into the last beat."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: '$0 of credit' is stated as fact in the hook, beat 4 line ('that streak is $0') and the caption, but the brief only says 'probably'. Some plans do report now. Keep the hedge everywhere. Beat 4 line: 'Check if yours reports. If it doesn't, that streak counts for nothing.' Drop the flat '$0'.", "Accuracy: 'One miss can hurt more' plus 'collections' reads as if a missed payment will go to collections. Say what the brief says: 'A missed one can reach collections.' In the versus card, change the right note from 'can happen' to 'if it goes unpaid' or 'in some cases'. Don't claim collections is the likely outcome."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: '$0 of credit' is stated as fact in the hook, beat 4 line ('that streak is $0') and the caption, but the brief only says 'probably'. Some plans do report now. Keep the hedge everywhere. Beat 4 line: 'Check if yours reports. If it doesn't, that streak counts for nothing.' Drop the flat '$0'.", "Accuracy: 'One miss can hurt more' plus 'collections' reads as if a missed payment will go to collections. Say what the brief says: 'A missed one can reach collections.' In the versus card, change the right note from 'can happen' to 'if it goes unpaid' or 'in some cases'. Don't claim collections is the likely outcome."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] voice: 4 lines, 13.7s
-[autopilot] generate: 2026-12-22-0900-pay-in-4-on-time-probably-doesn-t-build (reel, editor 6.6, hook #22 score 82, grade 1.5, gate pass)
-[autopilot] llm[carousel] ok
-[autopilot] generate: 2026-12-22 gate failed (1): ['Slides [6] have more than 30 words; max 25 per slide.']
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Cover: 'Your 2026 money ==Wrapped==. No judgment.' is clear and has no math, but the feeling is only implied. 'No judgment' is the permission, so lead with the thing they own. Try 'Your card statement has a 2026 story. No judgment.' Or keep 'Wrapped' and make the sub name the fear: 'For anyone who dreads opening their statement.' The current sub, 'Example numbers. Real feelings. Zero grades.', is cute but doesn't earn the swipe.", "Slide 2 says 'You remember the guilt, not the wins', but the receipt that follows has no wins. It ends at '$0 left'. Either add a line that is a win (for example 'Rent paid 12 of 12 months') or change the title to 'You remember the guilt. The receipt is calmer.' Right now the setup and the example don't match."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.9 (best 7.2) -> rewrite: ["Cover: 'Your card statement has a 2026 ==story==. No judgment.' leans on the abstract word 'story' and has no thing-plus-number, which the playbook says holds viewers poorly. Try 'Your card statement isn't a verdict. It's a ==receipt==.' or 'Your 2026 leaked ==$2,400==. No judgment.' The sub 'For anyone who dreads opening it' is good, so keep it.", "Stakes: the post ends on $300, which is small. The $2,400 leak is the number that stings. Make it the big_number or the bars headline and the cover hook, then land $300 as the fix. On the versus slide, change the note 'Almost a third of your first $1,000' to 'That's 30% of your first $1,000'. $300 is exactly 30%, so 'almost a third' overstates it."]
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Cover: "You weren\'t careless in 2026. You had a leak." is a feeling-first opener, but it\'s a cousin of "You\'re not bad with money," which the playbook says to use at most once this week. It also has no number, and "leak" is abstract on a cold read. Try "Your 2026 had a ==$2,400== leak. No judgment." That\'s the brief\'s hook, it names a thing they own, and it needs no math.', "Slides 7 and 9 repeat the same $25 x 12 = $300 payoff, and slide 6 already sets it up. That's three slides on one number. Cut slide 9, or turn it into a different visual such as a before/after, and keep the math only on slide 7. The carousel will feel tighter, and the checklist becomes the single save slide."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 7.1 (best 7.2) -> rewrite: ['Math checks out. The receipt sums to $36,000 in and out, $2,400 is $200 a month, the bars add to $2,400, $25 x 12 is $300, and $300 is 30% of $1,000. No numbers to fix. Keep it that way if you edit the rows.', "Slide 2, 'Rent got ==paid== 12 of 12.' with the label 'start here', is the weakest slide. It's a lone line with nothing to see, and it doesn't set up the receipt. Replace it with a felt-problem slide, e.g. 'Every month you paid rent, covered bills, and still hit payday at $0.' Or cut it so the receipt comes straight after the cover."]
+[autopilot] generate: editor 7.5 (best 7.5) -> rewrite: ["Cover: 'Your 2026 had a $2,400 leak' leads with an abstract noun and the number comes early. Make the feeling land first, e.g. 'Your 2026 felt expensive. Here's the receipt.' with $2,400 on the next slide, or name the thing: 'Your delivery apps cost $840 this year.' The $2,400 stays the big number on slide 3.", "Slide 5 body: 'Plug just $25 a month of the leak. Move it to savings on payday.' is clunky and mixes 'a month' with 'on payday'. Write: 'Pick $25 of the leak. Move it to savings on payday.' Then use 'payday' everywhere so the monthly math is obvious."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
-[autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 3 (table)', 'msg': 'text still overflows after shrinking: table'}, {'level': 'error', 'at': 'item 5 (bars)', 'msg': 'text still overflows after shrinking: title'}]
-[autopilot] generate: 2026-12-22-1000-your-2026-money-wrapped-written-as-you-w (carousel, editor 7.3, hook #6 score 86, grade 4.5, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the brief says '$100 split $50 and $50' but the reel never states the $100 on screen or in the voice line. 'Spend half' and '$50' only connect if the viewer assumes $100. Beat 2 should read '$100 card: $50 to spend. $50 to move.' so the 5% math is checkable.", "Accuracy/wording: 'done by Friday' is unverified. 12:00 on Tue 2026-12-22 is a real date, but nothing explains what happens by Friday. Replace with a concrete action, e.g. 'Move $50 to savings today', so 5% is an action and not an unexplained deadline. Also 'Future you still gets paid' is vague; cut it."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['Beats 1 and 2 say the same thing. The split visual and the versus visual both show $50 / $50, so the reel has no turn until beat 3. Merge them: make beat 1 the hook plus the split, and use beat 2 for something new, such as the guilt line on one side and the progress on the other.', "Hook: 'Cash in a holiday card? Spend half.' The question can be answered 'no', which the copywriting rules warn against. Try the statement 'Holiday card cash? Spend half. Yes, really.' or the formula 20 option, 'You're allowed to spend half the card cash.' It names the permission directly and is the stronger hook for a guilty reader."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Beat 1 hook 'You're allowed to spend half the card cash.' is clear and takes the reader's side, but the playbook's best hooks pair a thing they own with one $ number. Try 'Your $100 holiday card can be half fun.' or put '$100 card' on screen in the first second instead of only in the split title.", "No action for today. Cash in a card has to be deposited, and the draft never says so. Make the last beat 'Deposit $50 today' or 'Move $50 on payday'. Keep 'Half for fun. Half for $1,000.' as the line that loops back to the hook."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 14.4s
-[autopilot] generate: 2026-12-22-1200-cash-in-a-holiday-card-spend-half-move-h (reel, editor 6.9, hook #14 score 80, grade 2.6, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Beat 1 has `visual: null`, so the hook is plain text on screen. Give it something to see. Try a stamped 'BONUS' crossed out and replaced by 'YOUR PAY', or a $1,200 check labelled 'your own pay'. The cover beat needs a picture as well as words.", "Beats 3 and 4 say the same thing ('Same money, paid late' and 'Your pay, back late'), and beat 4 repeats the hook. Merge them. Make the versus beat do the real work: change the right side to '$100 x 12 = $1,200' with the note 'your pay, held back'. Right now '$1,200 lump vs $100 a month' compares different units, and the viewer has to do the math."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6 (best 6.1) -> rewrite: ['Beat 3 is wrong and muddled: "That\'s $1,200 you didn\'t have in February" / "$1,200 short in February". Refunds usually arrive around February, so you did have it then. What you lacked was $100 each month through the year. Replace with the brief\'s own angle: "You lent it out all year. Interest paid to you: $0." Show it as a count of $0 interest next to $1,200 lent.', 'Beat 3 repeats $1,200, which is already on screen in beats 1, 2 and 3. The one number that matters is $100 a month. Make beat 2 the climbing stack ($100, $200 ... $1,200 by December) and keep $1,200 only as the end total. That cuts the number chain and gives the sound-off viewer something to watch.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Beat 2 on-screen text, "$100 a month adds up", is vague and a bit flat. The growth visual already shows the climb, so make the text the payoff: "$100 a month. Gone till December." Then a sound-off viewer gets the point from the text alone.', 'Beats 3 and 4 say the same thing twice: "You lent it. Interest: $0." and "Not a gift. A late paycheck." Merge the idea into one beat. Use the freed beat for the felt side, a permission line such as "Loving the refund isn\'t dumb. It just isn\'t free money." That puts the feeling before the lesson and takes the reader\'s side.']
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 13.6s
-[autopilot] generate: 2026-12-22-1830-a-big-tax-refund-is-your-own-pay-not-a-b (reel, editor 6.5, hook #22 score 80, grade 1.3, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] generate: 2026-12-22 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Beat 1 has no visual and the hook has no number. 'Your streaming bill creeps up. You never notice.' is clear but generic. The playbook's best hooks pair a thing the viewer owns with one $ number. Try 'Your streaming apps will cost $55 more this year.' Put a count visual or a bill-going-up visual on screen so beat 1 isn't plain text.", "The math line leaves out the period: 'Four apps is $60. A 7.7% rise is about $55 a year.' The viewer can't tell whether $60 is monthly or yearly. Write 'Four apps, $60 a month. A 7.7% rise adds about $55 a year.' The math is right ($4.62 x 12 = $55.44), but keep the rise labelled as an example. The brief calls it a 'median', and the draft doesn't say where that comes from. Don't present 7.7% as fact without a source."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Hook: 'Your streaming apps could cost $55 more next year.' is clear with one number, but 'could' is hedgy and $55 is a small number to stop a thumb. Try 'Your streaming apps are about to get pricier.' Then reveal $55 on screen, or use the bigger $180 as the payoff.", "Beat 3 voice line: 'a 7.7% rise on $60 a month adds $55 a year. Cancel one $15 app, save $180 a year.' That's five numbers read aloud. The screen already shows the versus. Say only 'The rise is $55. One cancel saves $180.' and keep 7.7% and $60 as small on-screen notes."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the math holds (7.7% of $60 = $4.62 a month, about $55 a year, and $15 x 12 = $180). The problem is the claim. 'Your $60 streaming stack is about to get pricier' and 'before the new prices land' state a price rise as fact, and we have no named source for it. Reword to 'Your $60 streaming stack gets pricier every year.' and 'Five minutes tonight, before prices creep.' Keep the '7.7%' tagged as an example, or drop it.", "Stakes: the $55 rise is the hook's number but it's small, and the real payoff is $180. In beat 3, make $180 the big number and make $55 the small contrast. Try the line 'Prices rise $55. One cancel saves $180.' That's three times the rise, and a viewer gets it without doing math."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 13.2s
-[autopilot] generate: 2026-12-22-2045-5-minute-streaming-bill-check-before-jan (reel, editor 6.5, hook #Named scene + one number score 84, grade 3.5, gate pass)
-[autopilot] llm[threads] ok
-[autopilot] llm[editor-threads] ok
-[autopilot] editor: threads reviewed 12, rewrote 12
-[autopilot] threads: 12 posts queued
-[autopilot] keeper: {"at": "2026-12-16T00:03:21.833297-05:00", "fresh_ideas": 129, "filled_ig": 6, "filled_threads": 12, "replaced": [], "timely": null}
+[autopilot] generate: editor 7.3 (best 7.5) -> rewrite: ["Cover: 'Your 2026 felt expensive. Here's the receipt.' lands the feeling, but 'Here's the receipt' is filler and the cover has no number. Try 'Your 2026 felt expensive. It was $2,400 of leaks.' That's still under 10 words, keeps feeling first, and gives one number. Or keep the cover and put '$2,400 in leaks' in the sub instead of 'Your money Wrapped. Example numbers.' The example-numbers label can move to a small footer.", "Slides 2 and 5 use the 'step' template with no steps and an empty math array. They're really text slides, so switch them to 'text' or give the slide a visual. Slide 2 is a wall of words with no picture. Cut the body to 'Nobody budgets for tired Tuesdays.' and let that carry it."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

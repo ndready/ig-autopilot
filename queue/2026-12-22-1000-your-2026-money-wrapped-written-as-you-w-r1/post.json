@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-22",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "Your 2026 money Wrapped, written as 'you' with illustrative numbers",
+  "angle": "A no-judgment recap that ends on one number: $25 on payday x 12 = $300, plus 3 things to carry into 2027. (rewrite: previous version was weak: design lint error)",
+  "hook": "Your 2026 felt expensive. It was ==$2,400== of leaks.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 91,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Your 2026 felt expensive. It was ==$2,400== of leaks.",
+      "score": 91
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your delivery apps cost ==$840== this year.",
+      "score": 82
+    },
+    {
+      "formula": "Not-your-fault flip (feeling first)",
+      "text": "A leaky year isn't a ==character== flaw.",
+      "score": 80
+    },
+    {
+      "formula": "#20 Permission",
+      "text": "You're allowed to have a ==leaky== year.",
+      "score": 74
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you where the ==$2,400== went.",
+      "score": 72
+    }
+  ],
+  "caption": "Your 2026 felt expensive. It was $2,400 of leaks.\nIn this example year, four rows added up to about $200 a month: delivery, Target runs, forgotten subscriptions and fees. Move $25 on payday x 12 and that's $300 for 2027.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.2,
+    "hook_words": 9,
+    "numbers": 22,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Cover: 'Your 2026 felt expensive. It was $2,400 of leaks.' Feeling comes first and there's one number, which is good. The year is a second number, though. Try 'Your year felt expensive. It was $2,400 of leaks.' so the only figure is the one that matters.",
+      "Table slide: the rows and total are written '[-$840]', '[-$2,400]' with literal brackets. If those brackets aren't renderer syntax, they will show on screen and may be what failed the design lint last time. Write '-$840' and '-$2,400' plainly. Highlight only the total.",
+      "Slide 2: 'Nobody budgets for ==tired Tuesdays==.' is a warm line but it adds nothing the cover didn't. It's a slow slide right before the number. Either make it name a concrete scene ('The 9pm delivery order. The Target run for one thing.') or cut it, and let the big number follow the cover directly.",
+      "The payoff is weaker than the setup. The post builds a $2,400 leak and then offers a $300 fix, which is 1/8 of it. Say so on the bars slide or the versus slide. For example: 'That's $300 you didn't have before. And it actually happens.' That keeps the tone honest and calm, and it makes the $25 feel earned rather than small.",
+      "CTA slide: the title is a long sentence and the body stacks three things (a tagline, a disclaimer and a follow). Shorten the title to 'Send this to the friend whose delivery app has their card saved.' and move 'Examples, not advice' to a small label. The caption has no 3-word comment prompt, so add 'Which row is yours?' near the top, since that line already works on the table slide."
+    ]
+  },
+  "scheduled_at": "2026-12-22T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 113",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your 2026 felt expensive. It was ==$2,400== of leaks.",
+      "sub": "No judgment. Example numbers.",
+      "kicker": "your money wrapped"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Nobody budgets for ==tired Tuesdays==.",
+      "body": "A leak isn't a character flaw."
+    },
+    {
+      "template": "big",
+      "number": "$2,400",
+      "title": "leaked in an example year",
+      "body": "About $200 a month."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Where it went. Which row is yours?",
+      "rows": [
+        [
+          "Food delivery",
+          "[-$840]"
+        ],
+        [
+          "Target runs",
+          "[-$720]"
+        ],
+        [
+          "Forgotten subscriptions",
+          "[-$480]"
+        ],
+        [
+          "Fees and late charges",
+          "[-$360]"
+        ]
+      ],
+      "total": [
+        "Leaked in 2026",
+        "[-$2,400]"
+      ]
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "fix everything",
+        "value": "$2,400",
+        "note": "a new personality by Friday"
+      },
+      "right": {
+        "label": "one small win",
+        "value": "$25",
+        "note": "small enough to actually happen"
+      }
+    },
+    {
+      "template": "bars",
+      "title": "$25 on payday. Twelve paydays. ==$300==.",
+      "items": [
+        [
+          "Payday 1",
+          "$25"
+        ],
+        [
+          "Payday 4",
+          "$100"
+        ],
+        [
+          "Payday 12",
+          "$300"
+        ]
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Carry into 2027",
+      "items": [
+        "Move $25 on payday",
+        "Cancel one forgotten subscription",
+        "Name one treat. Skip the guilt"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend whose delivery app has their card saved.",
+      "body": "One page, one small win. Examples, not advice. Follow for one money page a day."
+    }
+  ],
+  "alt_text": "Eight-slide carousel from onepage.habits. An example 2026 leaked $2,400, about $200 a month, across four rows: food delivery $840, Target runs $720, forgotten subscriptions $480 and fees and late charges $360. It compares fixing everything with one small win of $25 on payday, shows $25 on each of 12 paydays adds up to $300, and ends with a 3-item checklist to carry into 2027.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 8 (cta)",
+      "msg": "slide has 27 words (max 25)"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-22T12:00:00-05:00",
+    "status": "queued"
+  }
+}

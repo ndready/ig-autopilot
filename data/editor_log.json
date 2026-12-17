@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Slide 8 (table 'One-week plan') only repeats $460, $50 and 10 weeks from slides 3, 5 and 6. Cut it, or turn it into the payoff: 'What $460 buys: a missed paycheck, covered for a week.' End on the feeling, not a recap.",
-      "Stakes are thin. $460 and $50 a week don't hit hard. Put one felt line on the big_number or payoff slide, e.g. 'One week covered means one bad week isn't a card balance.' Keep the $2,600-a-year total as the single big number, but label it clearly as what $50 a week becomes, not the goal.",
-      "'Times 12, divide by 52' is on slide 5 and again in checklist item 2, and it's the least friendly step. Replace the checklist item with 'Check your bills total' and give a shortcut on slide 5, e.g. 'Monthly bills / 4.3 = one week'. The checklist then carries different actions than the math slide.",
-      "Checklist item 'Tick a box weekly' is vague and has no box to tick. Write 'Move $50 every payday week' or 'Mark off week 1 of 10'. In the bars slide, 10 weeks at $50 is $500, not $460. Add a note like 'Week 10 passes $460' so the numbers match.",
-      "Talkability and the CTA are generic. The 'friend who says they can't save' CTA is fine, but add a save prompt ('Save this for payday'). Add a 3-word comment question to the caption such as 'What's your number?'. Make slide 2 bolder: 'Three months isn't a goal. It's a reason to quit.' Also check the renderer supports the templates step, big, versus and table. The skill list names bars, compare, math and big_number, so these may be what caused the earlier design lint error."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "The hook works: a feeling first ('sounds impossible'), no math, 10 words. Keep it. The sub 'One checklist. About 10 weeks.' is flat. Cut it or use a tension line like 'a smaller goal you'll actually start'.",
-      "Too many numbers compete: $6,000, $460, $50, 10 weeks, $500 and $2,600. The one number that matters is $460. Cut the $2,600 'what $50 a week becomes in a year' slide. It's a different idea (a yearly total) and it dilutes the payoff. Use a big_number slide of '$460' labelled 'one week of bills at $2,000 a month' instead.",
-      "The audience is paid monthly, but the plan is '$50 a week'. Make it match their life. Change the checklist to 'Move $200 on payday, automatically' and the tracker rows to payday-based steps (about 2.5 paydays). That also makes 'Do this on payday' consistent.",
-      "Slides 2 and 3 repeat the same idea. 'A hill, not a mountain' appears on the step slide and again as the versus notes. Delete the slide-2 body line, or merge the slides, so the arc is felt problem, then the math, with no repetition. Slide 2's 'a reason to quit' is the bold, side-taking line, so keep it.",
-      "The end has two CTAs, 'Send this to the friend who says they can't save' and 'Save this for payday', plus a tracker slide that works as a second save slide. Pick one action. Send: 'Send this to the friend who says \"I'll start when I earn more\"'. Also reword the vague 'One bad week won't land on your card.' to 'One surprise bill won't go on your card.' Slides 7 and 8 are both lists, so make the tracker a growth visual (bars filling toward $460) or drop it."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Accuracy, timeline: the audience is paid monthly, so 'Move $200 on payday' reaches $460 on payday 3, which is three months. The carousel says three months is too big, then asks for three months to reach a week. Fix: use a weekly amount from the angle. Slide 6: 'Move $50 every week, automatically'. Slide 7 table rows: 'Week 4 [+$200]', 'Week 8 [+$400]', 'Week 10 [+$500]'. Caption: 'Put $50 a week away and you're past it in about 10 weeks.' (460 / 50 is about 9.2 weeks.)",
-      "Accuracy, math: '$2,000 / 4.3' is about $465, not $460. Either write '$2,000 x 12 / 52 = about $460' or switch every slide to $465. Keep one number everywhere.",
-      "Accuracy, advice language: the CTA body 'One surprise bill won't go on your card' is a guarantee. A week of bills won't cover a $900 car repair. Replace with 'One small surprise bill stays off your card.' and cut the tacked-on 'Examples, not advice.' Also, 'Stop at $460, then enjoy it' reads as a finish line. Say 'Hit $460. That's goal one, not the finish.' so it doesn't conflict with the first-$1,000 promise.",
-      "Redundancy and stakes: $460 appears on 5 slides (versus, big, math, checklist, table), so the carousel feels padded and has one small number. Cut the 'big' slide, since the versus slide already shows it. Replace it with a stake slide, for example: 'Without a buffer, one $460 surprise lands on a card at 25% APR.' Skip that if you can't phrase it without inventing facts. Or use the cost of the alternative: 'Skip the buffer and one flat tire goes on the card.'",
-      "Design and talkability: slide 2 is a text-only slide that repeats the cover idea. Turn it into a quick visual, such as a bars slide ($6,000 vs $460), or sharpen it with the line people will argue with: 'Big goals feel like a to-do you'll fail.' Also add a 3-word comment question to the caption, such as 'What's your number?', and add 'Follow for one money page a day'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Beat 3 receipt: 'Travel, hosting, decor [-$1,646]' / 'Trim a quarter [+$411]' / 'Still to spend [-$1,235]' puts three money numbers on one screen. It reads like a worksheet and the signs are confusing. Cut it to two lines: 'Non-gift costs $1,646' and 'Trim 25% = $411 saved'. Drop 'Still to spend', which only adds math.",
-      "Usefulness: 'Trim a quarter' never says what to trim. Name one concrete cut the viewer can make today, for example 'Skip one flight, host a potluck, buy half the decor'. Then end with an action in a few words: 'Cap hosting at $300 this year'.",
-      "The $2,525 average and $879 gifts figures are stated flatly with no source. Soften the line to 'One survey puts the average holiday at $2,525', or say 'roughly' in the caption. Don't present a survey figure as fact.",
-      "Shareability is weak. There's no reason to send or save it and nobody is named. Add a send line in the caption or last beat, such as 'Send this to the friend who says she'll just buy fewer gifts'. Make the final beat text a rule to save, for example 'Gifts are 1/3. Trim the other 2/3.'",
-      "Talkability: the hook takes the reader's side, but the ending is flat and the caption has no 3-word question. Add 'What's your biggest non-gift cost?' to the caption. Make beat 1 slightly bolder so people can argue with it, e.g. 'It's never the gifts that break December.'"
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.4,
     "pass": false,
@@ -3498,6 +3450,54 @@
       "'a $2,400 example' doesn't say what the example is. Say where the $2,400 went.",
       "Confirm the $2,400 matches the carousel.",
       "'no judgment' is a good promise, but the post gives no reason to open the carousel."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Cover: \"You weren't careless in 2026. You had a leak.\" is a feeling-first opener, but it's a cousin of \"You're not bad with money,\" which the playbook says to use at most once this week. It also has no number, and \"leak\" is abstract on a cold read. Try \"Your 2026 had a ==$2,400== leak. No judgment.\" That's the brief's hook, it names a thing they own, and it needs no math.",
+      "Slides 7 and 9 repeat the same $25 x 12 = $300 payoff, and slide 6 already sets it up. That's three slides on one number. Cut slide 9, or turn it into a different visual such as a before/after, and keep the math only on slide 7. The carousel will feel tighter, and the checklist becomes the single save slide.",
+      "Logic gap: slides 3-4 say $2,400 leaked, then slide 6 says \"one small win\" is $300, and that $300 isn't connected to the leak. Add one line linking them, for example on slide 5: \"Plug just $25 a month of it. Move it to savings on payday.\" Then the $25 reads as a piece of the leak, not a random new number. The \"fix everything vs one small win\" versus is a good dry-humour moment, so keep the \"new personality by Friday\" line.",
+      "Talkability: nothing invites a reply. Make the table recognisable and add a three-word question to the caption, such as \"Which row is yours: delivery, Target or subscriptions?\" Right now the caption only recaps. The slide 4 rows (Target runs, food delivery) are the lines people will say \"this is me\" to, so push that in the caption.",
+      "CTA slide: \"Send this to the friend doing their own money Wrapped\" is vague, and few people have such a friend. Name a real person, like \"Send this to the friend who says 'it's only $10'.\" Keep the caption's \"Follow for one money page a day\" as the follow CTA. The slide CTA and caption already do different jobs, which is good."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "Cover: 'Your 2026 had a $2,400 leak' leads with an abstract noun and the number comes early. Make the feeling land first, e.g. 'Your 2026 felt expensive. Here's the receipt.' with $2,400 on the next slide, or name the thing: 'Your delivery apps cost $840 this year.' The $2,400 stays the big number on slide 3.",
+      "Slide 5 body: 'Plug just $25 a month of the leak. Move it to savings on payday.' is clunky and mixes 'a month' with 'on payday'. Write: 'Pick $25 of the leak. Move it to savings on payday.' Then use 'payday' everywhere so the monthly math is obvious.",
+      "Slides 6 and 7 both land on $300 ($25 x 12), so the payoff is told twice. Merge them: keep the versus slide, then make slide 7 a true growth visual (a $25 / $150 / $300 climbing stack, or a 12-box payday tracker). Right now the math slide is 3 lines of text under a weak title.",
+      "Slide 7 title '$25 on payday adds up' is generic. Use 'Twelve paydays. $300.' or 'The small win, in full.' Also it is a `step` layout with empty body and a math array. Use the `math` layout (3 lines, last line highlighted) so the renderer and design lint are happy and you don't repeat `step` three times.",
+      "Talkability: the table is the reply bait but only the caption asks which row is theirs. Add that question to the table or checklist slide ('Which row is yours?') and make the CTA slide the send ask. Consider changing the send line to name the real person: 'the friend whose delivery app has your card saved.' The '$10' friend doesn't match this post's content. Also list all four rows in the caption (it drops fees), or say 'four rows'."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Cover: 'Your 2026 felt expensive. Here's the receipt.' lands the feeling, but 'Here's the receipt' is filler and the cover has no number. Try 'Your 2026 felt expensive. It was $2,400 of leaks.' That's still under 10 words, keeps feeling first, and gives one number. Or keep the cover and put '$2,400 in leaks' in the sub instead of 'Your money Wrapped. Example numbers.' The example-numbers label can move to a small footer.",
+      "Slides 2 and 5 use the 'step' template with no steps and an empty math array. They're really text slides, so switch them to 'text' or give the slide a visual. Slide 2 is a wall of words with no picture. Cut the body to 'Nobody budgets for tired Tuesdays.' and let that carry it.",
+      "Slide 3 and the table slide both say $2,400. The big_number slide is awkward: 'leaked out of an example 2026. About $200 a month.' Rewrite it as number '$2,400', label 'leaked in an example year', body 'About $200 a month.' Then the table works as the 'where it went' proof instead of a repeat.",
+      "The table values are written as '[-$840]' with brackets, which is the likely cause of the earlier design lint error. If the brackets aren't renderer syntax, render them as '-$840'. Check this before publishing, or the receipt slide will show stray punctuation.",
+      "The versus slide compares $2,400 against $300, which feels uneven, and the bars slide then repeats the $25 x 12 idea. Merge them: keep the versus ('a new personality by Friday' is a good dry line) and make the bars slide the only growth visual. Alternatively drop 'Payday 6 $150' to cut the clutter. Also add 'Follow for one money page a day' to the cta body, since the cta is the only conversion line and the caption has no follow line either."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "Cover: 'Your 2026 felt expensive. It was $2,400 of leaks.' Feeling comes first and there's one number, which is good. The year is a second number, though. Try 'Your year felt expensive. It was $2,400 of leaks.' so the only figure is the one that matters.",
+      "Table slide: the rows and total are written '[-$840]', '[-$2,400]' with literal brackets. If those brackets aren't renderer syntax, they will show on screen and may be what failed the design lint last time. Write '-$840' and '-$2,400' plainly. Highlight only the total.",
+      "Slide 2: 'Nobody budgets for ==tired Tuesdays==.' is a warm line but it adds nothing the cover didn't. It's a slow slide right before the number. Either make it name a concrete scene ('The 9pm delivery order. The Target run for one thing.') or cut it, and let the big number follow the cover directly.",
+      "The payoff is weaker than the setup. The post builds a $2,400 leak and then offers a $300 fix, which is 1/8 of it. Say so on the bars slide or the versus slide. For example: 'That's $300 you didn't have before. And it actually happens.' That keeps the tone honest and calm, and it makes the $25 feel earned rather than small.",
+      "CTA slide: the title is a long sentence and the body stacks three things (a tagline, a disclaimer and a follow). Shorten the title to 'Send this to the friend whose delivery app has their card saved.' and move 'Examples, not advice' to a small label. The caption has no 3-word comment prompt, so add 'Which row is yours?' near the top, since that line already works on the table slide."
     ]
   }
 ]
