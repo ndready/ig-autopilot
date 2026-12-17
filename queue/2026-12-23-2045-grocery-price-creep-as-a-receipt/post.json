@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-23",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Grocery price creep as a receipt",
+  "angle": "Example $400 a month of groceries with an illustrative 3% rise is $12 a month or $144 a year; strike one item and show the new total.",
+  "pillar": "spending_traps",
+  "score": 60,
+  "hook_formula": 6,
+  "hook": "Your same groceries cost ==$144== more a year.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Your same groceries cost ==$144== more a year.",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "Your groceries didn't get fancier. Just ==pricier==.",
+      "score": 78
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==winces== at the checkout screen.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your cart got ==pricier== quietly.",
+      "score": 62
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to be ==annoyed== at your grocery bill.",
+      "score": 58
+    }
+  ],
+  "caption": "Your cart looks the same. The total doesn't. Hello, checkout wince.\nExample: a $400 grocery month with a 3% rise is $412. That's $12 more a month, $144 a year, for the same food. Add 3% to your grocery line.\nSend this to the friend who says groceries cost the same as last year.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.0,
+    "hook_words": 8,
+    "numbers": 6,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 5,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out: the five receipt lines sum to $400, 3% makes $412, and $12 x 12 = $144. The weak spot is that the hook states $144 as fact, while 3% is only an example. Keep the hook, but make beat 2 say 'At 3%' clearly as the assumption, and don't imply that is what the viewer's cart did.",
+      "Beat 2 voiceover opens 'Say prices rise 3%.' The skill bans 'Say...' setups, and the playbook wants them gone. Rewrite it as 'Add 3% to a $400 cart and it's $412. Same food.' On screen, change 'Say 3% more. Same cart.' to 'Same cart. 3% more.'",
+      "Beat 3 is the weakest. The text 'a month adds up' is generic, and the $144 count only repeats the hook, so there's no turn. Make this beat the stakes: '$144 is about a week and a half of groceries, free money to the store.' (At $400 a month, a week is roughly $92.) On screen show '$144 = 1.5 weeks of food'. That is a bigger feeling than $12 a month.",
+      "The ending is a plain instruction and doesn't loop back to the hook. 'Add 3% to your grocery line' is also an arbitrary rule, since real price rises vary. Try 'Plan for $412, not $400', and end the voiceover on a dry line like 'Same cart. The checkout just got ambitious.' Then close the visual on '$144 more' to echo the hook. Beat 4 also reuses the receipt visual from beat 1. Make it a strike-through of one item, as the brief says, or a different visual, so the reel doesn't repeat itself.",
+      "Talkability is low because the draft is correct but takes no side. Add a stance in the caption or the beat 3 line, such as 'Your pay didn't rise 3%. Your groceries did.' End the caption with a 3-word question like 'What's your number?' (your weekly grocery spend). Keep the send CTA, but only if the previous post didn't use one."
+    ]
+  },
+  "scheduled_at": "2026-12-23T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 122",
+  "beats": [
+    {
+      "line": "Your same groceries cost $144 more a year.",
+      "text": "Your same groceries cost ==$144== more a year.",
+      "label": "the cart",
+      "visual": {
+        "type": "receipt",
+        "title": "An example ==$400== grocery month",
+        "items": [
+          [
+            "Produce",
+            "[-$90]"
+          ],
+          [
+            "Meat",
+            "[-$110]"
+          ],
+          [
+            "Dairy and eggs",
+            "[-$70]"
+          ],
+          [
+            "Pantry",
+            "[-$80]"
+          ],
+          [
+            "Coffee and snacks",
+            "[-$50]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$400]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say prices rise 3%. Same cart, $412. No extra food.",
+      "text": "Say ==3%== more. Same cart.",
+      "label": "the creep",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "this year",
+          "value": "$400",
+          "note": "example cart"
+        },
+        "right": {
+          "label": "at 3% more",
+          "value": "$412",
+          "note": "Extra food: $0"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "$12 a month feels small. A year of it? $144.",
+      "text": "$12 a month adds up",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$144",
+        "label": "a year from ==$12== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Same cart. Bigger bill. Add 3% to your grocery line.",
+      "text": "Add ==3%== to your grocery line",
+      "label": "remember",
+      "visual": {
+        "type": "receipt",
+        "title": "Same cart, ==3%== more",
+        "items": [
+          [
+            "Old grocery line",
+            "[-$400]",
+            "cut"
+          ],
+          [
+            "Grocery line plus 3%",
+            "[-$412]"
+          ]
+        ],
+        "total": [
+          "Plan for",
+          "[-$412]"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your same groceries cost ==$144== more a year.",
+  "cover_sub": "same cart, bigger bill",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.256
+  }
+}

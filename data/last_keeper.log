@@ -90,3 +90,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.9s
+[autopilot] generate: 2026-12-23-1830-guilt-vs-an-automatic-payday-transfer (reel, editor 7.1, hook #14 score 88, grade 0.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Usefulness: the reel names the problem and ends without a next step. Add a last-beat action in a few words, such as 'Check your receipt against last month's.' Or add a rule, e.g. 'Groceries up 3%? Add $12 to the budget.' The final line 'Same cart. Same food. $144 more.' only repeats the hook.", "Accuracy: the hook says 'Your same groceries cost $144 more' as if it were a fact about the viewer. It's an example built on an assumed $400 and 3%. Put '$400 a month' on screen in beat 1, or open with 'A $400 grocery run costs $144 more a year.' Beat 2 shows the assumption, but the hook is the only beat many people will see."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 6) -> rewrite: ["Hook: 'A ==$400== grocery month costs $144 more a year.' has two numbers and makes the viewer do the math. It's also unclear what costs what. The brief's version is better and matches the playbook's 'Your [named thing] + one $ number' pattern: 'Your same groceries cost ==$144== more a year.' Use that and drop the $400 from the hook.", "Beat 1 repeats the hook word for word, so the reel has no turn and the viewer waits for something new. Make beat 1 the hook plus the $400 receipt. Save the 3% for beat 2, where it's the reveal: strike the $400 and show $412 with 'Extra food $0'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["The math checks out: the five receipt lines sum to $400, 3% makes $412, and $12 x 12 = $144. The weak spot is that the hook states $144 as fact, while 3% is only an example. Keep the hook, but make beat 2 say 'At 3%' clearly as the assumption, and don't imply that is what the viewer's cart did.", "Beat 2 voiceover opens 'Say prices rise 3%.' The skill bans 'Say...' setups, and the playbook wants them gone. Rewrite it as 'Add 3% to a $400 cart and it's $412. Same food.' On screen, change 'Say 3% more. Same cart.' to 'Same cart. 3% more.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 18.3s
