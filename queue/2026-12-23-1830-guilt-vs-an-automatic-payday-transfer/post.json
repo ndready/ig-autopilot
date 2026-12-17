@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-23",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Guilt vs an automatic payday transfer",
+  "angle": "Flip the myth that guilt makes you save: guilt saves $0, while $25 moved on payday x 12 is $300.",
+  "pillar": "guilt_free",
+  "score": 66,
+  "hook_formula": 14,
+  "hook": "Your payday guilt has saved ==$0== so far.",
+  "style": "myth",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Your payday guilt has saved ==$0== so far.",
+      "score": 88
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to save without the ==guilt==.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Guilt isn't a ==savings plan==.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you guilt saves ==$0==.",
+      "score": 68
+    },
+    {
+      "formula": 2,
+      "text": "Stop using ==guilt== as your savings plan.",
+      "score": 66
+    }
+  ],
+  "caption": "What's your number, $25 or $50?\nGuilt saved $0. A transfer on payday, 12 months in a row, is $300 at $25. Same you, no guilt needed.\nSend this to the friend who'll start saving when the guilt fades.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 5,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Keep 'Your payday guilt has saved $0 so far.' as the hook. It follows the playbook's 'Your [named thing] + one $ number' pattern and needs no math. Don't swap in the weaker brief hook 'Guilt isn't a savings plan.' It also has no number or owned thing, which the playbook flags as a weaker opener.",
+      "Beat 2 on-screen text 'Target run. Savings: same.' is cryptic for a sound-off viewer. Write 'Guilty Target run. Savings: $0.' The scene then connects to the hook, and the flip visual below it reads as the answer.",
+      "Stakes are thin. $300 a year doesn't land as a big number. Keep it as the single number, but make the payoff a felt contrast, e.g. versus right note 'a $300 cushion by December' instead of '$25 x 12 paydays', which repeats beat 3. Don't add more math.",
+      "Caption: 'What's your number, $25 or $50?' brings in a $50 figure that appears nowhere in the reel, and the reader can't tell what '$50' adds up to. Use 'What's your number?' or 'Would you start at $25?' so the question stays answerable in 3 words and every number matches the reel.",
+      "Beat 4 voice line is long and a little hypey: 'Same you, $300 richer.' Cut it to 'Guilt can stay home. The $25 still leaves.' It's a drier loop-back to the hook, and the $300 is already on screen in the versus. Also tighten the send CTA to something sharper, e.g. 'Send this to the friend who says they'll start when the guilt fades.' Drop one of the two CTAs at the end if the caption feels crowded."
+    ]
+  },
+  "scheduled_at": "2026-12-23T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 121",
+  "beats": [
+    {
+      "line": "Your payday guilt has saved $0 so far.",
+      "text": "Your payday guilt has saved ==$0== so far.",
+      "label": "your savings",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "Savings after every ==guilty== payday"
+      },
+      "cta": false
+    },
+    {
+      "line": "Guilt isn't a flaw. It's just a bad plan.",
+      "text": "Target run. Savings: same.",
+      "label": "the flip",
+      "visual": {
+        "type": "flip",
+        "myth": "Feeling guilty will make me save",
+        "fact": "$25 transfer = $25 saved",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid monthly, $25 on payday is $300 by December.",
+      "text": "$25 x 12 = ==$300==",
+      "label": "the climb",
+      "visual": {
+        "type": "growth",
+        "title": "$25 each payday, ==paid monthly==",
+        "items": [
+          [
+            "Jan",
+            "$25"
+          ],
+          [
+            "Mar",
+            "$75"
+          ],
+          [
+            "Jun",
+            "$150"
+          ],
+          [
+            "Sep",
+            "$225"
+          ],
+          [
+            "Dec",
+            "$300"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Guilt can stay home. The $25 still leaves. Same you, $300 richer.",
+      "text": "Set a $25 transfer for payday.",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "guilt",
+          "value": "$0",
+          "note": "feels awful, saves nothing"
+        },
+        "right": {
+          "label": "autopilot",
+          "value": "$300",
+          "note": "$25 x 12 paydays"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your payday guilt has saved ==$0== so far.",
+  "cover_sub": "guilt's track record",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.931
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-23T20:30:00-05:00",
+    "status": "queued"
+  }
+}
