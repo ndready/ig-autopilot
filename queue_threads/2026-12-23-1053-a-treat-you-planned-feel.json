@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-23",
+  "time": "10:53",
+  "scheduled_at": "2026-12-23T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a treat you planned feels nothing like a treat you caved on.\n\nsame $20. which was your last one?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "Planned it on payday",
+    "Caved in the moment"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Same $20 with two outcomes is a clean idea and a good poll. The poll options are short (under 25 chars) and honest, so keep them.",
+      "Line 1 is a general statement and doesn't say it's about the reader. Bring in 'your last one' to make it personal.",
+      "'which one are you?' invites a label, which is easy to answer but a bit bland. 'which was your last one?' is easier to answer honestly."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-23-1053-a-treat-you-planned-feel.jpg",
+  "card": "Planned treat or caved treat? Same ==$20==, different feeling."
+}

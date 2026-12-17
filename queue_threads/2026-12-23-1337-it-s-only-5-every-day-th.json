@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "time": "13:37",
+  "scheduled_at": "2026-12-23T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'it's only $5.'\n\nevery day, that's $1,825 a year, collected so slowly you never feel it.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "The quoted phrase is a line people really say, and $1,825 is a number that stings. This is the right shape.",
+      "$5 x 365 = $1,825 is correct, but the post never says 'a day', so the reader can't check it. Say '$5 a day'.",
+      "'collected slowly enough that you never feel it' is good. It's a little cold though, so make it clearly about the reader."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-23-1337-it-s-only-5-every-day-th.jpg",
+  "card": "'It's only $5' is ==$1,825== a year."
+}

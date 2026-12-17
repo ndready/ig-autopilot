@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "time": "15:43",
+  "scheduled_at": "2026-12-23T15:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "'$1,000 isn't real savings.'\n\nit's four bare-bones weeks without panic. that's real.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Quoting the doubt first is a good contradiction that takes the reader's side.",
+      "The math is right ($1,000 / $250 = 4 weeks) but it needs two dollar figures plus 'four'. That's a mini worked example, and it should be one idea.",
+      "Drop the $250 assumption. 'four bare-bones weeks without panic' carries the point in one phrase."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-23-1543-1-000-isn-t-real-savings.jpg",
+  "card": "$1,000 is ==four weeks== of calm."
+}

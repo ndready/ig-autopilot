@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-23",
+  "time": "21:07",
+  "scheduled_at": "2026-12-23T21:07:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "saving sounds hard until it's $50 on a Tuesday.\n\ntoday's carousel puts the whole plan on one page.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'$50 a week sounds like a Tuesday' is a great dry line. The math is also right ($50 x 52 / 12 is about $217).",
+      "Opening on '$217 a month' means the reader has to do math to see both figures are the same money. That breaks the one-second rule.",
+      "Lead with the feeling (saving sounds hard) and keep one number, $50. Drop $217."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-23-1000-first-1-000-as-50-a-week-for-20-weeks/slide_01.jpg"
+}

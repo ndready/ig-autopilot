@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-23",
+  "time": "19:47",
+  "scheduled_at": "2026-12-23T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "nobody taught you money. you just copied whatever your house did.\n\nsave, spend, or avoid?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "'everything i know about money, i learned from ___' is a common prompt with no stance. 'nobody' is the interesting answer, so lead with it.",
+      "'i' implies a personal story we haven't been given. Address the reader instead.",
+      "The three options are easy to answer but don't push anyone. A bolder claim gets arguments."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

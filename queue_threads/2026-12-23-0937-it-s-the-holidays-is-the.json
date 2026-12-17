@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "time": "09:37",
+  "scheduled_at": "2026-12-23T09:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'it's the holidays' is the most expensive sentence in december.\n\nthe $200 that never made the gift list still left your account.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "The line 'the most expensive sentence in december' is fresh and dry. It's the best hook in the batch. Keep it.",
+      "There's no number at all, so the stakes stay abstract. Add one amount people can feel.",
+      "'never comes with a receipt' is a nice image. Tie it to money that actually left, with one number."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-23-0937-it-s-the-holidays-is-the.jpg",
+  "card": "'It's the holidays' covers everything. ==No receipt.=="
+}

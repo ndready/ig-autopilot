@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-23",
+  "time": "07:43",
+  "scheduled_at": "2026-12-23T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the best money you spent this year cost under $50.\n\nwhat was it? no guilt allowed.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'the best money i spent this year was ___' is a fill-in-the-blank that is easy to answer. It's close to our best-performing question, so it isn't fresh.",
+      "'i' implies a personal claim. Address the reader directly so it doesn't read as an invented personal result.",
+      "Put the permission first ('no guilt') and then ask for one specific purchase."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

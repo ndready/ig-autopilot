@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "time": "17:33",
+  "scheduled_at": "2026-12-23T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'i need a better savings rate' feels productive.\n\nit's mostly a way to skip this week's transfer. a boring $25 now beats a perfect plan later.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Lint fail: 3 dollar amounts ($1,000, $40, $1,000) and a worked example. Keep one number.",
+      "'about 4% on $1,000 is $40 a year' drifts toward rate talk. We don't give investment advice, and it dilutes the post.",
+      "The real point is 'the habit beats the percentage'. Say that as a stance."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-23-1733-i-need-a-better-savings.jpg",
+  "card": "Myth: a better rate fixes it. Math: ==$40== a year on $1,000."
+}

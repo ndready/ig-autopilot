@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-23",
+  "time": "08:33",
+  "scheduled_at": "2026-12-23T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your $6 weekday coffee isn't a crime.\n\nit's just $1,560 a year you never picked on purpose.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "'5 days x 52 weeks = $1,560' is a worked example on Threads. The rule is one number and no math lines. It also makes the reader do arithmetic to get the point.",
+      "The math is right ($6 x 260 weekdays = $1,560), but the post never says 'weekday', so the assumption is hidden.",
+      "The closer 'not a crime. just pick it on purpose' is good, calm older-sibling voice. Move it into the stance."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-23-0833-your-6-weekday-coffee-is.jpg",
+  "card": "$6 coffee on workdays is ==$1,560== a year."
+}
