@@ -47,3 +47,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 17.7s
+[autopilot] generate: 2026-12-23-0900-rent-renewal-vs-a-salary-that-stayed-put (reel, editor 7.1, hook #real_cost score 86, grade 3.1, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Cover hook 'Your first $1,000 is closer than it feels.' is soft. It names no scene and gives no timeline, and 'closer than it feels' could open any savings post. The brief's 'Your first $1,000 is 20 weeks, not 20 years.' is sharper, and the draft's own 'a month feels huge, $50 a week doesn't' contrast is a clear A-vs-B. Use 'Your first $1,000 is 20 weeks, not 20 years.' or '$217 a month feels huge. $50 a week doesn't.' Keep it to those two numbers.", "The audience is paid monthly, but the plan is weekly and the checklist says 'Pick your transfer day'. The brief asked for 'pick the payday'. Change the first item to 'Pick your payday' and add a line saying how to do $50 a week when you're paid monthly. The strongest option is to make the monthly version the main path: '$217 a month' is awkward to read and $200 over 5 paydays is cleaner. Make 'Paid monthly? Move $217 instead' a real step rather than a tag-on at the end. If you keep $217, add that it's about 4.6 months."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Same numbers, three times. The versus slide, the math slide and the table all show $50 x 20 = $1,000 and $217 = 4.6 months. Cut the table, or cut the math slide's 'Paid monthly?' line. Use the freed slide for one new thing, like a January-1 scene or what the first $1,000 covers (a car repair, a flight home). The deck loses momentum after slide 4.", "The audience is paid monthly, but the plan is a weekly transfer. 'Pick your payday' and 'Set the $50 auto-transfer' clash, because a weekly transfer needs a weekday, not a payday. Pick one lane. Either 'Pick your day (Friday works)' for weekly, or lead with '$217 on payday' as the main plan and weekly as the feel-smaller trick. Right now the monthly option reads like a footnote on a plan that doesn't fit them."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ['Slide 4 (versus) title: "$217 is about $50 x 52 / 12" is a worksheet line, and it repeats the cover. Cut the formula. Try the title "Same money. Different feeling." and keep only the $217 vs $50 values. Move the math to the caption if it\'s needed at all.', 'Your audience is paid monthly, but the plan is built on Fridays. The brief says "pick the payday", and the checklist says "Pick your day (Friday works)". Either say "paid monthly? Move $217 on payday instead" on the checklist slide, or add "Paid every two weeks? Make it $100." Right now a monthly-paid reader has to translate the plan themselves, and the playbook says to match the math to the monthly paycheck.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 3 (bars)', 'msg': 'text still overflows after shrinking: title body'}]

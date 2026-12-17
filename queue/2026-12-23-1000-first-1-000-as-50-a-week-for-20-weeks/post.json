@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-23",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "First $1,000 as $50 a week for 20 weeks",
+  "angle": "Checklist to save: pick the payday, set the $50 transfer, name the account, with $50 x 20 = $1,000 and weekly feeling smaller than $217 a month.",
+  "pillar": "first_1000",
+  "score": 74,
+  "hook_formula": "vs (A-vs-B contrast, feeling first)",
+  "hook": "Saving $217 a month feels huge. ==$50== a week doesn't.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "vs (A-vs-B contrast, feeling first)",
+      "text": "Saving $217 a month feels huge. ==$50== a week doesn't.",
+      "score": 90
+    },
+    {
+      "formula": "named scene + one number",
+      "text": "Your ==payday== has room for $50. Not for $217.",
+      "score": 84
+    },
+    {
+      "formula": "permission / belief flip (feeling first)",
+      "text": "Guilt isn't a ==savings plan==. $50 a week is.",
+      "score": 81
+    },
+    {
+      "formula": "not-your-fault flip (feeling first)",
+      "text": "You didn't quit saving because you're ==lazy==.",
+      "score": 78
+    },
+    {
+      "formula": "weeks not years (number formula)",
+      "text": "Your first ==$1,000== is 20 weeks, not 20 years.",
+      "score": 64
+    }
+  ],
+  "caption": "Saving $217 a month feels huge. $50 a week doesn't.\n$50 a week for 20 weeks is $1,000. Prefer monthly? About $217 ($50 x 52 / 12) gets you there by your 5th payday.\nSend this to the friend who says $50 doesn't count.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 10,
+    "numbers": 41,
+    "humanizer": 94,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 8,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 4 (versus) title: \"$217 is about $50 x 52 / 12\" is a worksheet line, and it repeats the cover. Cut the formula. Try the title \"Same money. Different feeling.\" and keep only the $217 vs $50 values. Move the math to the caption if it's needed at all.",
+      "Your audience is paid monthly, but the plan is built on Fridays. The brief says \"pick the payday\", and the checklist says \"Pick your day (Friday works)\". Either say \"paid monthly? Move $217 on payday instead\" on the checklist slide, or add \"Paid every two weeks? Make it $100.\" Right now a monthly-paid reader has to translate the plan themselves, and the playbook says to match the math to the monthly paycheck.",
+      "The save slide (checklist, slide 6) is followed by a table and a big number, so the post peaks and then fades. Move the table (\"What your first $1,000 covers\") up to slide 4 in place of the redundant versus slide. Then run checklist -> big_number $2,600 -> cta, so the save slide sits right before the payoff and the send CTA.",
+      "Talkability is safe. Nothing invites \"this is me\" or an argument. Add a dry line on slide 2, such as \"Nobody quits saving over $50. They quit over the $217 they promised on January 1.\" Add a 3-word comment prompt to the caption, such as \"What's your Friday number?\" The caption now has only a send CTA and no follow line.",
+      "Small clarity and tone fixes. The \"january 1\" slide mixes \"Do this tonight\" with a Jan 1 start, so say \"Set it tonight. First transfer Friday, Jan 1.\" Drop or soften \"Examples, not advice.\" in the CTA body so it doesn't read like a disclaimer. Check that the \"[-$450]\" bracket syntax in the table is what the renderer expects. The dates and sums are correct: May 14 is the 20th Friday, $450 + $350 + $200 = $1,000, and $50 x 52 = $2,600."
+    ]
+  },
+  "scheduled_at": "2026-12-23T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 119",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Saving $217 a month feels huge. ==$50== a week doesn't.",
+      "sub": "Your first $1,000. No spreadsheet.",
+      "kicker": "first $1,000"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "You didn't quit saving. It felt ==too big==.",
+      "body": "A $217 hit on payday stings. A small transfer on a Friday barely shows up.",
+      "math": []
+    },
+    {
+      "template": "bars",
+      "kicker": "watch it climb",
+      "title": "$50 a Friday, ==climbing==",
+      "items": [
+        [
+          "Week 5",
+          "$250"
+        ],
+        [
+          "Week 10",
+          "$500"
+        ],
+        [
+          "Week 15",
+          "$750"
+        ],
+        [
+          "Week 20",
+          "$1,000"
+        ]
+      ],
+      "body": "Twenty Fridays. That's the whole plan."
+    },
+    {
+      "template": "versus",
+      "kicker": "same $1,000",
+      "title": "$217 is about $50 x 52 / 12",
+      "left": {
+        "label": "monthly",
+        "value": "$217",
+        "note": "$1,000 by your 5th payday"
+      },
+      "right": {
+        "label": "weekly",
+        "value": "$50",
+        "note": "$1,000 in 20 weeks"
+      }
+    },
+    {
+      "template": "step",
+      "label": "january 1",
+      "title": "Start on ==Friday==, Jan 1.",
+      "body": "Your 20th transfer lands May 14. You're done before summer.",
+      "math": []
+    },
+    {
+      "template": "checklist",
+      "title": "Do this ==tonight==",
+      "items": [
+        "Pick your day (Friday works)",
+        "Set the $50 auto-transfer",
+        "Name the account"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "What your first ==$1,000== covers",
+      "rows": [
+        [
+          "Car repair",
+          "[-$450]"
+        ],
+        [
+          "Flight home",
+          "[-$350]"
+        ],
+        [
+          "Vet visit",
+          "[-$200]"
+        ]
+      ],
+      "total": [
+        "No credit card needed",
+        "$1,000"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$2,600",
+      "title": "by next December. Same $50. Same ==Friday==.",
+      "body": "$50 x 52"
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says $50 doesn't count.",
+      "body": "Small is how every first $1,000 starts. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on saving your first $1,000: a cover saying saving $217 a month feels huge but $50 a week doesn't, a why slide, a bar chart climbing from $250 at week 5 to $1,000 at week 20, a comparison of $217 a month and $50 a week, a January 1 start slide ending May 14, a three-item checklist (pick your day, set the $50 auto-transfer, name the account), a table of what $1,000 could cover (car repair $450, flight home $350, vet visit $200), a $2,600 by next December payoff and a send-to-a-friend closing slide.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 3 (bars)",
+      "msg": "text still overflows after shrinking: title body"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-23T12:00:00-05:00",
+    "status": "queued"
+  }
+}
