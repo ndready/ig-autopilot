@@ -62,3 +62,18 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
 [autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 3 (bars)', 'msg': 'text still overflows after shrinking: title body'}]
+[autopilot] generate: 2026-12-23-1000-first-1-000-as-50-a-week-for-20-weeks (carousel, editor 7.2, hook #vs (A-vs-B contrast, feeling first) score 90, grade 1.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-23 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 63/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Beat 1 has visual null, and 'fits on five blanks' means nothing without seeing them. Add a visual of a notebook page with five labelled blank lines (Income, Bills, Savings, Fun, Safe to spend) that fill in as the voice goes. That is what makes the hook land sound-off. The last beat is also null. Reuse the page with four lines filled and the fifth circled, so the ending loops back to the hook.", "Beat 2 voice line 'Bills $1,500, savings $300, fun $200. That's $2,000 spoken for.' packs 5 numbers into one breath. The hook rule says one number that matters. Voice: 'Bills, savings and fun take $2,000 before you spend a dollar.' Leave the three amounts on the receipt and keep $2,000 as the on-screen number."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Hook: 'One page. Five blanks. That's the whole budget.' is abstract and names no feeling, no owned thing and no pain. The playbook says to stop hooks that rest on an abstract word. Use the draft's own #3: 'Budgeting apps wanted 40 categories. You need five.' It's an A-vs-B contrast, it takes the side of people who quit apps, and the 'one page' idea can show up in beat 1's visual. Keep 'One page. Five blanks.' as the on-screen label.", "Talkability: nothing here invites a reply. The lesson is correct but bland. Add one dry, bold line to beat 3 or 4, such as 'The app wanted 40 categories. You wanted to know what's left.' Then make the caption's last line a 3-word question: 'What's your number?'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook: 'Budgeting apps wanted 40 categories. You need five.' is a claim about apps, not something the viewer owns or feels. Playbook says to open with 'Your [named thing]' plus one number. Try 'Your budgeting app wanted 40 categories. You need five.' Or lead with the feeling: 'You quit the app because it was too much. Five blanks is not.' The 40 vs 5 contrast is fine as the only two numbers.", "'40 categories' reads as an invented stat about all apps. Soften it so it's a scene, not a fact: 'Your app had categories for everything.' Or keep 40 but frame it as 'the app that wanted 40 categories'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 12.9s

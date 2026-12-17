@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-23",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "The one-page budget: five blanks",
+  "angle": "Notebook walk through income, bills, savings, fun and safe-to-spend on an example $3,000 paycheck, ending on the one number left to spend.",
+  "pillar": "paycheck_math",
+  "score": 64,
+  "hook_formula": 22,
+  "hook": "Your budgeting app wanted ==40== categories. You need five.",
+  "style": "notebook",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your budgeting app wanted ==40== categories. You need five.",
+      "score": 78
+    },
+    {
+      "formula": "14",
+      "text": "This is for everyone who ==quit== a budgeting app.",
+      "score": 68
+    },
+    {
+      "formula": "11",
+      "text": "One page. ==Five== blanks. That's the whole budget.",
+      "score": 62
+    },
+    {
+      "formula": "20",
+      "text": "You're allowed to know what's ==left== to spend.",
+      "score": 66
+    },
+    {
+      "formula": "9",
+      "text": "Steal this ==five-blank== budget.",
+      "score": 60
+    }
+  ],
+  "caption": "Your budgeting app wanted 40 categories. You need five.\nOn an example $3,000 take-home: savings $300, bills $1,400, fun $200. That leaves $1,100 safe to spend.\nWhat's your safe-to-spend number?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.1,
+    "hook_words": 9,
+    "numbers": 2,
+    "humanizer": 73,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Stakes are weak. $1,100 left to spend is a trivial number, and the payoff the account promises (first $1,000) never appears. Change beat 2's spoken line to something like 'Savings pays first. $300 a month is $1,000 by April.' Keep $300 as the one number that matters, or show '$300 x 12 = $3,600' on the receipt total.",
+      "Beat 3: 'Here's the number you wanted.' is vague setup, and it never says what the number is for. Replace it with a feeling plus the number: 'No guilt on the rest. $1,100 is yours to spend.' That also gives talkability the permission angle the playbook rewards.",
+      "Wording drifts across the draft. Beat 3 says 'left to spend', the checklist and caption say 'safe to spend', and the brief's hook says 'five blanks'. Pick 'safe to spend' everywhere. Also explain how it differs from 'Fun $200', for example 'Fun $200 (the guilt-free kind)' versus 'Safe to spend $1,100 (food, gas, everything else)'. Otherwise viewers will ask why fun is only $200.",
+      "Beat 2 gets the 'five blanks' idea only half shown. Income is missing from the receipt body, and the viewer can't count to five until the last beat. Add 'Income $3,000' as the first receipt line, or tick the blanks off one by one as the voice names them, so the hook's promise is visible in beat 2.",
+      "Shareability is thin. The caption ends on a good 3-word question, but there's no send or save CTA. Add a named send line, for example 'Send this to the friend who quit their budgeting app in March.' Also say 'Example, not advice: use your own numbers.' so it's clear $300 and $1,400 are placeholders. A line like 'Savings pays first' with no caveat can read as a rule."
+    ]
+  },
+  "scheduled_at": "2026-12-23T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 120",
+  "beats": [
+    {
+      "line": "Your budgeting app wanted 40 categories. You need five.",
+      "text": "Your budgeting app wanted ==40== categories. You need five.",
+      "label": "one page",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your app",
+          "value": "40",
+          "note": "categories to fill in"
+        },
+        "right": {
+          "label": "one page",
+          "value": "5",
+          "note": "blanks, that's it"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Savings first. Then bills, then fun.",
+      "text": "==Savings== pays first",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Example ==$3,000== take-home",
+        "items": [
+          [
+            "Savings (on payday)",
+            "[-$300]"
+          ],
+          [
+            "Bills",
+            "[-$1,400]"
+          ],
+          [
+            "Fun",
+            "[-$200]"
+          ]
+        ],
+        "total": [
+          "Spoken for",
+          "[-$1,900]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Here's the number you wanted. $1,100 left to spend.",
+      "text": "The ==number== you wanted",
+      "label": "the last blank",
+      "visual": {
+        "type": "count",
+        "number": "$1,100",
+        "label": "==left to spend== (food, gas, everything else)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Five blanks. Forty categories can stay in the app.",
+      "text": "Five blanks. ==Done.==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Your ==page==, filled in",
+        "items": [
+          "Income",
+          "Savings",
+          "Bills",
+          "Fun",
+          "==Safe to spend $1,100=="
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Your app wanted 40. You need five.",
+  "cover_sub": "for everyone who quit one",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.901
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-23T14:00:00-05:00",
+    "status": "queued"
+  }
+}
