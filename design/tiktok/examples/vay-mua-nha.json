@@ -1,0 +1,45 @@
+{
+  "id": "sample-vay-mua-nha",
+  "topic": "Vay 1 tỷ mua nhà, thực sự trả bao nhiêu?",
+  "episode": "Vay mua nhà trả bao nhiêu?",
+  "beats": [
+    {"say": "Vay 1 tỷ mua nhà, trả trong 20 năm. Bạn nghĩ cuối cùng mình trả lại ngân hàng bao nhiêu?",
+     "scene": {"type": "hook", "kicker": "Câu hỏi hôm nay", "title": "Vay ==1 tỷ==, rốt cuộc phải trả lại bao nhiêu?", "note": "Số minh họa"}},
+    {"say": "Câu trả lời có thể gần 2 tỷ. Và phần chênh lệch nằm ở một dòng chữ nhỏ trong hợp đồng.",
+     "scene": {"type": "stat", "kicker": "Tổng tiền trả trong 20 năm", "prefix": "≈ ", "value": 1.93, "display": "1,93", "unit": "tỷ", "label": "Gần gấp đôi số tiền đã vay", "note": "Số minh họa · lãi 6% → 10%"}},
+    {"say": "Để hiểu, ta ghép 3 mảnh: lãi ưu đãi, lãi thả nổi, và dư nợ giảm dần.",
+     "scene": {"type": "list", "kicker": "3 mảnh ghép", "items": [
+       {"title": "Lãi ưu đãi", "sub": "Rẻ, nhưng chỉ vài năm đầu", "cue": "lãi ưu đãi"},
+       {"title": "Lãi thả nổi", "sub": "Phần quyết định tổng tiền", "cue": "lãi thả nổi"},
+       {"title": "Dư nợ giảm dần", "sub": "Tin tốt duy nhất", "cue": "dư nợ"}]}},
+    {"say": "Mảnh 1: nhiều gói vay chỉ cố định khoảng 6% trong 2 năm đầu. Tháng đầu, bạn trả 9,17 triệu: 4,17 triệu tiền gốc và 5 triệu tiền lãi.",
+     "scene": {"type": "stack", "kicker": "Mảnh 1 · Lãi ưu đãi 6%", "title": "Tháng đầu: ==9,17 triệu==", "parts": [
+       {"label": "tiền gốc", "value": 4.17, "display": "4,17tr", "cue": "4,17"},
+       {"label": "tiền lãi", "value": 5.0, "display": "5tr", "color": "#FF5A5F", "cue": "5 triệu"}], "note": "Số minh họa · dư nợ giảm dần"}},
+    {"say": "Mảnh 2: hết ưu đãi, lãi chuyển sang thả nổi, bằng lãi cơ sở cộng biên độ. Giả sử lên 10%. Tháng 24 bạn trả 8,69 triệu. Tháng 25, 11,67 triệu.",
+     "scene": {"type": "compare", "kicker": "Mảnh 2 · Hết ưu đãi", "title": "Chỉ cách nhau ==1 tháng==",
+       "left": {"label": "Tháng 24", "value": "8,69tr", "desc": "Lãi 6%", "cue": "tháng 24"},
+       "right": {"label": "Tháng 25", "value": "11,67tr", "desc": "Lãi 10%: --tăng 34%--", "tone": "bad", "cue": "tháng 25"}, "note": "Số minh họa"}},
+    {"say": "Cộng cả 20 năm, tiền lãi đổi rất mạnh theo mức lãi sau ưu đãi. Giữ 6%: khoảng 603 triệu. Lên 10%: 928 triệu. Lên 12%: hơn 1 tỷ, nhiều hơn cả khoản vay.",
+     "scene": {"type": "bars", "kicker": "Tổng tiền lãi 20 năm", "title": "Lãi sau ưu đãi quyết định tất cả", "items": [
+       {"label": "Giữ 6%", "value": 602.5, "display": "603tr", "cue": "giữ 6"},
+       {"label": "Lên 10%", "value": 928, "display": "928tr", "hl": true, "cue": "lên 10"},
+       {"label": "Lên 12%", "value": 1090.8, "display": "1,09 tỷ", "tone": "down", "cue": "lên 12"}], "note": "Số minh họa · 2 năm đầu 6%"}},
+    {"say": "Mảnh 3, tin tốt: lãi tính trên dư nợ giảm dần. Mỗi tháng bạn trả bớt gốc, nên tiền lãi nhỏ dần. Tháng cuối chỉ còn khoảng 4,2 triệu.",
+     "scene": {"type": "timeline", "kicker": "Mảnh 3 · Dư nợ giảm dần", "title": "Khoản trả mỗi tháng", "points": [
+       {"label": "Tháng 1", "value": "9,17tr", "cue": "mảnh 3"},
+       {"label": "Tháng 25", "value": "==11,67tr==", "desc": "đỉnh", "cue": "dư nợ"},
+       {"label": "Tháng 120", "value": "8,37tr", "cue": "nhỏ dần"},
+       {"label": "Tháng 240", "value": "++4,2tr++", "cue": "tháng cuối"}]}},
+    {"say": "Vậy trước khi ký, hỏi ngân hàng 3 câu. Hết ưu đãi, lãi tính bằng công thức nào? Trả trước hạn mất phí bao nhiêu? Và nếu mỗi tháng phải trả thêm 30%, bạn có chịu nổi không?",
+     "scene": {"type": "list", "kicker": "Trước khi ký", "title": "Hỏi ngân hàng ==3 câu==", "items": [
+       {"title": "Hết ưu đãi, lãi tính thế nào?", "sub": "Lãi cơ sở + biên độ bao nhiêu %", "cue": "công thức"},
+       {"title": "Trả trước hạn mất phí bao nhiêu?", "cue": "trước hạn"},
+       {"title": "Trả thêm 30% mỗi tháng có nổi không?", "tone": "bad", "cue": "thêm 30"}]}},
+    {"say": "Tóm lại, con số quan trọng nhất không phải lãi ưu đãi, mà là lãi sau ưu đãi. Theo dõi kênh, tập sau mình tính xem trả nợ trước hạn có thực sự lời không.",
+     "scene": {"type": "takeaway", "kicker": "Kết luận", "title": "Đừng nhìn lãi ưu đãi. Hãy hỏi lãi ==sau ưu đãi==.", "sub": "Nội dung tham khảo, không phải lời khuyên tài chính.", "cta": "Tập sau: trả trước hạn có lời?"}}
+  ],
+  "caption": "Vay 1 tỷ mua nhà 20 năm, bạn thực sự trả lại bao nhiêu? Con số quan trọng nhất không phải lãi ưu đãi. (Số minh họa, không phải lời khuyên tài chính.)",
+  "hashtags": ["#taichinh", "#vaymuanha", "#laisuat", "#kienthuctaichinh", "#batdongsan"],
+  "sources": []
+}

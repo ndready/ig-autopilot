@@ -14,6 +14,9 @@ Việc duy nhất anh làm tay (tuỳ chọn, ~10 phút/tuần): mở Issue tu�
 comment soạn sẵn vào 10 tài khoản. Instagram cấm bot comment/DM vào tài khoản người khác,
 nên phần này cố ý để thủ công.
 
+**TikTok (kênh tiếng Việt "Mổ xẻ 90s"):** mỗi ngày 16:17 tự làm một video phân tích 60-90 giây
+(chủ đề → kịch bản → kiểm chứng số liệu → giọng AI → dựng hình) và gửi lên TikTok. Hướng dẫn: [docs/TIKTOK.md](docs/TIKTOK.md).
+
 ## Ngách mặc định
 
 "Money habits" tiếng Anh cho người 22-35 lương bình thường: faceless (không cần lộ mặt),

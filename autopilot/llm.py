@@ -51,8 +51,9 @@ def _extract_json(text):
         return json.loads(m.group(0))
 
 
-def run(cfg, task, skills, user, fixture=None, max_tokens=8000, tools=None):
-    """Run one task. In dry-run, returns fixture() instead of calling the API."""
+def run(cfg, task, skills, user, fixture=None, max_tokens=8000, tools=None, system=None):
+    """Run one task. In dry-run, returns fixture() instead of calling the API.
+    `system` replaces the Instagram system prompt (used by the TikTok pipeline)."""
     if DRY:
         log(f"llm[{task}] dry-run fixture")
         return fixture() if fixture else {}
@@ -60,7 +61,7 @@ def run(cfg, task, skills, user, fixture=None, max_tokens=8000, tools=None):
     body = {
         "model": cfg["automation"].get("model", "claude-sonnet-5-5"),
         "max_tokens": max_tokens,
-        "system": system_prompt(cfg, skills),
+        "system": system or system_prompt(cfg, skills),
         "messages": [{"role": "user", "content": user}],
     }
     if tools:

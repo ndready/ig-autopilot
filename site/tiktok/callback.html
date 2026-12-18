@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kết nối TikTok</title>
+<style>
+  body { margin:0; background:#0B1020; color:#F4F1EA; font:17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:640px; margin:0 auto; padding:48px 20px; }
+  code { display:block; word-break:break-all; background:#161f3b; border:2px solid #26315a; border-radius:10px; padding:14px; font-size:15px; margin:12px 0; }
+  button { background:#FFB020; color:#14110a; border:0; border-radius:10px; padding:12px 18px; font-weight:800; font-size:16px; }
+  .err { color:#FF5A5F; } a { color:#FFB020; } p, li { color:#d7dae4; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kết nối TikTok</h1>
+  <div id="ok" hidden>
+    <p>TikTok đã trả mã cấp quyền. Mã này chỉ dùng được một lần và hết hạn sau vài phút, nên làm ngay:</p>
+    <code id="code"></code>
+    <button id="copy">Sao chép mã</button>
+    <ol>
+      <li>Mở repo trên GitHub → tab <b>Actions</b> → workflow <b>tiktok-auth - connect TikTok</b> → <b>Run workflow</b>.</li>
+      <li>Dán mã vào ô <b>code</b> rồi bấm Run. Khi workflow xanh là xong, không cần làm lại.</li>
+    </ol>
+  </div>
+  <p id="bad" class="err" hidden></p>
+  <p><a href="./index.html">Mổ xẻ 90s Publisher</a> · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms</a></p>
+</main>
+<script>
+  const q = new URLSearchParams(location.search);
+  const code = q.get('code');
+  if (code) {
+    document.getElementById('ok').hidden = false;
+    document.getElementById('code').textContent = code;
+    document.getElementById('copy').onclick = () => navigator.clipboard.writeText(code).then(() => { document.getElementById('copy').textContent = 'Đã sao chép'; });
+  } else {
+    const b = document.getElementById('bad');
+    b.hidden = false;
+    b.textContent = q.get('error') ? 'TikTok báo lỗi: ' + q.get('error') + ' ' + (q.get('error_description') || '') : 'Trang này chỉ dùng khi TikTok chuyển hướng về sau bước cấp quyền.';
+  }
+</script>
+</body>
+</html>

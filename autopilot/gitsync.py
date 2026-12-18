@@ -12,7 +12,7 @@ def _git(*args):
 def checkpoint(msg):
     if not os.environ.get("GITHUB_ACTIONS"):
         return False
-    _git("add", "-A", "data", "queue", "queue_threads", "reports")
+    _git("add", "-A", "data", "queue", "queue_threads", "queue_tiktok", "reports")
     if _git("diff", "--cached", "--quiet").returncode == 0:
         return True
     _git("commit", "-q", "-m", msg)

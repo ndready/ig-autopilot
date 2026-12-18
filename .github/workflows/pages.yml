@@ -15,6 +15,7 @@ jobs:
           mkdir -p _site && cp -r queue _site/ 2>/dev/null || mkdir -p _site/queue
           mkdir -p _site/queue_threads && cp -r queue_threads/img _site/queue_threads/ 2>/dev/null || true
           touch _site/.nojekyll && echo "ig-autopilot media" > _site/index.html
+          cp -r site/. _site/ 2>/dev/null || true   # TikTok app pages: tiktok/index, privacy, terms, callback
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with: { path: _site }

@@ -23,6 +23,10 @@ from .threads import Threads
 
 
 def main(argv=None):
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "tiktok":  # TikTok channel has its own sub-commands (autopilot/tiktok/run.py)
+        from .tiktok import run as tiktok_run
+        return tiktok_run.main(argv[1:], load_config())
     ap = argparse.ArgumentParser(prog="autopilot")
     sub = ap.add_subparsers(dest="cmd", required=True)
     w = sub.add_parser("weekly")

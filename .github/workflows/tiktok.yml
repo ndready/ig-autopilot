@@ -1,0 +1,70 @@
+name: tiktok - make and send today's video
+on:
+  schedule:
+    - cron: "17 9 * * *"          # 16:17 Vietnam: draft/link ready well before the 19:30 posting slot
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Dựng lại video hôm nay từ script.json (giữ phần đã sửa tay)"
+        type: boolean
+        default: false
+      new_topic:
+        description: "Bỏ video hôm nay, viết chủ đề và kịch bản mới"
+        type: boolean
+        default: false
+concurrency: { group: autopilot-tiktok, cancel-in-progress: false }
+permissions: { contents: write, issues: write }
+jobs:
+  tiktok:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with: { renderer: "true" }
+      - name: Cache offline fallback voice
+        uses: actions/cache@v4
+        with: { path: ~/.cache/piper, key: piper-vi-vais1000-medium }
+      - id: make
+        name: Topic, script, fact-check, voice, video
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
+          FPT_TTS_API_KEY: ${{ secrets.FPT_TTS_API_KEY }}
+          FORCE: ${{ inputs.force && '--force' || '' }} ${{ inputs.new_topic && '--new' || '' }}
+        run: |
+          set -o pipefail
+          python -m autopilot tiktok make $FORCE 2>&1 | (grep -v '^render: frame' || true) | tee data/last_tiktok.log
+      - name: Send to TikTok (inbox draft / direct post)
+        env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
+        run: python -m autopilot tiktok publish
+      - name: Download link (GitHub release, keeps videos out of git)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          d=$(ls -d queue_tiktok/*/ | sort | tail -1); day=$(basename "$d")
+          [ -f "$d/video.mp4" ] || { echo "no new video on this runner"; exit 0; }
+          cp "$d/video.mp4" "mo-xe-90s-$day.mp4"
+          gh release create "tiktok-$day" "mo-xe-90s-$day.mp4" "$d/cover.jpg" --title "TikTok $day" \
+            --notes-file "$d/caption.txt" --latest=false \
+          || gh release upload "tiktok-$day" "mo-xe-90s-$day.mp4" "$d/cover.jpg" --clobber
+      - if: always()
+        uses: ./.github/actions/commit
+        with: { message: "tiktok: today's video" }
+      - name: Daily TikTok issue (GitHub notification)
+        if: success()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          python -m autopilot tiktok issue > tiktok_issue.md
+          day=$(ls -d queue_tiktok/*/ | sort | tail -1 | xargs basename)
+          topic=$(python -c "import json;print(json.load(open('queue_tiktok/$day/post.json')).get('topic',''))")
+          gh issue create --title "TikTok $day: $topic" --body-file tiktok_issue.md || true
+      - name: Failure issue
+        if: failure()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh issue create --title "TikTok $(TZ=Asia/Ho_Chi_Minh date +%F): lỗi, chưa có video" \
+            --body "Workflow lỗi: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || true

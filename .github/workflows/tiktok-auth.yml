@@ -1,0 +1,38 @@
+name: tiktok-auth - connect TikTok
+# Run once without a code: the job summary shows the TikTok sign-in link.
+# After signing in, TikTok opens the callback page with a code: run this again with that code.
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: "Mã từ trang callback (để trống để lấy link đăng nhập TikTok)"
+        required: false
+        default: ""
+concurrency: { group: autopilot-tiktok, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  auth:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - env:
+          TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}
+          TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
+          TIKTOK_AUTH_CODE: ${{ inputs.code }}
+        run: |
+          if [ -z "$TIKTOK_AUTH_CODE" ]; then
+            url=$(python -m autopilot tiktok auth-url)
+            echo "### Mở link này, đăng nhập đúng tài khoản TikTok của kênh và bấm Cho phép" >> "$GITHUB_STEP_SUMMARY"
+            echo "$url" >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "::add-mask::$TIKTOK_AUTH_CODE"
+            python -m autopilot tiktok auth
+            echo "TikTok đã kết nối. Video hằng ngày sẽ tự gửi lên TikTok." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - if: inputs.code != ''
+        run: |
+          git config user.name "ig-autopilot"; git config user.email "ig-autopilot@users.noreply.github.com"
+          git add data/tiktok_token.enc && git commit -q -m "tiktok: connected" && git pull -q --rebase && git push -q || true

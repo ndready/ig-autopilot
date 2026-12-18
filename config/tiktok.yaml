@@ -1,0 +1,48 @@
+# TikTok: kênh phân tích tiếng Việt, 60-90 giây, giọng AI, 1 video mỗi ngày.
+# Hệ thống tự chọn chủ đề, viết kịch bản, kiểm chứng số liệu, dựng video và gửi lên TikTok.
+enabled: true
+handle: ""                       # username TikTok, không có @ (hiện ở góc video)
+series: "Mổ xẻ 90s"              # nhãn series ở góc trên mỗi video
+language: vi
+
+audience: >-
+  Người Việt 22-40 tuổi, đi làm văn phòng hoặc kinh doanh nhỏ, quan tâm tiền bạc,
+  chứng khoán, bất động sản, vàng, lãi suất, nhưng không có thời gian đọc báo cáo dài.
+
+# Chủ đề hệ thống được chọn (mỗi ngày 1 câu hỏi "vì sao / thực ra ... thế nào").
+pillars:
+  - "Mổ xẻ doanh nghiệp niêm yết Việt Nam: vì sao lãi/lỗ, dòng tiền, nợ, mô hình kiếm tiền"
+  - "Tin kinh tế vĩ mô Việt Nam trong tuần: lãi suất, tỷ giá, vàng, lạm phát, chính sách mới"
+  - "Cơ chế tiền bạc đời thường: vay mua nhà, thẻ tín dụng, bảo hiểm, tiết kiệm, đầu tư"
+  - "Luật và quy định mới ảnh hưởng tới túi tiền người dân"
+
+rules:
+  - "Mọi con số thật phải có nguồn công khai (báo cáo tài chính, cơ quan nhà nước, báo lớn) và được kiểm chứng lại."
+  - "Con số tự giả định phải ghi rõ 'Số minh họa' trên màn hình."
+  - "Không khuyến nghị mua/bán cổ phiếu, vàng, coin cụ thể. Không hứa lợi nhuận."
+  - "Không đọc lại hoặc chép kịch bản của kênh khác; tự phân tích từ nguồn gốc."
+
+video:
+  min_seconds: 60
+  max_seconds: 90
+  fps: 30
+
+voice:
+  provider: edge                 # elevenlabs | fpt | edge | piper (nếu lỗi sẽ thử lần lượt fallback)
+  fallback: [elevenlabs, fpt, edge, piper]
+  edge_voice: vi-VN-NamMinhNeural
+  edge_rate: "+10%"
+  elevenlabs_model: eleven_turbo_v2_5
+  elevenlabs_voice_id: ""        # hoặc secret ELEVENLABS_VOICE_ID
+  fpt_voice: leminh
+  piper_length: 0.92
+  gap: 0.22
+
+schedule:
+  timezone: Asia/Ho_Chi_Minh
+  post_time: "19:30"             # giờ gợi ý đăng (nháp được gửi trước giờ này)
+
+publish:
+  mode: inbox                    # inbox = gửi vào hộp nháp TikTok, bạn bấm Đăng | direct = tự đăng (cần audit)
+  privacy: PUBLIC_TO_EVERYONE    # chỉ dùng khi mode = direct và app đã qua audit
+  disclose_ai: true              # gắn nhãn nội dung AI (giọng đọc AI)
