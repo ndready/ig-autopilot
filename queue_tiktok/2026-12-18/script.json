@@ -1,0 +1,240 @@
+{
+  "topic": "Nới trần cho vay lên 95% tiền gửi (Thông tư 50/2026/TT-NHNN): vì sao lãi gửi bị hạ mà lãi vay giảm chậm",
+  "episode": "Nới trần 95%",
+  "beats": [
+    {
+      "say": "Nới trần lên 95%, sao lãi vay giảm chậm?",
+      "scene": {
+        "type": "hook",
+        "kicker": "Thông tư 50/2026",
+        "title": "Nới trần ==95%==, sao lãi vay giảm chậm?",
+        "sub": "Lãi gửi thì đang bị hạ"
+      }
+    },
+    {
+      "say": "Vì cái trần chưa phải chỗ khó nhất. Tiền gửi vào mới là chỗ khó. Mổ xẻ trong 90 giây.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Câu trả lời ngắn",
+        "value": 95,
+        "display": "95",
+        "unit": "%",
+        "label": "Trần mới chưa phải chỗ khó nhất. Tiền gửi mới là chỗ khó",
+        "source": "Phụ nữ Việt Nam"
+      }
+    },
+    {
+      "say": "Có 3 mảnh ghép. Một, trần 95% chưa áp dụng ngay. Hai, ngân hàng thiếu tiền gửi. Ba, lãi vay đổi chậm hơn lãi gửi.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 mảnh ghép",
+        "items": [
+          {
+            "title": "Trần 95% chưa áp dụng ngay",
+            "cue": "trần 95%"
+          },
+          {
+            "title": "Ngân hàng thiếu tiền gửi",
+            "cue": "thiếu tiền gửi"
+          },
+          {
+            "title": "Lãi vay đổi chậm hơn lãi gửi",
+            "cue": "lãi vay đổi chậm"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Thông tư 50 có hiệu lực từ 1/12/2026 và nâng trần cho vay lên 95%, trước đó là 85%. Nhưng cách tính đã đổi, nên đừng so thẳng.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh 1: cái trần",
+        "title": "Trần cho vay trên tiền gửi",
+        "left": {
+          "label": "Trước đây",
+          "value": "85%",
+          "desc": "Mức cũ (Thông tư 22/2019)",
+          "tone": "bad",
+          "cue": "85%"
+        },
+        "right": {
+          "label": "Mức mới",
+          "value": "95%",
+          "desc": "Khi chuyển chuẩn mới, cách tính đã đổi",
+          "cue": "95%"
+        },
+        "note": "Số minh họa: trên 100 đồng tiền gửi, trần cũ cho vay 85 đồng, trần mới 95 đồng. Cách tính đã đổi nên không so thẳng 85 với 95.",
+        "source": "Phụ nữ Việt Nam"
+      }
+    },
+    {
+      "say": "Trần 95% chỉ áp dụng khi ngân hàng chuyển sang chuẩn thanh khoản mới. Chậm nhất từ 1/10/2028, hoặc đăng ký sớm. TCBS ước tính 26 ngân hàng niêm yết có thể có thêm 183.000 tỷ đồng dư địa. Chỉ khoảng 1,2% dư nợ.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Dư địa trên lý thuyết",
+        "value": 183000,
+        "display": "183.000",
+        "unit": " tỷ đồng",
+        "label": "Dư địa thêm của 26 ngân hàng niêm yết",
+        "delta": {
+          "dir": "up",
+          "text": "Chỉ khoảng 1,2% dư nợ nhóm khảo sát"
+        },
+        "note": "Khả năng theo giới hạn nguồn vốn, chưa phải tiền chắc chắn giải ngân",
+        "source": "TCBS Research (qua VnBusiness, Index.vn)"
+      }
+    },
+    {
+      "say": "Cái khó thật là tiền gửi. Đến 26/10, so với cuối 2025, tín dụng tăng 11,94%, huy động tăng 11,7%. Tín dụng nhỉnh hơn, nên ngân hàng phải cạnh tranh lãi gửi.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh 2: thiếu tiền gửi",
+        "title": "Tín dụng nhỉnh hơn huy động",
+        "items": [
+          {
+            "label": "Tín dụng",
+            "value": 11.94,
+            "display": "11,94%",
+            "hl": true,
+            "tone": "up",
+            "cue": "11,94%"
+          },
+          {
+            "label": "Huy động",
+            "value": 11.7,
+            "display": "11,7%",
+            "cue": "11,7%"
+          }
+        ],
+        "note": "Số liệu NHNN đến 26/10/2026, tăng so với cuối 2025. Lãi gửi bình quân mới đến 20/9 cao hơn cuối 2025 là 1,15 điểm %.",
+        "source": "NHNN (qua Vietbao.vn), Báo Đấu thầu"
+      }
+    },
+    {
+      "say": "Từ tháng 10, NHNN yêu cầu giảm ít nhất 0,5%/năm lãi gửi kỳ hạn từ 6 tháng. VIB hạ kỳ hạn 12 tháng online từ 7% xuống 6,5%.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Lãi gửi đang bị hạ",
+        "title": "VIB, kỳ hạn 12 tháng online",
+        "left": {
+          "label": "Trước 11/12",
+          "value": "7%/năm",
+          "desc": "Lãi niêm yết cũ",
+          "cue": "7%"
+        },
+        "right": {
+          "label": "Từ 11/12",
+          "value": "6,5%/năm",
+          "desc": "Giảm 0,5 điểm %",
+          "tone": "bad",
+          "cue": "6,5%"
+        },
+        "note": "Chỉ là ví dụ về việc hạ lãi, không phải khuyến nghị gửi hay không gửi",
+        "source": "Thời báo Ngân hàng, Chogia.vn"
+      }
+    },
+    {
+      "say": "Nhưng lãi vay giảm chậm. Lãi gửi lên đỉnh hồi tháng 3. Đến tháng 11, ngân hàng vẫn trả lãi cũ cho phần lớn khoản đó. Chi phí vốn chưa giảm kịp.",
+      "scene": {
+        "type": "flow",
+        "kicker": "Mảnh 3: lãi vay giảm chậm",
+        "steps": [
+          {
+            "title": "Huy động lãi cao",
+            "sub": "Đỉnh tháng 3/2026",
+            "cue": "đỉnh tháng 3"
+          },
+          {
+            "title": "Vẫn trả lãi cũ",
+            "sub": "Cho phần lớn khoản đó",
+            "cue": "lãi cũ"
+          },
+          {
+            "title": "Chi phí vốn chưa giảm kịp",
+            "sub": "Khó hạ lãi vay",
+            "cue": "Chi phí vốn chưa giảm kịp"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Trong 21 ngân hàng công bố số liệu tháng 10, có 12 ngân hàng tăng lãi vay bình quân so với tháng 9. Với bạn: lãi gửi đổi theo tuần, nên xem biểu lãi mới nhất trước khi chốt kỳ hạn. Còn khoản vay, chưa chắc rẻ hơn ngay.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Với túi tiền của bạn",
+        "value": 12,
+        "display": "12",
+        "unit": " ngân hàng",
+        "label": "Trên 21 ngân hàng công bố, tăng lãi vay bình quân tháng 10 so với tháng 9",
+        "delta": {
+          "dir": "up",
+          "text": "Khoản vay chưa chắc rẻ hơn ngay"
+        },
+        "note": "Lãi vay bình quân của khoản vay mới phát sinh, không phải lãi áp cho mọi khách hàng",
+        "source": "Dân trí (qua Vietnam.vn)"
+      }
+    },
+    {
+      "say": "Nới trần là mở cửa, không phải giảm lãi. Lãi rẻ hay không còn tùy ngân hàng kiếm tiền gửi giá nào. Tập sau: VAT năm 2027 có tăng không?",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Ghi nhớ",
+        "title": "Nới trần là mở cửa, ==không phải giảm lãi==",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: VAT năm 2027 có tăng không?"
+      }
+    }
+  ],
+  "caption": "Trần cho vay trên tiền gửi được nâng lên 95% (áp dụng khi ngân hàng chuyển sang chuẩn thanh khoản mới), nhưng lãi gửi bị hạ còn lãi vay giảm chậm. Bạn đang cân nhắc gửi kỳ hạn nào hay đang có khoản vay, biểu lãi bên bạn thế nào? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#laisuat",
+    "#nganhang",
+    "#tietkiem",
+    "#vayvon",
+    "#mox90s"
+  ],
+  "sources": [
+    {
+      "name": "Phụ nữ Việt Nam - Nới trần LDR lên 95%",
+      "url": "https://phunuvietnam.vn/ngan-hang-nha-nuoc-noi-tran-ldr-len-95-mien-tran-khi-dat-chuan-thanh-khoan-238261001175039089.htm"
+    },
+    {
+      "name": "Vietnam.vn - Loạt quy định mới về ngân hàng có hiệu lực (lộ trình LCR/NSFR)",
+      "url": "https://www.vietnam.vn/loat-quy-dinh-moi-ve-ngan-hang-ngoai-hoi-va-tai-san-ma-hoa-co-hieu-luc"
+    },
+    {
+      "name": "Index.vn - 26 ngân hàng có thêm 183.000 tỷ đồng dư địa (TCBS Research)",
+      "url": "https://index.vn/tin-tuc/noi-tran-ldr-len-95-26-ngan-hang-co-them-183-000-ty-dong-du-dia-cho-vay"
+    },
+    {
+      "name": "VnBusiness (Baomoi) - 26 ngân hàng sắp có thêm 183.000 tỷ đồng cho vay",
+      "url": "https://baomoi.com/26-ngan-hang-sap-co-them-183-000-ty-dong-cho-vay-c56634705.epi"
+    },
+    {
+      "name": "Báo Đấu thầu - Lãi suất tiền gửi đã tăng 1,15 điểm so với cuối năm 2025",
+      "url": "https://baodauthau.vn/pho-thong-doc-pham-thanh-ha-lai-suat-tien-gui-da-tang-115-so-voi-cuoi-nam-2025-post209305.html"
+    },
+    {
+      "name": "Vietbao.vn - Lãi suất cho vay khó giảm sâu (tín dụng 11,94%, huy động 11,7%, đỉnh tháng 3)",
+      "url": "https://vietbao.vn/lai-suat-cho-vay-kho-giam-sau-ap-luc-von-cuoi-nam-gia-tang-618210.html"
+    },
+    {
+      "name": "Vietnam.vn - Dòng vốn cuối năm 2026, Bài 1",
+      "url": "https://www.vietnam.vn/dong-von-cuoi-nam-2026-bai-1-lai-suat-huy-dong-giam-nhung-cho-vay-van-cao"
+    },
+    {
+      "name": "Thời báo Ngân hàng (Baomoi) - Thêm 3 ngân hàng giảm lãi suất huy động (VIB 7% xuống 6,5%)",
+      "url": "https://baomoi.com/ty-gia-usd-vnd-ha-nhiet-them-3-ngan-hang-giam-lai-suat-huy-dong-c56746803.epi"
+    },
+    {
+      "name": "Chogia.vn - Lãi suất ngân hàng 18/12/2026",
+      "url": "https://chogia.vn/lai-suat-ngan-hang-hom-nay-18-12-2026-loat-ngan-hang-ha-lai-tien-gui-79007/"
+    },
+    {
+      "name": "Dân trí (Vietnam.vn) - Nhiều ngân hàng cho vay bình quân trên 11%/năm (12 ngân hàng tăng lãi vay tháng 10)",
+      "url": "https://www.vietnam.vn/nhieu-ngan-hang-cho-vay-binh-quan-lai-suat-tren-11-nam"
+    }
+  ],
+  "est_seconds": 91.0
+}
