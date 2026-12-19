@@ -104,3 +104,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.9s
+[autopilot] generate: 2026-12-24-2045-returning-an-unwanted-gift-is-allowed (reel, editor 6.5, hook #14 score 84, grade 2.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-25 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-25 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Beat 4 'Enjoy it. It's one ==line==.' repeats 'one line' for the third time (beat 3 and the spoken line already use it) and has no visual. Replace it with a loop-back to the hook that SHOWS something, e.g. a checklist or stamp: '$50 dinner: planned' with a tick. Spoken line: 'Dinner's in the plan. Go eat.' A dry closer like 'The plan survives gravy.' would also fit the voice.", "Order undercuts the permission. Beat 2 puts a scary '$2,600 a year' count right after 'you're allowed', so the viewer feels guilt before relief. Open the versus first (today $50 = one line, planned) and drop the $2,600 to a small note, or make the $2,600 the thing you are NOT spending. The comparison is also a strawman: nobody eats a Christmas dinner every week. Replace it with something real, such as '$50 is 1.5% of a $3,300 month', or tie it to a concrete plan line like 'Fun: $150 a month, dinner = a third of it'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Hook 'Your Christmas dinner can be a $50 line.' follows the 'Your [named thing] + one $ number' pattern, which is good. But 'line' is budget jargon, so a tired thumb has to translate it. Try 'Your Christmas dinner is allowed to cost $50.' It gives permission, feels like a person talking, and keeps the one number.", "Stakes are weak. The brief's contrast ($50 once vs $2,600 if weekly) was dropped, and the reel ends with a $50 dinner as a third of $150. Nothing on screen is big enough to feel. Either make beat 2 a versus of '$50 once' against '$2,600 if every week' (one number that matters, the point being that one dinner is not the leak), or keep the fun-line version and drop the extra math."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Beat 2 and beat 3 say the same thing: 'Once vs every week' and then 'One dinner isn't the leak. Weekly ones are.' Cut the repetition. Keep the versus as the payoff and make beat 3 a new turn. For example, show the dinner as a $50 line inside a $2,800 month, with the line 'It was already in the plan.' That shows why it fits instead of restating the gap.", "The $2,600 comparison is a straw man. Nobody is planning a $50 dinner every week, so the number doesn't touch the viewer's actual guilt. Make the stakes real. Either swap to a scene they recognise ('Dinner out every Friday: $2,600 a year') or drop the weekly framing and show the $50 as about 2% of a $2,800 take-home. As written, the stakes feel invented."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 11.8s

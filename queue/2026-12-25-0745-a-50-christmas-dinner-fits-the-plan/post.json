@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-25",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "A $50 Christmas dinner fits the plan",
+  "angle": "One $50 dinner is a line in the plan. $50 every week would be $2,600, so see the difference and enjoy today.",
+  "pillar": "guilt_free",
+  "score": 76,
+  "hook_formula": 20,
+  "hook": "You're allowed a ==$50== dinner today.",
+  "style": "versus",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed a ==$50== dinner today.",
+      "score": 90
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==feels guilty== at dinner.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "Skipping Christmas dinner won't fix your ==budget==.",
+      "score": 71
+    },
+    {
+      "formula": 10,
+      "text": "If one dinner makes you feel ==broke==, watch this.",
+      "score": 62
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you one dinner is ==fine==.",
+      "score": 64
+    }
+  ],
+  "caption": "You're allowed a $50 dinner today.\nOne dinner rarely breaks a budget. Habits do. And $50 is about 2% of a $2,800 month.\nSend this to the friend who apologizes for the check.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.2,
+    "hook_words": 6,
+    "numbers": 0,
+    "humanizer": 72,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the last checklist item 'Set a fun number: 2% of pay' contradicts the split beat. There, fun is $250 plus the $50 dinner, which is $300 or about 11% of $2,800. The 2% is only the dinner's share, not a fun budget. Replace it with 'Give fun its own line: $300' or 'Pick your fun number before payday'. Keep one number story across beats.",
+      "Split beat: 'Other fun $250' and 'Today's dinner $50' read as two separate fun lines. Merge them into one 'Fun, dinner included $300' row, or label the rows 'Everyday fun $250' and 'Christmas dinner $50'. Then 'already in the plan' is clear in one glance. The 5-row list is also dense for a sound-off viewer. Cut it to 4 rows, e.g. merge Rent and Food and bills into 'Bills $2,000'.",
+      "Hook: 'You're allowed a $50 dinner today' is clear, kind and has one number, but it's generic. Name the scene so it lands as a Christmas moment: 'You're allowed a $50 Christmas dinner.' (7 words, still one number). Or try a bolder stance for replies: 'One Christmas dinner isn't why you're broke.' Do the same in beat 1 so the scene is on screen.",
+      "Talkability and stakes: the $2,600 versus is a strawman, because nobody eats a $50 dinner every Friday, so it reassures more than it shocks. Make it a real tension, e.g. the $50 you didn't blink at versus the $50 a month in subscriptions ($600 a year). Or add a one-line stance in beat 2: 'Guilt over one dinner costs more than the dinner.' That gives people something to agree or argue with.",
+      "Caption and CTA: the caption repeats the hook line word for word and gives no extra value. The send CTA naming 'the friend who apologizes for the check' is good, so keep it. Replace the first caption line with something new, like 'Plan the fun and it stops feeling like a mistake.' Add 'Follow for one money page a day' to the caption or beat 4, since there's no other ask."
+    ]
+  },
+  "scheduled_at": "2026-12-25T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 129",
+  "beats": [
+    {
+      "line": "You're allowed a fifty dollar dinner today.",
+      "text": "You're allowed a ==$50== dinner today.",
+      "label": "permission",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$50== dinner, planned",
+        "items": [
+          [
+            "Starters",
+            "[-$12]"
+          ],
+          [
+            "Mains",
+            "[-$28]"
+          ],
+          [
+            "Dessert",
+            "[-$10]"
+          ]
+        ],
+        "total": [
+          "Planned",
+          "[-$50]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Every Friday would be twenty-six hundred a year. Today is once.",
+      "text": "Once vs every ==Friday==",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "today",
+          "value": "$50",
+          "note": "once, on purpose"
+        },
+        "right": {
+          "label": "every Friday",
+          "value": "$2,600",
+          "note": "$50 x 52 weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's about two percent of a twenty-eight hundred month.",
+      "text": "It was already in the ==plan==",
+      "label": "the plan",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,800== month",
+        "items": [
+          [
+            "Rent",
+            "$1,200"
+          ],
+          [
+            "Food and bills",
+            "$800"
+          ],
+          [
+            "Future you",
+            "$500"
+          ],
+          [
+            "Other fun",
+            "$250"
+          ],
+          [
+            "Today's dinner",
+            "$50"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty dollars. Already in the plan. Pass the potatoes.",
+      "text": "Plan the ==fun==. Skip the guilt.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Plan the ==fun==. Skip the guilt.",
+        "items": [
+          "Eat the $50 dinner",
+          "Set a fun number: 2% of pay",
+          "Guilt: not invited"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "A $50 dinner is allowed",
+  "cover_sub": "guilt not invited",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.771
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-25T09:45:00-05:00",
+    "status": "queued"
+  }
+}
