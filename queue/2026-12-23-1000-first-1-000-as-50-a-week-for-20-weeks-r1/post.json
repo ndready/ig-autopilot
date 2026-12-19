@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-23",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "checklist",
+  "hook_formula": "vs (A-vs-B contrast, feeling first)",
+  "topic": "First $1,000 as $50 a week for 20 weeks",
+  "angle": "Checklist to save: pick the payday, set the $50 transfer, name the account, with $50 x 20 = $1,000 and weekly feeling smaller than $217 a month. (rewrite: previous version was weak: design lint error)",
+  "hook": "Saving $217 a month feels huge. ==$50== a week doesn't.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "vs (A-vs-B contrast, feeling first)",
+      "text": "Saving $217 a month feels huge. ==$50== a week doesn't.",
+      "score": 90
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to start with ==$50==.",
+      "score": 78
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "Your savings goal isn't too big. It's too ==monthly==.",
+      "score": 80
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your first ==$1,000== is smaller than it feels.",
+      "score": 79
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "Payday won't feel ==lighter==. The transfer can.",
+      "score": 70
+    }
+  ],
+  "caption": "Saving $217 a month feels huge. $50 a week doesn't.\nIt's the same money. $50 x 20 weeks is $1,000, and $50 x 52 is $2,600 in a year.\nSend this to the friend who says $217 a month is impossible.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 10,
+    "numbers": 36,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Cover and slide 4 both lean on the same $217-vs-$50 contrast, and the cover needs a beat of mental math. The line 'Saving $217 a month feels huge. $50 a week doesn't.' names no scene the reader owns. Try leading with the feeling: 'Saving $217 a month feels impossible. $50 a week doesn't.' Keep the sub as is, but swap 'Same $1,000. Smaller bites.' for 'Same money. Different feeling.' so the cover doesn't repeat the caption.",
+      "The audience is paid monthly, yet the checklist says 'Set the $50 auto transfer' weekly, and the last item says 'Paid monthly? Move $217 on payday'. That cancels the weekly trick. Replace the four items with three, as the brief says: 'Pick Friday as transfer day', 'Set a $50 weekly auto transfer', 'Name it First $1,000'. Then add one line on slide 4 or 5: 'Paid monthly? Pre-fund 4 weeks on payday.' Otherwise the reader won't know how to do it.",
+      "Slide 2 title 'Your savings goal isn't too big. It's too monthly.' is clever but abstract, and its body 'Rent and cards all land at once' carries the real point. Make the felt scene the title: 'Rent, cards and a $217 transfer all hit on payday.' Keep $50 for the body: '$50 on a Friday slips past them.' That is the bold, side-taking line people will reply to.",
+      "Slide 3 sets '$2,600 in a year' as the big number, but the post is about the first $1,000. Two targets blur the one idea. Also $217 x 12 = $2,604, not $2,600, so a sharp reader may notice the rounding. Either make the big number '$1,000 in 20 weeks' (the promise) and put $2,600 in the body as 'and $2,600 by next December', or say '$217 a month is about $50 a week'.",
+      "Slide 6 'if you slip' has an empty body and three math lines that read like a ledger: '1 week missed [-$50]' is confusing. Rewrite as plain text: title 'Missed a week? Add a week.', body 'Week 20 becomes week 21. You still land on $1,000.' The CTA 'Send this to the friend who says $217 a month is impossible' is 12 words. Cut to 'Send this to the friend who says saving is impossible.' Also vary it from the last send CTA if one ran recently."
+    ]
+  },
+  "scheduled_at": "2026-12-23T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 119",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Saving $217 a month feels huge. ==$50== a week doesn't.",
+      "sub": "Same $1,000. Smaller bites.",
+      "kicker": "first $1,000"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Your savings goal isn't too big. It's too ==monthly==.",
+      "body": "Rent and cards all land at once. $50 slips past them.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$2,600",
+      "title": "in a year from ==$50== a week",
+      "body": "$50 x 52 = $2,600. Your first $1,000 lands in week 20."
+    },
+    {
+      "template": "versus",
+      "title": "Same money, ==different== feeling",
+      "left": {
+        "label": "monthly",
+        "value": "$217",
+        "note": "Feels like another bill"
+      },
+      "right": {
+        "label": "weekly",
+        "value": "$50",
+        "note": "Feels like a small win"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this once, ==tonight==",
+      "items": [
+        "Pick Friday or payday",
+        "Set the $50 auto transfer",
+        "Name it First $1,000",
+        "Paid monthly? Move $217 on payday"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "if you slip",
+      "title": "Missed a week? ==Add== a week.",
+      "body": "",
+      "math": [
+        "20 weeks x $50 [+$1,000]",
+        "1 week missed [-$50]",
+        "= Add a week. Still $1,000."
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your 20-week page",
+      "rows": [
+        [
+          "Week 1",
+          "$50"
+        ],
+        [
+          "Week 5",
+          "$250"
+        ],
+        [
+          "Week 10",
+          "$500"
+        ],
+        [
+          "Week 15",
+          "$750"
+        ]
+      ],
+      "total": [
+        "Week 20",
+        "$1,000"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says $217 a month is impossible",
+      "body": "Same $1,000, smaller bites. Examples, not advice."
+    }
+  ],
+  "alt_text": "Eight-slide carousel on saving your first $1,000 as $50 a week. It says a monthly goal feels bigger than a weekly one, shows $2,600 saved in a year from $50 a week, compares $217 a month with $50 a week, gives a checklist (pick Friday or payday, set the $50 auto transfer, name the account First $1,000, move $217 on payday if you're paid monthly), explains that a missed week just adds a week, shows a milestone table from $50 in week 1 to $1,000 in week 20, and ends with a send-to-a-friend prompt.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-23T12:00:00-05:00",
+    "status": "queued"
+  }
+}
