@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-24",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Pay yourself first, not last",
+  "angle": "Saving what's left leaves $0. Example: $50 on payday x 12 is $600 by next Christmas.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": "Named scene + one number (feeling-first)",
+  "hook": "Saving what's left? By the 20th it's ==$0==.",
+  "style": "notebook",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "#20 Permission (feeling-first)",
+      "text": "Paying yourself last isn't ==lazy==. It's backwards.",
+      "score": 78
+    },
+    {
+      "formula": "#2 Negative Command",
+      "text": "Stop saving what's left. It's usually ==$0==.",
+      "score": 74
+    },
+    {
+      "formula": "Named scene + one number (feeling-first)",
+      "text": "Saving what's left? By the 20th it's ==$0==.",
+      "score": 86
+    },
+    {
+      "formula": "#22 Contrarian Flip",
+      "text": "Willpower isn't the fix. Your ==payday order== is.",
+      "score": 70
+    },
+    {
+      "formula": "Quiet truth (feeling-first)",
+      "text": "Future you is always last in line on ==payday==.",
+      "score": 72
+    }
+  ],
+  "caption": "Saving what's left? By the 20th it's $0.\n$50 on payday, 12 times, is $600 by next Christmas. Same paycheck, different order.\nSend this to the friend who saves what's left.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.9,
+    "hook_words": 8,
+    "numbers": 27,
+    "humanizer": 94,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Slides 3 (bars), 5 (versus) and 8 (table) all show the same $0 vs $50/$600 contrast, and slide 4 shows the $600 math a fourth time. Cut the versus slide, or turn it into a different point. For example, make 'save last: $0 by the 20th' vs 'save first: $50 gone on the 1st' a before/after of the month's timeline. Right now the middle of the deck repeats itself.",
+      "Stakes are soft. The deck leads with $600, but the number that lands is $6,000 in 10 years, and it sits on slide 6. Move the big_number up to slide 4 or 5, right after the bars. Keep $600 as the year-one proof. Then the arc is $0, $600, $6,000 with no repeats.",
+      "The cover kicker says 'first $1,000', but nothing in the deck gets there. Add one line, e.g. on the table slide: 'Month 12: $600. Make it $84 a payday and you hit $1,000.' Check that $84 x 12 = $1,008. Or change the kicker so the promise matches the content.",
+      "The talkability is polite. Slide 2 is the best chance for a 'this is me' reaction, but 'Saving waits at the back of the line' is generic. Make it sharper and on the reader's side: 'You didn't forget to save. The rent, the card and the Target run all got paid first.' That takes their side, which a bland lesson doesn't. The CTA is good because it names the friend who saves 'what's left'. Keep it, but make sure last post wasn't a send CTA, since the playbook says every other post at most.",
+      "The caption restates the cover and the CTA line for line. Use it to add something new. For example, end with a three-word question like 'What's your payday number?' to invite comments, and keep the send ask on the final slide only. Also check the bars slide: '$0' as a bar has no height, so show it as a flat line labelled 'nothing left by the 20th' so it reads as a visual."
+    ]
+  },
+  "scheduled_at": "2026-12-24T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 125",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Saving what's left? By the 20th it's ==$0==.",
+      "sub": "Pay yourself first. Here's the math.",
+      "kicker": "first $1,000"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Payday goes to everyone but ==you==",
+      "body": "Rent, cards, the Target run. Saving waits at the back of the line, so it never gets paid."
+    },
+    {
+      "template": "bars",
+      "title": "Same paycheck, ==one year==",
+      "items": [
+        [
+          "Save what's left",
+          "$0"
+        ],
+        [
+          "$50 on payday",
+          "$600"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the swap",
+      "title": "Move saving to ==payday==",
+      "body": "Pay yourself before the bills and the treats can grab it.",
+      "math": [
+        "Payday transfer [-$50]",
+        "x 12 paydays",
+        "= $600 by next Christmas"
+      ]
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "save last",
+        "value": "$0",
+        "note": "Spent before you got to it"
+      },
+      "right": {
+        "label": "save first",
+        "value": "$50",
+        "note": "Gone before you can spend it"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$6,000",
+      "title": "in 10 years from the same ==$50== a payday, no interest"
+    },
+    {
+      "template": "checklist",
+      "title": "Do this on payday",
+      "items": [
+        "Pick a number you won't miss",
+        "Set an automatic $50 transfer",
+        "Send it to a separate account",
+        "Spend the rest, guilt-free"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "$50 on payday, paid monthly",
+      "rows": [
+        [
+          "Month 1",
+          "[+$50]"
+        ],
+        [
+          "Month 3",
+          "[+$150]"
+        ],
+        [
+          "Month 6",
+          "[+$300]"
+        ],
+        [
+          "Month 9",
+          "[+$450]"
+        ]
+      ],
+      "total": [
+        "Month 12",
+        "[+$600]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who saves 'what's left'",
+      "body": "Pay yourself first, even if it's only $50. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits on paying yourself first: saving what's left gives $0, while $50 on each monthly payday adds up to $600 in a year and $6,000 in 10 years, with a payday checklist and a month-by-month table.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-24T12:00:00-05:00",
+    "status": "queued"
+  }
+}

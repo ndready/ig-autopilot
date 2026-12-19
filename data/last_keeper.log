@@ -47,3 +47,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.9s
+[autopilot] generate: 2026-12-24-0900-list-every-pay-in-4-plan-on-one-page-bef (reel, editor 6.5, hook #19 score 82, grade 1.9, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.3 (best 7.3) -> rewrite: ["Slides 3 (bars), 5 (versus) and 8 (table) all show the same $0 vs $50/$600 contrast, and slide 4 shows the $600 math a fourth time. Cut the versus slide, or turn it into a different point. For example, make 'save last: $0 by the 20th' vs 'save first: $50 gone on the 1st' a before/after of the month's timeline. Right now the middle of the deck repeats itself.", 'Stakes are soft. The deck leads with $600, but the number that lands is $6,000 in 10 years, and it sits on slide 6. Move the big_number up to slide 4 or 5, right after the bars. Keep $600 as the year-one proof. Then the arc is $0, $600, $6,000 with no repeats.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 7.3) -> rewrite: ["Slide 3 bars compare unlike things. 'Nothing left by the 20th: $0' is a point in one month, while '$50 on payday: $600' is a full year. A $0 bar also can't be drawn proportionally. Change the labels to 'Save what's left, 12 paydays: $0' and '$50 first, 12 paydays: $600'. Then both bars cover the same year and the gap shows.", "The carousel carries two ideas, a $50 habit and a $84 plan to reach $1,000. The $84 first appears on the table slide with no setup. Pick one. Either make the table '$50 now, then raise it' or drop it. Better: replace the table with 'Want $1,000 in a year? $1,000 / 12 = $84 a payday', shown on a math slide."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7.3) -> rewrite: ["Cover hook 'It's usually $0' is an unsupported stat. It also leans on a command ('Stop...') and no feeling. Try 'Saving what's left is how you end up with $0.' or 'Payday money is gone before you save it.' Then sub: 'Put $84 first. Here's the math.' The cover would still be readable without math.", "The $10,080 big-number slide is the real stakes, but it sits on slide 5 behind two math-heavy slides. Move it right after the versus slide and keep the title to one thought, e.g. '$10,080. Same $84, ten years, no interest.' Right now the carousel's biggest number lands late, and the cover and caption only promise $1,000."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
