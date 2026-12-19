@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-24",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "New Year's Eve night out receipt",
+  "angle": "Example receipt: ride $35, cover $25, 3 drinks $45, ride home $35 is $140. Pick your cap before surge pricing does.",
+  "pillar": "spending_traps",
+  "score": 75,
+  "hook_formula": 6,
+  "hook": "Your $60 New Year's Eve is ==$160== by midnight.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Your $60 New Year's Eve is ==$160== by midnight.",
+      "score": 86
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only ==$60==.\" Until midnight does the math.",
+      "score": 79
+    },
+    {
+      "formula": 19,
+      "text": "Set your NYE ==cap== before surge pricing does.",
+      "score": 71
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==enjoy== New Year's Eve. Set a cap first.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Not the ==drinks==. The rides blow your NYE budget.",
+      "score": 66
+    }
+  ],
+  "caption": "Your $60 New Year's Eve is $160 by midnight.\nExample night: ride $35, cover $25, 3 drinks $45, surge ride home $55. That's $100 you never planned. Cap it at $90 ($60 plan + $30 buffer) before midnight sets the price.\nName the friend who says it's only $60.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.3,
+    "hook_words": 9,
+    "numbers": 0,
+    "humanizer": 78,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "The $90 cap doesn't fit the receipt. Ride there ($35) plus the surge ride home ($55) is already $90, which leaves nothing for cover or drinks. Either build the cap from the real lines (e.g. 'Cap it at $120: rides $70, cover $25, 2 drinks $30') or move the point to 'book the ride home before you go' and drop the $90 from the last beat, checklist and caption.",
+      "The draft changed the brief's numbers. The brief has a $35 ride home and a $140 total, and the draft uses a $55 surge ride and $160. The sums are internally correct (35+25+45+55=160, and 45+55=100), but the angle was 'pick your cap before surge pricing does'. Keep one version everywhere. If you stay with $160, make sure the surge line is the one the screen highlights.",
+      "Beats 1, 2 and 3 all show the same $60 to $160 gap (count, receipt, then versus). Beat 3 adds nothing new. Cut it or merge it into the receipt, e.g. highlight the $55 and $45 lines in the receipt, and use the saved time for a dry-humour closer such as 'Midnight doesn't do discounts.' That gives 3 tight beats inside 10-18 seconds.",
+      "The plan in beat 3 is '$60 = ride there plus cover', which skips the drinks and the ride home. That makes the viewer think 'who plans that?' Say the plan out loud instead: 'You budgeted the door. Not the drinks, not the ride home.' It's more relatable and more of a 'this is me' line.",
+      "The last voiceover line is long and repeats the hook: 'Your sixty dollar night was never sixty. Cap it at ninety before midnight sets the price.' Shorten it to something like 'Book the ride home first. Then set your cap.' Beat 4's on-screen text should be the one rule to remember, with the number matching the new cap.",
+      "The caption ends on 'Name the friend who says it's only $60.' That's a decent send CTA, but the post's one action ('Set your cap before you leave') should come first, then the friend line. Also add 'Follow for one money page a day', which is missing."
+    ]
+  },
+  "scheduled_at": "2026-12-24T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 127",
+  "beats": [
+    {
+      "line": "Your sixty dollar New Year's Eve costs a hundred sixty.",
+      "text": "Your $60 New Year's Eve is ==$160== by midnight.",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$160",
+        "label": "not the ==$60== you said out loud"
+      },
+      "cta": false
+    },
+    {
+      "line": "Three drinks. One surge ride home.",
+      "text": "Drinks + surge ride: ==$100==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==NYE== receipt",
+        "items": [
+          [
+            "Ride there",
+            "[-$35]"
+          ],
+          [
+            "Cover",
+            "[-$25]"
+          ],
+          [
+            "3 drinks",
+            "[-$45]"
+          ],
+          [
+            "Ride home (surge)",
+            "[-$55]"
+          ]
+        ],
+        "total": [
+          "By midnight",
+          "[-$160]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's a hundred you never counted.",
+      "text": "The two lines you didn't plan",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the plan",
+          "value": "$60",
+          "note": "ride there plus cover"
+        },
+        "right": {
+          "label": "midnight",
+          "value": "$160",
+          "note": "drinks and surge added"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Your sixty dollar night was never sixty. Cap it at ninety before midnight sets the price.",
+      "text": "Cap it at ==$90==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you go out",
+        "items": [
+          "Cap: $60 plan + $30 buffer",
+          "Book the ride home before leaving",
+          "One tab, then close it"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your $60 NYE is $160",
+  "cover_sub": "the $100 you forgot",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.731
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-24T20:30:00-05:00",
+    "status": "queued"
+  }
+}

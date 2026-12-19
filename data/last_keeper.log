@@ -74,3 +74,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.4s
+[autopilot] generate: 2026-12-24-1200-the-free-phone-upgrade (reel, editor 7.3, hook #22 score 88, grade -0.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-24 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-24 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Fix the $60 framing. The versus beat says the $60 plan was 'ride there and cover', so you 'planned' a night out with no drinks and no ride home. A tired viewer won't buy that, and it weakens the 'this is me' feeling. Make $60 the number people actually say out loud: 'I'm only spending $60.' Then show the $80 they forgot: drinks $45 and ride home $35. Change the versus note to 'what you said you'd spend' vs 'what midnight cost'.", "The receipt visual contradicts itself. It's titled 'The $60 night out' but the items add up to $140. Retitle it 'The $60 night, itemized' or 'Your NYE receipt'. Better still, mark the first two lines as 'the plan' and the last two as 'the surprise' so the $60 to $140 jump is visible. The math ($35+$25+$45+$35=$140, gap $80) is correct, so keep it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the math adds up ($35+$25+$45+$35=$140, and the $80 gap is drinks plus the ride home). But the 'surge ride home' costs $35, the same as the ride there, so surge isn't shown. Make the ride home $60 or label it 'ride home (surge) $55', then rebuild the totals. The hook, receipt and caption all say surge, so the number has to show it.", "Accuracy and clarity: 'Cap it at $90' comes from nowhere. The plan was $60, the night cost $140, and $90 is never explained. Either show the math (for example '$60 plan + $30 buffer = $90 cap') or drop the number and say 'Cap it before you leave'. Right now the rule-to-remember is the least trustworthy number in the reel."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["The $90 cap doesn't fit the receipt. Ride there ($35) plus the surge ride home ($55) is already $90, which leaves nothing for cover or drinks. Either build the cap from the real lines (e.g. 'Cap it at $120: rides $70, cover $25, 2 drinks $30') or move the point to 'book the ride home before you go' and drop the $90 from the last beat, checklist and caption.", "The draft changed the brief's numbers. The brief has a $35 ride home and a $140 total, and the draft uses a $55 surge ride and $160. The sums are internally correct (35+25+45+55=160, and 45+55=100), but the angle was 'pick your cap before surge pricing does'. Keep one version everywhere. If you stay with $160, make sure the surge line is the one the screen highlights."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 12.7s
