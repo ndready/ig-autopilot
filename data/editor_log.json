@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "Beat 3 on-screen text '$35 a week, $1,000 soon' uses the vague word 'soon', and the count visual already says '29 weeks'. Change the text to '$35 a week = $1,000 by summer' or just '29 weeks'. Don't show 3 numbers in one line.",
-      "Beat 4 on-screen text '==$35== a week adds up' is a generic filler line. The last beat should be the rule to remember and loop back to the hook. Write 'Set $35 a week. Not small.' so it also closes the 'pointless' feeling from beat 1.",
-      "Talkability is weak because the reel is correct but bland. 'Saving $5 a day' is the old latte-factor trope and takes no stance. Open with a belief-flip that takes the reader's side, such as 'You're not bad at saving. $5 just feels fake.' Then name a thing they own: 'The $5 you spend on a coffee run is $1,825 a year.' Add a line people can argue with.",
-      "Beats 1 and 4 are text-only, and only 2 of 4 beats show anything. Give beat 1 a visual, such as a single $5 bill or coin shrinking next to the word 'pointless'. Give beat 4 a checklist or a weekly-transfer card ('Every Friday: $35 out') so the screen varies and works with sound off.",
-      "There's a small accuracy wobble. $35 x 52 = $1,820, not $1,825, and the reel mixes the 'a day' and 'a week' framings. Keep $1,825 for the daily framing and say 'about $1,800 a year' if you mention the weekly one, or pick one frame. Also name the 29 weeks as 'about 29' on screen, since 1,000/35 is 28.6."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "The hook is a feeling plus one small number, so it passes the no-math test. But \"You're not bad at saving\" is mild. Make it bolder and take the reader's side harder, e.g. \"$5 isn't nothing. Your bank just makes it feel that way.\" That is more arguable and more likely to get a reply.",
-      "The number story drifts. Beats 1-2 push $1,825 a year, then beats 3-4 switch to $35 a week and 29 weeks. That's four numbers plus $1,000, with no single number that matters. Pick the 29 weeks to $1,000 as the payoff, since it matches the promise of a first $1,000. Keep $1,825 as the one-line contrast only.",
-      "Small accuracy mismatch: $35 a week is $1,820 a year, not $1,825, and the draft moves from daily to weekly without saying so. Fix beat 3's line to \"$5 a day is $35 a week.\" Or make beat 4 say \"$5 a day, set up as $35 every Friday\" so the viewer sees it's the same money.",
-      "The \"twist\" beat is flat. \"$5 x 365 = $1,825\" is the standard latte-factor math, so originality is low. Give it a named scene: \"The Target run you forget by Friday is $1,825 a year.\" Or contrast what $5 buys today with where it goes if saved. A concrete thing people own makes the $5 feel real.",
-      "Visuals repeat: count, versus, count, checklist. The checklist beat is also busy, with a headline, a text line and three items. Make beat 3 a growth or bars visual (week 1 to week 29 filling toward $1,000) so it differs from beat 1. Cut the checklist to two items or drop the \"Not small\" text line."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Numbers don't match. The hook and beat 2 say $5 a day is $1,825 a year (365 days). Beat 3 switches to $35 every Friday, which is 52 x $35 = $1,820. Pick one frame. Either say 'about $1,800 a year' or make the whole reel weekly: '$35 a week is $1,820 a year'. The 29 weeks is correct (29 x $35 = $1,015), but make it clear that it's the weekly version.",
-      "Hook: \"$5 isn't ==nothing==. Your balance makes it look small.\" The double negative ('isn't nothing') takes a beat to parse, and the second sentence is a bit abstract. Try \"$5 a day feels like nothing. It's $1,825.\" That gives the feeling first and one number second, understood without doing math. Or keep the not-your-fault angle: \"Saving $5 feels pointless. It isn't.\"",
-      "Beat 1 has no visual, only text, and it repeats the hook word for word. Open on a visual instead: a $5 bill or a drive-thru receipt shrinking beside a '$1,825' counter. Or cut beat 1 and let the hook be the first frame, so the reel runs 3 beats and about 12 seconds.",
-      "Beats 3 and 4 say almost the same thing (a weekly $35 growth chart, then '29 weeks'). Merge them: let the growth chart end on '$1,015, Wk 29' and put the '29 weeks. Not nothing.' rule as the last line over it. That makes the reel tighter and the payoff less repetitive.",
-      "In the versus visual, the note 'gone by noon' and the line 'forgotten drive-thru five' invent a story about the viewer's spending. Use a thing they own or do instead: 'a coffee run' or 'the app-store charge you don't notice'. That is more specific and doesn't assume. The idea of '$5 a day is small' is also a fairly generic money tip. Sharpen it with a concrete scene or a push-back line like 'Your $5 coffee habit isn't the problem. Not moving $5 is.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "The math checks out: $5 x 365 = $1,825, $5 x 7 = $35, and $35 x 29 = $1,015. The weakness is the story, not the numbers. Beat 2 says 'Your coffee run isn't the problem. Not moving a five is.' and then 'Keep the coffee run.' The reader asks where the $5 comes from if the coffee stays. Fix: name a source or drop the coffee angle. For example: 'Not a budget. Just a five that moves on payday.'",
-      "The versus visual compares unlike things: '$5 a day, one coffee run' against '$1,825 a year, if you move it'. It reads as if the coffee money is the money you move. Replace it with a real A-vs-B: 'Left in checking: $0 saved' versus 'Moved daily: $1,825'. Or use the weekly framing: '$5 a day' versus '$35 a week, same thing'.",
-      "The reel has no action. All three beats have cta:false, and the last on-screen text, '29 weeks. Not nothing.', is a slogan, not a rule. The brief said to end with a $35 weekly auto-transfer. Make the last beat text 'Set a $35 weekly transfer' with a line like 'Pick Friday. Set it once. Week 29, you've got $1,015.'",
-      "Beat 3 carries three numbers ($35, $1,015, week 29) and its voice line, 'Or $35 a week: $1,015 by week 29. Feels like nothing. Isn't.', repeats the hook's 'feels like nothing'. Cut it to one number: 'That's $35 a week. About 29 weeks to your first $1,000.' Let the growth chart show the $1,015. Loop back to the hook by ending on '$1,825' or 'the five you didn't notice'.",
-      "The idea is the generic 'small amounts add up' tip. 'Feels like nothing. It's $X' is a familiar pattern. Sharpen it with a scene, such as 'The $5 you lose in your banking app every day', or take the reader's side: 'Nobody told you $5 counts.' The caption's 'Send this to the friend who says $5 doesn't matter' works, but it's the stock send line. Use it only if the last post didn't, or ask a 3-word question instead: 'What's your five?'"
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.5,
     "pass": false,
     "notes": [
@@ -3492,6 +3444,54 @@
       "Hook: 'You're allowed a $50 dinner today' is clear, kind and has one number, but it's generic. Name the scene so it lands as a Christmas moment: 'You're allowed a $50 Christmas dinner.' (7 words, still one number). Or try a bolder stance for replies: 'One Christmas dinner isn't why you're broke.' Do the same in beat 1 so the scene is on screen.",
       "Talkability and stakes: the $2,600 versus is a strawman, because nobody eats a $50 dinner every Friday, so it reassures more than it shocks. Make it a real tension, e.g. the $50 you didn't blink at versus the $50 a month in subscriptions ($600 a year). Or add a one-line stance in beat 2: 'Guilt over one dinner costs more than the dinner.' That gives people something to agree or argue with.",
       "Caption and CTA: the caption repeats the hook line word for word and gives no extra value. The send CTA naming 'the friend who apologizes for the check' is good, so keep it. Replace the first caption line with something new, like 'Plan the fun and it stops feeling like a mistake.' Add 'Follow for one money page a day' to the caption or beat 4, since there's no other ask."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Accuracy: the checklist says 'Four steps, ten minutes' and sets $100 each payday, but the brief and the playbook assume a monthly paycheck. '10 paydays' then means 10 months, and the draft never says so. Add 'paid monthly' on screen, or switch to '$100 x 10 months' and say 'every payday' only once. Also confirm the beat 3 'ten minutes' claim is believable; 'Four steps, one evening' is safer.",
+      "Accuracy/advice: 'Open savings at another bank' is a real instruction, and no rate, fee or minimum is mentioned. Keep it neutral, e.g. 'Open a savings account you don't see daily', so it reads as an example and not as banking advice. Another bank can also mean a transfer delay, which is the point, so say that: 'transfers take a day'.",
+      "Hook: 'Your emergency fund is one tap from Target' follows the playbook (owned thing plus a named scene) and needs no math. The weakness is that it has no $ number and no tension. Try 'Your $1,000 is one tap from Target.' It keeps the scene, adds the one number that matters, and the payoff then loops back cleanly.",
+      "Stakes and talkability: the payoff is a flat '$100 x 10 paydays = $1,000'. It's tidy but not felt. Add a dry loop-back as the last line, e.g. 'Target will still be there. Your $1,000 will be too.' For comments, add a 3-word question in the caption: 'Which app tempts you?' Right now nothing invites a reply.",
+      "Shareability: the caption's only CTA is the generic 'Follow for one money page a day'. Use a named-person send CTA, since the last post wasn't one: 'Send this to the friend who says savings are too easy to spend.' Or a save CTA tied to the checklist: 'Save this for payday.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Beat 1 and the hook say 'Your $1,000', but the audience is trying to SAVE their first $1,000, and the versus screen shows 'savings $1,000' as if it already exists. Either use the brief's 'Your emergency fund is one tap from Target' or change the right side to 'savings, $0 so far, growing'. Otherwise half the audience thinks 'I don't have that'.",
+      "Beat 2 introduces 'one-day transfer', and the flip fact says 'a separate login plus a one-day transfer'. The four steps never mention it. Add it to the steps or cut it from the flip and the caption. Rewrite the fact as 'A separate login adds one step before you can spend it.' The spoken line 'Time to drop the cart' is vague. Try 'One extra login is enough time to close the Target tab.'",
+      "Checklist items are too vague for a sound-off viewer. 'Open it' and 'Hide it' don't say what 'it' is or how to hide it. Change them to: 'Open a savings account at a different bank', 'Name it: Emergency, don't touch', 'Automate $100 on payday', 'Delete its app from your home screen'. Keep each item to 7 words or fewer.",
+      "Stakes are soft. $100 x 10 months is accurate but slow, and the reel never names a felt cost. Add a dry line that shows the payoff, such as 'One impulse cart is $100. That's a month of this.' Keep it to one number and don't add a second calculation.",
+      "The send CTA 'the friend who says savings are too easy to spend' is a clumsy sentence, and the target isn't clear. Try 'Send this to the friend who keeps their savings in the same app as Target.' The comment question 'Which app tempts you?' is good because it's answerable in 3 words, so keep it. Beat 3's on-screen text 'Four steps, one evening' is a label, not a rule. Make the last beat carry the rule to remember: 'Add one step. Keep the $1,000.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: the draft says 'Automate $100 on payday' and then 'One cart is $100, a month of this', but it never shows the payoff. $100 x 12 = $1,200, which is the $1,000 goal. Add that one line, or change the last beat to '$100 x 10 payday = $1,000'. As written, '$1,000' in the closing text has no math behind it. Also, 'Keep the $1,000' implies the user already has it, while the versus beat says '$0 so far'. Pick one story.",
+      "Accuracy: the checklist visual says 'Open savings at a different bank', but beat 2's line says 'One extra login'. Say 'login' on screen both times so they match, and make beat 2's text 'One extra login is enough'. Also, 'Delete its app from your home screen' contradicts 'one login away', because deleting the app is a different step. Use 'Hide its app in a folder' or 'Log out after every deposit'.",
+      "Stakes: $100 is a mild number, and the 'one cart = one month of saving' comparison is flat. Make the loop-back sharper: 'One Target run is $100. That's a month of your fund.' Or show the yearly result ('$100 x 10 paydays = $1,000') as a climbing count on screen, so the last beat shows progress instead of one static $100.",
+      "Talkability: the caption CTA is a good named-person send, but the reel has no push-back angle. Add a bold, dry line to beat 2 such as 'Friction is the only discipline you need.' or 'Willpower is overrated. Logins are not.' That gives people something to argue with or tag a friend over.",
+      "Visual and structure: the 4 beats are the right length, and the versus, flip, checklist and count visuals all vary, which is good. But the flip beat ('Savings should be one tap away') is a thin myth that few people actually believe, so it feels forced. Swap it for a concrete scene: 'Target app: 1 tap. Savings app: 1 tap, same screen.' vs 'Different bank: login, code, 30 seconds.' Also make the final beat's number change on screen as the voice says it, so the loop back to 'Target' lands."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Beat 4 line: 'One Target run is a month of it.' This is unsupported and adds a second idea. It implies a $100 Target run that nothing in the reel set up. Cut it. Say 'Ten months of $100 is $1,000.' You tell the reader they're paid monthly, so 'paydays' is ambiguous. Use 'months' or say 'paid monthly' on screen.",
+      "Beat 2 versus: '1 tap' vs '1 login' reads as a tie, so the contrast doesn't land sound-off. The note 'savings sits next to Target' is also muddled, because the savings account isn't next to Target. The checking account is. Change it to left 'same app: 1 tap' and right 'other bank: login + code + 1-3 day transfer'. That shows the actual friction.",
+      "Checklist item 'Log out after every deposit' contradicts 'Automate $100 on payday'. An automated deposit doesn't need a login. Replace it with 'Don't add it to your phone wallet' or 'Skip the debit card'. Also trim the items to 4-5 words each so they read in 2 seconds.",
+      "Beat 1 has text only and no visual. Give it something to see: a phone showing the bank app and the Target app side by side with a thumb hovering over one. The hook then pays off with no sound, and the last beat can return to the same screen.",
+      "The last beat ends on the math, so it doesn't loop back to the hook. Try a dry closer such as 'Make Target wait for a login.' to follow '$100 x 10 months = $1,000'. The caption's friend-send CTA is good. Make it a little bolder to earn replies: 'Send this to the friend who says savings are safe because they're in the same app as Target.' The whole reel is four beats with a checklist of four steps, so check that it stays under about 18 seconds."
     ]
   }
 ]

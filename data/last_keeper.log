@@ -121,3 +121,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 11.8s
+[autopilot] generate: 2026-12-25-0745-a-50-christmas-dinner-fits-the-plan (reel, editor 6.7, hook #20 score 90, grade 5.2, gate FLAGGED 1)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-25 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Accuracy: the checklist says 'Four steps, ten minutes' and sets $100 each payday, but the brief and the playbook assume a monthly paycheck. '10 paydays' then means 10 months, and the draft never says so. Add 'paid monthly' on screen, or switch to '$100 x 10 months' and say 'every payday' only once. Also confirm the beat 3 'ten minutes' claim is believable; 'Four steps, one evening' is safer.", "Accuracy/advice: 'Open savings at another bank' is a real instruction, and no rate, fee or minimum is mentioned. Keep it neutral, e.g. 'Open a savings account you don't see daily', so it reads as an example and not as banking advice. Another bank can also mean a transfer delay, which is the point, so say that: 'transfers take a day'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.9) -> rewrite: ["Beat 1 and the hook say 'Your $1,000', but the audience is trying to SAVE their first $1,000, and the versus screen shows 'savings $1,000' as if it already exists. Either use the brief's 'Your emergency fund is one tap from Target' or change the right side to 'savings, $0 so far, growing'. Otherwise half the audience thinks 'I don't have that'.", "Beat 2 introduces 'one-day transfer', and the flip fact says 'a separate login plus a one-day transfer'. The four steps never mention it. Add it to the steps or cut it from the flip and the caption. Rewrite the fact as 'A separate login adds one step before you can spend it.' The spoken line 'Time to drop the cart' is vague. Try 'One extra login is enough time to close the Target tab.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.9) -> rewrite: ["Accuracy: the draft says 'Automate $100 on payday' and then 'One cart is $100, a month of this', but it never shows the payoff. $100 x 12 = $1,200, which is the $1,000 goal. Add that one line, or change the last beat to '$100 x 10 payday = $1,000'. As written, '$1,000' in the closing text has no math behind it. Also, 'Keep the $1,000' implies the user already has it, while the versus beat says '$0 so far'. Pick one story.", "Accuracy: the checklist visual says 'Open savings at a different bank', but beat 2's line says 'One extra login'. Say 'login' on screen both times so they match, and make beat 2's text 'One extra login is enough'. Also, 'Delete its app from your home screen' contradicts 'one login away', because deleting the app is a different step. Use 'Hide its app in a folder' or 'Log out after every deposit'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.7s
