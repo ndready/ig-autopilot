@@ -136,3 +136,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.7s
+[autopilot] generate: 2026-12-25-0900-keep-your-first-1-000-one-login-away (reel, editor 6.9, hook #22 score 84, grade 2.3, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Slide 2 body: 'No peeking. Most people go low.' This is an invented claim about what people guess. Cut it, or write 'Be honest. Which one felt right?'. The last math line '= Your gut says?' reads like a worksheet. Replace it with a plain 'Tap your answer' prompt, or drop it.", "Slides 3, 4, 5 and 8 all show the same fact ($25 x 12 = $300) in four layouts. The table slide adds nothing the bars slide didn't. Cut the table, or turn it into the one slide that is new: a short script for the call, e.g. 'Say: My renewal went up $25. What can you do on the price?'. That also fixes the weak usefulness, because the checklist says 'call and ask for less' but never says what to say."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Slide 2 body: 'No peeking. Most people go low.' This is an invented claim about what people guess. Cut it, or write 'Be honest. Which one felt right?'. The last math line '= Your gut says?' reads like a worksheet. Replace it with a plain 'Tap your answer' prompt, or drop it.", "Slides 3, 4, 5 and 8 all show the same fact ($25 x 12 = $300) in four layouts. The table slide adds nothing the bars slide didn't. Cut the table, or turn it into the one slide that is new: a short script for the call, e.g. 'Say: My renewal went up $25. What can you do on the price?'. That also fixes the weak usefulness, because the checklist says 'call and ask for less' but never says what to say."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.6) -> rewrite: ["Cover hook 'Your insurance went up $25 and you didn't notice.' never says the $25 is monthly, and the whole quiz depends on that. Write 'Your car insurance renewal added $25 a month.' It names a thing they own, adds the period, and follows the playbook's 'Your [named thing] + one $ number' pattern. 'Insurance' alone is vague.", "Versus slide: 'Month one $25' against 'Year five $1,500' compares a monthly price with a five-year running total, so it reads as a trick. Relabel it 'Per month: $25' vs 'Over 5 years: $1,500', or use 'This year $300' vs '5 years $1,500'. The caption's '$1,500 over 5 years' already matches that framing."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

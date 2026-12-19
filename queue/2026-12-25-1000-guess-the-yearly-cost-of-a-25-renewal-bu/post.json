@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-25",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Guess the yearly cost of a $25 renewal bump",
+  "angle": "Quiz: $150, $300 or $600. Answer $300 ($25 x 12). Then check the renewal notice and the one call that can lower it.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": "Named scene + one number",
+  "hook": "Your car insurance renewal added ==$25== a month.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "Named scene + one number",
+      "text": "Your car insurance renewal added ==$25== a month.",
+      "score": 90
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "A $25 bump feels small. It ==isn't==.",
+      "score": 82
+    },
+    {
+      "formula": "Not-your-fault flip",
+      "text": "You're not careless. Renewal notices are ==easy== to skim.",
+      "score": 80
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you what $25 a month ==really== costs.",
+      "score": 77
+    },
+    {
+      "formula": "Identity call-out",
+      "text": "If your car insurance just renewed, ==check this==.",
+      "score": 70
+    }
+  ],
+  "caption": "Your car insurance renewal added $25 a month.\n$25 a month is $300 a year. That's a month of groceries.\nSend this to whoever just said 'it's only $25'.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.9,
+    "hook_words": 8,
+    "numbers": 14,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Stakes are the weak spot. The quiz answer is $25 x 12, so $300 is obvious and the reveal on slide 4 won't surprise anyone. Move the payoff to the bigger number: make the big_number slide '$1,500 over 5 years' with '$300 a year' as the label. Or put one extra option in the quiz that tempts people to guess too low, such as $150 / $300 / $600, with the real surprise being that the 5-year total is bigger than the insurance bump felt.",
+      "Slide 4: 'That's a month of groceries.' is an unsupported claim and it's vague. Replace it with a concrete thing the reader owns or does, for example 'That's 12 months of a $25 streaming plan you forgot you had.' Or drop the comparison and let the number stand alone. The caption repeats the groceries line, so change it there too.",
+      "The CTA slide asks for two things: 'Check yours first. Then send this to...'. That breaks one post, one action. Pick one. Suggested: title 'Send this to whoever just said 'it's only $25'.' with body 'Follow for one money page a day.' Put the 'check your notice' action on the table slide, where it already lives. The body is currently empty, so use it for the follow line.",
+      "Slide 6, 'It may not shrink on its own', is a hedged text-only slide that sits between two visual slides and repeats the 'check the notice' point from the table. Either cut it, or turn it into a visual that shows what the slide is saying. Example: a compare of 'Last year's price $X' against 'Renewal price $X + $25'. Alternatively keep it as a single plain line, 'No one calls you about this. You have to call them.' That also gives a more bold, repliable stance. Also fix the 5-year versus note 'if the price sticks'. Say 'if it never drops' so it doesn't imply no further bumps.",
+      "Slide 3 repeats the cover sub ('before you swipe' appears twice), and the title is clunky. Cover sub: 'Quick quiz. Guess the yearly cost.' Slide 3 title: 'A year of it? ==A, B or C==?' with the comment prompt moved to the caption. Add a 3-word comment question to the caption, such as 'A, B or C?', and end it with the follow line. A bare hook repeat is wasted caption space."
+    ]
+  },
+  "scheduled_at": "2026-12-25T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 131",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your car insurance renewal added ==$25== a month.",
+      "sub": "Guess the yearly cost before you swipe.",
+      "kicker": "guess the number"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Small bumps are ==easy== to miss",
+      "body": "Autopay just pays it. No alert, no argument, just $25 gone every month."
+    },
+    {
+      "template": "bars",
+      "title": "A year of it? Comment ==A, B or C== before you swipe",
+      "items": [
+        [
+          "A",
+          "$150"
+        ],
+        [
+          "B",
+          "$300"
+        ],
+        [
+          "C",
+          "$600"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$300",
+      "title": "a year from ==$25== a month. That's a month of groceries."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "This year",
+        "value": "$300",
+        "note": "$25 a month, 12 months"
+      },
+      "right": {
+        "label": "5 years",
+        "value": "$1,500",
+        "note": "if the price sticks"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the catch",
+      "title": "It may not shrink ==on its own==",
+      "body": "Renewals often start from the new price, so check the notice."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The one ==call==",
+      "rows": [
+        [
+          "Find",
+          "Renewal notice"
+        ],
+        [
+          "Say",
+          "My renewal rose $25."
+        ],
+        [
+          "Ask",
+          "What can lower it?"
+        ]
+      ],
+      "total": [
+        "Get",
+        "Price in email"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Check yours first. Then send this to whoever just said 'it's only $25'.",
+      "body": ""
+    }
+  ],
+  "alt_text": "Quiz carousel from onepage.habits. A car insurance renewal adds $25 a month. Slides show three answer options A $150, B $300 and C $600, the reveal that B is right at $300 a year, a comparison of $300 this year versus $1,500 over 5 years if the price sticks, and a short table with the one call to ask what can lower it.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-25T12:00:00-05:00",
+    "status": "queued"
+  }
+}
