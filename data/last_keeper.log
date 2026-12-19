@@ -61,3 +61,16 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-24-1000-pay-yourself-first-not-last (carousel, editor 7.3, hook #Named scene + one number (feeling-first) score 86, grade 5.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: beat 3 says 'Today it's zero dollars. The bill just shows up slowly.' But beat 2 has Month 1 at -$45, so the bill starts right away. Rewrite to 'Zero at the counter. $45 hits your card next month.' Change the versus note from 'due today' to 'due at the counter'. The numbers have to match across beats.", "Accuracy: $45 x 24 = $1,080 is right, and the receipt adds up (45 + 45 + 945 + 45). But the claim 'a free phone costs $1,080' only holds if the $45 is the extra over your normal plan. Add one caveat line, e.g. 'If that $45 is on top of your plan'. Otherwise a viewer will argue 'I'd pay for service anyway'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Accuracy: the hook 'Your 'free' phone costs $1,080.' states as fact something that depends on an invented $45. Many 'free' phones are bill credits, so the real cost is being locked in, not an extra $45. Make the hook conditional or tie the number to the scene, e.g. 'Your 'free' phone has a $1,080 catch.' Keep 'Example: $45 a month' visible on screen in beat 1, not only in the caption.", "Consistency: beat 1 says $45 'on top of your plan', beat 3 says '$45 hits your card next month' and the versus says 'your card'. Phone upgrades usually bill through the phone bill. Change to 'Zero at the counter. $45 lands on your phone bill.' and 'your bill' in the versus, so the story matches in every place."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7.3 (best 7.3) -> rewrite: ["Beat 2 repeats beat 1. The count visual already shows '$45 a month for 24 months', and the receipt shows the same facts. Make beat 2 the new fact. Show the 'free' phone's $1,080 stacked against the $800 sticker price, or cut the receipt and give the twist more room.", "The real payoff is never said as one number. $1,080 vs $800 means the 'free' phone costs $280 more, and that gap is the surprising bit. Change the beat 3 text from 'Ask the ==no-deal== price.' to '==$280== more than the sticker price.' Put '$280 extra' on the versus visual and keep the 'ask the no-deal price' advice in the voice line."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.4s

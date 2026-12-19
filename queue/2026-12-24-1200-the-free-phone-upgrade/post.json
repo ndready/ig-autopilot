@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-24",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "The 'free' phone upgrade",
+  "angle": "Example: $45 a month for 24 months is $1,080 for a phone that was 'free'.",
+  "pillar": "spending_traps",
+  "score": 75,
+  "hook_formula": 22,
+  "hook": "Your 'free' phone has a ==$1,080== catch.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your 'free' phone has a ==$1,080== catch.",
+      "score": 88
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you 'free' phones come with a ==24-month== bill.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If your phone upgrade was 'free', ==read this==.",
+      "score": 70
+    },
+    {
+      "formula": 17,
+      "text": "'Free' phone vs full price: the ==24-month== math",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"It's free.\" Here's why that's ==wrong==.",
+      "score": 63
+    }
+  ],
+  "caption": "Your 'free' phone has a $1,080 catch.\nExample: $45 a month for 24 months is $1,080 on your phone bill. Ask what the phone costs without the deal.\nSend this to the friend who says their upgrade is free.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.3,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Beat 2 repeats beat 1. The count visual already shows '$45 a month for 24 months', and the receipt shows the same facts. Make beat 2 the new fact. Show the 'free' phone's $1,080 stacked against the $800 sticker price, or cut the receipt and give the twist more room.",
+      "The real payoff is never said as one number. $1,080 vs $800 means the 'free' phone costs $280 more, and that gap is the surprising bit. Change the beat 3 text from 'Ask the ==no-deal== price.' to '==$280== more than the sticker price.' Put '$280 extra' on the versus visual and keep the 'ask the no-deal price' advice in the voice line.",
+      "Accuracy risk in the example. Most 24-month installment plans carry no interest, so a $800 phone costing $1,080 over 24 months is unusual. In real 'free' deals the extra usually hides in a pricier plan or in credits that stop if you leave. Make the mechanism explicit in the voice line, for example 'The phone is free. The $45 plan upgrade isn't.' Or label the visual as 'plan + phone'. Otherwise a sharp commenter will say 'that's not how it works'.",
+      "The last beat is a 4-item checklist with long lines ('Total (monthly x months)'), but the closing beat should be the one rule to remember. Cut to 3 short items ('Monthly price', 'Months on the deal', 'Price without the deal') or use a single-line ending. The dry line 'Free is a 24-month bill, in a nice box.' is good, so keep it as the voiceover and loop back to 'free' on screen.",
+      "Use the date. This posts on Dec 24, when phone upgrades are gifts and carrier deals are everywhere. Add a named scene to the first voice line, such as 'The holiday phone deal says $0 at the counter.' That raises talkability and originality over the generic free-phone tip. The caption send CTA is fine, but check you didn't use a send CTA on the previous post."
+    ]
+  },
+  "scheduled_at": "2026-12-24T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 126",
+  "beats": [
+    {
+      "line": "Your free phone has a $1,080 catch.",
+      "text": "Your 'free' phone has a ==$1,080== catch.",
+      "label": "the catch",
+      "visual": {
+        "type": "count",
+        "number": "$1,080",
+        "label": "Example: ==$45== a month for 24 months"
+      },
+      "cta": false
+    },
+    {
+      "line": "Zero at the counter. Then $45 lands on your phone bill.",
+      "text": "$0 now. ==$45== a month.",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: the ==free== phone",
+        "items": [
+          [
+            "Due at the counter",
+            "[-$0]"
+          ],
+          [
+            "On your phone bill, each month",
+            "[-$45]"
+          ],
+          [
+            "Months on the deal",
+            "24"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$1,080]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Ask the no-deal price. Example: $800.",
+      "text": "Ask the ==no-deal== price.",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the 'free' deal",
+          "value": "$1,080",
+          "note": "$45 a month for 24 months"
+        },
+        "right": {
+          "label": "no deal",
+          "value": "$800",
+          "note": "example full price"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Free is a 24-month bill, in a nice box.",
+      "text": "Free is a ==24-month== bill.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Ask before you sign",
+        "items": [
+          "Monthly price",
+          "Number of months",
+          "Total (monthly x months)",
+          "Price without the deal"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "'Free' phone. ==$1,080== catch.",
+  "cover_sub": "most people guess wrong",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.435
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-24T14:00:00-05:00",
+    "status": "queued"
+  }
+}
