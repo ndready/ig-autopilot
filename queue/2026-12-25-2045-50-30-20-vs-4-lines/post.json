@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-25",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "50/30/20 vs 4 lines",
+  "angle": "Example: on a $2,400 paycheck 50% needs is $1,200, but bills are $1,500, which is 62%. Four plain lines fit real bills.",
+  "pillar": "paycheck_math",
+  "score": 71,
+  "hook_formula": 20,
+  "hook": "Bills over ==half== your paycheck isn't your fault.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Bills over ==half== your paycheck isn't your fault.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "50/30/20 is wrong for your ==rent==.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you 50/30/20 assumes ==cheap rent==.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "50/30/20 vs ==4 lines==: only one survives payday.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone whose ==rent== eats half.",
+      "score": 66
+    }
+  ],
+  "caption": "Bills over half your paycheck isn't your fault.\nExample: on a $2,400 paycheck, 50/30/20 allows $1,200 for needs. Bills, food and gas come to $2,100. Four plain lines fit your real bills.\nSend this to the friend whose rent is over half.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 8,
+    "numbers": 5,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 5,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Numbers don't match across beats. Beat 1 shows 'Rent and bills $1,500' at 62% (the brief's math). Beat 2 jumps to 'your needs $2,100' and '$900 over'. A viewer sees $1,500, then $2,100, and has to work out why. Pick one story. Simplest fix: keep the brief's example. Beat 2 becomes 'Rule: $1,200. Yours: $1,500.' with the note '$300 over the rule'. Then split the other $900 into food/gas $600, savings $200 and fun $100, which still sums to $2,400.",
+      "If you want to keep $2,100, relabel beat 1 so the numbers agree. Use 'Needs: rent, bills, food, gas' at $2,100 and a marker of '88%' instead of 62%. The caption then says the same thing. Right now the hook ('bills over half') and the caption ('bills, food and gas come to $2,100') use different definitions of 'bills'.",
+      "Beat 4's on-screen text, 'Fit four lines to your bills', is an instruction and doesn't loop back to the hook. Replace it with a rule people will remember that echoes beat 1. For example: 'Rent over half? The rule is wrong, not you.' The checklist below it then reads as the proof.",
+      "The 4-beat structure is right, but beat 3 ('Four lines. Every dollar placed.') and beat 4 both show the same four lines. Beat 4 repeats the split. Make beat 4 the payoff. Use a single big line like 'Fun money: $100, guilt-free', or show the 62% marker again, so the reel ends on a different image.",
+      "Stakes are soft: a $300 or $900 gap is a one-month number. Add one yearly figure in a single line, such as '$300 over, every month = $3,600 a year the rule ignores'. Only do this if it stays one number on screen.",
+      "The hook works: a feeling first, 8 words, no math. The caption's send CTA naming 'the friend whose rent is over half' is good and fits the playbook. Don't also open the caption by repeating the hook word for word. Use the caption to add the one-line rule of thumb for saves."
+    ]
+  },
+  "scheduled_at": "2026-12-25T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 134",
+  "beats": [
+    {
+      "line": "Bills over half your paycheck isn't your fault.",
+      "text": "Bills over ==half== your paycheck isn't your fault.",
+      "label": "payday",
+      "visual": {
+        "type": "bars",
+        "title": "Bills vs your ==paycheck==",
+        "items": [
+          [
+            "Paycheck",
+            "$2,400"
+          ],
+          [
+            "Rent and bills",
+            "$1,500"
+          ]
+        ],
+        "marker": "62%"
+      },
+      "cta": false
+    },
+    {
+      "line": "50/30/20 allows $1,200 for needs. Yours are $2,100.",
+      "text": "Rule: $1,200. Yours: $2,100.",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the 50/30/20 rule",
+          "value": "$1,200",
+          "note": "half for needs"
+        },
+        "right": {
+          "label": "your needs",
+          "value": "$2,100",
+          "note": "$900 over the rule"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Four lines fit it: bills, food and gas, savings, fun money.",
+      "text": "Four lines. Every dollar placed.",
+      "label": "the plan",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,400== paycheck",
+        "items": [
+          [
+            "Bills",
+            "$1,500"
+          ],
+          [
+            "Food and gas",
+            "$600"
+          ],
+          [
+            "Savings",
+            "$200"
+          ],
+          [
+            "Fun money",
+            "$100"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Half works on cheap rent. Four lines fit your bills.",
+      "text": "Fit four lines to your bills",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Four ==lines==, your bills",
+        "items": [
+          "Bills and rent first",
+          "Food and gas next",
+          "Savings before fun",
+          "Fun money is allowed"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Bills over ==half== your paycheck isn't your fault.",
+  "cover_sub": "the rule doesn't fit",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.763
+  }
+}

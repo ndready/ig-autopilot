@@ -180,3 +180,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 12.2s
+[autopilot] generate: 2026-12-25-1830-clear-last-year-s-gifts-at-30-a-payday (reel, editor 6.1, hook #19 score 82, grade 2.7, gate FLAGGED 2)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ['Hook and beat 1 open with \'50/30/20\', which is three numbers and a rule the viewer has to decode. That fails the one-second, no-math test. Open with something they live instead, for example \'Your bills are over half your paycheck. That\'s normal.\' Or use your own alt hook, "You\'re allowed to have bills over 50%." (74), which reads instantly and takes their side. Drop the \'vs ... only one survives payday\' framing.', "Beat 1, 'makes you feel bad for no reason', is vague and has no visual (visual is null), so the first 2 seconds are text only. Replace it with the concrete scene: line 'Your bills are $1,500 on a $2,400 paycheck.', screen text '$1,500 of $2,400', and show a bar or count. The viewer should see their own situation before the rule appears."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Accuracy: $2,100 / $2,400 is 87.5%, so 'about 87%' should read 'about 88%'. Better, drop the percentage and say 'needs eat $2,100 of $2,400'. The screen never shows 87% anyway, so the caption adds a number the video doesn't back up.", "Consistency: beat 1 shows 'Your bills $1,500' (62%, as in the brief). Beat 2 then says 'Yours are $2,100' without saying that food and gas were added. A sound-off viewer sees $1,500 turn into $2,100 for no reason. Fix beat 1 bars to Paycheck $2,400 vs Needs $2,100 (bills + food + gas), or label beat 2's right side 'bills + food + gas' on screen and in the line. Pick one definition of 'needs' and keep it through the caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6.1) -> rewrite: ["Hook: 'Bills over half your paycheck? The rule's the problem.' has no thing you own and no $ number, and it never names 50/30/20. The playbook's best opener is a named thing plus one $ number. Try 'Your rent takes $1,500 of $2,400. The 50% rule can't help.' Or take the feeling first: 'Rent eating half your paycheck isn't your fault.' Keep it to one number.", "The rule is never named after the hooks. Beats 2 and 4 just say 'the rule', so a sound-off viewer doesn't know which rule. Put '50/30/20' in beat 1 or 2 (e.g. versus label 'the 50/30/20 rule'). Beat 1 also stacks three numbers ($2,400, $1,200, $2,100) in a bars visual. Cut it to Paycheck $2,400 vs Rent and bills $1,500 with the marker '62%', as in the brief. That makes the 'bills over half' claim land in one second."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.8s
