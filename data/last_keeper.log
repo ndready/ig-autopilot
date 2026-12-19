@@ -150,3 +150,16 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-25-1000-guess-the-yearly-cost-of-a-25-renewal-bu (carousel, editor 6.9, hook #Named scene + one number score 90, grade 2.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Hook: "Your $45,000 salary isn\'t $3,750 a month." Nobody knows $3,750 without dividing by 12, so it fails the no-math test. It also has no feeling in it. Lead with what lands in the account: "Your $45,000 salary pays you about $3,100." Highlight ==$3,100==, not ==$3,750==. The version that holds the best watch time (13.1s) names a thing they own plus one number.', "Beat 1 has no visual, only text. A sound-off viewer gets a sentence, not a picture. Show a $3,750 stack shrinking to $3,100 on screen, or a quick versus of 'salary / 12' against 'what lands'. Then beat 2's split doesn't have to introduce $3,750 from scratch."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 6.5) -> rewrite: ["Accuracy: the tax story doesn't hold together. The split visual is titled 'Your $3,750 month, before state tax', and the $650 is described as tax 'before your state'. Yet $3,100 is the take-home the brief says is after tax, with state varying. That leaves it unclear whether the $650 includes state tax. Roughly $570 a month in federal and payroll tax would leave about $3,180 for a single filer. Pick one framing. Say 'about $650 a month goes to tax (state changes it)' in the line, the split title and the caption. Drop 'before your state'.", "Hook: 'Your $45,000 salary pays you about $3,100.' is a flat statement with two numbers and no felt moment. The contradiction only lands if the viewer does the math. Try a named scene first: 'Your bills have never seen your $45,000 salary.' Then reveal $3,100 in beat 1. Hook formula 20 ('You're allowed to budget from the smaller number') also takes the reader's side, but it needs a number to keep the 'Your [thing] + one $ number' pattern that held 13.1s."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook 'Your bills have never seen your $45,000 salary.' is clever but abstract. A tired thumb has to decode it. Use the brief's plainer contradiction: 'Your $45,000 salary isn't $3,750 a month.' Or lead with the feeling: 'Why you're broke on a $45,000 salary.' The playbook's best pattern is a named thing plus one number with no setup. Try 'Your $45,000 paycheck lands at $3,100.' That also keeps $3,750 for the turn.", "Beat 3 is a number chain: '$1,500 rent is 48%, not 40%' plus the flip card with $3,750, $3,100, 40% and 48%. Across the reel the viewer meets about 8 numbers, but only $3,100 and maybe $7,800 matter. Cut the 40% and show one thing: '$1,500 rent = 48% of $3,100'. Drop the myth/fact math from the flip card, or make the flip 'Rent feels like 40%' vs 'It's really 48%'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 19.3s

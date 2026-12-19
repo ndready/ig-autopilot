@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-25",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "A $45,000 salary after tax",
+  "angle": "Example: $45,000 / 12 is $3,750 gross. Take-home is roughly $3,100 after tax, and state varies. Plan from the smaller number.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 22,
+  "hook": "Your bills have never seen your ==$45,000== salary.",
+  "style": "breakdown",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your bills have never seen your ==$45,000== salary.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to budget from ==$3,100==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your salary isn't your ==paycheck==.",
+      "score": 68
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way to budget: ==$3,750==. Right way: $3,100.",
+      "score": 62
+    },
+    {
+      "formula": 10,
+      "text": "If you just got a $45k offer, ==watch this==.",
+      "score": 64
+    }
+  ],
+  "caption": "Your bills have never seen your $45,000 salary.\nExample: it's $3,750 a month on paper, but about $650 a month goes to tax (state changes it). That's $7,800 a year, so you land near $3,100. Your offer letter is a marketing document. Check your last pay stub and budget from that number.\nSend this to the friend who just got a $45k offer.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 8,
+    "numbers": 7,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 5,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Hook 'Your bills have never seen your $45,000 salary.' is clever but abstract. A tired thumb has to decode it. Use the brief's plainer contradiction: 'Your $45,000 salary isn't $3,750 a month.' Or lead with the feeling: 'Why you're broke on a $45,000 salary.' The playbook's best pattern is a named thing plus one number with no setup. Try 'Your $45,000 paycheck lands at $3,100.' That also keeps $3,750 for the turn.",
+      "Beat 3 is a number chain: '$1,500 rent is 48%, not 40%' plus the flip card with $3,750, $3,100, 40% and 48%. Across the reel the viewer meets about 8 numbers, but only $3,100 and maybe $7,800 matter. Cut the 40% and show one thing: '$1,500 rent = 48% of $3,100'. Drop the myth/fact math from the flip card, or make the flip 'Rent feels like 40%' vs 'It's really 48%'.",
+      "The last beat doesn't loop back to the hook. Its line, 'The $3,750 was never yours. Budget from your pay stub.', switches to a different framing. End on the hook's idea with a dry line, e.g. 'Your bills only ever meet $3,100.' Keep the checklist, but make the on-screen text the rule: 'Budget from take-home, not salary.'",
+      "Caption has leaked and weak copy. It starts with 'Example:' (the brief's label, not copy). 'Your offer letter is a marketing document' is snarky and slightly unfair to employers. Rewrite it in the calm older-sibling tone: 'The $3,750 is the number on the offer. The $3,100 is the number you can spend.' Also state the assumption once: 'about $3,100, single filer, state varies.' The caption currently says that in two places.",
+      "The talkability hook is missing. Beat 2's $650/mo and $7,800/yr are both in the line, so the viewer does two jobs. Say '$7,800 a year goes to tax' on screen and in the voice, and drop the monthly figure. Add a 3-word comment question to the caption, like 'What's your take-home?', since the send CTA is the only engagement ask. Keep the send CTA naming the friend with the $45k offer, but swap the caption's lead for the new hook so it isn't a copy of line one."
+    ]
+  },
+  "scheduled_at": "2026-12-25T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 132",
+  "beats": [
+    {
+      "line": "Your bills have never seen your $45,000 salary.",
+      "text": "Your bills have never seen your ==$45,000== salary.",
+      "label": "the catch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "salary / 12",
+          "value": "$3,750",
+          "note": "on paper"
+        },
+        "right": {
+          "label": "what lands",
+          "value": "$3,100",
+          "note": "about, single filer"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "About $650 a month goes to tax. That's $7,800 a year.",
+      "text": "About $650 a month goes to tax",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$7,800",
+        "label": "a year to ==tax==, state changes it"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent of $1,500 is 48%, not 40%.",
+      "text": "$1,500 rent is ==48%==, not 40%",
+      "label": "why it matters",
+      "visual": {
+        "type": "flip",
+        "myth": "$1,500 rent = 40% of $3,750",
+        "fact": "$1,500 rent = 48% of $3,100",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "The $3,750 was never yours. Budget from your pay stub.",
+      "text": "Budget from your ==pay stub==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==tonight==",
+        "items": [
+          "Find your last pay stub",
+          "Circle the take-home number",
+          "Plan bills from that number"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Your bills never saw $45,000",
+  "cover_sub": "most people guess wrong",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.301
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-25T14:00:00-05:00",
+    "status": "queued"
+  }
+}
