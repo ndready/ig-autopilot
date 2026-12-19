@@ -16,3 +16,21 @@
 [autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Cover and slide 4 both lean on the same $217-vs-$50 contrast, and the cover needs a beat of mental math. The line 'Saving $217 a month feels huge. $50 a week doesn't.' names no scene the reader owns. Try leading with the feeling: 'Saving $217 a month feels impossible. $50 a week doesn't.' Keep the sub as is, but swap 'Same $1,000. Smaller bites.' for 'Same money. Different feeling.' so the cover doesn't repeat the caption.", "The audience is paid monthly, yet the checklist says 'Set the $50 auto transfer' weekly, and the last item says 'Paid monthly? Move $217 on payday'. That cancels the weekly trick. Replace the four items with three, as the brief says: 'Pick Friday as transfer day', 'Set a $50 weekly auto transfer', 'Name it First $1,000'. Then add one line on slide 4 or 5: 'Paid monthly? Pre-fund 4 weeks on payday.' Otherwise the reader won't know how to do it."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-23-1000-first-1-000-as-50-a-week-for-20-weeks-r1 (carousel, editor 6.9, hook #vs (A-vs-B contrast, feeling first) score 90, grade 2.0, gate pass)
+[autopilot] keeper: replaced 2026-12-23-1000-first-1-000-as-50-a-week-for-20-weeks (design lint error) -> 2026-12-23-1000-first-1-000-as-50-a-week-for-20-weeks-r1
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 12 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Accuracy: beat 2 says "Withholding takes $220. Payroll tax takes $77." Payroll tax is withheld too, so this reads as two different things. Write "Federal tax takes $220. Payroll tax takes $77." The $77 is also rounded from $76.50, so the total is $703.50. Keep $703 but say "about $703" on screen, as the brief does.', 'Accuracy: the 22% is only withholding, not the final bill, and some can come back at filing. The close "The $1,000 was never all yours" overstates it. Replace it with a dry loop-back like "Spend the $703. The other $297 was never in the plan." Add "Example numbers, your rate may differ" on screen or in the caption.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: 'Then state tax can take up to $50 more' is wrong as a cap. $50 is only a 5% state rate, and some states withhold on bonuses at 10% or more. Write 'State tax takes more, often $30 to $100, depending on where you live.' Then show the count as '$600-$670' or keep '$650' as a plain 'plan on' number. Don't call $50 the 'up to' figure.", "Accuracy: the hook says 'about $700' and the visuals say $703, but the reel never says that $22 is flat-rate withholding and not your final tax bill. Add 'Withholding isn't your final tax bill' to the caption, or one dry line in beat 3 such as 'Withholding is a guess. April sorts it out.' That also takes the sting out of the number."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Too many versions of the same number: $700 in the hook, $703 in the bars and receipt, $600-$670 on the twist beat, then $650 in the plan. A sound-off viewer has to reconcile four figures. Show '~$700' in the beat 1 bars and keep $703 only in the receipt. Have the last beat say 'Plan on $650 to be safe' so it reads as a cushion and not a new number.", "Beat 3 line 'State tax takes more, $30 to $100' isn't true everywhere. Texas and Florida have no state income tax, and the line also doesn't say this is an example. Rewrite as 'Most states take $30 to $100 more. Check yours.' Change the on-screen text to 'Your state may take ==more==' and keep the visual's 'example numbers' label."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.5s
