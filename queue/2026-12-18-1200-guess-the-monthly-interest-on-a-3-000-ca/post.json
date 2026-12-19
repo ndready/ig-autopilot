@@ -189,5 +189,10 @@
     "permalink": "https://www.instagram.com/reel/DhGW59Whc9q/",
     "trial": false,
     "at": "2026-12-18T13:06:51.555363-05:00"
+  },
+  "facebook": {
+    "attempts": 1,
+    "status": "error",
+    "error": "29293211276987238: Unsupported get request. Object with ID '29293211276987238' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100)"
   }
 }
