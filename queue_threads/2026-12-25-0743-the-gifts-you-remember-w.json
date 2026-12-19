@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "time": "07:43",
+  "scheduled_at": "2026-12-25T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the gifts you remember were rarely the pricey ones.\n\nwhat was the best one you got this year?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 67,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 4.6,
+    "pass": false,
+    "notes": [
+      "The fill-in-the-blank hook is weak and has no stance.",
+      "Take a side: 'the gifts you remember were rarely the pricey ones.'",
+      "End with a simple question people can answer in a few words."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

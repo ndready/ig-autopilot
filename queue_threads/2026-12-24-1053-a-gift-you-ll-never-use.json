@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-24",
+  "time": "10:53",
+  "scheduled_at": "2026-12-24T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a gift you'll never use is worth more as cash.\n\nstore credit that dies in a drawer, or money back: which are you taking?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "Cash back",
+    "Store credit"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "The hook is two ideas: cash back is better, and which are you taking. Lead with the bold claim.",
+      "Put 'dies in a drawer' in line one, as that's the vivid image.",
+      "The poll options are fine. Keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-24-1053-a-gift-you-ll-never-use.jpg",
+  "card": "==Cash back== beats a store credit in a drawer."
+}

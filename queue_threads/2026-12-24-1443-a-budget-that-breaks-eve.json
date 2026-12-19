@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-24",
+  "time": "14:43",
+  "scheduled_at": "2026-12-24T14:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a budget that breaks every december was built for a month with no gifts in it.\n\nyour plan should know about december.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 59,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'a month that doesn't exist' is clever but takes two reads. Say 'a december with no gifts'.",
+      "This is too close to post 6, since both are about planning december. Differentiate or drop one.",
+      "'make the plan fit the real one' is a vague closer. Name the thing: gifts."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-24-1443-a-budget-that-breaks-eve.jpg",
+  "card": "A budget that breaks in December was built for ==fiction==."
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "time": "12:13",
+  "scheduled_at": "2026-12-25T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "how many weeks of bills could you cover with no paycheck?\n\nzero counts. just the number.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 62,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "The blank-line hook is weak. Ask the question as a real scene: no paycheck, how long do you last?",
+      "'weeks of bills' is a good unit. Keep it.",
+      "'zero counts' is on voice. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

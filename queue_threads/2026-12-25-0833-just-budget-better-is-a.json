@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "time": "08:33",
+  "scheduled_at": "2026-12-25T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'just budget better' is a rude thing to say when rent takes half your paycheck.\n\nstart smaller: $25 on payday.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 67,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "'just budget better' being rude takes the reader's side. Keep it.",
+      "'when bills take over half your paycheck' is a mouthful. Say 'when rent takes half your paycheck.'",
+      "'the fix is smaller than it sounds' is vague filler. Go straight to '$25 on payday.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-25-0833-just-budget-better-is-a.jpg",
+  "card": "'Just budget better' ignores a ==half-paycheck== of bills."
+}

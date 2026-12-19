@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "time": "07:43",
+  "scheduled_at": "2026-12-24T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "december spending: be honest.\n\n1 is exactly on plan. 10 is 'we don't talk about it.' what's your number?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "'rate your december spending 1-10' is a survey prompt, not a feeling. Open with 'december spending: be honest.'",
+      "The 1-to-10 scale is good. End on 'what's your number?' so the reply is easy.",
+      "Low usefulness, but that's fine for an engagement post."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

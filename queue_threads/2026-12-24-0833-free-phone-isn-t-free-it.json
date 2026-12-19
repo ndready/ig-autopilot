@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-24",
+  "time": "08:33",
+  "scheduled_at": "2026-12-24T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "'free' phone isn't free. it just bills you slowly.\n\n$1,080 over 36 months, to be exact.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "The hook is good. The second line stacks $30, 36 and $1,080, which is a chain of math.",
+      "Keep only $1,080 and let 'it just bills you slowly' carry the idea.",
+      "Callouts for the stakes land harder as one total than as a formula."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-24-0833-free-phone-isn-t-free-it.jpg",
+  "card": "==Free== phone: [-$30] x 36 months = [-$1,080]"
+}

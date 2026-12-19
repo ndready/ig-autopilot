@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "time": "21:07",
+  "scheduled_at": "2026-12-24T21:07:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "which january bill is keeping you up?\n\none word is plenty.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 65,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.3,
+    "pass": false,
+    "notes": [
+      "The blank line is a weak opener. Ask the question directly.",
+      "'one word is plenty' is good and makes replying easy.",
+      "Name the dread: 'keeping you up'."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

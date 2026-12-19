@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "time": "10:53",
+  "scheduled_at": "2026-12-25T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "'70% off' still means you spent money.\n\nday-after sales: are you shopping them or skipping?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "Yes, with a plan",
+    "Nope, skipping"
+  ],
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "'70% off still means you spent money' is a decent belief-flip. Keep it as line one.",
+      "'are you shopping the day-after sales?' is a yes/no question. Make it a choice: shopping them or skipping.",
+      "Poll options are within 25 characters and have a stance. Keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-25-1053-70-off-still-means-you-s.jpg",
+  "card": "'70% off' still means ==spending==."
+}

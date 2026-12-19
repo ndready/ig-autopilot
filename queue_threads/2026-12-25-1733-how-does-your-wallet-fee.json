@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-25",
+  "time": "17:33",
+  "scheduled_at": "2026-12-25T17:33:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "how does your wallet feel today? 1 is gift receipts everywhere. 10 is nothing owed.\n\nwhat's your number?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "Another 1-10 scale post. It repeats the same template as post 1, so drop one or vary the shape.",
+      "'1 is gift receipts everywhere' is a fun, specific image.",
+      "End on 'what's your number?' so replies are easy."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

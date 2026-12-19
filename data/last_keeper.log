@@ -194,3 +194,9 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.8s
+[autopilot] generate: 2026-12-25-2045-50-30-20-vs-4-lines (reel, editor 6.3, hook #20 score 84, grade 0.8, gate pass)
+[autopilot] llm[threads] ok
+[autopilot] llm[editor-threads] ok
+[autopilot] editor: threads reviewed 24, rewrote 24
+[autopilot] threads: 24 posts queued
+[autopilot] keeper: {"at": "2026-12-19T00:03:31.885800-05:00", "fresh_ideas": 139, "filled_ig": 12, "filled_threads": 24, "replaced": [{"post": "2026-12-23-1000-first-1-000-as-50-a-week-for-20-weeks", "why": "design lint error", "new": "2026-12-23-1000-first-1-000-as-50-a-week-for-20-weeks-r1"}], "timely": null}

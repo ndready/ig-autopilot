@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "time": "13:37",
+  "scheduled_at": "2026-12-25T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your emergency fund being one tap away isn't a character flaw.\n\nit's a setup. keep it a little harder to reach.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 4.5,
+    "pass": false,
+    "notes": [
+      "'one tap from target' is unclear. Say 'one tap away'.",
+      "'that's not a character flaw, it's a setup' mixes two ideas. Split them.",
+      "'a little friction is a feature' is the good line, but it's buried. Lead with the stance."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-25-1337-your-emergency-fund-bein.jpg",
+  "card": "Your emergency fund shouldn't be one ==tap== from Target."
+}

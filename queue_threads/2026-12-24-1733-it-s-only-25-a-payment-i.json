@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-24",
+  "time": "17:33",
+  "scheduled_at": "2026-12-24T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "'it's only $25 a payment' is how you end up with three.\n\nthat's $75 every two weeks, and january shows up anyway.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "The quote hook is good and everyone has said it. Add the consequence in line one: 'is how you end up with three.'",
+      "$25 vs $75 works as an A-vs-B contrast. 'every two weeks' is correctly labeled for pay-in-4.",
+      "'january didn't budget for that' is good and dry. Keep that voice."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-24-1733-it-s-only-25-a-payment-i.jpg",
+  "card": "'Only ==$25==' x 3 plans = [-$75] every two weeks"
+}

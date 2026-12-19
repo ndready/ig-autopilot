@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-25",
+  "time": "15:43",
+  "scheduled_at": "2026-12-25T15:43:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "renewal notices are where bills quietly grow.\n\ntoday's carousel shows where to look. one page.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "'renewal quietly added $25 a month. nobody sent a heads up' states an invented fact as if it's true for every reader.",
+      "Rewrite it as a general truth about renewal notices, with no made-up amount.",
+      "Keep 'on one page' as the bridge to the carousel."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-25-1000-guess-the-yearly-cost-of-a-25-renewal-bu/slide_01.jpg"
+}

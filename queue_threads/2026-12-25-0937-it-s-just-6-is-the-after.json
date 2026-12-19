@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-25",
+  "time": "09:37",
+  "scheduled_at": "2026-12-25T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "'it's just $6' is the afternoon coffee run talking.\n\nevery week for a year, that's $312 you never voted for.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "'it's just $6 more' has no named thing, so the stranger doesn't know what the $6 is. Name it: the afternoon coffee run.",
+      "$6 x 52 = $312 is correct. Say 'a year' once.",
+      "'you never voted for' is a good dry line. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-25-0937-it-s-just-6-is-the-after.jpg",
+  "card": "'Just ==$6== more' x 52 weeks = [-$312]"
+}

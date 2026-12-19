@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24",
+  "time": "12:13",
+  "scheduled_at": "2026-12-24T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "be honest: how many pay-in-4 plans are running on your phone right now?\n\nzero is allowed. so is five.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "The fill-in-the-blank hook is weak, so start with 'be honest'.",
+      "Name the object: 'on your phone right now'.",
+      "Keep 'zero is allowed. so is five.' It takes no side but removes shame, which fits the voice."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
