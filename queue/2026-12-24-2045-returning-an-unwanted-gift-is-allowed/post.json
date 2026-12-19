@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-24",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Returning an unwanted gift is allowed",
+  "angle": "Myth: returning a gift is rude. Math: an unused $60 gift is $60 toward January, and you return it while the window is open.",
+  "pillar": "guilt_free",
+  "score": 72,
+  "hook_formula": 14,
+  "hook": "Your unwanted gift is ==$60== sitting in a bag.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Your unwanted gift is ==$60== sitting in a bag.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're ==allowed== to return the gift you won't use.",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"Returning a gift is ==rude==.\" Nope.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a gift receipt is worth ==$60==.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Rude? No. An unused gift is ==$60== stuck.",
+      "score": 72
+    }
+  ],
+  "caption": "Your unwanted gift is $60 sitting in a bag.\nReturning it isn't rude. Check the window and ask if it's cash or store credit, because that's up to $60 back for January.\nSend this to the friend hiding a gift receipt in their wallet.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 6,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the brief says the idea is that a returned gift is $60 toward January, but the draft says 'up to $60 back' and 'Ask: cash or store credit?' without saying store credit isn't cash. Many stores give gift-receipt returns as store credit, which is not January money. Fix the last beat to 'Cash back is $60 for January. Store credit is $60 for the store.' That keeps the stakes honest and adds the one caveat that matters.",
+      "Stakes: $60 is small and the draft stops there. Add one frame that makes it feel bigger without a chain of math, for example 'That's one week of groceries' or 'Most of a $100 emergency fund start'. Do not invent a statistic. Replace the beat 4 line 'Aunt Linda won't check.' with 'Aunt Linda won't check. Your January balance will.'",
+      "Hook: it's the right hook (named thing you own plus one $ number), but 'sitting in a bag' is soft. The playbook's best hooks name a thing and a number with no setup. Try 'Your unwanted gift is $60 you can't spend.' It's a contradiction, and it's clearer in 1 second. Hook formula 3 in the brief ('Nobody tells you...') is headline-ish, so the draft is right to move away from it.",
+      "Beat 2 and the visual: the spoken line says 'It's not rude. Unused, it's just $60 doing nothing.' but the on-screen text is 'Rude? No. $60 unspent.' The flip visual's fact repeats the voice line. That's fine, but 'doing nothing' is vague. Change the fact to 'Unused, it's $60 you can't spend' so it matches the hook wording, and cut the on-screen text to 'Not rude. Just $60 unspent.' (no question mark, a plain claim).",
+      "Visuals and timing: flip, checklist and count are a good variety, but beat 1 is plain text and beat 3 is a checklist of 3 items plus a headline that repeats it ('Window, receipt, cash or credit'). The checklist already shows this, so make the beat text the payoff, e.g. 'Do it before the window closes'. Add a visual to beat 1 (a gift bag with a $60 tag, or a receipt) so a sound-off viewer sees the thing. Keep the total to 10-18 seconds; four beats is right.",
+      "Talkability and CTA: the send CTA ('the friend hiding a gift receipt in their wallet') is specific and fits, but the caption is just the voiceover repeated. Add a 3-word question to invite replies, for example 'Worst gift you got?', and keep the send line. Also note it posts on Dec 24 at 20:45, so lean into timing with 'Returns open Dec 26. Put it on your calendar.' only if the window claim is true for the store; otherwise leave it out, since return windows vary."
+    ]
+  },
+  "scheduled_at": "2026-12-24T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 128",
+  "beats": [
+    {
+      "line": "Your unwanted gift is $60 sitting in a bag.",
+      "text": "Your unwanted gift is ==$60== sitting in a bag.",
+      "label": "the bag",
+      "cta": false
+    },
+    {
+      "line": "It's not rude. Unused, it's just $60 doing nothing.",
+      "text": "Rude? No. ==$60== unspent.",
+      "label": "myth or math",
+      "visual": {
+        "type": "flip",
+        "myth": "Returning a gift is rude",
+        "fact": "Unused, it's $60 doing nothing",
+        "flip_at": 1.2
+      },
+      "cta": false
+    },
+    {
+      "line": "Check the window. Find the receipt. Ask: cash or credit?",
+      "text": "Window, receipt, cash or credit",
+      "label": "do this week",
+      "visual": {
+        "type": "checklist",
+        "title": "Before the window closes",
+        "items": [
+          "Check the return window",
+          "Find the gift receipt",
+          "Ask: cash or store credit?"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Up to $60 back for January. Aunt Linda won't check.",
+      "text": "Up to ==$60== for January.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$60",
+        "label": "up to, back for ==January=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your unwanted gift is ==$60==",
+  "cover_sub": "check the window first",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.947
+  }
+}

@@ -91,3 +91,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 12.7s
+[autopilot] generate: 2026-12-24-1830-new-year-s-eve-night-out-receipt (reel, editor 6.7, hook #6 score 86, grade 3.3, gate FLAGGED 1)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Hook 'Nobody tells you a gift return is allowed.' is abstract: no thing the viewer owns, no number, and the playbook says abstract-word hooks die under 1.5s. Write 'Your unwanted gift is $60 you can spend in January.' or 'That gift you won't use is $60 sitting in a bag.' Named thing plus one $ number, no setup.", "Accuracy: the draft says 'an unused $60 gift is $60 toward January' and 'back for January', but a return often gives store credit or a gift receipt exchange, not cash. Add the one caveat that matters, e.g. on the checklist 'Ask: cash or store credit?', and change the beat 4 line to 'That's up to $60 back for January.' Also the brief hook 'allowed' framing implies a rule, but return windows vary by store, so keep 'check the window' as the real action."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the brief says the idea is that a returned gift is $60 toward January, but the draft says 'up to $60 back' and 'Ask: cash or store credit?' without saying store credit isn't cash. Many stores give gift-receipt returns as store credit, which is not January money. Fix the last beat to 'Cash back is $60 for January. Store credit is $60 for the store.' That keeps the stakes honest and adds the one caveat that matters.", "Stakes: $60 is small and the draft stops there. Add one frame that makes it feel bigger without a chain of math, for example 'That's one week of groceries' or 'Most of a $100 emergency fund start'. Do not invent a statistic. Replace the beat 4 line 'Aunt Linda won't check.' with 'Aunt Linda won't check. Your January balance will.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.5) -> rewrite: ['Accuracy: the line "Not rude. It\'s a week\'s groceries." is a new, unsupported claim. The on-screen text says "$60 unspent" and the rest of the draft never mentions groceries. $60 as a week\'s groceries is also arguable. Cut it, or write "Not rude. It\'s $60 you didn\'t plan on." so the voice and the screen say the same thing.', 'Accuracy: "Cash back is $60 for January" assumes a retailer gives cash back. Many only give store credit without a receipt, and the draft never says that. In the versus beat, change cash back to "original payment back" and add the caveat that it needs a receipt or a gift receipt. Without a receipt, expect store credit at the lowest sale price. Say that once, plainly.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.9s
