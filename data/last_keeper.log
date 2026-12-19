@@ -163,3 +163,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 19.3s
+[autopilot] generate: 2026-12-25-1200-a-45-000-salary-after-tax (reel, editor 6.5, hook #22 score 84, grade 0.5, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-25 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 61/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-25 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 61/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Beat 3 line and text: 'Nothing new on pay in 4 until it's cleared.' 'Pay in 4' is buy-now-pay-later jargon, and a sound-off viewer won't parse it. Write 'No new buy-now-pay-later until it's cleared' on screen. Say it as 'Nothing new on a payment plan until it's cleared.'", "Accuracy: 'a payday ends it' in the hook promises a result for any balance. It only works for the $120 example. 'Gone by spring' also assumes monthly pay and no interest. Add 'paid monthly' to the beat 2 visual title, e.g. 'Your ==$120== leftover, paid monthly'. Add one honest caveat in the caption, such as 'If there's interest, it's a bit more.' Or soften the hook to 'A $30 payday habit clears last Christmas.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.8) -> rewrite: ['Hook: "Still paying for last year\'s gifts? Try $30 a payday." is a yes/no question, and "last year\'s gifts" is vaguer than the brief\'s "last Christmas". It posts on Dec 25, so lead with the scene. Write: "Your Christmas gifts from last year are still on the card." and put ==$30== in beat 2. Or use the brief\'s "Still paying for last Christmas? ==$30== a payday ends it."', 'Receipt visual is inconsistent. "Gifts -$120", "Paid off so far $0" and "Your payday move +$30" don\'t add up to "Left on the card -$120". Fix to three lines that do add up: "Gifts on the card $120", "Payday 1 payment -$30", total "Left after payday 1: $90". Or drop the +$30 row.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Accuracy: the debt changes type midway. Beat 1 and the caption say 'on the card', but beat 3 says 'No new gifts on a ==payment plan==' (a BNPL term). Pick one. Use 'No new gifts on the card until it's cleared.' on screen and in the line, and change the versus label to 'new gifts on the card'.", "Accuracy: '4 paydays' and '4 months' only match if you're paid monthly. Beat 2 says so, but the hook and beat 1 say 'a payday' with no qualifier. Put 'paid monthly' on the beat 1 receipt title, e.g. 'Your ==card== statement, paid monthly'. Also add one dry caveat to the caption: 'Interest adds a few dollars, so round up to $35.' Right now 'ends it' and 'gone' overpromise if the card charges interest."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 12.2s

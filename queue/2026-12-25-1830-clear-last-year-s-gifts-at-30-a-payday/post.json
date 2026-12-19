@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-25",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Clear last year's gifts at $30 a payday",
+  "angle": "Example: a $120 leftover balance split into 4 paydays of $30 is gone by spring. Nothing new on pay in 4 until it's cleared.",
+  "pillar": "debt_basics",
+  "score": 75,
+  "hook_formula": 19,
+  "hook": "This Christmas shouldn't still be on your ==card== in April.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "This Christmas shouldn't still be on your ==card== in April.",
+      "score": 82
+    },
+    {
+      "formula": 10,
+      "text": "Put Christmas on the card? ==$75== a payday clears it.",
+      "score": 76
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==pay== Christmas off slowly.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "For everyone whose ==Christmas== is still on the card.",
+      "score": 64
+    },
+    {
+      "formula": 22,
+      "text": "Paying it all off at once isn't the ==only== way.",
+      "score": 53
+    }
+  ],
+  "caption": "This Christmas shouldn't still be on your card in April.\nExample: $300 on the card, paid off at $75 a payday, is $0 by April if you're paid monthly. No new gifts on the card until it's cleared.\nInterest adds a few dollars, so round up to $80.\nHow much did Christmas leave on your card?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.7,
+    "hook_words": 10,
+    "numbers": 0,
+    "humanizer": 79,
+    "fails": [
+      "Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.",
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 4,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "The draft drops the brief's numbers ($120 leftover, $30 a payday) for $300 and $75. $75 a payday is heavy for someone who's broke before payday, and $30 is what the audience can actually do. Go back to $120 / $30 x 4 and cut the $75 and $80 figures entirely. If you keep $300, say why.",
+      "The caption contradicts the visuals: the screen says $75 a payday, then the caption says 'round up to $80'. 'Interest adds a few dollars' also understates it, since $300 at a typical card APR costs roughly $15 over four months. Either drop the interest line or write it plainly: 'Interest adds a little, so round up each payment.' Don't introduce a new number.",
+      "The hook is a statement with no number or thing they own. The playbook's best hooks pair a named thing with one $ figure. Try 'Your Christmas card balance can be gone by April.' or the brief's own 'Still paying for last Christmas? $30 a payday ends it.' The brief also says last year's gifts. 'This Christmas' posted on Dec 25 reads as a different idea.",
+      "Shareability is weak, because nothing names who to send it to. Use a send CTA in the caption: 'Send this to the friend still paying off last year's gifts.' Also change 'Example: ...' at the start of the caption line to plain voice, since 'Example:' sounds like a worksheet.",
+      "Beat 1 spends a receipt visual on a setup that's just the hook restated. Beat 2's on-screen text '$300 over 4 paydays' is okay, but the spoken line 'Three hundred... Seventy-five a payday' chains numbers. Put the one number on screen ($30 a payday, $120 total) and let the receipt show payday 1 and 2 dropping the balance.",
+      "The last beat ('Next Christmas starts at $0') loops back well. But add one clear action for today: 'Set a $30 transfer for payday.' The closing caption question works, but a 3-word-answer version ('What's your number?') would draw more replies."
+    ]
+  },
+  "scheduled_at": "2026-12-25T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 133",
+  "beats": [
+    {
+      "line": "This Christmas shouldn't still be on your card in April.",
+      "text": "This Christmas shouldn't still be on your ==card== in April.",
+      "label": "the card",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==card== statement, paid monthly",
+        "items": [
+          [
+            "Christmas on the card",
+            "$300"
+          ],
+          [
+            "Payday 1 payment",
+            "[-$75]"
+          ],
+          [
+            "Payday 2 payment",
+            "[-$75]"
+          ]
+        ],
+        "total": [
+          "Left after payday 2",
+          "$150"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Three hundred on the card. Seventy-five a payday, paid monthly.",
+      "text": "$300 over 4 paydays",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$300== balance, paid monthly",
+        "items": [
+          [
+            "Payday 1",
+            "$75"
+          ],
+          [
+            "Payday 2",
+            "$75"
+          ],
+          [
+            "Payday 3",
+            "$75"
+          ],
+          [
+            "Payday 4",
+            "$75"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "No new gifts on the card until it's cleared.",
+      "text": "No new gifts on the ==card==",
+      "label": "the rule",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "new gifts on the card",
+          "value": "$300 + new",
+          "note": "the pile keeps growing"
+        },
+        "right": {
+          "label": "nothing new",
+          "value": "$300 and falling",
+          "note": "$75 off each payday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Zero by April. Next Christmas starts at zero.",
+      "text": "Next Christmas starts at ==$0==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "left on the card by ==April=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Christmas on the card?",
+  "cover_sub": "gone by April",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.24
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-25T20:30:00-05:00",
+    "status": "queued"
+  }
+}
