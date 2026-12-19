@@ -34,3 +34,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.5s
+[autopilot] generate: 2026-12-24-0745-a-1-000-bonus-lands-as-about-700 (reel, editor 6.9, hook #13 score 85, grade 2.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Hook 'List your pay-in-4 plans before January does.' is an instruction with no feeling and no number. It matches the 'abstract, no thing or number' pattern the playbook says to stop. Lead with the scene and one number, for example 'Your pay-in-4 plans are quietly owed in January.' or 'Three pay-in-4 plans. $300 due in January.' Keep the hook to one number.", 'Hook alternative #2, \'"It\'s only $50." Times three plans, it\'s $150.\', is the stronger hook. It\'s a named feeling plus a clean A-vs-B contrast, and the reader hears their own voice. But $150 clashes with the $300 payoff, so it can\'t be used as is. Rewrite the quote line as \'"It\'s only $50." Three plans later, it\'s $300.\' so the number matches the body.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ['Accuracy: the hook math doesn\'t hold. "It\'s only $50. Three plans later, it\'s $300" reads as 3 x $50 = $150. The $300 is really 2 remaining payments on each of 3 plans. Fix: "Three pay-in-4 plans. $300 still due in January." Or keep the quote and make it true: "\'It\'s only $50.\' Six payments later, it\'s $300." Use the same wording in the caption and on screen.', 'Beat 3 text "Paid every two weeks, $300 left" is clunky and the receipt carries the real point. Change it to "2 payments left on each plan" and keep "every two weeks" in the receipt title. Also drop the brackets and minus signs on the receipt amounts, because "[-$100]" looks like a glitch. Show "$100" per line and a "$300" total.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 6.4) -> rewrite: ['Accuracy: beat 1 says \'"It\'s only $50." Six payments later, it\'s $300\' and shows \'six payments / $300 / all land in January\'. Pay-in-4 means 4 payments, and the example is 3 plans x 2 payments left, not six payments on one plan. Change the versus to \'one payment $50 / three plans, two payments left each = $300\' so beat 1 and beat 3 tell the same story.', "The brief's hook, 'List your pay-in-4 plans before January does.', is not what the reel opens with. Beat 1 opens on the formula-22 line 'Pay-in-4 is built so each payment feels like nothing.' That line is an abstract claim with no owned thing and no $ number, and the playbook says to stop hooks built on one abstract word. Open on something they own plus one number, for example 'Your three pay-in-4 plans owe $300 in January.' It has one number and a named thing."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.9s

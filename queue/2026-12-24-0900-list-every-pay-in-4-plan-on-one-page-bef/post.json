@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-24",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "List every pay-in-4 plan on one page before January",
+  "angle": "Example: 3 plans with 2 payments of $50 left is $300 due in January. Add them up and set it aside on payday.",
+  "pillar": "debt_basics",
+  "score": 74,
+  "hook_formula": 19,
+  "hook": "Your pay-in-4 plans owe ==$300== in January.",
+  "style": "checklist",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your pay-in-4 plans owe ==$300== in January.",
+      "score": 82
+    },
+    {
+      "formula": 10,
+      "text": "If you have pay-in-4 plans, list them before ==January==.",
+      "score": 72
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $50.\" Your plans add up to ==$300==.",
+      "score": 71
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you pay-in-4 plans ==stack== in January.",
+      "score": 64
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone with a ==Target order== on pay-in-4.",
+      "score": 62
+    }
+  ],
+  "caption": "Your pay-in-4 plans owe $300 in January.\nExample: 3 plans, 2 payments of $50 left on each. Each one felt like nothing. Together they're a car payment, so set it aside on payday.\nSend this to the friend who says \"it's only $50.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 67,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 versus is apples to oranges. 'one payment $50' sits against '3 plans, 2 left each $300', which is 1 payment vs 6. Change the left side to '$50 each, 6 payments' or '3 small $50 payments', and the right side to '$300 in January', so the contrast is felt and not decoded.",
+      "The hook and beat 1 state 'Your pay-in-4 plans owe $300' as a fact about the viewer. Only the example makes it true. Put 'Say 3 plans' on screen in beat 1, or use the brief's hook 'List your pay-in-4 plans before January does.' The $300 can then be the proof in beat 3. The 'Example:' label currently arrives only in beat 3.",
+      "Beat 2 (checklist) and beat 3 (receipt) show the same three items, so the middle of the reel feels repeated. Make the checklist about the action: 'Every plan', 'Payments left', 'Due date', 'Add it up'. Keep the Target/Shoes/Vet names and the $100 lines for the receipt only. Also drop the repeated 'tonight' vs 'payday'. Pick one action: 'List tonight, set $300 aside on payday' as the closing rule.",
+      "'Together, a car payment' is a vague, unverifiable comparison, and a $300 car payment is a low one. Swap it for something owned and exact, such as 'That's your whole grocery month' only if the number fits. Or cut it and use the dry line: 'Small payments. Not a small January.' Fix the on-screen text too. 'Small payments. Not small January.' is missing the 'a'.",
+      "Talkability is polite but has no stance. Add a bolder line in beat 4 or the caption, such as 'Pay-in-4 doesn't cost less. It just bills you later.' Then change the caption CTA to a 3-word comment prompt on alternate posts: 'How many plans?' The send line to the friend who says 'it's only $50' is good, so keep it. Beat 1's label 'sound familiar?' is filler, so replace it with 'January's bill'.",
+      "Stakes are modest at $300. Make the sum land harder by tying it to the paycheck: '$300 is 11% of a $2,800 paycheck' or 'a tenth of your pay'. Keep it to one number on screen."
+    ]
+  },
+  "scheduled_at": "2026-12-24T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 124",
+  "beats": [
+    {
+      "line": "Your pay-in-4 plans owe $300 in January.",
+      "text": "Your pay-in-4 plans owe ==$300== in January.",
+      "label": "sound familiar?",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one payment",
+          "value": "$50",
+          "note": "feels like nothing"
+        },
+        "right": {
+          "label": "3 plans, 2 left each",
+          "value": "$300",
+          "note": "all due in January"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Target order. Shoes. The vet. Each felt like nothing.",
+      "text": "List every plan tonight",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "One page, every plan",
+        "items": [
+          "Target order: 2 left",
+          "Shoes: 2 left",
+          "Vet bill: 2 left",
+          "Add them up"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Two $50 left on each. Together, a car payment.",
+      "text": "2 x $50, three times",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: 3 plans, paid every ==two weeks==",
+        "items": [
+          [
+            "Target: 2 x $50",
+            "[-$100]"
+          ],
+          [
+            "Shoes: 2 x $50",
+            "[-$100]"
+          ],
+          [
+            "Vet: 2 x $50",
+            "[-$100]"
+          ]
+        ],
+        "total": [
+          "Due in January",
+          "[-$300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Small payments. Not a small January. Set $300 aside.",
+      "text": "Small payments. Not small January.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$300",
+        "label": "set aside on ==payday=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Your pay-in-4 plans owe ==$300== in January.",
+  "cover_sub": "it adds up fast",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.885
+  }
+}
