@@ -1,13 +1,10 @@
-[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'text'], 5424 chars), retrying with 12000
+[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'web_search_tool_result', 'thinking', 'text'], 7301 chars), retrying with 12000
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: Ngân hàng vừa được nới trần cho vay lên 95% tiền gửi (Thông tư 50/2026/TT-NHNN, hiệu lực 1/12/2026). Lãi tiền gửi đang bị hạ, còn lãi vay thì chưa rẻ đi.
+[autopilot] tiktok topic: Vàng thế giới giảm hai tuần liền nhưng vàng miếng SJC vẫn neo quanh 136 triệu đồng/lượng. Khoảng chênh với giá thế giới quy đổi lên tới khoảng 20 triệu đồng/lượng. Đây là cơ chế giá vàng trong nước, không phải khuyến nghị mua hay bán.
 [autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
-[autopilot] tiktok script lint (try 1): ['estimated length 102s, need 60-90s (about 264-396 spoken syllables)']
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
-[autopilot] llm[tiktok-script] ok
-[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 11746 chars), retrying with 24000
+[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 11301 chars), retrying with 24000
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok voice: edge, 10 lines, 106.4s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-18/video.mp4 in 300s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-18 (106s, voice edge, check fixed)
+[autopilot] tiktok voice: edge, 10 lines, 103.4s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-19/video.mp4 in 251s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-19 (103s, voice edge, check fixed)

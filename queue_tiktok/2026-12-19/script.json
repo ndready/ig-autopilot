@@ -1,0 +1,244 @@
+{
+  "topic": "Vàng thế giới giảm hai tuần liền nhưng SJC vẫn quanh 136 triệu: khoảng chênh 20 triệu là tiền mua gì",
+  "episode": "Vàng SJC 136 triệu",
+  "beats": [
+    {
+      "say": "Vàng thế giới giảm hai tuần. Sao SJC vẫn quanh 136 triệu?",
+      "scene": {
+        "type": "hook",
+        "kicker": "Vàng trong nước",
+        "title": "Thế giới giảm, ==SJC== vẫn quanh 136 triệu?",
+        "sub": "Khoảng chênh ~20 triệu là tiền mua gì?"
+      }
+    },
+    {
+      "say": "Vàng miếng trong nước đang đắt hơn thế giới khoảng 20 triệu mỗi lượng. Vậy khoảng chênh đó mua cái gì?",
+      "scene": {
+        "type": "stat",
+        "kicker": "Câu trả lời ngắn",
+        "value": 20,
+        "display": "20",
+        "prefix": "~",
+        "unit": "triệu/lượng",
+        "label": "SJC cao hơn giá thế giới quy đổi",
+        "delta": {
+          "dir": "down",
+          "text": "Vàng thế giới giảm 2 tuần liền"
+        },
+        "source": "Docnhanh, 19/12/2026"
+      }
+    },
+    {
+      "say": "Ba mảnh ghép. Một, con số. Hai, nguyên nhân. Ba, hệ quả cho túi tiền.",
+      "scene": {
+        "type": "list",
+        "kicker": "Lộ trình",
+        "title": "3 mảnh ghép",
+        "items": [
+          {
+            "title": "Con số",
+            "sub": "Chênh bao nhiêu",
+            "cue": "con số"
+          },
+          {
+            "title": "Nguyên nhân",
+            "sub": "Vì sao chênh",
+            "cue": "nguyên nhân"
+          },
+          {
+            "title": "Hệ quả",
+            "sub": "Với túi tiền người mua",
+            "cue": "hệ quả"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Đầu ngày 19/12, vàng thế giới quy đổi chừng 115,7 triệu một lượng, chưa thuế phí. SJC bán ra 136 triệu. Thế giới giảm, trong nước gần như đứng yên.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh 1 · Con số",
+        "title": "Hai mức giá, một lượng vàng",
+        "left": {
+          "label": "Thế giới quy đổi",
+          "value": "115,7 triệu",
+          "desc": "Chưa thuế, phí",
+          "cue": "115,7 triệu"
+        },
+        "right": {
+          "label": "SJC bán ra",
+          "value": "136 triệu",
+          "desc": "Đầu ngày 19/12",
+          "tone": "bad",
+          "cue": "136 triệu"
+        },
+        "source": "Docnhanh, 19/12/2026"
+      }
+    },
+    {
+      "say": "Chênh khoảng 20 triệu, tức cao hơn khoảng 17,5%. Giá mua và giá bán còn lệch nhau khoảng 4 triệu. Tuần trước, báo còn ghi chênh trên 17 triệu.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Mảnh 1 · Con số",
+        "value": 17.5,
+        "display": "17,5",
+        "prefix": "~",
+        "unit": "%",
+        "label": "SJC cao hơn thế giới quy đổi",
+        "delta": {
+          "dir": "up",
+          "text": "Chênh mua–bán thêm ~4 triệu"
+        },
+        "note": "Số tính từ giá niêm yết đầu ngày 19/12",
+        "source": "Docnhanh 19/12; Phụ nữ & Gia đình (dẫn Thanh Niên) 12/12"
+      }
+    },
+    {
+      "say": "Mảnh hai, nguồn cung. Thanh tra Chính phủ kết luận như sau. Giai đoạn 2023–2025, Ngân hàng Nhà nước chưa cấp phép nhập khẩu vàng nguyên liệu cho doanh nghiệp làm vàng trang sức, mỹ nghệ. Thanh tra cho đây là một trong những nguyên nhân khiến chênh lệch ở mức cao.",
+      "scene": {
+        "type": "doc",
+        "kicker": "Mảnh 2 · Nguyên nhân",
+        "source": "Znews dẫn kết luận Thanh tra Chính phủ, 9/8/2026",
+        "title": "Thanh tra Chính phủ chỉ rõ lý do giá vàng trong nước cao hơn thế giới",
+        "quote": "Giai đoạn 2023–2025, NHNN ==chưa cấp phép nhập khẩu vàng nguyên liệu== cho doanh nghiệp sản xuất vàng trang sức, mỹ nghệ."
+      }
+    },
+    {
+      "say": "Nghị định 232 bỏ độc quyền sản xuất vàng miếng từ 10/10/2025. Nhưng xuất nhập khẩu vẫn cần hạn mức năm và giấy phép từng lần. Thanh tra nêu nguồn cung hạn chế, nhu cầu giữ vàng của dân vẫn cao. Đó là những yếu tố khiến giá trong nước neo cao.",
+      "scene": {
+        "type": "flow",
+        "kicker": "Mảnh 2 · Nguyên nhân",
+        "title": "Từ quy định đến giá",
+        "steps": [
+          {
+            "title": "Bỏ độc quyền sản xuất",
+            "sub": "Hiệu lực từ 10/10/2025",
+            "cue": "Nghị định 232"
+          },
+          {
+            "title": "Xuất nhập khẩu vẫn cần phép",
+            "sub": "Hạn mức năm + giấy phép từng lần",
+            "cue": "giấy phép từng lần"
+          },
+          {
+            "title": "Giá trong nước neo cao",
+            "sub": "Theo Thanh tra: cung hạn chế, cầu vẫn cao",
+            "cue": "neo cao"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh ba. Chênh 20 triệu không đến từ giá thế giới, nên thế giới giảm thì nó không tự mất. Một chuyên gia vàng nhận định: khi thế giới giảm mạnh, giá trong nước cũng giảm, nhưng thường chậm và ít hơn.",
+      "scene": {
+        "type": "stack",
+        "kicker": "Mảnh 3 · Hệ quả",
+        "title": "136 triệu gồm những gì?",
+        "parts": [
+          {
+            "label": "Vàng thế giới quy đổi",
+            "value": 115.7,
+            "display": "115,7",
+            "cue": "giá thế giới"
+          },
+          {
+            "label": "Phần chênh",
+            "value": 20.3,
+            "display": "~20,3",
+            "color": "red",
+            "cue": "20 triệu"
+          }
+        ],
+        "note": "Số tính từ giá niêm yết đầu ngày 19/12",
+        "source": "Docnhanh, 19/12/2026; ý kiến chuyên gia: CafeF dẫn Người Lao Động"
+      }
+    },
+    {
+      "say": "Giả sử mua 1 lượng giá 136 triệu, bán lại ngay giá 132 triệu thì mất 4 triệu. Đó là lớp chênh thứ hai, cộng lên trên phần chênh với thế giới.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh 3 · Hệ quả",
+        "title": "Mua rồi bán lại ngay",
+        "items": [
+          {
+            "label": "Mua vào",
+            "value": 136,
+            "display": "136 triệu",
+            "hl": true,
+            "cue": "136 triệu"
+          },
+          {
+            "label": "Bán lại ngay",
+            "value": 132,
+            "display": "132 triệu",
+            "tone": "down",
+            "cue": "132 triệu"
+          }
+        ],
+        "note": "Số minh họa"
+      }
+    },
+    {
+      "say": "Trước khi mua, hãy tự hỏi: mình trả tiền cho vàng, hay cho sự khan hiếm? Tập này không dự báo giá. Tập sau: ai được phép làm vàng miếng?",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Chốt lại",
+        "title": "Trả tiền cho vàng hay khan hiếm?",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: ai được làm vàng miếng?"
+      }
+    }
+  ],
+  "caption": "Vàng thế giới giảm hai tuần liền mà SJC vẫn quanh 136 triệu, chênh khoảng 20 triệu. Khoảng chênh này đến từ đâu? Bạn nghĩ sao, comment nhé. Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#giavang",
+    "#vangSJC",
+    "#kinhte",
+    "#taichinhcanhan",
+    "#tinkinhte",
+    "#mosexe90s"
+  ],
+  "sources": [
+    {
+      "name": "Docnhanh – Giá vàng hôm nay 19/12",
+      "url": "https://docnhanh.vn/kinh-te/gia-vang-hom-nay-ngay-19-12-moi-nhat-tintuc1060869"
+    },
+    {
+      "name": "Thể thao 247 – Giá vàng SJC 19/12",
+      "url": "https://thethao247.vn/395-gia-vang-hom-nay-19-12-2026-sjc-giu-moc-136-trieu-dong-luong-c123-d452155.html"
+    },
+    {
+      "name": "Chogia.vn (dẫn Báo Công Thương) – 19/12",
+      "url": "https://chogia.vn/gia-vang-hom-nay-19-12-2026-sjc-len-136-trieu-the-gioi-lui-ve-3638-usd-79053/"
+    },
+    {
+      "name": "Doanh nghiệp Kinh tế Xanh – 19/12",
+      "url": "https://doanhnghiepkinhtexanh.vn/gia-vang-hom-nay-19122026-sjc-lay-lai-moc-136-the-gioi-lao-doc-a57759.html"
+    },
+    {
+      "name": "Bnews – Vàng thế giới giảm tuần thứ hai liên tiếp, 19/12",
+      "url": "https://bnews.vn/gia-vang-the-gioi-giam-tuan-thu-hai-lien-tiep/467770.html"
+    },
+    {
+      "name": "Phụ nữ & Gia đình (dẫn Thanh Niên) – 12/12",
+      "url": "https://www.phunuvagiadinh.vn/doi-song-165/gia-vang-hom-nay-ngay-12122026-quay-au-bat-tang-cao-hon-the-gioi-tren-17-trieu-ong-775158"
+    },
+    {
+      "name": "Znews – Thanh tra Chính phủ chỉ rõ lý do",
+      "url": "https://znews.vn/thanh-tra-chinh-phu-chi-ro-ly-do-gia-vang-trong-nuoc-cao-hon-the-gioi-post1675926.html"
+    },
+    {
+      "name": "Báo điện tử Chính phủ – Chính thức xóa bỏ độc quyền sản xuất vàng miếng",
+      "url": "https://baochinhphu.vn/chinh-thuc-xoa-bo-co-che-nha-nuoc-doc-quyen-san-xuat-vang-mieng-102250826145041005.htm"
+    },
+    {
+      "name": "Báo điện tử Chính phủ – Quy định mới về xuất nhập khẩu vàng",
+      "url": "https://baochinhphu.vn/quy-dinh-moi-ve-xuat-nhap-khau-vang-10225082617003717.htm"
+    },
+    {
+      "name": "CafeF (dẫn Người Lao Động) – ý kiến chuyên gia, 30/3/2026",
+      "url": "https://cafef.vn/vi-sao-gia-vang-trong-nuoc-cao-hon-the-gioi-toi-30-trieu-dong-luong-188260330112543461.chn"
+    }
+  ],
+  "est_seconds": 87.2
+}
