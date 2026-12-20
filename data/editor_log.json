@@ -1,29 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Accuracy: the brief says the checklist ends on one real number, $25 x 12 = $300, but the bars visual sets $300 against $1,000 and the caption adds 'almost a third'. That's a second and third number. $300 is 30%, so 'almost a third' is also loose. Cut 'almost a third of your first $1,000' from the caption and drop the $1,000 bar, or make the visual a single count so $300 is the only number.",
-      "Accuracy/logic: the math beat says 'Skip a $25 buy once a month', but the final beat says 'Move $25 on payday'. Those are two different actions behind one $300. Pick one. Suggested line for beat 3: 'Move $25 on payday. That's $300 by next December.' Then beat 4 doesn't need to repeat it.",
-      "Structure: the checklist beat is the best idea in the reel, and the turn from it to a money fix feels abrupt. 'Behind? Not if you move $25 on payday' also contradicts beat 1, which gave permission to be behind. Rewrite the last line so it keeps the permission and adds a small step: 'Still behind? Fine. Move $25 on payday.' Then the final on-screen rule could be 'Move $25 on payday'.",
-      "Stakes and shareability: $300 is a modest number and nothing names who to send this to. Don't inflate it. Add a send line in the caption instead: 'Send this to the friend who says she's failing at money.' The closing question 'How many ticks?' is fine, but make it answerable in 3 words and tie it to the visual: 'Did you tick all three?'",
-      "Hook: 'You're allowed to be behind this year' is the strongest option. It takes the reader's side with no math and fits the 'not your fault' playbook test. Keep it, and make sure the brief's weaker 'read this' hook isn't used. To add a little boldness for replies, consider 'Behind isn't the same as failing.'"
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Cover hook: \"Your pay calendar is ==sneaky==.\" is vague, and \"sneaky\" doesn't tell a stranger who this is for or what the surprise is. Use the named scene plus the number: \"Paid every two weeks? You get ==2 extra paychecks==.\" The reader sees themselves and gets the number with no math. That is also stronger than the alternate hook \"Nobody tells you...\", which leans on the \"Nobody tells you\" formula the playbook warns about.",
-      "Accuracy: slide 2 states \"Your monthly budget counts 24 paychecks\" as fact. It's only true if the reader budgets 2 checks a month. Rewrite it as \"If you budget 2 checks a month, you're counting 24. Paid every two weeks, you get 26.\" Also soften \"bonus checks\" in the brief. Annual pay doesn't grow, so the $3,000 is only 'extra' against a 24-check budget. Add one line on the math slide: \"Same yearly pay. Just two months with 3 checks.\"",
-      "Redundancy: the $3,000 gap is shown three times (big number, math slide, table), and the table adds nothing new. Cut the table or the big-number slide. Use the freed slot for the felt problem, for example a text slide: \"Month 3 of the year, a third check lands and it just disappears into the group chat dinner.\"",
-      "The split slide hands out $1,000 each to emergency fund, card/BNPL and treats. That drifts toward advice and away from the promise of a first $1,000. Make it one action: \"Put the first extra check ($1,500) toward your $1,000 emergency fund. Keep the rest guilt-free.\" Better still, tie it to the actual two 3-check months so it's something the reader does.",
-      "Talkability and the CTA: the cover and caption say \"not bad with money\" but nothing invites a reply. End the caption with a 3-word question: \"Which months are yours?\" Keep \"Send this to the friend who's paid every two weeks\", since it's specific. Don't pair it with a second ask on the same slide. The CTA body \"Examples, not advice.\" is a disclaimer and doesn't need to take the slot of a real prompt."
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 6.5,
     "pass": false,
@@ -3463,6 +3439,30 @@
       "'myth: / math:' is the same template as post 2.",
       "The math is right (55% - 30% = 25% of $3,000 = $750), but it's too much to compute on a scroll.",
       "Make it personal: 'your friend who saves so easily' is the scene people will tag someone in."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "The math checks out ($40 x 12 = $480, /5 = $96, /40 = $12) and it's consistent across beats and caption. But the reel states it as fact about the viewer ('Your gym membership', 'You went five times'), and 'Example' only appears in the caption. Fix beat 2 line: 'Say it's $40 a month and five visits all year' is banned, so write 'Pay $40 a month, go five times all year? That's $480.' Keep the on-screen text as 'Example: $40 a month, 5 visits'.",
+      "The $40 a month never appears on screen or in the voice. A sound-off viewer sees '$480 a year' with no source. Add '$40 x 12' to the versus card, for example the left note 'a year ($40 x 12)', so the $96 can be traced.",
+      "Beat 3 breaks the 'max 2 numbers per frame' rule. The bars frame shows $480, $96, $12, 5 and 40 at once. Cut the title to 'Same card, different visits' and drop the '$480' from it. Keep only the two bar values, $96 and $12, with the visit counts as labels.",
+      "The last beat is weak. 'January you sets the price' is vague, has no visual, and gives no action. It also doesn't loop back to $96. Replace it with a dry loop-back and a rule, e.g. text 'Use it or cancel it.', line 'Go 40 times or cancel by the 1st. Either way, stop paying $96 a visit.' Show a cancel-date checklist or a flip from $96 to $12 so the final frame isn't text only.",
+      "Originality and sharing are thin. The 'gym costs $96 a visit' idea is the example straight from our own pattern bank, and every January feed has it. Give it a named-friend send CTA in the caption, e.g. 'Send this to the friend who joined on January 2nd.' Add a 3-word comment prompt such as 'How many visits?' The caption currently only repeats the hook and adds the generic follow line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "The math is correct and consistent: $40 x 12 = $480, $480 / 5 = $96, $480 / 40 = $12. But the step that makes $96 is never shown. Beat 2 ends on $480 and 5 visits, and the viewer has to divide in their head. Add a short 'divide' moment, e.g. versus right side becomes '$480 / 5 = $96', or let the count visual tick from $480 down to $96.",
+      "Beat 2 is crowded. The text 'Example: $40 a month, ==5== visits' plus the versus card shows $40, 12, $480 and 5. The playbook caps it at 2 numbers per frame. Cut the text to 'Five visits. $480.' and drop the '($40 x 12)' note, or move the $40 into the voice line only.",
+      "Beat 4 is vague and cluttered. 'Go 40 times or cancel by the 1st' is unclear (40 times before the 1st?), and the 40 target is arbitrary. The checklist is also a text list, the weakest visual here. Replace it with one rule the viewer will save: 'Monthly fee / visits = your real price.' Show it as a single line, and make the action 'Count last month's visits.'",
+      "The ending doesn't loop back dry to the hook, which the playbook says to do. Try the last line: 'January you buys it. February you pays $96 a visit.' Or 'Five visits is still $96 a visit.' Put the same line on screen so a sound-off viewer gets it.",
+      "The angle is the 100th gym-cost-per-visit post, and the hook is lifted straight from our pattern bank. Make it fresher by naming a scene ('the card you swiped on January 2nd') or the cost of staying unaware ('you've paid $480 for 5 workouts'). The $96 reads as a bit trivial. Anchor the stakes in one yearly number, $480, and keep $96 as the hook."
     ]
   }
 ]

@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-27",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Gym membership cost per visit",
+  "angle": "Example: $40 a month and 5 visits all year is $96 a visit, a January-resolution trap.",
+  "pillar": "spending_traps",
+  "score": 80,
+  "hook_formula": 14,
+  "hook": "Your gym membership costs ==$96== a visit.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Your gym membership costs ==$96== a visit.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "January you won't be ==more disciplined==.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==quit== a gym you don't use.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you what a ==skipped== gym week costs.",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"I'll go more in ==February==.\" The math disagrees.",
+      "score": 63
+    }
+  ],
+  "caption": "Your gym membership costs $96 a visit.\nExample: $40 a month and 5 visits all year is $480. Go 40 times and it drops to $12 a visit.\nSend this to the friend who joined on January 2nd. How many visits?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 7,
+    "numbers": 7,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 4,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "The math is correct and consistent: $40 x 12 = $480, $480 / 5 = $96, $480 / 40 = $12. But the step that makes $96 is never shown. Beat 2 ends on $480 and 5 visits, and the viewer has to divide in their head. Add a short 'divide' moment, e.g. versus right side becomes '$480 / 5 = $96', or let the count visual tick from $480 down to $96.",
+      "Beat 2 is crowded. The text 'Example: $40 a month, ==5== visits' plus the versus card shows $40, 12, $480 and 5. The playbook caps it at 2 numbers per frame. Cut the text to 'Five visits. $480.' and drop the '($40 x 12)' note, or move the $40 into the voice line only.",
+      "Beat 4 is vague and cluttered. 'Go 40 times or cancel by the 1st' is unclear (40 times before the 1st?), and the 40 target is arbitrary. The checklist is also a text list, the weakest visual here. Replace it with one rule the viewer will save: 'Monthly fee / visits = your real price.' Show it as a single line, and make the action 'Count last month's visits.'",
+      "The ending doesn't loop back dry to the hook, which the playbook says to do. Try the last line: 'January you buys it. February you pays $96 a visit.' Or 'Five visits is still $96 a visit.' Put the same line on screen so a sound-off viewer gets it.",
+      "The angle is the 100th gym-cost-per-visit post, and the hook is lifted straight from our pattern bank. Make it fresher by naming a scene ('the card you swiped on January 2nd') or the cost of staying unaware ('you've paid $480 for 5 workouts'). The $96 reads as a bit trivial. Anchor the stakes in one yearly number, $480, and keep $96 as the hook.",
+      "The caption has two asks: 'Send this to the friend who joined on January 2nd' and 'How many visits?'. Pick one. The send line is good and names a who. For the question, make it a 3-word answer: 'Your visit count?' Also trim the caption so it doesn't repeat the full math from the reel."
+    ]
+  },
+  "scheduled_at": "2026-12-27T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 141",
+  "beats": [
+    {
+      "line": "Your gym membership costs $96 a visit.",
+      "text": "Your gym membership costs ==$96== a visit.",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$96",
+        "label": "a ==visit== at the gym you pay for"
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay $40 a month, go five times all year? That's $480.",
+      "text": "Example: $40 a month, ==5== visits",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "you pay",
+          "value": "$480",
+          "note": "a year ($40 x 12)"
+        },
+        "right": {
+          "label": "you go",
+          "value": "5",
+          "note": "visits, all year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Go 40 times? Twelve bucks a visit.",
+      "text": "Same card, ==$12== a visit",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Same card, ==different== visits",
+        "items": [
+          [
+            "5 visits",
+            "$96"
+          ],
+          [
+            "40 visits",
+            "$12"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Go 40 times or cancel by the 1st. No more $96 visits.",
+      "text": "Use it or ==cancel== it.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before the ==1st==",
+        "items": [
+          "Count your visits",
+          "Go 40 times",
+          "Or cancel by the 1st"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your gym membership costs ==$96== a visit.",
+  "cover_sub": "if you go five times",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.843
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-27T09:45:00-05:00",
+    "status": "queued"
+  }
+}
