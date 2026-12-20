@@ -33,3 +33,16 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-20 13:12:22.090202335 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 14.8s
+[autopilot] generate: 2026-12-27-0745-gym-membership-cost-per-visit (reel, editor 6.3, hook #14 score 84, grade 1.4, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: 'All four cost about $360 a month. Two cost about $180.' only works if every item costs the same, and trips and coffee clearly don't. Make the math honest by giving each item a price on screen (takeout $120, streaming $40, trips $150, coffee $50 = $360). Then say 'keep the two you'd miss most' and use a round example, such as 'keep two, cut about half'. Or word it as 'about half'. Either way, don't promise that any two cost exactly $180.", "Caption: 'Say all four run about $360 a month.' is the banned 'Say you...' setup and repeats the hook word for word. Rewrite as: 'Cutting all four lasts until the 20th. Keep two, and about $180 a month goes to savings, roughly $2,160 a year. Which two would you keep?' Cut the duplicate first line."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the $180 only works for one pick. The receipt marks Takeout and Coffee as 'cut', so you keep streaming and trips ($180) and save $180. The comment prompt invites any two. Keep trips and takeout and you save $90, not $180. Fix: say 'Keep the two cheapest and save about $180 a month', or show the range ('$90 to $210 saved depending on your two'). Don't state $2,160 as if it applies to everyone.", "Clarity: the versus beat compares $360 spent with $180 spent, but the line and the count beat call $180 and $2,160 'saved'. That swaps spending for saving mid-reel. Fix: make the versus 'Keep all four: $0 saved' vs 'Keep two: $180 saved a month', or label the right side 'cut two: $180 back'. Say 'saved' consistently."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["The math checks out: $120+$30+$60+$60 = $270. Keeping the priciest two ($180) saves $90, and keeping the cheapest two ($90) saves $180. $90 x 12 = $1,080. But the final line, 'Even the priciest pair saves $1,080 a year', reads as if you cut the priciest pair. Rewrite: 'Keep the two priciest and you still save $1,080 a year.'", "Beat 3 to beat 4 is a chain of numbers: $270, then $90-$180, then $1,080. The range is mushy and gives a tired viewer two numbers to compare. Pick one worked case for the versus, e.g. right side 'keep takeout + dinners: $90 a month saved', and let the $1,080 be the only payoff number. Drop the range from the on-screen text."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.8s

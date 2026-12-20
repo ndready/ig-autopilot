@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-27",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Keep two of four little luxuries",
+  "angle": "Takeout, streaming, trips, coffee: pick two to keep guilt-free; the comment prompt is 'which two?'.",
+  "pillar": "guilt_free",
+  "score": 76,
+  "hook_formula": 20,
+  "hook": "You don't have to cut all ==four==.",
+  "style": "versus",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You don't have to cut all ==four==.",
+      "score": 82
+    },
+    {
+      "formula": 17,
+      "text": "Takeout, streaming, dinners, coffee. Keep ==two==.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Cutting everything isn't ==discipline==. Keep two.",
+      "score": 70
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who feels ==guilty== about takeout.",
+      "score": 66
+    },
+    {
+      "formula": 2,
+      "text": "Stop cutting all four ==little luxuries==.",
+      "score": 64
+    }
+  ],
+  "caption": "You don't have to cut all four.\nTakeout, streaming, dinners out and coffee add up to $270 a month in this example. Cutting all four rarely lasts. Keep two and you still save $90 to $180 a month, at least $1,080 a year.\nWhich two would you keep? Comment below.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out: $120+$30+$60+$60 = $270. Keeping the priciest two ($180) saves $90, and keeping the cheapest two ($90) saves $180. $90 x 12 = $1,080. But the final line, 'Even the priciest pair saves $1,080 a year', reads as if you cut the priciest pair. Rewrite: 'Keep the two priciest and you still save $1,080 a year.'",
+      "Beat 3 to beat 4 is a chain of numbers: $270, then $90-$180, then $1,080. The range is mushy and gives a tired viewer two numbers to compare. Pick one worked case for the versus, e.g. right side 'keep takeout + dinners: $90 a month saved', and let the $1,080 be the only payoff number. Drop the range from the on-screen text.",
+      "The receipt frame shows five dollar figures at once, and the playbook says at most 2 per frame. Keep the named items (takeout, streaming, group chat dinners, coffee) and cut the per-item amounts to the two that matter, or fade the total in last. Say $270 in the voiceover, not on all four rows.",
+      "The last beat ends on 'Which two?' and has no dry loop-back to the hook, which the playbook says to do. Spoken line: 'Keep two. Still save $1,080 a year. Which two?' On-screen rule: 'Keep two. Skip the guilt.' This also gives the beat one idea instead of a number plus a question.",
+      "Beat 1 has no visual, so a sound-off viewer sees only text. Show four small icons or labels (takeout, streaming, dinners, coffee) with two crossing out or ticking, so the hook is visible, not just read. Shareability is weak with no send CTA. Alternate the comment prompt with: 'Send this to the friend who says cut everything.' Also drop the unsourced 'Cutting all four rarely lasts' in the caption, or say 'cutting everything is hard to keep up'."
+    ]
+  },
+  "scheduled_at": "2026-12-27T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 142",
+  "beats": [
+    {
+      "line": "You don't have to cut all four.",
+      "text": "You don't have to cut all ==four==.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "Takeout, streaming, dinners out, coffee. $270 a month.",
+      "text": "Four treats, ==$270== a month",
+      "label": "the four",
+      "visual": {
+        "type": "receipt",
+        "title": "Four treats, ==$270== a month",
+        "items": [
+          [
+            "Takeout",
+            "[-$120]"
+          ],
+          [
+            "Streaming",
+            "[-$30]"
+          ],
+          [
+            "Group chat dinners",
+            "[-$60]"
+          ],
+          [
+            "Coffee",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "A month",
+          "[-$270]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep all four: nothing saved. Keep two: $90 to $180.",
+      "text": "Keep two: ==$90-$180== saved",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "keep all four",
+          "value": "$0",
+          "note": "saved, and still guilty"
+        },
+        "right": {
+          "label": "keep two",
+          "value": "$90-$180",
+          "note": "saved a month, your pick"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Even the priciest pair saves $1,080 a year, guilt-free. Which two?",
+      "text": "At least ==$1,080== a year",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,080",
+        "label": "saved a year, even keeping the ==priciest== two"
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "You don't have to cut all four.",
+  "cover_sub": "which two would you keep?",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.76
+  }
+}

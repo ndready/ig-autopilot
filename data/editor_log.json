@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Accuracy and clarity: the cover and caption say '2 extra paychecks' and '$3,000 a year on top', but slide 4 says 'Same yearly pay'. A tired reader can't tell whether this is free money. Fix: say it plainly once, e.g. 'It's not a raise. It's 2 months with a third check your 24-check budget never counted.' Keep 'bonus' wording out of the body, since the pay is the same.",
-      "Hook: 'Paid every two weeks? You get ==2 extra paychecks==.' is fine, but 'extra' overpromises. Try 'Paid every two weeks? Two months have ==3 paychecks==.' That names the reader and gives one number without doing any math. Or open on the feeling: 'Broke before payday? Your budget skipped ==2 paychecks==.'",
-      "Stakes: the $3,000 yearly total appears only in the caption, and slide 5 shows $1,500. Put one big number on a slide, e.g. a big_number slide '$3,000 a year your 24-check budget never counted'. Then let the 'first $1,000' payoff follow from it.",
-      "Redundancy: the checklist and the table repeat the same $1,000 / $500 split that slide 5 already shows, so three slides carry one idea. Cut the table, or turn it into a calendar-style slide showing which two months have 3 checks, and add a line on how to find them ('check your pay dates on the calendar'). That is the actually useful part.",
-      "CTA and cover sub: 'Send this to the friend who's paid every two weeks' is generic. Name the person: 'Send this to the friend who's broke on the 20th.' The cover sub '26 checks a year, not the 24 you budget' is OK, but a tension line like 'your budget is missing two' would be punchier, or drop the sub. The caption's closing question is fine, but it also repeats the hook word for word."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.1,
-    "pass": false,
-    "notes": [
-      "Cover sub: \"Your budget is missing two.\" is vague after \"Two months have 3 paychecks.\" The reader has to work out that two 3-check months means two missing checks. Use a feeling or tension line instead, e.g. \"That's two free checks you never planned for.\" Or drop the sub, as the playbook suggests for covers.",
-      "Cover hook: it carries \"two\" and \"3\" and then the sub repeats \"two\". The first-second feeling is weak because \"Paid every two weeks?\" is a plain filter. Try a version that takes the reader's side and says \"extra\" outright: \"Paid every two weeks? You get 2 extra checks a year.\" Also test the 'not your fault' option from your own list: \"You're not bad with money. Your budget skipped 2 paychecks.\"",
-      "Slide 5 math lines: \"24 checks x $1,500 [+$36,000]\" uses odd bracket notation that reads like a glitch. Write \"24 checks x $1,500 = $36,000\", \"26 checks x $1,500 = $39,000\", \"$39,000 - $36,000 = $3,000\". Slide 4's big $3,000 and slide 5 also say the same thing back to back. Cut the \"Example: two $1,500 checks.\" duplicate, or merge them so the math is the payoff.",
-      "Slide 8 title \"Your 3-check months\" claims the dates are the reader's, but they are a made-up example starting Jan 8. Retitle it \"Example: 3-check months if you start Jan 8\" or \"Find yours like this\". Then the \"Your pay dates will differ\" disclaimer on the last slide isn't the only thing protecting accuracy. I checked these dates and they are correct for a Jan 8 start.",
-      "Caption and CTA: \"Send this to the friend who's broke on the 20th.\" doesn't match the idea, which is about extra checks, not being broke on the 20th. Use \"Send this to the friend who gets paid every other Friday.\" It's also missing the account line and a 3-word comment prompt. Add \"What day do you get paid?\" and \"Follow for one money page a day.\" Don't repeat the cover line verbatim in the caption."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Cover: \"Your budget skipped ==2 paychecks==.\" can read as \"I missed paychecks\", so line one isn't instant. Try \"Paid every two weeks? Your budget is missing 2 paychecks.\" It names the reader and the gap in one beat, and it keeps the permission angle without the vague \"not bad with money\" lead-in.",
-      "Accuracy and framing: the cover sub says \"Those checks are extra\" and the hook says \"bonus\", but slide 2 says \"Not a raise.\" Pick one story. Change the cover sub to \"Paid every two weeks? Two checks never made your budget.\" The honest version is \"uncounted\", not \"extra income\".",
-      "Slide 3 shows a bare \"$3,000 a year your budget never counted\" as if it applies to everyone. It only holds for $1,500 checks. Change the label to \"extra on $1,500 checks\" or \"on a $1,500 paycheck\". Also cut or soften the \"$30,000 in 10 years\" line. It's just 3,000 x 10 and adds a second number to the one that matters, so end on the $3,000.",
-      "Slide 2 says \"Two months a year, a third check lands.\" That's right for most years but not guaranteed, and it's only shown later in the table. Add \"most years\" or \"usually\" to the slide, so it matches the \"Your pay dates will differ\" caveat on the CTA slide.",
-      "Caption and CTA: it stacks a send CTA, a comment question and a follow line, so the reader has three jobs. Keep the send line, because it names who to send it to, and drop \"What day do you get paid?\" or move it to a pinned comment. For originality, swap the \"Send this to the friend who...\" template for a save CTA tied to the table, like \"Screenshot the table, then find your two 3-check months.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "Accuracy: beat 4 says \"The payment was the cheap part.\" That's wrong. The $450 payment is the biggest line, about 62% of the $730. Change the line to \"That's $8,760 a year. The payment is just the part you see.\" Also drop the 'cheap part' hook option (formula 3) so it can't leak in.",
-      "Accuracy and framing: \"not the whole bill\" overclaims, because maintenance, tires and registration aren't counted. Keep the example as is, but in the caption add one honest caveat: \"And that's before repairs and registration.\" That also makes the $8,760 feel like a floor.",
-      "Hook: \"Your car payment is not the whole bill\" is a correct but bland lesson, and it has no number or feeling. Make it a named scene plus one number, e.g. \"You budget $450 for your car. It costs $730.\" That's an A-vs-B contrast, reads in 1 second, and takes the reader's side.",
-      "Beats 2 and 3 repeat each other. Both show $450 against $730. Merge them into one beat: bars for the three parts with $730 as the result. Then use the freed beat for a payoff that loops back to the hook. Land on $8,760 a year as the single big number. A 4-beat reel with 3 near-identical visuals will lose people by beat 3.",
-      "Usefulness and shareability: nothing to do today and no one to send it to. Add a last-beat rule like \"Budget the whole car, not the payment\" and one action in the caption: \"Add up payment + gas + insurance. That's your real number.\" Name who should get it: \"Send this to the friend who says 'it's only the payment'.\" Use that send line only if the last post didn't."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 7.4,
     "pass": false,
@@ -3463,6 +3415,54 @@
       "Beat 4 is vague and cluttered. 'Go 40 times or cancel by the 1st' is unclear (40 times before the 1st?), and the 40 target is arbitrary. The checklist is also a text list, the weakest visual here. Replace it with one rule the viewer will save: 'Monthly fee / visits = your real price.' Show it as a single line, and make the action 'Count last month's visits.'",
       "The ending doesn't loop back dry to the hook, which the playbook says to do. Try the last line: 'January you buys it. February you pays $96 a visit.' Or 'Five visits is still $96 a visit.' Put the same line on screen so a sound-off viewer gets it.",
       "The angle is the 100th gym-cost-per-visit post, and the hook is lifted straight from our pattern bank. Make it fresher by naming a scene ('the card you swiped on January 2nd') or the cost of staying unaware ('you've paid $480 for 5 workouts'). The $96 reads as a bit trivial. Anchor the stakes in one yearly number, $480, and keep $96 as the hook."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: 'All four cost about $360 a month. Two cost about $180.' only works if every item costs the same, and trips and coffee clearly don't. Make the math honest by giving each item a price on screen (takeout $120, streaming $40, trips $150, coffee $50 = $360). Then say 'keep the two you'd miss most' and use a round example, such as 'keep two, cut about half'. Or word it as 'about half'. Either way, don't promise that any two cost exactly $180.",
+      "Caption: 'Say all four run about $360 a month.' is the banned 'Say you...' setup and repeats the hook word for word. Rewrite as: 'Cutting all four lasts until the 20th. Keep two, and about $180 a month goes to savings, roughly $2,160 a year. Which two would you keep?' Cut the duplicate first line.",
+      "Beat 1 has `visual: null`, so the hook beat is plain text. Playbook says every beat needs something to see. Show the four items as a receipt or a 2x2 grid, with two of them ticking green at the word 'two'. A sound-off viewer then gets the idea in one second.",
+      "Beat 2 note 'broke by the 20th' is a made-up scene that the $360 figure doesn't support, and 'future you's' in beat 3 is a little cutesy. Swap the note for something concrete such as 'every Target run guilty' on the left and 'two treats, no guilt' on the right. In beat 3 write 'That's $2,160 a year in savings.' Plain words, calm older sibling.",
+      "Shareability is weak. The only CTA is the comment prompt, and 'Which two?' is a good 3-word comment hook. Still, add a named send line in the caption, such as 'Send to the friend who cuts everything in January.' Also end on a dry loop-back to the hook, e.g. 'Two stay. $2,160 still gets saved.', instead of the generic 'Keep two. No guilt.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: the $180 only works for one pick. The receipt marks Takeout and Coffee as 'cut', so you keep streaming and trips ($180) and save $180. The comment prompt invites any two. Keep trips and takeout and you save $90, not $180. Fix: say 'Keep the two cheapest and save about $180 a month', or show the range ('$90 to $210 saved depending on your two'). Don't state $2,160 as if it applies to everyone.",
+      "Clarity: the versus beat compares $360 spent with $180 spent, but the line and the count beat call $180 and $2,160 'saved'. That swaps spending for saving mid-reel. Fix: make the versus 'Keep all four: $0 saved' vs 'Keep two: $180 saved a month', or label the right side 'cut two: $180 back'. Say 'saved' consistently.",
+      "Tension: the receipt marks takeout and coffee as 'cut' while the hook says 'Keep two' and the audience feels guilty about takeout. Showing a verdict on two items answers the 'which two?' question before anyone comments, and it cuts the very item the guilt is about. Fix: mark nothing, or tick the two cheapest (streaming and coffee) and say 'example' in the label. That leaves the real pick to the viewer.",
+      "Hook: the four-noun list is scannable, but it names no feeling, and the playbook says feeling first. Try 'You don't have to cut all four.' as the line. Keep the list on screen as the visual with 'Keep ==two==' as the payoff. A stronger on-screen option is 'Cutting everything lasts till the 20th.' That gives the contradiction and a dry tone in under 10 words.",
+      "Realism and caption: 'Trips $150 a month' is an odd figure, because trips are lumpy and most people don't budget them monthly. Make it 'Weekend trips' with a smaller number, or swap it for 'Group chat dinners'. The caption claim 'lasts until the 20th' is an unsourced fact. Soften it to 'Cutting all four rarely lasts'. The caption also stacks two CTAs (which two? and send to a friend). Pick one, ideally the comment prompt, and save the friend send for the next post."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "The math checks out: $120+$30+$60+$60 = $270. Keeping the priciest two ($180) saves $90, and keeping the cheapest two ($90) saves $180. $90 x 12 = $1,080. But the final line, 'Even the priciest pair saves $1,080 a year', reads as if you cut the priciest pair. Rewrite: 'Keep the two priciest and you still save $1,080 a year.'",
+      "Beat 3 to beat 4 is a chain of numbers: $270, then $90-$180, then $1,080. The range is mushy and gives a tired viewer two numbers to compare. Pick one worked case for the versus, e.g. right side 'keep takeout + dinners: $90 a month saved', and let the $1,080 be the only payoff number. Drop the range from the on-screen text.",
+      "The receipt frame shows five dollar figures at once, and the playbook says at most 2 per frame. Keep the named items (takeout, streaming, group chat dinners, coffee) and cut the per-item amounts to the two that matter, or fade the total in last. Say $270 in the voiceover, not on all four rows.",
+      "The last beat ends on 'Which two?' and has no dry loop-back to the hook, which the playbook says to do. Spoken line: 'Keep two. Still save $1,080 a year. Which two?' On-screen rule: 'Keep two. Skip the guilt.' This also gives the beat one idea instead of a number plus a question.",
+      "Beat 1 has no visual, so a sound-off viewer sees only text. Show four small icons or labels (takeout, streaming, dinners, coffee) with two crossing out or ticking, so the hook is visible, not just read. Shareability is weak with no send CTA. Alternate the comment prompt with: 'Send this to the friend who says cut everything.' Also drop the unsourced 'Cutting all four rarely lasts' in the caption, or say 'cutting everything is hard to keep up'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy/specificity: the math can't be checked on screen. $270 total and $90 saved only work if takeout + dinners = $180 and streaming + coffee = $90, but no item has a price. Put prices on the receipt (e.g. Takeout $110, Group chat dinners $70, Streaming $20, Coffee $70). Then the cut total, $90, is visible, and $90 x 12 = $1,080 follows.",
+      "Brief mismatch: the brief says the comment prompt is 'which two?', but neither the voiceover, the on-screen text nor the caption asks it. The final beat only has a send CTA. Add 'Which two would you keep?' to the caption and the last line. Make the on-screen prompt 'Which two?'.",
+      "CTA load: the last voice line packs the rule, a $1,080 stat and a send CTA ('Send this to the friend who says cut everything') into about 16 words. Split it: 'Keep two. Skip the guilt.' on screen with the loop-back, and put the send line in the caption only. Playbook: a send CTA at most every other post, so use 'which two?' as the reel CTA.",
+      "Hook: 'Takeout, streaming, dinners, coffee. Keep two.' is a list, not a feeling. Playbook and copywriting say feeling first. Try 'You don't have to cut all four.' (formula 20) as the spoken hook, and keep the four-item receipt as the first visual. Also, 'dinners' alone is vague. 'Group chat dinners' is the better noun, so say it aloud.",
+      "Visuals: beats 2 and 4 are both big-number 'count' cards, so the middle is flat. Make beat 2 a receipt total with the four priced lines adding to $270. Keep beat 3 as the versus. Beat 4 can be the $1,080 count, or a dry loop-back like 'Four treats. Two stay. Zero guilt.' The 'skip, cut' item format is inconsistent, so check that the renderer handles it."
     ]
   }
 ]
