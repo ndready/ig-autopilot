@@ -84,7 +84,7 @@
     ]
   },
   "scheduled_at": "2026-12-20T12:00:00-05:00",
-  "status": "queued",
+  "status": "published",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -179,5 +179,11 @@
     "scheduled_at": "2026-12-20T14:00:00-05:00",
     "status": "queued"
   },
-  "regen_tries": 2
+  "regen_tries": 2,
+  "published": {
+    "id": "18021248201971931",
+    "permalink": "https://www.instagram.com/reel/DhLZexlBFYQ/",
+    "trial": false,
+    "at": "2026-12-20T12:05:34.697184-05:00"
+  }
 }
