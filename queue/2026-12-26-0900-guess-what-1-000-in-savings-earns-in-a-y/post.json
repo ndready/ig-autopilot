@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-26",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Guess what $1,000 in savings earns in a year",
+  "angle": "At the 0.39% national average (FDIC, Nov 2026) $1,000 earns about $4, so check your rate once a year; no product names, no investing talk.",
+  "pillar": "first_1000",
+  "score": 71,
+  "hook_formula": 14,
+  "hook": "Be honest. You've never checked what your ==$1,000== earns.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Be honest. You've never checked what your ==$1,000== earns.",
+      "score": 78
+    },
+    {
+      "formula": 23,
+      "text": "Your $1,000 savings earns less than a ==coffee==.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Your savings account is being ==very quiet==.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Your savings account isn't ==broken==. It's just slow.",
+      "score": 63
+    },
+    {
+      "formula": 12,
+      "text": "\"It's safe there.\" Sure. It also earns ==$4==.",
+      "score": 60
+    }
+  ],
+  "caption": "Be honest. You've never checked what your $1,000 earns.\nAt the 0.39% national average (FDIC, Nov 2026), $1,000 earns about $4 a year. That's roughly 8 cents a week. Check your rate once a year.\nWhat's your rate?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 93,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 4,
+      "stakes": 4,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 2 versus is not a real versus. '$4 a year' next to '8¢ a week' is the same number twice, and the 8¢ line is extra math. Cut the week side and show $4 against something the viewer can feel, for example '$4 a year' vs '1 coffee', so the quiz answer lands as a gut punch.",
+      "Beat 3 count visual: '$1,000 -> $1,004' is flat and the screen has nothing to climb. Show the balance ticking from $1,000 to $1,004 with a dry label like 'after a whole year'. The payoff then becomes funny instead of just correct.",
+      "Beat 3 voiceover has three ideas: 'Check your rate once a year. Four dollars isn't a plan. Your $1,000 is working. Barely.' Pick one. Suggested: 'Check your rate once a year. Your $1,000 is working. Barely.' Drop 'Four dollars isn't a plan'.",
+      "The action is too vague to do today. Change 'Check your rate once a year' to something concrete such as 'Open your savings account. Find the rate. Put a reminder in January.' Also add a short caveat on screen or in the caption: '0.39% is the national average, yours may differ.' That keeps the claim accurate without sliding into product talk or advice.",
+      "Hook: 'Be honest. You've never checked...' assumes and slightly scolds, and the brief's tone is take-the-reader's-side. Test 'Your $1,000 savings earns less than a coffee.' (formula 23, 74). It has one number, a thing they own, and a clear contradiction, and it needs no 'Be honest' warm-up. Whichever you keep, the final beat should loop back to it, for example 'Yes, the coffee wins.'",
+      "Shareability is weak: no one is named. Replace the caption's 'What's your rate?' with a send line like 'Send this to the friend who says their savings are \"safe\".' Use that or the rate question, not both. Many people don't know their rate, so the comment question may get silence."
+    ]
+  },
+  "scheduled_at": "2026-12-26T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 136",
+  "beats": [
+    {
+      "line": "Be honest. You've never checked what your $1,000 earns.",
+      "text": "Be honest. You've never checked what your ==$1,000== earns.",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$1,000 in savings earns ==?== a year",
+        "options": [
+          "$4",
+          "$40",
+          "$400"
+        ],
+        "answer": "$4"
+      },
+      "cta": false
+    },
+    {
+      "line": "At 0.39 percent, that's four dollars a year. Eight cents a week.",
+      "text": "Just ==$4== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "a year",
+          "value": "$4",
+          "note": "$1,000 x 0.39% = $3.90"
+        },
+        "right": {
+          "label": "a week",
+          "value": "8¢",
+          "note": "$4 ÷ 52 weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Check your rate once a year. Four dollars isn't a plan. Your $1,000 is working. Barely.",
+      "text": "Check your ==rate== once a year",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,004",
+        "label": "your ==$1,000== after one year"
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Your $1,000 earns what?",
+  "cover_sub": "most people guess wrong",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.809
+  }
+}
