@@ -80,3 +80,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 3 lines, 13.8s
+[autopilot] generate: 2026-12-26-0900-guess-what-1-000-in-savings-earns-in-a-y (reel, editor 6.2, hook #14 score 78, grade 0.8, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-26 gate failed (3): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.', 'Reading level is grade 7.1; rewrite in shorter sentences and plainer words (grade 6 or lower).', 'Slides [7, 8] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Cover: 'Gifts are not why January hurts. Timing is.' breaks the contractions rule and leans on one abstract word ('Timing'), which the playbook says holds poorly. Write 'Gifts aren't why January hurts.' and put a thing the reader owns on the cover: 'Your December gifts can cost $17 a week.' The sub can then say 'Not $879 on the card in January.'", "Weekly vs monthly: the audience is paid monthly, and the playbook says to match the math to the paycheck. Yet the plan says 'Move $17 a week' and also 'Start on your first January payday.' Make the monthly transfer the main action: '$73 on payday' (that's $879 / 12). Keep $17 a week only as the small-feeling number. Change the checklist item 'Move $17 a week' to 'Set a $73 transfer for each payday'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.1 (best 6.7) -> rewrite: ["Pick one cadence. The cover says '$17 a week', but the checklist, versus and table all lead with '$73 each payday'. Your reader is paid monthly and will never make a $17 transfer. Make the cover and caption '$73 a payday', or say on screen 'that's $17 a week, paid monthly as $73'. Otherwise the reader carries three numbers ($879, $73, $17) and has to work out how they connect.", "Cover hook 'Your December gifts can cost $17 a week.' leads with the number, and 'can cost' is soft. The playbook wants the feeling first. Try 'January you is still paying for December.' with the sub 'Pay for gifts at $73 a payday instead.' Or keep the scene and tighten it: 'Your Target run can be $73 a payday.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.4 (best 6.7) -> rewrite: ["Cover hook 'Gifts are ==not== why January hurts.' is contradicted by slide 2 ('December bills land in January... the Target run'). Gifts are the cause here; the timing is the real problem. Use the stronger, consistent hook 'January you is still paying for ==December==.' or 'Gifts aren't the problem. The ==timing== is.'", "The brief's angle was $17 a week and the draft switched to $73 a payday. That fits a monthly-paid audience, but slide 5 then says 'Paid weekly, that's about $17. Paid monthly, it's $73.' and puts two payday numbers on one slide. Cut the $17 line, or say 'paid monthly' once on screen and keep only $73 (about $879 / 12 = $73.25)."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

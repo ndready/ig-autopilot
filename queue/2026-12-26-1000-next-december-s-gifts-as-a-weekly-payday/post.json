@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-26",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Next December's gifts as a weekly payday transfer",
+  "angle": "Example: $879 average planned gift spend / 52 weeks is about $17 a week, set up on the first January payday so gifts never hit the card.",
+  "pillar": "paycheck_math",
+  "score": 75,
+  "hook_formula": 22,
+  "hook": "Gifts are not why January hurts. ==Timing== is.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Gifts are not why January hurts. ==Timing== is.",
+      "score": 88
+    },
+    {
+      "formula": "Quiet truth (brand, feeling-first)",
+      "text": "January you is still paying for ==December==.",
+      "score": 80
+    },
+    {
+      "formula": "#13 Before And After",
+      "text": "Next December's gifts cost ==$17== a week.",
+      "score": 76
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "If December wrecks your card, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "#20 Permission (feeling-first)",
+      "text": "You're allowed to ==plan== your gift money.",
+      "score": 70
+    }
+  ],
+  "caption": "Gifts are not why January hurts. Timing is.\nExample: $879 of gifts split over 52 weeks is about $17 a week. Start on the first January payday and gifts never touch the card.\nSend this to the friend still paying off last December.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.7,
+    "hook_words": 8,
+    "numbers": 18,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Cover: 'Gifts are not why January hurts. Timing is.' breaks the contractions rule and leans on one abstract word ('Timing'), which the playbook says holds poorly. Write 'Gifts aren't why January hurts.' and put a thing the reader owns on the cover: 'Your December gifts can cost $17 a week.' The sub can then say 'Not $879 on the card in January.'",
+      "Weekly vs monthly: the audience is paid monthly, and the playbook says to match the math to the paycheck. Yet the plan says 'Move $17 a week' and also 'Start on your first January payday.' Make the monthly transfer the main action: '$73 on payday' (that's $879 / 12). Keep $17 a week only as the small-feeling number. Change the checklist item 'Move $17 a week' to 'Set a $73 transfer for each payday'.",
+      "Redundancy: $879 appears on the big, versus, split, math and table slides, and the table repeats the math slide. Cut the table, or turn it into the one 'screenshot this' slide and delete the 'the math' step. Slide 2 ('It's the timing, not the gifts') also just restates the cover. Replace it with a felt scene: 'The Target run, the shipping fees, the group chat gift. All on one card in one month.'",
+      "Versus slide compares apples to oranges: '$879 on the card' (a yearly total) against '$17 a week'. Make both sides the same span, for example '$879 in January' vs '$879 across 52 paydays'. The $17 then reads as the same money, not a smaller amount. 'Small enough to forget' is a nice dry line, so keep it.",
+      "Overclaims and small slips: 'gifts never touch the card' in the caption is a guarantee. Use 'gifts don't have to touch the card.' The checklist title 'Do this once' sits above a recurring transfer, so say 'Set this up once.' Also make clear $879 is a sample budget, not an average. The brief calls it an 'average,' but the slides say only 'Example,' which is the safer wording, so keep it that way."
+    ]
+  },
+  "scheduled_at": "2026-12-26T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 137",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Gifts are not why January hurts. ==Timing== is.",
+      "sub": "Next year, they cost $17 a week.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "It's the ==timing==, not the gifts.",
+      "body": "Everything lands in one month, on one card. Then January sends the bill."
+    },
+    {
+      "template": "big",
+      "number": "$879",
+      "title": "Example: a year of gifts, all due in December."
+    },
+    {
+      "template": "versus",
+      "title": "Same gifts, different timing",
+      "left": {
+        "label": "on the card",
+        "value": "$879",
+        "note": "one big bill in January"
+      },
+      "right": {
+        "label": "a week",
+        "value": "$17",
+        "note": "small enough to forget"
+      }
+    },
+    {
+      "template": "split",
+      "title": "Example: your ==$879== gift list",
+      "items": [
+        [
+          "Family",
+          "$400"
+        ],
+        [
+          "Friends",
+          "$200"
+        ],
+        [
+          "Partner",
+          "$179"
+        ],
+        [
+          "Work and teachers",
+          "$100"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "Cut the year into 52 weeks",
+      "math": [
+        "Gifts for the year [-$879]",
+        "Divide by 52 weeks",
+        "= about $17 a week"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this once",
+      "items": [
+        "Add up last year's gifts",
+        "Open an account called December",
+        "Start on your first January payday",
+        "Move $17 a week"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "December plan (example)",
+      "rows": [
+        [
+          "Gifts, one year",
+          "[-$879]"
+        ],
+        [
+          "A week, about",
+          "[-$17]"
+        ],
+        [
+          "A month, about",
+          "[-$73]"
+        ]
+      ],
+      "total": [
+        "On the card",
+        "$0"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend still paying off last December.",
+      "body": "Start on your first January payday. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits in a notebook style. It shows an example of $879 in yearly gifts split into about $17 a week, or $73 a month. It includes a gift list split, a short checklist and a table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-26T12:00:00-05:00",
+    "status": "queued"
+  }
+}
