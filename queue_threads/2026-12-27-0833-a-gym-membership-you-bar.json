@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "time": "08:33",
+  "scheduled_at": "2026-12-27T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "a gym membership you barely use is a $480 a year donation.\n\nkeep it or cancel it?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "\"$96 a visit\" only works if the reader knows it's $40 a month and five visits. The post never says $40 a month, so they can't check it. Show the yearly total instead.",
+      "The yearly total is the bigger number: about $480 a year for a few visits.",
+      "This is the pattern-bank example almost word for word. Give it a bolder frame, like calling it a donation."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-0833-a-gym-membership-you-bar.jpg",
+  "card": "Gym membership, 5 visits a year: ==$96== a visit"
+}

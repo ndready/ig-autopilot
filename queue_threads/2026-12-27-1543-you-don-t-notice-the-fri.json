@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "time": "15:43",
+  "scheduled_at": "2026-12-27T15:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "you don't notice the friday delivery fee anymore. that's the problem.\n\nit's $416 a year. keep it if you love it, just choose it.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "\"the friday delivery fee receipt:\" opens like a label and then runs a worked example. Threads says no worked examples.",
+      "\"$8 x 52 fridays = $416\" is correct but it's the exact math the playbook says to cut. Say '$416 a year' once.",
+      "Open on the feeling: you stopped noticing the fee. That's the relatable part."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-1543-you-don-t-notice-the-fri.jpg",
+  "card": "Friday fee [-$8] x 52 Fridays = ==[-$416]=="
+}

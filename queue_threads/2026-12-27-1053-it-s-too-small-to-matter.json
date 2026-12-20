@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "time": "10:53",
+  "scheduled_at": "2026-12-27T10:53:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'it's too small to matter' is how the first thousand never happens.\n\n$20 a week gets you there by next december.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.4,
+    "pass": false,
+    "notes": [
+      "The math is correct: $20 x 52 = $1,040.",
+      "The quote-then-flip is a good opener. The ending \"first thousand, done.\" is a flat statement.",
+      "There's no side-taking. Say that 'too small to matter' is how the first thousand never happens."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-1053-it-s-too-small-to-matter.jpg",
+  "card": "==$20== a week isn't small: [+$1,040] a year"
+}

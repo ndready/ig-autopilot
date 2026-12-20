@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "time": "09:37",
+  "scheduled_at": "2026-12-27T09:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a guilty new year's eve costs more than a planned one.\n\nwhich are you this year?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "planned it",
+    "winging it"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "\"a planned $60 new year's eve\" makes the reader do the comparing. Name the feeling: a guilty night costs more.",
+      "\"which are you this year?\" doesn't match the options. \"planned it\" and \"winging it\" answer a different question.",
+      "$60 is too small to feel. Drop the number and take the stance."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-0937-a-guilty-new-year-s-eve.jpg",
+  "card": "A ==planned== $60 night beats a guilty $60 night"
+}
