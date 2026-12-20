@@ -177,7 +177,12 @@
   "story": {
     "file": "story.jpg",
     "scheduled_at": "2026-12-20T14:00:00-05:00",
-    "status": "queued"
+    "status": "published",
+    "published": {
+      "id": "17961676701259030",
+      "permalink": "https://www.instagram.com/stories/onepage.habits/4056508249628477023",
+      "at": "2026-12-20T14:05:05.459032-05:00"
+    }
   },
   "regen_tries": 2,
   "published": {
@@ -188,7 +193,12 @@
   },
   "facebook": {
     "attempts": 1,
-    "status": "error",
-    "error": "1042398508230737: Unsupported get request. Object with ID '1042398508230737' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100)"
+    "status": "published",
+    "error": "1042398508230737: Unsupported get request. Object with ID '1042398508230737' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api (code 100)",
+    "published": {
+      "id": "2104755796889980",
+      "permalink": "https://www.facebook.com/reel/2104755796889980/",
+      "at": "2026-12-20T14:05:17.422259-05:00"
+    }
   }
 }
