@@ -1,38 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Audience check: the niche reader is paid monthly, but the reel's whole math assumes biweekly pay (26 paydays = $650). Monthly readers get $300, and that only appears in the caption. Either open beat 3 with 'Paid monthly? $25 x 12 = $300', or switch the example to a monthly-friendly one such as '$50 on payday x 12 = $600'. Then the on-screen number fits most viewers.",
-      "Beat 1 has no visual, just text, and beat 4 repeats text. Add a visual to beat 1, such as a calendar flipping to Jan 1 with a tired face or a '0% willpower' bar. Make beat 4 a growth or count visual (a $25 stack climbing to $650) so a sound-off viewer sees the payoff. Right now only 2 of 4 beats show anything, and they're both the middle beats.",
-      "Beat 4 line 'Set it in December. January you can stay tired. Next December: $650.' doesn't loop back to the hook. Rewrite it as 'January you stays exactly as tired. The money still moves.' End on-screen text with the one action, 'Set the $25 transfer today', instead of repeating '$650'.",
-      "Stakes are modest: $650 is the only number and it takes a full year to reach. Add a felt anchor in one line, for example '$650 is a real emergency fund start' or 'That's 65% of your first $1,000'. This ties the post to the account's promise without adding a second math chain.",
-      "The versus beat 'Jan 1 plan: $0 moved' is a slightly odd comparison because a plan that hasn't started hasn't moved anything. Make it 'Willpower in January: $0' vs 'Autopay in December: $25', or use 'Resolution' vs 'Autopay', so the contrast reads in one second."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Line 1 is strong: it names the january-you feeling and takes the reader's side. Keep it.",
-      "'set it up now' doesn't say what to set up. Name the thing: 'automate $25 on payday while you're still you.'",
-      "There's no number, so the stakes are invisible. One small $ figure makes it concrete.",
-      "Closing line is soft. End on a stance the reader can argue with."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "The 'nobody budgets the ___' frame is good, but the blank has no scene. Name the usual suspects (insurance, gifts, the vet) so people have something to answer.",
-      "'what got you?' is vague. Ask something answerable in 3 words.",
-      "No number, so nothing is at stake. That's fine for a question, but the question must be easy to answer in a reply."
-    ]
-  },
-  {
     "kind": "threads",
     "overall": 5.8,
     "pass": false,
@@ -3463,6 +3430,42 @@
       "Hook/scroll_stop: the opener leads with the object and the number, not a feeling or a scene. Try a named scene plus one number: 'Car insurance hits every December. Same $600.' Or 'The December bill that isn't a surprise.' Drop the highlight on $600 and put it on 'December'. A tired thumb should get it with no math.",
       "Beat 3 and the receipt: the receipt lists Prime in Mar and a domain in Aug, but the jar is only for insurance. That dilutes the one idea. Use items that cost real money and match what people own: 'Car insurance $600 / Dec', 'Amazon Prime $139 / Mar', 'Annual phone plan fee / Aug'. Keep the total as a dollar figure ('$1,000+ a year, all dated'), or cut to a single item. Also, 'Seen coming / all year' is a vague total line.",
       "Structure and CTA: the beat 4 voice line packs the rule and the send CTA together ('Same bill, no surprise. Send this to...'). Make the final beat the dry loop-back to the hook: 'December still comes. The $12 is already there.' Then put the send line in the caption only. The friend named ('dreads renewals') is good. Also beat 3's on-screen text 'The jar fills itself' is a claim, not a number. A jar only fills if they transfer money. Use 'Set the $12 transfer' so there's one action."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Beats 1 and 4 have visual: null, so half the reel is text on paper. The playbook says every beat needs something to see. For beat 1, use a versus: 'Raise' on one side, a receipt with 'Friday takeout' and 'Target run' on the other. For beat 4, reuse the $1,040 as a count-up or a jar filling toward $1,000.",
+      "Hook 'Your next raise is not ==lunch== money.' leans on one abstract highlighted word and tells the reader off a little. Nobody thinks of their raise as 'lunch money'. Try a named scene: 'Your raise is already ==takeout== by March.' Or take the reader's side: 'Your raise shouldn't vanish into ==Fridays==.' Keep it 10 words or fewer with no math.",
+      "Accuracy: $1 x 40 x 52 = $2,080 is right, but you save half of a pre-tax number. After tax the raise is smaller, so '$1,040 saved' overstates it. Either say 'about $1,040 before tax' on the split and closing beats, or write 'half of every raise check' and drop the 'saved' claim. The beat 3 title '$2,080 raise' should also say 'before tax'.",
+      "Stakes: a $1 raise feels small, and the reader may think 'mine is bigger' or 'I'm not getting one'. The payoff is good, though: $1,040 is basically the account promise of a first $1,000. Say so in beat 4: 'That's most of your first $1,000.' Then the one number carries the weight.",
+      "Beat 2 text 'A ==$1== raise adds up' is vague filler, and the voiceover already says the math. Make it the contrast: '$1 more an hour = $2,080'. Keep it to 2 numbers and show it counting up. Beat 4 repeats the $1,040 and the 'job' line, so tighten it to the dry loop-back: 'Give it a job. Or lunch gets it.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: the math is right ($1 x 40 x 52 = $2,080, half = $1,040). But you can't save half of a pre-tax figure. Beat 4 says 'your first $1,000', and the real amount that lands in the account is lower. Fix the beat 4 label to 'about $1,040 before tax, a bit less in your account', or drop 'your first $1,000' and say 'a big start on your first $1,000'. Don't imply the full $1,040 will be sitting there.",
+      "Hook: 'Your $1 raise shouldn't vanish into Fridays.' is the right pick. It opens on a feeling and a named scene with one number. Keep it and drop the brief's 'Half your next $1 raise is $1,040 a year', which makes the viewer do math. Also cut the alternative 'already takeout by March'. It states an invented fact and can't be backed up.",
+      "Usefulness: the reel never says what to DO today. 'Give it a job' is a vibe. Change the last beat text to a concrete action, such as 'Set the transfer before the first raised paycheck'. The caption can then end on 'Set it up before January 15th', or whichever payday fits.",
+      "Stakes and relevance: your audience is paid monthly and salaried, and '$1 an hour' is small and hourly. Add one line in beat 2 or 3: '$2,080 a year is $173 a month.' Then the viewer can picture a monthly transfer of about $85. Or lead with 'a $3,000 a month job and a 3% raise'. Keep only one headline number on screen per beat.",
+      "Visual and number load: beats 2 and 4 are both 'count' cards, and $2,080, $1,040 and $1,000 all crowd into the last three beats. In beat 4, swap the count for a growth or checklist visual, or a receipt showing 'Savings +$1,040 / Friday takeout $0'. Drop the second '$1,000' so only $1,040 is on screen. Beat 3's split is strong because it SHOWS the permission, so keep it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Beat 2 shows three numbers in one frame: '$1', '$2,080' and '$173 a month'. The playbook allows 2 at most. Cut '$173' from the on-screen label ('a year from ==$1== more an hour') and leave the monthly figure in the caption.",
+      "Beat 3 is the real payoff, but the on-screen math is before tax while the transfer happens from the after-tax paycheck. Either say 'about half, after tax' in the voice line, or show '$1,040 before tax' once and drop the repeated 'before tax' from beats 3 and 4. As written, 'Save half on payday' implies the exact $1,040 will move, and it won't.",
+      "Hook 'shouldn't vanish into Fridays' leans a little scolding for a calm older sibling who never shames. Try 'Your next raise will disappear into Fridays.' It states the reader's fear as fact, so it's bolder and easier to reply 'this is me' to. Keep the Friday takeout vs Target run versus visual.",
+      "Stakes are modest. A '$1 raise' feels small, and the number only lands in beat 2. Consider making the visual in beat 1 hint at the yearly payoff, such as '+$1 an hour = a year of Fridays', or call the result 'your first $1,000' (the account promise) in the final beat. Say $1,040 as the one number, not a chain.",
+      "Beat 4 on-screen text 'Set it up before the raised paycheck' is an instruction, not a rule to remember. Make it 'Give the raise a job first.' Make the voice loop dry: 'Fridays stay delicious. The $1,040 still gets paid.' is good, so keep it. Cut the checklist to 2 or 3 short items."
     ]
   }
 ]

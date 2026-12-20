@@ -89,3 +89,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 15.8s
+[autopilot] generate: 2026-12-27-1830-annual-bills-are-monthly-bills-in-disgui (reel, editor 6, hook #Contrarian Flip score 80, grade 3.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-27 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beats 1 and 4 have visual: null, so half the reel is text on paper. The playbook says every beat needs something to see. For beat 1, use a versus: 'Raise' on one side, a receipt with 'Friday takeout' and 'Target run' on the other. For beat 4, reuse the $1,040 as a count-up or a jar filling toward $1,000.", "Hook 'Your next raise is not ==lunch== money.' leans on one abstract highlighted word and tells the reader off a little. Nobody thinks of their raise as 'lunch money'. Try a named scene: 'Your raise is already ==takeout== by March.' Or take the reader's side: 'Your raise shouldn't vanish into ==Fridays==.' Keep it 10 words or fewer with no math."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the math is right ($1 x 40 x 52 = $2,080, half = $1,040). But you can't save half of a pre-tax figure. Beat 4 says 'your first $1,000', and the real amount that lands in the account is lower. Fix the beat 4 label to 'about $1,040 before tax, a bit less in your account', or drop 'your first $1,000' and say 'a big start on your first $1,000'. Don't imply the full $1,040 will be sitting there.", "Hook: 'Your $1 raise shouldn't vanish into Fridays.' is the right pick. It opens on a feeling and a named scene with one number. Keep it and drop the brief's 'Half your next $1 raise is $1,040 a year', which makes the viewer do math. Also cut the alternative 'already takeout by March'. It states an invented fact and can't be backed up."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 2 shows three numbers in one frame: '$1', '$2,080' and '$173 a month'. The playbook allows 2 at most. Cut '$173' from the on-screen label ('a year from ==$1== more an hour') and leave the monthly figure in the caption.", "Beat 3 is the real payoff, but the on-screen math is before tax while the transfer happens from the after-tax paycheck. Either say 'about half, after tax' in the voice line, or show '$1,040 before tax' once and drop the repeated 'before tax' from beats 3 and 4. As written, 'Save half on payday' implies the exact $1,040 will move, and it won't."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 16.1s

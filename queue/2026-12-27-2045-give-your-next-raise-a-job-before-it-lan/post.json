@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-27",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Give your next raise a job before it lands",
+  "angle": "Example: a $1 an hour raise at 40 hours a week is $2,080 a year before tax; half saved is $1,040.",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": "Negative Command",
+  "hook": "Your $1 raise shouldn't vanish into ==Fridays==.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": "Negative Command",
+      "text": "Your $1 raise shouldn't vanish into ==Fridays==.",
+      "score": 82
+    },
+    {
+      "formula": "Permission",
+      "text": "Half your next raise can be ==guilt-free==.",
+      "score": 77
+    },
+    {
+      "formula": "Deadline",
+      "text": "Do this before your first ==raised== paycheck.",
+      "score": 72
+    },
+    {
+      "formula": "Contrarian Flip",
+      "text": "A small raise isn't ==small== over a year.",
+      "score": 68
+    },
+    {
+      "formula": "The Callout",
+      "text": "This is for everyone who just got a ==raise==.",
+      "score": 64
+    }
+  ],
+  "caption": "Your $1 raise shouldn't vanish into Fridays.\nExample: $1 more an hour at 40 hours a week is $2,080 a year before tax, about $173 a month. Half is about $1,040 a year, a bit less in your account after tax. Set the transfer up before your first raised paycheck.\nSpend half of every raise. Yes, really.\nSend this to the friend who just got a raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 2 shows three numbers in one frame: '$1', '$2,080' and '$173 a month'. The playbook allows 2 at most. Cut '$173' from the on-screen label ('a year from ==$1== more an hour') and leave the monthly figure in the caption.",
+      "Beat 3 is the real payoff, but the on-screen math is before tax while the transfer happens from the after-tax paycheck. Either say 'about half, after tax' in the voice line, or show '$1,040 before tax' once and drop the repeated 'before tax' from beats 3 and 4. As written, 'Save half on payday' implies the exact $1,040 will move, and it won't.",
+      "Hook 'shouldn't vanish into Fridays' leans a little scolding for a calm older sibling who never shames. Try 'Your next raise will disappear into Fridays.' It states the reader's fear as fact, so it's bolder and easier to reply 'this is me' to. Keep the Friday takeout vs Target run versus visual.",
+      "Stakes are modest. A '$1 raise' feels small, and the number only lands in beat 2. Consider making the visual in beat 1 hint at the yearly payoff, such as '+$1 an hour = a year of Fridays', or call the result 'your first $1,000' (the account promise) in the final beat. Say $1,040 as the one number, not a chain.",
+      "Beat 4 on-screen text 'Set it up before the raised paycheck' is an instruction, not a rule to remember. Make it 'Give the raise a job first.' Make the voice loop dry: 'Fridays stay delicious. The $1,040 still gets paid.' is good, so keep it. Cut the checklist to 2 or 3 short items.",
+      "Caption: 'Spend half of every raise. Yes, really.' reads like a blanket money-advice line and overreaches. Change it to 'Half of this raise is yours to spend. The other half gets a job.' Also the send CTA is fine, but check you didn't use a send CTA on the last post, and add 'What would your half buy?' if you want a 3-word comment prompt."
+    ]
+  },
+  "scheduled_at": "2026-12-27T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 146",
+  "beats": [
+    {
+      "line": "Your $1 raise shouldn't vanish into Fridays.",
+      "text": "Your $1 raise shouldn't vanish into ==Fridays==.",
+      "label": "heads up",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your raise",
+          "value": "+$1",
+          "note": "an hour, from January"
+        },
+        "right": {
+          "label": "Friday takeout",
+          "value": "gone",
+          "note": "plus the Target run"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A dollar an hour is $2,080 a year before tax. About $173 a month.",
+      "text": "$1 more an hour = ==$2,080==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$2,080",
+        "label": "a year from ==$1== more an hour, about $173 a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Save half on payday. Spend half, guilt-free.",
+      "text": "Half saved, half ==yours==",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$2,080== raise, before tax",
+        "items": [
+          [
+            "Saved on payday",
+            "$1,040"
+          ],
+          [
+            "Yours, guilt-free",
+            "$1,040"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Fridays stay delicious. The $1,040 still gets paid.",
+      "text": "Set it up before the raised paycheck",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "About ==$1,040== a year, before tax",
+        "items": [
+          "Pick half of the raise",
+          "Set the transfer for payday",
+          "Do it before the first raised check"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Your raise shouldn't vanish",
+  "cover_sub": "give it a job first",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.101
+  }
+}
