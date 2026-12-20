@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-25",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "notebook",
+  "hook_formula": 13,
+  "topic": "Clear last year's gifts at $30 a payday",
+  "angle": "Example: a $120 leftover balance split into 4 paydays of $30 is gone by spring. Nothing new on pay in 4 until it's cleared. (rewrite: previous version was weak: gate: Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.; Include at least one worked calc)",
+  "hook": "Your card is still holding ==last Christmas==. $120 of it.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Your card is still holding ==last Christmas==. $120 of it.",
+      "score": 86
+    },
+    {
+      "formula": 20,
+      "text": "Gifts are fine. Carrying them to ==April== isn't.",
+      "score": 80
+    },
+    {
+      "formula": 19,
+      "text": "Clear December before ==April== or it's still on your card.",
+      "score": 72
+    },
+    {
+      "formula": 14,
+      "text": "This is for the card still holding ==December==.",
+      "score": 70
+    },
+    {
+      "formula": 22,
+      "text": "Skipping gifts is wrong. ==Carrying== them is the problem.",
+      "score": 66
+    }
+  ],
+  "caption": "Your card is still holding last Christmas. $120 of it.\nGifts are fine. Carrying them isn't. $30 on payday, once a month, for 4 months clears it by April if nothing new goes on. Otherwise December you is still paying in April. Example math, no interest counted.\nSend this to the friend who says gifts are a one-month thing.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the timing contradicts itself. Four monthly paydays starting in January means the last $30 lands in April. The count beat says '$0 left on the card by April' and the caption says 'clears it by April'. The brief's promise is that it's NOT still on the card in April, and the first payment is a week away. Make it precise: 'Cleared on the April payday' or 'Last $30 goes out in April'. Use the same wording on screen, in the voice line and in the caption.",
+      "Consistency: beat 2 says '$30 a payday, 4 months' on the text line but 'Your $120 leftover, $30 a month' in the split title. Pick one. Playbook says match the monthly paycheck, so use 'payday' everywhere, e.g. title 'Your $120, $30 each payday'. Label the split rows 'Jan payday', 'Feb payday' and so on, or keep the bare month names.",
+      "Stakes and talkability: $120 is a small number, so the post stays correct and bland. Make one line bolder and arguable, such as 'A $30 Target run isn't a treat. It's a fifth payday.' Move the twist beat's strongest phrase into the on-screen text, which is currently the flat 'One slip adds a fifth payday'. Add a comment hook in the caption that takes 3 words, e.g. 'What's your January number?'.",
+      "Shareability: 'the friend who says gifts are a one-month thing' is an odd person that nobody says out loud. Name a real line instead: 'Send this to the friend who says \"I'll clear it after the holidays.\"' Also, the beat 1 visual label repeats the on-screen text ('last Christmas' twice). Change the label to 'still on the card' and let the headline carry the phrase.",
+      "Loop-back: the last beat is a rule, which is fine, but the playbook suggests testing a dry-humour closer. Try 'January you stays just as tired. The $30 still goes out.' as the last voice line, and keep '$0 by April' on screen so the ending returns to the hook's $120. Also swap the second 'count' visual for a checklist or a before/after ('Nothing new' vs 'One slip') so the visuals vary more than count, split, bars, count."
+    ]
+  },
+  "scheduled_at": "2026-12-25T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 133",
+  "beats": [
+    {
+      "line": "Your card is still holding last Christmas. $120 of it.",
+      "text": "Your card is still holding ==last Christmas==. $120 of it.",
+      "label": "the card",
+      "visual": {
+        "type": "count",
+        "number": "$120",
+        "label": "of ==last Christmas== still on the card"
+      },
+      "cta": false
+    },
+    {
+      "line": "Gifts are fine. Carrying them isn't. $30 a payday.",
+      "text": "$30 a payday, ==4== months",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$120== leftover, $30 a month",
+        "items": [
+          [
+            "Jan",
+            "$30"
+          ],
+          [
+            "Feb",
+            "$30"
+          ],
+          [
+            "Mar",
+            "$30"
+          ],
+          [
+            "Apr",
+            "$30"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One $30 Target run adds a fifth payday.",
+      "text": "One slip adds a ==fifth== payday",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Total to clear, ==one $30 slip==",
+        "items": [
+          [
+            "Nothing new",
+            "$120"
+          ],
+          [
+            "One $30 Target run",
+            "$150"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Nothing new on the card until it's clear.",
+      "text": "Nothing new until it's ==clear==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "left on the card by ==April=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "$120 still on your card",
+  "cover_sub": "December you is still paying",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.051
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-25T20:30:00-05:00",
+    "status": "queued"
+  }
+}

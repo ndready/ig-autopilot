@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Accuracy: the example saves $25 a WEEK ($1,300 a year), but the checklist says 'Set a $25 payday transfer'. This audience is paid monthly, so that transfer is only $300 a year. Change the last item to 'Set a $25 weekly transfer' or 'Set a transfer on payday' (so the $1,300 isn't tied to a payday), or rework the example as $100 a month = $1,200. Keep it the same everywhere.",
-      "Hook: 'Year-end money guilt? You only need 3 numbers.' is feeling-first, but it opens on a question and the payoff is vague. Try 'Year-end money guilt is a number you haven't looked at.' or 'You don't need a spreadsheet to face December.' Make the contradiction sharper. Keep the ==3 numbers== highlight in the support line.",
-      "Talkability and shares: nothing takes a side or invites a reply. The CTA 'Save this before your next paycheck' is generic. Add a 3-word comment prompt to the caption ('What's your owed number?'). Or name who gets it: 'Send this to the friend who says they're fine.' Use only one of the two.",
-      "Structure: slide 7 (checklist) and slide 8 (table) both recap the same three steps. The table also labels example numbers 'Your year-end page' with a total of '3 numbers', which says nothing. Cut one slide, or make the table a blank template with a rule to save ('Rule: saved minus owed, then one bill gone'). Use the freed slide for a payoff such as '$1,300 saved vs $900 owed: you're $400 ahead'.",
-      "Stakes and consistency: the $15 unused plan ($180 a year) is the weakest number, and 'a bill you'd drop' isn't something you check, unlike the first two. Raise it to a believable $45 a month ($540 a year), or call it 'one bill to drop' without pretending it's a number you look up. The cover's 'Ten minutes is enough' is an unbacked claim, so soften it to 'Skip the spreadsheet.' The sub line could also be a 3-5 word tension line, per the playbook."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Cover: 'Year-end money guilt is a number you haven't looked at.' The feeling is right, but 'guilt is a number' is a metaphor a tired thumb has to decode. Try the plainer 'You're avoiding your money numbers this December.' or 'Skipping the year-end money check? Same.' Both name the scene in one second.",
-      "Slide 3 ('$1,300 saved from $25 a week') opens the numbers with the most generic figure in the deck. The stronger story is the gap or the bill. Consider leading the number slides with the $540 'one bill' (it feels more like a win) or making the $400 ahead the big_number. As written, stakes are modest: $400 and $540 won't make anyone gasp.",
-      "Slide 7 checklist adds 'Set a $25 weekly transfer', a fourth action that isn't one of the 3 numbers. The post promises 'three numbers', so keep to that. Replace it with 'Write all 3 numbers in your notes app', which is also the screenshot habit. Also make 'Add up what you saved' concrete: 'Check your savings balance vs January'.",
-      "Slides 7 and 8 do the same job (recap/action) back to back, and the table repeats the three numbers a third time (slides 3-6, then 8). Cut the table or merge it into the versus slide, so the arc is cover, felt problem, 3 numbers, one checklist, cta. That also removes the number overload (6 different $ figures) and keeps one number that matters.",
-      "Math is correct everywhere ($25x52=$1,300; $600+$300=$900; $1,300-$900=$400; $45x12=$540) and examples are labeled 'not advice', which is good. One edge: 'you're $400 ahead' treats savings and card debt as a plain net. Add a short line on slide 5 such as 'Card interest costs more than savings earns', or keep it purely as a scoreboard so it doesn't imply advice."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Number order is inconsistent. The cover promises 'three numbers', the slides run bill, owed, saved, and the table runs saved, owed, bill. Pick one order everywhere. Saved, owed, one bill matches the brief and the table. Retitle slide 3 'Number 1: what you saved', slide 4 'Number 2: what you owe' and slide 5 'Number 3: one bill to drop'.",
-      "Slide 3 says 'a year back from one ==forgotten== plan'. The brief says 'one bill you'd drop', so 'forgotten' narrows it and reads like a subscription tip. Write 'a year back from dropping one bill' and use the '$45 a month x 12 = $540' line as the payoff.",
-      "The bars slide body 'Card interest costs more than savings earns' is a general claim with no number, and it adds a second idea. Cut it. Replace it with a feeling line such as 'That's the number people avoid looking at.' Keep '$900 owed' as the only figure.",
-      "The talkability and share hooks are mild. The cover is good, but the CTA 'Send this to the friend who says they're fine' is the usual template. Make it bolder and name the person: 'Send this to the friend who says they're fine but never checks.' Also add the account line 'Follow for one money page a day' to the CTA body, since there is no other offer.",
-      "Slide 2 is a text slide, and 'It's a reason to quit by January' is the best line in the deck. Cut the second sentence, 'Three numbers are enough to see where you stand', so it hits harder. Check that 'step' and 'big' map to renderer layouts (text, big_number). 'table' isn't in the layout list, so confirm it renders. The '[+$1,300]' brackets may print literally, so confirm the markup. The table total of +$400 leaves out the $540, so label it 'Saved minus owed (before the dropped bill)' or the reader will try to add it."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "The promise breaks on slide 7. The cover says 'Three numbers. That's the whole review.' but the table shows four rows plus a '+$400' total, which is five numbers. Either merge the two debt rows into one 'Owed: $900' row, or drop the '+$400' total row and end on the three numbers. Keep it to exactly 3 so the cover's promise holds.",
-      "Slide 3 is vague: 'Check what you saved' (and the same line in the checklist) doesn't say how. Write 'Savings balance today minus Jan 1' or 'Add up every transfer to savings'. The reader needs a way to find the number tonight. The body line 'Example: $25 a week, 52 weeks. Use yours.' is good, so keep it.",
-      "Slide 5 uses the 'step' template for a worked calculation and its body is vague: 'A year back from dropping one bill.' Switch it to the `math` layout with the lines '$45 a month bill', 'x 12 months', '= $540 back', so the last line is highlighted. Cut the body or make it concrete, such as 'The streaming plan you forgot about.' Naming the bill makes it feel like theirs.",
-      "Slide 2 ('A spreadsheet isn't discipline.') is a text-only slide, and it's the weakest visual. Either merge it into the cover and use the slot for a compare or bars slide (e.g. '30 tabs' vs '3 numbers'), or keep it as the one text slide and don't add more. Also check that the bars slide gets real numeric values (600, 300). The draft passes them as '$600' strings, and the renderer needs numbers to draw proportional bars.",
-      "The ending is generic. 'Send this to the friend who says they're fine but never checks' is the stock send template the playbook flags as overused (14 uses). Make it sharper: 'Send this to the friend who says they'll sort money in January.' The caption has no 3-word comment prompt either. Add 'What's your owed number?' before the follow line to give people something to reply with. The table's example numbers also appear as the reader's own ('Your year-end page'). Label it 'Example page' or add 'Fill in yours', so the $400 isn't read as a claim about them."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.3,
     "pass": false,
@@ -3463,6 +3415,54 @@
       "Beat 2 spoken line: 'That's 2% of a $2,800 paycheck. Small leaks cost $600.' This is a math chain and doesn't pass the one-second test. Rewrite: 'One dinner is a line in the plan. Every week would be $2,600. Today is just one.' It's calmer, takes the reader's side and loops back to the hook.",
       "Beat 4 has no visual. It's a text-only CTA, so a sound-off viewer gets nothing to see. The on-screen text 'Send to the friend skipping dinner' is a CTA, not the rule to remember. Use a visual such as a checked-off line, 'Christmas dinner: $50 ✓', with text like 'One dinner is a line, not a leak'. Put the send CTA in the caption only.",
       "The last line 'January you stays as tired. The money still moves. Allowed.' is clunky, and 'Allowed.' trails off. Try: 'January you stays exactly as tired. The money still moves.' Then close on the hook's idea, 'Eat the dinner.' Also say 'a $2,800 monthly paycheck' (or drop it) so nobody reads it as biweekly. The caption's 'small leaks you don't notice' is vague and should become the weekly-$50 line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Hook: 'This Christmas shouldn't still be on your card in April.' is a soft, correct statement with no number, and 'shouldn't' sounds like a lecture. The playbook says to open with a thing they own plus one $ number. Try 'Your Christmas gifts are still on your card. $120 of them.' or the draft's own formula 13 option: '$120 of last Christmas is still on your card.' (84 vs 80). Use the higher-scoring one.",
+      "Stakes: $120 over 4 paydays is too small to feel. Nobody will stop for it. Either raise the example to a believable $480 leftover (4 x $120, or 8 paydays x $60) or add the feeling cost, like 'that's 4 months of paying for a gift you already gave'. One number that makes it sting beats a tidy small one.",
+      "Accuracy/consistency: the math is right, but the draft mixes 'paid every payday' with a four-payday timeline without saying the pay cycle. 4 paydays at monthly pay is April, which fits, but say 'paid monthly' on screen once, per the playbook. Also the angle says 'gone by spring' while the beats never show a date. Add 'Jan, Feb, Mar, Apr' as the split labels so it is a visible timeline, not 'Payday 1-4'.",
+      "Visual: beat 1 has no visual (null), so the cover beat is only text. A sound-off viewer needs something to see at second one. Add a versus or count visual: a card statement showing '$120 Christmas' next to 'April'. Beat 3's checklist and beat 4's count are fine, but beat 2 (split) and beat 4 (count) repeat the same $30 x 4 information. Make beat 3 the new thing, for example a quick 'Nothing new on the card' versus showing a $15 new charge resetting the clock.",
+      "Talkability and shareability: it's correct but bland, with no side taken and nobody to send it to. Last line 'Save this for payday.' is generic. Replace with a send CTA naming a person: 'Send this to the friend who says the card is a January problem.' Also end beat 4 with a dry loop-back to the hook, like 'April you can have a clean card. Or the same one.' instead of repeating the math in the voiceover."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy, beat 3: 'One $15 treat adds a month / May / needs a fifth payday' is wrong. A $15 charge on a plan of $120 a month leaves $15 after April, not a whole extra month. Either write 'one $15 treat means a $15 tail in May' or use a number that really does push it back, such as 'a $120 Target run adds a month'. Keep the cost of the slip honest.",
+      "Accuracy, no interest: a $480 balance carried to April costs interest, so 'gone by April' on four flat $120 payments isn't quite true. Add a quiet caveat in the caption: 'Interest adds a little, so round up.' Don't leave the promise bare.",
+      "Brief mismatch and size of the ask: the brief says $120 balance and $30 a payday, and the draft jumped to $480 and $120. $120 a month is a lot for someone trying to save a first $1,000. Go back to the brief's $120 balance and $30 a payday. Then the hook becomes '$120 of last Christmas is still on your card.' The action feels doable and the math stays easy.",
+      "Beat 2 text '$120 a payday, paid monthly' is redundant and confusing. Write '$120 x 4 paydays = $480' on screen, which is the one line where the math is the payoff. The action ('set $120 to auto-pay on payday') is never said. Put it in beat 4 instead of the vague 'clean card?'.",
+      "Visual: beat 1 is a versus with $480 on both sides, so the screen shows no contrast. Use a single big $480 stacked on a card, or a statement line with 'Dec' and 'Apr' dates. Beats 1 and 3 are both versus, so vary beat 3 into a climbing bar or a count. Beat 4 line is too long for the 10-18 second target, so cut 'Send this to your January problem friend' to 'Send this to the friend who says it's a January problem.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Accuracy: beat 4 shows '$0 left on the card by April', but the caption says 'Interest adds a little, so round up.' Both can't be true. Change the count label to 'about $0 by April' and say 'round up to $35 to cover interest' on screen. Or drop the caveat from the caption and keep the example interest-free.",
+      "Clarity: 'payday' and 'paid monthly' are mixed. The caption says '$30 a payday, paid monthly', the split shows Jan, Feb, Mar and Apr, and the voice says 'four paydays'. For a monthly-paycheck audience, write '$30 on payday, once a month, 4 months' in the caption. Cut 'paid monthly' from the split title ('Your $120 leftover, $30 a month').",
+      "Stakes: $120 is a small number and nothing in the reel makes it hurt. Keep the one number, but add a felt consequence in the hook beat or caption, such as 'December you is still paying in April.' Do not invent an APR figure or interest total. A dry line would also help.",
+      "Shareability: no CTA names a person, and every beat has cta:false. Change the last caption line to a send or save prompt, for example 'Send this to the friend who says gifts are a one-month thing.' Then keep 'Follow for one money page a day' as the final line. Beat 4's 'April you: clean card' is also weak as the rule to remember. Make it 'Nothing new on the card until it's clear.'",
+      "Talkability: the draft is correct but bland, and it never takes a side. Add a little bold stance, such as 'Gifts are fine. Carrying them isn't.' (your formula 20 hook, which is stronger on attitude), either as the beat 2 line or the caption opener. The twist beat is the best part: 'One $30 Target run' is a scene people recognise, so end the reel back on it for a dry loop-back to the hook."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: the timing contradicts itself. Four monthly paydays starting in January means the last $30 lands in April. The count beat says '$0 left on the card by April' and the caption says 'clears it by April'. The brief's promise is that it's NOT still on the card in April, and the first payment is a week away. Make it precise: 'Cleared on the April payday' or 'Last $30 goes out in April'. Use the same wording on screen, in the voice line and in the caption.",
+      "Consistency: beat 2 says '$30 a payday, 4 months' on the text line but 'Your $120 leftover, $30 a month' in the split title. Pick one. Playbook says match the monthly paycheck, so use 'payday' everywhere, e.g. title 'Your $120, $30 each payday'. Label the split rows 'Jan payday', 'Feb payday' and so on, or keep the bare month names.",
+      "Stakes and talkability: $120 is a small number, so the post stays correct and bland. Make one line bolder and arguable, such as 'A $30 Target run isn't a treat. It's a fifth payday.' Move the twist beat's strongest phrase into the on-screen text, which is currently the flat 'One slip adds a fifth payday'. Add a comment hook in the caption that takes 3 words, e.g. 'What's your January number?'.",
+      "Shareability: 'the friend who says gifts are a one-month thing' is an odd person that nobody says out loud. Name a real line instead: 'Send this to the friend who says \"I'll clear it after the holidays.\"' Also, the beat 1 visual label repeats the on-screen text ('last Christmas' twice). Change the label to 'still on the card' and let the headline carry the phrase.",
+      "Loop-back: the last beat is a rule, which is fine, but the playbook suggests testing a dry-humour closer. Try 'January you stays just as tired. The $30 still goes out.' as the last voice line, and keep '$0 by April' on screen so the ending returns to the hook's $120. Also swap the second 'count' visual for a checklist or a before/after ('Nothing new' vs 'One slip') so the visuals vary more than count, split, bars, count."
     ]
   }
 ]

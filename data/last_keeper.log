@@ -32,3 +32,21 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 3 lines, 11.1s
+[autopilot] generate: 2026-12-25-0745-a-50-christmas-dinner-fits-the-plan-r1 (reel, editor 6.4, hook #20 score 88, grade 2.7, gate pass)
+[autopilot] keeper: replaced 2026-12-25-0745-a-50-christmas-dinner-fits-the-plan (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-25-0745-a-50-christmas-dinner-fits-the-plan-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-25 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-25 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Hook: 'This Christmas shouldn't still be on your card in April.' is a soft, correct statement with no number, and 'shouldn't' sounds like a lecture. The playbook says to open with a thing they own plus one $ number. Try 'Your Christmas gifts are still on your card. $120 of them.' or the draft's own formula 13 option: '$120 of last Christmas is still on your card.' (84 vs 80). Use the higher-scoring one.", "Stakes: $120 over 4 paydays is too small to feel. Nobody will stop for it. Either raise the example to a believable $480 leftover (4 x $120, or 8 paydays x $60) or add the feeling cost, like 'that's 4 months of paying for a gift you already gave'. One number that makes it sting beats a tidy small one."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy, beat 3: 'One $15 treat adds a month / May / needs a fifth payday' is wrong. A $15 charge on a plan of $120 a month leaves $15 after April, not a whole extra month. Either write 'one $15 treat means a $15 tail in May' or use a number that really does push it back, such as 'a $120 Target run adds a month'. Keep the cost of the slip honest.", "Accuracy, no interest: a $480 balance carried to April costs interest, so 'gone by April' on four flat $120 payments isn't quite true. Add a quiet caveat in the caption: 'Interest adds a little, so round up.' Don't leave the promise bare."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 6.3) -> rewrite: ["Accuracy: beat 4 shows '$0 left on the card by April', but the caption says 'Interest adds a little, so round up.' Both can't be true. Change the count label to 'about $0 by April' and say 'round up to $35 to cover interest' on screen. Or drop the caveat from the caption and keep the example interest-free.", "Clarity: 'payday' and 'paid monthly' are mixed. The caption says '$30 a payday, paid monthly', the split shows Jan, Feb, Mar and Apr, and the voice says 'four paydays'. For a monthly-paycheck audience, write '$30 on payday, once a month, 4 months' in the caption. Cut 'paid monthly' from the split title ('Your $120 leftover, $30 a month')."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.1s
