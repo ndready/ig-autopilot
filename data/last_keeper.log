@@ -18,3 +18,17 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-20 05:08:52.436777102 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 15.6s
+[autopilot] generate: 2026-12-24-1830-new-year-s-eve-night-out-receipt-r1 (reel, editor 6.9, hook #6 score 88, grade 0.7, gate pass)
+[autopilot] keeper: replaced 2026-12-24-1830-new-year-s-eve-night-out-receipt (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-24-1830-new-year-s-eve-night-out-receipt-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Accuracy is fine ($50 x 52 = $2,600), but the contrast is a strawman. Nobody plans a $50 dinner every week, so the $2,600 doesn't feel like a real warning. Make the comparison a real habit, e.g. 'Your Friday takeout is $50 a week. Christmas dinner is once.' Or drop the scary total and make the point that the plan already holds today.", "Beat 1 hook 'You're allowed a $50 dinner today.' is a permission hook with one number, which the playbook supports. But it's a bit flat and it's the same permission template as other posts. Add the owned thing or a dry line: 'Your Christmas dinner is already in the plan.' Or keep the permission and add a small cost-of-guilt tag in beat 2."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Accuracy: the brief says '$50 every week would be $2,600', but the beat swaps this for 'Friday takeout every week is $2,600 a year'. A $50 takeout every Friday is an invented habit, and the versus note calls it '$50 x 52 Fridays'. Pick one framing and use it everywhere: 'A $50 dinner every week' vs 'one $50 dinner'. Then the caption, line and visual all say the same thing.", "Accuracy and clarity: the versus compares a Christmas dinner (a rare event) with weekly takeout, which sounds like a lecture and quietly shames the reader. Soften the right side to 'Same $50, every week: $2,600' so it reads as scale, not judgment. This also fits the 'feeling first, no shame' voice."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["The math beat sends a mixed message. The hook gives permission, then '$50 every week = $2,600' makes the dinner look like a threat, and nobody eats a $50 dinner every week. Flip the versus so it reassures. Left: 'one $50 dinner' with the note 'about 2% of a $2,800 paycheck'. Right: 'the 5 small leaks you don't notice' with the note '$50 a month x 12 = $600'. Or keep $2,600 but say what it is: 'It's the weekly one that costs you. Not today's.'", "'A line in the plan' is never shown, and the viewer has no plan. Show it. Put a one-line 'Holiday dinner $50' item in the versus or the count beat, so the permission feels earned rather than just asserted."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 3 lines, 11.1s

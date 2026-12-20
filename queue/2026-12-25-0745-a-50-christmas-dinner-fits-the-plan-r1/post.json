@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-25",
+  "time": "07:45",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "versus",
+  "hook_formula": 20,
+  "topic": "A $50 Christmas dinner fits the plan",
+  "angle": "One $50 dinner is a line in the plan. $50 every week would be $2,600, so see the difference and enjoy today. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "You're allowed a ==$50== dinner today.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed a ==$50== dinner today.",
+      "score": 88
+    },
+    {
+      "formula": 22,
+      "text": "Skipping Christmas dinner isn't the ==fix==.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If dinner makes you feel guilty, ==watch this==.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you one dinner is ==not== the problem.",
+      "score": 66
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way: guilt. Right way: a ==$50== line.",
+      "score": 62
+    }
+  ],
+  "caption": "You're allowed a $50 dinner today.\nOne $50 dinner is a line in the plan. The same $50 every week would be $2,600 a year, so enjoy this one.\nSend this to the friend who skips the family dinner to 'be good'.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.7,
+    "hook_words": 6,
+    "numbers": 3,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 4,
+      "specificity": 6,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "The math beat sends a mixed message. The hook gives permission, then '$50 every week = $2,600' makes the dinner look like a threat, and nobody eats a $50 dinner every week. Flip the versus so it reassures. Left: 'one $50 dinner' with the note 'about 2% of a $2,800 paycheck'. Right: 'the 5 small leaks you don't notice' with the note '$50 a month x 12 = $600'. Or keep $2,600 but say what it is: 'It's the weekly one that costs you. Not today's.'",
+      "'A line in the plan' is never shown, and the viewer has no plan. Show it. Put a one-line 'Holiday dinner $50' item in the versus or the count beat, so the permission feels earned rather than just asserted.",
+      "Usefulness is weak. 'Eat the dinner' is permission, not an action for today. Change the last beat to a small action: 'Eat the dinner. Then set a $25 transfer for payday.' Keep the on-screen rule short, for example 'Plan the splurge. Skip the guilt.'",
+      "'January you can handle the rest' is vague and a little preachy. Replace it with a dry loop-back, as the playbook suggests: 'January you stays exactly as tired. The money still moves.' Then end on the idea in the hook, 'allowed'.",
+      "Talkability is bland and correct. Make it more argumentative: 'Skipping Christmas dinner won't make you rich.' Or give the viewer something to answer in the caption: 'What's your Christmas dinner number?' The send CTA that names 'the friend who skips dinner to be good' is good. Keep it in the caption and put it on the last beat too.",
+      "Visual: beat 1 has no visual, only text, and beat 3 repeats the $50 from beat 1 with a plain count. Give beat 1 a picture, such as a receipt or plate with $50 stamped on it. Make beat 3 show something new, such as a checkmark on a 'Holiday dinner' budget row, so the three beats don't just repeat one number."
+    ]
+  },
+  "scheduled_at": "2026-12-25T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 129",
+  "beats": [
+    {
+      "line": "You're allowed a $50 dinner today.",
+      "text": "You're allowed a ==$50== dinner today.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "One dinner is a line in the plan. Same $50 every week? That's $2,600 a year.",
+      "text": "$50 x 52 = ==$2,600==",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one dinner",
+          "value": "$50",
+          "note": "a line in the plan"
+        },
+        "right": {
+          "label": "same $50, every week",
+          "value": "$2,600",
+          "note": "$50 x 52 weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Eat the dinner. January you can handle the rest.",
+      "text": "Eat the ==dinner==.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$50",
+        "label": "one dinner, ==today==, no guilt"
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "You're allowed a $50 dinner",
+  "cover_sub": "once vs every week",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.079
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-25T09:45:00-05:00",
+    "status": "queued"
+  }
+}
