@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-27",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Annual bills are monthly bills in disguise",
+  "angle": "Example: a $600 yearly insurance bill is $50 a month or about $12 a week, parked in its own spot.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": "Contrarian Flip",
+  "hook": "Your ==$600== insurance bill isn't a surprise. You ignored it.",
+  "style": "breakdown",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": "Contrarian Flip",
+      "text": "Your ==$600== insurance bill isn't a surprise. You ignored it.",
+      "score": 80
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "December didn't ambush you. The ==bill== was on the calendar.",
+      "score": 70
+    },
+    {
+      "formula": "Wrong Way, Right Way",
+      "text": "Paying $600 once hurts. Paying ==$12== on Fridays doesn't.",
+      "score": 68
+    },
+    {
+      "formula": "The Callout",
+      "text": "If car insurance wrecks your December, ==read this==.",
+      "score": 62
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to ==hate== the yearly insurance bill.",
+      "score": 58
+    }
+  ],
+  "caption": "Your $600 insurance bill isn't a surprise. You just ignored it.\nAbout $12 every Friday in its own jar adds up to $624 by December. Same bill, no shock.\nSend this to the friend who dreads renewals.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.1,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: $12 x 52 = $624, not $600. The draft says 'a $600 bill' and then a jar of $624, and $600 / 52 is about $11.54. Pick one frame. Easiest fix: use a $624 premium, so $12 x 52 = $624 exactly, and change every $600 (hook, beat 1, versus, caption) to $624. Or keep $600 and say '$50 a month' with a 12-month jar of $50, $100... $600.",
+      "Accuracy/tone: 'You ignored it' and 'You just ignored it' blame the reader. That breaks the never-shame, take-the-reader's-side voice. It's also unclear what's being ignored. Rewrite as: 'Your $600 insurance bill isn't a surprise. It's just quiet.' Or take their side: 'December didn't ambush you. The bill was on the calendar.' That was your own 70-score hook, and it's the better one.",
+      "Hook/scroll_stop: the opener leads with the object and the number, not a feeling or a scene. Try a named scene plus one number: 'Car insurance hits every December. Same $600.' Or 'The December bill that isn't a surprise.' Drop the highlight on $600 and put it on 'December'. A tired thumb should get it with no math.",
+      "Beat 3 and the receipt: the receipt lists Prime in Mar and a domain in Aug, but the jar is only for insurance. That dilutes the one idea. Use items that cost real money and match what people own: 'Car insurance $600 / Dec', 'Amazon Prime $139 / Mar', 'Annual phone plan fee / Aug'. Keep the total as a dollar figure ('$1,000+ a year, all dated'), or cut to a single item. Also, 'Seen coming / all year' is a vague total line.",
+      "Structure and CTA: the beat 4 voice line packs the rule and the send CTA together ('Same bill, no surprise. Send this to...'). Make the final beat the dry loop-back to the hook: 'December still comes. The $12 is already there.' Then put the send line in the caption only. The friend named ('dreads renewals') is good. Also beat 3's on-screen text 'The jar fills itself' is a claim, not a number. A jar only fills if they transfer money. Use 'Set the $12 transfer' so there's one action.",
+      "Stakes and originality: $12 a week is a trivial number, and 'divide annual bills by 12 or 52' is a very common tip. Give it a sharper angle: put 3 annual bills in one jar, e.g. insurance $600 + Prime $139 + a $120 renewal, about $16 a week. Or show the December card statement versus a flat Friday line. If you keep one bill, pick the cleaner 'about $50 a month' line from the brief, since weekly math needs division by 52."
+    ]
+  },
+  "scheduled_at": "2026-12-27T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 145",
+  "beats": [
+    {
+      "line": "Your $600 insurance bill isn't a surprise. You just ignored it.",
+      "text": "Your $600 insurance bill isn't a ==surprise==. You ignored it.",
+      "label": "on the calendar",
+      "visual": {
+        "type": "receipt",
+        "title": "Due ==December==",
+        "items": [
+          [
+            "Car insurance",
+            "Dec"
+          ],
+          [
+            "Amazon Prime",
+            "Mar"
+          ],
+          [
+            "Domain renewal",
+            "Aug"
+          ]
+        ],
+        "total": [
+          "Seen coming",
+          "all year"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One hit in December, or $12 on Fridays.",
+      "text": "One hit, or ==$12== Fridays",
+      "label": "the choice",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one hit",
+          "value": "$600",
+          "note": "December, next to gifts"
+        },
+        "right": {
+          "label": "every Friday",
+          "value": "$12",
+          "note": "about, in its own jar"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Fifty-two Fridays later, the jar holds $624.",
+      "text": "The jar fills itself",
+      "label": "the jar",
+      "visual": {
+        "type": "growth",
+        "title": "Insurance ==jar==, $12 a Friday",
+        "items": [
+          [
+            "Mar",
+            "$156"
+          ],
+          [
+            "Jun",
+            "$312"
+          ],
+          [
+            "Sep",
+            "$468"
+          ],
+          [
+            "Dec",
+            "$624"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Same bill, no surprise. Send this to the friend who dreads renewals.",
+      "text": "Yearly bill / 52 = ==Friday== jar",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Your ==$600== insurance bill isn't a surprise. You ignored it.",
+  "cover_sub": "it was on the calendar",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.781
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-27T20:30:00-05:00",
+    "status": "queued"
+  }
+}
