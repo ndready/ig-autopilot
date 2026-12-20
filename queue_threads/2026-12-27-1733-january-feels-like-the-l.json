@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "time": "17:33",
+  "scheduled_at": "2026-12-27T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "january feels like the longest month when you're paid once.\n\nsplit the paycheck into four weekly chunks. a cliff is easier as stairs.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 63,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'january is the longest month' is factually off: it has 31 days, same as several others. Say 'feels like the longest month'.",
+      "'split it into four weeks' is vague. Say 'split the paycheck into four weekly chunks'.",
+      "The pay-cycle scene is good and matches our playbook. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-1733-january-feels-like-the-l.jpg",
+  "card": "January is just ==four weeks== with one paycheck"
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "time": "08:33",
+  "scheduled_at": "2026-12-27T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your work lunch quietly costs $3,000 a year.\n\nnot a crime. just better when you chose it on purpose.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Line 1, 'work lunch, 250 days:', makes the reader do math before they feel anything. Lead with the one number: '$3,000 a year'.",
+      "Cut the worked equation '$12 x 250 = $3,000'. Threads should carry one number, not a worked example.",
+      "'not a crime. just a number you can finally see.' is the best line. Keep that tone."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-0833-your-work-lunch-quietly.jpg",
+  "card": "$12 lunch x 250 days = [-$3,000]"
+}

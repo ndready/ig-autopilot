@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "time": "07:43",
+  "scheduled_at": "2026-12-27T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "which bill makes your stomach drop: rent, card, or car?\n\nrent's the loudest. the card's the sneakiest.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'the bill that always feels too big' is a generic question with no point of view. Add a stance after it.",
+      "'pick one. no judgment.' is filler. Replace it with a line people can agree or argue with, like 'rent's the loudest. the card's the sneakiest.'",
+      "Make the feeling physical: 'which bill makes your stomach drop'."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

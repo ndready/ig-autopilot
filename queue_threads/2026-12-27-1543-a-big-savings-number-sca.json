@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "time": "15:43",
+  "scheduled_at": "2026-12-27T15:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "a big savings number scares you off before you start.\n\n$200 a month feels heavy. $46 a week feels like a tuesday.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "It opens on a quoted number, so the feeling comes second. Lead with the fear: 'a big savings number scares you off before you start.'",
+      "Math checks out: $200 x 12 / 52 = $46.15. Two numbers as A vs B is fine here.",
+      "'sounds like a tuesday' is a great dry line. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-1543-a-big-savings-number-sca.jpg",
+  "card": "$200 a month feels heavy. ==$46== a week doesn't"
+}

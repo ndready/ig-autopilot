@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-27",
+  "time": "12:13",
+  "scheduled_at": "2026-12-27T12:13:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "an extra $25 shows up. do you pay the card or start the cushion?\n\npick a side. both beat letting it vanish.",
+  "topic_tag": "Debt",
+  "poll": [
+    "Pay down the card",
+    "Start the cushion"
+  ],
+  "humanizer": {
+    "score": 63,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'got an extra $25 this week' reads like a personal result we haven't been given. Make it a scene for the reader: 'an extra $25 shows up.'",
+      "'no wrong answer, but pick a side' is a weak stance. Give a point of view: 'both beat letting it vanish.'",
+      "Both options are fine and under 25 characters, so keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-1213-an-extra-25-shows-up-do.jpg",
+  "card": "Extra ==$25==: card or cushion?"
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-27",
+  "time": "10:53",
+  "scheduled_at": "2026-12-27T10:53:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "you check your balance after you buy, not before.\n\nbe honest: never, sometimes, or always?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'most of us' is vague and the claim is unprovable. Make it 'you check your balance after you buy, not before.'",
+      "The 1-to-10 scale takes two lines to explain. Use a 3-word answer: 'never, sometimes, or always?'",
+      "Add 'be honest' so it invites a confession and a reply."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

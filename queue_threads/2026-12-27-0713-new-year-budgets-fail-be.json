@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-27",
+  "time": "07:13",
+  "scheduled_at": "2026-12-27T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "new year budgets fail because january 1st isn't payday.\n\nstart yours the day the money lands. the calendar doesn't pay your rent.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Line 1, 'has nothing to work with', is abstract. A tired reader has to decode it. Open with the belief flip: 'new year budgets fail because january 1st isn't payday.'",
+      "A budget can start before payday, so 'has nothing to work with' is overstated. Say the plain version: the plan needs real money to land on.",
+      "The second line is the strongest part, so make it the closer: 'start it the day the money lands.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-27-0713-new-year-budgets-fail-be.jpg",
+  "card": "A January budget needs ==payday==, not willpower"
+}
