@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-27",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Emergency fund starts with $100",
+  "angle": "Myth: you need $1,000 first. Math: $25 a week is $100 in 4 weeks, a real start.",
+  "pillar": "first_1000",
+  "score": 84,
+  "hook_formula": 22,
+  "hook": "Waiting for ==$1,000== is how you save $0.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Waiting for ==$1,000== is how you save $0.",
+      "score": 86
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone waiting until they have ==$1,000==.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to start with ==$100==.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==$1,000== feels too far to start.",
+      "score": 72
+    },
+    {
+      "formula": 12,
+      "text": "\"$100 is too small to ==matter==.\" It isn't.",
+      "score": 70
+    }
+  ],
+  "caption": "The $1,000 goal isn't wrong. It's just too far away to start from.\n$25 moved every Friday is $100 in four weeks. That's enough to keep a flat tire off your card. Not a full emergency fund, just a real start.\nSend this to the friend who's waiting until they have $1,000.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 8,
+    "numbers": 6,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Waiting for $1,000 is how you save $0.' is the best of the five, but it is a rule-with-a-number claim, and the playbook says those open weakly. Try the named-scene pattern: 'You're waiting for $1,000 to start saving. That's why you have $0.' Or lead with the feeling: '$1,000 feels too far, so you save nothing.' Keep one number in the first line and put $100 in beat 2.",
+      "Accuracy: 'Waiting for $1,000 is how you save $0' is stated as fact and is a little absolute. 'A flat tire, no card' also overpromises, since a tire can cost more than $100. In the beat 3 line, change 'makes a flat tire a non-event' to 'covers a small repair, like a patched tire'. The caption's 'keep a flat tire off your card' has the same problem. Say 'covers a small surprise bill' or 'a patch kit and a tow'.",
+      "Stakes: $100 is small and the reel never shows the payoff of starting. Add one contrast number in beat 3 or 4, such as '$100 by January 24 vs $0 still waiting'. Or show that $25 a week is $1,300 in a year, which passes the $1,000 goal. Check that this lands in the voice without sounding like a hustle claim. That is the one number that makes the myth land, because $1,000 isn't far away at that pace.",
+      "Visual and structure: beats 3 and 4 both use the 'count' visual with the same $100 number, so they feel repeated. Make beat 3 a before/after versus ('flat tire, no savings: card bill' vs 'flat tire, $100: paid') and keep beat 4 as the dry loop-back. Or cut to 3 beats. Beat 2's receipt is strong, with named Fridays. Keep it, but shorten the item labels to 'Friday 1', 'Friday 2' so they read in sound-off.",
+      "Talkability and CTA: the final line 'The $1,000 can wait.' doesn't loop back to the hook's feeling and could read as telling people to drop the goal. Use a dry loop: 'January you stays tired. The $100 is already there.' In the caption, 'Send this to the friend who's waiting until they have $1,000' is good and names who. It's fine for this post, but the last few posts should use a save CTA so sends stay at most every other post. Also end with a 3-word comment prompt such as 'What's your start number?' if you want replies."
+    ]
+  },
+  "scheduled_at": "2026-12-27T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 144",
+  "beats": [
+    {
+      "line": "Waiting for $1,000 is how you save $0.",
+      "text": "Waiting for ==$1,000== is how you save $0.",
+      "label": "the myth",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the goal",
+          "value": "$1,000",
+          "note": "feels far away"
+        },
+        "right": {
+          "label": "the start",
+          "value": "$100",
+          "note": "four Fridays away"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Move $25 every Friday. Four weeks, $100.",
+      "text": "$25 every ==Friday==",
+      "label": "the habit",
+      "visual": {
+        "type": "receipt",
+        "title": "Four ==Fridays==, one transfer",
+        "items": [
+          [
+            "Friday 1, moved to savings",
+            "[+$25]"
+          ],
+          [
+            "Friday 2, moved to savings",
+            "[+$25]"
+          ],
+          [
+            "Friday 3, moved to savings",
+            "[+$25]"
+          ],
+          [
+            "Friday 4, moved to savings",
+            "[+$25]"
+          ]
+        ],
+        "total": [
+          "In savings",
+          "[+$100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$100 makes a flat tire a non-event, not a card bill.",
+      "text": "A flat tire, ==no card==",
+      "label": "the stakes",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "and a ==flat tire== stays off your card"
+      },
+      "cta": false
+    },
+    {
+      "line": "January you gets a head start. The $1,000 can wait.",
+      "text": "The ==$1,000== can wait.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$100",
+        "label": "a ==head start== for January you"
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Waiting for ==$1,000== is how you save $0.",
+  "cover_sub": "start way smaller",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.76
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-27T14:00:00-05:00",
+    "status": "queued"
+  }
+}

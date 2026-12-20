@@ -62,3 +62,16 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-27-1000-move-your-bill-due-dates-to-after-payday (carousel, editor 7.2, hook #Named scene + one number (brand pattern) score 90, grade 4.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.4 (best 5.4) -> rewrite: ["Hook 'Your emergency fund starts with $100, not $1,000.' is a correct but flat lesson, and it has two numbers that aren't a real A-vs-B contrast. It names no feeling or scene. Open on the feeling first, e.g. 'Waiting for $1,000 is why you have $0 saved.' (your own formula 22 draft), or 'Broke before payday? Start with $100, not $1,000.' One idea, one number on screen.", "The brief says 'Myth' but nothing in the reel takes the reader's side. Add one line that names the scene: 'You skip saving because $1,000 feels fake. $100 doesn't.' That gives people a 'this is me' reaction, which the current draft lacks."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook: 'Waiting for $1,000 is why you have nothing saved.' is the strongest of the five and is clear in one second. Keep it. It has a small accuracy problem, though: the brief angle is a myth flip, and this line blames the viewer. Soften it to the reader's side: 'You don't need $1,000 to start an emergency fund.' Or keep the blame but add permission in beat 2: 'Not your fault. $1,000 feels fake.'", "Beat 1 and the hook formula repeat the same opener the playbook flags as risky. It's a rule-style claim, not a named scene. A better scene opener is: 'You keep saying you'll save once you have $1,000.' It names something the viewer does, with one number, and it has more 'this is me' pull."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.5) -> rewrite: ["Accuracy: the brief's angle is '$25 a week', but the receipt shows 'skipped takeout' at $25 each Friday. Pick one story. Either 'Move $25 on payday' (which is monthly for a monthly-paid audience, so $25 a week doesn't match) or the weekly takeout skip. Fix the last beat to 'Move $25 every Friday' so it matches the receipt and the math.", "Accuracy/clarity: 'Four skipped $25 takeouts' is a stretch, since a $25 takeout skipped doesn't equal $25 saved unless you actually transfer it. Add the action to the receipt: label rows 'Week 1, $25 moved to savings' and make the transfer the habit, not just the skipping."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.8s
