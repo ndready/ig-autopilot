@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-26",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Year-end FSA balance check before Dec 31",
+  "angle": "Feeling first: it's your own pay; example $150 left unspent is $150 gone, so log in tonight and spend it on things you'd buy anyway (rules depend on your plan).",
+  "pillar": "spending_traps",
+  "score": 75,
+  "hook_formula": 19,
+  "hook": "It's your own pay, and it can ==vanish== Dec 31.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "It's your own pay, and it can ==vanish== Dec 31.",
+      "score": 88
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You already ==earned== that FSA money.",
+      "score": 74
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you have an FSA, ==check== it before Dec 31.",
+      "score": 72
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"I'll sort it in January.\" Your FSA may ==disagree==.",
+      "score": 70
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop ==ignoring== your FSA before Dec 31.",
+      "score": 64
+    }
+  ],
+  "caption": "It's your own pay, and it can vanish Dec 31.\nExample: $400 left unspent could be gone after your plan's deadline. Many plans have a grace period or a carryover, so check yours and spend it on things you'd buy anyway.\nSend this to the friend who says they'll sort their FSA in January. What's your balance?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: \"It's your own pay, and it can vanish Dec 31.\" never names the thing, so a stranger can't tell what vanishes. The brief's version was better because it had a thing they own. Use \"Your unspent ==FSA== money can vanish Dec 31.\" That's 8 words and follows the playbook's 'Your [named thing]' pattern. Keep \"it's your own pay\" for beat 1's voiceover as the feeling.",
+      "Beat 2 on-screen text says \"Two checks before your deadline\", but the checklist shows three items (Log in, Check your balance, Find your plan's deadline). Change the text to \"Three checks before ==Dec 31==\", or cut \"Log in\" so it's two. Don't leave the mismatch.",
+      "Beat 3 voiceover opens \"Say $400 is left.\" That is the banned 'Say...' setup. Write \"Got $400 left? Spend it on stuff you'd buy anyway.\" Also fix the versus values. \"-$400\" against \"$400\" is unclear, so use \"forget it: $0 back\" against \"use it: $400 of stuff you needed\".",
+      "The caveat is buried. Plans differ: some have a grace period into March and some carry over a set amount. Say it once on screen where the viewer sees it, for example a small label on beat 2, \"Some plans give extra time. Check yours.\" Right now it only shows in the versus note and the caption. Also the example is $400 while the brief used $150, so keep $400 but make sure it's labelled \"example\" in every beat, not just beat 1.",
+      "Last beat: the receipt has 5 line items plus a total, which is a lot for a sound-off viewer. Cut it to 3 items (Glasses $180, Prescriptions $75, Contacts $145, total $400) and make the headline the rule to remember: \"Check by ==Dec 31==. Spend on what you'd buy anyway.\" \"Your money. Your call before Dec 31.\" is vague and doesn't loop back to the hook's 'vanish'. Try \"$400 that would've vanished, now glasses.\"",
+      "Caption: it repeats the hook word for word and then gives two asks (send to a friend, then \"What's your balance?\"). Pick one. The named-friend send CTA is good: \"Send this to the friend who says they'll sort their FSA in January.\" Drop the balance question, or swap it for a 3-word one like \"Spent yours yet?\" on a later post."
+    ]
+  },
+  "scheduled_at": "2026-12-26T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 138",
+  "beats": [
+    {
+      "line": "It's your own pay, and it can vanish December 31.",
+      "text": "It's your own pay, and it can ==vanish== Dec 31.",
+      "label": "year-end",
+      "visual": {
+        "type": "count",
+        "number": "$400",
+        "label": "example: $400 unspent"
+      },
+      "cta": false
+    },
+    {
+      "line": "Check your balance tonight. Your plan's deadline doesn't care.",
+      "text": "Two checks before your ==deadline==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Log in",
+          "Check your balance",
+          "Find your plan's deadline"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say $400 is left. Spend it on stuff you'd buy anyway.",
+      "text": "Spend it or ==lose== it?",
+      "label": "the choice",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "forget it",
+          "value": "-$400",
+          "note": "rules vary by plan"
+        },
+        "right": {
+          "label": "use it",
+          "value": "$400",
+          "note": "things you'd buy anyway"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "$400 spent, not gone. Your money, your call.",
+      "text": "Your money. Your call before Dec 31.",
+      "label": "remember",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$400== example, spent",
+        "items": [
+          [
+            "Copays",
+            "[-$30]"
+          ],
+          [
+            "Glasses",
+            "[-$180]"
+          ],
+          [
+            "Sunscreen",
+            "[-$15]"
+          ],
+          [
+            "Prescription refills",
+            "[-$75]"
+          ],
+          [
+            "Contact lenses",
+            "[-$100]"
+          ]
+        ],
+        "total": [
+          "Spent, not gone",
+          "[-$400]"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "It's your own pay. It can vanish Dec 31.",
+  "cover_sub": "check your plan's deadline",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.712
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-26T14:00:00-05:00",
+    "status": "queued"
+  }
+}
