@@ -46,3 +46,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.8s
+[autopilot] generate: 2026-12-27-0900-keep-two-of-four-little-luxuries (reel, editor 6.7, hook #20 score 82, grade 0.9, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-27 gate failed (1): ['Slides [6, 7] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ['Slide 4 stakes are misleading. "$3,240 of bills a year leave in your thinnest days" is just your yearly bills, and moving a date doesn\'t change that total. Nothing is saved or lost, so the big number doesn\'t prove the point. Use a feeling-first number that fits the real gap, e.g. "$270 leaves 12 days before your paycheck lands." Then drop $3,240 from the slide and the caption, or say plainly that it\'s the yearly total of bills that hit early.', 'Slides 3, 6 and 8 show the same three bills ($90, $70, $110 = $270) three times. That\'s repetition, not progression, and it wastes the save slide. Cut slide 8 (the table). Or replace slide 6 with a phone-call script: "Hi, can you move my due date to the 16th?" That\'s the part people will actually screenshot.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Stakes are thin. $270 a month before payday is relatable, but nothing says what it costs you. Add one line on the big slide, e.g. body: '$270 gone 12 days before you're paid. Every month.' Or use one plain cost like 'one overdraft fee'. Don't invent a statistic.", "Slide 3 splits the focus between '12 days' and '$270'. The number that matters is $270, and the next slide repeats it. Make the big number '$270' with label 'gone before a 15th payday'. Then drop '12 days' from this slide, or keep it only on the versus slide. Slides 3 and 4 also say nearly the same thing, so cut one or make slide 3 the felt moment ('Rent's fine. It's the phone bill on the 3rd.')."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.8 (best 7) -> rewrite: ["Stakes: slide 3 says 'That's $3,240 a year leaving before you're paid.' Moving the dates doesn't save that money, it only changes when it leaves, so the number overpromises. Lead with the real gap instead: big number '12 days', label 'Your phone bill is paid from last month's money', body '$270 leaves before a 15th payday.' Cut $3,240 from the slide and the caption.", "Slide 2 title, 'Rent's fine. It's the phone bill on the 3rd.', is confusing. Rent isn't mentioned anywhere else, and a $90 phone bill sounds too small to be the culprit. Write: 'Three bills land before payday. Every month.' Keep the body, but soften 'often a calendar problem' to 'sometimes a calendar problem', since nothing here backs the claim."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

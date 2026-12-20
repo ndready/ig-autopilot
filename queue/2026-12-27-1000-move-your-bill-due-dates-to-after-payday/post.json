@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-27",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Move your bill due dates to after payday",
+  "angle": "Example: $270 of phone, internet and insurance hits before a 15th payday; ask each biller to move the date.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": "Named scene + one number (brand pattern)",
+  "hook": "Your phone bill is due ==12 days== before payday.",
+  "style": "checklist",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "Named scene + one number (brand pattern)",
+      "text": "Your phone bill is due ==12 days== before payday.",
+      "score": 90
+    },
+    {
+      "formula": "Quiet truth (brand pattern)",
+      "text": "Your bills don't know when you ==get paid==.",
+      "score": 84
+    },
+    {
+      "formula": "Timing flip (brand formula: timing)",
+      "text": "Broke before payday is a ==timing== problem.",
+      "score": 78
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Cutting bills isn't the fix. ==Moving== them is.",
+      "score": 74
+    },
+    {
+      "formula": "10 If This, Then Watch (planned hook)",
+      "text": "Bills on the 3rd, paid on the 15th? ==Move== them.",
+      "score": 72
+    }
+  ],
+  "caption": "Your phone bill is due 12 days before payday.\nExample: $270 of phone, internet and insurance leaves by the 8th, before a 15th payday. Ask each biller to move the date. Some won't, and that's fine.\nSend this to the friend whose bills hit before payday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.9,
+    "hook_words": 9,
+    "numbers": 16,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "Cover hook 'Your phone bill is due ==12 days== before payday.' is a clear scene, but the reader has to work out what the 12 means. Make the feeling come first, e.g. 'Broke before payday? Your bills are just early.' Then keep the 12 days for slide 3, where it's the payoff.",
+      "Slides 1, 3 and 5 all make the same phone-bill point, and slide 3's big '12 days' repeats the cover, so the deck feels padded. Change slide 3 to number '$270', label 'gone before a 15th payday', body 'Paid from last month's money.' Then use slide 4 (the split) to show where it goes. Cut the phone-only versus, or make it all three bills moving from the 3rd, 5th and 8th to the 16th-20th.",
+      "Stakes are soft. $270 a month is real, but the deck never says why it matters. Add one line on slide 2 or 3: 'That's $3,240 a year running a month behind your pay.' ($270 x 12 = $3,240, which checks out.) Or name the felt result: 'This is why the 10th feels broke.'",
+      "Hedge and filler: slide 2 says 'Broke before payday is sometimes a ==calendar== problem'. Say it plainly: 'Broke before payday is often a calendar problem, not a you problem.' The CTA body ends 'Examples, not advice.', which reads like a stuck-on disclaimer, and it repeats the hook line. Replace it with 'Ask for the 16th. Worst case, they say no.' Keep the disclaimer in the caption if you need it.",
+      "The checklist and the table overlap (both walk through listing, asking and confirming), and the table's 'total' row ('Goal / After payday') reads oddly. Drop the total row. Add one caveat to the script: 'Ask about late fees before you move autopay.' Highlight 'every due date' instead of '==this week==' on the checklist, since the highlight should sit on the key noun. The caption's 'Send this to the friend whose bills hit before payday' is good, so keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-27T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 143",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your phone bill is due ==12 days== before payday.",
+      "sub": "Same bills. Different dates.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Three bills land before payday. Every month.",
+      "body": "Broke before payday is sometimes a ==calendar== problem, not a you problem."
+    },
+    {
+      "template": "big",
+      "number": "12 days",
+      "title": "Your phone bill is paid from last month's money",
+      "body": "$270 leaves before a 15th payday."
+    },
+    {
+      "template": "split",
+      "title": "Your ==$270== before payday",
+      "items": [
+        [
+          "Phone, the 3rd",
+          "$90"
+        ],
+        [
+          "Internet, the 5th",
+          "$70"
+        ],
+        [
+          "Insurance, the 8th",
+          "$110"
+        ]
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Your phone bill, ==two== dates",
+      "left": {
+        "label": "The 3rd",
+        "value": "12 days early",
+        "note": "Last month's money"
+      },
+      "right": {
+        "label": "The 16th",
+        "value": "1 day after",
+        "note": "Fresh money"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Do this ==this week==",
+      "items": [
+        "List every due date",
+        "Pick a date after payday",
+        "Call or chat each biller",
+        "Match autopay to new date"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Bill call script",
+      "rows": [
+        [
+          "Ask",
+          "Move my due date to the 16th?"
+        ],
+        [
+          "If no",
+          "Which date works?"
+        ],
+        [
+          "Then",
+          "Confirm autopay date"
+        ]
+      ],
+      "total": [
+        "Goal",
+        "After payday"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Call one biller today.",
+      "body": "Your phone company doesn't know when you get paid. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on moving bill due dates to after payday. Example: a $90 phone bill on the 3rd, $70 internet on the 5th and $110 insurance on the 8th, $270 in total, all leave before a 15th payday. Slides show a phone bill due 12 days early versus the 16th, a four-item checklist, and a short call script to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-27T12:00:00-05:00",
+    "status": "queued"
+  }
+}
