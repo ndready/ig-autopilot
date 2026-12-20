@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "time": "12:13",
+  "scheduled_at": "2026-12-26T12:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a $2,000 card balance isn't a moral failing.\n\nit's just the one bill that grows while you look away.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Good feeling-first belief flip, but there is no number or named scene, so it feels generic.",
+      "Add one number that makes the balance real: 'a $2,000 card balance'.",
+      "'while you look away' is the best line. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-26-1213-a-2-000-card-balance-isn.jpg",
+  "card": "A card balance is a bill with a ==timer==."
+}

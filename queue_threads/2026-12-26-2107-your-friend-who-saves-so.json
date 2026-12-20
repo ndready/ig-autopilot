@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "time": "21:07",
+  "scheduled_at": "2026-12-26T21:07:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your friend who saves so easily might not be better at money.\n\ntheir rent might just be $750 lower.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 68,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Three numbers ($3,000, 30%, 55%) in line 2 means the reader has to do math. Cut to the $750 gap.",
+      "'myth: / math:' is the same template as post 2.",
+      "The math is right (55% - 30% = 25% of $3,000 = $750), but it's too much to compute on a scroll."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-26-2107-your-friend-who-saves-so.jpg",
+  "card": "Cheaper rent isn't ==discipline==. It's $750 a month."
+}

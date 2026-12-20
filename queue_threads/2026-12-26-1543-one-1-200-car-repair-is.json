@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-26",
+  "time": "15:43",
+  "scheduled_at": "2026-12-26T15:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "one $1,200 car repair is how a lot of us meet the credit card.\n\nwhat's your backup: savings, card, or a favor? be honest.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 8,
+    "pass": false,
+    "notes": [
+      "Hits the no-emergency-fund fear well, and 'savings, card, or a favor' is a great 3-word answer.",
+      "No number, so the stakes are abstract. Anchor it with a real repair cost.",
+      "It's the same fill-in-the-blank shape as post 1. Drop the '___'."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

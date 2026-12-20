@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "time": "14:43",
+  "scheduled_at": "2026-12-26T14:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "paying every bill on payday is boring. it's also the calmest your month will ever feel.\n\nwhich camp are you?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "payday",
+    "due date"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "'beats' is a flat claim stated as fact. A feeling-based stance is safer and more arguable.",
+      "'which camp are you?' is a bland closer. Give the poll a stance with some dry humour.",
+      "Add the feeling: paying on payday is boring but calm."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-26-1443-paying-every-bill-on-pay.jpg",
+  "card": "Pay bills on ==payday== or the due date?"
+}

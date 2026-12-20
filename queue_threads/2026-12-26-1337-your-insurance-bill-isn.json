@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "time": "13:37",
+  "scheduled_at": "2026-12-26T13:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your insurance bill isn't a surprise.\n\nit's just $50 a month that showed up all at once.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'next december doesn't have to be a lump' is not understood in one second. 'a lump' is vague.",
+      "Two numbers ($1,600 and $31) plus a time frame. The reader has to work out the point.",
+      "Same holiday theme as post 3 on the same day. Switch to another annual bill, like insurance."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-26-1337-your-insurance-bill-isn.jpg",
+  "card": "A ==$1,600== december is $31 a week."
+}

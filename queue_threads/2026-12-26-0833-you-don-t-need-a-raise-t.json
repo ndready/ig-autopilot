@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "time": "08:33",
+  "scheduled_at": "2026-12-26T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you don't need a raise to have $520 by next december.\n\nyou need a payday habit small enough to ignore.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The 'myth: / math:' template is also used in post 11. Two posts with the same frame on one day reads like a bot.",
+      "'myth: you need a raise before you can save.' is a worksheet opener. Open with the reader's side instead.",
+      "$10 a week is a small stake. Lead with the $520 result in one number."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-26-0833-you-don-t-need-a-raise-t.jpg",
+  "card": "Need a raise first? ==$10== a week is $520."
+}

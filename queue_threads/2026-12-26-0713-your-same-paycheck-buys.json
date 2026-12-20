@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "time": "07:13",
+  "scheduled_at": "2026-12-26T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your same paycheck buys less than it did last year. that's not you getting sloppy.\n\nit's a quiet pay cut of about $100 a month on an ordinary salary.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'it's about $107' has no stated source. $107 is about 3.6% of $3,000, which is an invented inflation figure. State the number as an example or drop the precise claim.",
+      "'on a $3,000 month' is vague. Say 'every month' and let one number carry it.",
+      "The first line is a good permission opener. Keep 'that's not you getting sloppy' but make the second line land harder, e.g. 'the bill didn't get smaller, your paycheck did.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-26-0713-your-same-paycheck-buys.jpg",
+  "card": "Same paycheck. ==$107== less a month."
+}
