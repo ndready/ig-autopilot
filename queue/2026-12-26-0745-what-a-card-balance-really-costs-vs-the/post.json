@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-26",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "What a card balance really costs vs the Fed hike headline",
+  "angle": "Example: $2,000 at 19.8% is about $396 a year ($33 a month); the quarter-point hike adds about $5, so aim extra payday money at the balance.",
+  "pillar": "debt_basics",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "Your card balance costs ==$396== a year.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your card balance costs ==$396== a year.",
+      "score": 84
+    },
+    {
+      "formula": 17,
+      "text": "Fed hike vs your balance: ==$5== vs $396.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "Your card balance isn't a ==character flaw==.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If your card statement stings, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the ==hike== is the small part.",
+      "score": 63
+    }
+  ],
+  "caption": "Your card balance costs $396 a year.\nExample: $2,000 at 19.8% is about $396 a year ($33 a month) if you carry it all year. A quarter-point hike adds about $5. Rule: balance x APR = a year of interest. Four $50 paydays take the yearly cost on the lower $1,800 balance to $356.\nSend this to the friend who blames the Fed for their card. What's your APR?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your card balance costs $396 a year.' doesn't say whose balance. A viewer with $800 on the card will think it isn't about them. Write 'Your $2,000 card costs ==$396== a year.' The viewer owns a thing and sees one number, and the $2,000 also appears in the count visual's label.",
+      "Beats 2 and 3 repeat each other. The flip says the hike adds $5, then the versus shows $5 vs $396 again. Fold the contrast into the flip, or cut beat 3's visual. Use the freed beat to show the action, such as a $50 payday transfer stacking up. Keep the 'not a flaw' line as a quiet voiceover, not a full beat.",
+      "Beat 4 voiceover is too long and number-heavy: 'Four $50 paydays make it $356. The hike made the news. Your balance made the bill.' That's $50, $356 and a lot of reading. Split it. Voice: 'Send $50 each payday.' Screen: 'Your balance made the ==bill==.' Cut $356 from the voice line.",
+      "The payoff bars ($396 vs $356) show only a $40 gap and look almost identical. That weakens the stakes and doesn't reward the sound-off viewer. Show the $200 paid down as the bar, or say '$50 a payday cuts about $40 of interest this year.' Or state the dry loop-back: 'The Fed gets the headline. Your card gets the money.'",
+      "The caption has a caveat ('if you carry it all year'), but the reel never says interest shrinks as you pay down, so $356 looks exact. Add 'about' on screen: 'about $356'. Also the caption's first line repeats the hook word for word. Use the first line for the feeling instead: 'The headline scared you. The balance is the bill.'",
+      "Talkability is a bit bland. The point that the Fed blame is misplaced is good but gentle. Take a firmer stance in the caption or voice, like 'The Fed isn't why your card hurts. Your APR is.' This also gives the 'friend who blames the Fed' send CTA a sharper reason to exist."
+    ]
+  },
+  "scheduled_at": "2026-12-26T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 135",
+  "beats": [
+    {
+      "line": "Your card balance costs $396 a year.",
+      "text": "Your card balance costs ==$396== a year.",
+      "label": "the card",
+      "visual": {
+        "type": "count",
+        "number": "$396",
+        "label": "a year on ==$2,000== at 19.8%"
+      },
+      "cta": false
+    },
+    {
+      "line": "A quarter-point hike adds $5.",
+      "text": "The hike adds ==$5==",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "The Fed hike is why it hurts",
+        "fact": "A quarter-point hike adds about $5",
+        "flip_at": 1.4
+      },
+      "cta": false
+    },
+    {
+      "line": "The balance isn't a flaw. It's just expensive.",
+      "text": "Not a flaw. Just ==expensive==.",
+      "label": "no guilt",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "quarter-point hike",
+          "value": "$5",
+          "note": "extra a year"
+        },
+        "right": {
+          "label": "your balance",
+          "value": "$396",
+          "note": "interest a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Four $50 paydays make it $356. The hike made the news. Your balance made the bill.",
+      "text": "Your balance made the ==bill==.",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Yearly interest on the ==lower balance==",
+        "items": [
+          [
+            "Today",
+            "$396"
+          ],
+          [
+            "After $200 paid",
+            "$356"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your card balance costs ==$396== a year",
+  "cover_sub": "it's not the Fed",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.44
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-26T09:45:00-05:00",
+    "status": "queued"
+  }
+}

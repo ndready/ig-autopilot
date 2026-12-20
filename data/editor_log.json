@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Hook: \"Carry a $3,000 card balance?\" can be answered \"no\", and the skill bans openers like that. Lead with the feeling or the person, then the quiz. Try: \"That $3,000 on your card isn't free. Guess the monthly cost.\" Or: \"If you carry $3,000 on a card, guess this.\" Both take the reader's side and keep the number.",
-      "Stakes: $50 a month is easy to shrug off. Make the payoff the yearly figure. Change beat 3 or 4 to \"$49.50 x 12 = $594 a year\" and use $594 as the big count number. That's a real gap, and it loops back to the hook as \"the price of a $3,000 balance.\"",
-      "Beats 3 and 4 say the same thing. The reveal shows \"About $50 a month\" and the count then repeats \"$50 a month\". Merge them, or make the last beat the rule to remember, not a repeat. Beat 3 could show $49.50 and the 19.8% APR. Beat 4 could show $594 a year and \"Find your APR tonight\". That gives a new number on screen at each beat.",
-      "Shareability and talkability are weak: there's no reason to send it and nothing to answer. Add a 3-word comment prompt in the caption, such as \"What's your APR?\". Also name a recipient for a send: \"Send this to the friend who says 'it's only a small balance.'\" Use only one of the two.",
-      "Accuracy is fine: $3,000 x 19.8% / 12 = $49.50. Say \"about\" and \"example APR\" once on screen so nobody thinks 19.8% is their rate. Add \"before you pay anything down\" or similar in the caption so it doesn't read as a guarantee. Avoid repeating \"Carry a $3,000 card balance? Guess the monthly interest.\" verbatim in the caption. Write a different line, such as \"Your APR is on your card statement. Go look tonight.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Hook: \"That $3,000 on your card isn't ==free==. Guess the cost.\" is clear but flat. It names a thing they own and has one number, but no feeling and nothing on the reader's side. Try a not-your-fault or quiet-truth opener: \"Your card balance has a monthly price. Guess it.\" Or keep $3,000 and add the feeling: \"That $3,000 you're 'just carrying' costs money every month.\" The quiz setup still works.",
-      "Beat 4 line: \"That's $594 a year, the price of that balance. Find your APR tonight.\" \"The price of that balance\" is vague and clunky. Write \"That's $594 a year, just for carrying it.\" Then make the on-screen text a rule people can save: \"Balance x APR / 12 = monthly interest\", or keep \"Find your APR tonight\". Right now the last beat is an action with no memorable rule.",
-      "Beat 3 text: \"==$49.50== at an example 19.8% APR\" crowds the reveal. The reveal should show only the big $49.50 with a small \"at 19.8% APR\" label. Say \"example\" once, in the caption, not in all three places. It reads hedgy on screen and dilutes the stakes.",
-      "Talkability and shares are weak: there's no send line and nothing bold. Add a send line that names a person, such as \"Send this to the friend who says 'I'll just carry it.'\" Also change the caption comment prompt from \"What's your APR? Comment it.\" to a 3-word guess prompt such as \"Which did you pick?\", so people comment their quiz answer before checking the statement.",
-      "Beat 1 has no visual, while beats 2 to 4 are quiz, reveal and count. Give beat 1 a visual, such as a card-statement mock showing $3,000 with a blinking '?' on the interest line, so the cover shows the idea sound-off. Also keep the hook text and the first-beat text from repeating word for word. The quiz and reveal screens both show the same question, which is fine, but make sure the reveal visibly highlights $50 so the payoff lands in one second."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Beat 1 hook \"has a monthly price\" is vague, and a tired thumb has to translate it. Name the feeling or the quiz up front: \"Guess what your $3,000 card balance costs monthly.\" It's still under 10 words and one number. Or keep the current hook and let beat 2 carry the guess.",
-      "The payoff is split. The reveal screen shows $49.50, but the number that hits hardest is $594 a year, and it's buried in the last beat. Make $594 the loud number on the final frame and loop it back to the hook: \"$594 a year to 'just carry it'.\" Drop the $49.50 math from the on-screen text if you need space.",
-      "Beat 4 text \"==APR== x balance / 12 = interest\" is a formula over a $594 count visual. That's two ideas on one screen, and it reads like a worksheet. Pick one. Either show the $594 count alone, or show the rule as the saved line. Then put the action in the last on-screen text: \"Find your APR on the statement.\" Right now the action is only in the voiceover, and the beat is marked cta:false, so a sound-off viewer never sees it.",
-      "Accuracy and honesty: the 19.8% appears on screen as a plain fact (\"at 19.8% APR\"). Change the label to \"example APR\" so nobody thinks it's their rate. Say \"about $49.50\" and \"roughly APR x balance / 12\", because real card interest compounds daily and the exact figure will differ slightly. The math itself checks out: $3,000 x 19.8% = $594, and $594 / 12 = $49.50.",
-      "Talkability is mild. It's a correct lesson that doesn't take the reader's side. Add one line of permission or a mild stance, such as \"Not your fault, nobody reads the APR line.\" That gives people something to reply \"this is me\" to. The caption's \"Which did you pick?\" is fine for comments, but the send line is a stock template. Make it more specific: \"Send this to the friend who says 'it's only $50 a month.'\" Use it only if you didn't use a send CTA on the last post."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Hook: \"Guess what your $3,000 card balance costs monthly.\" is clear, with one number and no math. But it opens on a task, not a feeling. Try the 'not your fault' angle you already have in beat 3: \"Your $3,000 card balance costs more than you think.\" Or keep the quiz and open on the scene: \"Your card balance has a monthly price tag.\" Either way, don't go back to the brief's \"Carry a $3,000 card balance?\", which a reader can answer with \"no\".",
-      "Beat 3: \"Not your fault, nobody reads the APR line\" is the best line in the draft (permission, takes the reader's side), but it's buried in the reveal. Say it in the voiceover on beat 1 or 2 so it works as a hook. Keep the reveal on-screen text short and punchy.",
-      "Quiz design: $50 sits in the middle and is the answer, and middle options tend to get picked as the safe guess, so the reveal is no surprise. Reorder to \"$20 / $90 / $50\", or use $30 / $50 / $120 so more people guess wrong. A wrong guess drives the 'no way' reaction.",
-      "Final beat: the on-screen text says \"Find your APR on the statement\" while the count visual shows $594. That's two focal points. Make $594 the big number, with the label \"a year to just carry it\". Put the action in the voiceover and caption, or on a separate end card. The beat should end with one rule to remember, e.g. \"Balance x APR / 12 = monthly interest\".",
-      "Shareability and talkability are weak: there's no send or comment prompt. The CTA is only \"find your APR\", and the caption ends with the generic follow line. Add a 3-word comment prompt to the caption, such as \"What's your APR?\", or a named send line (\"Send to the friend who says 'I'm just carrying it'\"). Use only one of the two, and don't repeat the \"Send this to the friend who...\" template the playbook flags."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6,
     "pass": false,
     "notes": [
@@ -3463,6 +3415,54 @@
       "Stakes and talkability: $120 is a small number, so the post stays correct and bland. Make one line bolder and arguable, such as 'A $30 Target run isn't a treat. It's a fifth payday.' Move the twist beat's strongest phrase into the on-screen text, which is currently the flat 'One slip adds a fifth payday'. Add a comment hook in the caption that takes 3 words, e.g. 'What's your January number?'.",
       "Shareability: 'the friend who says gifts are a one-month thing' is an odd person that nobody says out loud. Name a real line instead: 'Send this to the friend who says \"I'll clear it after the holidays.\"' Also, the beat 1 visual label repeats the on-screen text ('last Christmas' twice). Change the label to 'still on the card' and let the headline carry the phrase.",
       "Loop-back: the last beat is a rule, which is fine, but the playbook suggests testing a dry-humour closer. Try 'January you stays just as tired. The $30 still goes out.' as the last voice line, and keep '$0 by April' on screen so the ending returns to the hook's $120. Also swap the second 'count' visual for a checklist or a before/after ('Nothing new' vs 'One slip') so the visuals vary more than count, split, bars, count."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Numbers are inconsistent. The hook says $33 a month, the versus beat says $5 and $396 a year, and the last beat says $33 again. That is three numbers and a monthly/yearly switch, so a sound-off viewer has to do math. Pick one unit. Either hook 'Your $2,000 card costs $396 a year.' with a versus of $5 vs $396, or stay monthly with '$0.42 vs $33 a month'. Don't use both.",
+      "The math holds up: $2,000 x 19.8% is $396 a year, about $33 a month, and a 0.25-point hike adds about $5. But it only works if the balance stays at $2,000 and the rate is 19.8%. Put 'at 19.8%' on screen in beat 1 or 3, and say 'if you carry the balance' once. Right now the rate appears only in the caption.",
+      "Last beat, 'Aim extra payday money at the $33, not the headline', is muddled. The $33 is a month of interest, not the thing to pay down. Rewrite it as 'Send extra payday money to the balance.' with on-screen text like 'Pay the balance, not the news.' That gives one clear action and loops back to the hook.",
+      "Beat 2 is headline-first, which the playbook says to stop. The Fed hike framing held only 0.8s in our data. The flip also needs the viewer to know what the hike is. Open on what they own and feel, such as 'Your card statement isn't the Fed's fault.' Then cut the flip to one short contrast. Make the myth text shorter than 'The Fed hike is why your card hurts'.",
+      "Talkability and shareability are weak. There is no side taken and nobody to send it to. Add one bold stance, for example 'The headline is $5. Your habit is $396.' Then close the caption with a named-person send CTA such as 'Send this to the friend who blames the Fed for their card.' Add a 3-word comment question like 'What's your APR?'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your card quietly costs $396 a year.' is clear, but 'quietly' is filler and the line has no feeling. Try 'Your $2,000 card balance costs $396 a year.' (one number plus the thing they own, so the reader instantly knows if it's about them). Keep the Fed out of the hook, since headline-first hooks held under 1s in our data.",
+      "Beat 2 line: 'that's not the Fed's fault.' is slightly wrong and it's the abstract 'Fed' word the playbook warns about. The hike does add $5. Write 'The Fed hike adds $5. The balance adds $396.' Cut the flip beat's 'Your balance did' and the 'Your habit is $396' line in beat 3. They sound like blame, and the voice rule is never shame. Take the reader's side: 'The balance isn't a character flaw. It's just expensive.'",
+      "Beat 4 (bars) is the weakest visual and the weakest payoff. '$2,000 to $1,800' is barely a visible difference, and the $200 shows up from nowhere as a third number. Show what the action saves, e.g. bars of interest per year: '$396 now' vs '$356 after $200 extra' (200 x 19.8% = $39.60), or drop the new number and end on '$5 vs $396' again. The last beat should loop back to the hook's $396.",
+      "Usefulness: 'Send extra payday money to the balance' has no amount. Give one doable action on screen and in the caption, such as 'Set a $50 transfer on payday.' Add a save-friendly rule of thumb: '$ balance x APR = yearly cost.' People will need that again.",
+      "Talkability and caption: the caption repeats the hook word for word and ends on two asks (send plus a question). Pick one. 'What's your APR?' is a good 3-word comment prompt, so keep that and move the send line to another post. Add a dry line like 'The headline is loud. The statement is louder.' so it sounds like a person, not a worksheet."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Hook 'Your $2,000 card costs $396 a year.' is thing-you-own plus a number, which is right, but it has two numbers and no feeling. The reader has to do a little math to feel it. Try 'Your card isn't the Fed's fault.' as a contradiction, or keep the $396 and cut '$2,000' from the hook line. Show $2,000 in the first visual instead.",
+      "The brief's hook was '$33 a month'. The draft switched to '$396 a year', which is a better stakes number. But then beat 4 shows $50, $200, $396 and $356 in one beat, which is a number chain. Keep one pair on screen: 'Today $396' vs 'After $200 paid $356'. Drop '$50' from the on-screen text and say it only in the voice line.",
+      "Two ideas are competing: 'the Fed hike is small' and 'pay the balance down'. The 'balance x APR' checklist in beat 3 is a third step. Cut beat 3's formula to one visual line. Make the reel one idea: 'The headline costs you $5. Your balance costs $396.'",
+      "Accuracy: the $5 hike figure is right only for a quarter-point (0.25% x $2,000), and 'quarter-point' appears only in the caption. Say 'a quarter-point hike adds $5' in beat 2's flip fact. Also, '$396 to $356' is a yearly run-rate on a $1,800 balance, not a saving after four paydays. Label it 'yearly interest on the lower balance' so it doesn't read as an instant cut.",
+      "Beat 3's voice line, 'The balance isn't a flaw. It's just expensive.', is the best line in the draft (permission, a bit dry) but it isn't on screen. Put it on screen as the beat text, and move the formula to the caption. The reel is also missing a dry loop-back ending, as the playbook suggests. Try ending with 'The headline costs $5. The balance costs $396.' or 'The hike made the news. Your balance made the bill.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your card balance costs $396 a year.' doesn't say whose balance. A viewer with $800 on the card will think it isn't about them. Write 'Your $2,000 card costs ==$396== a year.' The viewer owns a thing and sees one number, and the $2,000 also appears in the count visual's label.",
+      "Beats 2 and 3 repeat each other. The flip says the hike adds $5, then the versus shows $5 vs $396 again. Fold the contrast into the flip, or cut beat 3's visual. Use the freed beat to show the action, such as a $50 payday transfer stacking up. Keep the 'not a flaw' line as a quiet voiceover, not a full beat.",
+      "Beat 4 voiceover is too long and number-heavy: 'Four $50 paydays make it $356. The hike made the news. Your balance made the bill.' That's $50, $356 and a lot of reading. Split it. Voice: 'Send $50 each payday.' Screen: 'Your balance made the ==bill==.' Cut $356 from the voice line.",
+      "The payoff bars ($396 vs $356) show only a $40 gap and look almost identical. That weakens the stakes and doesn't reward the sound-off viewer. Show the $200 paid down as the bar, or say '$50 a payday cuts about $40 of interest this year.' Or state the dry loop-back: 'The Fed gets the headline. Your card gets the money.'",
+      "The caption has a caveat ('if you carry it all year'), but the reel never says interest shrinks as you pay down, so $356 looks exact. Add 'about' on screen: 'about $356'. Also the caption's first line repeats the hook word for word. Use the first line for the feeling instead: 'The headline scared you. The balance is the bill.'"
     ]
   }
 ]

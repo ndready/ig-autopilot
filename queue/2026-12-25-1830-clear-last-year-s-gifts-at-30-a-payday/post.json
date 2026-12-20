@@ -87,7 +87,7 @@
     ]
   },
   "scheduled_at": "2026-12-25T18:30:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -197,5 +197,6 @@
     "file": "story.jpg",
     "scheduled_at": "2026-12-25T20:30:00-05:00",
     "status": "queued"
-  }
+  },
+  "cancelled_reason": "replaced (gate: Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.; Include at least one worked calc)"
 }

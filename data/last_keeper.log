@@ -50,3 +50,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.1s
+[autopilot] generate: 2026-12-25-1830-clear-last-year-s-gifts-at-30-a-payday-r1 (reel, editor 6.4, hook #13 score 86, grade 0.9, gate pass)
+[autopilot] keeper: replaced 2026-12-25-1830-clear-last-year-s-gifts-at-30-a-payday (gate: Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.; Include at least one worked calc) -> 2026-12-25-1830-clear-last-year-s-gifts-at-30-a-payday-r1
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Numbers are inconsistent. The hook says $33 a month, the versus beat says $5 and $396 a year, and the last beat says $33 again. That is three numbers and a monthly/yearly switch, so a sound-off viewer has to do math. Pick one unit. Either hook 'Your $2,000 card costs $396 a year.' with a versus of $5 vs $396, or stay monthly with '$0.42 vs $33 a month'. Don't use both.", "The math holds up: $2,000 x 19.8% is $396 a year, about $33 a month, and a 0.25-point hike adds about $5. But it only works if the balance stays at $2,000 and the rate is 19.8%. Put 'at 19.8%' on screen in beat 1 or 3, and say 'if you carry the balance' once. Right now the rate appears only in the caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook: 'Your card quietly costs $396 a year.' is clear, but 'quietly' is filler and the line has no feeling. Try 'Your $2,000 card balance costs $396 a year.' (one number plus the thing they own, so the reader instantly knows if it's about them). Keep the Fed out of the hook, since headline-first hooks held under 1s in our data.", "Beat 2 line: 'that's not the Fed's fault.' is slightly wrong and it's the abstract 'Fed' word the playbook warns about. The hike does add $5. Write 'The Fed hike adds $5. The balance adds $396.' Cut the flip beat's 'Your balance did' and the 'Your habit is $396' line in beat 3. They sound like blame, and the voice rule is never shame. Take the reader's side: 'The balance isn't a character flaw. It's just expensive.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.5) -> rewrite: ["Hook 'Your $2,000 card costs $396 a year.' is thing-you-own plus a number, which is right, but it has two numbers and no feeling. The reader has to do a little math to feel it. Try 'Your card isn't the Fed's fault.' as a contradiction, or keep the $396 and cut '$2,000' from the hook line. Show $2,000 in the first visual instead.", "The brief's hook was '$33 a month'. The draft switched to '$396 a year', which is a better stakes number. But then beat 4 shows $50, $200, $396 and $356 in one beat, which is a number chain. Keep one pair on screen: 'Today $396' vs 'After $200 paid $356'. Drop '$50' from the on-screen text and say it only in the voice line."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.4s
