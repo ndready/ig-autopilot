@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-24",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 6,
+  "topic": "New Year's Eve night out receipt",
+  "angle": "Example receipt: ride $35, cover $25, 3 drinks $45, ride home $35 is $140. Pick your cap before surge pricing does. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "Your $70 New Year's Eve is ==$140== once rides count.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Your $70 New Year's Eve is ==$140== once rides count.",
+      "score": 88
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who says 'it's just ==one night==.'",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Your ==ride home== costs more than the cover charge.",
+      "score": 72
+    },
+    {
+      "formula": 19,
+      "text": "Pick your ==cap== before surge pricing picks it.",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to go out. Just ==know== the number.",
+      "score": 66
+    }
+  ],
+  "caption": "Example night, not a quote: rides alone cost as much as cover and drinks, and surge pricing can push them higher.\nSend this to the friend who says 'it's just one night'.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 62,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.7,
+    "hook_words": 10,
+    "numbers": 5,
+    "humanizer": 97,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out: $25 cover + $45 drinks = $70, two $35 rides = $70, total $140. The hook, versus, receipt and count beats all agree. Keep it that way if you edit any number.",
+      "Hook 'Your $70 New Year's Eve is $140 once rides count.' is a named scene with an A-vs-B contrast, which fits the rules. But 'once rides count' is flat. Try 'Your $70 New Year's Eve is $140 by the ride home.' It ends on a thing the viewer owns and sets up the loop-back.",
+      "Beat 2 text 'Four lines, $140' is filler and says nothing the receipt doesn't. Replace it with something the viewer feels, such as 'The receipt nobody budgets for.' Also check the receipt values: '[-$35]' with brackets looks like a template artifact and should render as '-$35'.",
+      "Beat 3 repeats the receipt, since the two rides are already visible. Make the twist land harder by showing the rides stacked against the party as one bar contrast ('$70 rides vs $70 party'). Or cut it and give that time to a clearer payoff. Reels this short shouldn't spend a beat restating a total.",
+      "The last beat doesn't loop back to the hook, and its checklist has no number. 'Pick your cap before you leave' is vague. Write 'Cap the night at $100. Book the ride home first.' Or end on a dry loop-back like 'Midnight is free. The $70 in rides isn't.' It also needs the permission the account runs on. One line like 'Go out. Just know the number.' takes the reader's side and gives people something to reply to.",
+      "Stakes are modest: a $140 night is relatable but not shocking. Surge is only a caption caveat. If you can do it without inventing facts, show 'rides $70, surge could add more' on screen. Or frame the cap as a number to protect, like 'a $100 cap leaves $40 in your pocket.' The send CTA in the caption names the friend, which is good. Make sure it isn't the same send line as the last two posts."
+    ]
+  },
+  "scheduled_at": "2026-12-24T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 127",
+  "beats": [
+    {
+      "line": "Your $70 New Year's Eve is $140 once rides count.",
+      "text": "Your $70 New Year's Eve is ==$140== once rides count.",
+      "label": "new year's eve",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the plan",
+          "value": "$70",
+          "note": "cover plus 3 drinks"
+        },
+        "right": {
+          "label": "the real night",
+          "value": "$140",
+          "note": "rides count too"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Rides, $35 each. Cover, $25. Three drinks, $45.",
+      "text": "Four lines, ==$140==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$140== night out",
+        "items": [
+          [
+            "Ride there",
+            "[-$35]"
+          ],
+          [
+            "Cover",
+            "[-$25]"
+          ],
+          [
+            "3 drinks",
+            "[-$45]"
+          ],
+          [
+            "Ride home",
+            "[-$35]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$140]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rides alone cost as much as the party.",
+      "text": "Rides cost as much as the ==party==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$70",
+        "label": "on rides alone, same as ==cover and drinks=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Midnight is free. The ride home isn't.",
+      "text": "Midnight is free. The ==ride== isn't.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you go out",
+        "items": [
+          "Pick your cap before you leave",
+          "Know your ride home before drink one"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your $70 night is ==$140==",
+  "cover_sub": "most people guess low",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.568
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-24T20:30:00-05:00",
+    "status": "queued"
+  }
+}
