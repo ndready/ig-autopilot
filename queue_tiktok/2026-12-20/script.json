@@ -1,0 +1,262 @@
+{
+  "topic": "Hết giảm 2% VAT từ 1/1/2027: người mua trả thêm bao nhiêu, ai không bị ảnh hưởng, mốc nào quyết định 8% hay 10%",
+  "episode": "VAT về 10%",
+  "beats": [
+    {
+      "say": "Từ 1/1, nếu không gia hạn, VAT về 10%. Bạn trả thêm đúng 2% sao?",
+      "scene": {
+        "type": "hook",
+        "kicker": "NẾU KHÔNG GIA HẠN: VAT TỪ 1/1/2027",
+        "title": "VAT 8% về 10%: bạn trả thêm ==đúng 2%==?",
+        "sub": "Chưa chắc."
+      }
+    },
+    {
+      "say": "Không đúng. Nếu giá chưa thuế giữ nguyên, tổng tiền bạn trả chỉ tăng khoảng 1,85%. Và có nhóm hàng chẳng đổi một xu. Mình mổ xẻ nhé.",
+      "scene": {
+        "type": "stat",
+        "kicker": "CON SỐ THẬT",
+        "value": 1.85,
+        "display": "1,85",
+        "prefix": "+",
+        "unit": "%",
+        "label": "Tổng tiền khách trả tăng thêm (giá chưa thuế giữ nguyên)",
+        "delta": {
+          "dir": "up",
+          "text": "Thuế suất tăng 2 điểm %"
+        },
+        "source": "Luật Kim Hải, 11/12/2026; tự tính lại 1,10 ÷ 1,08"
+      }
+    },
+    {
+      "say": "Có 3 mảnh ghép. Một, con số thật. Hai, ai không bị ảnh hưởng. Ba, mốc quyết định bạn trả 8% hay 10%.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 MẢNH GHÉP",
+        "title": "Lộ trình",
+        "items": [
+          {
+            "title": "Con số thật",
+            "sub": "Tăng bao nhiêu tiền",
+            "cue": "con số thật"
+          },
+          {
+            "title": "Ai không bị ảnh hưởng",
+            "sub": "Nhóm vốn không được giảm",
+            "cue": "không bị ảnh hưởng"
+          },
+          {
+            "title": "Mốc 8% hay 10%",
+            "sub": "Tính theo ngày nào",
+            "cue": "8% hay 10%"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Số minh họa nhé. Món hàng giá chưa thuế 10 triệu. Giờ bạn trả 10,8 triệu. Từ 1/1, bạn trả 11 triệu.",
+      "scene": {
+        "type": "compare",
+        "kicker": "MẢNH 1",
+        "title": "Món hàng 10 triệu chưa thuế",
+        "left": {
+          "label": "Hiện nay (VAT 8%)",
+          "value": "10,8 triệu",
+          "desc": "10 triệu + thuế 8%",
+          "tone": "win",
+          "cue": "10,8 triệu"
+        },
+        "right": {
+          "label": "Từ 1/1 (VAT 10%)",
+          "value": "11 triệu",
+          "desc": "10 triệu + thuế 10%",
+          "tone": "bad",
+          "cue": "11 triệu"
+        },
+        "note": "Số minh họa",
+        "source": "Luật Kim Hải, 11/12/2026"
+      }
+    },
+    {
+      "say": "Vì 10% tính trên giá chưa thuế. Phép chia là 1,10 chia 1,08. Kết quả: tăng khoảng 1,85%. Thuế tăng 2 điểm, nhưng tiền bạn trả chưa tới 2%.",
+      "scene": {
+        "type": "flow",
+        "kicker": "VÌ SAO KHÔNG PHẢI 2%",
+        "title": "Cách ra con số",
+        "steps": [
+          {
+            "title": "Thuế tính trên giá chưa thuế",
+            "sub": "Mốc gốc là 100%",
+            "cue": "giá chưa thuế"
+          },
+          {
+            "title": "1,10 ÷ 1,08",
+            "sub": "Tổng trả: 110% so với 108%",
+            "cue": "1,10 chia 1,08"
+          },
+          {
+            "title": "Tăng khoảng 1,85%",
+            "sub": "Chưa tới 2%",
+            "cue": "1,85%"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh hai. Viễn thông, ngân hàng, chứng khoán, bảo hiểm, bất động sản vốn đã bị loại khỏi diện giảm. Kim loại, khai khoáng trừ than, và hàng chịu thuế tiêu thụ đặc biệt cũng vậy. Xăng thì không bị loại, nên vẫn thuộc diện được giảm. Nhóm bị loại chưa từng được giảm, nên từ 1/1 chẳng đổi một xu. Có loại còn không chịu VAT, như tín dụng hay bảo hiểm nhân thọ.",
+      "scene": {
+        "type": "list",
+        "kicker": "MẢNH 2: AI KHÔNG BỊ",
+        "title": "Không được giảm, nên không đổi",
+        "items": [
+          {
+            "title": "Viễn thông, tài chính",
+            "sub": "Ngân hàng, chứng khoán",
+            "tone": "good",
+            "cue": "Viễn thông"
+          },
+          {
+            "title": "Bảo hiểm",
+            "sub": "Không thuộc diện giảm 2%",
+            "tone": "good",
+            "cue": "bảo hiểm"
+          },
+          {
+            "title": "Bất động sản",
+            "sub": "Không thuộc diện giảm 2%",
+            "tone": "good",
+            "cue": "bất động sản"
+          },
+          {
+            "title": "Kim loại, khai khoáng",
+            "sub": "Trừ than; hàng TTĐB (xăng vẫn được giảm)",
+            "tone": "good",
+            "cue": "Kim loại"
+          }
+        ],
+        "source": "Nghị quyết 204/2025/QH15, Điều 1 (Thư viện Pháp luật); Luật Thuế GTGT 2024, Điều 5"
+      }
+    },
+    {
+      "say": "Mảnh ba, mốc quyết định. Ví dụ minh họa: đặt hàng 30/12, giao ngày 2/1. Với hàng hóa, thuế tính theo lúc giao hàng, hoặc lập hóa đơn. Không theo ngày ký hợp đồng hay ngày cọc. Nên đơn này vẫn có thể chịu 10%. Dịch vụ thu tiền trước thì có thể khác.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "MẢNH 3: MỐC QUYẾT ĐỊNH",
+        "title": "Đặt cọc không giữ được 8%",
+        "points": [
+          {
+            "label": "30/12",
+            "value": "Đặt hàng, đặt cọc",
+            "desc": "Chưa tạo mốc tính thuế",
+            "cue": "30/12"
+          },
+          {
+            "label": "2/1",
+            "value": "Giao hàng",
+            "desc": "Có thể chịu 10%",
+            "cue": "2/1"
+          },
+          {
+            "label": "Mốc tính thuế",
+            "value": "Giao hàng / hóa đơn",
+            "desc": "Không phải ngày cọc; dịch vụ thu tiền trước có thể khác",
+            "cue": "lập hóa đơn"
+          }
+        ],
+        "note": "Số minh họa",
+        "source": "Thư viện Pháp luật, 15/12/2026 (Điều 8 Luật Thuế GTGT 2024); Fastca, 26/11/2026 (ví dụ ngày: Số minh họa)"
+      }
+    },
+    {
+      "say": "Cập nhật tới giữa tháng 12: các nguồn pháp lý chưa thấy văn bản gia hạn. Việc gia hạn mới ở diện nghiên cứu, chưa phải quyết định.",
+      "scene": {
+        "type": "doc",
+        "kicker": "HIỆN TRẠNG",
+        "source": "Luật Kim Hải, 11/12/2026; Thư viện Pháp luật, 14/12/2026",
+        "title": "Chưa có văn bản gia hạn",
+        "quote": "Tính đến ngày 11/12/2026, ==chưa có nghị quyết hay nghị định nào== kéo dài việc giảm thuế GTGT sang năm 2027."
+      }
+    },
+    {
+      "say": "Nếu giá niêm yết đã gồm thuế và người bán giữ giá, họ gánh phần chênh. Nếu họ tăng giá, bạn gánh.",
+      "scene": {
+        "type": "compare",
+        "kicker": "TÚI TIỀN CỦA BẠN",
+        "title": "Ai gánh phần chênh?",
+        "left": {
+          "label": "Người bán giữ giá",
+          "value": "Người bán gánh",
+          "desc": "Giá niêm yết đã gồm thuế",
+          "tone": "win",
+          "cue": "giữ giá"
+        },
+        "right": {
+          "label": "Người bán tăng giá",
+          "value": "Người mua gánh",
+          "desc": "Bạn trả cao hơn",
+          "tone": "bad",
+          "cue": "tăng giá"
+        },
+        "source": "Suy ra từ cách tính thuế; taf.vn; Mr Wick Kiểm toán"
+      }
+    },
+    {
+      "say": "Tính đến giờ chưa thấy văn bản gia hạn. Hàng hóa thì thuế tính theo ngày giao hoặc lập hóa đơn, không phải ngày cọc. Đơn nào giao sát 1/1, hãy hỏi người bán rõ mức thuế. Tập sau: đọc hóa đơn VAT sao cho khỏi bị tính sai.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "GHI NHỚ",
+        "title": "Hàng hóa: thuế tính theo ==ngày giao== hoặc lập hóa đơn, không theo ngày cọc",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: đọc hóa đơn VAT"
+      }
+    }
+  ],
+  "caption": "Nếu không gia hạn, VAT 8% về 10% từ 1/1/2027. Nhưng nếu giá chưa thuế giữ nguyên, bạn không trả thêm đúng 2%, mà khoảng 1,85%. Nhóm hàng không thuộc diện giảm thì không đổi. Với hàng hóa, mốc quyết định là ngày giao hoặc lập hóa đơn, không phải ngày cọc. Bạn đang có đơn hàng nào giao sát Tết dương không? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#VAT",
+    "#thue",
+    "#taichinh",
+    "#kinhte",
+    "#luatmoi",
+    "#moxe90s"
+  ],
+  "sources": [
+    {
+      "name": "Thư viện Pháp luật, toàn văn Nghị quyết 204/2025/QH15 (Điều 1, Điều 2)",
+      "url": "https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/ho-tro-phap-luat/chinh-sach-moi/88356/da-co-toan-van-nghi-quyet-204-2025-qh15-ve-giam-thue-gia-tri-gia-tang-giam-2-thue-gtgt-den-het-nam-2026"
+    },
+    {
+      "name": "Thư viện Pháp luật, 14/12/2026",
+      "url": "https://thuvienphapluat.vn/phap-luat/nam-2027-co-giam-thue-gtgt-khong-nam-2027-con-uu-dai-thue-nao-co-giam-thue-gtgt-2-nam-2027-khong-307505.html"
+    },
+    {
+      "name": "Thư viện Pháp luật, chính sách giảm 2% có được gia hạn không",
+      "url": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/chinh-sach-giam-2-thue-gtgt-co-duoc-gia-han-nam-2027-khong-240161.html"
+    },
+    {
+      "name": "Luật Kim Hải, 11/12/2026",
+      "url": "https://luatkimhai.com/cam-nang/thue-gtgt-2027-tro-lai-10-phan-tram-het-giam-2-hoa-don-hop-dong"
+    },
+    {
+      "name": "Thư viện Pháp luật, 15/12/2026 (Điều 8 Luật Thuế GTGT 2024)",
+      "url": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/thue-gtgt-2027-nhung-hang-hoa-dich-vu-nao-tang-tu-8-len-10-52620.html"
+    },
+    {
+      "name": "Thư viện Pháp luật, đối tượng không chịu thuế GTGT (Điều 5 Luật Thuế GTGT 2024)",
+      "url": "https://thuvienphapluat.vn/ma-so-thue/phap-luat-thue/thue-gtgt-la-gi-ai-la-nguoi-nop-thue-gtgt-75852-225213.html"
+    },
+    {
+      "name": "Fastca, 26/11/2026",
+      "url": "https://fastca.vn/het-giam-thue-gtgt-2-tu-01-01-2027"
+    },
+    {
+      "name": "Mr Wick Kiểm toán",
+      "url": "https://mrwickkiemtoan.vn/giao-hang-31-12-2026-hoa-don-thue-suat-8-hay-10-p781.html"
+    },
+    {
+      "name": "taf.vn",
+      "url": "https://taf.vn/het-giam-thue-gtgt-tu-2027.html"
+    }
+  ],
+  "est_seconds": 90.1
+}

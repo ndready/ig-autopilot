@@ -1,10 +1,11 @@
-[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'web_search_tool_result', 'thinking', 'text'], 7301 chars), retrying with 12000
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: Vàng thế giới giảm hai tuần liền nhưng vàng miếng SJC vẫn neo quanh 136 triệu đồng/lượng. Khoảng chênh với giá thế giới quy đổi lên tới khoảng 20 triệu đồng/lượng. Đây là cơ chế giá vàng trong nước, không phải khuyến nghị mua hay bán.
+[autopilot] tiktok topic: Hết giảm 2% VAT từ 1/1/2027 (8% về 10%): người mua thực sự trả thêm bao nhiêu, ai không bị ảnh hưởng, và mốc nào quyết định bạn phải trả 8% hay 10%
 [autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
-[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 11301 chars), retrying with 24000
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok voice: edge, 10 lines, 103.4s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-19/video.mp4 in 251s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-19 (103s, voice edge, check fixed)
+[autopilot] tiktok voice: edge failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o
+[autopilot] tiktok voice: elevenlabs failed: ELEVENLABS_API_KEY / voice id not set
+[autopilot] tiktok voice: fpt failed: FPT_TTS_API_KEY not set
+[autopilot] tiktok voice: piper, 10 lines, 87.0s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-20/video.mp4 in 158s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-20 (87s, voice piper, check fixed)
