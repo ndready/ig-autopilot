@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-26",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Recovering from a December overspend without a crash month",
+  "angle": "Example: $300 of overspend as a one-week crash vs $75 on each of 4 paydays; the calm version is the one you'll finish.",
+  "pillar": "guilt_free",
+  "score": 73,
+  "hook_formula": 22,
+  "hook": "Your December statement doesn't need a $300 ==crash== week.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 79,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your December statement doesn't need a $300 ==crash== week.",
+      "score": 79
+    },
+    {
+      "formula": 10,
+      "text": "Overspent in December? Don't ==punish== January.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==recover== slowly from December.",
+      "score": 68
+    },
+    {
+      "formula": 2,
+      "text": "Stop crash-dieting your ==wallet== after December.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "For everyone hiding from their ==December== statement.",
+      "score": 64
+    }
+  ],
+  "caption": "Your December card statement doesn't need a $300 crash week.\nA crash month is just guilt with a spreadsheet. $75 a week for four weeks is the same $300, and the version you'll actually finish.\nSend this to the friend hiding from their statement.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Pay cadence doesn't match the audience. They're paid monthly, but the math runs on weekly $75 while the brief said '$75 on each of 4 paydays'. Playbook: match math to a monthly paycheck. Change beat 3 to '$75 on payday' or say 'paid weekly' on screen. Better still, use $100 x 3 months so the $300 spreads across real paychecks and the plan is easy to set up.",
+      "Hook word 'crash week' is a little abstract, and the caption then says 'crash month'. Pick one term. Try the hook 'Your December statement doesn't need a $300 punishment.' It's a clearer contradiction and takes the reader's side. Keep 'crash' only if the receipt visual makes it concrete.",
+      "Beat 2 line 'Cutting $300 in one week feels brave. By Wednesday, it's a fight.' is a good dry beat, but the versus note 'a week, you finish' is clumsy. Write 'one week, over by Wednesday' vs '$75 a week, done by January 23'. That gives a date, not just a vibe.",
+      "Beat 3 is a bare number card with a vague cut. '$75 a week: one coffee-and-takeout cut a day' is about $11 a day, which the viewer can't picture. Use two named scenes: '1 delivery order skipped + 1 Target run skipped = about $75'. The action also becomes something they can do today, which beat 3 and the caption currently lack.",
+      "The ending doesn't loop back to the hook or land the dry-humour line the playbook suggests. 'Same $300. Smaller bites.' is fine but 'you'll finish' is flat. Try the last line 'January you stays tired. The $300 still gets paid.' The caption's 'guilt with a spreadsheet' is the strongest line and should be on screen. Also keep the send CTA, since it names the friend and works well."
+    ]
+  },
+  "scheduled_at": "2026-12-26T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 140",
+  "beats": [
+    {
+      "line": "Your December card statement doesn't need a $300 crash week.",
+      "text": "Your December statement doesn't need a $300 ==crash== week.",
+      "label": "the statement",
+      "visual": {
+        "type": "receipt",
+        "title": "December card, the ==$300== over",
+        "items": [
+          [
+            "Gifts over",
+            "[-$120]"
+          ],
+          [
+            "Takeout over",
+            "[-$90]"
+          ],
+          [
+            "Travel over",
+            "[-$60]"
+          ],
+          [
+            "Sales over",
+            "[-$30]"
+          ]
+        ],
+        "total": [
+          "Over budget",
+          "[-$300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Cutting $300 in one week feels brave. By Wednesday, it's a fight.",
+      "text": "Crash week vs calm weeks",
+      "label": "the crash",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "crash week",
+          "value": "$300",
+          "note": "brave, then over by Wednesday"
+        },
+        "right": {
+          "label": "calm weeks",
+          "value": "$75",
+          "note": "a week, you finish"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Try $75 a week. One small cut a day.",
+      "text": "One coffee-and-takeout cut a day",
+      "label": "the calm",
+      "visual": {
+        "type": "count",
+        "number": "$75",
+        "label": "a week: one ==coffee-and-takeout== cut a day"
+      },
+      "cta": false
+    },
+    {
+      "line": "Don't punish January. Same $300, smaller bites.",
+      "text": "Same $300. Smaller ==bites==.",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "A crash month fixes December",
+        "fact": "Same $300. Smaller bites, and you'll finish.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "$300 over? Don't ==punish== January",
+  "cover_sub": "the version you'll finish",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.632
+  }
+}
