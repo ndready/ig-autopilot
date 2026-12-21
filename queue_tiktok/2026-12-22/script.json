@@ -1,0 +1,245 @@
+{
+  "topic": "Lãi suất liên ngân hàng tuần 14-18/12/2026: vì sao qua đêm 1,5% mà 2 tuần 8,1%",
+  "episode": "Lãi liên ngân hàng",
+  "beats": [
+    {
+      "say": "Qua đêm 1,5%. 2 tuần 8,1%. Sao chênh vậy?",
+      "scene": {
+        "type": "hook",
+        "kicker": "LIÊN NGÂN HÀNG 18/12",
+        "title": "Qua đêm ==1,5%==. 2 tuần --8,1%--. Sao chênh vậy?",
+        "sub": "Cùng một đồng tiền"
+      }
+    },
+    {
+      "say": "Số chốt 18/12, chênh hơn 5 lần. Giá tiền tính theo thời hạn, không chỉ theo dư hay thiếu.",
+      "scene": {
+        "type": "stat",
+        "kicker": "CHÊNH HƠN 5 LẦN",
+        "value": 8.1,
+        "display": "8,1",
+        "unit": "%",
+        "label": "Lãi VND liên ngân hàng 2 tuần, chốt 18/12",
+        "delta": {
+          "dir": "up",
+          "text": "Cùng ngày, qua đêm chỉ 1,5%"
+        },
+        "source": "Thời báo Ngân hàng, VIRA"
+      }
+    },
+    {
+      "say": "Có 3 mảnh ghép. Một, giá theo thời hạn. Hai, trả tiền để yên tâm. Ba, túi tiền của bạn.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 MẢNH GHÉP",
+        "items": [
+          {
+            "title": "Giá theo thời hạn",
+            "sub": "Không chỉ cung cầu",
+            "cue": "thời hạn"
+          },
+          {
+            "title": "Trả tiền để yên tâm",
+            "sub": "Chốt sổ cuối năm",
+            "cue": "yên tâm"
+          },
+          {
+            "title": "Tác động tới túi tiền",
+            "sub": "Lãi gửi, lãi vay",
+            "cue": "túi tiền"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Ngày 18/12, qua đêm 1,5%. 1 tuần 1,9%. 2 tuần nhảy lên 8,1%. 1 tháng 8,4%.",
+      "scene": {
+        "type": "bars",
+        "kicker": "MẢNH 1: GIÁ THEO THỜI HẠN",
+        "title": "Lãi VND liên ngân hàng, 18/12",
+        "items": [
+          {
+            "label": "Qua đêm",
+            "value": 1.5,
+            "display": "1,5%",
+            "cue": "qua đêm"
+          },
+          {
+            "label": "1 tuần",
+            "value": 1.9,
+            "display": "1,9%",
+            "cue": "1 tuần"
+          },
+          {
+            "label": "2 tuần",
+            "value": 8.1,
+            "display": "8,1%",
+            "hl": true,
+            "tone": "up",
+            "cue": "2 tuần"
+          },
+          {
+            "label": "1 tháng",
+            "value": 8.4,
+            "display": "8,4%",
+            "tone": "up",
+            "cue": "1 tháng"
+          }
+        ],
+        "source": "Thời báo Ngân hàng, VIRA 18/12"
+      }
+    },
+    {
+      "say": "Tiền ngắn hạn đang dư cục bộ. Yuanta cho rằng một phần do Kho bạc Nhà nước chuyển tiền sang ngân hàng. Nhưng dư đêm nay chưa chắc dư cả tháng.",
+      "scene": {
+        "type": "compare",
+        "kicker": "MẢNH 1: DƯ NGẮN, CHƯA DƯ DÀI",
+        "title": "Tiền dư không đồng nghĩa với sẵn có",
+        "left": {
+          "label": "Đêm nay",
+          "value": "1,5%",
+          "desc": "Dư cục bộ",
+          "tone": "win",
+          "cue": "đêm nay"
+        },
+        "right": {
+          "label": "Cả tháng",
+          "value": "8,4%",
+          "desc": "Chưa chắc có sẵn",
+          "tone": "bad",
+          "cue": "cả tháng"
+        },
+        "source": "Báo Đầu tư (dẫn Yuanta, VIRA)"
+      }
+    },
+    {
+      "say": "Cuối năm chốt sổ, sắp Tết cần tiền. Các báo nhận định ngân hàng chịu trả cao để khóa vốn. Có thể hiểu: 1,5% là giá của rủi ro mai vay lại, 8,1% là giá của yên tâm.",
+      "scene": {
+        "type": "flow",
+        "kicker": "MẢNH 2: TRẢ ĐẮT ĐỂ YÊN TÂM",
+        "title": "Vì sao chịu trả cao",
+        "steps": [
+          {
+            "title": "Chốt sổ cuối năm",
+            "sub": "Cần vốn ổn định",
+            "cue": "chốt sổ"
+          },
+          {
+            "title": "Sắp Tết",
+            "sub": "Tiền mặt, thanh toán, thuế",
+            "cue": "sắp Tết"
+          },
+          {
+            "title": "Khóa vốn 2 tuần-1 tháng",
+            "sub": "Tránh phải vay lại",
+            "cue": "khóa vốn"
+          }
+        ],
+        "source": "Vietbao 21/12"
+      }
+    },
+    {
+      "say": "Số minh họa: cần 1.000 tỷ trong 14 ngày. Khóa giá 8,1% tốn khoảng 3,1 tỷ. Qua đêm 1,5%, nếu giá đứng yên, chỉ khoảng 0,58 tỷ. Rẻ hơn, nhưng chỉ khi lãi không nhảy lúc chốt sổ.",
+      "scene": {
+        "type": "compare",
+        "kicker": "MẢNH 2: PHÉP TÍNH",
+        "title": "Chi phí lãi cho 1.000 tỷ, 14 ngày",
+        "left": {
+          "label": "Khóa giá 8,1%",
+          "value": "3,1 tỷ",
+          "desc": "Biết trước chi phí",
+          "cue": "3,1 tỷ"
+        },
+        "right": {
+          "label": "Qua đêm 1,5%",
+          "value": "0,58 tỷ",
+          "desc": "Nếu giá đứng yên",
+          "cue": "0,58 tỷ"
+        },
+        "note": "Số minh họa"
+      }
+    },
+    {
+      "say": "Nhưng nói thật: hôm 17/12, kỳ hạn 2 tuần mới 3,35%. Sang 18/12 đã 8,1%. Mới một phiên, chưa phải xu hướng.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "LƯU Ý: MỚI MỘT PHIÊN",
+        "title": "Lãi 2 tuần nhảy sau một phiên",
+        "points": [
+          {
+            "label": "17/12",
+            "value": "3,35%",
+            "desc": "Kỳ hạn 2 tuần",
+            "cue": "17/12"
+          },
+          {
+            "label": "18/12",
+            "value": "8,1%",
+            "desc": "Kỳ hạn 2 tuần",
+            "cue": "18/12"
+          }
+        ],
+        "source": "VnEconomy (qua Baomoi)"
+      }
+    },
+    {
+      "say": "Với túi tiền bạn: lãi gửi 12 tháng, bình quân từng nhóm ngân hàng, đi ngang quanh 5,4 đến 5,64%. Mức này đổi chậm hơn liên ngân hàng. Chi phí vốn chưa hạ, nên lãi vay chưa chắc giảm nhanh. Đó là nhận định từ các báo.",
+      "scene": {
+        "type": "stat",
+        "kicker": "MẢNH 3: TÚI TIỀN CỦA BẠN",
+        "value": 5.64,
+        "display": "5,4–5,64",
+        "unit": "%/năm",
+        "label": "Lãi huy động 12 tháng, bình quân từng nhóm ngân hàng, đi ngang đến 18/12",
+        "note": "NHNN hút ròng 72.618 tỷ qua OMO từ đầu tháng đến 18/12",
+        "source": "Vietbao 21/12"
+      }
+    },
+    {
+      "say": "1,5% chỉ là giá của một đêm, không phải giá của cả tháng. Tập sau: lãi vay của bạn đi theo cái gì.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "GHI NHỚ",
+        "title": "==1,5%== chỉ là giá của một đêm",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: lãi vay đi theo gì?"
+      }
+    }
+  ],
+  "caption": "Ngân hàng vay nhau qua đêm 1,5% nhưng vay 2 tuần lại 8,1%. Bạn đoán thử vì sao cùng một đồng tiền mà giá chênh hơn 5 lần? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#laisuat",
+    "#nganhang",
+    "#kinhte",
+    "#taichinh",
+    "#tienbac",
+    "#thanhkhoan"
+  ],
+  "sources": [
+    {
+      "name": "Thời báo Ngân hàng - Điểm lại thông tin kinh tế tuần 14-18/12",
+      "url": "https://thoibaonganhang.vn/diem-lai-thong-tin-kinh-te-tuan-tu-14-1812-192451-192451.html"
+    },
+    {
+      "name": "Báo Đầu tư (dẫn VIRA, Yuanta)",
+      "url": "https://baodautu.vn/lai-suat-lien-ngan-hang-phan-hoa-manh-lai-vay-qua-dem-lao-doc-ky-han-2-tuan-tang-vot-d761752.html"
+    },
+    {
+      "name": "Tạp chí VnEconomy (qua Baomoi)",
+      "url": "https://baomoi.com/lai-suat-tiet-kiem-thang-12-2026-chi-con-3-ngan-hang-niem-yet-7-nam-ky-han-12-thang-c56813991.epi"
+    },
+    {
+      "name": "Báo Vietbao",
+      "url": "https://vietbao.vn/lai-suat-lien-ngan-hang-ha-nhiet-chi-phi-von-ngan-hang-van-tang-619596.html"
+    },
+    {
+      "name": "CafeF - Lãi suất qua đêm giảm sâu về 1,5%, các ngân hàng vẫn phải trả lãi trên 8%",
+      "url": "https://cafef.vn/lai-suat-qua-dem-giam-sau-ve-15-cac-ngan-hang-van-phai-tra-lai-tren-8-de-co-von-qua-nam-moi-188261221105951309.chn"
+    },
+    {
+      "name": "VnEconomy - Áp lực thanh khoản có thể gia tăng trong tháng 12",
+      "url": "https://vneconomy.vn/ap-luc-thanh-khoan-co-the-gia-tang-trong-thang-12.htm"
+    }
+  ],
+  "est_seconds": 81.0
+}

@@ -1,11 +1,11 @@
+[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 5480 chars), retrying with 12000
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: Hết giảm 2% VAT từ 1/1/2027 (8% về 10%): người mua thực sự trả thêm bao nhiêu, ai không bị ảnh hưởng, và mốc nào quyết định bạn phải trả 8% hay 10%
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] tiktok topic: Lãi suất liên ngân hàng tuần 14-18/12/2026: vay qua đêm chỉ 1,5% nhưng vay 2 tuần thì 8,1%. Vì sao cùng một đồng tiền mà giá chênh hơn 5 lần?
+[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 1683 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok voice: edge failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o
-[autopilot] tiktok voice: elevenlabs failed: ELEVENLABS_API_KEY / voice id not set
-[autopilot] tiktok voice: fpt failed: FPT_TTS_API_KEY not set
-[autopilot] tiktok voice: piper, 10 lines, 87.0s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-20/video.mp4 in 158s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-20 (87s, voice piper, check fixed)
+[autopilot] tiktok post-check lint: ['estimated length 94s, need 60-90s (about 264-396 spoken syllables)']
+[autopilot] llm[tiktok-script] ok
+[autopilot] tiktok voice: edge, 10 lines, 100.5s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-22/video.mp4 in 234s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-22 (101s, voice edge, check fixed)
