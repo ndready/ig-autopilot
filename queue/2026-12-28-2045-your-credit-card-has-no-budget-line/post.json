@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-28",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Your credit card has no budget line",
+  "angle": "TRIAL: playbook 'You budget $X, it costs $Y' hook on a round example: $1,000 on a 24% card is about $20 a month, $240 a year.",
+  "pillar": "debt_basics",
+  "score": 70,
+  "hook_formula": 22,
+  "hook": "Takeout gets a $20 line. Card interest gets ==$0==.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Takeout gets a $20 line. Card interest gets ==$0==.",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you card interest is a ==bill==.",
+      "score": 68
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==ignores== the card statement",
+      "score": 58
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==look== at your card statement",
+      "score": 55
+    },
+    {
+      "formula": 10,
+      "text": "If you carry $1,000 on a card, ==read this==",
+      "score": 52
+    }
+  ],
+  "caption": "Interest is the one bill that never sends a reminder.\nIf $1,000 just sits on a 24% card, that's about $240 a year, roughly $20 a month. Give it a line like rent.\nSend this to the friend who says they'll pay it off soon.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: 'Interest is the one bill that never sends a reminder' (caption) and 'No reminder' (beat 3) aren't quite true. The statement lists interest charged. Change to 'Interest never gets its own line in your budget.' Also fix 'just sits there at 24%': say 'If you carry $1,000 at 24%, that's about $20 a month in interest.' That's plain, and it avoids implying compounding or no payments.",
+      "Usefulness: there's no do-it-today action. The reel ends on a rule but tells the reader nothing to do. Make the last beat's line 'Open your statement. Find the interest. Give it a line.' Put 'Add a $20 interest line today' in the caption. Right now 'Give it a line like rent' is the only action, and it's buried.",
+      "Beat 1 has no visual. It's the cover and the hook, so show the split right away. Put a two-row receipt on screen: 'Friday takeout $20' above 'Card interest $0 (not budgeted)'. That also stops beat 3 from repeating the same versus as beat 1. For beat 3, use a different twist, such as the $20 a month turning into $240 a year on a calendar or count-up. Then the versus doesn't land twice in a 15-second reel.",
+      "Stakes and number load: $240 a year is felt but small, and beat 2 shows $240 and $1,000 while the voice adds 24% and $20. That's four numbers in two beats. Keep $240 as the single hero number. Cut '24%' from the voice, or put it in the caption only. Say the stake in plain words, like 'That's a month of groceries for interest.' Don't invent a 10-year figure.",
+      "Talkability and fit: this only applies to people carrying a balance, and the hook reads as if it applies to everyone. Add a 'this is me' line to beat 2 or the caption, such as 'If you carry a balance, this is you.' End the caption with a 3-word question like 'What's your number?'. Also check that the send CTA doesn't repeat the previous post's CTA, because the playbook says to alternate save and send."
+    ]
+  },
+  "scheduled_at": "2026-12-28T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 152",
+  "beats": [
+    {
+      "line": "Takeout gets a twenty dollar line. Card interest gets zero.",
+      "text": "Takeout gets a $20 line. Card interest gets ==$0==.",
+      "label": "the card statement",
+      "cta": false
+    },
+    {
+      "line": "If $1,000 just sits there at 24%, that's $240 a year.",
+      "text": "$240 a year on $1,000",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$240",
+        "label": "a year if the ==$1,000== just sits"
+      },
+      "cta": false
+    },
+    {
+      "line": "About $20 a month. No reminder.",
+      "text": "Same $20. Only one gets a line.",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Friday takeout",
+          "value": "$20",
+          "note": "has a budget line"
+        },
+        "right": {
+          "label": "Card interest",
+          "value": "$20",
+          "note": "no line, no reminder"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Interest is a bill. Rent has a line. So does this.",
+      "text": "Interest is a ==bill==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Your budget, fixed",
+        "items": [
+          "Rent",
+          "Groceries",
+          "Friday takeout, $20",
+          "Card interest, $20"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Takeout gets a $20 line. Card interest gets ==$0==.",
+  "cover_sub": "the bill with no reminder",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.779
+  }
+}
