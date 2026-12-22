@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-28",
+  "time": "17:33",
+  "scheduled_at": "2026-12-28T17:33:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "you close the bank app before the balance loads.\n\nthat's not laziness, it's dread. today's carousel gets you back in with one number, not a spreadsheet.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7.9,
+    "pass": false,
+    "notes": [
+      "Best hook of the set: a named scene plus permission, with no math.",
+      "The bridge line is vague ('the gentle way back in'). Say what the carousel gives them: one number, no spreadsheet.",
+      "Use 'balance' instead of 'number', which is clearer."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-28-1000-a-10-minute-year-end-charge-check-no-sha/slide_01.jpg"
+}

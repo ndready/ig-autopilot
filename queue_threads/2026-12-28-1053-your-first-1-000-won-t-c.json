@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-28",
+  "time": "10:53",
+  "scheduled_at": "2026-12-28T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "your first $1,000 won't come from one big week.\n\nit comes from boring ones. be honest, which are you waiting on?",
+  "topic_tag": "Saving Money",
+  "poll": [
+    "Boring $25 weeks",
+    "Waiting for a windfall"
+  ],
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "The poll is lopsided. Nobody picks 'One big week' publicly, so there's no debate.",
+      "'which are you counting on?' is a slightly clumsy question. Use 'be honest, which are you waiting on?'",
+      "Make the options concrete and a bit funny: 'Boring $25 weeks' vs 'Waiting for a windfall'."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-28-1053-your-first-1-000-won-t-c.jpg",
+  "card": "First $1,000: ==boring weeks== or one big week?"
+}

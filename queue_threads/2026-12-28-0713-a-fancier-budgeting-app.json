@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "time": "07:13",
+  "scheduled_at": "2026-12-28T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a fancier budgeting app won't fix the week before payday.\n\nmoving $25 out on payday might. the app just keeps score.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 67,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Line 2 repeats line 1 ('the week is the problem'). It adds no new idea.",
+      "Nothing concrete to do or picture. Name the fix: 'moving $25 out on payday might.'",
+      "'payday week' is vague. Say 'the week before payday'."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-28-0713-a-fancier-budgeting-app.jpg",
+  "card": "A fancier app won't fix ==payday week==."
+}

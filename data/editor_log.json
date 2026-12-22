@@ -1,133 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "Hook: \"Your raise isn't a ==raise== if prices grew faster.\" is a clear idea but abstract, with no $ number. The playbook says the best hooks are 'Your [named thing]' plus one $ number. Try \"Your $1,440 raise is a pay cut.\" That's 6 words, one number, a clear contradiction, and the same highlight on \"pay cut\".",
-      "Accuracy: beat 3 says \"Prices rose 3.7%\" as fact, but the brief says to verify CPI against BLS, and the caption correctly says \"if prices rise 3.7%\". Either confirm the figure and name the source on screen, or say \"Say prices rise 3.7%\" in the line. Also fix the on-screen text \"Prices need $1,776\". Prices don't need money, you do. Write \"Staying even takes $1,776\" and change the right bar label to \"to stay even\".",
-      "Stakes and monthly math: $336 a year doesn't land on a monthly-paid viewer. Say it as a monthly figure in beat 4: \"That's $28 a month you don't get\" ($336 / 12 = $28). Keep $336 as the single big number and add the $28 only as a one-line note, so there are still no more than 3 numbers.",
-      "Visual and loop-back: beat 1 has a null visual, so a sound-off viewer sees only text. Give it a quick split of \"raise +3%\" vs \"prices +3.7%\", or start the flip there. In beat 4, the text \"Behind, not ahead\" is vague, and the count label \"behind in a year, ==example== math\" highlights the wrong word. Highlight $336 instead. Change the label to \"short in a year (example)\". Make the last on-screen text return to the hook, e.g. \"Raise minus prices = real raise\".",
-      "Usefulness and talkability: there is nothing to do today and no reason to reply. Add one rule to the last line or caption: \"Rule: raise % minus price % = your real raise.\" Close the caption with a 3-word comment question like \"What was your raise?\" and keep the send CTA naming the friend. The current one is good, so use a save CTA on the next post to alternate."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Accuracy: 'Your $1,440 raise is a pay cut' overstates it. They still earn $1,440 more, and what they lose is buying power. The $336 is also pre-tax and assumes all spending rises 3.7%. Change the hook to 'Your 3% raise just bought you less.' Or keep the pay-cut line and add 'in buying power' on screen in beat 3 (e.g. 'A $336 pay cut in buying power').",
-      "The brief says to verify CPI against BLS before posting, and the draft doesn't show that happened. Check the latest 12-month CPI figure. If 3.7% isn't current, swap the number or keep the 'example rate' label visible through the whole reel, not just beat 1.",
-      "Hook: '$1,440' means nothing until the viewer learns it's 3% of $48,000. A tired thumb can't tell whose raise it is. Try 'If you got a 3% raise, you probably took a pay cut.' That is the 'specific person' pattern, with one number and no setup. It also makes the $1,440 land in beat 2.",
-      "Usefulness: the reel ends on a formula and gives no action for today. Add a final line such as 'Check your raise % against last month's inflation number.' Put 'Raise % minus price %' on screen as the save line.",
-      "Beat 2 voice line 'Say prices rise 3.7%...' uses the 'Say...' setup the playbook wants gone. Write 'Prices are up 3.7%. Staying even takes $1,776.' Also give the beat-1 versus the same number as the hook: either show '$1,440 vs $1,776' there, or keep % in the hook so the units don't switch."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Stakes: '$336 behind in buying power' is a yearly number that doesn't hit hard. Add the monthly version, which is the playbook's best-performing frame: 'That's $28 less every month' ($336 / 12 = $28). Use it as the big count on beat 3, with $336 a year as the small label.",
-      "Beat 4 line: 'Congrats on the raise. Prices say thanks.' is a sarcastic aside, and it doesn't loop back to the hook or give a rule. Replace it with a dry loop-back, e.g. 'Your raise has to beat prices. Yours is 0.7 short.' Keep the on-screen text 'Raise % minus price %' as the rule to remember.",
-      "Beat 4 repeats beat 1. Both are a myth/versus idea, and the flip says what beat 1 already said. Change the last visual to a checklist or a single rule card: '1. Your raise %  2. This year's price %  3. Subtract'. That gives the viewer something to save, and the visuals then vary: versus, bars, count, checklist.",
-      "Accuracy and honesty: the hook 'Your 3% raise just bought you less' states as fact something that depends on the example rate. Soften it to 'If prices rose 3.7%, your 3% raise bought you less', or keep the hook and keep 'example' on screen only once, in beat 2's bars title. 'Example rate' appears in three places, which clutters the screen. Also check 3.7% against the latest BLS CPI before posting, as the brief says. '-0.7%' is a fine rounding of -0.68%.",
-      "Talkability and shares: the send CTA is good, but add a 3-word comment prompt to the caption ('What was your raise?') so people can reply. Also make the CTA warmer, e.g. 'Send this to the friend who just got a 3% raise', so it doesn't read as mocking them. Mark the CTA on the last beat (cta: true), or on-screen text should carry the send prompt for sound-off viewers."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "Hook: 'Your raise isn't a ==raise== if prices grew faster.' has no number and reads like a headline. The playbook says to open with something they own plus one $ figure. Try 'Your 3% raise is a $336 pay cut.' It's 8 words, the number is a contrast, and nobody has to do math to feel it. Keep the current line as beat 2's explanation.",
-      "Beat 4 line: 'Yours is 0.7 short.' This assumes the viewer's raise is the example 3%, which is confusing and a little false. Write 'In this example, it's 0.7 points short. Check yours.' Also write 'points' so 0.7 isn't read as 0.7%.",
-      "Ending: the last beat is a four-item checklist, with the send CTA as the fourth tick. That's a lot to read in a reel's last 3 seconds, and it doesn't loop back to the hook. Cut it to 3 items: 'Your raise %', 'Price rise %', 'Below zero? You're behind'. Put the send line in the caption or a short on-screen line. Try a dry closer such as 'Congrats on the raise. The groceries disagree.'",
-      "Beat 2 bars: the title 'On ==$48,000==, example 3.7% prices' is clumsy. Use 'On $48,000: what you got vs what you needed'. Label the bars 'Your 3% raise' and 'Needed at 3.7%'. Beat 2's on-screen text 'Staying even takes $1,776' repeats the bars, so use 'You needed $336 more' to set up the twist.",
-      "Stakes and talkability: $28 a month is the felt number, but $336 a year is the bigger one and it's buried in the count label. Make the count beat '$336 a year' with '$28 a month' as the sub-label. For more replies, take a clear side, e.g. 'A raise under inflation is a pay cut.' Keep the caption question short ('What was your raise?') and make the send CTA name the friend, e.g. 'the friend who's proud of a 3% raise'. Per the brief, check the CPI figure against BLS before posting."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Warm and on voice, but there's no number or named thing. Add one: \"a little left over\" -> \"$50 left over\".",
-      "\"small ones count.\" is a soft closer. End on a stance, e.g. \"it counts.\"",
-      "Nobody has to act or argue, so replies will be thin. Name a concrete win people can claim."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Fill-in-the-blank is easy to answer, but \"my ... is always ___\" reads like a half-finished sentence. Open with the shared feeling instead.",
-      "\"one word is fine\" is good. Keep the low barrier to replying.",
-      "Close on a 3-word question: \"what's yours?\""
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "\"is how a tank of gas gets you\" is awkward and unclear on the first read. Say what the $6 is, in plain words.",
-      "$6 x 52 = $312 is correct. Lead with the thing they own (the pump) and land on $312.",
-      "\"nobody feels it, which is the problem\" is a good line. Keep that idea."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Good belief-flip that takes the reader's side. But \"the big bills\" is vague. Name one and give it a $ number.",
-      "\"look there first\" is fine as a stance. Keep it short.",
-      "A $5 vs $180 contrast makes the point without any math."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.4,
-    "pass": false,
-    "notes": [
-      "\"the version most people stick with\" is an invented stat. Cut it.",
-      "The question has no point of view, so a poll vote won't turn into replies. Say what you think.",
-      "Poll options are weak. \"Save it all\" and \"Split it\" aren't distinct enough. Try \"Save all of it\" vs \"Spend some, save some\"."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.2,
-    "pass": false,
-    "notes": [
-      "\"how well do you know what's left after bills hit on payday?\" is a clunky survey question. Open with the felt scene.",
-      "The \"1 is i check and hope\" joke is good. Move it into the question.",
-      "A 1-10 rating is easy to answer. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "\"a gift is never just the gift\" is abstract. Open with the $20 gift, which is the thing they know.",
-      "\"the cap is the plan\" is unclear. Say what the cap has to include.",
-      "$20 vs $45 is a fine A-vs-B contrast. Keep it to those two numbers."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.2,
-    "pass": false,
-    "notes": [
-      "\"3% against 3.7% on $48,000\" is a chain of numbers and fails the no-math test. Lead with the feeling instead: a raise that's a pay cut.",
-      "\"about $6 a week\" understates it and hides the real figure. 0.7% of $48,000 is $336 a year, so say $336.",
-      "Use one number. Cut the percentages and keep $336."
-    ]
-  },
-  {
     "kind": "threads",
     "overall": 6.6,
     "pass": false,
@@ -3463,6 +3335,139 @@
       "Beat 1 has no visual. It's the cover and the hook, so show the split right away. Put a two-row receipt on screen: 'Friday takeout $20' above 'Card interest $0 (not budgeted)'. That also stops beat 3 from repeating the same versus as beat 1. For beat 3, use a different twist, such as the $20 a month turning into $240 a year on a calendar or count-up. Then the versus doesn't land twice in a 15-second reel.",
       "Stakes and number load: $240 a year is felt but small, and beat 2 shows $240 and $1,000 while the voice adds 24% and $20. That's four numbers in two beats. Keep $240 as the single hero number. Cut '24%' from the voice, or put it in the caption only. Say the stake in plain words, like 'That's a month of groceries for interest.' Don't invent a 10-year figure.",
       "Talkability and fit: this only applies to people carrying a balance, and the hook reads as if it applies to everyone. Add a 'this is me' line to beat 2 or the caption, such as 'If you carry a balance, this is you.' End the caption with a 3-word question like 'What's your number?'. Also check that the send CTA doesn't repeat the previous post's CTA, because the playbook says to alternate save and send."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Line 2 repeats line 1 ('the week is the problem'). It adds no new idea.",
+      "Nothing concrete to do or picture. Name the fix: 'moving $25 out on payday might.'",
+      "'payday week' is vague. Say 'the week before payday'.",
+      "No number, so the stakes are invisible. One small dollar amount would make it real."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "'one bill' is abstract. Name a thing people own: 'the annual insurance bill'.",
+      "The fill-in-the-blank shape is generic. Open on the named scene instead.",
+      "Ask for a 3-word answer so replies are easy.",
+      "No stakes. Fine for a reply post, but the named bill should feel painful."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "'math:' promises math and delivers none. Drop the myth/math label.",
+      "'the three bills you can't skip' is vague. Name them: rent, car, insurance.",
+      "The latte myth is the 100th generic money take. Anchor it with one real number.",
+      "The myth/math template is reused in post 7. Change one of them."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "It opens with a rule claim, which the playbook says to stop. Open with a feeling or a scene.",
+      "'around $16' depends on an APR you never state, so it reads as shaky.",
+      "$16 a month is too small to feel. Use the yearly figure, about $200 per $1,000.",
+      "Say it dry and human: card interest is rent on dinners you already ate."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "The poll is lopsided. Nobody picks 'One big week' publicly, so there's no debate.",
+      "'which are you counting on?' is a slightly clumsy question. Use 'be honest, which are you waiting on?'",
+      "Make the options concrete and a bit funny: 'Boring $25 weeks' vs 'Waiting for a windfall'.",
+      "Keep one number only: the $1,000."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Strong belief flip, but 'the car breaks' has no price. Add '$600'.",
+      "Make the scene a day: 'the Tuesday the car needs $600'.",
+      "It ends without a stance. The number does that job once it's added."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Open with the quote and drop the 'the group chat just said' setup. It's slightly hypothetical.",
+      "Add one price so the unfairness is visible: '$14 salad'.",
+      "Give the other side a named item: 'they had three cocktails'.",
+      "'speak up or pay up?' is a good 2-option closer. Keep it."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "'3.7% year' is a specific inflation figure that could be wrong or dated. Don't state stats you can't back up.",
+      "Two percentages force the reader to do math to get the point.",
+      "The myth/math template repeats post 2. Change the opener.",
+      "Lead with the feeling: a raise smaller than inflation is a pay cut with a nicer email.",
+      "End with a 3-word question so people answer."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Good nuance, but 'the trouble' is vague. Say what it costs.",
+      "Add one number: a few plans of $50 each is $150 every two weeks.",
+      "'a tab nobody keeps open' is a nice line. Keep it.",
+      "Pay-in-4 creep is a named pain for this audience, so make the ending land harder."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.9,
+    "pass": false,
+    "notes": [
+      "Best hook of the set: a named scene plus permission, with no math.",
+      "The bridge line is vague ('the gentle way back in'). Say what the carousel gives them: one number, no spreadsheet.",
+      "Use 'balance' instead of 'number', which is clearer.",
+      "Tie the bridge to the account promise."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.7,
+    "pass": false,
+    "notes": [
+      "The math is right ($15 x 52 = $780), but two numbers in two lines reads like a worked example. Keep only $780.",
+      "The 'small habit costs a lot per year' framing is common. The dry opener is what makes it fresh.",
+      "End with a stance or a permission line so people argue back.",
+      "Name the stuff: 'the while-i'm-here candy and phone cables'."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 4.8,
+    "pass": false,
+    "notes": [
+      "'the year's almost over' is a flat, generic opener. Use a feeling.",
+      "'(money edition)' reads like an AI-style template.",
+      "The fill-in-the-blank shape repeats post 1. Change the structure.",
+      "Tie it to a dated moment: december you vs january you.",
+      "Ask for one promise they'll actually keep."
     ]
   }
 ]

@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "time": "13:37",
+  "scheduled_at": "2026-12-28T13:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "'just split it evenly.' you had a $14 salad. they had three cocktails.\n\nspeak up or pay up?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 56,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Open with the quote and drop the 'the group chat just said' setup. It's slightly hypothetical.",
+      "Add one price so the unfairness is visible: '$14 salad'.",
+      "Give the other side a named item: 'they had three cocktails'."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-28-1337-just-split-it-evenly-you.jpg",
+  "card": "Group chat says ==split it evenly==. You had a salad."
+}

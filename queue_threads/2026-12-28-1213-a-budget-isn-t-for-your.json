@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "time": "12:13",
+  "scheduled_at": "2026-12-28T12:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a budget isn't for your good weeks.\n\nit's for the Tuesday the car needs $600.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Strong belief flip, but 'the car breaks' has no price. Add '$600'.",
+      "Make the scene a day: 'the Tuesday the car needs $600'.",
+      "It ends without a stance. The number does that job once it's added."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-28-1213-a-budget-isn-t-for-your.jpg",
+  "card": "A budget is for the ==bad week==, not the good one."
+}

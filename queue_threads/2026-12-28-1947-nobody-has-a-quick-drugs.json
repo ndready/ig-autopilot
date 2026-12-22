@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "time": "19:47",
+  "scheduled_at": "2026-12-28T19:47:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "nobody has a quick drugstore run.\n\nthe 'while i'm here' stuff adds up to $780 a year. worth it? your call.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.7,
+    "pass": false,
+    "notes": [
+      "The math is right ($15 x 52 = $780), but two numbers in two lines reads like a worked example. Keep only $780.",
+      "The 'small habit costs a lot per year' framing is common. The dry opener is what makes it fresh.",
+      "End with a stance or a permission line so people argue back."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-28-1947-nobody-has-a-quick-drugs.jpg",
+  "card": "Quick drugstore run: [-$15] a week is [-$780] a ==year==."
+}

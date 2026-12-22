@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "time": "09:37",
+  "scheduled_at": "2026-12-28T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "card interest is rent on dinners you already ate.\n\nit's about $200 a year for every thousand you carry.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "It opens with a rule claim, which the playbook says to stop. Open with a feeling or a scene.",
+      "'around $16' depends on an APR you never state, so it reads as shaky.",
+      "$16 a month is too small to feel. Use the yearly figure, about $200 per $1,000."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-28-0937-card-interest-is-rent-on.jpg",
+  "card": "$1,000 on a card quietly costs [-$16] a ==month==."
+}

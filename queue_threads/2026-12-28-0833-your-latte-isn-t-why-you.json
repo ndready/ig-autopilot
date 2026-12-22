@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-28",
+  "time": "08:33",
+  "scheduled_at": "2026-12-28T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your latte isn't why you're broke.\n\nrent, car and insurance took $2,000 before you ordered it. argue with me.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.1,
+    "pass": false,
+    "notes": [
+      "'math:' promises math and delivers none. Drop the myth/math label.",
+      "'the three bills you can't skip' is vague. Name them: rent, car, insurance.",
+      "The latte myth is the 100th generic money take. Anchor it with one real number."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-28-0833-your-latte-isn-t-why-you.jpg",
+  "card": "Myth: lattes. ==Math==: the three bills you can't skip."
+}

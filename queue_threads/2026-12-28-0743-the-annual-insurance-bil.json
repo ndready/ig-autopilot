@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-28",
+  "time": "07:43",
+  "scheduled_at": "2026-12-28T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the annual insurance bill always lands the week before payday.\n\nwhat's your one bill?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "'one bill' is abstract. Name a thing people own: 'the annual insurance bill'.",
+      "The fill-in-the-blank shape is generic. Open on the named scene instead.",
+      "Ask for a 3-word answer so replies are easy."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
