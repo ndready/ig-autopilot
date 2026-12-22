@@ -1,6 +1,20 @@
-[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 4494 chars), retrying with 12000
+[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 6096 chars), retrying with 12000
 [autopilot] llm[daily-scan] ok
-[autopilot] keeper: daily scan +9 ideas
+[autopilot] keeper: daily scan +8 ideas
 [autopilot] llm[rescore] ok
 [autopilot] keeper: rescored 80 ideas
-[autopilot] keeper: {"at": "2026-12-21T00:02:50.632437-05:00", "fresh_ideas": 145, "filled_ig": 0, "filled_threads": 0, "replaced": [], "timely": null}
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["The reel argues against itself. Beat 1 says 'Your $28 lunch isn't why you're broke.' Beat 2 then says it costs $1,456 a year, and beat 3 says swap it. Pick one idea. Either keep the permission angle ('You're allowed to buy lunch. Just know the number.') or the swap angle ('Your $28 lunch costs $1,456 a year.'). The swap angle is stronger and fits the 'You budget $X for your [named thing]. It costs $Y.' pattern from the playbook.", "The last beat says 'Keep the lunch. Keep $832.' But the swap means giving up the $28 lunch for a $12 one. Write 'Same lunch break. $832 kept.' or 'Still lunch. Just $12 of it.' The caption's 'you still get lunch' is fine, but the on-screen text must match it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["The hook ignores the angle. The brief says take the reader's side ('lunch isn't why you're broke'), but 'Your $28 Friday lunch costs $1,456 a year' points at their lunch and reads as a gentle scolding. It also puts the number before the feeling. Use the brief hook, 'Your $28 Friday lunch isn't why you're broke.' It's a clear contradiction a tired thumb gets with no math, and the $1,456 becomes the turn in beat 2.", "Beat 1 spends the $1,456 payoff and beat 2 repeats it ('1 lunch. 52 Fridays. $1,456'). The 'twist' beat shows nothing new. Make beat 1 the feeling plus $28, make beat 2 the reveal ('It's $1,456 a year. Still not why you're broke.'), and cut the flip's repeated total."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.9) -> rewrite: ["Beat 2 ('$1,456 a year. Still not why.') asserts the claim without backing it up. $1,456 sounds like a lot, so a tired viewer will doubt you. Add one beat of proof, e.g. 'Rent and card interest are the big leaks', or reframe it as 'It's real money. It's just not the leak.' Otherwise the twist reads as dismissive.", "The message contradicts itself. The hook says lunch isn't the problem, then beat 3 tells them to cut lunch from $28 to $12. Pick one stance. Suggested: 'Keep Friday lunch. Just move $16 of it.' That takes the reader's side and keeps the $832 payoff."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[0;93m2026-12-22 05:09:27.909596843 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 16.4s

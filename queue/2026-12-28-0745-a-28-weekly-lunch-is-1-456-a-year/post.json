@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-28",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "A $28 weekly lunch is $1,456 a year",
+  "angle": "Take the reader's side (lunch isn't why you're broke), then show the weekly habit as one number and a $12 swap that keeps $832.",
+  "pillar": "spending_traps",
+  "score": 80,
+  "hook_formula": "real_cost (named scene + A-vs-B)",
+  "hook": "Your $28 Friday lunch costs ==$1,456== a year.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "real_cost (named scene + A-vs-B)",
+      "text": "Your $28 Friday lunch costs ==$1,456== a year.",
+      "score": 86
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"It's just lunch.\" It's ==$1,456== a year.",
+      "score": 74
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==buy lunch==. Know the number.",
+      "score": 68
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If you buy lunch on Fridays, ==watch this==.",
+      "score": 64
+    },
+    {
+      "formula": "7 Wrong Way, Right Way",
+      "text": "Wrong way to save: skip lunch. Right way: ==$16== Fridays.",
+      "score": 62
+    }
+  ],
+  "caption": "Your $28 Friday lunch costs $1,456 a year.\nSwap it for a $12 one and send the $16 difference to savings every Friday. That's $832 by next December, and you still get lunch. A small habit for the new year.\nSend this to whoever just said 'it's only lunch'.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 5,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "The hook ignores the angle. The brief says take the reader's side ('lunch isn't why you're broke'), but 'Your $28 Friday lunch costs $1,456 a year' points at their lunch and reads as a gentle scolding. It also puts the number before the feeling. Use the brief hook, 'Your $28 Friday lunch isn't why you're broke.' It's a clear contradiction a tired thumb gets with no math, and the $1,456 becomes the turn in beat 2.",
+      "Beat 1 spends the $1,456 payoff and beat 2 repeats it ('1 lunch. 52 Fridays. $1,456'). The 'twist' beat shows nothing new. Make beat 1 the feeling plus $28, make beat 2 the reveal ('It's $1,456 a year. Still not why you're broke.'), and cut the flip's repeated total.",
+      "Too many numbers. The reel carries $28, $1,456, $12, $624, $16 and $832, and beat 3's versus frame shows four at once. The playbook allows at most 2 per frame, and there should be one number that matters. Make $832 kept the hero. On the versus frame show only '$28 lunch' vs '$12 lunch' and drop the $1,456 and $624 totals. Reveal $832 on the last beat.",
+      "The spoken line 'Still lunch, just $12 of it' is vague. 'Just $12 of it' could mean $12 of the $28. Say 'Make it a $12 lunch. Send the other $16 to savings.' That also sets up the $16 transfer on beat 4, so the viewer isn't doing the subtraction themselves.",
+      "The ending has no dry loop-back to the hook. 'Lunch is fine. Fridays add up.' is close but doesn't land on the opening claim. Try 'Lunch was never the problem. Doing nothing with the $16 was.' Add the $832 and a New Year tie ('$832 by next December') on screen, so the 28 Dec timing does some work. The caption's 'A small habit for the new year' is filler, so cut it.",
+      "The beat 4 on-screen text 'Set a $16 Friday transfer' is the right action, but it repeats '$16' in both the text and the count label. Make the screen text 'Bills under...' style: one rule, such as 'Pay yourself $16 every Friday', and let the big count show only $832."
+    ]
+  },
+  "scheduled_at": "2026-12-28T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 147",
+  "beats": [
+    {
+      "line": "Your $28 Friday lunch costs $1,456 a year.",
+      "text": "Your $28 Friday lunch costs ==$1,456== a year.",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$1,456",
+        "label": "a year from one ==$28== Friday lunch"
+      },
+      "cta": false
+    },
+    {
+      "line": "One lunch. Fifty-two Fridays.",
+      "text": "1 lunch. 52 Fridays.",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "It's just one lunch.",
+        "fact": "1 lunch. 52 Fridays. ==$1,456==.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Still lunch, just $12 of it. You keep $832.",
+      "text": "Still lunch. Just ==$12== of it.",
+      "label": "the swap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$28 lunch",
+          "value": "$1,456"
+        },
+        "right": {
+          "label": "$12 lunch",
+          "value": "$624"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Set a $16 transfer every Friday. Lunch is fine. Fridays add up.",
+      "text": "Set a ==$16== Friday transfer",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$832",
+        "label": "kept a year from ==$16== a Friday"
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your $28 Friday lunch costs ==$1,456== a year.",
+  "cover_sub": "most people guess low",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.4
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-28T09:45:00-05:00",
+    "status": "queued"
+  }
+}
