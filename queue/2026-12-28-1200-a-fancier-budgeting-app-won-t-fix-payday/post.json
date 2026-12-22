@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-28",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "A fancier budgeting app won't fix payday week",
+  "angle": "Myth flip: the app you quit wanted daily time from a tired you, while one page on payday takes five minutes (illustrative example).",
+  "pillar": "paycheck_math",
+  "score": 78,
+  "hook_formula": 22,
+  "hook": "A fancier budgeting app won't fix ==payday week==.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A fancier budgeting app won't fix ==payday week==.",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the app was the ==problem==.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==quit== the budgeting app.",
+      "score": 72
+    },
+    {
+      "formula": 12,
+      "text": "\"The right app will fix it.\" ==Nope==.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==quit== the budgeting app.",
+      "score": 70
+    }
+  ],
+  "caption": "A fancier budgeting app won't fix payday week.\nSay the app you quit wanted 15 minutes a night. That's 450 minutes a month. One page on payday takes 5, so you get 445 minutes back (illustrative example).\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.5,
+    "hook_words": 8,
+    "numbers": 2,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 3,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'A fancier budgeting app won't fix payday week.' is a correct but flat statement. It names no feeling and no scene. Try 'You didn't quit the app because you're lazy.' or 'The app you quit wasn't built for a tired you.' Both take the reader's side first. Payday week can come in beat 2.",
+      "Accuracy: 15 min x 30 nights is 450, so that part holds. The comparison is not fair, though. The app costs 450 min a month, but the page costs 5 min only once. Beat 2 says 'once a month' and the line says 'once', which is unclear. The 445 min payoff also rests on an invented 15-minute habit. Say 'Say the app took 15 minutes a night' on screen once, and keep '(an example)' only in the final count visual, not stuck on every frame.",
+      "Stakes: 445 minutes is hard to feel and means doing math. Convert it into one number people feel: '7 hours back every month.' (450 - 5 = 445 min, about 7.4 hours.) Use 'about 7 hours' in the count visual and drop '450 - 5', which is a chain of numbers.",
+      "Shareability: There is no reason to send or save this and no do-it-today action. The caption ends only with the follow line. Add one action, such as 'Tonight: open a note and write your payday bills.' Then add one CTA, either a send line ('Send to the friend who downloads a new budgeting app every January') or a save line. The playbook says to alternate them.",
+      "Visual: The reel has 4 beats and the visuals vary (flip, bars, count), which is good. Beat 1 has only text and no visual, so a sound-off viewer sees a bare sentence. Show a phone screen with three budgeting app icons crossed out. Beat 4's text 'A page beats a fancier app' repeats the hook. End on a dry loop-back like 'Payday week needed a page.' with the one action under it.",
+      "Voice: Make the narration sound like a calm older sibling. 'That's 445 minutes back. Payday week needed a page, not an app.' reads like a worksheet. Try 'That's seven hours back. Payday week just needed a page.' Also remove the repeated 'illustrative example' tags from the caption, since one is enough."
+    ]
+  },
+  "scheduled_at": "2026-12-28T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 150",
+  "beats": [
+    {
+      "line": "A fancier budgeting app won't fix payday week.",
+      "text": "A fancier budgeting app won't fix ==payday week==.",
+      "label": "the myth",
+      "cta": false
+    },
+    {
+      "line": "The app wanted fifteen minutes a night. That's 450 a month.",
+      "text": "The app wanted your tired ==nights==",
+      "label": "the math",
+      "visual": {
+        "type": "flip",
+        "myth": "A fancier app fixes payday week",
+        "fact": "15 min a night = ==450 min== a month",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "One page takes five minutes, once.",
+      "text": "One page, once a month",
+      "label": "the swap",
+      "visual": {
+        "type": "bars",
+        "title": "Minutes a ==month==",
+        "items": [
+          [
+            "The app",
+            "450 min"
+          ],
+          [
+            "One page",
+            "5 min"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's 445 minutes back. Payday week needed a page, not an app.",
+      "text": "A page beats a fancier app",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "445 min",
+        "label": "back a month: 450 - 5 (an ==example==)"
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Fancier app, same payday week",
+  "cover_sub": "the app you quit",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.392
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-28T14:00:00-05:00",
+    "status": "queued"
+  }
+}

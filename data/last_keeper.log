@@ -43,3 +43,20 @@
 [autopilot] generate: editor 7.5 (best 7.5) -> rewrite: ["Slide 4: 'That's a flight home for the holidays.' It's an unsupported comparison, and fares vary a lot. Swap it for something the reader owns or does, like 'That's 36 coffee runs you never decided to skip.' Or cut it and let $432 stand alone.", "Slide 8 body: 'Examples, not advice.' The playbook says to stop stuck-on disclaimers, and nothing here is advice anyway. Replace it with the dry loop-back: 'Ten minutes. Then open the bank app on purpose.'"]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-28-1000-a-10-minute-year-end-charge-check-no-sha (carousel, editor 7.5, hook #14 score 86, grade 4.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-28 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 59/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-28 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Hook: 'A fancier budgeting app won't fix payday week.' is a correct but flat statement. It names no feeling and no scene. Try 'You didn't quit the app because you're lazy.' or 'The app you quit wasn't built for a tired you.' Both take the reader's side first. Payday week can come in beat 2.", "Accuracy: 15 min x 30 nights is 450, so that part holds. The comparison is not fair, though. The app costs 450 min a month, but the page costs 5 min only once. Beat 2 says 'once a month' and the line says 'once', which is unclear. The 445 min payoff also rests on an invented 15-minute habit. Say 'Say the app took 15 minutes a night' on screen once, and keep '(an example)' only in the final count visual, not stuck on every frame."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Hook: 'A fancier budgeting app won't fix payday week.' is a correct but flat statement. It names no feeling and no scene. Try 'You didn't quit the app because you're lazy.' or 'The app you quit wasn't built for a tired you.' Both take the reader's side first. Payday week can come in beat 2.", "Accuracy: 15 min x 30 nights is 450, so that part holds. The comparison is not fair, though. The app costs 450 min a month, but the page costs 5 min only once. Beat 2 says 'once a month' and the line says 'once', which is unclear. The 445 min payoff also rests on an invented 15-minute habit. Say 'Say the app took 15 minutes a night' on screen once, and keep '(an example)' only in the final count visual, not stuck on every frame."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Hook: 'A fancier budgeting app won't fix payday week.' is a correct but flat statement. It names no feeling and no scene. Try 'You didn't quit the app because you're lazy.' or 'The app you quit wasn't built for a tired you.' Both take the reader's side first. Payday week can come in beat 2.", "Accuracy: 15 min x 30 nights is 450, so that part holds. The comparison is not fair, though. The app costs 450 min a month, but the page costs 5 min only once. Beat 2 says 'once a month' and the line says 'once', which is unclear. The 445 min payoff also rests on an invented 15-minute habit. Say 'Say the app took 15 minutes a night' on screen once, and keep '(an example)' only in the final count visual, not stuck on every frame."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 13.4s
