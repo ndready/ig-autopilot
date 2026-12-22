@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-28",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Your first $1,000 is built in boring weeks",
+  "angle": "TRIAL: opens on the outlier 'nobody tells you' structure, then $20 a week for 50 weeks as one count-up, no big-week heroics.",
+  "pillar": "first_1000",
+  "score": 70,
+  "hook_formula": 22,
+  "hook": "Your first $1,000 won't come from one ==big week==.",
+  "style": "countup",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==$20== Fridays build the first $1,000.",
+      "score": 74
+    },
+    {
+      "formula": 22,
+      "text": "Your first $1,000 won't come from one ==big week==.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to save ==$20== a week and stop there.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If $1,000 feels far away, ==read this==.",
+      "score": 58
+    },
+    {
+      "formula": 13,
+      "text": "$0 to ==$1,000== with no big weeks.",
+      "score": 60
+    }
+  ],
+  "caption": "Nobody tells you $20 Fridays build the first $1,000.\n$20 a week for 50 weeks is $1,000, no big-week heroics. Paid monthly? $85 on payday gets you about $1,020 in a year. What's your weekly number?\nSend this to the friend who's waiting for a big month.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.5,
+    "hook_words": 9,
+    "numbers": 7,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Nobody tells you $20 Fridays build the first $1,000.' is clear, but it opens on a stock phrase, not a feeling. The reader isn't named and there's no scene. Try 'Waiting for a big month to start saving?' as a beat-1 overlay, then the $20 Friday line. Or keep the trial structure and name the feeling: 'Nobody tells you the first $1,000 feels this boring.' Either way, don't put 'boring' alone in the highlight, since the playbook says single abstract highlighted words underperform.",
+      "Beat 3 versus: 'Your big week saves $300' set against fifty weeks at $1,000 compares one week to fifty weeks, which isn't a fair fight, and the $300 is an invented number labeled 'an example'. Make it a straight compare instead: 'Waiting for a big month: $0 saved' vs '$20 every Friday: $1,000 in 50 weeks'. Or drop $300 and show the stakes in plain words: 'Big weeks are rare. Fridays aren't.'",
+      "The CTAs collide. The reel has a checklist ending in 'Your number?', the caption asks 'What's your weekly number?' and then adds a send CTA. The playbook says one CTA only, so keep the send line ('Send this to the friend who's waiting for a big month') and delete both question prompts. Replace the checklist item 'Your number?' with a real action such as 'Pick the $ amount' or 'Name the account'.",
+      "Caption adds a second plan: '$85 on payday gets you about $1,020 in a year'. That muddies the one-number rule, and it quietly switches from 50 weeks to 12 months. This audience is paid monthly, so a Friday transfer may not match their cash flow. Pick one frame, either '$20 a week = $1,000 in 50 weeks' or '$85 a payday', and make the voice, the visuals and the caption all use it. For paid-monthly readers, 'Set a $20 transfer for Friday' could become 'Schedule four $20 transfers on payday.'",
+      "Beat 3's on-screen text 'One big week vs fifty plain ones' runs long and repeats the voice line. Cut it to 'Big week vs plain weeks'. In beat 4, 'Set it. Then ==forget== it.' lands the loop-back, but the dry payoff 'Boring wins. Again.' only reaches the voice. Put 'Boring wins.' on screen as the last-beat rule to remember."
+    ]
+  },
+  "scheduled_at": "2026-12-28T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 148",
+  "beats": [
+    {
+      "line": "Nobody tells you $20 Fridays build the first $1,000.",
+      "text": "Nobody tells you ==$20== Fridays build the first $1,000.",
+      "label": "the trial",
+      "visual": {
+        "type": "receipt",
+        "title": "Four ==Fridays==",
+        "items": [
+          [
+            "Friday 1",
+            "[+$20]"
+          ],
+          [
+            "Friday 2",
+            "[+$20]"
+          ],
+          [
+            "Friday 3",
+            "[+$20]"
+          ],
+          [
+            "Friday 4",
+            "[+$20]"
+          ]
+        ],
+        "total": [
+          "So far",
+          "[+$80]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $20 a week. Fifty weeks. $1,000.",
+      "text": "Fifty Fridays add up",
+      "label": "the real number",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "from ==$20== a week"
+      },
+      "cta": false
+    },
+    {
+      "line": "Your big week saves $300. Fifty boring ones save $1,000.",
+      "text": "One big week vs fifty plain ones",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one big week",
+          "value": "$300",
+          "note": "an example"
+        },
+        "right": {
+          "label": "fifty plain weeks",
+          "value": "$1,000",
+          "note": "$20 each Friday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Set a $20 transfer for Friday. Boring wins. Again.",
+      "text": "Set it. Then ==forget== it.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do it ==today==",
+        "items": [
+          "Pick your Friday",
+          "Set a $20 transfer",
+          "Then forget it",
+          "Your number?"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Nobody tells you ==$20== Fridays build the first $1,000.",
+  "cover_sub": "fifty weeks, no heroics",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.445
+  }
+}

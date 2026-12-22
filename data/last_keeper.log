@@ -18,3 +18,16 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-22 05:09:27.909596843 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 16.4s
+[autopilot] generate: 2026-12-28-0745-a-28-weekly-lunch-is-1-456-a-year (reel, editor 6.9, hook #real_cost (named scene + A-vs-B) score 86, grade 0.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Hook 'Nobody tells you ==boring== weeks save the first $1,000.' names no feeling or thing the reader owns, and it's a 'nobody tells you' opener the playbook doesn't back. Lead with the feeling and the scene. Try: 'Your first $1,000 won't come from one big week.' Then the $20 a week comes in beat 2.", "Beat 1 shows nothing (visual: null) and the hook is the only thing on screen. The playbook says every beat needs something to see. Put a 50-box week grid or a blank savings jar at $0 under the hook, so a sound-off viewer sees what 'boring weeks' means."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 6) -> rewrite: ["The brief is a TRIAL of the 'Nobody tells you ==boring== weeks save the first $1,000.' structure, but beat 1 opens with the formula 22 line, 'Your first $1,000 won't come from one big week.' The trial can't be measured this way. Make the beat 1 line and text the trial hook, and move the 'big week' line into the twist beat.", "The $200 figure appears twice with different meanings. 'Wk 10 $200' is in the growth chart, and 'one big week $200, then nothing' is in the versus. A viewer will read them as the same thing. Change the big-week example to $300, or drop the figure and write 'one big week' against '$20 x 50 weeks = $1,000'. Better still, say what the big week is, like 'the tax refund you promised to save'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 6) -> rewrite: ["Accuracy: the caption and checklist say '$80 on payday works the same way.' $80 x 12 = $960, not $1,000. Write '$85 on payday' (about $1,020 in a year) or drop the monthly line. Keep the $1,000 number identical in hook, beats and caption.", "Beat 3 'The big week you keep planning? Maybe $300.' is an invented number set against 50 weeks, so the versus compares one week to a whole year. Make it a fair A-vs-B: 'One big week: $300' vs 'Fifty boring weeks: $1,000', and say it plainly in the line: 'Your big week saves $300. Fifty boring ones save $1,000.' Drop the 'Maybe'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.4s
