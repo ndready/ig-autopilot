@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-28",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "A 10-minute year-end charge check, no shame",
+  "angle": "Receipt of three forgotten $12 charges ($432 a year), cut two to keep $288, with a calm tone and one do-it-today step.",
+  "pillar": "spending_traps",
+  "score": 78,
+  "hook_formula": 14,
+  "hook": "You close the ==bank app== before the number loads.",
+  "style": "receipt",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "You close the ==bank app== before the number loads.",
+      "score": 86
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "Your card statement isn't ==judging== you.",
+      "score": 76
+    },
+    {
+      "formula": "forgot (spending_traps)",
+      "text": "Three $12 charges you ==forgot== you pay.",
+      "score": 72
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==look== at your card statement.",
+      "score": 70
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Checking your balance isn't scary. ==Not looking== is.",
+      "score": 66
+    }
+  ],
+  "caption": "You close the bank app before the number loads.\nNobody remembers signing up. Three forgotten $12 charges add up to $432 a year.\nCancel two, keep the one you actually use, and $288 stays yours.\nSend this to whoever just said 'it's only $12'.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.6,
+    "hook_words": 9,
+    "numbers": 16,
+    "humanizer": 93,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 8,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 8
+    },
+    "notes": [
+      "Slide 4: 'That's a flight home for the holidays.' It's an unsupported comparison, and fares vary a lot. Swap it for something the reader owns or does, like 'That's 36 coffee runs you never decided to skip.' Or cut it and let $432 stand alone.",
+      "Slide 8 body: 'Examples, not advice.' The playbook says to stop stuck-on disclaimers, and nothing here is advice anyway. Replace it with the dry loop-back: 'Ten minutes. Then open the bank app on purpose.'",
+      "Slides 4, 5 and 6 repeat one idea three times ($432, then $432 vs $144, then $288). Cut the versus slide, or turn it into the only payoff slide, so the arc is receipt, $432, $288, checklist, CTA. That's tighter and each slide adds something new.",
+      "Slide 5 versus: the right side's big value is $144, which is what you still pay, but the story is about the $288 you keep. A skimmer could read $144 as the savings. Relabel it 'Still paying $144' or put $288 as the headline value, so the number you want remembered is the one that stands out.",
+      "Slide 2 title: '$12 doesn't feel like anything.' This is the post's strongest reply line, but it's buried as a 'why' step. Add a bolder take-the-reader's-side line to the body, such as 'Companies count on you not looking. You're not lazy, they're patient.' That gives people a 'this is me' reason to reply.",
+      "Slide 7 checklist: 'Cancel two, keep your favorite' assumes the reader has exactly three charges. Make it 'Cancel what you forgot, keep one you use' so it works for anyone, and add the 'cancel today' beat to the caption's last line."
+    ]
+  },
+  "scheduled_at": "2026-12-28T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 149",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You close the ==bank app== before the number loads.",
+      "sub": "Ten minutes. No shame. One receipt.",
+      "kicker": "year-end check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "$12 doesn't feel like ==anything==.",
+      "body": "Nobody remembers signing up. The charge just stays."
+    },
+    {
+      "template": "table",
+      "kicker": "the receipt",
+      "title": "Three charges you forgot",
+      "rows": [
+        [
+          "Meditation app, opened twice",
+          "[-$12]"
+        ],
+        [
+          "Streaming for one show",
+          "[-$12]"
+        ],
+        [
+          "Photo storage upgrade",
+          "[-$12]"
+        ]
+      ],
+      "total": [
+        "Every month",
+        "[-$36]"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$432",
+      "title": "a year from three forgotten charges. That's a flight home for the holidays."
+    },
+    {
+      "template": "versus",
+      "title": "Same card, two choices",
+      "left": {
+        "label": "Do nothing",
+        "value": "$432",
+        "note": "a year, on autopilot"
+      },
+      "right": {
+        "label": "Cancel two",
+        "value": "$144",
+        "note": "Keep the one you actually use"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$288",
+      "title": "stays yours. That's $24 a month back. Do it before the January bills land."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "The 10-minute charge check",
+      "rows": [
+        [
+          "Open last month's statement",
+          "2 min"
+        ],
+        [
+          "Mark the charges you forgot",
+          "5 min"
+        ],
+        [
+          "Cancel two, keep your favorite",
+          "3 min"
+        ]
+      ],
+      "total": [
+        "All done",
+        "10 min"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever just said 'it's only $12'.",
+      "body": "Ten minutes. Then close the bank app on purpose. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits about a 10-minute year-end charge check. A receipt lists three forgotten $12 monthly charges, $36 a month and $432 a year. Cancelling two keeps $288 a year. It ends with a screenshot-ready table of three timed steps and a send-this prompt.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-28T12:00:00-05:00",
+    "status": "queued"
+  }
+}

@@ -31,3 +31,15 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 17.4s
+[autopilot] generate: 2026-12-28-0900-your-first-1-000-is-built-in-boring-week (reel, editor 6.4, hook #22 score 78, grade 2.5, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Slide 8 table adds up wrong on screen: rows read '[-$432]' and '[+$288]', but the total says 'Kept in your pocket [+$288]'. Those two rows sum to -$144, so the total looks like a math error. Fix: make the rows 'Three forgotten charges, $432 a year' and 'Cancel two, $288 a year', and total 'Still going out [$144]'. Or cut the slide, since it repeats slides 3 to 6.", "The same $432/$288 pair appears on 5 slides (3, 4, 5, 6, 8). That drags the middle and wastes the swipe. Merge slide 6 (the text-heavy 'math' step) into the versus on slide 5, and drop or rework slide 8. That gives a tighter 7-slide arc: cover, why, receipt, big number, versus, checklist, cta."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.2 (best 7.2) -> rewrite: ["Slides 6 and 7 repeat each other. The checklist ('Open statement, find charges, cancel two') and the 'screenshot this' table are the same three steps. Cut one. Keep the table as the save slide and use slide 6 for a payoff, such as a big_number '$288 stays yours' or a line like 'Do it before the January bills land'.", "The caption has two CTAs, 'What's your number?' and 'Send this to whoever just said...'. The playbook says one CTA only. Drop 'What's your number?', which is vague here anyway (number of what?). Keep the send line, since the carousel already ends on it. Or swap it for a 3-word question like 'How many forgotten?' and move the send ask to the last slide only."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.5 (best 7.5) -> rewrite: ["Slide 4: 'That's a flight home for the holidays.' It's an unsupported comparison, and fares vary a lot. Swap it for something the reader owns or does, like 'That's 36 coffee runs you never decided to skip.' Or cut it and let $432 stand alone.", "Slide 8 body: 'Examples, not advice.' The playbook says to stop stuck-on disclaimers, and nothing here is advice anyway. Replace it with the dry loop-back: 'Ten minutes. Then open the bank app on purpose.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

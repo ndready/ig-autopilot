@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Accuracy: the dates check out (Dec 25 and Jan 1 are Fridays, Dec 30 is Wednesday, Jan 4 is Monday). But 'Sent Wed Dec 30, lands Thu Dec 31' assumes next-day delivery, and a standard transfer can take 1-3 business days. Change the right-hand value to 'Lands by Dec 31 or Jan 4' or drop the claim. Better: 'Send Dec 28 to be safe', so the advice holds even if the transfer is slow.",
-      "Redundancy: slides 3 (big '3 days'), 4 (versus) and 6 (table row 'Sent Jan 1 / Mon Jan 4') all say the same thing. Cut the big_number slide, or turn it into the stakes slide (e.g. 'Late fee: $50' as a clearly labeled example). Remove the 'Sent Jan 1' row from the table.",
-      "Stakes are weak. The cost of paying late never shows up as a number, and the 'Look up your late fee' item doesn't make anyone feel it. The brief's angle was the grace period, which is missing. Add one example slide: 'Rent due Jan 1, 3-day grace period, lands Jan 4 = a $50 late fee' (label it an example). Then the checklist item becomes 'Check your grace period'.",
-      "Confusing lines: the CTA body 'Rent on the 1st? Bad idea this week.' and the caption 'Rent on the 1st is a bad idea in a Friday-holiday week' sound like paying rent on the 1st is the mistake. Write 'Rent due the 1st? Send it by Dec 30.' Also, the cover says 'bank isn't broken' while the brief's hook says 'payday moves'. Pick one story: the calendar shifts both pay and rent.",
-      "Talkability and shares: the CTA 'friend who pays rent on the 1st or payday' is clunky, and the caption ends with two send CTAs plus a question. Use one: 'Send this to the friend who pays rent on the 1st.' Keep the 3-word comment question ('Rent due when?'). Drop the 'Examples, not advice.' line from the CTA slide body and keep it in the caption only."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 5.5,
-    "pass": false,
-    "notes": [
-      "Beat 4 repeats beat 3. The bars already end on $288, then the count beat says $288 again. Merge them. Make beat 3 the bars and make the last beat the loop-back, for example 'Same tank. $288 a year.', or a dry line like 'The pump doesn't send a reminder. It just charges you.' This also puts a dry-humour loop-back to the hook in the test the playbook asks for.",
-      "Beat 2 text '50¢ x 12 gallons x 4' is a chain of three numbers, and the screen never shows the $6 it produces. Change it to '50¢ x 12 gallons = $6', and let the receipt carry the 'x 4 fill-ups' step. Math should appear one line at a time, where it is the payoff.",
-      "Receipt title 'Your ==$6== fill-up' is misleading, because a fill-up costs far more than $6. $6 is the extra. Retitle it 'Your ==$6== extra per tank'. The rows also show '[-$0.50]' as if it were a saving. Use '+$0.50' so the direction is clear.",
-      "Nothing for the viewer to do or argue with. Add a last-beat rule or a stance in the caption, such as 'Rule: add $25 to your gas line in the budget before the card statement does it for you.' Then close the caption with a 3-word question: 'How many fill-ups?'. The current caption is a plain recap and the CTA is only the generic follow line.",
-      "Add a send or save CTA that names a person: 'Send this to the friend who says gas is only a few bucks.' It's the first send CTA in a while, which fits the playbook's 'at most every other post'. The caption should also say '$0.50 more than last year' once. The reel's core claim is unverified, and 'examples, not your exact numbers' only partly covers it."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Beats 2 and 3 repeat the same idea. The receipt already ends on '$24 a month', and the bars then restate it with '$24' and '$72'. Cut the three-month bar and 'Seventy-two in three months', which is an extra number nobody needs. Use beat 3 for something new, for example bars of $6 / $24 / $288 so the jump to a year is the only surprise.",
-      "The reel has no stance. The hook is correct but bland, and nobody would reply 'no way'. Add one dry, side-taking line in beat 4, such as 'Gas didn't get dramatic. It just got $6 pricier, four times a month.' Keep the loop-back to 'same tank'.",
-      "The last on-screen text, 'Same tank. $288 a year.', is a restatement, not the rule to remember. The design skill wants the final beat to hold the rule. Change it to 'Add $25 to your gas line', which matches the $24 math. At the moment the rule appears only in the caption.",
-      "The caption asks for three things: a rule, a send, and a question. Keep the send CTA and cut or merge the rest. Replace 'How many fill-ups?' with a 3-word question people can answer in the comments, like 'Fill-ups a month?'. Also tighten 'before the card statement does it for you', which is vague. Try 'so payday isn't the surprise'.",
-      "The stakes are modest, and the hook leads with the smallest number, $6. The $288 payoff is fine but 'a cheap flight home' is a vague comparison. Swap it for a concrete noun the viewer owns, like 'two months of streaming plus a few Target runs'. Or put the stakes on screen as 'about $0.50 a gallon, 4 tanks a month' so '4 fill-ups' reads as an assumption they can change. The receipt has 5 rows, so trim it to 3-4 lines for sound-off readability."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Beat 2 is the weakest beat. The voice says 'Fifty cents a gallon, twelve gallons, four tanks,' the on-screen text says '50¢ x 12 gallons = $6,' and the receipt total says '+$24.' That is three math stories at once. Put '$6 x 4 tanks = $24' as the on-screen text so it matches the receipt. Let the voice say 'Four tanks a month. That's twenty-four dollars.' The $6 is already proven in beat 1.",
-      "The last beat doesn't match its own text. The voice says 'six dollars pricier,' but the screen says 'Add $25 to your gas line.' $25 appears nowhere in the voice or math, and it quietly rounds $24 up. Either say 'Add $25 for gas on payday (it's $24, rounded up)' or change the text to 'Budget $24 more for gas.' Pick one number. The $24 or $288 is the one that matters.",
-      "The last beat has no visual, so a sound-off viewer gets a plain text card. Add a loop-back to the hook: a visual of '$6 more' on the tank, then '$288' stacked. The playbook asks for a last beat that returns to the hook. Dry-humour line: 'Gas didn't get dramatic. Your payday just got $24 lighter.'",
-      "The caption line 'about two months of streaming plus a few Target runs' is vague and unsupported. It was not in the brief, and it reads as an invented comparison. Replace it with 'That's $288 gone with no purchase you remember.' This also adds the feeling-first note the voice wants.",
-      "The hook says 'same tank costs $6 more' but never says 'than last year,' which is the brief's whole premise. 'Your same tank of gas costs $6 more than last year' is 11 words, so trim to 'Your tank of gas costs $6 more than last year.' This makes the claim clear. Also add a first-comment or caption stance people can argue with, such as 'Gas is the only bill nobody budgets for,' for more replies than 'Fill-ups a month?' alone."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.3,
     "pass": false,
@@ -3463,6 +3415,54 @@
       "The CTAs collide. The reel has a checklist ending in 'Your number?', the caption asks 'What's your weekly number?' and then adds a send CTA. The playbook says one CTA only, so keep the send line ('Send this to the friend who's waiting for a big month') and delete both question prompts. Replace the checklist item 'Your number?' with a real action such as 'Pick the $ amount' or 'Name the account'.",
       "Caption adds a second plan: '$85 on payday gets you about $1,020 in a year'. That muddies the one-number rule, and it quietly switches from 50 weeks to 12 months. This audience is paid monthly, so a Friday transfer may not match their cash flow. Pick one frame, either '$20 a week = $1,000 in 50 weeks' or '$85 a payday', and make the voice, the visuals and the caption all use it. For paid-monthly readers, 'Set a $20 transfer for Friday' could become 'Schedule four $20 transfers on payday.'",
       "Beat 3's on-screen text 'One big week vs fifty plain ones' runs long and repeats the voice line. Cut it to 'Big week vs plain weeks'. In beat 4, 'Set it. Then ==forget== it.' lands the loop-back, but the dry payoff 'Boring wins. Again.' only reaches the voice. Put 'Boring wins.' on screen as the last-beat rule to remember."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Slide 8 table adds up wrong on screen: rows read '[-$432]' and '[+$288]', but the total says 'Kept in your pocket [+$288]'. Those two rows sum to -$144, so the total looks like a math error. Fix: make the rows 'Three forgotten charges, $432 a year' and 'Cancel two, $288 a year', and total 'Still going out [$144]'. Or cut the slide, since it repeats slides 3 to 6.",
+      "The same $432/$288 pair appears on 5 slides (3, 4, 5, 6, 8). That drags the middle and wastes the swipe. Merge slide 6 (the text-heavy 'math' step) into the versus on slide 5, and drop or rework slide 8. That gives a tighter 7-slide arc: cover, why, receipt, big number, versus, checklist, cta.",
+      "The receipt items are vague: 'App you tried once', 'Free trial that wasn't'. The playbook wants named items people own. Write 'Meditation app you opened twice', 'Streaming service for one show', 'Photo storage upgrade'. Also make the receipt rows say '/mo' so the $12 and $36 lines read at a glance.",
+      "Checklist item 3 'Cancel two, keep one you use' is vague, and item 4 'Move $24 to savings on payday' is a second action. It is good, though, because $24 is the monthly saving. Tie it to the number: 'Cancel two. That's $24 a month back.' Make the 'Open last month's card statement' step the single do-it-today action, so the post stays one idea. Don't assume the reader will find exactly three charges: 'Find the charges you forgot'.",
+      "The CTA body 'Examples, not advice.' is a stuck-on disclaimer, which the playbook says to stop. Replace it with a dry loop-back to the hook: 'Ten minutes. Then you can close the bank app, on purpose.' The send line names 'whoever just said it's only $12', but nothing in the carousel sets up that phrase. Add it to slide 2's body: 'It's only $12' is how it stays there."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Slides 6 and 7 repeat each other. The checklist ('Open statement, find charges, cancel two') and the 'screenshot this' table are the same three steps. Cut one. Keep the table as the save slide and use slide 6 for a payoff, such as a big_number '$288 stays yours' or a line like 'Do it before the January bills land'.",
+      "The caption has two CTAs, 'What's your number?' and 'Send this to whoever just said...'. The playbook says one CTA only. Drop 'What's your number?', which is vague here anyway (number of what?). Keep the send line, since the carousel already ends on it. Or swap it for a 3-word question like 'How many forgotten?' and move the send ask to the last slide only.",
+      "Slide 2 body, 'Not looking costs more than looking feels', is abstract and slightly guilt-flavoured for a 'no shame' post. Replace it with something concrete and on the reader's side, for example: 'Nobody remembers signing up. The charge just stays.' It also makes people nod. The caption repeats the abstract line, so change it there too.",
+      "The hook is calm but passive ('For everyone who...'). It names a real scene, but a bolder version would get more 'this is me' replies. Test 'You close the bank app before the number loads.' or lead with the cover sub. The scene is good, so keep it no-math.",
+      "The stakes are modest at $288 a year, and the example feels a bit neat with three identical $12 charges. Make the big number carry more weight. On slide 4, add a one-line dry comparison, e.g. 'That's a flight home for the holidays.' Don't invent personal results. Also say why cancel two and not three, e.g. 'Keep the one you actually use.' That makes it feel real rather than arbitrary."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "Slide 4: 'That's a flight home for the holidays.' It's an unsupported comparison, and fares vary a lot. Swap it for something the reader owns or does, like 'That's 36 coffee runs you never decided to skip.' Or cut it and let $432 stand alone.",
+      "Slide 8 body: 'Examples, not advice.' The playbook says to stop stuck-on disclaimers, and nothing here is advice anyway. Replace it with the dry loop-back: 'Ten minutes. Then open the bank app on purpose.'",
+      "Slides 4, 5 and 6 repeat one idea three times ($432, then $432 vs $144, then $288). Cut the versus slide, or turn it into the only payoff slide, so the arc is receipt, $432, $288, checklist, CTA. That's tighter and each slide adds something new.",
+      "Slide 5 versus: the right side's big value is $144, which is what you still pay, but the story is about the $288 you keep. A skimmer could read $144 as the savings. Relabel it 'Still paying $144' or put $288 as the headline value, so the number you want remembered is the one that stands out.",
+      "Slide 2 title: '$12 doesn't feel like anything.' This is the post's strongest reply line, but it's buried as a 'why' step. Add a bolder take-the-reader's-side line to the body, such as 'Companies count on you not looking. You're not lazy, they're patient.' That gives people a 'this is me' reason to reply."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Versus slide compares unlike things. 'Do nothing $432 gone' sits next to 'Cancel two $288 kept', so the reader has to work out that $432 - $144 = $288. Change it to left 'Do nothing / $432 / spent on autopilot' and right 'Cancel two / $144 / spent on purpose, $288 kept'. Both sides then show what you spend, and the $288 is the payoff line.",
+      "The receipt title 'Three charges you forgot' clashes with the checklist ('Cancel what you forgot', 'Keep one you actually use'). If you forgot all three, nothing is left to keep. Retitle the receipt 'Three charges on autopilot' and change checklist item 3 to 'Cancel the two you don't use'. Item 4 stays as 'Keep the one you do use', so the logic holds.",
+      "Big-number slide: 'a year from three charges you forgot. You never decided to spend it.' runs 14 words, and the design rule is a label of 8 words or fewer. Cut it to 'a year on three charges you never chose'. The slide should read as one number plus one line.",
+      "Slide 2 body, 'Companies count on you not looking. You're not lazy, they're patient.', is a little cynical and goes against the calm-sibling tone. Write 'Small charges are built to go unnoticed. Missing one isn't a character flaw.' That takes the reader's side without blaming anyone. Add a dry line if it fits, such as 'Your bank app isn't a haunted house.'",
+      "The caption opens with the hook word for word and ends on two actions (cancel today, then send). The playbook asks for one CTA, with a loop-back to the hook. End with 'Cancel two today. Then open the bank app on purpose.' and keep the send line only on the final slide. The angle is also the familiar subscription audit, so give it a fresher edge. Name the real item, for example 'Meditation app, opened twice', and make that the caption's first line instead of the repeated hook."
     ]
   }
 ]
