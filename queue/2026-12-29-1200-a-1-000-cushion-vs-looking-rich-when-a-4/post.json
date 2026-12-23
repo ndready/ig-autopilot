@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-29",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "A $1,000 cushion vs looking rich when a $400 repair hits",
+  "angle": "Same $1,000: the look leaves you owing $400, the cushion pays it and leaves $600.",
+  "pillar": "first_1000",
+  "score": 77,
+  "hook_formula": 22,
+  "hook": "Your ==$400== car repair won't care how your month looks.",
+  "style": "versus",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your ==$400== car repair won't care how your month looks.",
+      "score": 82
+    },
+    {
+      "formula": 10,
+      "text": "If a ==$400== repair would wreck your month, watch this.",
+      "score": 71
+    },
+    {
+      "formula": 17,
+      "text": "Looking rich vs a cushion: the ==$400== repair test",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==skip== the nice-looking life.",
+      "score": 60
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a ==cushion== gets no applause.",
+      "score": 64
+    }
+  ],
+  "caption": "Your $400 car repair won't care how your month looks.\nSame $1,000: the look leaves $0 saved and a $400 card balance with interest. The cushion pays the repair and keeps $600.\nSend this to the friend who says the car can wait.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 10,
+    "numbers": 4,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 3,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the math contradicts itself. The receipt shows $250 + $450 + $300 = $1,000 spent and $0 saved. The versus says the look is '-$400' and the cushion '+$600'. That mixes 'spent $1,000' with 'owes $400' and never says where the $1,000 came from. Fix: set the frame as 'Same $1,000 in your account.' Left: 'Spent on the look: $0 left, $400 repair goes on the card.' Right: 'Kept as cushion: pay $400, $600 left.' Show left as '$0 left' and right as '$600 left'. Don't use '-$400' against '+$600'.",
+      "Accuracy: 'plus interest' in the spoken line is vague, and the caption says '$400 card balance with interest' with no rate. Cut the interest claim or say it plainly: 'The look puts $400 on the card.' That's backed up and avoids an invented figure.",
+      "Hook: the draft's top hook ('Your $400 car repair won't care how your month looks.') is a bit abstract, and the brief hook ('Nobody claps for a $1,000 cushion') was dropped. The playbook says to open with 'You budget $X for your [named thing]. It costs $Y.' Try: 'You budgeted for sneakers. The car wanted $400.' It's a named scene with one number and no math. Keep 'repair day' as the label.",
+      "Visuals: receipt, versus and checklist are good, but beat 1 is text only and the hook beat has nothing to see. Show a mini receipt, a '$400 repair' tag, or a split of '$1,000 look' vs '$1,000 cushion' so a sound-off viewer sees the contrast right away. Also trim the beat 4 checklist: it repeats the voice line and 'Looks come later' is filler. Use 'Move $25 on payday' and 'Name it: repair fund'.",
+      "Talkability and CTA: the caption's send line ('the friend who says the car can wait') is good and matches the topic, but the reel has no stance to argue with. Add a dry loop-back to the hook at the end, like 'Nobody claps. The repair shop takes it anyway.' The sneakers, trip and jacket total $1,000, so say 'a $1,000 look' once, not twice (title plus caption). Also check the pacing: four beats with that much on-screen text may run past 18 seconds, so cut the spoken lines to about 8 words each."
+    ]
+  },
+  "scheduled_at": "2026-12-29T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 156",
+  "beats": [
+    {
+      "line": "Your $400 car repair won't care how your month looks.",
+      "text": "Your ==$400== car repair won't care how your month looks.",
+      "label": "repair day",
+      "cta": false
+    },
+    {
+      "line": "Sneakers, a trip, a jacket. Savings: zero.",
+      "text": "The look, itemised",
+      "label": "the look",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$1,000== look",
+        "items": [
+          [
+            "Sneakers",
+            "[-$250]"
+          ],
+          [
+            "Weekend trip",
+            "[-$450]"
+          ],
+          [
+            "Jacket",
+            "[-$300]"
+          ]
+        ],
+        "total": [
+          "Saved",
+          "$0"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Repair day. The look owes $400, plus interest. The cushion keeps $600.",
+      "text": "Same $1,000, different ending",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the look",
+          "value": "-$400",
+          "note": "$0 saved, repair on card"
+        },
+        "right": {
+          "label": "the cushion",
+          "value": "+$600",
+          "note": "$1,000 saved, repair paid"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Cushion first. Looks later. Move $25 on payday.",
+      "text": "Cushion first. Looks later.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this on payday",
+        "items": [
+          "Move $25 to savings",
+          "Call it repair fund",
+          "Looks come later"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your ==$400== car repair won't care how your month looks.",
+  "cover_sub": "the card or the cushion",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.973
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-29T14:00:00-05:00",
+    "status": "queued"
+  }
+}
