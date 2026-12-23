@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-29",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "After-Christmas sale: a $120 coat at half price is $60 spent, not saved",
+  "angle": "Take the reader's side, then show that a sale is only a saving if the item was already on the list.",
+  "pillar": "spending_traps",
+  "score": 78,
+  "hook_formula": 22,
+  "hook": "You didn't save $60. You ==spent== $60.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "You didn't save $60. You ==spent== $60.",
+      "score": 86
+    },
+    {
+      "formula": 12,
+      "text": "\"But it was half off.\" That's the ==trap==.",
+      "score": 71
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==skip== the after-Christmas sale.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==half off== is still spending.",
+      "score": 66
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way to shop a sale: ==half off==. Right way: your list.",
+      "score": 62
+    }
+  ],
+  "caption": "You didn't save $60. You spent $60.\nA $120 coat at half price is only a saving if it was already on your list. If it wasn't, that's $60 you meant to keep till payday. Write the list before you open the sale.\nSend this to whoever says \"but it's half off.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -1.0,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook \"You didn't save $60. You ==spent== $60.\" never names the coat or the sale, so a stranger has to wait for beat 2 to know the scene. Try \"That half-off coat wasn't $60 saved. It was $60 spent.\" That's 10 words, it names a thing they own, and it has one number. Highlight \"coat\" or \"$60\" rather than the abstract word \"spent\" (the playbook says to stop single abstract-word highlights).",
+      "Accuracy: the claim is too absolute. If someone actually needed a coat, half off did save them $60, and the draft only admits this in beat 4. Plant the condition earlier. Change beat 2's line to \"If the coat wasn't on your list, that's $60 gone, not saved.\" That keeps the bold stance without being wrong.",
+      "Beat 3 contradicts itself. The voiceover says \"$60 you meant to keep till payday\", which invents a fact about the viewer. The visual card says \"$60 you didn't plan to spend\". Use one version, e.g. \"Same $60. One was a plan. One was a sale.\" Drop \"till payday\" unless the topic is tied to a pay date.",
+      "The receipt in beat 1 shows the original price as \"[-$120]\" with a cut mark, as if $120 left the account. That muddles the visual. Show \"Coat, was $120\" as a struck-through price with no minus sign, then \"Sale price $60\", then \"Left your account -$60\". Also name one more item, like \"Boxing Day coat\", so it reads as a real receipt.",
+      "Stakes are low, a single $60. Add one dry loop-back or a bigger frame without chaining math, e.g. \"Three 'deals' like this is $180 you never planned.\" Also end the final beat by looping back to the hook: \"On the list: saved. Off it: spent.\" Right now the reel stops at the checklist and has no payoff line. The caption's send CTA naming the \"but it's half off\" friend is good, so keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-29T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 153",
+  "beats": [
+    {
+      "line": "You didn't save $60. You spent $60.",
+      "text": "You didn't save $60. You ==spent== $60.",
+      "label": "after christmas",
+      "visual": {
+        "type": "receipt",
+        "title": "The after-Christmas ==coat==",
+        "items": [
+          [
+            "Coat, was",
+            "[-$120]",
+            "cut"
+          ],
+          [
+            "Coat, sale",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "Left your account",
+          "[-$60]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A coat you didn't plan on still costs $60.",
+      "text": "$120 coat. ==$60== gone.",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Half off means I saved $60",
+        "fact": "$60 left your account either way",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $60 you meant to keep till payday.",
+      "text": "Same $60. Different ==list==.",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "planned coat",
+          "value": "$60",
+          "note": "for something you needed"
+        },
+        "right": {
+          "label": "surprise coat",
+          "value": "$60",
+          "note": "$60 you didn't plan to spend"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "On the list, it's a saving. Off it, it's a coat.",
+      "text": "Write the list before the sale",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before you open the sale",
+        "items": [
+          "Write the list first",
+          "On it? Buy it",
+          "Not on it? Skip"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "You didn't save $60.",
+  "cover_sub": "but it was half off",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.579
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-29T09:45:00-05:00",
+    "status": "queued"
+  }
+}

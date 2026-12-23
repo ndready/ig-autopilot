@@ -34,3 +34,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 15.4s
+[autopilot] generate: 2026-12-28-1830-pick-two-takeout-target-run-concert-or-3-r1 (reel, editor 5.9, hook #17 score 84, grade 1.7, gate pass)
+[autopilot] keeper: replaced 2026-12-28-1830-pick-two-takeout-target-run-concert-or-3 (editor 5.7 < 6.0) -> 2026-12-28-1830-pick-two-takeout-target-run-concert-or-3-r1
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking', 'text'], 2876 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Hook: 'You didn't save $60. You spent $60.' is clean and has no math, but it's abstract. It has no named scene and no feeling, and the playbook says to open on a thing they own or did. Try 'That half-off coat didn't save you $60.' or 'You budget $0 for a coat. The sale made it $60.' Keep one number.", "Accuracy: the hook says flatly 'You didn't save $60', but beat 3 says it is a saving if the coat was on the list. Soften the hook to match the conditional, e.g. 'Half off isn't a saving until it's on your list.' Otherwise the body contradicts the opening, and viewers who did plan the coat will push back."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Hook: "That half-off coat saved you ==$60==. Maybe." The "Maybe" hedges, and it\'s softer than the brief\'s myth flip. Take the reader\'s side and be bold: "Half off a coat you didn\'t need isn\'t ==saving==." Or keep the brief\'s "You didn\'t save $60. You spent $60." and drop the highlight on the number so the contradiction does the work.', 'Beat 1 has only text and a label, so the sound-off viewer sees no scene. Add a visual of a price tag or receipt: "Coat $120" crossed out, "$60" big, with a small "Sale" stamp. The hook should show the thing they own or do, not just say it.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Hook "You didn\'t save $60. You ==spent== $60." never names the coat or the sale, so a stranger has to wait for beat 2 to know the scene. Try "That half-off coat wasn\'t $60 saved. It was $60 spent." That\'s 10 words, it names a thing they own, and it has one number. Highlight "coat" or "$60" rather than the abstract word "spent" (the playbook says to stop single abstract-word highlights).', 'Accuracy: the claim is too absolute. If someone actually needed a coat, half off did save them $60, and the draft only admits this in beat 4. Plant the condition earlier. Change beat 2\'s line to "If the coat wasn\'t on your list, that\'s $60 gone, not saved." That keeps the bold stance without being wrong.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 11.6s
