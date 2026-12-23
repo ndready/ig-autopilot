@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "time": "15:43",
+  "scheduled_at": "2026-12-29T15:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "the card statement you haven't opened is scarier than the one you have.\n\ndread is a bad accountant. it rounds everything up.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "The opening is relatable: everyone has an unopened statement.",
+      "Weak line: 'the number is usually smaller than the dread.' It's bland and 'usually' is a claim we can't back.",
+      "Replace it with a dry, quotable line."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-29-1543-the-card-statement-you-h.jpg",
+  "card": "The statement you haven't opened is ==scarier== than the number."
+}

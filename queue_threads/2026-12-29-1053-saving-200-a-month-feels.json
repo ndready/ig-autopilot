@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-29",
+  "time": "10:53",
+  "scheduled_at": "2026-12-29T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "saving $200 a month feels far away. $50 a week feels doable.\n\nit's not quite the same money, weekly adds up to more. which would you stick with?",
+  "topic_tag": "Saving Money",
+  "poll": [
+    "$200 a month",
+    "$50 a week"
+  ],
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy error: '$200 a month or $50 a week? same money.' $200 x 12 = $2,400 and $50 x 52 = $2,600, so it isn't the same money.",
+      "Open with a feeling (monthly saving feels far away) instead of two dollar amounts with a question mark.",
+      "Keep the poll options. They're short and clear."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-29-1053-saving-200-a-month-feels.jpg",
+  "card": "==$200== a month or $50 a week?"
+}

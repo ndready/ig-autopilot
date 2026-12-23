@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "time": "08:33",
+  "scheduled_at": "2026-12-29T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'skip the lunch and you'd be rich' is a lazy take.\n\na Friday lunch habit is $1,456 a year. that's real money. it's just not your biggest line.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Weak line: '$28 Friday lunch... $1,456 a year.' That's two numbers for one idea. Keep just the yearly one.",
+      "'not the biggest line on the page' is vague. Say 'not your biggest line' and keep it dry.",
+      "The opening belief-flip is good and takes the reader's side. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-29-0833-skip-the-lunch-and-you-d.jpg",
+  "card": "A $28 lunch is ==not== the biggest line"
+}

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-29",
+  "time": "14:43",
+  "scheduled_at": "2026-12-29T14:43:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "your first paycheck of january can come in short. it's not always your fault.\n\ntoday's carousel shows the $11 gap and where to look.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Weak line: 'the $11 gap' is never explained, so readers can't tell what it is.",
+      "'isn't always your fault' is vague. Say where to look.",
+      "A bridge should tease, not repeat the premise."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2026-12-29-1000-first-january-paycheck-short-a-15-insura/slide_01.jpg"
+}

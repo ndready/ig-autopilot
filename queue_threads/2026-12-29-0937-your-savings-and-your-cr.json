@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "time": "09:37",
+  "scheduled_at": "2026-12-29T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your savings and your credit card are in a tug of war. the card is stronger.\n\nsavings pay you pennies. a card balance charges you about 20%.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Lint fail: 4 dollar amounts and a worked example. Cut to one number or none.",
+      "'$40' and '$198' assume specific rates (4% and about 20%) that aren't stated. Just say ~20% on the card.",
+      "The tug-of-war image is fresh. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-29-0937-your-savings-and-your-cr.jpg",
+  "card": "$1,000 saved earns [+$40]. Owed costs [-$198]."
+}

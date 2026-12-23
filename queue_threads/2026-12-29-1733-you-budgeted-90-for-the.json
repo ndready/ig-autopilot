@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-29",
+  "time": "17:33",
+  "scheduled_at": "2026-12-29T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "you budgeted $90 for the heating bill. january sent $160.\n\nthat's not you failing. that's a budget built from the cheap months. budget the winter bill, not the july one.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.6,
+    "pass": false,
+    "notes": [
+      "Strong named scene with a clean A-vs-B ($90 vs $160). Keep it.",
+      "'gas bill' can be read as gasoline. 'heating bill' is clearer.",
+      "Weak line: 'that's not you failing.' Close to the 'You're not bad with money' pattern the playbook says to stop. Take a stance instead."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-29-1733-you-budgeted-90-for-the.jpg",
+  "card": "Budgeted [-$90]. January sent [-$160]. Not ==you==."
+}
