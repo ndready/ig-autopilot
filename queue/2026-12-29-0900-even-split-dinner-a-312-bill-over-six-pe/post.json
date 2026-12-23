@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-29",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Even-split dinner: a $312 bill over six people is $52 for your $18 salad",
+  "angle": "Receipt with the steaks and wine struck out shows $34 of it was other people's plates, and asking for separate checks is allowed.",
+  "pillar": "spending_traps",
+  "score": 71,
+  "hook_formula": 6,
+  "hook": "You ordered a salad. You paid ==$52== for steak.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "You ordered a salad. You paid ==$52== for steak.",
+      "score": 86
+    },
+    {
+      "formula": 20,
+      "text": "You're ==allowed== to ask for separate checks.",
+      "score": 72
+    },
+    {
+      "formula": 14,
+      "text": "This is for whoever always says ==\"just split it\"==.",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"It all evens out.\" It ==doesn't==. Here's the receipt.",
+      "score": 63
+    },
+    {
+      "formula": 22,
+      "text": "Splitting the bill evenly isn't ==fair==. It's just easier.",
+      "score": 69
+    }
+  ],
+  "caption": "You ordered a salad. You paid $52 for steak.\nA $312 dinner split six ways is $52 each. Your salad was about $18, so about $34 went to other people's steaks and wine. Asking for separate checks is allowed.\nSend this to the friend who says \"just split it\".\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 72,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Hook and beat 1: \"You paid $52 for steak.\" isn't true. You paid $52 total, and $34 of it covered other people's food. Use \"You ordered a salad. You paid ==$52==.\" or \"Your $18 salad cost $52.\" This is also closer to the brief's hook and still readable in one second without math.",
+      "Receipt beat: the salad line says \"yours\" with no amount, and the $18 is the contrast. Write \"Your salad, tax and tip in | $18\". Struck-out lines usually mean removed, so \"Steaks + wine, your share [-$34]\" is confusing. Show it as \"Other people's steak + wine | $34\" in the accent color. Make the total \"You paid | $52\" with no minus sign.",
+      "Receipt beat: cut \"Table water | free\". It's filler and adds a fourth line on a screen where the point is $18 vs $34 vs $52. Three lines is enough.",
+      "Last beat: \"$34 not yours, every group dinner\" claims something the draft can't back up. $34 is this one dinner. Write \"$34 of your $52 wasn't yours\" or \"$34 for food you didn't order\" and drop \"every group dinner\".",
+      "Checklist beat: \"Ask before ordering\" repeats the title \"Ask before the menus close\", and \"Tax and tip still apply\" is vague. Replace it with a line they can say out loud, like \"Say it before you order\". Use 2 items so it reads in 2 seconds, or swap in a versus or a split-check visual so you don't have two text-heavy beats.",
+      "Stakes and timing are soft. One $34 gap is small. Tie it to the date, e.g. \"New Year's Eve table of six\", and make the on-screen payoff one dry line that loops back to the hook, like \"Salad people shouldn't fund steak\". Keep the send CTA naming the \"just split it\" friend, but cut the caption's repeated hook line and say the New Year's Eve stakes plainly."
+    ]
+  },
+  "scheduled_at": "2026-12-29T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 154",
+  "beats": [
+    {
+      "line": "You ordered a salad. You paid $52 for steak.",
+      "text": "You ordered a salad. You paid ==$52== for steak.",
+      "label": "the dinner",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your salad",
+          "value": "$18",
+          "note": "about, tax and tip in"
+        },
+        "right": {
+          "label": "even split",
+          "value": "$52",
+          "note": "what you paid"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Your salad: about $18. The other $34 was theirs.",
+      "text": "$34 was ==their== plates",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Your share of the table's order",
+        "items": [
+          [
+            "Your salad, tax and tip in",
+            "yours"
+          ],
+          [
+            "Steaks + wine, your share",
+            "[-$34]",
+            "cut"
+          ],
+          [
+            "Table water",
+            "free"
+          ]
+        ],
+        "total": [
+          "Even split, you paid",
+          "[-$52]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Ask first: can we do separate checks?",
+      "text": "Asking is ==allowed==",
+      "label": "the move",
+      "visual": {
+        "type": "checklist",
+        "title": "Ask ==before== the menus close",
+        "items": [
+          "Ask before ordering",
+          "\"Can we do separate checks?\"",
+          "Tax and tip still apply"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Salad people shouldn't fund steak. Send this to your split-it friend.",
+      "text": "Salad people ==shouldn't== fund steak",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$34",
+        "label": "not yours, ==every== group dinner"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "You ordered a salad. You paid $52 for steak.",
+  "cover_sub": "most people just pay it",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.499
+  }
+}
