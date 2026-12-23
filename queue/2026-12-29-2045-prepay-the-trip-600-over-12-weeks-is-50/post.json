@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-29",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Prepay the trip: $600 over 12 weeks is $50 a Friday",
+  "angle": "Permission to book the trip, with a do-it-tonight checklist that pays it before you leave instead of after.",
+  "pillar": "guilt_free",
+  "score": 71,
+  "hook_formula": 20,
+  "hook": "You're ==allowed== to book the trip. Pay it first.",
+  "style": "checklist",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're ==allowed== to book the trip. Pay it first.",
+      "score": 80
+    },
+    {
+      "formula": 2,
+      "text": "Don't cancel the trip. Prepay it ==$50== a week.",
+      "score": 76
+    },
+    {
+      "formula": 22,
+      "text": "Cancelling the trip isn't the fix. ==Prepaying== is.",
+      "score": 68
+    },
+    {
+      "formula": 19,
+      "text": "Do this ==tonight== and the trip is paid before you go.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If the trip makes you feel ==guilty==, watch this.",
+      "score": 62
+    }
+  ],
+  "caption": "You're allowed to book the trip. Pay it first.\nBooking it isn't the problem. Paying for it after is. $50 a Friday for 12 weeks is $600, paid before you go.\nSend this to the friend who says \"we'll sort it in January.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 9,
+    "numbers": 1,
+    "humanizer": 81,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 2 oversells the versus. \"$600 owed vs $0 owed\" implies prepaying makes the trip free, but the reader pays $600 either way. Only the timing changes. Rewrite the right side as \"$600 paid, $0 owed\" with the note \"already out of your account\". Or contrast the feelings: \"January: dread\" vs \"January: nothing\". A sharp commenter will otherwise call it misleading.",
+      "\"Pay it first\" in the hook clashes with the checklist's last item, \"Book it, guilt-free\". The viewer can't tell whether to book first or pay first. Reorder to: 1) name a pot Trip, 2) set $50 every Friday, 3) book it once the pot has the deposit. Or change the hook to \"You're allowed to book the trip. Just fund it first.\"",
+      "The math is only right if there are exactly 12 Fridays. The checklist says \"Count the Fridays before the trip\", then beat 4 fixes it at 12 with $600. Pick one. Either say \"Trip in 12 weeks? $600 / 12 = $50 a Friday\", or make the first checklist item \"Trip cost / Fridays left = your number\". Keep one number, $50, as the star.",
+      "Beats 3 and 4 repeat each other, since both are \"Set $50 for 12 Fridays\". Beat 3's checklist has 4 items to read in about 4 seconds, which is too dense for a sound-off viewer. Cut it to 3 short items (\"Name a pot: Trip\", \"Set $50 every Friday\", \"Book it\"). Make beat 4 the payoff with a different visual, such as a 12-box tracker filling up and the text \"Paid before you go\".",
+      "Beat 1 has no visual, and the hook is a plain text card. Show something: a trip confirmation email next to a card statement, or a \"Trip\" pot at $0 that ticks up. Add one dry loop-back line at the end, like \"January you can look at the statement. Wow.\", so it doesn't sound like a worksheet.",
+      "Talkability is polite. Give people something to argue with or answer in 3 words. Add a caption line such as \"Booked first or saved first? Be honest.\" Alternatively, keep the send CTA and drop the second paragraph of the caption, which repeats the reel. Check that the last post's CTA wasn't also a send, since the playbook says to alternate with save."
+    ]
+  },
+  "scheduled_at": "2026-12-29T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 158",
+  "beats": [
+    {
+      "line": "You're allowed to book the trip. Pay it first.",
+      "text": "You're ==allowed== to book the trip. Pay it first.",
+      "label": "permission",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "On a card, it's $600 waiting in January. Prepaid, it's zero.",
+      "text": "$600 owed vs ==$0== owed",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "pay after",
+          "value": "$600",
+          "note": "on your card in January"
+        },
+        "right": {
+          "label": "pay before",
+          "value": "$0",
+          "note": "nothing owed in January"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, count the Fridays. Name a pot Trip. Set fifty.",
+      "text": "Set it up ==tonight==",
+      "label": "the setup",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Count the Fridays before the trip",
+          "Name a savings pot: Trip",
+          "Set $50 every Friday",
+          "Book it, guilt-free"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twelve Fridays, fifty each. Paid before you go.",
+      "text": "==Pay== before you go.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$50 x 12",
+        "label": "Fridays = ==paid=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "You're allowed to book it",
+  "cover_sub": "pay it first",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.349
+  }
+}

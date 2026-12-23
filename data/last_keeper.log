@@ -107,3 +107,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 17.2s
+[autopilot] generate: 2026-12-29-1830-variable-winter-bills-budget-the-gas-bil (reel, editor 6.5, hook #13 score 82, grade 2.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-29 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-29 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 2 versus compares unlike things: $600 in one lump against $50 a week. Make the sides match. Left: 'on a card, $600 in January'. Right: 'prepaid, $50 x 12 Fridays = $600'. Then the viewer sees it's the same money and only the timing changes. The twist should be 'same $600, different month'.", "Beat 2 on-screen text 'Pay before, not after' is abstract and doesn't match the versus, which already carries the idea. Use a line the viewer can see, like 'Same $600. Different month.' Drop the long notes ('January bill, after the trip'). On a phone they're too small to read sound-off."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 2 is the weak spot. The versus shows $600 on both sides, so the screen doesn't show a contrast. 'Same six hundred. Different month.' is vague. Make the sides differ in feeling, e.g. left 'Pay after: $600 hits your card in January', right 'Pay before: $50 a Friday, nothing in January'. Or put the real gap on screen, like $0 owed after the trip vs $600 owed after.", "The timeline contradicts itself. The versus says 'in January' and the last beat and caption say 'no card balance in February'. Pick one month and use it in the visual, the line, the on-screen text and the caption. Using January everywhere also matches the 'we'll sort it in January' send line."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['Beat 2 oversells the versus. "$600 owed vs $0 owed" implies prepaying makes the trip free, but the reader pays $600 either way. Only the timing changes. Rewrite the right side as "$600 paid, $0 owed" with the note "already out of your account". Or contrast the feelings: "January: dread" vs "January: nothing". A sharp commenter will otherwise call it misleading.', '"Pay it first" in the hook clashes with the checklist\'s last item, "Book it, guilt-free". The viewer can\'t tell whether to book first or pay first. Reorder to: 1) name a pot Trip, 2) set $50 every Friday, 3) book it once the pot has the deposit. Or change the hook to "You\'re allowed to book the trip. Just fund it first."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.3s
