@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-29",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "First January paycheck short: a $15 insurance bump is about $11 less take-home",
+  "angle": "Walk one example pay stub line by line, then pad the first week of January before the number scares you.",
+  "pillar": "paycheck_math",
+  "score": 75,
+  "hook_formula": 20,
+  "hook": "You didn't overspend. January's paycheck came in ==$11== short.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You didn't overspend. January's paycheck came in ==$11== short.",
+      "score": 88
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you your January ==paycheck== can shrink.",
+      "score": 79
+    },
+    {
+      "formula": "#14 Identity call-out (feeling first)",
+      "text": "If your first January paycheck looks off, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "Quiet truth (feeling first)",
+      "text": "January's paycheck won't match your ==plan==.",
+      "score": 70
+    },
+    {
+      "formula": "#19 The Deadline",
+      "text": "Check your stub before your first January ==payday==.",
+      "score": 64
+    }
+  ],
+  "caption": "You didn't overspend. January's paycheck came in $11 short.\nExample: a $15 insurance bump leaves you about $11 short. Over 12 paychecks, that's $132 a year.\nSave this for your first January payday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 6.2,
+    "hook_words": 9,
+    "numbers": 19,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "The same $2,640 / $2,629 numbers appear on three slides: the stub (slide 4), the versus (slide 5) and the table (slide 8). Cut the versus slide, or turn it into a real bars slide. Better still, replace the table with a different idea, such as 'where to find the insurance line on your stub'. Right now the carousel is 9 slides of one calculation.",
+      "Slide 4: 'Less tax taken [+$4]' will confuse a tired reader and sounds like a mistake. Rewrite it as 'Lower taxable pay, a bit less tax [+$4]' or drop it. If you drop it, the example is a clean '$2,640 - $15 = $2,625' and every figure changes, so rework the $11 and $132 too. Keeping it is fine, but label it 'about $4' because real stubs vary.",
+      "Cover: 'January's paycheck came in $11 short' states it as something that happened to the reader. Say what the example is. Try 'You didn't overspend. Your January paycheck may be $11 short.' The cover is also where the playbook says to keep one number only. Keep $11 and leave $132 for slide 3.",
+      "Stakes are weak at $11, and $132 only shows up on slide 3. Lead the 'why it matters' beat with the yearly cost in one line, for example 'A $15 bump costs $132 a year in lost take-home'. Make the slide 6 action concrete, such as 'Move $11 on January 2nd', so the pad feels like a real do-it-today step instead of 'Keep $11 spare'.",
+      "Ending: 'Examples, not advice.' is the stuck-on disclaimer the playbook says to stop. Replace the CTA body with a dry loop-back to the hook, such as 'Eleven dollars is a small gap until it's a surprise.' Add a stance or a 3-word comment prompt in the caption ('What's your number?') so people have something to reply to. Consider a send CTA naming 'the friend starting a new job in January' instead of save, to vary from earlier posts."
+    ]
+  },
+  "scheduled_at": "2026-12-29T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 155",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You didn't overspend. January's paycheck came in ==$11== short.",
+      "sub": "One example stub, line by line.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Your plan used ==December's== number.",
+      "body": "Insurance can go up in January. Rent won't move."
+    },
+    {
+      "template": "big",
+      "number": "$132",
+      "title": "a year from one small bump",
+      "body": "Example: $11 less on each of 12 paychecks."
+    },
+    {
+      "template": "step",
+      "label": "the stub",
+      "title": "One example stub",
+      "math": [
+        "December take-home [+$2,640]",
+        "Insurance goes up [-$15]",
+        "Less tax taken [+$4]",
+        "= January take-home $2,629"
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Same job. Same rent.",
+      "left": {
+        "label": "December",
+        "value": "$2,640",
+        "note": "what you planned on"
+      },
+      "right": {
+        "label": "January",
+        "value": "$2,629",
+        "note": "what really lands"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the pad",
+      "title": "Pad week one by ==$11==",
+      "math": [
+        "Paycheck gap [-$11]",
+        "Set aside in week one [+$11]",
+        "= Gap covered, no panic"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Before January payday",
+      "items": [
+        "Find the insurance line",
+        "Compare it to December",
+        "Write down the gap",
+        "Keep $11 spare in week one"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Example stub",
+      "rows": [
+        [
+          "December take-home",
+          "$2,640"
+        ],
+        [
+          "Insurance goes up",
+          "[-$15]"
+        ],
+        [
+          "Less tax taken",
+          "[+$4]"
+        ],
+        [
+          "January take-home",
+          "$2,629"
+        ]
+      ],
+      "total": [
+        "Short in a year",
+        "[-$132]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Save this for your first January payday",
+      "body": "Small gap. No panic. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits. An example pay stub shows a $15 insurance bump leaving about $11 less take-home. It has a December vs January comparison, a week-one pad, a checklist and a table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-29T12:00:00-05:00",
+    "status": "queued"
+  }
+}

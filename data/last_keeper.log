@@ -65,3 +65,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.5s
+[autopilot] generate: 2026-12-29-0900-even-split-dinner-a-312-bill-over-six-pe (reel, editor 6.5, hook #6 score 86, grade 1.6, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-29 gate failed (2): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.', 'Slides [4] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-29 gate failed (1): ['Reading level is grade 7.2; rewrite in shorter sentences and plainer words (grade 6 or lower).']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["The same $2,640 / $2,629 numbers appear on three slides: the stub (slide 4), the versus (slide 5) and the table (slide 8). Cut the versus slide, or turn it into a real bars slide. Better still, replace the table with a different idea, such as 'where to find the insurance line on your stub'. Right now the carousel is 9 slides of one calculation.", "Slide 4: 'Less tax taken [+$4]' will confuse a tired reader and sounds like a mistake. Rewrite it as 'Lower taxable pay, a bit less tax [+$4]' or drop it. If you drop it, the example is a clean '$2,640 - $15 = $2,625' and every figure changes, so rework the $11 and $132 too. Keeping it is fine, but label it 'about $4' because real stubs vary."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["The same $2,640 / $2,629 numbers appear on three slides: the stub (slide 4), the versus (slide 5) and the table (slide 8). Cut the versus slide, or turn it into a real bars slide. Better still, replace the table with a different idea, such as 'where to find the insurance line on your stub'. Right now the carousel is 9 slides of one calculation.", "Slide 4: 'Less tax taken [+$4]' will confuse a tired reader and sounds like a mistake. Rewrite it as 'Lower taxable pay, a bit less tax [+$4]' or drop it. If you drop it, the example is a clean '$2,640 - $15 = $2,625' and every figure changes, so rework the $11 and $132 too. Keeping it is fine, but label it 'about $4' because real stubs vary."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["The same $2,640 / $2,629 numbers appear on three slides: the stub (slide 4), the versus (slide 5) and the table (slide 8). Cut the versus slide, or turn it into a real bars slide. Better still, replace the table with a different idea, such as 'where to find the insurance line on your stub'. Right now the carousel is 9 slides of one calculation.", "Slide 4: 'Less tax taken [+$4]' will confuse a tired reader and sounds like a mistake. Rewrite it as 'Lower taxable pay, a bit less tax [+$4]' or drop it. If you drop it, the example is a clean '$2,640 - $15 = $2,625' and every figure changes, so rework the $11 and $132 too. Keeping it is fine, but label it 'about $4' because real stubs vary."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
