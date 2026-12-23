@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-29",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Variable winter bills: budget the gas bill at its January number",
+  "angle": "A $90 line against a $160 January bill is $70 short, about $210 over three winter months, so set the line at the winter number.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": 13,
+  "hook": "Gas bill doesn't know you budgeted ==$90==. January: $160.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Gas bill doesn't know you budgeted ==$90==. January: $160.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission / not your fault",
+      "text": "Your budget isn't wrong. It thinks it's ==October==.",
+      "score": 79
+    },
+    {
+      "formula": "Named scene, one number",
+      "text": "Your gas line is ==$70== short every January.",
+      "score": 71
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "January's gas bill breaks the budget ==every== year.",
+      "score": 68
+    },
+    {
+      "formula": "10 If this, then watch",
+      "text": "If your gas bill jumps in winter, ==read this==.",
+      "score": 58
+    }
+  ],
+  "caption": "Your gas bill doesn't know you budgeted $90. January sends $160.\nThat's the week before payday coming up short. Three winter months like this add up to $210, so set the winter line at $160.\nSend this to the roommate who splits the gas bill.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 2 line: \"Payday week runs short. Three winter months: $210.\" The payday-week claim isn't backed by anything on screen and muddies the idea. Write: \"Same $70 gap, three winter months. $210 short.\" Keep it on the one gap.",
+      "Accuracy: $210 assumes all three winter months hit $160, but nothing says so. The bars also show a running total (70, 140, 210) with no label saying that. Say \"if all three winter months hit $160\" in the line, and retitle the bars \"Gap adds up: $70 a month\". Otherwise a viewer could read it as three different bills.",
+      "Caption: \"That's the week before payday coming up short\" is a vague, unsupported line that doesn't match the reel. Cut it. Use: \"A $90 line against a $160 January is $70 short. Over three winter months that's $210. Set the winter line at $160.\" Then one send CTA.",
+      "Beat 3 on-screen text, \"Your budget thinks it's ==October==.\", repeats hook option 2 and doesn't show the rule. The spoken line also says $160 while the screen doesn't. Make the screen text the rule to remember, \"Budget January's bill, not October's\". Put $160 in the checklist item: \"Set the winter line to $160\".",
+      "Beat 4 voice says \"It never saw your budget. Send this to your roommate.\" but the screen says \"Winter gas line: $160\", and the flip repeats beat 3. Name the friend, and make the voice match the screen. Try: \"Send this to the roommate who says the gas bill is fine.\" Also add a fallback in the checklist for people with no last-January bill: \"No old bill? Use the coldest month's number.\"",
+      "Stakes are modest at $210 over a winter. Frame the felt hit instead: \"$70 short, three months in a row.\" Keep one number as the payoff, and don't highlight abstract words like ==third== or ==October==. Highlight the dollar figure."
+    ]
+  },
+  "scheduled_at": "2026-12-29T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 157",
+  "beats": [
+    {
+      "line": "Your gas bill doesn't know you budgeted $90. January sends $160.",
+      "text": "Gas bill doesn't know you budgeted ==$90==. January: $160.",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your line",
+          "value": "$90",
+          "note": "what you budgeted"
+        },
+        "right": {
+          "label": "January",
+          "value": "$160",
+          "note": "what showed up"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Payday week runs short. Three winter months: $210.",
+      "text": "Three winter months like this: ==$210== short",
+      "label": "the damage",
+      "visual": {
+        "type": "bars",
+        "title": "Short by the ==third== month",
+        "items": [
+          [
+            "Month 1",
+            "$70"
+          ],
+          [
+            "Month 2",
+            "$140"
+          ],
+          [
+            "Month 3",
+            "$210"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Your budget thinks it's October. Set winter's line to $160.",
+      "text": "Your budget thinks it's ==October==.",
+      "label": "the fix",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Find last January's bill",
+          "Set the winter line to it"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "It never saw your budget. Send this to your roommate.",
+      "text": "Winter gas line: ==$160==",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "Gas line: $90",
+        "fact": "Winter gas line: $160",
+        "flip_at": 1.2
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Gas bill doesn't know you budgeted $90. January: $160.",
+  "cover_sub": "budget thinks it's October",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.168
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-29T20:30:00-05:00",
+    "status": "queued"
+  }
+}

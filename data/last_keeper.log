@@ -94,3 +94,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 16.0s
+[autopilot] generate: 2026-12-29-1200-a-1-000-cushion-vs-looking-rich-when-a-4 (reel, editor 6, hook #22 score 82, grade 2.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Hook: 'You budget $90 for the gas bill. January sends $160.' is a clean A-vs-B, but it's a flat statement of a utility bill. Open on the feeling first, e.g. 'January's gas bill ruins the budget every year.' Then put $90 vs $160 in beat 2. Or keep the 2 numbers and add a named scene: 'Your gas bill doesn't know you budgeted $90.'", "Stakes are weak. $70 a month and $210 a winter is small and doesn't hit hard. Say it in one number and a plain-words consequence: 'That's $210 your card pays for.' Or reframe as the reason you're broke before payday in February. Cut the 'three times' chain from beat 2 so there's one number, $210."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Beat 2 says "Winter like January puts $210 on your card." This is clumsy, and it only holds if all three winter months hit $160. Say it plainly: "Three months like January: $210 over budget." Cut "on your card", because the brief never says the bill goes on a card. The caption has the same problem.', 'The on-screen text "Winter costs ==$210== extra" states the $210 as fact. Make it conditional: "Three Januarys = $210 short." The label "if winter runs like January, on a $90 line" is too long for a sound-off viewer. Use "3 winter months, $70 short each".']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 6.5) -> rewrite: ["Accuracy: the math assumes all three winter months are $70 short, but the brief only says January is $160. The beat 2 line 'Three months like January' is fine, but the on-screen 'Three Januarys = $210 short' is wrong because it implies three Januarys. Write 'Three winter months like this = $210 short' so the claim matches the math.", "Accuracy: the fix contradicts itself. Beat 3 says set the line at last January's bill ($160), then the checklist says 'Move $70 a month into gas', which is a different mechanism. Pick one. For example: 'Set the gas line to $160 in winter' and 'Pull the extra $70 from the months it runs under $90'. Also the dry-sounding 'Your gas bill knew' loop-back should return to 'budget $90', not to a vague 'knew'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.2s
