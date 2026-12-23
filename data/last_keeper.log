@@ -20,3 +20,17 @@
 [autopilot] llm[reel] ok
 [0;93m2026-12-23 05:08:12.266675790 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 11.8s
+[autopilot] generate: 2026-12-28-1200-a-fancier-budgeting-app-won-t-fix-payday-r1 (reel, editor 6.4, hook #20 score 86, grade 2.2, gate FLAGGED 1)
+[autopilot] keeper: replaced 2026-12-28-1200-a-fancier-budgeting-app-won-t-fix-payday (editor 5.6 < 6.0) -> 2026-12-28-1200-a-fancier-budgeting-app-won-t-fix-payday-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Accuracy, receipt: the total says 'Spent -$450', but $300 of that is 'Saved for future you'. Savings isn't spending, and the cut rows still show amounts that aren't in the total. Make the receipt 'Your two picks': Concert $150, Saved $300, total $450. Show takeout and Target as struck-through 'skipped' with no minus amounts. Drop the '[-$...]' bracket formatting if the renderer doesn't need it.", "Plan hole: you have $500 and the plan uses $450, so $50 is left unexplained. Either change the concert to $200 so the plan hits $500 exactly, or add one line, 'The other $50 is your buffer.' Otherwise a sharp viewer comments 'so I could add a $50 treat?'. That is a fair question, but the post should answer it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["The premise contradicts itself. The hook says 'Pick two' and the CTA says 'Comment your pair', but beat 3 picks for the viewer: 'Concert and savings. That's exactly $500.' Make beat 3 'Here's my pair' or 'One pair that fits', and say outright that other pairs work too. Right now it reads as a quiz with the answer already filled in.", "Viewers can't check their own pair, because only the concert ($200) and the savings ($300) have prices. Show the costs in the receipt: 'Friday takeout $90', 'Target run $60', 'Concert $200', '$300 saved'. That adds up to $650, the versus screen shows it, and any pair a commenter picks can be checked against the $500."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.4 (best 5.9) -> rewrite: ["The core claim is wrong. 'You can't afford all four. You can afford two.' doesn't hold with these numbers. Takeout $90 + Target $60 + $300 saved is $450, which fits in $500, so a viewer doing the math can afford three. Change the prices so only two fit: takeout $150, Target $120, concert $180, saved $200. Total is $650, left after bills is $400, any pair is $380 or less, and any three is $450 or more. The story then holds and 'any pair works' is true.", "'Any pair works' (beat 3 line) is not backed up by the current numbers, and the receipt contradicts it. Both cuts show as 'cut' but the total says $500 for 'This pair', which is the concert plus savings. After fixing the prices, add a total line such as 'Concert + saved: $380, $20 to spare' so the receipt matches the spoken line."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.4s

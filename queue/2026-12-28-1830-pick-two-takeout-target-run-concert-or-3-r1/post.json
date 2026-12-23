@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-28",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "versus",
+  "hook_formula": 17,
+  "topic": "Pick two: takeout, Target run, concert, or $300 saved",
+  "angle": "Guilt-free this-or-that that shows a plan lets you enjoy two of the four, and asks viewers to comment their pair. (rewrite: previous version was weak: editor 5.7 < 6.0)",
+  "hook": "Friday takeout, Target run, concert, $300 saved. ==Pick two.==",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Friday takeout, Target run, concert, $300 saved. ==Pick two.==",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're ==allowed== to enjoy two of these four",
+      "score": 76
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke by the 20th, ==pick two==",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Cutting everything isn't the plan. ==Picking two== is",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who feels ==guilty== at Target",
+      "score": 61
+    }
+  ],
+  "caption": "Friday takeout, Target run, concert, $300 saved. Pick two.\nWith $500 left after bills, all four costs $650. Concert plus savings is exactly $500, and takeout and Target can wait for next payday. Example numbers, swap in yours.\nComment your pair.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.7,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 7,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 4,
+      "stakes": 4,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The premise contradicts itself. The hook says 'Pick two' and the CTA says 'Comment your pair', but beat 3 picks for the viewer: 'Concert and savings. That's exactly $500.' Make beat 3 'Here's my pair' or 'One pair that fits', and say outright that other pairs work too. Right now it reads as a quiz with the answer already filled in.",
+      "Viewers can't check their own pair, because only the concert ($200) and the savings ($300) have prices. Show the costs in the receipt: 'Friday takeout $90', 'Target run $60', 'Concert $200', '$300 saved'. That adds up to $650, the versus screen shows it, and any pair a commenter picks can be checked against the $500.",
+      "The hook is a list of four, which is a lot to parse in one second: 'Friday takeout, Target run, concert, $300 saved. Pick two.' It names things people do, but it opens on no feeling. Lead with the feeling and keep the list for beat 1. For example: 'You can't afford all four. You can afford two.' The 'Pick two' tension should survive in the cover text, and $300 should stay out of the hook so the numbers stay at 1 or 2.",
+      "The ending is weak. The count visual '$0 guilt with two yeses' is abstract, and the playbook says the last beat should be a rule to remember plus a do-it-today action. Replace it with a rule on screen, like 'Spend on two. Save the rest.' Then give one action: 'Pick your two before payday.' Add a dry loop-back, like 'Target will still be there Saturday.'",
+      "Stakes and shareability are thin. The gap is $150, which feels trivial, and nothing says who to send it to. Add one send or save line that names a person, such as 'Send to the friend who says you only live once.' Alternatively, make the stakes bigger by showing that two skipped $150 weeks is $300, the size of the savings goal. Keep one CTA only. Pick comment or send, not both stacked in the final line.",
+      "The caption repeats the hook word for word and then restates the math. Cut it to one feeling line, one number, and the comment prompt. Also 'takeout and Target can wait for next payday' undercuts 'zero guilt', because it sounds like deprivation. Say 'takeout and Target are a no for now, not a no forever.'"
+    ]
+  },
+  "scheduled_at": "2026-12-28T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 151",
+  "beats": [
+    {
+      "line": "Four things want your paycheck. Pick two.",
+      "text": "Friday takeout, Target run, concert, $300 saved. ==Pick two.==",
+      "label": "the choice",
+      "visual": {
+        "type": "checklist",
+        "title": "Pick ==two==",
+        "items": [
+          "Friday takeout",
+          "Target run",
+          "Concert",
+          "$300 saved"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You've got $500 left. All four costs $650.",
+      "text": "All four won't fit",
+      "label": "the catch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "all four",
+          "value": "$650"
+        },
+        "right": {
+          "label": "your left-over",
+          "value": "$500"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Concert and savings. That's exactly $500.",
+      "text": "Keep two, skip two",
+      "label": "the plan",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==two== picks",
+        "items": [
+          [
+            "Friday takeout",
+            "skipped",
+            "cut"
+          ],
+          [
+            "Target run",
+            "skipped",
+            "cut"
+          ],
+          [
+            "Concert",
+            "$200"
+          ],
+          [
+            "Saved for future you",
+            "$300"
+          ]
+        ],
+        "total": [
+          "Your two picks",
+          "$500"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Two yeses, zero guilt. Pick yours before payday, not after. Comment your pair.",
+      "text": "Two yeses, zero guilt",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "guilt with ==two== yeses"
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Pick two. No guilt.",
+  "cover_sub": "most people pick all four",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.419
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-28T20:30:00-05:00",
+    "status": "queued"
+  }
+}

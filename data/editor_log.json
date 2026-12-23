@@ -1,51 +1,5 @@
 [
   {
-    "kind": "threads",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "The strongest idea of the batch: a habit has to survive a tired day. Keep the opener.",
-      "The payoff stakes are small. Add the yearly total: $25 x 12 = $300.",
-      "The contrast with a nightly check-in is good. Make it land as a stance, not a list."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Accuracy: the grace-period slide says 'Due Jan 1 / Lands Jan 4 / = 3 days late', but its own body says some leases give grace days. Either show the grace period in the math ('Due Jan 1 / Lands Jan 4 / 3 days late. Grace period: 3 days? Check.') or retitle it 'Late by 3 days unless your lease says otherwise'. As written it states the result as fact and contradicts the line above it.",
-      "Stakes are weak. 'Jan 4' is a date, not a cost, and nothing says what late costs. Change the big_number slide to a labeled example fee: number '$50', label 'Example late fee if rent lands Jan 4', with the Jan 4 date in the body line. Keep it marked as an example. Don't invent a real fee.",
-      "The scenario is odd. Nobody sends rent on Jan 1, because it's a bank holiday. Change the versus right side from 'sent Jan 1' to 'sent Dec 31', which is the realistic last-minute transfer, and keep the 'Banks may wait until Monday' note. The slide reads truer and the reader sees themselves in it. Also change slide 3's title to match ('Rent sent Dec 31 may land').",
-      "The last two content slides are redundant and messy. The split slide ('Rent day cash, $1,300') and the table repeat the same $1,200 + $100 = $1,300. The table also shows '[-$1,200]' with odd brackets and a minus sign, then adds it into a positive total, and its 'Send by Dec 30' row has no dollar value. Cut the split slide. In the table use 'Rent $1,200', 'Buffer $100', total 'Have ready $1,300', with no brackets or minus. Put 'Send by Dec 30' in the title. That also fixes the back-to-back list layouts (checklist then table).",
-      "The topic promises 'when pay and rent settle', but pay gets only the checklist line 'Check when pay lands'. Add one concrete pay line to the step slide (slide 2) or the checklist, for example 'Paid on Dec 25 or Jan 1? Ask HR if it comes a day early.' Also soften 'Two holiday Fridays can slow your rent' on the cover, because Dec 25 doesn't affect a Jan 1 rent due date. 'A holiday Friday can slow your rent' is more accurate. For the final slide, drop the filler body 'Examples, not advice.' and use the body for the save prompt ('Screenshot slide 8')."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Hook: 'Your bank isn't broken' answers a worry the reader may not have. Name the scene they own: 'Rent due Jan 1? Your bank is closed that day.' or 'Your Dec 31 rent payment may land Jan 4.' The second is the sharper contradiction. Keep the feeling first and put one date in it.",
-      "Stakes: the $50 late fee is the only felt number, and it's invented. Label it 'Example late fee' on the slide, not only in the body, or swap in the real consequence: 'Rent lands Jan 4 instead of Jan 1 = 3 days late.' Pick one number and say it once.",
-      "Slide 2 body, 'Both holidays land on Fridays. Paid Dec 25 or Jan 1? Ask HR about early pay.', carries two ideas (why banks are closed, and pay timing). Cut it to 'Dec 25 and Jan 1 are both Fridays. Banks close. Rent is still due.' Keep the HR question for the checklist only.",
-      "Slides 6 and 7 repeat each other. The table restates 'Dec 30 plus $100 buffer', and the buffer has no stated purpose. Change the checklist item to 'Keep $100 spare in case a payment is slow' and make slide 7 the one save slide. Or drop the table and put a calendar-style versus up front. Also check the template names (step, big, versus, table). They don't match the design skill's layout list (steps, big_number, compare, math, checklist), and that mismatch could be the earlier design lint error.",
-      "Slide 5 mixes a question, a 'Some do. Some don't.' body and a three-line math block, and the last line '= 3 days late, minus grace' is clumsy. Use the math layout: 'Due Jan 1', 'Lands Jan 4', '= 3 days late', with a one-line body: 'Grace period: check your lease.' Add a bolder, replyable stance to the caption, such as 'A holiday is not a late fee excuse.' The CTA already names who to send it to, which is good."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Cover: 'Your Dec 31 rent payment may land Jan 4.' makes the reader work out why. It also drops the brief's feeling-first hook. Try 'On-time rent can still land late.' (it scored 80 in your own list) with the sub 'Christmas and New Year's are both Fridays.' Cut the 'may' too. Say 'can' and put the one caveat in the body.",
-      "Accuracy: the cover sub says 'Both holidays land on a Friday this year.' Jan 1 is in 2027, so 'this year' is wrong. Write 'Christmas and New Year's are both Fridays.' The Dec 25 and Jan 1 weekdays and the Jan 4 Monday check out, and so does '3 days late'. The table row 'Dec 25 Banks closed' is irrelevant to rent due Jan 1 and overclaims, because online banking works and only processing pauses. Swap it for 'Jan 1 Holiday, no transfers settle' and 'Jan 2-3 Weekend'.",
-      "Slides 3, 4 and 5 all repeat the same fact (Jan 4) in three layouts, so the post feels padded. Merge the big number and the versus slide, or turn slide 3 into the felt problem ('Rent due Jan 1. Paid on time. Still late.'). That frees a slide for the cost.",
-      "Stakes are weak. '3 days late' has no consequence. Add one example number, such as '$1,200 rent, $50 late fee after a 3-day grace period', on the 'the catch' slide. 'Grace period: check your lease' is vague and also undercuts the claim that you'll be late. Say 'Many leases give 3 to 5 days. Yours might not.'",
-      "The checklist item 'Ask HR when pay lands' is a second idea and doesn't match the title 'Do this before Dec 30'. Replace it with 'Screenshot your transfer confirmation'. The table on slide 7 then repeats the checklist, so make it the screenshot-and-save slide and keep it to 3 rows."
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 6.7,
     "pass": false,
@@ -3474,6 +3428,54 @@
       "'Apps want fifteen minutes a day' is stated as fact, but it's an invented figure and the reel never says it's an example. Rewrite it as 'Say an app takes fifteen minutes a day' (avoid the banned 'Say you...' setup by using 'Picture 15 minutes a day'), or label the on-screen versus as 'example'. The caption hedges with 'If', but the voiceover doesn't.",
       "The comparison is not fair. 15 minutes of daily app use is set against one page used only on payday, so 90 hrs vs 1 hr overstates the gap and the claim that this 'fixes payday week' is unproven. Soften the claim to 'less to quit on', or show what the 5 minutes actually produces (a transfer set up before the money is spent). The reader needs to see why one page works, not only that it's shorter.",
       "The hook highlights the abstract phrase 'payday week'. The playbook says to stop hooks built on one highlighted abstract word. Add a named scene or thing they own, e.g. 'Your 4th budgeting app won't fix the week before payday.' That also matches the send CTA about the 4th app. Beat 1 also has no visual beyond text, so give it something to see, such as app icons crossed off or a calendar with payday circled."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Accuracy, receipt: the total says 'Spent -$450', but $300 of that is 'Saved for future you'. Savings isn't spending, and the cut rows still show amounts that aren't in the total. Make the receipt 'Your two picks': Concert $150, Saved $300, total $450. Show takeout and Target as struck-through 'skipped' with no minus amounts. Drop the '[-$...]' bracket formatting if the renderer doesn't need it.",
+      "Plan hole: you have $500 and the plan uses $450, so $50 is left unexplained. Either change the concert to $200 so the plan hits $500 exactly, or add one line, 'The other $50 is your buffer.' Otherwise a sharp viewer comments 'so I could add a $50 treat?'. That is a fair question, but the post should answer it.",
+      "Beat 1 has no visual (visual: null). That breaks the playbook rule that every beat gets something to see. Use a 2x2 'quiz' or 'table' grid with Friday takeout, Target run, Concert, $300 saved, so a sound-off viewer sees the choice. Keep the hook text as the caption line and drop the spoken list of four.",
+      "The CTA doesn't match the playbook. There's no do-it-today action and no dry loop-back to the hook. Last beat line: 'Pick your two before payday, not after. Comment your pair.' Then use a save or send CTA in the next post, since this one is already a comment CTA. If you want a send line here, name who: 'Send it to the friend who says it's all fine.'",
+      "Stakes are weak. A $100 gap ($600 vs $500) doesn't feel big, and the payoff is only '$450'. Make the last beat's one number the gap or the habit, e.g. 'Two yeses, $0 guilt' on screen. Don't add yearly math the post can't back up. Beat 2's versus card shows $600 vs $500 plus two notes, which is a lot of numbers on one frame. Cut the right note ('what's left after bills') and keep it to the two values."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "The premise contradicts itself. The hook says 'Pick two' and the CTA says 'Comment your pair', but beat 3 picks for the viewer: 'Concert and savings. That's exactly $500.' Make beat 3 'Here's my pair' or 'One pair that fits', and say outright that other pairs work too. Right now it reads as a quiz with the answer already filled in.",
+      "Viewers can't check their own pair, because only the concert ($200) and the savings ($300) have prices. Show the costs in the receipt: 'Friday takeout $90', 'Target run $60', 'Concert $200', '$300 saved'. That adds up to $650, the versus screen shows it, and any pair a commenter picks can be checked against the $500.",
+      "The hook is a list of four, which is a lot to parse in one second: 'Friday takeout, Target run, concert, $300 saved. Pick two.' It names things people do, but it opens on no feeling. Lead with the feeling and keep the list for beat 1. For example: 'You can't afford all four. You can afford two.' The 'Pick two' tension should survive in the cover text, and $300 should stay out of the hook so the numbers stay at 1 or 2.",
+      "The ending is weak. The count visual '$0 guilt with two yeses' is abstract, and the playbook says the last beat should be a rule to remember plus a do-it-today action. Replace it with a rule on screen, like 'Spend on two. Save the rest.' Then give one action: 'Pick your two before payday.' Add a dry loop-back, like 'Target will still be there Saturday.'",
+      "Stakes and shareability are thin. The gap is $150, which feels trivial, and nothing says who to send it to. Add one send or save line that names a person, such as 'Send to the friend who says you only live once.' Alternatively, make the stakes bigger by showing that two skipped $150 weeks is $300, the size of the savings goal. Keep one CTA only. Pick comment or send, not both stacked in the final line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "The core claim is wrong. 'You can't afford all four. You can afford two.' doesn't hold with these numbers. Takeout $90 + Target $60 + $300 saved is $450, which fits in $500, so a viewer doing the math can afford three. Change the prices so only two fit: takeout $150, Target $120, concert $180, saved $200. Total is $650, left after bills is $400, any pair is $380 or less, and any three is $450 or more. The story then holds and 'any pair works' is true.",
+      "'Any pair works' (beat 3 line) is not backed up by the current numbers, and the receipt contradicts it. Both cuts show as 'cut' but the total says $500 for 'This pair', which is the concert plus savings. After fixing the prices, add a total line such as 'Concert + saved: $380, $20 to spare' so the receipt matches the spoken line.",
+      "The checklist frame (beat 1) and the receipt frame (beat 3) each show 4 dollar amounts. The playbook says at most 2 numbers per frame. On beat 1, show only the four named things (Friday takeout, Target run, concert, $300 saved) with no prices, and let the prices appear on the receipt beat. On the receipt, show only the two chosen items and the total.",
+      "The last beat has no visual, so a sound-off viewer only gets text. Add a visual such as a split or a choice grid with 'Your pair?' and the rule 'Spend on two. Save the rest.' The line 'Target's there Saturday' is a stray joke that adds nothing. Replace it with a dry loop-back to the hook: 'Pick yours before payday. The other two can wait.'",
+      "The hook opens with 'You can't afford all four', which can read as scolding when the brand is guilt-free. Try the permission version 'You don't have to give up all four. Just two.' or 'You can have two of these. Not all four.' Also fix the odd receipt row formatting ('[-$200]' is not the same shape as the other rows). For shareability, name who to send it to: 'Send this to the friend who says you only live once.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: the brief says '$300 saved' but the receipt uses $200. The $650 total is never itemised, so the viewer can't check it. Concert $180 + saved $200 leaves $270 for takeout and Target together, and that is never shown. Make the numbers match the brief ($300 saved) and show all four prices somewhere. For example: takeout $120, Target $150, concert $180, saved $300 = $750 vs $400 left. Then re-check that the chosen pair fits.",
+      "Accuracy and clarity: 'Any pair fits' is a claim the reel doesn't prove. With $300 saved, concert + saved is $480, which is over $400. Either lower the prices or drop 'any pair fits' and say 'this pair fits'. Show one pair that fits, with the leftover, e.g. 'Takeout + saved $300 = $420' only if the paycheck example supports it.",
+      "Clarity: saving is one of the four items, but the last beat says 'Spend on two. Save the rest.' That contradicts the list, because the saving is meant to be one of the two. Rewrite the rule as 'Pick two. The other two wait.' and make the final screen text 'Two now. Two later.'",
+      "Talkability and CTA: the brief says to ask viewers to comment their pair, but the draft only has a send CTA. Replace the last line with 'Which two? Comment your pair.' (3-word answerable). Keep one CTA only. 'Send it to your YOLO friend' in the voiceover and 'the friend who says you only live once' in the caption are two different phrasings of the same thing. Drop the send ask here, or use the caption version only.",
+      "Visual: the first and last beats are both plain checklists, and the receipt shows brackets like '[-$180]', which look like a rendering glitch. Remove the brackets. Make the last beat a different visual, such as a quiz or split ('Pick 2 of 4' with two items ticked and two greyed out). Change the receipt title so it doesn't repeat the beat text."
     ]
   }
 ]
