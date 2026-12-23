@@ -1,0 +1,254 @@
+{
+  "topic": "Kinh tế chạy nhanh, tín dụng tăng 15,5%, nhưng VN-Index lùi về sát 1.600 điểm. Tiền đang đi đâu?",
+  "episode": "Tiền đang đi đâu?",
+  "beats": [
+    {
+      "say": "Kinh tế chạy nhanh, sao VN-Index lại lùi?",
+      "scene": {
+        "type": "hook",
+        "kicker": "Vĩ mô 23/12",
+        "title": "Kinh tế chạy ==nhanh==, VN-Index lại --lùi--?",
+        "sub": "Tiền đang đi đâu?"
+      }
+    },
+    {
+      "say": "Phiên 23/12, VN-Index mất 14 điểm, còn 1.605,59. Thanh khoản chỉ hơn 11.400 tỷ đồng.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Phiên 23/12",
+        "value": 1605.59,
+        "display": "1.605,59",
+        "unit": "điểm",
+        "label": "VN-Index đóng cửa",
+        "delta": {
+          "dir": "down",
+          "text": "-14 điểm, thanh khoản hơn 11.400 tỷ"
+        },
+        "source": "CafeF, 23/12/2026"
+      }
+    },
+    {
+      "say": "Ba mảnh ghép. Một, ngân hàng hút tiền trước. Hai, gửi tiết kiệm vẫn hấp dẫn. Ba, giá đi theo dòng tiền.",
+      "scene": {
+        "type": "list",
+        "kicker": "Lộ trình",
+        "title": "3 mảnh ghép",
+        "items": [
+          {
+            "title": "Ngân hàng hút tiền trước",
+            "cue": "hút tiền trước"
+          },
+          {
+            "title": "Gửi tiết kiệm vẫn hấp dẫn",
+            "cue": "gửi tiết kiệm"
+          },
+          {
+            "title": "Giá đi theo dòng tiền",
+            "cue": "dòng tiền"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Đến 21/12, tín dụng tăng 15,5%, lên 21,49 triệu tỷ đồng. Tín dụng so với GDP dự kiến lên khoảng 155%, từ 146%.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Mảnh 1: tiền đã được dùng",
+        "value": 15.5,
+        "display": "15,5",
+        "unit": "%",
+        "label": "Tăng trưởng tín dụng đến 21/12",
+        "delta": {
+          "dir": "up",
+          "text": "21,49 triệu tỷ đồng, vượt định hướng 15%"
+        },
+        "note": "Tín dụng/GDP: 146% (2025) → ~155% (2026, dự kiến)",
+        "source": "NHNN qua Báo Tin tức, CafeF, 23/12/2026"
+      }
+    },
+    {
+      "say": "Số minh họa nhé. Ngân hàng huy động 100 đồng, nhưng đã cho vay 105 đến 110 đồng. Phần thiếu phải đi vay thêm.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh 1: cái bể nước",
+        "title": "Cho vay nhanh hơn huy động",
+        "left": {
+          "label": "Huy động",
+          "value": "100",
+          "desc": "đồng đổ vào bể",
+          "tone": "win",
+          "cue": "100 đồng"
+        },
+        "right": {
+          "label": "Cho vay",
+          "value": "105–110",
+          "desc": "đồng đã rút ra",
+          "tone": "bad",
+          "cue": "110 đồng"
+        },
+        "note": "Số minh họa"
+      }
+    },
+    {
+      "say": "Thực tế, chênh lệch cho vay và huy động có lúc lên tới 1,5 triệu tỷ đồng. Ngân hàng phải giành tiền gửi. Mà người gửi cũng có thể là người mua cổ phiếu.",
+      "scene": {
+        "type": "flow",
+        "kicker": "Mảnh 1: hệ quả",
+        "title": "Ngân hàng đi giành tiền",
+        "steps": [
+          {
+            "title": "Cho vay vượt huy động",
+            "sub": "tín dụng chạy nhanh hơn tiền gửi",
+            "cue": "cho vay và huy động"
+          },
+          {
+            "title": "Chênh lệch có lúc rất lớn",
+            "sub": "tới 1,5 triệu tỷ đồng",
+            "cue": "1,5 triệu tỷ"
+          },
+          {
+            "title": "Giành tiền gửi",
+            "sub": "người gửi cũng có thể mua cổ phiếu",
+            "cue": "giành tiền gửi"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Ngân hàng thiếu vốn nên khó giảm sâu lãi huy động. Liên ngân hàng ngày 22/12: 2 tuần 8,5%, 1 tháng 8,6%. Pinetree nói lãi huy động thực trả chưa giảm, cổ phiếu khó nâng định giá.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh 2: tiền gửi vẫn cạnh tranh",
+        "title": "Vốn 2 tuần đến 1 tháng vẫn đắt",
+        "items": [
+          {
+            "label": "2 tuần",
+            "value": 8.5,
+            "display": "8,5%",
+            "tone": "up",
+            "cue": "8,5%"
+          },
+          {
+            "label": "1 tháng",
+            "value": 8.6,
+            "display": "8,6%",
+            "hl": true,
+            "tone": "up",
+            "cue": "8,6%"
+          }
+        ],
+        "note": "Lãi liên ngân hàng VND, %/năm, ngày 22/12. Đây không phải lãi tiết kiệm.",
+        "source": "Người Quan Sát (WiData/SBV); VnBusiness"
+      }
+    },
+    {
+      "say": "Quý 2, 27 ngân hàng niêm yết lãi sau thuế kỷ lục 89.298 tỷ đồng. Cổ phiếu vẫn lùi. Fed lại tăng lãi suất lên 4–4,25%, khối ngoại bán ròng 229,7 tỷ trên HOSE.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh 3: lợi nhuận và giá",
+        "title": "Lãi tăng, giá chưa theo",
+        "left": {
+          "label": "Lợi nhuận sau thuế 27 ngân hàng, Q2/2026",
+          "value": "89.298 tỷ",
+          "desc": "kỷ lục theo quý",
+          "tone": "win",
+          "cue": "89.298 tỷ đồng"
+        },
+        "right": {
+          "label": "VN-Index",
+          "value": "Vẫn lùi",
+          "desc": "khối ngoại bán ròng 229,7 tỷ (HOSE), 23/12",
+          "tone": "bad",
+          "cue": "vẫn lùi"
+        },
+        "source": "Stockbiz; Nhà báo và Công luận 23/12"
+      }
+    },
+    {
+      "say": "Với túi tiền bạn: kinh tế tốt chưa chắc đẩy giá cổ phiếu lên ngay. Tiền chọn kênh có lý do rõ hơn. Hãy hỏi: tiền đang đi đâu?",
+      "scene": {
+        "type": "list",
+        "kicker": "Cho túi tiền của bạn",
+        "title": "Đọc tin kinh tế thế nào",
+        "items": [
+          {
+            "title": "Kinh tế tốt ≠ giá lên ngay",
+            "tone": "bad",
+            "cue": "kinh tế tốt"
+          },
+          {
+            "title": "Tiền chọn kênh có lý do rõ",
+            "cue": "Tiền chọn kênh"
+          },
+          {
+            "title": "Hỏi: tiền đang đi đâu?",
+            "tone": "good",
+            "cue": "tiền đang đi đâu"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Kinh tế tốt là điều kiện cần. Tiền có vào sàn hay không là chuyện khác. Tập sau: lãi tiết kiệm thật sự về tay bạn bao nhiêu?",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Chốt lại",
+        "title": "Kinh tế tốt là ==điều kiện cần==",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: lãi tiết kiệm thật sự về tay bạn bao nhiêu?"
+      }
+    }
+  ],
+  "caption": "Xuất nhập khẩu lập kỷ lục, tín dụng tăng 15,5%, vậy mà VN-Index vẫn lùi về sát 1.600 điểm. Theo bạn, tiền đang đi đâu? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#kinhte",
+    "#chungkhoan",
+    "#vnindex",
+    "#tindung",
+    "#laisuat",
+    "#taichinhcanhan"
+  ],
+  "sources": [
+    {
+      "name": "Báo Tin tức - Họp báo NHNN 23/12/2026: dư nợ tín dụng 21,49 triệu tỷ đồng",
+      "url": "https://baotintuc.vn/du-no-tin-dung-2149-trieu-ty-dong-tang-155-so-voi-cuoi-nam-2025-post1413324.html"
+    },
+    {
+      "name": "CafeF - Tín dụng/GDP, chênh lệch tín dụng - huy động",
+      "url": "https://cafef.vn/tang-truong-huy-dong-toan-he-thong-ngan-hang-cao-hiem-thay-188261223131715397.chn"
+    },
+    {
+      "name": "VnEconomy qua Baomoi - Tín dụng/GDP dự kiến 155%",
+      "url": "https://baomoi.com/ty-le-tin-dung-so-voi-gdp-du-kien-dat-155-trong-nam-2026-c56826886.epi"
+    },
+    {
+      "name": "CafeF - Phiên giao dịch 23/12: VN-Index mất 14 điểm",
+      "url": "https://cafef.vn/chung-khoan-ruc-lua-phien-23-12-vn-index-mat-14-diem-thanh-khoan-xuong-day-188261223155818837.chn"
+    },
+    {
+      "name": "Báo An ninh Thủ đô qua Vietnam.vn - Khối ngoại bán ròng HOSE",
+      "url": "https://www.vietnam.vn/chung-khoan-lai-giam-sau-vn-index-suyt-mat-moc-1-600-diem"
+    },
+    {
+      "name": "Người Quan Sát - Lãi suất liên ngân hàng 22/12 (WiData)",
+      "url": "https://nguoiquansat.vn/phien-23-12-nhnn-bom-rong-5-755-ty-dong-lai-suat-qua-dem-xuong-muc-2-6-334944.html"
+    },
+    {
+      "name": "VnBusiness qua Baomoi - Nhận xét của chuyên gia Pinetree",
+      "url": "https://baomoi.com/kinh-te-tang-toc-chung-khoan-hut-hoi-dong-tien-dang-chon-loi-di-khac-c56824977.epi"
+    },
+    {
+      "name": "Stockbiz - Lợi nhuận 27 ngân hàng niêm yết quý 2/2026",
+      "url": "https://stockbiz.vn/tin-tuc/loi-nhuan-ngan-hang-niem-yet-nhay-vot-7-nha-bang-cung-lap-dinh-moi/41388579"
+    },
+    {
+      "name": "Chinhphu.vn qua Vietnam.vn - Fed tăng lãi suất lên 4-4,25%",
+      "url": "https://www.vietnam.vn/fed-tang-lai-suat-du-kien-tiep-tuc-that-chat-chinh-sach-tien-te-trong-nam-2027"
+    },
+    {
+      "name": "Dân trí - Xuất nhập khẩu 2026 kỷ lục 1.255 tỷ USD",
+      "url": "https://dantri.com.vn/kinh-doanh/xuat-nhap-khau-viet-nam-lap-ky-luc-moi-lan-dau-cham-moc-1255-ty-usd-20261221145913679.htm"
+    }
+  ],
+  "est_seconds": 80.1
+}
