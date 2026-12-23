@@ -1,36 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "The hook is the best of the batch: it gives permission and names a real scene. Keep it.",
-      "\"two weeks before your paycheck\" is vague. Use dates: rent on the 1st, pay on the 15th.",
-      "\"how to see the calendar before it bites\" is abstract. Name the gap."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "\"a budget isn't punishment, it's permission\" is a common line. Add the number earlier to make it fresher.",
-      "\"is a line. not a leak.\" is clipped and unclear. Say what it is: the plan.",
-      "$40 a week is good for permission. Keep one number."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Easy to answer, but the opening question is generic. Lead with the loudest-bill idea.",
-      "\"the order says a lot\" is vague. Either say what it says or cut it.",
-      "End on a 3-word question: \"which one first?\""
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 7.3,
     "pass": false,
     "notes": [
@@ -3468,6 +3438,42 @@
       "The fill-in-the-blank shape repeats post 1. Change the structure.",
       "Tie it to a dated moment: december you vs january you.",
       "Ask for one promise they'll actually keep."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Usefulness: the reel never says what goes on the one page, so there's nothing to do today. The caption's 'Save this for payday' is the only action. Add a last-beat action like 'Write rent, bills, and one $25 transfer on one page.' Put it on screen too, since the beats have cta:false.",
+      "Accuracy: 'Once' (beat 3) clashes with 'once, on payday' (beats 3 and 4). Paid monthly, that's 5 minutes a month, not once ever. Write 'every payday, 5 minutes' or 'once a month'. The math 15 x 30 = 450 min = 7.5 hrs is right.",
+      "Accuracy: 'The one you quit took fifteen minutes a day' states an invented fact about the viewer's app. 'Five minutes fixes payday week. Not the app.' also overclaims. Rewrite beat 2 as 'Say an app takes 15 minutes a day' (illustrative, on screen). Soften the last beat to 'Five minutes helps more than fancier.' The caption's 'just an example' tag covers only the page, so extend it to the app time.",
+      "Stakes: 7.5 hours a month is easy to shrug off. Use one bigger number, '90 hours a year', in the flip's fact line: 'That's ==90 hours== a year.' Then versus it with '1 hour a year' on the one-page side. Keep to 2 numbers per frame.",
+      "Visual: beat 1 has visual:null, so it's a text-only opener, and the playbook says every beat needs something to see. Show a versus of a glossy app icon with 'payday week' next to a blank page, or a calendar with the payday week circled. Beat 2's on-screen text, '15 minutes a day adds up', is vague, so use '15 min x 30 days'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Beat 1 opens 'You didn't quit the app because you're lazy.' That is the 'you're not bad with money' pattern the playbook says to stop, and it isn't the brief's hook. Open with the brief hook, 'A fancier budgeting app won't fix ==payday week==.' It is a clear contradiction and names a scene the reader owns. Keep the 'not lazy' line for the caption.",
+      "The beat 2 on-screen text '15 min x 30 days' doesn't produce 90 hours. It is 450 minutes, or 7.5 hours a month. Change it to '15 min x 365 days = ~90 hrs' or '7.5 hrs a month'. Then the flip card ('Say 15 min a day. That's 90 hours a year.') matches the line above it.",
+      "The voiceover line 'Say an app eats fifteen minutes a day.' uses the banned 'Say...' setup. Write 'Budgeting apps want fifteen minutes a day. That's ninety hours a year.' Also drop 'Say' from the flip card fact and the caption.",
+      "Cut the '(both just examples)' disclaimer from the caption, since the playbook says to stop stuck-on disclaimers. State the example in plain words: 'If an app takes 15 minutes a day...'. Also say 'paid monthly' somewhere, because '5 minutes a payday = 1 hour a year' only works with 12 paydays.",
+      "Beat 3 repeats the numbers of beats 1 and 2, with '90 hours vs 1 hour' beside the 5-minute and 90-hour figures. The last beat's text, 'Rent, bills, $25 transfer', is a list, not the rule to remember. Make beat 4 text 'One page. Five minutes. Payday.' and give it a dry loop-back like 'The app can stay fancy. Payday week won't.' Make the checklist title clearer too: 'Your payday page'. The caption's 'Send this to the friend on their 4th budgeting app' is a good named-friend CTA, so keep it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Beats 2 and 3 each carry 3 numbers (15, 365, 90 on one; 5, 12, 1 on the other). The playbook caps frames at 2. Cut the on-screen text to 'Apps: 90 hrs a year' and 'One page: 1 hr'. Keep the multiplication in the voice line, or drop it. The flip fact line '15 min x 365 days is 90 hours' should become just '90 hours a year'.",
+      "The close, 'The app can stay fancy. Payday week won't.', is ambiguous. It reads as if payday week won't stay fancy. Replace it with a dry loop-back to the hook plus a do-it-today action, e.g. 'Fancy app, same broke payday week. Open a note and list rent, bills, and one transfer.' Right now there's no clear action the viewer can take today.",
+      "'Apps want fifteen minutes a day' is stated as fact, but it's an invented figure and the reel never says it's an example. Rewrite it as 'Say an app takes fifteen minutes a day' (avoid the banned 'Say you...' setup by using 'Picture 15 minutes a day'), or label the on-screen versus as 'example'. The caption hedges with 'If', but the voiceover doesn't.",
+      "The comparison is not fair. 15 minutes of daily app use is set against one page used only on payday, so 90 hrs vs 1 hr overstates the gap and the claim that this 'fixes payday week' is unproven. Soften the claim to 'less to quit on', or show what the 5 minutes actually produces (a transfer set up before the money is spent). The reader needs to see why one page works, not only that it's shorter.",
+      "The hook highlights the abstract phrase 'payday week'. The playbook says to stop hooks built on one highlighted abstract word. Add a named scene or thing they own, e.g. 'Your 4th budgeting app won't fix the week before payday.' That also matches the send CTA about the 4th app. Beat 1 also has no visual beyond text, so give it something to see, such as app icons crossed off or a calendar with payday circled."
     ]
   }
 ]

@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-28",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "myth",
+  "hook_formula": 20,
+  "topic": "A fancier budgeting app won't fix payday week",
+  "angle": "Myth flip: the app you quit wanted daily time from a tired you, while one page on payday takes five minutes (illustrative example). (rewrite: previous version was weak: editor 5.6 < 6.0)",
+  "hook": "You didn't quit the app because you're ==lazy==.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You didn't quit the app because you're ==lazy==.",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "A fancier budgeting app won't fix ==payday week==.",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you apps eat ==90 hours== a year.",
+      "score": 70
+    },
+    {
+      "formula": 12,
+      "text": "\"I just need a better app.\" ==Nope==.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==quit== the budgeting app.",
+      "score": 63
+    }
+  ],
+  "caption": "You didn't quit the app because you're lazy.\nSay an app takes 15 minutes a day. That's 90 hours a year. One page on payday is 5 minutes, about 1 hour a year (both just examples). Write rent, bills and a $25 transfer on it. The app can stay fancy. Payday week stays broke.\nSend this to the friend on their 4th budgeting app.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.2,
+    "hook_words": 8,
+    "numbers": 1,
+    "humanizer": 74,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 opens 'You didn't quit the app because you're lazy.' That is the 'you're not bad with money' pattern the playbook says to stop, and it isn't the brief's hook. Open with the brief hook, 'A fancier budgeting app won't fix ==payday week==.' It is a clear contradiction and names a scene the reader owns. Keep the 'not lazy' line for the caption.",
+      "The beat 2 on-screen text '15 min x 30 days' doesn't produce 90 hours. It is 450 minutes, or 7.5 hours a month. Change it to '15 min x 365 days = ~90 hrs' or '7.5 hrs a month'. Then the flip card ('Say 15 min a day. That's 90 hours a year.') matches the line above it.",
+      "The voiceover line 'Say an app eats fifteen minutes a day.' uses the banned 'Say...' setup. Write 'Budgeting apps want fifteen minutes a day. That's ninety hours a year.' Also drop 'Say' from the flip card fact and the caption.",
+      "Cut the '(both just examples)' disclaimer from the caption, since the playbook says to stop stuck-on disclaimers. State the example in plain words: 'If an app takes 15 minutes a day...'. Also say 'paid monthly' somewhere, because '5 minutes a payday = 1 hour a year' only works with 12 paydays.",
+      "Beat 3 repeats the numbers of beats 1 and 2, with '90 hours vs 1 hour' beside the 5-minute and 90-hour figures. The last beat's text, 'Rent, bills, $25 transfer', is a list, not the rule to remember. Make beat 4 text 'One page. Five minutes. Payday.' and give it a dry loop-back like 'The app can stay fancy. Payday week won't.' Make the checklist title clearer too: 'Your payday page'. The caption's 'Send this to the friend on their 4th budgeting app' is a good named-friend CTA, so keep it."
+    ]
+  },
+  "scheduled_at": "2026-12-28T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 150",
+  "beats": [
+    {
+      "line": "You didn't quit the app because you're lazy.",
+      "text": "You didn't quit the app because you're ==lazy==.",
+      "label": "not you",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "fancier app",
+          "value": "new look",
+          "note": "same payday week"
+        },
+        "right": {
+          "label": "blank page",
+          "value": "5 min",
+          "note": "payday week, planned"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Say an app eats fifteen minutes a day. Ninety hours a year.",
+      "text": "15 min x 30 days",
+      "label": "the math",
+      "visual": {
+        "type": "flip",
+        "myth": "A fancier app will fix payday week",
+        "fact": "Say 15 min a day. That's ==90 hours== a year.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Five minutes a payday. One hour a year.",
+      "text": "90 hours vs ==1 hour==",
+      "label": "the swap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "the app",
+          "value": "90 hrs",
+          "note": "a year, while tired"
+        },
+        "right": {
+          "label": "one page",
+          "value": "1 hr",
+          "note": "a year, on payday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Write rent, bills, a $25 transfer on one page.",
+      "text": "Rent, bills, $25 transfer",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "The app can stay ==fancy==",
+        "items": [
+          "Rent",
+          "Bills",
+          "One $25 transfer"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "You didn't quit because you're lazy",
+  "cover_sub": "fancier won't fix payday week",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.771
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-28T14:00:00-05:00",
+    "status": "queued"
+  }
+}
