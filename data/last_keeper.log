@@ -104,3 +104,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.2s
+[autopilot] generate: 2026-12-30-1200-your-deductible-starts-over-every-januar (reel, editor 5.9, hook #19 score 84, grade 2.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.4 (best 5.4) -> rewrite: ["Math check: 29% minus 19% is 10 points, so $10 a year per $100 is correct as a rough figure. But the viewer never sees the $2,000 card or which card is 29%. Beat 2 says 'The 29% card costs more' before anyone knows which card that is. Show the two cards as a receipt or versus first: '$300 at 19%' and '$2,000 at 29%'.", "Stakes are too weak. 'About $10 per $100' makes the viewer do math and never gives one felt number. Apply it to the example: moving the $300 payment to the 29% card saves about $30 a year. Say it once ('Big card first saves about $30 a year. On $300.') and let the 'small card first' win outweigh it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Accuracy: the $30 only works if the extra money is $300, and the draft never says so. 10 points of rate gap x $300 = $30 a year. Say it in the line: 'Put an extra $300 on the 29% card and you save about $30 a year.' As written, 'On $300' reads like the small card's balance is what saves the money.", "Beat 2 on-screen text 'Gap: about $30 a year' has no context. Change it to '$300 extra = $30 a year' or use the angle's rule, 'about $10 per $100 a year.' That second form is the one number people can reuse, and it makes a good save line."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ['Accuracy, beat 2: "An extra $300 on the 29% card saves about $30 a year" is wrong. $300 at 29% saves about $87 a year. The same $300 on the 19% card saves about $57. The $30 is the gap between the two. Rewrite the line as "Big card first beats it by about $30 a year" and change the on-screen flip fact to "Order gap: ==$30== a year". Make the caption say the same.', 'Accuracy, beat 3 versus: "small card first: $0" is false, because that order still saves about $57 a year. Change it to "small card first: ==$57== saved, card gone in month 1" against "big card first: ==$87== saved". Both sides then show real numbers, and the $30 gap is easy to see.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.1s

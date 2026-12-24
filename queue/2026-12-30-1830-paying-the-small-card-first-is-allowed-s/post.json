@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-30",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Paying the small card first is allowed (snowball vs avalanche)",
+  "angle": "Example: $300 at 19% and $2,000 at 29%. The order gap is roughly $10 per $100 a year, and a quick win keeps you going. Verify the math.",
+  "pillar": "debt_basics",
+  "score": 70,
+  "hook_formula": 20,
+  "hook": "Paying the ==$300== card first isn't dumb.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Paying the ==$300== card first isn't dumb.",
+      "score": 78
+    },
+    {
+      "formula": 12,
+      "text": "\"Always pay the big card first.\" ==Not== always.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "Highest rate first is right. ==Quitting== is worse.",
+      "score": 62
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way: ignore the small card. Right way: ==win== first.",
+      "score": 56
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who feels ==guilty== about the small card.",
+      "score": 58
+    }
+  ],
+  "caption": "Paying the $300 card first isn't dumb.\nExample: $300 at 19% and $2,000 at 29%. Big card first beats it by about $30 a year, roughly $10 per $100 you send. A quick win can keep you going.\nSend this to the friend who pays the small card first.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.5,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 6,
+      "clarity": 5,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy and clarity: the $30 only works if you have $300 extra to send. $300 x 19% = $57 and $300 x 29% = $87, so the gap is $30. The reel never says the $300 extra, and the bars show balances with no rates. Add the assumption to beat 1 or 2 (for example 'Got $300 extra? Big card saves $87 a year, small saves $57'). Put 19% and 29% on the bars.",
+      "Versus beat: 'small card first $57 saved, card gone month one' vs 'big card first $87 saved a year' mixes a one-time event with a yearly figure and makes the $57 look like a loss. Rewrite it as 'Interest dodged this year: $57 vs $87' and move 'card gone month one' to a small note. That makes the $30 gap obvious in one second.",
+      "Repetition: beats 1, 2, 3 and 4 all say '$30 a year', and the beat 4 line repeats beat 3's. Give each beat a different job: myth, the gap ($57 vs $87), the payoff (a card gone in month one, so you keep going), then the action. Cut the second 'It costs about $30'.",
+      "Stakes: $30 a year is the honest number, but it reads trivial on screen. Frame it as the trade, not the total: '$30 a year to actually stick with it.' Then add the real risk, that people quit the plan when it feels slow. 'Not a fortune' in the flip is too soft. Try 'Costs $30. Quitting costs more.'",
+      "Talkability and CTA: the hook is good, but the closing line 'Send this to whoever pays small first' is generic. Name the person: 'Send this to the friend who says the math guy is always right.' Make the last on-screen line a stance people can argue with, like 'Highest rate first is math. Finishing is the point.' Make the checklist action concrete: 'Send $300 extra to the small card Friday'."
+    ]
+  },
+  "scheduled_at": "2026-12-30T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 163",
+  "beats": [
+    {
+      "line": "Paying the $300 card first isn't dumb.",
+      "text": "Paying the ==$300== card first isn't dumb.",
+      "label": "myth",
+      "visual": {
+        "type": "bars",
+        "title": "Your ==cards==",
+        "items": [
+          [
+            "Small card",
+            "$300"
+          ],
+          [
+            "Big card",
+            "$2,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Big card first beats it by about $30 a year.",
+      "text": "Order gap: ==$30== a year",
+      "label": "the math",
+      "visual": {
+        "type": "flip",
+        "myth": "Small card first is dumb",
+        "fact": "Costs ==$30== a year, not a fortune.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Quick win costs $30 a year. One Target run.",
+      "text": "Quick win = ==$30== a year",
+      "label": "the trade",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "small card first",
+          "value": "$57",
+          "note": "saved, card gone month one"
+        },
+        "right": {
+          "label": "big card first",
+          "value": "$87",
+          "note": "saved a year"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Not dumb. It costs about $30. Send this to whoever pays small first.",
+      "text": "Not dumb. It costs about ==$30==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this",
+        "items": [
+          "Pay both minimums today",
+          "Send the extra to one card Friday"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Paying the ==$300== card first isn't dumb.",
+  "cover_sub": "the gap is small",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.139
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-30T20:30:00-05:00",
+    "status": "queued"
+  }
+}
