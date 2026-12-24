@@ -1,0 +1,266 @@
+{
+  "topic": "Hộ kinh doanh vượt 3 tỷ đồng doanh thu: công văn Cục Thuế ngày 24/12 nói chưa phải đổi cách tính thuế. Vậy mốc 3 tỷ thực sự đổi cái gì?",
+  "episode": "Mốc 3 tỷ thuế",
+  "beats": [
+    {
+      "say": "Bán 2 tỷ đóng thuế trên doanh thu. Bán 3,1 tỷ thì sao?",
+      "scene": {
+        "type": "hook",
+        "kicker": "THUẾ HỘ KINH DOANH",
+        "title": "Bán ==2 tỷ== hay ==3,1 tỷ==: thuế khác sao?",
+        "sub": "Mốc 3 tỷ đổi cái gì?",
+        "note": "Số minh họa"
+      }
+    },
+    {
+      "say": "Theo báo chí dẫn công văn Cục Thuế 24/12, hộ đã chọn tính theo doanh thu thì năm 2026 chưa phải đổi. Vậy mốc 3 tỷ đổi gì?",
+      "scene": {
+        "type": "stat",
+        "kicker": "MỐC QUAN TRỌNG",
+        "value": 3,
+        "display": "3",
+        "unit": "tỷ đồng",
+        "label": "Mốc doanh thu của hộ kinh doanh",
+        "delta": {
+          "dir": "up",
+          "text": "Hộ đã chọn tính theo doanh thu: năm 2026 chưa phải đổi"
+        },
+        "source": "Báo chí dẫn công văn 9929 của Cục Thuế, 24/12/2026"
+      }
+    },
+    {
+      "say": "Ba mảnh ghép. Một, hai cách tính thuế. Hai, mốc 3 tỷ. Ba, năm 2026 và 2027.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 MẢNH GHÉP",
+        "title": "Lộ trình tập này",
+        "items": [
+          {
+            "title": "Hai cách tính thuế",
+            "sub": "Trên doanh thu hay trên lãi",
+            "cue": "hai cách tính thuế"
+          },
+          {
+            "title": "Mốc 3 tỷ đổi luật chơi",
+            "sub": "Thuế suất 17% và 20%",
+            "cue": "mốc 3 tỷ"
+          },
+          {
+            "title": "Công văn chỉ nói năm 2026",
+            "sub": "Năm 2027 chờ nghị định",
+            "cue": "2026 và 2027"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Doanh thu tới 1 tỷ không nộp GTGT và TNCN. Từ 1 đến 3 tỷ, tính theo tỷ lệ trên phần vượt 1 tỷ. Hàng hóa 0,5%, dịch vụ 2%, sản xuất, vận tải 1,5%, ngành khác 1%.",
+      "scene": {
+        "type": "bars",
+        "kicker": "MẢNH 1 · CÁCH THỨ NHẤT",
+        "title": "Tỷ lệ trên phần doanh thu vượt 1 tỷ (%)",
+        "items": [
+          {
+            "label": "Hàng hóa",
+            "value": 0.5,
+            "display": "0,5%",
+            "cue": "Hàng hóa"
+          },
+          {
+            "label": "Dịch vụ",
+            "value": 2,
+            "display": "2%",
+            "hl": true,
+            "cue": "dịch vụ"
+          },
+          {
+            "label": "Sản xuất, vận tải",
+            "value": 1.5,
+            "display": "1,5%",
+            "cue": "vận tải"
+          },
+          {
+            "label": "Ngành khác",
+            "value": 1,
+            "display": "1%",
+            "cue": "ngành khác"
+          }
+        ],
+        "source": "Lawgical (NĐ 68/2026, sửa bởi NĐ 141/2026)"
+      }
+    },
+    {
+      "say": "Hoặc lấy doanh thu trừ chi phí, nhân 15%. Cách đầu khỏi chứng minh chi phí. Cách sau đánh vào lãi, cần sổ sách.",
+      "scene": {
+        "type": "compare",
+        "kicker": "MẢNH 1 · CÁCH THỨ HAI",
+        "title": "Trên doanh thu hay trên lãi",
+        "left": {
+          "label": "Theo tỷ lệ",
+          "value": "0,5–2%",
+          "desc": "Không cần chứng minh chi phí",
+          "tone": "win",
+          "cue": "Cách đầu"
+        },
+        "right": {
+          "label": "Theo lãi",
+          "value": "15%",
+          "desc": "Phải có sổ sách chi phí",
+          "cue": "Cách sau"
+        },
+        "source": "Lawgical (NĐ 68/2026, sửa bởi NĐ 141/2026)"
+      }
+    },
+    {
+      "say": "Mốc 3 tỷ là nơi luật chơi đổi. Trên 3 đến 50 tỷ, tính trên thu nhập tính thuế, thuế suất 17%. Trên 50 tỷ là 20%.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "MẢNH 2 · MỐC 3 TỶ",
+        "title": "Doanh thu càng cao, luật càng đổi",
+        "points": [
+          {
+            "label": "Mốc 3 tỷ",
+            "value": "Đổi luật",
+            "desc": "Tính trên thu nhập tính thuế",
+            "cue": "Mốc 3 tỷ"
+          },
+          {
+            "label": "3–50 tỷ",
+            "value": "17%",
+            "desc": "Thuế suất",
+            "cue": "thuế suất 17%"
+          },
+          {
+            "label": "Trên 50 tỷ",
+            "value": "20%",
+            "desc": "Thuế suất",
+            "cue": "Trên 50 tỷ"
+          }
+        ],
+        "source": "Báo Tin tức (vietnam.vn), 01/12/2026"
+      }
+    },
+    {
+      "say": "Số minh họa: doanh thu 2 tỷ, bán hàng hóa. Tính theo tỷ lệ, khoảng 5 triệu. Tính trên lãi 200 triệu, khoảng 30 triệu. Chưa tính GTGT. Cách nào nhẹ hơn tùy biên lãi.",
+      "scene": {
+        "type": "bars",
+        "kicker": "MẢNH 2 · SO SÁNH",
+        "title": "Doanh thu 2 tỷ, hai cách tính (triệu đồng)",
+        "items": [
+          {
+            "label": "Theo tỷ lệ 0,5%",
+            "value": 5,
+            "display": "~5 triệu",
+            "cue": "khoảng 5 triệu"
+          },
+          {
+            "label": "Theo lãi 200 triệu",
+            "value": 30,
+            "display": "~30 triệu",
+            "hl": true,
+            "tone": "up",
+            "cue": "30 triệu"
+          }
+        ],
+        "note": "Số minh họa (chi phí giả định 1,8 tỷ). Tỷ lệ 0,5% và 15% là số thật",
+        "source": "Tỷ lệ theo Lawgical (NĐ 68/2026)"
+      }
+    },
+    {
+      "say": "Công văn 24/12 chỉ nói năm 2026. Hộ đã chọn tính theo tỷ lệ thì giữ đến hết năm, kể cả vượt 3 tỷ. Năm 2027 theo Luật 33/2026/QH16, chờ nghị định. Có báo viết ngưỡng lên 10 tỷ, nhưng mới là kỳ vọng.",
+      "scene": {
+        "type": "flow",
+        "kicker": "MẢNH 3 · CÔNG VĂN 24/12",
+        "title": "Năm 2026 và 2027",
+        "steps": [
+          {
+            "title": "Đã chọn theo tỷ lệ",
+            "sub": "Từ đầu năm 2026",
+            "cue": "tính theo tỷ lệ"
+          },
+          {
+            "title": "Giữ nguyên đến hết năm",
+            "sub": "Kể cả vượt 3 tỷ",
+            "cue": "hết năm"
+          },
+          {
+            "title": "2027: theo luật mới",
+            "sub": "Chờ nghị định. Ngưỡng 10 tỷ mới là kỳ vọng",
+            "cue": "Luật 33/2026/QH16"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Chủ shop, chủ quán nên xem doanh thu đã chạm mấy tỷ. Rồi ghi rõ chi phí. Có sổ sách rõ mới so được hai cách tính.",
+      "scene": {
+        "type": "list",
+        "kicker": "HỆ QUẢ CHO TÚI TIỀN",
+        "title": "Việc cần làm cuối năm",
+        "items": [
+          {
+            "title": "Xem doanh thu đã tới đâu",
+            "sub": "Gần 1 tỷ, 3 tỷ hay hơn",
+            "cue": "doanh thu đã chạm"
+          },
+          {
+            "title": "Ghi rõ chi phí",
+            "sub": "Biết biên lãi thật",
+            "cue": "ghi rõ chi phí"
+          },
+          {
+            "title": "Giữ sổ sách rõ",
+            "sub": "Để so hai cách tính",
+            "cue": "sổ sách rõ"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mốc 3 tỷ không chỉ là con số. Nó đổi cả cách bạn ghi sổ. Còn 2027, chờ nghị định. Tập sau: tỷ giá trong nước.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "GHI NHỚ",
+        "title": "Mốc 3 tỷ đổi cả cách ghi sổ. Năm 2027: chờ nghị định",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: tỷ giá trong nước"
+      }
+    }
+  ],
+  "caption": "Doanh thu vượt 3 tỷ có phải đổi cách tính thuế ngay không? Theo báo chí dẫn công văn Cục Thuế 24/12, hộ đã chọn tính theo doanh thu từ đầu năm 2026 thì giữ nguyên đến hết năm. Năm 2027 còn chờ nghị định hướng dẫn. Bạn đang bán ở mức doanh thu nào, đã ghi sổ chi phí chưa? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#thuehokinhdoanh",
+    "#thuetncn",
+    "#kinhdoanhonline",
+    "#chushop",
+    "#tienbac",
+    "#mocxe90s"
+  ],
+  "sources": [
+    {
+      "name": "Dân trí (đăng lại trên vietnam.vn) - Hướng dẫn cách tính thuế thu nhập cá nhân năm 2026 đối với hộ kinh doanh",
+      "url": "https://www.vietnam.vn/huong-dan-cach-tinh-thue-thu-nhap-ca-nhan-nam-2026-doi-voi-ho-kinh-doanh"
+    },
+    {
+      "name": "VietnamPlus - Cục Thuế làm rõ cách tính thuế với hộ kinh doanh trong năm 2026",
+      "url": "https://www.vietnamplus.vn/cuc-thue-lam-ro-cach-tinh-thue-voi-ho-kinh-doanh-trong-nam-2026-post1156625.vnp"
+    },
+    {
+      "name": "Sài Gòn Giải Phóng - Doanh thu vượt 3 tỷ đồng, hộ cá nhân kinh doanh vẫn được tính thuế theo doanh thu",
+      "url": "https://www.sggp.org.vn/doanh-thu-vuot-3-ty-dong-ho-ca-nhan-kinh-doanh-van-duoc-tinh-thue-theo-doanh-thu-post888376.html"
+    },
+    {
+      "name": "Lawgical - Hộ kinh doanh đóng thuế như thế nào năm 2026",
+      "url": "https://lawgical.vn/vi-du/ho-kinh-doanh-dong-thue-nhu-the-nao-nam-2026"
+    },
+    {
+      "name": "Báo Tin tức (vietnam.vn) - Nâng ngưỡng doanh thu miễn thuế",
+      "url": "https://www.vietnam.vn/nang-nguong-doanh-thu-mien-thue-cu-hich-cho-ho-va-ca-nhan-kinh-doanh"
+    },
+    {
+      "name": "Doanh nhân & Pháp luật - Cục Thuế khẳng định hộ kinh doanh vượt doanh thu 3 tỷ đồng vẫn giữ nguyên phương pháp tính thuế TNCN năm 2026",
+      "url": "https://doanhnhan.baophapluat.vn/cuc-thue-khang-dinh-ho-kinh-doanh-vuot-doanh-thu-3-ty-dong-van-giu-nguyen-phuong-phap-tinh-thue-tncn-nam-2026.html"
+    }
+  ],
+  "est_seconds": 84.4
+}

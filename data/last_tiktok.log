@@ -1,16 +1,16 @@
-[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 5360 chars), retrying with 12000
+[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'web_search_tool_result', 'thinking', 'text'], 5277 chars), retrying with 12000
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: Kinh tế chạy nhanh, tín dụng tăng 15,5%, xuất khẩu kỷ lục, nhưng VN-Index lùi về sát 1.600 điểm. Tiền đang đi đâu?
+[autopilot] tiktok topic: Hộ kinh doanh vượt 3 tỷ đồng doanh thu: công văn Cục Thuế ngày 24/12 nói chưa phải đổi cách tính thuế. Vậy mốc 3 tỷ thực sự đổi cái gì?
 [autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
-[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 11503 chars), retrying with 24000
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok post-check lint: ['estimated length 93s, need 60-90s (about 264-396 spoken syllables)']
+[autopilot] tiktok post-check lint: ['estimated length 108s, need 60-90s (about 264-396 spoken syllables)']
+[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 5037 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
 [autopilot] tiktok voice: edge failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o
 [autopilot] tiktok voice: elevenlabs failed: ELEVENLABS_API_KEY / voice id not set
 [autopilot] tiktok voice: fpt failed: FPT_TTS_API_KEY not set
-[0;93m2026-12-23 17:05:58.959104334 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] tiktok voice: piper, 10 lines, 76.7s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-23/video.mp4 in 142s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-23 (77s, voice piper, check fixed)
+[0;93m2026-12-24 16:42:02.825844802 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] tiktok voice: piper, 10 lines, 80.9s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-24/video.mp4 in 141s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-24 (81s, voice piper, check fixed)
