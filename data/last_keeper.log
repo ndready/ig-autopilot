@@ -62,3 +62,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.9s
+[autopilot] generate: 2026-12-30-0745-some-biweekly-schedules-get-a-27th-paych (reel, editor 6.3, hook #10 score 80, grade 1.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['The math is correct: $450+$140+$120+$70=$780, $780x12=$9,360, $450x12=$5,400, and the extras add up to $330. No fixes needed there.', "Beat 3, 'That's $9,360 a year, not $5,400.' adds a third number the viewer never saw built. Nothing on screen shows $450x12. Either cut '$5,400' and let the beat be '$9,360 a year. For a car you budgeted $450 for.' or show '$450 x 12 = $5,400' as a quick versus. As is, the viewer has to do math."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["The math checks out: 450+140+120+70 = 780, 780x12 = 9,360, and 140+120+70 = 330. The one wording problem is beat 3's visual label, '$9,360 a year, from a $450 payment'. It implies the payment alone produces $9,360. Change it to 'a year, for a $450 payment' or 'a year. Not $5,400.' The second version gives a clean A-vs-B and keeps it to two numbers.", "Beat 2 text '$330 a month nobody budgets' adds a third number on top of a receipt that already shows five. The playbook says at most 2 numbers per frame, and the voice says $780 while the screen says $330. Make the on-screen text '==3 bills== nobody budgets' or 'The part you forgot'. Let the receipt carry the numbers, and let the highlighted $780 total be the payoff."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.9) -> rewrite: ["Hook: 'Your $450 car payment is really more like $780.' Use the brief's version instead: 'You budget $450 for your car. It costs $780.' It has a stronger 'you budget X, it costs Y' contrast, matches the pattern the playbook says to test, and drops the soft 'really more like'. Keep the $450 highlight.", "Accuracy: the caption says 'The payment's the cheap part.' That's wrong, because $450 is the biggest line on the receipt ($450 of $780). Cut it. Write 'The payment's just the part you see.' Drop the 'Contrarian Flip' hook option too, since it has the same flaw."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 18.0s

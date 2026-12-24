@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-30",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Your car costs more than the payment",
+  "angle": "Receipt example: payment $450, insurance $140, gas $120, repairs $70 is $780 a month, $9,360 a year. Label it an example.",
+  "pillar": "spending_traps",
+  "score": 74,
+  "hook_formula": "The Receipt",
+  "hook": "You budget ==$450== for your car. It costs $780.",
+  "style": "receipt",
+  "source": "remix",
+  "trial": true,
+  "hook_score": 90,
+  "hooks": [
+    {
+      "formula": "The Receipt",
+      "text": "You budget ==$450== for your car. It costs $780.",
+      "score": 90
+    },
+    {
+      "formula": "The Objection",
+      "text": "\"It's only the payment.\" Here's why that's ==wrong==.",
+      "score": 74
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you your car has ==3 other bills==.",
+      "score": 68
+    },
+    {
+      "formula": "The Callout",
+      "text": "This is for everyone who says ==\"it's only the payment\"==.",
+      "score": 62
+    },
+    {
+      "formula": "Head To Head",
+      "text": "Car payment vs real car cost: ==$450== vs $780.",
+      "score": 66
+    }
+  ],
+  "caption": "You budget $450 for your car. It costs $780.\nAn example: payment, insurance, gas and repairs add up to $780 a month, or $9,360 a year. The payment's just the part you see.\nSend this to the friend who says \"it's only the payment.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.4,
+    "hook_words": 9,
+    "numbers": 5,
+    "humanizer": 76,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 has nothing to look at. The text '$450 vs $780' has no visual, so a sound-off viewer gets a text card. Add a versus or a two-line receipt (budgeted $450 / real $780) so the hook frame shows the gap. Beat 4 then needs a different visual, such as a checklist of the 3 bills to add up.",
+      "Beat 3 puts three numbers on one frame: the headline '$9,360 a year' plus the visual label '$780 x 12'. The playbook limit is 2 per frame. Cut the label to 'a year, for one car'. The voice already says it's $780 a month.",
+      "The $9,360 includes the $450 payment they already know about. The surprise is the $330 a month they didn't budget, which is $3,960 a year. Either lead beat 3 with that ('$3,960 a year nobody budgeted') or keep $9,360 and add that one line. Keep it to one number per beat.",
+      "The close, 'Add up insurance, gas and repairs. Budget that.', is a good rule but not a do-it-today action. Replace it with something like 'Tonight, find your insurance bill and add it to your car line.' Keep the dry loop-back, but 'the $450 was the intro' is slightly cryptic. Try 'The $450 was just the opening act.'",
+      "The brackets in the receipt items ('[-$450]', '[-$780]') may render literally on screen. Check the renderer's format and drop the brackets if they show. Also, nothing here invites a reply. The send CTA is good, but a 3-word comment prompt in the caption, like 'What's your real number?', would help talkability. The car-cost angle is common, so the dry tone has to carry the originality."
+    ]
+  },
+  "scheduled_at": "2026-12-30T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 160",
+  "beats": [
+    {
+      "line": "You budget $450 for your car. It costs $780.",
+      "text": "==$450== vs $780",
+      "label": "your car",
+      "cta": false
+    },
+    {
+      "line": "Insurance, gas, repairs. One month is $780.",
+      "text": "==3 bills== nobody budgets",
+      "label": "example receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: one car, one month",
+        "items": [
+          [
+            "Payment",
+            "[-$450]"
+          ],
+          [
+            "Insurance",
+            "[-$140]"
+          ],
+          [
+            "Gas",
+            "[-$120]"
+          ],
+          [
+            "Repairs",
+            "[-$70]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$780]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $9,360 a year.",
+      "text": "==$9,360== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$9,360",
+        "label": "a year. ==$780== x 12"
+      },
+      "cta": false
+    },
+    {
+      "line": "Add up insurance, gas and repairs. Budget that. The $450 was the intro.",
+      "text": "Car cost = payment + 3 bills",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "budgeted",
+          "value": "$450",
+          "note": "the part you see"
+        },
+        "right": {
+          "label": "real",
+          "value": "$780",
+          "note": "payment plus 3 bills"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "You budget ==$450== for your car. It costs $780.",
+  "cover_sub": "most people guess low",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.0
+  }
+}
