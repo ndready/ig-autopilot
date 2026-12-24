@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-30",
+  "time": "17:33",
+  "scheduled_at": "2026-12-30T17:33:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "that cheaper apartment with the longer commute is a trade, not a win.\n\ngas, tolls, your evenings. what does your commute cost a month?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Line one is a rule-style claim ('is a trade, not a win'). Open with the scene: the cheaper apartment with the long drive.",
+      "\"fill in yours\" is good, because people can answer with a dollar number.",
+      "Name what the commute costs (gas, tolls, time) so the blank isn't abstract."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

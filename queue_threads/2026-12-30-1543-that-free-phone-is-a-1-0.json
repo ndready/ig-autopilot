@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "time": "15:43",
+  "scheduled_at": "2026-12-30T15:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "that 'free' phone is a $1,080 payment plan wearing a sticker.\n\nit's not free. it's just quiet.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Math is right ($30 x 36 = $1,080), but \"$30 a month for 3 years is $1,080\" is a three-number chain. Say the one number: $1,080.",
+      "\"wearing a sticker\" is a good image and the BNPL angle fits the audience. Keep it.",
+      "\"not free. just quiet.\" is a dry closer. Keep that tone, since it's the stance people will repeat."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-1543-that-free-phone-is-a-1-0.jpg",
+  "card": "'Free' phone: [-$30] a month for 3 years. ==Not free.=="
+}

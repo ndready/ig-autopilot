@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "time": "07:13",
+  "scheduled_at": "2026-12-30T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "everyone winces at rate headlines.\n\nthe 24% on your card has been charging you the whole time. that's the rate to fear.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "\"your card's 24% was hurting you long before it.\" The 'it' is vague. Name the thing: 'the 24% on your card has been the real headline.'",
+      "The feeling opener works. The second line reads like a lecture, so end on a stance people can argue with.",
+      "24% has no dollar weight. Keep it as the one number but make it land as a scene (the card statement), not a stat."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-0713-everyone-winces-at-rate.jpg",
+  "card": "Rate headlines aren't the problem. Your ==24%== card is."
+}

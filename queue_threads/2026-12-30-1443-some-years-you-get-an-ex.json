@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "time": "14:43",
+  "scheduled_at": "2026-12-30T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "some years you get an extra paycheck and never notice where it went.\n\nif you're paid every other friday, that's a 27th check. it isn't a bonus until it has a job.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "\"runs on 26 paychecks... you get 27\" is a chain of numbers, so line one fails the one-second test. Lead with the feeling: an extra paycheck you never notice.",
+      "The audience is paid monthly, and this only applies to biweekly pay. Name who it's for: 'if you're paid every other friday'.",
+      "\"that extra one isn't a bonus until you give it a job\" is the best line. Keep it as the closer."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-1443-some-years-you-get-an-ex.jpg",
+  "card": "==26== paychecks planned. Some years you get ==27==."
+}

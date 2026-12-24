@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "time": "09:37",
+  "scheduled_at": "2026-12-30T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your car payment is $450 a month. your car costs closer to $780.\n\nthat gap is why payday feels empty by the 20th.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Quoting a stranger's sentence is a soft opener. Open with a flat contradiction: 'your car isn't $450 a month.'",
+      "$450 vs $780 is a fine A-vs-B contrast. Tie the gap to a feeling (broke by the 20th) so it hits harder than a stat.",
+      "$780 is an invented example. The wording 'closer to' makes that okay, but don't add more numbers or hint it's a real figure."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-0937-your-car-payment-is-450.jpg",
+  "card": "Car 'costs' [-$450]. Car ==really== costs [-$780]."
+}

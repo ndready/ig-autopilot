@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-30",
+  "time": "07:43",
+  "scheduled_at": "2026-12-30T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "you quit your last budgeting app after ___ days.\n\nit wasn't laziness. what's your number?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Strong reply bait, but \"no judgment\" is a stock softener. Take the reader's side instead: 'it wasn't laziness.'",
+      "\"i quit my last budgeting app\" reads like a personal claim. Write it as 'you' so it can't be mistaken for an invented result.",
+      "No stakes or number beyond the blank. Fine for a question post, but the stance line has to carry the weight."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

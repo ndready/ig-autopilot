@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-30",
+  "time": "21:07",
+  "scheduled_at": "2026-12-30T21:07:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "you didn't overspend on new year's eve. you just didn't plan for it.\n\nlast year, which were you?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "planned it, enjoyed it",
+    "winged it, paid later"
+  ],
+  "humanizer": {
+    "score": 65,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "\"new year's eve is fine\" is bland agreement. Take the reader's side more sharply: they didn't overspend, they didn't plan.",
+      "The poll options are fine (under 25 characters each, clear contrast). Keep them.",
+      "The 'which were you last year?' closer is solid. Move 'last year' to the front so the question lands."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-2107-you-didn-t-overspend-on.jpg",
+  "card": "A planned night vs a ==surprise== bill."
+}

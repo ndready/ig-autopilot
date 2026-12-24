@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "time": "12:13",
+  "scheduled_at": "2026-12-30T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "you can't have it all this month.\n\nfriday takeout, a target run, a concert ticket, or $300 saved. pick two.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Line one is a list, so there's no feeling up front. Open with the constraint: 'you can't have it all this month.'",
+      "The named items (takeout, Target run, concert) are right. Keep them. Only $300 is a number.",
+      "\"which two?\" is good, answerable in a few words. Keep that closer."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-1213-you-can-t-have-it-all-th.jpg",
+  "card": "Takeout, Target, concert, [+$300] saved. ==Pick two.=="
+}

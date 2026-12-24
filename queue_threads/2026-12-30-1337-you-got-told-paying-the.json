@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "time": "13:37",
+  "scheduled_at": "2026-12-30T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you got told paying the small card first is 'bad math'.\n\nbut the quick win is what keeps you going. a plan you finish beats a perfect one you quit.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 59,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "Opens with a rule ('isn't bad math'), which the playbook says to stop. Open with the reader's experience instead.",
+      "\"it's the right order\" is prescriptive debt advice. Reframe as a view, not an instruction.",
+      "No scene or number. Name the thing: the small store card, or the $400 balance, for a concrete image."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-1337-you-got-told-paying-the.jpg",
+  "card": "A plan you finish beats a ==perfect== one you quit."
+}

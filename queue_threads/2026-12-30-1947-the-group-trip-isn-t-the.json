@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-30",
+  "time": "19:47",
+  "scheduled_at": "2026-12-30T19:47:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "the group trip isn't the money mistake.\n\nnot telling your budget about it is. fun feels better when it's already paid for.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 62,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Starts with a negation ('isn't the money mistake'), which is abstract. Name the scene: the group trip, the group chat.",
+      "\"January unannounced\" overlaps with the NYE poll (post 11), which is also about a bill after a holiday. Move this one off January.",
+      "Strong stance ('fun is better when it's already paid for'). Make it the closer on its own line."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-30-1947-the-group-trip-isn-t-the.jpg",
+  "card": "Booking the trip isn't the mistake. The ==January== surprise is."
+}
