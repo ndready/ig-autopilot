@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "The belief-flip opener is strong. Keep line one as it is.",
-      "'whatever's left is usually zero' has no number. Make it '$0' and set it against a real payday amount.",
-      "'Pay yourself first' is a familiar idea. The contrast between '$0 left over' and '$25 on payday' gives it a fresh, concrete angle.",
-      "Stakes are low. One number contrast fixes that."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "The scene is relatable ('haven't opened since october'), but there's no number, so nothing is at stake.",
-      "Add one yearly figure, such as $144 a year, so the unused subscription feels costly.",
-      "'___' with 'no judgment. everybody has one.' reads as a template. Ask a direct question that can be answered in 3 words.",
-      "Cut 'everybody has one.' It's filler."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "'pull in opposite directions' is abstract. Open with a feeling or a vivid image instead.",
-      "There are 3 numbers ($1,000, $40, $198) and the reader has to do math. Use only the $40 vs $200 contrast.",
-      "'$40 earns' and '$198 costs' imply rates (about 4% and 20%) that aren't stated. Say 'about' and round to $200 so it reads as an example.",
-      "'so the card gets looked at first' is a soft, advice-like ending. End on a stance instead."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 4.9,
-    "pass": false,
-    "notes": [
-      "'the parts you can't' is cryptic. A stranger won't know what the post is about.",
-      "Name the problem in line one: the unplanned costs, not the gifts, are what hit the card.",
-      "Take a side so people can reply, for example 'the plan fails on the stuff you didn't plan for'.",
-      "Keep the bridge to one clean line pointing at the carousel."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.9,
     "pass": false,
     "notes": [
@@ -3464,6 +3420,54 @@
       "'$25 vs $200' is a clean A-vs-B and the numbers are consistent.",
       "'restart every sunday' is a good named scene.",
       "Sharpen the hook with a feeling so it doesn't read as a generic lesson."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Accuracy: the hook says 'Half your paycheck goes to rent' but the example uses 55%, and the brief's own pitch is '55% vs 30%'. Make the hook match, e.g. 'Rent eats over half your pay? That's not you failing.' Then use 55% in beat 2 so the numbers line up from the hook to the caption.",
+      "Accuracy/advice: the '30%' benchmark is shown as the target with no framing, so it reads like a rule you're failing. The brief's habit is 'know your rent share as one number', but the caption never says how to find it. Add the formula, 'Rent / take-home = your share', and drop the implied 30% standard, or label it as a common rule of thumb. Don't present it as advice.",
+      "Hook: '==math==, not failure' is an abstract highlighted word, which the playbook says to stop (the 'abstract word' hooks held 0.5s). It also says 'That's math' without showing what the math is. Highlight '==half==' or '==rent==' instead, and use a named scene: 'Rent takes half your check. You're not bad with money.' Avoid the 'You're not bad with money' opener as a flat statement, because it was 5 of 14 failed hooks. Frame it around the situation so it isn't the lead claim.",
+      "Beat 2 overloads the screen: the spoken line carries 4 numbers ($3,000, 55%, $1,350, 30%, $2,100), and the versus visual repeats 55%, 30%, $1,350 and $2,100 on top of the '$750' headline. Cut the voice to 'Same pay. Rent at 55% leaves $1,350. At 30%, $2,100.' Drop $3,000 from the screen, and let the versus visual show just the two leftovers. The headline can say '$750 a month apart'.",
+      "Beat 3 is weak: '$9,000 a year' is the real stake, but the text 'The gap in one year' is flat and the count visual repeats the voiceover. Show the $750 x 12 = $9,000 multiplication on screen (that's the payoff) and name what $9,000 is: 'That's an emergency fund, gone to rent.' That ties to the audience's pain and loops back to the hook."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook: \"Rent over half your pay? That's not you failing.\" is the 'you're not bad with money' pattern the playbook says to stop. It was 5 of 14 reel hooks and none passed 4 views. It also highlights one abstract word (==Rent==). Use a named-thing hook instead: \"You budget $1,350 for living. Rent took the rest.\" Or \"Rent takes $1,650 of your $3,000. Then you blame yourself.\" That is a scene with one or two numbers and no abstract highlight.",
+      "Beats 1 and 4 are text only. Only beats 2 and 3 have visuals, which breaks the rule that every beat needs something to see. Give beat 1 a split paycheck: a $3,000 bar with a $1,650 'Rent' chunk. Give beat 4 a checklist or a receipt: 'Rent $1,650 / take-home $3,000 = 55%'. A sound-off viewer should not be reading plain text.",
+      "Beat 2 versus card: the left side, the right side and the headline \"$750 a month apart\" add up to 3 numbers on one frame. The limit is 2. Put only $1,350 vs $2,100 on the cards and move the $750 to beat 3. Beat 3's count visual already says \"$750 x 12\", so the $750 is repeated.",
+      "Beat 4 gives a formula but no benchmark, so the reader can't tell if their number is good or bad. Replace \"Rent / take-home = your share\" with a rule people will save: \"Rent / take-home. Under 30% is easy. Over 50% needs a plan.\" Keep the one do-it-today action, \"Divide your rent by your take-home today\". Add a dry loop-back to the hook, e.g. \"It's math, not a character flaw.\"",
+      "Caption has two CTAs: the question \"What's your rent share?\" and the send line. The playbook says one CTA only. Keep the send CTA, naming a friend who fits the topic: \"Send this to the friend who pays $1,650 for a room and calls themselves bad at budgeting.\" Cut the question, or make it the only CTA and skip the send. The caption also repeats the hook word for word, so open it with a new line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Beat 1 hook, 'Rent takes $1,650 of your $3,000. Then you blame yourself.': it's 11 words, and the reader has to work out that $1,650 of $3,000 is over half. Lead with the feeling and drop the numbers: 'Rent takes over half your check. You blame yourself.' (9 words, no math). The $1,650 can go on the split visual in the same beat.",
+      "Beat 2 on-screen text, 'Same pay, different month', is vague and wastes the frame. The versus visual already carries two numbers plus labels. Change the text to the actual contrast, such as '==$750== a month back'. Keep the rent shares (55% and 30%) in the labels so the reader sees why the gap exists.",
+      "Beat 3 visual, 'the size of an emergency fund': that's a loose claim, because emergency funds vary and our audience's goal is the first $1,000. Replace with something checkable and concrete: 'a year of $750 back'. Or say 'nine times your first $1,000', which fits the account promise and is exact. The beat 3 line 'Can't move? Plan around $1,350.' is good because it's the one action, so keep it.",
+      "Beat 4 line, 'It's math, not a flaw.', is a weak loop-back, and the checklist reads like a worksheet. 'Under 30%: easy' also overpromises, since 30% isn't easy for everyone. Rewrite the line as a dry callback to the hook: 'Rent is a number, not a verdict.' Rewrite the checklist as 'Rent / take-home = your share', 'Over 50%: plan around what's left', 'Under 30%: you have room'. That cuts the text and removes the 'easy' claim.",
+      "Caption: the send CTA is good because it names a person. 'pays $1,650 for a room' assumes one specific rent, so make it 'the friend who pays over half their check on rent and calls themselves bad at budgeting.' Add the plain rule 'rent / take-home' as a line people can save. Keep this as the only CTA, since the playbook says to alternate send and save and the last post may have used send."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Beat 2 is overloaded. The versus frame shows 55%, 30%, $1,350, $2,100 and the '$750' headline, which is five numbers against the 2-per-frame rule. Drop the percentages from the labels. Use 'Rent over half' vs 'Rent under a third' with $1,350 vs $2,100, and keep '$750 a month back' as the only headline number.",
+      "The action is vague. 'Over 50%: plan around what's left' doesn't tell anyone what to do today. For a reader who can't move, write a concrete step such as 'Rent / take-home. Then set $25 aside on payday from what's left.' That ties to the first-$1,000 promise.",
+      "The caption has two CTAs, 'The rule to save' and 'Send this to the friend...'. The playbook says one CTA, alternating save and send. Keep the send line, because naming the friend is strong, and cut 'The rule to save'. Then end on a dry loop-back to the hook, e.g. 'Rent is a number. Your self-esteem isn't on the lease.'",
+      "The hook is good because it's feeling-first with no math. But the permission angle is close to the 'You're not bad with money' pattern that failed, and the highlighted 'over half' is a bit abstract. Make the second half a named scene with dry humour: 'Rent takes over half your check. You blame the Target run.' That gives the viewer something to see and gives the reel a payoff.",
+      "Beat 4 is a three-line checklist, which is a wall of text for a sound-off viewer. Show one visual, a simple equation card 'Rent / take-home = your share', and put the other two lines in the caption. The 'Under 30%: you have room' line also doesn't help the audience, who are mostly stuck above 30%. Cut it. 'Rent is a number, not a verdict' is a good closing line, so make sure it loops back to 'You blame yourself' on screen."
     ]
   }
 ]

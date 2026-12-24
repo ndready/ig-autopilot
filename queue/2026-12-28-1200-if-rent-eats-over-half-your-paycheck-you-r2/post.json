@@ -1,0 +1,177 @@
+{
+  "date": "2026-12-28",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "paycheck_math",
+  "style": "versus",
+  "hook_formula": 14,
+  "topic": "If rent eats over half your paycheck, you're not bad with money",
+  "angle": "Example: $3,000 take-home. Rent at 55% is $1,650, leaving $1,350. Rent at 30% is $900, leaving $2,100. The gap is $750 a month, or $9,000 a year. Habit: know your rent share as one number, then plan the rest around what's left. | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap",
+  "hook": "Rent takes ==over half== your check. You blame yourself.",
+  "source": "daily-scan",
+  "why_now": "The Gen Z affordability debate is still circulating. A viral clip from Jubilee's \"Surrounded\" had a worker saying 55% of his income goes to rent. The debate was reported Nov 16, so it's older than 72 hours but still running. On Dec 8, a column on the Fed's Survey of Consumer Finances said under-35 median wealth in 2025 was about 20% lower than in 2022.",
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Rent takes ==over half== your check. You blame yourself.",
+      "score": 86
+    },
+    {
+      "formula": 22,
+      "text": "Your ==latte== isn't why you're broke. Rent is.",
+      "score": 72
+    },
+    {
+      "formula": 17,
+      "text": "Rent at 55% vs 30%: a ==$9,000== year gap.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a 55% rent costs ==$9,000== a year.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If rent takes over half your check, ==read this==.",
+      "score": 66
+    }
+  ],
+  "caption": "Rent takes over half your check, and you blame yourself.\nExample: on $3,000 take-home, a 55% rent is $1,650 and leaves $1,350. At 30% you'd keep $2,100. That's $9,000 a year apart.\nThe rule to save: rent / take-home.\nSend this to the friend who pays over half their check on rent and calls themselves bad at budgeting.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 2 is overloaded. The versus frame shows 55%, 30%, $1,350, $2,100 and the '$750' headline, which is five numbers against the 2-per-frame rule. Drop the percentages from the labels. Use 'Rent over half' vs 'Rent under a third' with $1,350 vs $2,100, and keep '$750 a month back' as the only headline number.",
+      "The action is vague. 'Over 50%: plan around what's left' doesn't tell anyone what to do today. For a reader who can't move, write a concrete step such as 'Rent / take-home. Then set $25 aside on payday from what's left.' That ties to the first-$1,000 promise.",
+      "The caption has two CTAs, 'The rule to save' and 'Send this to the friend...'. The playbook says one CTA, alternating save and send. Keep the send line, because naming the friend is strong, and cut 'The rule to save'. Then end on a dry loop-back to the hook, e.g. 'Rent is a number. Your self-esteem isn't on the lease.'",
+      "The hook is good because it's feeling-first with no math. But the permission angle is close to the 'You're not bad with money' pattern that failed, and the highlighted 'over half' is a bit abstract. Make the second half a named scene with dry humour: 'Rent takes over half your check. You blame the Target run.' That gives the viewer something to see and gives the reel a payoff.",
+      "Beat 4 is a three-line checklist, which is a wall of text for a sound-off viewer. Show one visual, a simple equation card 'Rent / take-home = your share', and put the other two lines in the caption. The 'Under 30%: you have room' line also doesn't help the audience, who are mostly stuck above 30%. Cut it. 'Rent is a number, not a verdict' is a good closing line, so make sure it loops back to 'You blame yourself' on screen."
+    ]
+  },
+  "scheduled_at": "2026-12-28T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 150",
+  "beats": [
+    {
+      "line": "Rent takes over half your check. You blame yourself.",
+      "text": "Rent takes ==over half== your check. You blame yourself.",
+      "label": "sound familiar?",
+      "visual": {
+        "type": "split",
+        "title": "One ==paycheck==",
+        "items": [
+          [
+            "Rent",
+            "$1,650"
+          ],
+          [
+            "Everything else",
+            "$1,350"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent at 55% leaves $1,350. At 30%, $2,100.",
+      "text": "==$750== a month back",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "rent at 55%",
+          "value": "$1,350",
+          "note": "left to spend"
+        },
+        "right": {
+          "label": "rent at 30%",
+          "value": "$2,100",
+          "note": "left to spend"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That gap is $9,000 a year. Can't move? Plan around $1,350.",
+      "text": "==$9,000== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$9,000",
+        "label": "a year of $750 back. ==Nine times== your first $1,000"
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent is a number, not a verdict.",
+      "text": "Know your ==rent share==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Rent / take-home = your share",
+          "Over 50%: plan around what's left",
+          "Under 30%: you have room"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Rent takes over half your check",
+  "cover_sub": "and you blame yourself",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.0
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-28T14:00:00-05:00",
+    "status": "queued"
+  }
+}
