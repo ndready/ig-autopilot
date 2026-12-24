@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-30",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Your deductible starts over every January, so a $1,000 cushion matters",
+  "angle": "Example $1,000 deductible: a cushion pays it, while a 24% card costs about $20 a month in interest. Bars show the gap.",
+  "pillar": "first_1000",
+  "score": 71,
+  "hook_formula": 19,
+  "hook": "January's ==$1,000== bill doesn't care December was expensive.",
+  "style": "showdown",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "January's ==$1,000== bill doesn't care December was expensive.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "A card turns your deductible into ==rent==.",
+      "score": 70
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way to pay a deductible: ==the card==.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==plan== for January's bill.",
+      "score": 62
+    },
+    {
+      "formula": 10,
+      "text": "If January's bill scares you, ==watch this==.",
+      "score": 58
+    }
+  ],
+  "caption": "January's $1,000 bill doesn't care that December was expensive.\nExample: a $1,000 deductible paid from savings costs nothing extra. Carried on a 24% card for a year, it's about $20 a month, roughly $240 in interest. A card is rent on your own bad month. $100 aside each payday is about $1,200 by next January.\nSend this to the friend who'd just put the bill on a card.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.9,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the $240 only holds if the $1,000 sits untouched on the card for 12 months. Nobody does that, and paying it down gives much less interest. Say it in the voiceover and caption: 'Leave it on a 24% card all year and that's about $240 in interest.' Or drop the year and use '$20 the first month, every month it sits.' Pick one framing and use it in the line, bars and caption.",
+      "Accuracy: 'due again in January' and 'bill' are wrong. A deductible isn't a bill that arrives. It's what you pay first if you need care, and it only resets in January on calendar-year plans. Change the hook to something like 'If your plan resets in January, so does your $1,000 risk.' Or use the scene version: 'Your deductible resets in January. Your savings might not.' Add one caveat: 'check your plan year'.",
+      "Hook: 'January's $1,000 bill doesn't care December was expensive' is a decent feeling opener, but it tells the viewer a bill is coming, which is false. The December-spending feeling is the strong part. Try 'December spending doesn't pay January's deductible.' It's 7 words, has no math, and names a scene.",
+      "Beat 4 mismatch: the voice says 'Put $100 aside each payday' but the on-screen text is 'A card is rent on your bad month', so the action never shows on screen. Make the last-beat text the rule: 'Set aside $100 each payday' (or '$100 a month'). Keep the rent flip as the visual. 'Each payday' also assumes monthly pay, so say 'each month' to match the $1,200 in the caption.",
+      "Payoff and loop: nothing circles back to the hook or the 'December was expensive' feeling, and every beat has cta false. Add a dry closer such as 'January can send its bill. You'll have it covered.' Put the do-it-today action (set a $100 transfer for payday) in beat 4. Also trim the caption to one idea: it holds 5 numbers ($1,000, 24%, $20, $240, $1,200). Cut the $20 and keep $240 and $100."
+    ]
+  },
+  "scheduled_at": "2026-12-30T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 162",
+  "beats": [
+    {
+      "line": "January's $1,000 bill doesn't care that December was expensive.",
+      "text": "January's ==$1,000== bill doesn't care December was expensive.",
+      "label": "the bill",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "example deductible, due again in ==January=="
+      },
+      "cta": false
+    },
+    {
+      "line": "If you've got savings, you pay it from there.",
+      "text": "Savings: $0 extra",
+      "label": "the setup",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "savings",
+          "value": "$0 extra",
+          "note": "you pay it from there"
+        },
+        "right": {
+          "label": "card",
+          "value": "?",
+          "note": "keep watching"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "A 24% card for a year? Roughly $240 extra.",
+      "text": "Card: roughly $240 a year",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Same $1,000 bill, ==one year==",
+        "items": [
+          [
+            "Savings",
+            "$0"
+          ],
+          [
+            "24% card",
+            "$240"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Put $100 aside each payday. You pay January's bill, not the card.",
+      "text": "A card is ==rent== on your bad month",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "Put the deductible on a card",
+        "fact": "A card is rent on your own bad month.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "January's ==$1,000== bill doesn't care December was expensive.",
+  "cover_sub": "January shows up anyway",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.208
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-30T14:00:00-05:00",
+    "status": "queued"
+  }
+}

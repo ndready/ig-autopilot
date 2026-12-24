@@ -88,3 +88,19 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-30-1000-a-month-has-4-3-weeks-so-a-200-week-is-a (carousel, editor 6.7, hook #22 score 88, grade 3.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.3 (best 5.3) -> rewrite: ['Hook: "Every January your deductible starts over at $1,000." is a fact, not a feeling, and "deductible" is jargon for a tired thumb. The playbook says feeling or named scene first. Try the myth flip already in your bank: "Cutting lattes won\'t fix January. A $1,000 cushion will." Or open on the scene: "January\'s doctor bill hits before your paycheck does."', 'Accuracy: "Every January your deductible starts over" is only true for calendar-year plans. Many plans reset on a different month. Write "On most plans, your deductible resets in January." Also say in the caption that $240 assumes the full $1,000 sits on the card for a year with no payments. Otherwise "about $240" reads as a promise. The $20 a month figure itself is right ($1,000 x 24% / 12).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Beat 2, the versus visual: 'cushion $0' reads as 'you have no cushion', which is the opposite of the point. Change the left side to value '$0 interest' with note 'paid from savings'. Change the right side to '$240 interest' with note '24% card, a year, no payments'. Put the label word in the label and keep one dollar figure per side.", "Beat 2 spoken line: 'On most plans, a $1,000 deductible resets in January. Cushion: $0 extra. 24% card: $240.' This packs 4 numbers into one breath. Split the idea: say 'Pay it from savings and it costs nothing extra.' Then, on the next beat, say 'Put it on a 24% card for a year and that's $240.' Keep one number per spoken line."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking', 'text'], 761 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Accuracy: 'Move $25 every payday' doesn't reach $1,000 for this audience. They're paid monthly, so $25 x 12 = $300 by next January. Either change the action to 'Set a $100 transfer on payday' (about $1,200 in a year), or say 'start the cushion with $25 on payday' and drop the implied promise that it covers the deductible.", "Accuracy: '$240 a year, no payments' is simple interest. Compounded monthly at 24% on $1,000 it's about $268, and real cards require minimum payments. Either say 'about $240 in interest if you carry it a year' or label it 'roughly'. Keep the $20-a-month and $240 figures identical in beats, bars and caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.2s
