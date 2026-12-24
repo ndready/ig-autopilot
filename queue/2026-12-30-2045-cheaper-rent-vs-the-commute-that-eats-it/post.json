@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-30",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Cheaper rent vs the commute that eats it",
+  "angle": "Example: rent is $250 lower but the commute adds $55 a week, which is $238 a month. The net is about $12 plus hours lost.",
+  "pillar": "spending_traps",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "You moved for cheaper rent, but the ==commute== ate it.",
+  "style": "versus",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "You moved for cheaper rent, but the ==commute== ate it.",
+      "score": 84
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you cheap rent comes with a ==commute== bill.",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to pay more rent to ==skip== the drive.",
+      "score": 64
+    },
+    {
+      "formula": 17,
+      "text": "Cheap rent vs the ==commute==: same money.",
+      "score": 60
+    },
+    {
+      "formula": 10,
+      "text": "Moved far for cheap rent? ==Watch this==.",
+      "score": 58
+    }
+  ],
+  "caption": "You moved for cheaper rent, but the commute ate it.\nExample: rent is $250 lower, but the drive is $55 a week, about $238 a month. You keep $12 a month and lose about 260 hours a year (30 minutes each way, 5 days a week). Cheap rent with a long commute can cancel out. Price the drive first.\nSend this to the friend who says it's only 25 minutes.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 10,
+    "numbers": 4,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 4 line 'Expensive Tuesday.' means nothing and breaks the dry loop-back. Replace it with 'Your rent dropped. Your Tuesday didn't.' or 'Cheap rent, pricey Tuesday.' so it echoes the hook.",
+      "The '260 hours' on screen is unexplained. The 30 min each way x 5 days assumption sits only in the caption, so a sound-off viewer can't check it. Change the beat 3 right note to '30 min each way, 5 days' and make the line 'You gained $12 a month. You lost 260 hours a year.'",
+      "The send CTA says 'the friend who says it's only 25 minutes', but the example uses 30 minutes each way. Make them match: 'the friend who says it's only 30 minutes.'",
+      "Beats 1 and 3 both use the versus layout, and the hook already states the same $250 vs $238 contrast. Beat 3 could be a count or flip visual: '$12 a month' shrinking next to '260 hrs' growing. Keep beat 1 as the only versus.",
+      "Stakes are weak: $12 a month feels trivial. Lead the payoff with the bigger single number, such as '260 hours is 6.5 work weeks' or '$2,856 a year on the drive'. Pick one and keep it consistent in the beat, voice and caption.",
+      "The last beat's checklist title 'Do this Sunday' repeats its first item 'Price the drive this Sunday'. Cut one. Make the item 'Add gas + parking + tolls, then x 52' so the reader gets a reusable formula to save."
+    ]
+  },
+  "scheduled_at": "2026-12-30T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 164",
+  "beats": [
+    {
+      "line": "You moved for cheaper rent, but the commute ate it.",
+      "text": "You moved for cheaper rent, but the ==commute== ate it.",
+      "label": "the swap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "rent saved",
+          "value": "$250",
+          "note": "a month, example"
+        },
+        "right": {
+          "label": "commute",
+          "value": "$238",
+          "note": "a month, about"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "$55 a week is $238 a month.",
+      "text": "Your drive: ==$55== a week",
+      "label": "the drive",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==drive==, per week",
+        "items": [
+          [
+            "Gas",
+            "[-$35]"
+          ],
+          [
+            "Parking",
+            "[-$12]"
+          ],
+          [
+            "Tolls",
+            "[-$8]"
+          ]
+        ],
+        "total": [
+          "A week",
+          "[-$55]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You gained $12 a month. You lost 260 hours.",
+      "text": "Gain $12, lose ==260 hours==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "you gain",
+          "value": "$12",
+          "note": "after the drive"
+        },
+        "right": {
+          "label": "you lose",
+          "value": "260 hrs",
+          "note": "a year of driving"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Cheap rent isn't cheap once you price the drive. Expensive Tuesday.",
+      "text": "Price the ==drive== this Sunday",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==Sunday==",
+        "items": [
+          "Price the drive this Sunday",
+          "Add up gas, parking, tolls",
+          "Time the commute once"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "You moved for cheaper rent, but the ==commute== ate it.",
+  "cover_sub": "cheap rent has a catch",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.968
+  }
+}
