@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-29",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "guilt_free",
+  "style": "checklist",
+  "hook_formula": 2,
+  "topic": "Prepay the trip: $600 over 12 weeks is $50 a Friday",
+  "angle": "Permission to book the trip, with a do-it-tonight checklist that pays it before you leave instead of after. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "Stop letting the group chat trip hit ==January==.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Stop letting the group chat trip hit ==January==.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're ==allowed== to book the trip. Pay first.",
+      "score": 62
+    },
+    {
+      "formula": 10,
+      "text": "If your trip fund is ==zero==, watch this.",
+      "score": 66
+    },
+    {
+      "formula": 19,
+      "text": "Do this before you ==book== the trip.",
+      "score": 68
+    },
+    {
+      "formula": 7,
+      "text": "Wrong way to book a trip: ==January== card bill.",
+      "score": 63
+    }
+  ],
+  "caption": "Stop letting the group chat trip hit January.\n$600 over 12 weeks is $50 a Friday. Same $600, but you start the trip owing $0.\nSend this to the friend who says \"we'll figure it out after.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The brief angle was 'permission to book the trip', but the draft drops it and turns into 'don't book until week 12'. The flip card 'Pay now, book in March' also clashes with the group chat, which usually has a booking deadline. Add a permission line in beat 2 or 3, e.g. 'You can go. Just pay for it first.' Then make the flip 'Book now, pay in January' vs 'Pay as you go, book with cash'.",
+      "Beat 3 and the checklist say 'Book it after week 12'. That ignores prices rising or the trip selling out. Add the one caveat that matters, in plain words: 'If the group books sooner, put the first $50 in tonight and ask for the deadline.' Or change the last item to 'Book when the group needs a yes'.",
+      "Stakes are low. $50 a Friday is small, and 'no January bill' stays vague. Name the real fear in one number: 'A $600 trip is $600 on your January card statement.' Show it on the flip card as 'Jan card: $600' vs 'Trip day: $0 owed'. Don't invent interest figures.",
+      "The math beat shows '$600 ÷ 12 weeks' only in a small label, and the on-screen text 'Same $600. No January bill.' carries no math. Make the big number '$50' with the line '$600 ÷ 12 = $50' in the count visual. Then the worked calculation lands in one line, as the playbook wants.",
+      "The checklist is the save slide, but 4 items in one reel beat is a lot to read in 3-4 seconds. Cut to 3 items ('Price the trip', 'Set $50 every Friday', 'Book at week 12'), or reveal them one at a time. The send CTA names the friend well. Keep it, but make the final on-screen rule shorter and punchier: 'Pay first. Owe $0.'"
+    ]
+  },
+  "scheduled_at": "2026-12-29T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 158",
+  "beats": [
+    {
+      "line": "Stop letting the group chat trip hit January.",
+      "text": "Stop letting the group chat trip hit ==January==.",
+      "label": "the scene",
+      "visual": {
+        "type": "flip",
+        "myth": "Book now, pay in January",
+        "fact": "Pay now, book in March",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "$600 over 12 weeks is $50 a Friday.",
+      "text": "Same $600. No ==January== bill.",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$50",
+        "label": "a ==Friday==: $600 ÷ 12 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Set the transfer tonight. Book after week twelve.",
+      "text": "Pay first, ==then== book",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Price the whole trip",
+          "Divide it by 12 weeks",
+          "Set a Friday auto-transfer",
+          "Book it after week 12"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Owing $0. Send it to the 'we'll figure it out after' friend.",
+      "text": "Paid first. Owing ==$0==.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$0",
+        "label": "owed when the ==trip== starts"
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Group chat trip. No January bill.",
+  "cover_sub": "pay before, not after",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.157
+  }
+}
