@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-28",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "myth",
+  "hook_formula": 22,
+  "topic": "If your raise was under 3.7%, you took a pay cut",
+  "angle": "Example: $3,000 monthly take-home. 3.7% price growth is about $111 a month, or $1,332 a year, of extra cost for the same life. A 3% raise adds $90 a month, so you're about $21 a month behind even with a raise. Habit: when a raise lands, say where the first $50 goes before it hits your account. Open on the feeling (a raise that doesn't feel like one), then the gap. | lead with: A raise under 3.7% means $1,332 a year behind prices | lead with: A raise under 3.7% means $1,332 a year behind prices | lead with: A raise under 3.7% leaves you $1,332 a year behind prices",
+  "hook": "Your ==raise== doesn't feel like a raise. It isn't.",
+  "source": "daily-scan",
+  "why_now": "Forbes reports consumer prices rose 3.7% in the 12 months ending in September. A Doss survey found 52% of shoppers expect to pay more for the same gifts because of higher prices or tariffs. People are doing this math at the register this week.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your ==raise== doesn't feel like a raise. It isn't.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"I got a raise.\" Here's why you're still behind.",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a small raise can be a ==pay cut==.",
+      "score": 74
+    },
+    {
+      "formula": 17,
+      "text": "A $90 raise vs $111 in prices: you're ==behind==.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If you got a 3% raise, ==watch this==.",
+      "score": 62
+    }
+  ],
+  "caption": "Your raise doesn't feel like a raise. It isn't.\nExample: on $3,000 a month, a 3% raise adds $90 while 3.7% price growth adds $111. That's $21 a month behind, even with a raise.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -1.1,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 4,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the brief says a raise under 3.7% is a pay cut, but beat 2 says 'A 3% raise falls short' and the flip says 'Any raise means you're ahead'. Math checks out ($90 vs $111 = $21 a month). The real catch is that 3.7% is one national figure for the 12 months ending September. Your own costs may differ. Add one plain line, e.g. 'Based on 3.7% price growth', so the claim isn't absolute. Keep it short, not a stuck-on disclaimer.",
+      "Hook: 'Your raise doesn't feel like a raise. It isn't.' is feeling-first, which is good. But 'It isn't.' is vague and sounds a bit like the 'You're not bad with money' pattern the playbook says to stop. Sharper and fully math-free: 'That raise didn't make you richer. Prices ate it.' or the brief's own 'If your raise was under 3.7%, you took a pay cut.' It's a clear contradiction and names a scene the viewer lives.",
+      "Stakes: the reel ends on '$21 a month behind', which is the weakest number in the story. The $1,332 a year is the felt number but it never appears on screen. Lead the count visual with '$1,332 a year' (or '$252 a year' for the gap after a 3% raise) so it hits harder. Pick ONE number to carry. Beat 3 already uses $90 and $111, so the closer shouldn't add a third.",
+      "Beat 4 is overloaded: the line says '$21 behind' and 'name where your first $50 goes', the on-screen text says $50, and the count says $21 plus $50. That's 2 numbers plus a mixed message. Split the focus: screen text 'Name your first $50', count visual 'a month behind' with $21 only, with the $50 shown in the final text. Also the action is abstract. Make it concrete: 'Before the raise hits, pick the $50: savings transfer, card payment, or fun money.'",
+      "Shareability and CTA: nothing names who to send it to, and the caption ends on the generic follow line. Per the playbook, alternate save and send. Add a send CTA to the caption: 'Send this to the friend who just got a 3% raise and is celebrating.' Also add a 3-word comment prompt such as 'What was your raise?'. This is the part that gets replies.",
+      "Visuals: beat 1 has visual null, which is a text-only opener, and the playbook says every beat needs something to see. Show a pay stub or a '+3%' badge sliding next to a '3.7%' price tag, with the raise number crossed out. Beats 2 and 3 are also near-duplicates (flip then versus, both showing 3% vs 3.7%). Cut the flip's repeated figures, or merge them so the reel is 3 tight beats at about 12 to 15 seconds."
+    ]
+  },
+  "scheduled_at": "2026-12-28T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 151",
+  "beats": [
+    {
+      "line": "Your raise doesn't feel like a raise. It isn't.",
+      "text": "Your ==raise== doesn't feel like a raise. It isn't.",
+      "label": "the feeling",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Prices rose 3.7%. A 3% raise falls short.",
+      "text": "3% raise, 3.7% prices",
+      "label": "myth",
+      "visual": {
+        "type": "flip",
+        "myth": "Any raise means you're ahead",
+        "fact": "3.7% prices beat a 3% raise",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $90 more pay against $111 more costs.",
+      "text": "$90 in, ==$111== out",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your raise",
+          "value": "$90",
+          "note": "3% of $3,000"
+        },
+        "right": {
+          "label": "prices",
+          "value": "$111",
+          "note": "3.7% of $3,000"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $21 a month behind. Name where your first $50 goes.",
+      "text": "Name your first ==$50==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$21",
+        "label": "a month behind. Name the first ==$50=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your raise isn't a raise",
+  "cover_sub": "most people never check",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.123
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-28T20:30:00-05:00",
+    "status": "queued"
+  }
+}
