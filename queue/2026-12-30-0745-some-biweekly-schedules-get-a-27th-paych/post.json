@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-30",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Some biweekly schedules get a 27th paycheck in 2027, which is your first $1,000",
+  "angle": "Example: a $1,000 take-home extra check. Ask payroll if your schedule has one, and give it a job before it lands.",
+  "pillar": "paycheck_math",
+  "score": 80,
+  "hook_formula": 10,
+  "hook": "Paid every other Friday? You may get ==27== paychecks.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Paid every other Friday? You may get ==27== paychecks.",
+      "score": 80
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you some years have ==27== paychecks.",
+      "score": 74
+    },
+    {
+      "formula": 19,
+      "text": "Do this before your ==27th== paycheck lands.",
+      "score": 70
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone paid ==every other Friday==.",
+      "score": 64
+    },
+    {
+      "formula": 13,
+      "text": "Your first ==$1,000== might be one paycheck away.",
+      "score": 68
+    }
+  ],
+  "caption": "Paid every other Friday? You may get 27 paychecks.\nIn 2027, a biweekly Friday schedule gets 27 checks if your first payday is Jan 1. If your check is about $1,000, that's your first $1,000. Send all of it to savings the same day.\nSend this to the friend paid every other Friday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 9,
+    "numbers": 8,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 6,
+      "clarity": 6,
+      "originality": 8,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the claim hangs on 'first payday is Jan 1', but Jan 1 is a bank holiday. Many employers pay the Thursday before (Dec 31, 2026), which counts as a 2026 check and removes the 27th. Fix the line 'Is your first 2027 payday Jan 1? Then 27.' to something like 'If your 2027 pay dates start Jan 1 and payroll doesn't move them, that's 27.' Make the payroll check the first step, not a footnote.",
+      "Timing: this posts Dec 30, and the check would land in about 2 days. 'Before it lands' and 'Ask payroll' are almost too late to act on. Reframe the action as 'Today: message payroll, and set the transfer for whatever date they confirm'. Drop the hard 'Auto-transfer that Friday' step, since the date may shift.",
+      "Overclaim: 'If your check's about $1,000, that's your first $1,000' assumes the viewer has zero savings. Say 'If it's $1,000, make it the start of your emergency fund.' Also say once that this applies to salaried staff paid per period; hourly workers just get one more week of pay. Right now the video implies everyone on a biweekly schedule gets a bonus.",
+      "Hook: it's informational, not felt. 'Paid every other Friday?' is a good named scene, but 'You may get 27 paychecks' makes the viewer do math. Try 'Paid every other Friday? 2027 may owe you a bonus check.' Or keep 27 and add the payoff: 'You may get a 27th paycheck. Give it a job.' Also cut the hook line 'Paid every other Friday?' out of the caption, which repeats the reel word for word.",
+      "Structure and CTA: beats 1 and 4 both use a 'count' visual, and beat 4's voice line is a long two-sentence block. Make beat 4 a receipt or a split ($1,000 check -> $1,000 savings) with one line: 'Give the extra check a job.' The save/send CTA appears only in the caption, so set cta:true on the last beat. Make the send line name the friend: 'Send this to the friend paid every other Friday.' It exists in the caption already, so put it on screen too."
+    ]
+  },
+  "scheduled_at": "2026-12-30T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 159",
+  "beats": [
+    {
+      "line": "Paid every other Friday? You may get 27 paychecks.",
+      "text": "Paid every other Friday? You may get ==27== paychecks.",
+      "label": "check your pay",
+      "visual": {
+        "type": "count",
+        "number": "27",
+        "label": "paychecks in 2027, for some"
+      },
+      "cta": false
+    },
+    {
+      "line": "Usually 26. Now 27.",
+      "text": "One ==extra== check",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "usual year",
+          "value": "26",
+          "note": "paychecks"
+        },
+        "right": {
+          "label": "this year",
+          "value": "27",
+          "note": "one extra check"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Is your first 2027 payday Jan 1? Then 27.",
+      "text": "Pre-assign the ==$1,000==",
+      "label": "do this",
+      "visual": {
+        "type": "checklist",
+        "title": "Before it lands",
+        "items": [
+          "Check if Jan 1 is payday",
+          "Ask payroll to confirm",
+          "Auto-transfer that Friday"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Send it all to savings that day. If your check's about $1,000, that's your first $1,000.",
+      "text": "About $1,000? Your first ==$1,000==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "first $1,000, from one extra check"
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Paid every other Friday? ==27== paychecks.",
+  "cover_sub": "most people never ask",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.869
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-30T09:45:00-05:00",
+    "status": "queued"
+  }
+}

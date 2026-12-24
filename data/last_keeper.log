@@ -45,3 +45,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.2s
+[autopilot] generate: 2026-12-29-2045-prepay-the-trip-600-over-12-weeks-is-50-r1 (reel, editor 6.7, hook #2 score 84, grade 2.3, gate pass)
+[autopilot] keeper: replaced 2026-12-29-2045-prepay-the-trip-600-over-12-weeks-is-50 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-29-2045-prepay-the-trip-600-over-12-weeks-is-50-r1
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking', 'text'], 3079 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: 'You may get 27 paychecks' only holds for some every-other-Friday schedules, and the draft never says which. In 2027 Jan 1 and Dec 31 are both Fridays. So a biweekly Friday schedule gets 27 only if the first 2027 payday is Jan 1. Add that to beat 3: 'Is your first 2027 payday Jan 1? Then you get 27.' Don't leave it at a vague 'ask payroll'.", "Clarity: the reader never learns that 26 is normal, so '27' has no contrast. Make beat 2 a versus visual ('26 usual' vs '27 this year') before the $1,000. The reader should see the extra check without doing any math."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: the claim hangs on 'first payday is Jan 1', but Jan 1 is a bank holiday. Many employers pay the Thursday before (Dec 31, 2026), which counts as a 2026 check and removes the 27th. Fix the line 'Is your first 2027 payday Jan 1? Then 27.' to something like 'If your 2027 pay dates start Jan 1 and payroll doesn't move them, that's 27.' Make the payroll check the first step, not a footnote.", "Timing: this posts Dec 30, and the check would land in about 2 days. 'Before it lands' and 'Ask payroll' are almost too late to act on. Reframe the action as 'Today: message payroll, and set the transfer for whatever date they confirm'. Drop the hard 'Auto-transfer that Friday' step, since the date may shift."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 6.3) -> rewrite: ["Accuracy, the main problem: 'Salaried, and payroll keeps Jan 1 payday? That's 27.' and 'Hourly just gets one more week' get it backwards. Most salaried employers split the annual salary across all 27 checks, so each check is smaller and no extra money arrives. Hourly workers are the ones who usually get a real extra check. Rewrite beat 2 as 'Hourly? That's one extra check. Salaried? Ask if they split your pay 26 or 27 ways.' Make the same fix in the caption.", "The $1,000 extra check is stated as fact in the receipt and the caption. Nothing says it's an example. Add 'Say it's $1,000' or 'Example:' to the receipt title. Also mention that the 27th payday depends on the schedule: Jan 1 is a holiday, so some payrolls pay on Dec 31, 2026 and the year stays at 26."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.9s
