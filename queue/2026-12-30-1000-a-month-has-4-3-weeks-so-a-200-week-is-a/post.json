@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-30",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "A month has 4.3 weeks, so a $200 week is an $867 month",
+  "angle": "Save-this table: $50, $100, $200, $300 a week as $217, $433, $867, $1,300 a month. Explains broke by the 20th.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "Broke by the 20th? It's not the ==lattes==.",
+  "style": "notebook",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Broke by the 20th? It's not the ==lattes==.",
+      "score": 88
+    },
+    {
+      "formula": "Named scene + two-number contrast (brand)",
+      "text": "Your $200 week is secretly an ==$867== month.",
+      "score": 79
+    },
+    {
+      "formula": "10 If This, Then Watch (feeling first)",
+      "text": "If you're broke by the 20th, ==read this==.",
+      "score": 72
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you a month has ==4.33== weeks.",
+      "score": 64
+    },
+    {
+      "formula": "12 The Objection (feeling first)",
+      "text": "\"I budgeted it right.\" Then the ==20th== showed up.",
+      "score": 70
+    }
+  ],
+  "caption": "Broke by the 20th? It's not the lattes.\nA month has about 4.33 weeks, so a $200 week is $867 a month, not $800. Over a year, that's $10,400.\nSend this to the friend who says 'I budgeted $800'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 8,
+    "numbers": 33,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The cover promises 'It's not the lattes' and 'Broke by the 20th', but the payoff is only $67 a month short. A $67 gap doesn't explain an empty card on the 20th. Soften the claim, e.g. cover 'Your $200 week is bigger than your budget thinks.' Or add one line on slide 6: 'Small gaps like this are why the 20th feels so early.' Don't imply the $67 alone empties the account.",
+      "The stakes are weak. $67 a month feels trivial, and slide 4's $10,400 isn't the gap. Make the gap the big number: '$804 a year you never planned' (12 x $67), with the body 'Four-week months plan $9,600. Real life costs $10,400.' That is one number a reader can feel.",
+      "Slide 6 body says 'You did the math right. The month was longer.' That contradicts the point, because the 4-week math was the mistake. Write 'You did the math on a 4-week month. Most months run longer.' Also swap 'The card is empty' for a named scene, e.g. 'Friday takeout on the 20th. Card declined.'",
+      "The CTA doesn't match the brief. The angle is 'save-this table', but the CTA is send-only and ends with the stuck-on disclaimer 'Examples, not advice.' The playbook says to drop stuck-on disclaimers. Use a save CTA on the table slide and the cta slide, e.g. 'Save this table for payday', with the send line in the caption only if you want it. Cut the disclaimer.",
+      "The table rows show '[-$217]' and '[-$1,300]'. The minus signs read as losses, but these are monthly equivalents, not costs. Drop the minus signs and highlight with brackets only. Also fold the 'A year of $200 weeks' total into slide 4 or cut it, since it is shown twice. Slide 2 ('Rent takes the rest') and checklist item 'Plan the monthly number' are vague. Use '$2,800 take-home, $1,200 rent' on slide 2 and 'Multiply weekly x 4.33' as the checklist item."
+    ]
+  },
+  "scheduled_at": "2026-12-30T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 161",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Broke by the 20th? It's not the ==lattes==.",
+      "sub": "Your $200 week is really an $867 month.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "the scene",
+      "title": "You budget $200 a week for food and fun",
+      "body": "Rent takes the rest. You're paid monthly, but you think in weeks."
+    },
+    {
+      "template": "versus",
+      "title": "Same $200 week, two answers",
+      "left": {
+        "label": "your budget",
+        "value": "$800",
+        "note": "4 weeks x $200"
+      },
+      "right": {
+        "label": "the calendar",
+        "value": "$867",
+        "note": "52 weeks ÷ 12 x $200"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$10,400",
+      "title": "a year of $200 weeks",
+      "body": "Four-week months only plan for $9,600."
+    },
+    {
+      "template": "table",
+      "kicker": "the real month",
+      "title": "Weekly to monthly",
+      "rows": [
+        [
+          "$50 a week",
+          "[-$217]"
+        ],
+        [
+          "$100 a week",
+          "[-$433]"
+        ],
+        [
+          "$200 a week",
+          "[-$867]"
+        ],
+        [
+          "$300 a week",
+          "[-$1,300]"
+        ]
+      ],
+      "total": [
+        "A year of $200 weeks",
+        "[-$10,400]"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the 20th",
+      "title": "It's the 20th. The card is empty.",
+      "body": "You did the math right. The month was longer.",
+      "math": [
+        "Planned [-$800]",
+        "Real [-$867]",
+        "= [-$67] short"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this tonight",
+      "items": [
+        "Pick your weekly number",
+        "Find it in the table",
+        "Plan the monthly number",
+        "Round up, not down"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says 'I budgeted $800'",
+      "body": "Their $200 week is really $867. Examples, not advice."
+    }
+  ],
+  "alt_text": "Eight-slide carousel from onepage.habits. A month has about 4.33 weeks, so a $200 week adds up to $867 a month, not $800. A year of $200 weeks is $10,400, while four-week months only plan for $9,600. A table shows $50 a week is $217 a month, $100 is $433, $200 is $867 and $300 is $1,300. A checklist and a send-this slide close it out.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-30T12:00:00-05:00",
+    "status": "queued"
+  }
+}

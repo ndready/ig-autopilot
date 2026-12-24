@@ -75,3 +75,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.0s
+[autopilot] generate: 2026-12-30-0900-your-car-costs-more-than-the-payment (reel, editor 6.9, hook #The Receipt score 90, grade 1.4, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The numbers are right ($200x52=$10,400, /12=$867, table rows check out), but $800 means two things. In slide 3 it's the 4-week monthly budget, and in slide 4 it's the yearly gap ($10,400 minus $9,600). Change slide 4 to a different framing, e.g. big number '$800' label 'a year your budget never counts', body 'That's 4 missing weeks: $9,600 vs $10,400.' Or drop slide 4 and use that space for the real monthly gap, which is $67.", "The cover promises to explain 'Broke by the 20th?', but a $67 monthly miscount doesn't explain running out by the 20th. That's an overclaim. Soften slide 2 to something like 'A budget built on 4 weeks runs short by about $67 every month, and it adds up.' Or reframe the hook as 'Your budget skips 4 weeks a year.' Don't say the miscount is why they're broke."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.1 (best 6.5) -> rewrite: ['Cover hook "Your budget skips ==4== weeks a year." is a claim, not a feeling. A tired thumb has to work out what it means. The brief\'s real payoff is "broke by the 20th", and the draft never uses it. Try "Why you\'re broke by the 20th. It\'s not the lattes." Or keep the weeks idea and make it a scene: "Your $200 week is secretly an $867 month." Don\'t highlight a bare "4"; the playbook says abstract highlighted words don\'t hold.', 'Accuracy: slide 3 says "4.3 weeks times $200" = $867, but 4.3 x 200 = $860. The cover sub says "about 4.3 weeks", so the same mismatch is there. Write "4.33 weeks" on the versus note, or "52 weeks ÷ 12 x $200". Then the $867 follows from what\'s on screen.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.1 (best 6.5) -> rewrite: ['Cover hook "Your budget skips ==4== weeks a year." is a claim, not a feeling. A tired thumb has to work out what it means. The brief\'s real payoff is "broke by the 20th", and the draft never uses it. Try "Why you\'re broke by the 20th. It\'s not the lattes." Or keep the weeks idea and make it a scene: "Your $200 week is secretly an $867 month." Don\'t highlight a bare "4"; the playbook says abstract highlighted words don\'t hold.', 'Accuracy: slide 3 says "4.3 weeks times $200" = $867, but 4.3 x 200 = $860. The cover sub says "about 4.3 weeks", so the same mismatch is there. Write "4.33 weeks" on the versus note, or "52 weeks ÷ 12 x $200". Then the $867 follows from what\'s on screen.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
