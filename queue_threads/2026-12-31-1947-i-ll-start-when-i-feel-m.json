@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "time": "19:47",
+  "scheduled_at": "2026-12-31T19:47:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'i'll start when i feel motivated.'\n\nmotivation shows up on january 1 and is gone by february. a $25 payday transfer doesn't need a mood.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "The quoted excuse is a great opener and the audience will recognise it.",
+      "'motivation peaks on january 1' reads as a fact. Make it a joke: it shows up on january 1 and fades by february.",
+      "'an automatic transfer' is the generic advice everyone gives. Name the amount, $25, so it feels real."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-31-1947-i-ll-start-when-i-feel-m.jpg",
+  "card": "Motivation peaks Jan 1. A ==transfer== doesn't need a mood"
+}

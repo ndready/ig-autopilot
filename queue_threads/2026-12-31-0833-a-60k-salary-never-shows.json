@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-31",
+  "time": "08:33",
+  "scheduled_at": "2026-12-31T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "a $60k salary never shows up as a $60k feeling.\n\nbudget the number that lands in your account, not the one in the offer letter.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'your salary and your paycheck aren't the same number' is correct but it's a lesson, not a feeling. Open with the disappointment of seeing the real deposit.",
+      "'$60k sounds like $5,000 a month' is right ($60,000 / 12), but the after-tax number never appears, so the contrast is half-finished.",
+      "Two dollar figures plus an abstract first line is too much for one second. Keep one number."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-31-0833-a-60k-salary-never-shows.jpg",
+  "card": "$60k is not a ==$5,000== month"
+}

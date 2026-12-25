@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "time": "07:43",
+  "scheduled_at": "2026-12-31T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "buy-now-pay-later creep is the debt nobody counts.\n\nwhat's the first thing you're clearing in 2027? one word.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "'the first thing i'm paying off in 2027 is ___' is a generic fill-in-the-blank with no stance.",
+      "Name the debt people ignore. 'buy-now-pay-later creep' is one of this audience's pains.",
+      "'one word, no judgment' is a good low-effort reply prompt, so keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

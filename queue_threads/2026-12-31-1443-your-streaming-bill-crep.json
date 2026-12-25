@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "time": "14:43",
+  "scheduled_at": "2026-12-31T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your streaming bill crept up and nobody sent a warning.\n\nthe creep is about $252 a year for the same shows. quiet rent.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'crept up and nobody sent a warning' is a good relatable scene. Keep it.",
+      "'$21 more a month is $252 a year' is a worked example with two numbers, and the rules say one number. Keep $252 and drop the $21.",
+      "$252 is correct ($21 x 12), but 'stack a few services' is vague. Say the price hike is the cost."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

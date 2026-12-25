@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-31",
+  "time": "13:37",
+  "scheduled_at": "2026-12-31T13:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "fun money isn't a budget leak. it's the reason the budget survives.\n\nis $40 a week too much or too little?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.3,
+    "pass": false,
+    "notes": [
+      "'rate this plan: $25..., $40..., the rest...' opens with an instruction and three numbers, which fails the one-second test.",
+      "'1 to 10?' invites a drive-by number with no stance behind it.",
+      "Lead with the feeling: guilt about fun money. This audience wants permission to enjoy money."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-31",
+  "time": "10:53",
+  "scheduled_at": "2026-12-31T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a monthly budget is too far away to feel on a random tuesday.\n\nwhich one do you actually keep?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "Weekly",
+    "Monthly"
+  ],
+  "humanizer": {
+    "score": 60,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "'weekly budgets survive longer than monthly ones' is stated as fact with no source. That's an invented stat, so make it an opinion.",
+      "Open with the felt problem: a monthly budget is too far away to feel on a random Tuesday.",
+      "The poll options are short and clear, so keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2026-12-31-1053-a-monthly-budget-is-too.jpg",
+  "card": "==Weekly== budgets outlast monthly ones"
+}
