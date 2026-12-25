@@ -16,3 +16,19 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-25 05:10:57.668527912 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 3 lines, 17.8s
+[autopilot] generate: 2026-12-30-1200-your-deductible-starts-over-every-januar-r1 (reel, editor 6.1, hook #19 score 82, grade 3.3, gate pass)
+[autopilot] keeper: replaced 2026-12-30-1200-your-deductible-starts-over-every-januar (editor 5.9 < 6.0) -> 2026-12-30-1200-your-deductible-starts-over-every-januar-r1
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["No do-it-today action and no save or send CTA. Every beat has cta:false and the caption only says 'Follow for one money page a day'. Change the last beat to something like 'Check your last payslip. Budget on that number.' Add a CTA that names a person, e.g. send to 'the friend who says 'but I make $60k''.", "Beat 1 has no visual, so it's just text on a screen. Show $5,000 struck through and $3,900 landing next to it (a flip or versus), so the hook is something to see and not only something to read."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook: 'You budget on $5,000. Your paycheck says $3,900.' is a clean A-vs-B contrast, but it has no feeling and the viewer doesn't know $5,000 is a $60k salary. Add the person or the feeling first, e.g. 'Your $60k salary isn't a $5,000 month.' Keep $3,900 for the flip on beat 1 so the contrast is still shown.", "The $60,000 salary never appears on screen or in the voice. It only shows up in the caption, so a sound-off viewer has to guess why $5,000. Put 'on a $60k salary' in the beat 1 flip, e.g. myth: 'A $60k salary = $5,000 a month', fact: 'Only $3,900 lands'. This also makes the 'but I make $60k' send line land."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['Hook: the draft\'s top pick, "Your $60k salary isn\'t a ==$5,000== month.", makes the viewer divide 60k by 12 and is also a bit false, because $60k IS $5,000 a month on paper. Go back to the brief hook: "You budget on ==$5,000==. Your paycheck says ==$3,900==." It\'s a clean A-vs-B contrast with no math, and it matches the playbook\'s \'You budget $X... it costs $Y\' pattern. Use it as beat 1 text, line and flip.', 'Beat 1 flip: the myth says "A $60k salary = $5,000 a month", which is true on paper, so the flip contradicts itself. Write the myth as "You budget on $5,000 a month" and the fact as "You get $3,900". Drop $60k from the frame so it holds one A-vs-B pair. Keep $60k for the caption.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 18.4s

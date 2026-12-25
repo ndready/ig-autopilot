@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-31",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "A $60,000 salary is about $3,900 a month after tax",
+  "angle": "Example only: $5,000 a month on paper, about $3,900 lands after tax and payroll deductions, then carve it into bills, future you and fun.",
+  "pillar": "paycheck_math",
+  "score": 74,
+  "hook_formula": 22,
+  "hook": "Your $60k salary isn't a ==$5,000== month.",
+  "style": "breakdown",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your $60k salary isn't a ==$5,000== month.",
+      "score": 84
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your ==salary== isn't your paycheck.",
+      "score": 71
+    },
+    {
+      "formula": 13,
+      "text": "$5,000 on paper. ==$3,900== in your account.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you earn $60k, ==read this== before you budget.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to budget on the ==smaller== number.",
+      "score": 60
+    }
+  ],
+  "caption": "Budgeting on your salary is how you're broke by the 20th.\nExample: a $60,000 salary is $5,000 a month on paper, but about $3,900 lands after tax and payroll. That's about $13,200 a year you never see.\nSend this to the friend who says 'but I make $60k'.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 7,
+    "numbers": 6,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 5,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: the draft's top pick, \"Your $60k salary isn't a ==$5,000== month.\", makes the viewer divide 60k by 12 and is also a bit false, because $60k IS $5,000 a month on paper. Go back to the brief hook: \"You budget on ==$5,000==. Your paycheck says ==$3,900==.\" It's a clean A-vs-B contrast with no math, and it matches the playbook's 'You budget $X... it costs $Y' pattern. Use it as beat 1 text, line and flip.",
+      "Beat 1 flip: the myth says \"A $60k salary = $5,000 a month\", which is true on paper, so the flip contradicts itself. Write the myth as \"You budget on $5,000 a month\" and the fact as \"You get $3,900\". Drop $60k from the frame so it holds one A-vs-B pair. Keep $60k for the caption.",
+      "Beat 3 split: the text and visual show four numbers ($3,900, $2,300, $900, $700) in one frame. The playbook caps it at 2 per frame. Make the split show only the three categories with the big number $3,900 above. Or keep the amounts and cut the text to \"Give every dollar a job\" with no number. Also name items viewers own: Bills (rent, phone), Future you (savings transfer), Fun (Friday takeout).",
+      "Beat 2: \"Tax and payroll took about $1,100 here\" is fine, but the line then says $13,200 a year. Put one number on screen at a time. Text: \"$1,100 gone every month\", then let the count animate to $13,200. Add the plain stake in the voiceover: \"That's a used car you never see.\" Keep it clear this is an example, since take-home varies by state.",
+      "Beat 4 checklist: three items at the end of a 10-18 second reel is too much to read. It also doesn't loop back dryly to the hook. Cut it to one action, \"Find your last payslip. Budget on that number.\", and end with a dry line like \"The $5,000 was never invited.\" Keep the send CTA in the caption only, and keep it, since it names a friend."
+    ]
+  },
+  "scheduled_at": "2026-12-31T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 165",
+  "beats": [
+    {
+      "line": "Your $60k salary isn't a $5,000 month.",
+      "text": "Your $60k salary isn't a ==$5,000== month.",
+      "label": "the catch",
+      "visual": {
+        "type": "flip",
+        "myth": "A $60k salary = $5,000 a month",
+        "fact": "Only $3,900 lands in your account",
+        "flip_at": 1.2
+      },
+      "cta": false
+    },
+    {
+      "line": "Tax and payroll took about $1,100 here. That's $13,200 a year you never see.",
+      "text": "Tax took about ==$1,100==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$13,200",
+        "label": "a year that ==never== reaches you"
+      },
+      "cta": false
+    },
+    {
+      "line": "Carve it up: bills, future you, fun.",
+      "text": "Carve up the ==$3,900==",
+      "label": "one way",
+      "visual": {
+        "type": "split",
+        "title": "Example: ==$3,900== carved up",
+        "items": [
+          [
+            "Bills",
+            "$2,300"
+          ],
+          [
+            "Future you",
+            "$900"
+          ],
+          [
+            "Fun money",
+            "$700"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Budget on the $3,900. The $5,000 never showed up.",
+      "text": "Budget on ==$3,900==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Find your last payslip",
+          "Spot the take-home number",
+          "Budget on that, not $5,000"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Your $60k salary isn't a $5,000 month.",
+  "cover_sub": "most people budget wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.363
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-31T09:45:00-05:00",
+    "status": "queued"
+  }
+}

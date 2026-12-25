@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 5.4,
-    "pass": false,
-    "notes": [
-      "Accuracy: '18 years' depends on the card's minimum formula, and the draft never states one. A minimum of 1% plus interest, or 2-3% of the balance, gives very different timelines. The figure also comes from one analyst's example. Say the assumption on screen and in the caption, e.g. 'at 21%, minimums only, about 18 years (one example)'. Change 'The minimum is built to last' to something like 'Minimums can stretch it past a decade', so it doesn't claim a universal fact.",
-      "Stakes: 18 years is big, but the dollar cost is missing, and that is the number that stings. If you can verify it, add one line to the reveal or the last beat, such as 'About $X in interest on a $6,700 card'. Don't make up an interest figure. Run the calculation with the same stated assumptions first.",
-      "Quiz weakness: options '5, 10, 18' make 18 the obvious odd one out, and viewers will tap it without thinking. Use options that tempt a wrong answer, like '3 years, 7 years, 18 years', or let the reveal be the surprise. Also don't repeat the full question text on the reveal beat. Show the three options with the wrong ones fading out and 18 growing.",
-      "Hook: 'Minimum on $6,700?' is a thing they own, but it carries no feeling and 'Guess the years' is a bit flat. The playbook favours 'Your [named thing] ...' plus one number. Try 'Your card minimum is a timer. Guess how long.' or 'Your $6,700 card minimum has a timer.' It's shorter, takes the reader's side, and loops into the 'built to last' ending. Drop the 'Only paying...' spoken line, which repeats the hook in different words.",
-      "Visual: beat 1 has text only and no visual. Show a card statement with 'Balance $6,700' and 'Minimum due' highlighted, so a sound-off viewer sees the stakes. Beat 2 (quiz), beat 3 (reveal) and beat 4 (count) are good variety. Beat 4 repeats '18 years', so end on a rule they'll remember, like 'Minimum = the slowest exit'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "The math checks out. $6,700 x 21% / 12 = $117 interest, and a 3% minimum is $201, which leaves $84 principal. Run to payoff with a $25 floor, it comes to about 18 years and about $8,600 in interest. The $25 floor is what pushes it to 18 years, but it appears only in the caption. Put it on screen in beat 2's question: '21% APR, 3% minimum, $25 floor. How long?' so a sound-off viewer can trust the number.",
-      "Beat 1 hook 'has a timer' is a metaphor, and the viewer doesn't know what it means until beat 3. Make the feeling or the thing they own come first. Try 'Your card minimum is built to last 18 years.' or 'Paying only the minimum? Guess the years.' (the brief's hook, which names the viewer's own behaviour). If you keep 'timer', add a visible clock or countdown to beat 1 so the word has something to point at.",
-      "The quiz gives itself away. 3, 7 and 18 years makes 18 the obvious 'big scary' pick, so the reveal doesn't surprise anyone. Use the brief's 5, 10, 18, or put the answer in the middle (e.g. 8, 18, 30). A wrong guess creates the 'no way' reaction we want in the comments.",
-      "The last beat doesn't loop back to the hook. 'Minimum = the slowest exit' never mentions the timer. End on something like 'The timer starts at $201 a month. You can set the pace.' or the dry line 'Minimum payments: built to last longer than your couch.' Also, the beat 4 text is a rule, but the visual is the $8,600 count. Make the screen say 'Pay more than the minimum', the one thing the viewer can do today.",
-      "The receipt beat shows bracketed values like '[-$117]'. Check that the brackets are the renderer's highlight markup and not literal text on screen. Also trim the beat 2 voice line ('three years, seven, or eighteen?') so it fits the 10-18 second target, and add an engagement prompt that takes three words to answer, such as 'What did you guess?' in the caption."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Hook 'Your rent renewal is a quiet $900 pay cut.' makes the reader do the $75 x 12 step in their head, and the $75 is only revealed in beat 2. It does start with a thing they own (rent renewal) plus one number, which fits the playbook. Keep it, but make beat 2 land the reveal visibly. Don't add a second number to the hook.",
-      "Beat 3 versus is empty: both sides show '$75' and the labels 'let it leak' / 'pick it first' don't contrast anything. Replace it with a real A-vs-B. Left: 'Rent up $75, no plan' with note 'gone by the 20th, no idea where'. Right: '$75 moved on payday' with note 'to a savings transfer'. Or show a climbing stack of $75 x 12 filling up to $900.",
-      "The move is vague: 'Pick the $75 on payday' doesn't say what to do. Give one action a viewer can do today, such as 'Set a $75 auto-transfer for payday.' That fits the creative brief's 'one thing today' rule. It also gives the reel a real payoff instead of 'it has a plan'.",
-      "Beat 2 text '$75 a month is $900' is flat, and the voiceover repeats the whole sentence. The brief calls for a countup, so let the on-screen number climb $75, $150, $225 up to $900 while the voice says it. Shorten the line to 'Rent's up $75. Pay isn't. That's $900 a year.' Also fix the label 'a year from $75 a month' so it doesn't repeat the beat text.",
-      "The last beat 'Then the quiet pay cut has a plan' is soft and doesn't loop back to the hook. The playbook suggests a dry loop-back. Try 'Same salary. The $900 just has a job now.' Keep the on-screen text at 'Bills under 50% of pay'-style rule length, max 7 words."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Accuracy, the versus beat: \"Rent up $75, no plan = $0\" against \"$75 moved on payday = $900\" implies saving $75 cancels the rent hike. It doesn't. The $75 already goes to the landlord, so a transfer means finding $75 somewhere else. Change the right side to \"Find $75 elsewhere, move it on payday\" with the value \"$900 saved\". Change the left side to \"Rent up $75, nothing changed\" with the value \"$900 less a year\". Drop the \"$0 / gone, no idea where\" framing.",
-      "Beat 4 and the caption: \"The $900 just has a job now\" and \"give it a job\" muddle the logic. The $900 went to rent, not to a job. Rewrite beat 4 as: \"Rent took $900. Take $900 back, $75 a payday.\" It loops back to the hook's pay cut and the line is honest.",
-      "Beat 2 repeats the hook. The viewer already saw $900, so \"$75 x 12 months\" gives no new reveal. Make the turn visual: count up $75, $150, $225 ... $900 across 12 months with \"a year\" at the end. Or open on $75 in the hook and let the count land on $900 as the payoff. That also makes the countup style do real work.",
-      "Visuals: beat 1 and beat 4 are text only, and the hook has nothing to look at. Give beat 1 a visual, for example a lease renewal line reading \"Rent $1,200 -> $1,275\" next to \"Pay $2,800 -> $2,800\". Give beat 4 a small checklist or a $900 stack. As drafted, a sound-off viewer sees two walls of text around two visuals.",
-      "Caption: \"Say rent goes up $75 a month\" is the 'Say...' setup the playbook says to stop, and it hides that the example is hypothetical. Open with the felt line instead: \"A rent bump on the same salary is a pay cut with better manners.\" Then write \"Example: rent up $75 a month = $900 a year.\" Keep the send line naming the friend whose lease renews in January. Use a save CTA on the next post."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.5,
     "pass": false,
     "notes": [
@@ -3464,6 +3416,54 @@
       "Accuracy: the $0 vs $240 comparison is misleading. A cash cushion isn't free, because you've spent the $1,000 either way. Nobody leaves a card balance untouched for a year with no payments. Reframe as a one-month contrast, such as \"$1,000 bill on a 24% card: about $20 for each month you carry it.\" Drop the \"$240 a year\" claim, or say \"if you carried it all year.\" The caption's \"$0 in interest\" should say \"no interest.\"",
       "Number overload and mismatch. The reel uses $1,000, $240, $20 and $25, and the final beat's $25 doesn't connect to the $1,000 gap. Keep $1,000 and $20 a month as the main contrast. If $25 stays, make it the do-it-today action: \"Set a $25 payday transfer.\" Say plainly that it's a start toward the $1,000, not the full cushion.",
       "Beat 2's line is a broken fragment: \"If your plan starts Jan 1. A 24% card costs about $20 a month on $1,000.\" Split it so the voice reads cleanly: \"Put it on a 24% card? About $20 a month in interest.\" Beat 3 also repeats the $240 already shown in the bars, so the count visual adds nothing. Show a progress count like \"$25 of $1,000\" or a dry loop-back instead."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "No do-it-today action and no save or send CTA. Every beat has cta:false and the caption only says 'Follow for one money page a day'. Change the last beat to something like 'Check your last payslip. Budget on that number.' Add a CTA that names a person, e.g. send to 'the friend who says 'but I make $60k''.",
+      "Beat 1 has no visual, so it's just text on a screen. Show $5,000 struck through and $3,900 landing next to it (a flip or versus), so the hook is something to see and not only something to read.",
+      "Beat 2 text 'Tax took $1,100' is past tense and drops the 'every month' from the voiceover. Write 'Tax takes $1,100. Every month.' The stakes are also soft. One extra number would land harder: '$13,200 a year never reaches you' ($1,100 x 12). Use it as the single payoff number, not as an extra line of math.",
+      "The split gives 'Future you' and 'Little treats' the same $800, and bills are 59% of the total. That looks arbitrary and invites 'where did that rule come from?'. Either say 'Example split' in the visual title or change it to $2,300 / $900 / $700 so saving visibly comes first. Rename 'Little treats' to something owned, like 'Friday takeout'.",
+      "Caption repeats the hook word for word and carries a stuck-on 'Example only' disclaimer, which the playbook says to drop. Cut it to one plain line: 'Rough guide: tax varies by state, so check your own payslip.' Then add the one action. The angle itself (gross vs net) is a common money tip. Make it feel more like the reader's own life, e.g. 'The rent you can afford is based on money you never see.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Hook: 'You budget on $5,000. Your paycheck says $3,900.' is a clean A-vs-B contrast, but it has no feeling and the viewer doesn't know $5,000 is a $60k salary. Add the person or the feeling first, e.g. 'Your $60k salary isn't a $5,000 month.' Keep $3,900 for the flip on beat 1 so the contrast is still shown.",
+      "The $60,000 salary never appears on screen or in the voice. It only shows up in the caption, so a sound-off viewer has to guess why $5,000. Put 'on a $60k salary' in the beat 1 flip, e.g. myth: 'A $60k salary = $5,000 a month', fact: 'Only $3,900 lands'. This also makes the 'but I make $60k' send line land.",
+      "Beat 3: 'Friday takeout $700' is about $160 a week, which reads as unrealistic and makes the example feel fake. Relabel it 'Fun money $700', or use a named item at a believable amount. Keep the three amounts adding to $3,900, which they do now. Show 'Example' in the title and not only in the label.",
+      "Beat 2 states 'Tax takes $1,100. Every month.' as a flat fact, but tax varies by state. Say 'Tax and payroll took about $1,100 in this example.' The voice line also stacks $1,100, $13,200 and 'a year' in two sentences. Trim it to 'That's $13,200 a year you never see.' and let the on-screen count carry the rest.",
+      "Caption: the opener 'The rent you can afford is based on money you never see.' is vague and drifts into rent, a second idea. Use a feeling opener such as 'Budgeting on your salary is how you're broke by the 20th.' Cut the stuck-on 'Rough guide: tax varies by state...' disclaimer (the playbook says stop these) and fold 'about' and 'example' into the one example line. End the last beat with a dry loop-back to the hook, e.g. 'Budget on the $3,900. The $5,000 never showed up.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Hook: the draft's top pick, \"Your $60k salary isn't a ==$5,000== month.\", makes the viewer divide 60k by 12 and is also a bit false, because $60k IS $5,000 a month on paper. Go back to the brief hook: \"You budget on ==$5,000==. Your paycheck says ==$3,900==.\" It's a clean A-vs-B contrast with no math, and it matches the playbook's 'You budget $X... it costs $Y' pattern. Use it as beat 1 text, line and flip.",
+      "Beat 1 flip: the myth says \"A $60k salary = $5,000 a month\", which is true on paper, so the flip contradicts itself. Write the myth as \"You budget on $5,000 a month\" and the fact as \"You get $3,900\". Drop $60k from the frame so it holds one A-vs-B pair. Keep $60k for the caption.",
+      "Beat 3 split: the text and visual show four numbers ($3,900, $2,300, $900, $700) in one frame. The playbook caps it at 2 per frame. Make the split show only the three categories with the big number $3,900 above. Or keep the amounts and cut the text to \"Give every dollar a job\" with no number. Also name items viewers own: Bills (rent, phone), Future you (savings transfer), Fun (Friday takeout).",
+      "Beat 2: \"Tax and payroll took about $1,100 here\" is fine, but the line then says $13,200 a year. Put one number on screen at a time. Text: \"$1,100 gone every month\", then let the count animate to $13,200. Add the plain stake in the voiceover: \"That's a used car you never see.\" Keep it clear this is an example, since take-home varies by state.",
+      "Beat 4 checklist: three items at the end of a 10-18 second reel is too much to read. It also doesn't loop back dryly to the hook. Cut it to one action, \"Find your last payslip. Budget on that number.\", and end with a dry line like \"The $5,000 was never invited.\" Keep the send CTA in the caption only, and keep it, since it names a friend."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Beat 3 split puts three dollar amounts on screen ($2,300, $900, $700). The playbook caps frames at 2 numbers. Show only 'Future you $900' and 'Fun $700' with the rest as 'Bills', or use a bar split by share. Shorten 'Future you (savings transfer)' to 'Future you'.",
+      "Beat 4 ('Budget on your payslip') has no visual, so the closing frame is plain text. Give it one: a payslip card with 'Net pay' circled, or a checklist 'Find payslip / Use the net number / Set the transfer'. That also makes the do-it-today action visible.",
+      "Beat 2 voice says 'Tax took $1,100... A used car, gone.' This clashes with the caption's 'tax and payroll'. It also overclaims: taxes aren't all 'gone', and a $13,200 'used car' is a loose comparison. Write 'Tax and payroll took $1,100. That's $13,200 a year.' Drop 'gone', or say 'a decent used car' only if you keep it. Put 'in this example' on screen once, not as a stuck-on disclaimer.",
+      "The hook is clear but starts with a number contrast, not a feeling or a named person. Try a feeling-first alternative: 'Why you're broke on a $60k salary.' Or keep the A-vs-B hook and add 'paycheck' as the named scene. The flip in beat 1 repeats the hook text exactly, so the viewer sees the same line twice. Use the flip to add something new, like 'Salary' versus 'Paycheck'.",
+      "Gross vs net is the most common money explainer, so the angle needs a bolder stance. Add a take people can argue with: 'Your raise talk should start from take-home.' Add a save-worthy rule on the final beat, such as 'Rule: budget on the number that lands.' The caption's send line is good and names the friend, so keep it."
     ]
   }
 ]
