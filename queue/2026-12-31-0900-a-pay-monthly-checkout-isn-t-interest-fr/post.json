@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-31",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "A 'pay monthly' checkout isn't interest-free like pay-in-4",
+  "angle": "Guess the number: $1,000 left untouched for a year on a 35.99% APR plan is about $360 in interest (simple math, some plans only).",
+  "pillar": "debt_basics",
+  "score": 70,
+  "hook_formula": 13,
+  "hook": "You budget $1,000 for your couch. Pay monthly: ==$1,200==.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "You budget $1,000 for your couch. Pay monthly: ==$1,200==.",
+      "score": 82
+    },
+    {
+      "formula": 17,
+      "text": "Pay in 4 vs pay monthly: the ==$200== gap.",
+      "score": 74
+    },
+    {
+      "formula": 12,
+      "text": "\"It's basically pay-in-4.\" It ==costs $200== more.",
+      "score": 73
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ask the ==APR== before you tap.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you tap 'pay monthly', check the ==APR== first.",
+      "score": 66
+    }
+  ],
+  "caption": "You budget $1,000 for your couch. Pay monthly, it costs $1,200.\nOn a 35.99% APR plan, 12 equal payments add about $200 (an example, plans vary). The same APR on a $3,000 laptop is about $615. Pay-in-4 usually has no interest.\nSend this to the friend who says it's basically pay-in-4.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.1,
+    "hook_words": 9,
+    "numbers": 8,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: I checked the math. $1,000 over 12 equal payments at 35.99% APR comes to about $205 in interest, and 19.99% is about $110, so the quiz answer and the $615 laptop figure hold. But beat 1 says 'Pay monthly: $1,200' as if every plan costs that, and the caveat only appears in the caption. Change the beat 1 text to 'Pay monthly at 35.99%: ==$1,200==' or add a small on-screen 'example plan' tag. Never imply all monthly plans cost this.",
+      "Beat 3: the line 'Pay-in-4 rarely does' clashes with the note 'Pay-in-4 usually charges none'. Use the same wording in both, for example 'Pay-in-4 usually charges $0', so the contrast is clean and the claim stays safe.",
+      "Beat 4 is crowded. 'That's $200 for a couch. A $3,000 laptop? $615. Check the APR before you tap.' carries three numbers and two ideas, and the on-screen text is only a stat, not the rule to remember. Cut the line to 'Same APR, $3,000 laptop: $615 extra. Ask the APR before you tap.' and set the screen text to the rule: 'Ask the APR first.'",
+      "The quiz is too easy. Options 9.99 / 19.99 / 35.99 let viewers pick the biggest number without thinking, so the reveal has no tension. Add a beat-2 line about a feeling, such as 'Most people guess 10%', or use closer options (24.99%, 29.99%, 35.99%) so people actually argue with it. Only say 'most people guess' if you can back it up, so make it a prompt like 'Guess before you swipe'.",
+      "Add a dry loop-back to the hook at the end, for example 'Your couch just got a second price tag.' The caption's send CTA names the friend well. Keep the in-reel CTA to one action (ask the APR) so it doesn't compete with the send line. Stakes are modest at $200, so lead with the $615 laptop in the caption if you want a bigger number."
+    ]
+  },
+  "scheduled_at": "2026-12-31T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 166",
+  "beats": [
+    {
+      "line": "You budget $1,000 for your couch. Pay monthly, it costs $1,200.",
+      "text": "You budget $1,000 for your couch. Pay monthly: ==$1,200==.",
+      "label": "checkout",
+      "cta": false
+    },
+    {
+      "line": "Which APR adds the extra $200?",
+      "text": "Which ==APR== adds $200?",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Which APR adds $200 over 12 payments?",
+        "options": [
+          "9.99%",
+          "19.99%",
+          "35.99%"
+        ],
+        "answer": "35.99%"
+      },
+      "cta": false
+    },
+    {
+      "line": "It's 35.99%. Pay-in-4 rarely does.",
+      "text": "It's ==35.99%==",
+      "label": "the answer",
+      "visual": {
+        "type": "reveal",
+        "question": "Which APR adds $200 over 12 payments?",
+        "options": [
+          "9.99%",
+          "19.99%",
+          "35.99%"
+        ],
+        "answer": "35.99%",
+        "note": "Pay-in-4 usually charges none"
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $200 for a couch. A $3,000 laptop? $615. Check the APR before you tap.",
+      "text": "$3,000 laptop: ==$615== extra",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$615",
+        "label": "extra on a ==$3,000== laptop"
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "You budget $1,000 for your couch. Pay monthly: ==$1,200==.",
+  "cover_sub": "most people guess wrong",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.749
+  }
+}

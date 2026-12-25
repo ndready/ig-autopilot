@@ -32,3 +32,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.4s
+[autopilot] generate: 2026-12-31-0745-a-60-000-salary-is-about-3-900-a-month-a (reel, editor 6.8, hook #22 score 84, grade 1.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5 (best 5) -> rewrite: ["Accuracy: the $360 only holds if you never pay anything down, but a 'pay monthly' plan is installments. $1,000 at 35.99% APR paid in 12 equal payments costs about $200 in interest (roughly $100 a month, $1,205 total). Either switch the example to that ('$1,000 couch, 12 payments, about $200 extra') or say plainly that $360 is for a balance nobody touches. As written, 'Just for letting it sit' misdescribes the product.", "Hook: 'Nobody tells you pay-monthly isn't ==interest-free==.' is a jargon claim with one highlighted abstract word, the pattern the playbook says to stop. Name a scene and one number instead: 'That $1,000 couch on pay-monthly? It costs $1,200.' (use the amortized figure). It should read in one second with no math."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Beat 1 versus card: 'Pay in 4 $0' sits against 'Pay monthly 35.99%', which compares a dollar amount with a rate. With $1,000 and $1,200 in the hook text, that is 4 numbers in one beat (playbook max is 2). Show only the contrast. Left: 'Pay in 4 / $1,000 total'. Right: 'Pay monthly / $1,200 total'. Move 35.99% to the quiz beat.", "Beat 2 quiz: the question stacks '$1,000, 12 payments, 35.99% APR' and then three options. The tired thumb has to do math. Cut the on-screen question to 'Guess the extra cost' and show '$1,000 couch' and '35.99% APR' as two small labels. The options $150, $200 and $360 are fine, but $360 is a trap that the video never explains. Either drop it or add a beat-3 note: '$360 is if you pay nothing for a year'. Otherwise viewers who know the 'untouched balance' math will argue."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.4) -> rewrite: ['Hook: "Nobody tells you pay-monthly isn\'t ==interest-free==." is the stale \'secret\' opener, and it puts the highlight on one abstract word (the playbook says stop that). Use your own #2, restyled to the playbook\'s best pattern: "You budget $1,000 for your couch. Pay monthly, it costs $1,200." It names a thing they own, shows a contrast, and has two numbers at most.', "Numbers: the draft carries $1,000, 35.99% and $200 across beats 1-2, which is over the 'max 2 numbers per frame' rule. Move 35.99% APR to the caption or a small tag. Keep the on-screen contrast to $1,000 vs $1,200."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 19.7s
