@@ -1,141 +1,18 @@
 [autopilot] llm[daily-scan] ok
-[autopilot] keeper: daily scan +9 ideas
+[autopilot] keeper: daily scan +8 ideas
 [autopilot] llm[rescore] ok
 [autopilot] keeper: rescored 80 ideas
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Accuracy: the hook says 'Half your paycheck goes to rent' but the example uses 55%, and the brief's own pitch is '55% vs 30%'. Make the hook match, e.g. 'Rent eats over half your pay? That's not you failing.' Then use 55% in beat 2 so the numbers line up from the hook to the caption.", "Accuracy/advice: the '30%' benchmark is shown as the target with no framing, so it reads like a rule you're failing. The brief's habit is 'know your rent share as one number', but the caption never says how to find it. Add the formula, 'Rent / take-home = your share', and drop the implied 30% standard, or label it as a common rule of thumb. Don't present it as advice."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ['Hook: "Rent over half your pay? That\'s not you failing." is the \'you\'re not bad with money\' pattern the playbook says to stop. It was 5 of 14 reel hooks and none passed 4 views. It also highlights one abstract word (==Rent==). Use a named-thing hook instead: "You budget $1,350 for living. Rent took the rest." Or "Rent takes $1,650 of your $3,000. Then you blame yourself." That is a scene with one or two numbers and no abstract highlight.', "Beats 1 and 4 are text only. Only beats 2 and 3 have visuals, which breaks the rule that every beat needs something to see. Give beat 1 a split paycheck: a $3,000 bar with a $1,650 'Rent' chunk. Give beat 4 a checklist or a receipt: 'Rent $1,650 / take-home $3,000 = 55%'. A sound-off viewer should not be reading plain text."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ["Beat 1 hook, 'Rent takes $1,650 of your $3,000. Then you blame yourself.': it's 11 words, and the reader has to work out that $1,650 of $3,000 is over half. Lead with the feeling and drop the numbers: 'Rent takes over half your check. You blame yourself.' (9 words, no math). The $1,650 can go on the split visual in the same beat.", "Beat 2 on-screen text, 'Same pay, different month', is vague and wastes the frame. The versus visual already carries two numbers plus labels. Change the text to the actual contrast, such as '==$750== a month back'. Keep the rent shares (55% and 30%) in the labels so the reader sees why the gap exists."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[0;93m2026-12-24 05:07:07.020249145 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] voice: 4 lines, 18.0s
-[autopilot] generate: 2026-12-28-1200-if-rent-eats-over-half-your-paycheck-you-r2 (reel, editor 7.2, hook #14 score 86, grade 0.5, gate pass)
-[autopilot] keeper: replaced 2026-12-28-1200-a-fancier-budgeting-app-won-t-fix-payday-r1 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-28-1200-if-rent-eats-over-half-your-paycheck-you-r2
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Accuracy: the brief says a raise under 3.7% is a pay cut, but beat 2 says 'A 3% raise falls short' and the flip says 'Any raise means you're ahead'. Math checks out ($90 vs $111 = $21 a month). The real catch is that 3.7% is one national figure for the 12 months ending September. Your own costs may differ. Add one plain line, e.g. 'Based on 3.7% price growth', so the claim isn't absolute. Keep it short, not a stuck-on disclaimer.", "Hook: 'Your raise doesn't feel like a raise. It isn't.' is feeling-first, which is good. But 'It isn't.' is vague and sounds a bit like the 'You're not bad with money' pattern the playbook says to stop. Sharper and fully math-free: 'That raise didn't make you richer. Prices ate it.' or the brief's own 'If your raise was under 3.7%, you took a pay cut.' It's a clear contradiction and names a scene the viewer lives."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Accuracy: the brief says a raise under 3.7% is a pay cut, but beat 2 says 'A 3% raise falls short' and the flip says 'Any raise means you're ahead'. Math checks out ($90 vs $111 = $21 a month). The real catch is that 3.7% is one national figure for the 12 months ending September. Your own costs may differ. Add one plain line, e.g. 'Based on 3.7% price growth', so the claim isn't absolute. Keep it short, not a stuck-on disclaimer.", "Hook: 'Your raise doesn't feel like a raise. It isn't.' is feeling-first, which is good. But 'It isn't.' is vague and sounds a bit like the 'You're not bad with money' pattern the playbook says to stop. Sharper and fully math-free: 'That raise didn't make you richer. Prices ate it.' or the brief's own 'If your raise was under 3.7%, you took a pay cut.' It's a clear contradiction and names a scene the viewer lives."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.1 (best 6.2) -> rewrite: ["Accuracy: the main number is wrong for the claim. $1,332 a year is what 3.7% price growth adds to a $3,000 life (3,000 x 0.037 x 12). Your raise is not zero. A 3% raise adds $90 a month, so the real gap is $21 a month, or $252 a year. Beat 2 ('Same life, $1,332 more') sits right after a versus of +3% and 3.7%, so viewers will read $1,332 as the size of the pay cut. Fix: either show the math honestly ('$111 more in costs, $90 more in pay, $21 short a month') or use a zero-raise example ('No raise? Same life costs $1,332 more').", "Stakes: once corrected, the gap is $252 a year, which is much less dramatic than $1,332. Don't hide that by keeping the big number. Choose one clear number and say it plainly: 'A 3% raise still leaves you $252 a year behind.' Or reframe the stakes as a pattern: 'Three years of 3% raises on 3.7% prices and you're about $750 behind.' Check that figure before using it, and don't present it as a prediction."]
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Usefulness: no do-it-today action. The playbook says to end with one. Add it to the last beat and the caption, e.g. 'Set a $25 transfer on payday' or 'Name one account January.' The 'follow' line alone is not an action.", "Accuracy: 'January's $1,000 bill' implies a bill arrives on its own. A deductible only costs you when you use care, and not every plan resets in January. Reword the hook to something like 'Your deductible resets in January. December doesn't care.' Or add the caveat once: 'if your plan year starts in January.'"]
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 16.1s
-[autopilot] generate: 2026-12-28-1830-if-your-raise-was-under-3-7-you-took-a-p-r2 (reel, editor 6.2, hook #22 score 84, grade -1.1, gate pass)
-[autopilot] keeper: replaced 2026-12-28-1830-pick-two-takeout-target-run-concert-or-3-r1 (editor 5.9 < 6.0) -> 2026-12-28-1830-if-your-raise-was-under-3-7-you-took-a-p-r2
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Hook: "December doesn\'t care." is muddled. It\'s unclear whether December is the expensive month or the month that ignores the bill. The brief\'s "January\'s $1,000 bill doesn\'t care December was expensive" names the feeling more clearly. Or use the playbook\'s named-thing pattern: "You saved for Christmas. Nobody saved for your deductible." That has a feeling and one number or none.', 'Accuracy: "Your $1,000 deductible resets in January" is stated as fact in the hook, caption and beat 1, but many plans reset on other dates. Only the receipt hedges it ("if Jan 1"). Change the hook to "If your plan resets in January, a $1,000 deductible starts over." Also fix the receipt: "Deductible used so far: $0" and "You pay first [-$1,000]" imply a guaranteed $1,000 bill. Use "Most you\'d pay before coverage kicks in: $1,000" and drop the bracket formatting.']
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["The versus beat compares the wrong things. '$600 one January card bill' against '$50 a Friday' sets a lump sum next to a slice of the same $600, so it reads as if paying first costs less. Show the actual math instead: '$600 ÷ 12 weeks = $50 a Friday', with a second line 'Same $600. No January bill.' That also meets the brief's worked-calculation gate with real numbers on screen.", "'Book the trip. Pay it first.' is ambiguous. Does the viewer book now and pay in 12 weeks, or save for 12 weeks and then book? Make it one clear order. Either use 'Pay for the trip before you book it' in beat 1, or make the checklist's last item 'Book it when the 12 Fridays are done'. Right now the checklist says to divide by 12 weeks but never says when to book."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["The brief angle was 'permission to book the trip', but the draft drops it and turns into 'don't book until week 12'. The flip card 'Pay now, book in March' also clashes with the group chat, which usually has a booking deadline. Add a permission line in beat 2 or 3, e.g. 'You can go. Just pay for it first.' Then make the flip 'Book now, pay in January' vs 'Pay as you go, book with cash'.", "Beat 3 and the checklist say 'Book it after week 12'. That ignores prices rising or the trip selling out. Add the one caveat that matters, in plain words: 'If the group books sooner, put the first $50 in tonight and ask for the deadline.' Or change the last item to 'Book when the group needs a yes'."]
+[autopilot] generate: editor 5.7 (best 6.1) -> rewrite: ['Hook: "January\'s $1,000 bill doesn\'t care December was expensive." A deductible isn\'t a bill that arrives, so a tired viewer has to decode it. Name a scene they own instead, e.g. "Your insurance resets in January. Your December already spent the cushion." Keep $1,000 as the only number.', 'Accuracy: "Most you\'d pay before coverage kicks in: $1,000" is loose, because copays and preventive care often skip the deductible. Change it to "Your deductible: $1,000". Make the reset an explicit condition in the voiceover too: "If your plan year starts Jan 1." Right now the hedge is only in the receipt.']
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.8 (best 6.7) -> rewrite: ["Accuracy and clarity: the plan contradicts itself. Beat 2 says 'Pay as you go, trip day: $0 owed', but $50 a Friday over 12 weeks only works if the trip is 12 weeks away. Beat 4 then says 'Group books sooner? Put in $50 tonight. Pay first, owe $0.' Putting in $50 tonight doesn't leave you owing $0 on a $600 trip. Fix: pick one timeline and state it, e.g. 'Trip is in March. Book it, then pay $50 every Friday until it's covered.' Or: 'Trip's 12 weeks out? Save $50 a Friday and book with cash.' Cut the 'group books sooner' branch, or give it its own line.", "Hook: 'Pay it first' is vague, and 'allowed' alone doesn't create a scene. The playbook says to stop opening with 'You're...' lines and to try 'You budget $X for your [named thing]. It costs $Y.' Try: 'The group chat trip costs $600. January shouldn't pay.' Or keep the permission angle with a scene: 'Book the trip. Just don't put it on your card.' The second version has no math and is understood in one second."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 13.2s
-[autopilot] generate: 2026-12-29-2045-prepay-the-trip-600-over-12-weeks-is-50-r1 (reel, editor 6.7, hook #2 score 84, grade 2.3, gate pass)
-[autopilot] keeper: replaced 2026-12-29-2045-prepay-the-trip-600-over-12-weeks-is-50 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-29-2045-prepay-the-trip-600-over-12-weeks-is-50-r1
-[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking', 'text'], 3079 chars), retrying with 32000
-[autopilot] llm[plan] ok
-[autopilot] plan: 6 posts, 3 accounts to engage
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: 'You may get 27 paychecks' only holds for some every-other-Friday schedules, and the draft never says which. In 2027 Jan 1 and Dec 31 are both Fridays. So a biweekly Friday schedule gets 27 only if the first 2027 payday is Jan 1. Add that to beat 3: 'Is your first 2027 payday Jan 1? Then you get 27.' Don't leave it at a vague 'ask payroll'.", "Clarity: the reader never learns that 26 is normal, so '27' has no contrast. Make beat 2 a versus visual ('26 usual' vs '27 this year') before the $1,000. The reader should see the extra check without doing any math."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Accuracy: the claim hangs on 'first payday is Jan 1', but Jan 1 is a bank holiday. Many employers pay the Thursday before (Dec 31, 2026), which counts as a 2026 check and removes the 27th. Fix the line 'Is your first 2027 payday Jan 1? Then 27.' to something like 'If your 2027 pay dates start Jan 1 and payroll doesn't move them, that's 27.' Make the payroll check the first step, not a footnote.", "Timing: this posts Dec 30, and the check would land in about 2 days. 'Before it lands' and 'Ask payroll' are almost too late to act on. Reframe the action as 'Today: message payroll, and set the transfer for whatever date they confirm'. Drop the hard 'Auto-transfer that Friday' step, since the date may shift."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.9 (best 6.3) -> rewrite: ["Accuracy, the main problem: 'Salaried, and payroll keeps Jan 1 payday? That's 27.' and 'Hourly just gets one more week' get it backwards. Most salaried employers split the annual salary across all 27 checks, so each check is smaller and no extra money arrives. Hourly workers are the ones who usually get a real extra check. Rewrite beat 2 as 'Hourly? That's one extra check. Salaried? Ask if they split your pay 26 or 27 ways.' Make the same fix in the caption.", "The $1,000 extra check is stated as fact in the receipt and the caption. Nothing says it's an example. Add 'Say it's $1,000' or 'Example:' to the receipt title. Also mention that the 27th payday depends on the schedule: Jan 1 is a holiday, so some payrolls pay on Dec 31, 2026 and the year stays at 26."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 16.9s
-[autopilot] generate: 2026-12-30-0745-some-biweekly-schedules-get-a-27th-paych (reel, editor 6.3, hook #10 score 80, grade 1.6, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ['The math is correct: $450+$140+$120+$70=$780, $780x12=$9,360, $450x12=$5,400, and the extras add up to $330. No fixes needed there.', "Beat 3, 'That's $9,360 a year, not $5,400.' adds a third number the viewer never saw built. Nothing on screen shows $450x12. Either cut '$5,400' and let the beat be '$9,360 a year. For a car you budgeted $450 for.' or show '$450 x 12 = $5,400' as a quick versus. As is, the viewer has to do math."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["The math checks out: 450+140+120+70 = 780, 780x12 = 9,360, and 140+120+70 = 330. The one wording problem is beat 3's visual label, '$9,360 a year, from a $450 payment'. It implies the payment alone produces $9,360. Change it to 'a year, for a $450 payment' or 'a year. Not $5,400.' The second version gives a clean A-vs-B and keeps it to two numbers.", "Beat 2 text '$330 a month nobody budgets' adds a third number on top of a receipt that already shows five. The playbook says at most 2 numbers per frame, and the voice says $780 while the screen says $330. Make the on-screen text '==3 bills== nobody budgets' or 'The part you forgot'. Let the receipt carry the numbers, and let the highlighted $780 total be the payoff."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.9) -> rewrite: ["Hook: 'Your $450 car payment is really more like $780.' Use the brief's version instead: 'You budget $450 for your car. It costs $780.' It has a stronger 'you budget X, it costs Y' contrast, matches the pattern the playbook says to test, and drops the soft 'really more like'. Keep the $450 highlight.", "Accuracy: the caption says 'The payment's the cheap part.' That's wrong, because $450 is the biggest line on the receipt ($450 of $780). Cut it. Write 'The payment's just the part you see.' Drop the 'Contrarian Flip' hook option too, since it has the same flaw."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 18.0s
-[autopilot] generate: 2026-12-30-0900-your-car-costs-more-than-the-payment (reel, editor 6.9, hook #The Receipt score 90, grade 1.4, gate pass)
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The numbers are right ($200x52=$10,400, /12=$867, table rows check out), but $800 means two things. In slide 3 it's the 4-week monthly budget, and in slide 4 it's the yearly gap ($10,400 minus $9,600). Change slide 4 to a different framing, e.g. big number '$800' label 'a year your budget never counts', body 'That's 4 missing weeks: $9,600 vs $10,400.' Or drop slide 4 and use that space for the real monthly gap, which is $67.", "The cover promises to explain 'Broke by the 20th?', but a $67 monthly miscount doesn't explain running out by the 20th. That's an overclaim. Soften slide 2 to something like 'A budget built on 4 weeks runs short by about $67 every month, and it adds up.' Or reframe the hook as 'Your budget skips 4 weeks a year.' Don't say the miscount is why they're broke."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.1 (best 6.5) -> rewrite: ['Cover hook "Your budget skips ==4== weeks a year." is a claim, not a feeling. A tired thumb has to work out what it means. The brief\'s real payoff is "broke by the 20th", and the draft never uses it. Try "Why you\'re broke by the 20th. It\'s not the lattes." Or keep the weeks idea and make it a scene: "Your $200 week is secretly an $867 month." Don\'t highlight a bare "4"; the playbook says abstract highlighted words don\'t hold.', 'Accuracy: slide 3 says "4.3 weeks times $200" = $867, but 4.3 x 200 = $860. The cover sub says "about 4.3 weeks", so the same mismatch is there. Write "4.33 weeks" on the versus note, or "52 weeks ÷ 12 x $200". Then the $867 follows from what\'s on screen.']
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] generate: editor 6.1 (best 6.5) -> rewrite: ['Cover hook "Your budget skips ==4== weeks a year." is a claim, not a feeling. A tired thumb has to work out what it means. The brief\'s real payoff is "broke by the 20th", and the draft never uses it. Try "Why you\'re broke by the 20th. It\'s not the lattes." Or keep the weeks idea and make it a scene: "Your $200 week is secretly an $867 month." Don\'t highlight a bare "4"; the playbook says abstract highlighted words don\'t hold.', 'Accuracy: slide 3 says "4.3 weeks times $200" = $867, but 4.3 x 200 = $860. The cover sub says "about 4.3 weeks", so the same mismatch is there. Write "4.33 weeks" on the versus note, or "52 weeks ÷ 12 x $200". Then the $867 follows from what\'s on screen.']
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: 2026-12-30-1000-a-month-has-4-3-weeks-so-a-200-week-is-a (carousel, editor 6.7, hook #22 score 88, grade 3.0, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.3 (best 5.3) -> rewrite: ['Hook: "Every January your deductible starts over at $1,000." is a fact, not a feeling, and "deductible" is jargon for a tired thumb. The playbook says feeling or named scene first. Try the myth flip already in your bank: "Cutting lattes won\'t fix January. A $1,000 cushion will." Or open on the scene: "January\'s doctor bill hits before your paycheck does."', 'Accuracy: "Every January your deductible starts over" is only true for calendar-year plans. Many plans reset on a different month. Write "On most plans, your deductible resets in January." Also say in the caption that $240 assumes the full $1,000 sits on the card for a year with no payments. Otherwise "about $240" reads as a promise. The $20 a month figure itself is right ($1,000 x 24% / 12).']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Beat 2, the versus visual: 'cushion $0' reads as 'you have no cushion', which is the opposite of the point. Change the left side to value '$0 interest' with note 'paid from savings'. Change the right side to '$240 interest' with note '24% card, a year, no payments'. Put the label word in the label and keep one dollar figure per side.", "Beat 2 spoken line: 'On most plans, a $1,000 deductible resets in January. Cushion: $0 extra. 24% card: $240.' This packs 4 numbers into one breath. Split the idea: say 'Pay it from savings and it costs nothing extra.' Then, on the next beat, say 'Put it on a 24% card for a year and that's $240.' Keep one number per spoken line."]
-[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking', 'text'], 761 chars), retrying with 16000
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Accuracy: 'Move $25 every payday' doesn't reach $1,000 for this audience. They're paid monthly, so $25 x 12 = $300 by next January. Either change the action to 'Set a $100 transfer on payday' (about $1,200 in a year), or say 'start the cushion with $25 on payday' and drop the implied promise that it covers the deductible.", "Accuracy: '$240 a year, no payments' is simple interest. Compounded monthly at 24% on $1,000 it's about $268, and real cards require minimum payments. Either say 'about $240 in interest if you carry it a year' or label it 'roughly'. Keep the $20-a-month and $240 figures identical in beats, bars and caption."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 16.2s
-[autopilot] generate: 2026-12-30-1200-your-deductible-starts-over-every-januar (reel, editor 5.9, hook #19 score 84, grade 2.9, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.4 (best 5.4) -> rewrite: ["Math check: 29% minus 19% is 10 points, so $10 a year per $100 is correct as a rough figure. But the viewer never sees the $2,000 card or which card is 29%. Beat 2 says 'The 29% card costs more' before anyone knows which card that is. Show the two cards as a receipt or versus first: '$300 at 19%' and '$2,000 at 29%'.", "Stakes are too weak. 'About $10 per $100' makes the viewer do math and never gives one felt number. Apply it to the example: moving the $300 payment to the 29% card saves about $30 a year. Say it once ('Big card first saves about $30 a year. On $300.') and let the 'small card first' win outweigh it."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Accuracy: the $30 only works if the extra money is $300, and the draft never says so. 10 points of rate gap x $300 = $30 a year. Say it in the line: 'Put an extra $300 on the 29% card and you save about $30 a year.' As written, 'On $300' reads like the small card's balance is what saves the money.", "Beat 2 on-screen text 'Gap: about $30 a year' has no context. Change it to '$300 extra = $30 a year' or use the angle's rule, 'about $10 per $100 a year.' That second form is the one number people can reuse, and it makes a good save line."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ['Accuracy, beat 2: "An extra $300 on the 29% card saves about $30 a year" is wrong. $300 at 29% saves about $87 a year. The same $300 on the 19% card saves about $57. The $30 is the gap between the two. Rewrite the line as "Big card first beats it by about $30 a year" and change the on-screen flip fact to "Order gap: ==$30== a year". Make the caption say the same.', 'Accuracy, beat 3 versus: "small card first: $0" is false, because that order still saves about $57 a year. Change it to "small card first: ==$57== saved, card gone in month 1" against "big card first: ==$87== saved". Both sides then show real numbers, and the $30 gap is easy to see.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 14.1s
-[autopilot] generate: 2026-12-30-1830-paying-the-small-card-first-is-allowed-s (reel, editor 6, hook #20 score 78, grade -0.5, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 4 'Count the drive first' is a generic closer with no do-it-today action and no loop-back to the hook. Write 'Before you sign, price the drive. Do the math on one Sunday.' Or use a dry loop-back like 'Cheaper rent. Same money. Longer day.'", "Beat 1 and beat 4 have no visual. Beat 1 is text only, and the versus at beat 2 repeats the same $250 vs $238. Move the versus to beat 1 (rent saved $250 | commute $238) and make beat 2 show the drive cost, like a receipt: 'Gas $35, parking $12, tolls $8 = $55 a week'. That gives you a receipt, versus and count, so the visuals vary. Make beat 4 a checklist or a rule card ('Rent saved minus commute cost = what you really saved')."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Stakes are thin. 'You keep about $12' is a trivial monthly number. Put the yearly gap in the twist beat: 'You keep $144 a year and lose 260 hours.' ($12 x 12 = $144, 5 hrs x 52 = 260). Keep $12 as the small print so the number is felt, not just shown.", "'five hours a week' is invented, and the brief only says 'hours lost'. Label it as an assumption on screen ('say 5 hours a week, 30 min each way') or make it a round example like '1 hour a day'. Don't present it as a fact. Also fix the clumsy label 'about kept a month. Example: ==5 hours== a week driving'. Use 'kept a month' and put the hours on their own line."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.7) -> rewrite: ["Hook: 'Cheaper rent saved $250. The commute took $238.' opens on numbers, and the reader has to do the subtraction to feel anything. The playbook says feeling or a named scene first. Try 'You moved for cheaper rent. The commute ate it.' Put $250 vs $238 on screen as the versus, and keep it out of the spoken line if you can.", "Stakes: the payoff number is $144 a year, which is small, and it is shown beside 260 hours, which is the real gut punch. Lead beat 3 with the hours: 'You gained $12 a month. You lost 260 hours.' Cut the '$12 a month' sub-note so that beat has two numbers, not three."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 14.0s
-[autopilot] generate: 2026-12-30-2045-cheaper-rent-vs-the-commute-that-eats-it (reel, editor 6.9, hook #22 score 84, grade 0.9, gate pass)
-[autopilot] llm[threads] ok
-[autopilot] llm[editor-threads] ok
-[autopilot] editor: threads reviewed 12, rewrote 12
-[autopilot] threads: 12 posts queued
-[autopilot] keeper: {"at": "2026-12-24T00:03:12.434000-05:00", "fresh_ideas": 149, "filled_ig": 6, "filled_threads": 12, "replaced": [{"post": "2026-12-28-1200-a-fancier-budgeting-app-won-t-fix-payday-r1", "why": "gate: Include at least one worked calculation with real example numbers (2+ numbers).", "new": "2026-12-28-1200-if-rent-eats-over-half-your-paycheck-you-r2"}, {"post": "2026-12-28-1830-pick-two-takeout-target-run-concert-or-3-r1", "why": "editor 5.9 < 6.0", "new": "2026-12-28-1830-if-your-raise-was-under-3-7-you-took-a-p-r2"}, {"post": "2026-12-29-2045-prepay-the-trip-600-over-12-weeks-is-50", "why": "g
+[0;93m2026-12-25 05:10:57.668527912 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 3 lines, 17.8s

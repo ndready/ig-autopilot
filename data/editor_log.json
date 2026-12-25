@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Cover: \"You weren't careless in 2026. You had a leak.\" is a feeling-first opener, but it's a cousin of \"You're not bad with money,\" which the playbook says to use at most once this week. It also has no number, and \"leak\" is abstract on a cold read. Try \"Your 2026 had a ==$2,400== leak. No judgment.\" That's the brief's hook, it names a thing they own, and it needs no math.",
-      "Slides 7 and 9 repeat the same $25 x 12 = $300 payoff, and slide 6 already sets it up. That's three slides on one number. Cut slide 9, or turn it into a different visual such as a before/after, and keep the math only on slide 7. The carousel will feel tighter, and the checklist becomes the single save slide.",
-      "Logic gap: slides 3-4 say $2,400 leaked, then slide 6 says \"one small win\" is $300, and that $300 isn't connected to the leak. Add one line linking them, for example on slide 5: \"Plug just $25 a month of it. Move it to savings on payday.\" Then the $25 reads as a piece of the leak, not a random new number. The \"fix everything vs one small win\" versus is a good dry-humour moment, so keep the \"new personality by Friday\" line.",
-      "Talkability: nothing invites a reply. Make the table recognisable and add a three-word question to the caption, such as \"Which row is yours: delivery, Target or subscriptions?\" Right now the caption only recaps. The slide 4 rows (Target runs, food delivery) are the lines people will say \"this is me\" to, so push that in the caption.",
-      "CTA slide: \"Send this to the friend doing their own money Wrapped\" is vague, and few people have such a friend. Name a real person, like \"Send this to the friend who says 'it's only $10'.\" Keep the caption's \"Follow for one money page a day\" as the follow CTA. The slide CTA and caption already do different jobs, which is good."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.5,
-    "pass": false,
-    "notes": [
-      "Cover: 'Your 2026 had a $2,400 leak' leads with an abstract noun and the number comes early. Make the feeling land first, e.g. 'Your 2026 felt expensive. Here's the receipt.' with $2,400 on the next slide, or name the thing: 'Your delivery apps cost $840 this year.' The $2,400 stays the big number on slide 3.",
-      "Slide 5 body: 'Plug just $25 a month of the leak. Move it to savings on payday.' is clunky and mixes 'a month' with 'on payday'. Write: 'Pick $25 of the leak. Move it to savings on payday.' Then use 'payday' everywhere so the monthly math is obvious.",
-      "Slides 6 and 7 both land on $300 ($25 x 12), so the payoff is told twice. Merge them: keep the versus slide, then make slide 7 a true growth visual (a $25 / $150 / $300 climbing stack, or a 12-box payday tracker). Right now the math slide is 3 lines of text under a weak title.",
-      "Slide 7 title '$25 on payday adds up' is generic. Use 'Twelve paydays. $300.' or 'The small win, in full.' Also it is a `step` layout with empty body and a math array. Use the `math` layout (3 lines, last line highlighted) so the renderer and design lint are happy and you don't repeat `step` three times.",
-      "Talkability: the table is the reply bait but only the caption asks which row is theirs. Add that question to the table or checklist slide ('Which row is yours?') and make the CTA slide the send ask. Consider changing the send line to name the real person: 'the friend whose delivery app has your card saved.' The '$10' friend doesn't match this post's content. Also list all four rows in the caption (it drops fees), or say 'four rows'."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "Cover: 'Your 2026 felt expensive. Here's the receipt.' lands the feeling, but 'Here's the receipt' is filler and the cover has no number. Try 'Your 2026 felt expensive. It was $2,400 of leaks.' That's still under 10 words, keeps feeling first, and gives one number. Or keep the cover and put '$2,400 in leaks' in the sub instead of 'Your money Wrapped. Example numbers.' The example-numbers label can move to a small footer.",
-      "Slides 2 and 5 use the 'step' template with no steps and an empty math array. They're really text slides, so switch them to 'text' or give the slide a visual. Slide 2 is a wall of words with no picture. Cut the body to 'Nobody budgets for tired Tuesdays.' and let that carry it.",
-      "Slide 3 and the table slide both say $2,400. The big_number slide is awkward: 'leaked out of an example 2026. About $200 a month.' Rewrite it as number '$2,400', label 'leaked in an example year', body 'About $200 a month.' Then the table works as the 'where it went' proof instead of a repeat.",
-      "The table values are written as '[-$840]' with brackets, which is the likely cause of the earlier design lint error. If the brackets aren't renderer syntax, render them as '-$840'. Check this before publishing, or the receipt slide will show stray punctuation.",
-      "The versus slide compares $2,400 against $300, which feels uneven, and the bars slide then repeats the $25 x 12 idea. Merge them: keep the versus ('a new personality by Friday' is a good dry line) and make the bars slide the only growth visual. Alternatively drop 'Payday 6 $150' to cut the clutter. Also add 'Follow for one money page a day' to the cta body, since the cta is the only conversion line and the caption has no follow line either."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.5,
-    "pass": false,
-    "notes": [
-      "Cover: 'Your 2026 felt expensive. It was $2,400 of leaks.' Feeling comes first and there's one number, which is good. The year is a second number, though. Try 'Your year felt expensive. It was $2,400 of leaks.' so the only figure is the one that matters.",
-      "Table slide: the rows and total are written '[-$840]', '[-$2,400]' with literal brackets. If those brackets aren't renderer syntax, they will show on screen and may be what failed the design lint last time. Write '-$840' and '-$2,400' plainly. Highlight only the total.",
-      "Slide 2: 'Nobody budgets for ==tired Tuesdays==.' is a warm line but it adds nothing the cover didn't. It's a slow slide right before the number. Either make it name a concrete scene ('The 9pm delivery order. The Target run for one thing.') or cut it, and let the big number follow the cover directly.",
-      "The payoff is weaker than the setup. The post builds a $2,400 leak and then offers a $300 fix, which is 1/8 of it. Say so on the bars slide or the versus slide. For example: 'That's $300 you didn't have before. And it actually happens.' That keeps the tone honest and calm, and it makes the $25 feel earned rather than small.",
-      "CTA slide: the title is a long sentence and the body stacks three things (a tagline, a disclaimer and a follow). Shorten the title to 'Send this to the friend whose delivery app has their card saved.' and move 'Examples, not advice' to a small label. The caption has no 3-word comment prompt, so add 'Which row is yours?' near the top, since that line already works on the table slide."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 5.4,
     "pass": false,
@@ -3464,6 +3416,54 @@
       "\"new year's eve is fine\" is bland agreement. Take the reader's side more sharply: they didn't overspend, they didn't plan.",
       "The poll options are fine (under 25 characters each, clear contrast). Keep them.",
       "The 'which were you last year?' closer is solid. Move 'last year' to the front so the question lands."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Usefulness: no do-it-today action. The playbook says to end with one. Add it to the last beat and the caption, e.g. 'Set a $25 transfer on payday' or 'Name one account January.' The 'follow' line alone is not an action.",
+      "Accuracy: 'January's $1,000 bill' implies a bill arrives on its own. A deductible only costs you when you use care, and not every plan resets in January. Reword the hook to something like 'Your deductible resets in January. December doesn't care.' Or add the caveat once: 'if your plan year starts in January.'",
+      "Accuracy: '$240 a year' is simple interest on a balance that never gets paid down. Compounding would be a bit higher. Say 'about $240' in the bars and the count, and keep 'about' in the caption so every number matches.",
+      "Beats 2 and 3 show the same comparison, monthly and then yearly, so the twist is weak. Merge them: one versus of '$0' against '$240 a year on the card.' Then use the freed beat for the action, or for the real audience pain, 'no cushion yet, so what do you do?'",
+      "Talkability and shareability: the framing assumes the viewer already has $1,000, but our audience mostly doesn't. Take their side. Try 'No $1,000 yet? Start with $25 a payday.' Add one send line naming a person: 'Send to the friend who says insurance will sort itself out.' The last line 'January can care all it wants' is a good dry loop-back, so keep it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Hook: \"December doesn't care.\" is muddled. It's unclear whether December is the expensive month or the month that ignores the bill. The brief's \"January's $1,000 bill doesn't care December was expensive\" names the feeling more clearly. Or use the playbook's named-thing pattern: \"You saved for Christmas. Nobody saved for your deductible.\" That has a feeling and one number or none.",
+      "Accuracy: \"Your $1,000 deductible resets in January\" is stated as fact in the hook, caption and beat 1, but many plans reset on other dates. Only the receipt hedges it (\"if Jan 1\"). Change the hook to \"If your plan resets in January, a $1,000 deductible starts over.\" Also fix the receipt: \"Deductible used so far: $0\" and \"You pay first [-$1,000]\" imply a guaranteed $1,000 bill. Use \"Most you'd pay before coverage kicks in: $1,000\" and drop the bracket formatting.",
+      "Stakes and math: $240 a year is a fair 24% APR figure, but only if the full $1,000 sits unpaid for 12 months. The brief frames it as about $20 a month, which is easier to feel. Put one line on screen: \"24% card: about $20 a month, every month.\" Keep one number per side of the versus. Also, $25 a payday is about $300 a year on a monthly salary, so it would take over 3 years to reach $1,000. Say \"$25 is a start, not the finish\" or suggest $100, or the viewer will do the math and feel it's pointless.",
+      "Talkability: the reel is correct but bland, with no line anyone argues with or tags a friend over. Add a bolder stance in beat 2 or the caption, such as \"A card is not an emergency fund. It's a loan with a countdown.\" Keep the send CTA, but make the friend more specific: \"the friend who says 'I'll just put it on a card'.\"",
+      "Beat 3 and visual: the last beat should carry the rule to remember, and \"Start with $25\" is an action, not a rule. Try the text \"Cushion first. Card last.\" The checklist is fine, but \"Name it January\" is the only fun item, so lead with it. The loop-back \"January can care all it wants\" is weak because the hook's \"doesn't care\" was already unclear. End with a dry line like \"Let January send its letter.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Hook: \"January's $1,000 bill doesn't care December was expensive.\" A deductible isn't a bill that arrives, so a tired viewer has to decode it. Name a scene they own instead, e.g. \"Your insurance resets in January. Your December already spent the cushion.\" Keep $1,000 as the only number.",
+      "Accuracy: \"Most you'd pay before coverage kicks in: $1,000\" is loose, because copays and preventive care often skip the deductible. Change it to \"Your deductible: $1,000\". Make the reset an explicit condition in the voiceover too: \"If your plan year starts Jan 1.\" Right now the hedge is only in the receipt.",
+      "Accuracy and clarity: \"A card's a loan with a countdown\" is a metaphor the math doesn't back up. Card interest has no countdown, it just keeps running. Replace it with a plain line: \"Unpaid on a 24% card, that $1,000 costs about $20 every month.\" Also drop the \"Care you might need: ?\" row. It's the only item without a number or a noun.",
+      "Stakes: $20 a month feels small and the brief promised bars. Show the yearly total, \"$20 a month = $240 a year\", as the single payoff number. Make the beat-2 visual real bars: $0 vs $240. A versus card with \"$0\" has no visual weight.",
+      "Talkability and visual: Beat 1 is labelled \"the letter\" but shows a receipt of vague items (\"Gifts, travel\"), and beat 3 is a plain checklist. Show an actual letter or envelope marked \"Deductible reset: $1,000\" next to a \"December: spent\" tag. Tighten the last spoken line (\"Cushion first, card last. $25 is a start, not the finish. Let January send its letter.\") to \"Start the cushion at $25. January can send its letter.\" Also mark the send CTA in beat 3 as the cta since the caption carries it."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Hook: \"December spent the cushion.\" Our reader has no cushion (the audience pain is 'no emergency fund'), so this line is off. Name the feeling and a thing they own instead: \"January resets your insurance bill. Your savings didn't reset.\" Or \"Your deductible starts over in January. Your savings don't.\" Keep it to one number at most.",
+      "Hook: \"deductible resets\" is jargon a tired 24-year-old may not parse in one second. Make it a scene, not a term: \"The January insurance reset hits when you're most broke.\" Explain 'deductible' in the first beat in plain words: \"what you pay before insurance helps.\"",
+      "Accuracy: the $0 vs $240 comparison is misleading. A cash cushion isn't free, because you've spent the $1,000 either way. Nobody leaves a card balance untouched for a year with no payments. Reframe as a one-month contrast, such as \"$1,000 bill on a 24% card: about $20 for each month you carry it.\" Drop the \"$240 a year\" claim, or say \"if you carried it all year.\" The caption's \"$0 in interest\" should say \"no interest.\"",
+      "Number overload and mismatch. The reel uses $1,000, $240, $20 and $25, and the final beat's $25 doesn't connect to the $1,000 gap. Keep $1,000 and $20 a month as the main contrast. If $25 stays, make it the do-it-today action: \"Set a $25 payday transfer.\" Say plainly that it's a start toward the $1,000, not the full cushion.",
+      "Beat 2's line is a broken fragment: \"If your plan starts Jan 1. A 24% card costs about $20 a month on $1,000.\" Split it so the voice reads cleanly: \"Put it on a 24% card? About $20 a month in interest.\" Beat 3 also repeats the $240 already shown in the bars, so the count visual adds nothing. Show a progress count like \"$25 of $1,000\" or a dry loop-back instead."
     ]
   }
 ]

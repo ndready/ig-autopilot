@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-30",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "showdown",
+  "hook_formula": 19,
+  "topic": "Your deductible starts over every January, so a $1,000 cushion matters",
+  "angle": "Example $1,000 deductible: a cushion pays it, while a 24% card costs about $20 a month in interest. Bars show the gap. (rewrite: previous version was weak: editor 5.9 < 6.0)",
+  "hook": "Your $1,000 deductible resets in ==January==. December doesn't care.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your $1,000 deductible resets in ==January==. December doesn't care.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to start a ==cushion== with $25.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If your plan resets in January, ==watch this==.",
+      "score": 64
+    },
+    {
+      "formula": 22,
+      "text": "A 24% card is the ==expensive== way to pay a deductible.",
+      "score": 63
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==dreads== the January mail.",
+      "score": 60
+    }
+  ],
+  "caption": "Your $1,000 deductible resets in January. December doesn't care.\nExample, if your plan year starts in January: a $1,000 deductible paid from savings costs $0 extra. Left on a 24% card, it's about $240 a year in interest. That only happens if you use care.\nNo cushion yet? Set a $25 transfer for payday and name the account January.\nSend this to the friend who says insurance will sort itself out.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.3,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: \"December doesn't care.\" is muddled. It's unclear whether December is the expensive month or the month that ignores the bill. The brief's \"January's $1,000 bill doesn't care December was expensive\" names the feeling more clearly. Or use the playbook's named-thing pattern: \"You saved for Christmas. Nobody saved for your deductible.\" That has a feeling and one number or none.",
+      "Accuracy: \"Your $1,000 deductible resets in January\" is stated as fact in the hook, caption and beat 1, but many plans reset on other dates. Only the receipt hedges it (\"if Jan 1\"). Change the hook to \"If your plan resets in January, a $1,000 deductible starts over.\" Also fix the receipt: \"Deductible used so far: $0\" and \"You pay first [-$1,000]\" imply a guaranteed $1,000 bill. Use \"Most you'd pay before coverage kicks in: $1,000\" and drop the bracket formatting.",
+      "Stakes and math: $240 a year is a fair 24% APR figure, but only if the full $1,000 sits unpaid for 12 months. The brief frames it as about $20 a month, which is easier to feel. Put one line on screen: \"24% card: about $20 a month, every month.\" Keep one number per side of the versus. Also, $25 a payday is about $300 a year on a monthly salary, so it would take over 3 years to reach $1,000. Say \"$25 is a start, not the finish\" or suggest $100, or the viewer will do the math and feel it's pointless.",
+      "Talkability: the reel is correct but bland, with no line anyone argues with or tags a friend over. Add a bolder stance in beat 2 or the caption, such as \"A card is not an emergency fund. It's a loan with a countdown.\" Keep the send CTA, but make the friend more specific: \"the friend who says 'I'll just put it on a card'.\"",
+      "Beat 3 and visual: the last beat should carry the rule to remember, and \"Start with $25\" is an action, not a rule. Try the text \"Cushion first. Card last.\" The checklist is fine, but \"Name it January\" is the only fun item, so lead with it. The loop-back \"January can care all it wants\" is weak because the hook's \"doesn't care\" was already unclear. End with a dry line like \"Let January send its letter.\""
+    ]
+  },
+  "scheduled_at": "2026-12-30T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 162",
+  "beats": [
+    {
+      "line": "Your $1,000 deductible resets in January. December doesn't care.",
+      "text": "Your $1,000 deductible resets in ==January==. December doesn't care.",
+      "label": "the letter",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==January== letter",
+        "items": [
+          [
+            "Plan resets (if Jan 1)",
+            "Jan 1"
+          ],
+          [
+            "Deductible used so far",
+            "$0"
+          ],
+          [
+            "Care you might need",
+            "?"
+          ]
+        ],
+        "total": [
+          "You pay first",
+          "[-$1,000]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid from savings, it's $0 extra. On a 24% card, about $240 a year.",
+      "text": "Cushion vs 24% card",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "cushion",
+          "value": "$0",
+          "note": "paid from savings"
+        },
+        "right": {
+          "label": "24% card",
+          "value": "about $240",
+          "note": "a year, left unpaid"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "No $1,000 yet? Start with $25 a payday. January can care all it wants.",
+      "text": "Start with ==$25==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this today",
+        "items": [
+          "Open a free savings account",
+          "Name it January",
+          "Set a $25 payday transfer"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "Your deductible resets in January",
+  "cover_sub": "December doesn't care",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.841
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-30T14:00:00-05:00",
+    "status": "queued"
+  }
+}
