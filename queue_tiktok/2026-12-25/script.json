@@ -1,0 +1,258 @@
+{
+  "topic": "PV GAS lãi kỷ lục 2026 nhưng đặt kế hoạch lãi 2027 thấp hơn 43%. Vì sao cổ phiếu vẫn bị bán?",
+  "episode": "PV GAS lãi kỷ lục",
+  "beats": [
+    {
+      "say": "PV GAS lãi kỷ lục, sao kế hoạch lãi năm sau lại thấp hơn 43%?",
+      "scene": {
+        "type": "hook",
+        "kicker": "PV GAS",
+        "title": "Lãi ==kỷ lục==, kế hoạch lãi năm sau --thấp hơn 43%--",
+        "sub": "Cổ phiếu còn rơi hơn 5% phiên 24/12"
+      }
+    },
+    {
+      "say": "Lãi trước thuế ước 22.600 tỷ, gấp đôi kế hoạch. Nhưng đó là lãi quá khứ, thị trường thường nhìn năm sau.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Lãi trước thuế ước 2026",
+        "value": 22600,
+        "display": "22.600",
+        "unit": " tỷ",
+        "label": "Cao nhất từ trước tới nay",
+        "delta": {
+          "dir": "up",
+          "text": "Gấp đôi kế hoạch 11.200 tỷ"
+        },
+        "note": "Số ước tính của công ty, chưa kiểm toán",
+        "source": "Vietnambiz 22/12/2026; PV GAS ĐHĐCĐ 22/5/2026"
+      }
+    },
+    {
+      "say": "Câu trả lời nằm ở 3 mảnh ghép. Một, lãi có phần nhờ giá dầu. Hai, 12.900 tỷ là mức sàn. Ba, thị trường nhìn năm sau.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 mảnh ghép",
+        "title": "Vì sao lãi kỷ lục vẫn bị bán?",
+        "items": [
+          {
+            "title": "Lãi có phần nhờ giá dầu",
+            "sub": "Cộng thêm sản lượng khí tăng",
+            "cue": "giá dầu"
+          },
+          {
+            "title": "12.900 tỷ là mức sàn",
+            "sub": "Không phải dự báo",
+            "cue": "mức sàn"
+          },
+          {
+            "title": "Thị trường nhìn năm sau",
+            "sub": "Không chỉ nhìn năm cũ",
+            "cue": "năm sau"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh một. Doanh thu 2026 tăng 29%, lãi trước thuế tăng 57%. Lãi tăng nhanh hơn doanh thu, vì biên lãi rộng ra.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh 1",
+        "title": "Lãi tăng nhanh hơn doanh thu",
+        "items": [
+          {
+            "label": "Doanh thu",
+            "value": 29,
+            "display": "+29%",
+            "cue": "29%"
+          },
+          {
+            "label": "Lãi trước thuế",
+            "value": 57,
+            "display": "+57%",
+            "hl": true,
+            "tone": "up",
+            "cue": "57%"
+          }
+        ],
+        "note": "Số ước tính, chưa kiểm toán",
+        "source": "Vietnambiz 22/12/2026"
+      }
+    },
+    {
+      "say": "Quý 3, Brent khoảng 97 USD một thùng. Biên lãi gộp nhảy từ 11,5% lên 15,7%. Công ty giải trình: nhờ giá dầu và sản lượng khí tăng.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh 1",
+        "title": "Biên lãi gộp quý 3",
+        "left": {
+          "label": "Cùng kỳ năm trước",
+          "value": "11,5%",
+          "desc": "Biên lãi gộp",
+          "cue": "11,5%"
+        },
+        "right": {
+          "label": "Quý 3/2026",
+          "value": "15,7%",
+          "desc": "Brent khoảng 97 USD/thùng",
+          "tone": "win",
+          "cue": "15,7%"
+        },
+        "source": "BCTC quý 3/2026 của PV GAS, qua Znews 1/11/2026"
+      }
+    },
+    {
+      "say": "Mảnh hai. Kế hoạch 2027 là 12.900 tỷ, nhưng đó là mức sàn, không phải dự báo. Nó còn cao hơn kế hoạch ban đầu của 2026 là 11.200 tỷ.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh 2",
+        "title": "Kế hoạch lãi trước thuế (tỷ đồng)",
+        "items": [
+          {
+            "label": "Kế hoạch 2026 ban đầu",
+            "value": 11200,
+            "display": "11.200",
+            "cue": "11.200 tỷ"
+          },
+          {
+            "label": "Kế hoạch 2027",
+            "value": 12900,
+            "display": "12.900",
+            "hl": true,
+            "tone": "up",
+            "cue": "12.900 tỷ"
+          }
+        ],
+        "note": "12.900 tỷ là chỉ tiêu tối thiểu, không phải dự báo",
+        "source": "Moneyf 25/12/2026; PV GAS ĐHĐCĐ 22/5/2026"
+      }
+    },
+    {
+      "say": "So với ước 2026, kế hoạch có doanh thu giảm 6%, lãi giảm 43%. Vì sao lãi giảm mạnh hơn? Số minh họa: doanh thu 100, chi phí 90, lãi 10. Giá giảm 10%, chi phí giữ nguyên, lãi về 0.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh 2",
+        "title": "Vì sao lãi giảm mạnh hơn doanh thu",
+        "left": {
+          "label": "Ban đầu",
+          "value": "Lãi 10",
+          "desc": "Doanh thu 100, chi phí 90",
+          "cue": "lãi 10"
+        },
+        "right": {
+          "label": "Giá giảm 10%",
+          "value": "Lãi 0",
+          "desc": "Doanh thu 90, chi phí 90",
+          "tone": "bad",
+          "cue": "lãi về 0"
+        },
+        "note": "Số minh họa, không phải số của PV GAS",
+        "source": "Moneyf 25/12/2026 (mức giảm 6% và 43% là số thật)"
+      }
+    },
+    {
+      "say": "Mảnh ba. GAS từ đỉnh 128.700 đồng hồi tháng 3 còn 68.000 đồng. Ngày 24/12 cả thị trường cũng giảm 2,15%.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "Mảnh 3",
+        "title": "Giá GAS và thị trường",
+        "points": [
+          {
+            "label": "4/3",
+            "value": "128.700",
+            "desc": "Đỉnh ngắn hạn",
+            "cue": "tháng 3"
+          },
+          {
+            "label": "24/12",
+            "value": "68.000",
+            "desc": "-5,16%, P/E 11,1 (ngành 10,8)",
+            "cue": "68.000 đồng"
+          },
+          {
+            "label": "VN-Index 24/12",
+            "value": "-2,15%",
+            "desc": "Về 1.571 điểm",
+            "cue": "2,15%"
+          }
+        ],
+        "source": "Vietstock 10/9/2026; FireAnt 24/12/2026; Thương Trường 24/12/2026"
+      }
+    },
+    {
+      "say": "Với túi tiền của bạn: lãi kỷ lục chưa đủ. Hãy hỏi lãi đó có lặp lại được khi giá dầu về bình thường không.",
+      "scene": {
+        "type": "flow",
+        "kicker": "Đọc báo cáo lãi",
+        "title": "Câu hỏi cần đặt ra",
+        "steps": [
+          {
+            "title": "Lãi kỷ lục",
+            "sub": "Chuyện đã biết",
+            "cue": "lãi kỷ lục"
+          },
+          {
+            "title": "Giá dầu về bình thường",
+            "sub": "Biên lãi thu hẹp",
+            "cue": "giá dầu"
+          },
+          {
+            "title": "Lãi có lặp lại?",
+            "sub": "Đây mới là câu hỏi",
+            "cue": "lặp lại"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Lãi kỷ lục là chuyện đã biết. Giá cổ phiếu thường nhìn vào lãi năm sau. Tập sau, mổ tiếp một doanh nghiệp khác.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Mổ xẻ 90s",
+        "title": "Lãi quá khứ đã biết, giá thường nhìn năm sau",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Theo dõi tập sau"
+      }
+    }
+  ],
+  "caption": "PV GAS ước lãi trước thuế 22.600 tỷ, gấp đôi kế hoạch, nhưng kế hoạch tối thiểu năm sau là 12.900 tỷ. Theo bạn, lãi kỷ lục nhờ giá dầu có bền không? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#pvgas",
+    "#chungkhoan",
+    "#kinhte",
+    "#taichinhcanhan",
+    "#daukhi",
+    "#mocxe90s"
+  ],
+  "sources": [
+    {
+      "name": "Vietnambiz 22/12/2026",
+      "url": "https://vietnambiz.vn/doanh-thu-va-loi-nhuan-nam-cua-pv-gas-lap-dinh-lich-su-20261222113718422.htm"
+    },
+    {
+      "name": "Moneyf 25/12/2026",
+      "url": "https://moneyf.vn/pv-gas-uoc-lai-22600-ty-dong-dat-muc-tieu-loi-nhua-3bw0vony"
+    },
+    {
+      "name": "PV GAS - ĐHĐCĐ 22/5/2026 (kế hoạch 2026)",
+      "url": "https://www.pvgas.com.vn/bai-viet/dhdcd-nam-2026-pv-gas-lap-ky-luc-doanh-thu-tuong-duong-11-gdp-ca-nuoc-san-sang-buoc-vao-chu-ky-tang-truong-moi"
+    },
+    {
+      "name": "Znews 1/11/2026 (BCTC quý 3/2026 của PV GAS)",
+      "url": "https://znews.vn/pv-gas-ngoi-tren-dong-tien-post1693410.html"
+    },
+    {
+      "name": "FireAnt 24/12/2026",
+      "url": "https://fireant.vn/ma-chung-khoan/GAS"
+    },
+    {
+      "name": "Thương Trường 24/12/2026",
+      "url": "https://thuongtruong.com.vn/news/chung-khoan-phien-2412-vn-index-mat-hon-34-diem-thung-moc-1600-diem-173704.html"
+    },
+    {
+      "name": "Vietstock 10/9/2026",
+      "url": "https://vietstock.vn/2026/09/pv-gas-sap-chi-hon-6-ngan-ty-tra-co-tuc-738-1490990.htm"
+    }
+  ],
+  "est_seconds": 82.8
+}
