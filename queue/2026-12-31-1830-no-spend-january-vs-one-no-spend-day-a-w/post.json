@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-31",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "No-spend January vs one no-spend day a week",
+  "angle": "Example: one $25 no-spend day a week is $1,300 a year, and it leaves the other days guilt-free.",
+  "pillar": "guilt_free",
+  "score": 70,
+  "hook_formula": 21,
+  "hook": "One ==coffee== on day six ended your no-spend January.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 21,
+      "text": "One ==coffee== on day six ended your no-spend January.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "No-spend January fails. One ==$25== day a week doesn't.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==guilt-free== January. Skip one Tuesday.",
+      "score": 70
+    },
+    {
+      "formula": 2,
+      "text": "Stop starting January ==all-in==.",
+      "score": 64
+    },
+    {
+      "formula": 17,
+      "text": "No-spend January vs no-spend Tuesday: the ==math==.",
+      "score": 60
+    }
+  ],
+  "caption": "One coffee on day six ended your no-spend January.\nExample: if a normal day costs you $25, one no-spend Tuesday a week keeps $1,300 a year, and the other six days stay guilt-free.\nSend this to the friend who starts no-spend January every year and quits by the 6th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.1,
+    "hook_words": 9,
+    "numbers": 2,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: the $1,300 assumes the $25 is saved and not just moved to Wednesday. Add one plain caveat to the caption, e.g. 'Example: if that $25 really stays in your account, one no-spend Tuesday a week is $1,300 a year.' Right now it reads as a guarantee.",
+      "Beat 4 says 'January fails. Tuesday doesn't.' and the caption says 'No-spend January fails' as flat fact. Soften it to something you can stand behind, like 'No-spend January breaks on day six. A Tuesday resets.' It stays bold and doesn't claim a universal rule.",
+      "Receipt: 'Target run [-$5]' isn't believable, since nobody's Target run is $5. Change the items to 'Lunch out $11', 'Delivery $9' and 'Target run $5' only if the Target line becomes 'Coffee + snack $5'. Or rework it as $12 / $8 / $5 with a named item like 'Friday takeout'. The playbook wants named, recognisable items.",
+      "Beat 1 checklist: a tick-box layout on 'Day 6: one coffee' and 'Streak: over' shows the failure as ticked items, which reads oddly sound-off. Use a crossed-out streak, or make the last item visibly different (red/struck through), so the viewer sees the break and not a completed list.",
+      "Beat 2 flip: 'Miss one Tuesday? Next week is a fresh one' is a bit soft after the strong hook. Make it sharper and on the reader's side: 'Slip on Tuesday? Next Tuesday exists.' Also check that the bracketed amounts like '[-$11]' don't render with literal brackets.",
+      "The loop back is good, but the last beat has no do-it-today action on screen. Change the beat 4 text to 'Pick your Tuesday today' and keep the 'Tuesday doesn't' payoff in the spoken line. The save/send alternation is fine: this one is a send CTA, so make sure the previous post used save."
+    ]
+  },
+  "scheduled_at": "2026-12-31T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 169",
+  "beats": [
+    {
+      "line": "One coffee on day six ended your no-spend January.",
+      "text": "One ==coffee== on day six ended your no-spend January.",
+      "label": "january, again",
+      "visual": {
+        "type": "checklist",
+        "title": "No-spend ==January==",
+        "items": [
+          "Day 1: nothing",
+          "Day 5: nothing",
+          "Day 6: one coffee",
+          "Streak: over"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One slip and January's over. One slip on a Tuesday is just Tuesday.",
+      "text": "January breaks. Tuesday resets.",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "One slip and January's over",
+        "fact": "Miss one Tuesday? Next week is a ==fresh== one.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Skip lunch out, delivery, the Target run: $25.",
+      "text": "A normal $25 day, skipped",
+      "label": "your tuesday",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==Tuesday==",
+        "items": [
+          [
+            "Lunch out",
+            "[-$11]",
+            "cut"
+          ],
+          [
+            "Delivery",
+            "[-$9]",
+            "cut"
+          ],
+          [
+            "Target run",
+            "[-$5]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Normal day, skipped",
+          "[-$25]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,300 a year. Pick your Tuesday today.",
+      "text": "January fails. Tuesday doesn't.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "$25 not spent x 52 ==Tuesdays=="
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "One coffee. Streak over.",
+  "cover_sub": "january, again",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.8
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-31T20:30:00-05:00",
+    "status": "queued"
+  }
+}

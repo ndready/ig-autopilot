@@ -79,3 +79,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 3 lines, 11.7s
+[autopilot] generate: 2026-12-31-1200-free-shipping-filler-items (reel, editor 7, hook #17 score 78, grade 2.6, gate FLAGGED 1)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Accuracy: '$25 day a week = $1,300 a year' only holds if $25 is what you'd normally spend on that day. The draft never says that, so it reads like you're saving $25 for free. Change the beat 3 line to 'Say you usually spend $25 a day. Skip one a week: $1,300 a year.' Or use 'About $1,300 a year' in the caption. Also cut the 'a $25 day' phrasing, which is ambiguous: is $25 the budget or the savings?", "Hook: 'No-spend January fails.' is a flat claim with no feeling, and '==$25==' is highlighted as if it were the point. Lead with the scene instead: 'Your no-spend January ends on January 9th.' Or: 'Skip one $25 day a week. Keep the guilt-free six.' Keep one number, and put the feeling before it. 'Fails' is also too absolute. A dry softener such as 'usually quits by the 9th' reads more like a sibling than a verdict."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ['Accuracy: "usually quits by the 9th" is an invented statistic, and it appears in the hook, beat 1 and the caption. Beat 2 then says "Day six", so the numbers also disagree. Use a claim we can back up, such as "Your no-spend January is one coffee from over." Then use "day six" only as an example, never as a fact about \'usually\'.', 'Beat 4 voiceover opens "Say you usually spend $25 a day." That is the banned \'Say you...\' setup, and it buries the payoff in a math chain. Rewrite it as "Skip one $25 day a week. That\'s $1,300 a year." The count visual can show "$25 x 52 = $1,300" so the voice doesn\'t have to.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Accuracy: '$25 a day, once a week = $1,300' only works if you would normally spend $25 on a typical day. The draft never says that. Beat 4 label should read '$25 not spent x 52 Tuesdays', and the caption should say 'if a normal day costs you $25'. Right now it reads like a $25 spending cap, which makes the math confusing.", "Accuracy: the beat 2 flip says 'One slip can't break a one-day plan'. That contradicts the plan, because a slip on your no-spend Tuesday does break that day. Write 'Miss one Tuesday? Next week is a fresh one.' That is the real point: the plan recovers, January doesn't."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.8s
