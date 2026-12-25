@@ -92,3 +92,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.8s
+[autopilot] generate: 2026-12-31-1830-no-spend-january-vs-one-no-spend-day-a-w (reel, editor 7.3, hook #21 score 84, grade 3.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-31 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: the brief says a $20 WEEKLY transfer, but beat 2 and the caption say 'payday transfer'. This audience is paid monthly, so a payday transfer of $20 is $240 a year, not $1,040. Pick one. Either write 'a $20 transfer every week' everywhere, or switch to a monthly payday number the math backs up. Right now the $1,040 contradicts the 'payday' wording.", "Hook: '. Do this tonight.' is an instruction tacked on after the belief flip, and it makes the line 10 words with a highlighted abstract word ('more disciplined'). The playbook says to stop hooks built on one abstract highlighted word. Try 'January you won't be more disciplined. Your payday transfer will be.' or keep the flip and highlight 'January' so the dated scene is what the eye lands on."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: $20 x 52 = $1,040, and it's consistent across the beats and caption. Keep it. But the brief says 'three-step set-up' while the post is really three tasks (balance, transfer, due dates), which breaks 'one idea per post'. Make the transfer the one idea. Cut the due-dates step, or fold it into a dry aside. Example beat 2: 'Set a $20 payday transfer. Tonight.'", "Hook: 'January you won't be more disciplined. Your transfer will be.' is a good belief flip, but it's long, and the second sentence is a bit tidy. The 'January' highlight is a single abstract word, which the playbook says to stop. Highlight nothing, or highlight '$20'. Keep the feeling first and try 'January you is tired too. Set this up tonight.' so it reads as a plain named scene."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.6) -> rewrite: ["Accuracy: the brief promises a 3-step set-up (write down balance, $20 transfer, check January due dates) but the draft only delivers the transfer. The checklist lists 'Open your banking app, Pick $20, Set weekly, Tap save', which is four sub-taps of one step. Either rebuild the checklist as the 3 promised steps ('Write down your balance', 'Set a $20 weekly transfer', 'Check January due dates') or cut the brief's claim. Right now the topic and the content don't match.", "Accuracy/stakes: '$1,040 by next December. Your first $1,000, from one tap.' is only true if nothing is ever pulled back out, and '$20 x 52 = $1,040' should be shown as the one-line payoff. Say 'if you leave it alone' and put '$20 x 52 = $1,040' on the count beat. Also 'from one tap' is a little glib; 'from one set-up' is safer. This also lines up with the promise of the first $1,000."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.7s

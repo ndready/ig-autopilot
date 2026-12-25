@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-31",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Three-step set-up for tonight before January starts",
+  "angle": "Write down your balance, set a $20 weekly payday transfer (about $1,040 by next December), and check January due dates, then loop back to the hook.",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": 19,
+  "hook": "==January== you won't be more disciplined. Your transfer will be.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "==January== you won't be more disciplined. Your transfer will be.",
+      "score": 80
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to start ==January== tired. Set this up tonight.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Resolutions are just ==guilt== with a date.",
+      "score": 72
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==dreads== the January statement.",
+      "score": 62
+    },
+    {
+      "formula": 2,
+      "text": "Stop waiting for ==January== you to fix your money.",
+      "score": 70
+    }
+  ],
+  "caption": "January you won't be more disciplined. Your transfer will be.\nTonight: write your balance, set a $20 weekly transfer, note your rent and card due dates. That's $1,040 by next December.\nWhat's your balance?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.6,
+    "hook_words": 10,
+    "numbers": 2,
+    "humanizer": 72,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 4,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: $20 x 52 = $1,040, and it's consistent across the beats and caption. Keep it. But the brief says 'three-step set-up' while the post is really three tasks (balance, transfer, due dates), which breaks 'one idea per post'. Make the transfer the one idea. Cut the due-dates step, or fold it into a dry aside. Example beat 2: 'Set a $20 payday transfer. Tonight.'",
+      "Hook: 'January you won't be more disciplined. Your transfer will be.' is a good belief flip, but it's long, and the second sentence is a bit tidy. The 'January' highlight is a single abstract word, which the playbook says to stop. Highlight nothing, or highlight '$20'. Keep the feeling first and try 'January you is tired too. Set this up tonight.' so it reads as a plain named scene.",
+      "Beat 1 visual: 'January you: tired / same as December' vs 'tonight you: set up / does the hard part' is a decent versus, but 'tired' and 'set up' are abstract labels. Give it something to see, like 'Jan 2: a $0 transfer' vs 'Dec 31: a $20 transfer already set'. Name the thing, such as the banking app screen or the payday transfer.",
+      "Stakes and number: $1,040 is the right single number, but it shows up late and as a plain count. Put '$20 a week = $1,040' in the hook beat or make it the loud frame. Say it in plain words: 'That's most of a first $1,000 from one tap.' That ties it to the account's promise.",
+      "Shareability: there's no send or save CTA at all, and the caption ends with 'What's your balance?', which makes people feel exposed rather than reply. Use one CTA only. Try 'Save this for tonight' or 'Send it to the friend who says they'll start Monday.' Replace the last caption line with a 3-word question that's easier to answer, like 'What's your amount?'",
+      "Beat 4 (the loop-back): 'Tonight you do the disciplined part. January you gets the credit.' is a nice dry close and fits the voice. But the on-screen text is only '==Tonight== you do the disciplined part', so the rule to remember is missing. End the screen with an action, like 'Set the $20 transfer tonight.' Keep the dry line in the voiceover. Also check total length: 4 beats is fine, but keep it under 18 seconds, and with the checklist you're near the limit."
+    ]
+  },
+  "scheduled_at": "2026-12-31T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 170",
+  "beats": [
+    {
+      "line": "January you won't be more disciplined. Your transfer will be.",
+      "text": "==January== you won't be more disciplined. Your transfer will be.",
+      "label": "new year, same you",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "January you",
+          "value": "tired",
+          "note": "same as December"
+        },
+        "right": {
+          "label": "tonight you",
+          "value": "set up",
+          "note": "does the hard part"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Write your balance. Set $20 a week. Note rent and card dates.",
+      "text": "Tonight's page, three lines",
+      "label": "tonight's page",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Write down your balance",
+          "Set a $20 weekly transfer",
+          "Note rent and card due dates"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $1,040 by December.",
+      "text": "$1,040 by next December",
+      "label": "the number",
+      "visual": {
+        "type": "count",
+        "number": "$1,040",
+        "label": "==$20== a week, by next December"
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight you do the disciplined part. January you gets the credit.",
+      "text": "==Tonight== you do the disciplined part",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "==January== you won't be more disciplined",
+  "cover_sub": "before January starts",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.712
+  }
+}
