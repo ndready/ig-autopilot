@@ -1,29 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "Slide 4 (versus) title: \"$217 is about $50 x 52 / 12\" is a worksheet line, and it repeats the cover. Cut the formula. Try the title \"Same money. Different feeling.\" and keep only the $217 vs $50 values. Move the math to the caption if it's needed at all.",
-      "Your audience is paid monthly, but the plan is built on Fridays. The brief says \"pick the payday\", and the checklist says \"Pick your day (Friday works)\". Either say \"paid monthly? Move $217 on payday instead\" on the checklist slide, or add \"Paid every two weeks? Make it $100.\" Right now a monthly-paid reader has to translate the plan themselves, and the playbook says to match the math to the monthly paycheck.",
-      "The save slide (checklist, slide 6) is followed by a table and a big number, so the post peaks and then fades. Move the table (\"What your first $1,000 covers\") up to slide 4 in place of the redundant versus slide. Then run checklist -> big_number $2,600 -> cta, so the save slide sits right before the payoff and the send CTA.",
-      "Talkability is safe. Nothing invites \"this is me\" or an argument. Add a dry line on slide 2, such as \"Nobody quits saving over $50. They quit over the $217 they promised on January 1.\" Add a 3-word comment prompt to the caption, such as \"What's your Friday number?\" The caption now has only a send CTA and no follow line.",
-      "Small clarity and tone fixes. The \"january 1\" slide mixes \"Do this tonight\" with a Jan 1 start, so say \"Set it tonight. First transfer Friday, Jan 1.\" Drop or soften \"Examples, not advice.\" in the CTA body so it doesn't read like a disclaimer. Check that the \"[-$450]\" bracket syntax in the table is what the renderer expects. The dates and sums are correct: May 14 is the 20th Friday, $450 + $350 + $200 = $1,000, and $50 x 52 = $2,600."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Cover: \"Saving $217 a month feels huge. $50 a week doesn't.\" Two units make a tired reader do math to see that these are the same money. Most will just see \"$217 is more than $50.\" Lead with the feeling and keep one number, e.g. \"Saving $1,000 feels huge. $50 a week doesn't.\" The $217 can then wait for slide 2 or the checklist.",
-      "Slide 5 (\"Set it tonight. First transfer Friday, Jan 1.\") repeats the checklist's \"Do this tonight\" and is a text-only slide. It also conflicts with \"Pick your payday or a Friday.\" Jan 1 is a bank holiday, so the transfer may not move until Monday. Either cut the slide or turn it into a visual, like a two-point timeline: \"Jan 1: transfer 1\" -> \"May 14: transfer 20, $1,000.\" Add \"Jan 1, 2027\" or drop the year question by saying \"first Friday of January.\"",
-      "Slide 6 checklist mixes two paths in five items, so it reads like a quiz and breaks the one-idea rule. The brief asked for three steps: pick the day, set the $50 transfer, name the account. Make those the three checklist items. Move the monthly and every-two-weeks conversions to one small line under the list: \"Paid monthly? $217. Every two weeks? $100.\" That makes it cleaner to screenshot and save.",
-      "Caption: \"About $217 on payday gets you there too\" is loose. Five monthly transfers of $217 is $1,085 and takes about 4.6 months, not 20 weeks. Say \"about $217 a month gets you there in 5 paydays.\" Also, \"What's your number?\" is vague here. Use a 3-word answerable question, like \"Weekly or monthly?\" or \"What's your $50?\"",
-      "Slide 2 (\"Nobody quits saving over $50. They quit over the $217...\") and slide 5 are the text-heavy slides. Make slide 2 a visual contrast: a big $217 crossed out beside $50. This also gives you a better talk line for comments: \"Most people quit the plan, not the money.\" The \"$50 doesn't count\" angle in the CTA is the strongest shareable hook, so consider moving it up to slide 2."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 5.6,
     "pass": false,
@@ -3464,6 +3440,30 @@
       "Beat 4 is crowded. 'That's $200 for a couch. A $3,000 laptop? $615. Check the APR before you tap.' carries three numbers and two ideas, and the on-screen text is only a stat, not the rule to remember. Cut the line to 'Same APR, $3,000 laptop: $615 extra. Ask the APR before you tap.' and set the screen text to the rule: 'Ask the APR first.'",
       "The quiz is too easy. Options 9.99 / 19.99 / 35.99 let viewers pick the biggest number without thinking, so the reveal has no tension. Add a beat-2 line about a feeling, such as 'Most people guess 10%', or use closer options (24.99%, 29.99%, 35.99%) so people actually argue with it. Only say 'most people guess' if you can back it up, so make it a prompt like 'Guess before you swipe'.",
       "Add a dry loop-back to the hook at the end, for example 'Your couch just got a second price tag.' The caption's send CTA names the friend well. Keep the in-reel CTA to one action (ask the APR) so it doesn't compete with the send line. Stakes are modest at $200, so lead with the $615 laptop in the caption if you want a bigger number."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The audience is paid monthly, but the plan is built on weekly bills and a '$50 weekly transfer'. On the checklist, change 'Set a $50 weekly transfer' to 'Set a $200 payday transfer'. Redo the bars and math in months: $700 takes about 3.5 months, and $200 x 12 = $2,400 a year. This matches the real pay moment and the playbook's payday-scene rule.",
+      "The bars slide has real problems. Items like ['One week','14 weeks'] are strings, and the renderer needs numeric values. Pass 14, 20 and 182 as numbers. Also, 14 vs 20 will look almost identical next to a 182 bar. Cut it to two bars (one week vs three months) so the wall is the visual. The 'First $1,000' row can go.",
+      "The math slide is vague and unclear. 'Small and steady adds up' and 'Keep going and the year looks good' are filler. 'Saved a week [+$50]' reads like you saved a week of bills. Rewrite the title as 'Your first year of $200 paydays'. Make the body a single line such as 'That's more than three weeks of bills.' Make the lines '$200 a payday', 'x 12 paydays', '= $2,400 saved'.",
+      "Slides 4, 5 and 8 repeat the same three numbers (one week, $1,000, three months). The table adds nothing the versus and bars didn't already show. Either replace the table with a fresh payoff (the year-one total and what it covers) or drop it so the carousel is tighter. Keep one screenshot-worthy slide only.",
+      "The ladder is confusing. 'Pick $700 as your first goal' then 'Then aim for $1,000' makes the reader wonder why they aren't just aiming for $1,000, which is the account promise. Tell them to use their own weekly bills number. Give $700 as the example, label it clearly as an example on the big-number slide, and make $1,000 the stop after it."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Realism gap: $700 a week in bills is about $3,000 a month. That is more than the $2,800 take-home we use as the ordinary salary, so saving $200 a payday doesn't fit. Use $400 a week instead: three months is $5,200, one week is $400, and two $200 paydays cover it. If the brief's $700 is locked, say 'bills of $700 a week' is the example and move the transfer to $350. Either way, the big number, bars, math, table and caption must all use the same figures.",
+      "Cover: 'Three months of bills sounds fake' is abstract. A tired thumb doesn't feel it in one second. Name a scene or feeling instead: 'Three months of savings? I can't even do one week.' Or keep the hook and make the sub 'Start with one week of bills.' The sub 'Your first cushion is smaller than you think' is vague and adds nothing.",
+      "Bars slide: the title says 'months at $200 a payday', but the labels are in weeks of bills and the values are paydays. That is two units on one chart. Retitle it 'Paydays needed at $200' and label the bars '3.5 paydays' and '46 paydays'. Better still, round to '4 paydays vs 46'. The 46 is the real stakes number: 'almost 4 years' hits harder than 46.",
+      "Table slide: the title says 'Saved after each $200 payday' but the rows show '[+$200]', '[+$400]' and so on. The plus signs read as new money each month, and the square brackets look like a rendering error. Drop the brackets and write 'Jan $200 / Feb $400 / Mar $600 / Apr $800'. Retitle it 'Your total after each payday'. This slide also repeats the math slide ($200 x paydays), so cut one. Keep the table and fold the $2,400 line into the payoff.",
+      "Weak lines: the CTA body 'Fake money becomes real money' is muddled and loops back to the hook's 'fake' in the wrong sense. Replace it with a dry loop-back: 'Three months can wait. Payday is Friday.' Also fix the math slide's 'more than three weeks of bills'. Say '$2,400 covers three weeks of bills' with the number, or cut the line, because it competes with the one-week point."
     ]
   }
 ]

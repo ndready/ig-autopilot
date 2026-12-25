@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-31",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Start your cushion with one week of bills, not three months",
+  "angle": "Example: bills of $700 a week make three months about $9,100, so the big number is why people quit, while one week plus your first $1,000 is doable.",
+  "pillar": "first_1000",
+  "score": 74,
+  "hook_formula": 12,
+  "hook": "Three months of bills sounds fake. Start with ==one week==.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "Three months of bills sounds fake. Start with ==one week==.",
+      "score": 84
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to start with ==one week== of bills.",
+      "score": 77
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Three months saved isn't step one. ==One week== is.",
+      "score": 74
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If an emergency fund feels ==fake==, read this.",
+      "score": 70
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop aiming for ==$9,100== on your first try.",
+      "score": 66
+    }
+  ],
+  "caption": "Three months of bills sounds fake. Start with one week.\nExample: bills of $700 a week make three months $9,100. One week is $700, and $200 a payday gets you there by April.\nSet the $200 transfer today. Then send this to the friend who gave up on an emergency fund.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.8,
+    "hook_words": 10,
+    "numbers": 21,
+    "humanizer": 91,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Realism gap: $700 a week in bills is about $3,000 a month. That is more than the $2,800 take-home we use as the ordinary salary, so saving $200 a payday doesn't fit. Use $400 a week instead: three months is $5,200, one week is $400, and two $200 paydays cover it. If the brief's $700 is locked, say 'bills of $700 a week' is the example and move the transfer to $350. Either way, the big number, bars, math, table and caption must all use the same figures.",
+      "Cover: 'Three months of bills sounds fake' is abstract. A tired thumb doesn't feel it in one second. Name a scene or feeling instead: 'Three months of savings? I can't even do one week.' Or keep the hook and make the sub 'Start with one week of bills.' The sub 'Your first cushion is smaller than you think' is vague and adds nothing.",
+      "Bars slide: the title says 'months at $200 a payday', but the labels are in weeks of bills and the values are paydays. That is two units on one chart. Retitle it 'Paydays needed at $200' and label the bars '3.5 paydays' and '46 paydays'. Better still, round to '4 paydays vs 46'. The 46 is the real stakes number: 'almost 4 years' hits harder than 46.",
+      "Table slide: the title says 'Saved after each $200 payday' but the rows show '[+$200]', '[+$400]' and so on. The plus signs read as new money each month, and the square brackets look like a rendering error. Drop the brackets and write 'Jan $200 / Feb $400 / Mar $600 / Apr $800'. Retitle it 'Your total after each payday'. This slide also repeats the math slide ($200 x paydays), so cut one. Keep the table and fold the $2,400 line into the payoff.",
+      "Weak lines: the CTA body 'Fake money becomes real money' is muddled and loops back to the hook's 'fake' in the wrong sense. Replace it with a dry loop-back: 'Three months can wait. Payday is Friday.' Also fix the math slide's 'more than three weeks of bills'. Say '$2,400 covers three weeks of bills' with the number, or cut the line, because it competes with the one-week point.",
+      "Checklist: 'Next stop: your first $1,000' is a good bridge, but the slide has no real action. 'Use your own weekly bills number' is homework, not an action. Turn it into 'Bills a month / 4 = your week' so it's a formula people save. That also gives the carousel a rule of thumb."
+    ]
+  },
+  "scheduled_at": "2026-12-31T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 167",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Three months of bills sounds fake. Start with ==one week==.",
+      "sub": "Your first cushion is smaller than you think.",
+      "kicker": "cushion math"
+    },
+    {
+      "template": "step",
+      "label": "myth",
+      "title": "\"I need three months saved first.\"",
+      "body": "That's the myth. A number that big makes you quit before you start."
+    },
+    {
+      "template": "big",
+      "number": "$9,100",
+      "title": "Example: bills of $700 a week make three months this big."
+    },
+    {
+      "template": "bars",
+      "title": "About how many months at ==$200== a payday",
+      "items": [
+        [
+          "One week of bills ($700)",
+          3.5
+        ],
+        [
+          "Three months of bills ($9,100)",
+          46
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "math",
+      "title": "Your first year of $200 paydays",
+      "body": "That's more than three weeks of bills.",
+      "math": [
+        "$200 a payday",
+        "x 12 paydays",
+        "= $2,400 saved"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "On your next payday",
+      "items": [
+        "Use your own weekly bills number",
+        "Set a $200 payday transfer",
+        "Park it in its own account",
+        "Next stop: your first $1,000"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Saved after each $200 payday",
+      "rows": [
+        [
+          "Jan",
+          "[+$200]"
+        ],
+        [
+          "Feb",
+          "[+$400]"
+        ],
+        [
+          "Mar",
+          "[+$600]"
+        ],
+        [
+          "Apr",
+          "[+$800]"
+        ]
+      ],
+      "total": [
+        "April: $700 week covered",
+        "[+$800]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who gave up on an emergency fund.",
+      "body": "Set the $200 transfer today. Fake money becomes real money."
+    }
+  ],
+  "alt_text": "Carousel on starting an emergency cushion with one week of bills instead of three months. It uses an example of $700 weekly bills and a $9,100 three-month total. A bar chart compares about 3.5 months to save one week with about 46 months for three months at $200 a payday. A math slide shows $2,400 saved in a year, a checklist covers payday steps, and a table shows $800 saved by April.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 1 (cover)",
+      "msg": "hook has 11 words (max 10)"
+    },
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-31T12:00:00-05:00",
+    "status": "queued"
+  }
+}

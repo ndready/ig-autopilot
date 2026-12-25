@@ -45,3 +45,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 19.7s
+[autopilot] generate: 2026-12-31-0900-a-pay-monthly-checkout-isn-t-interest-fr (reel, editor 6.8, hook #13 score 82, grade 0.1, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2026-12-31 gate failed (1): ['Slides [8] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The audience is paid monthly, but the plan is built on weekly bills and a '$50 weekly transfer'. On the checklist, change 'Set a $50 weekly transfer' to 'Set a $200 payday transfer'. Redo the bars and math in months: $700 takes about 3.5 months, and $200 x 12 = $2,400 a year. This matches the real pay moment and the playbook's payday-scene rule.", "The bars slide has real problems. Items like ['One week','14 weeks'] are strings, and the renderer needs numeric values. Pass 14, 20 and 182 as numbers. Also, 14 vs 20 will look almost identical next to a 182 bar. Cut it to two bars (one week vs three months) so the wall is the visual. The 'First $1,000' row can go."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The audience is paid monthly, but the plan is built on weekly bills and a '$50 weekly transfer'. On the checklist, change 'Set a $50 weekly transfer' to 'Set a $200 payday transfer'. Redo the bars and math in months: $700 takes about 3.5 months, and $200 x 12 = $2,400 a year. This matches the real pay moment and the playbook's payday-scene rule.", "The bars slide has real problems. Items like ['One week','14 weeks'] are strings, and the renderer needs numeric values. Pass 14, 20 and 182 as numbers. Also, 14 vs 20 will look almost identical next to a 182 bar. Cut it to two bars (one week vs three months) so the wall is the visual. The 'First $1,000' row can go."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["The audience is paid monthly, but the plan is built on weekly bills and a '$50 weekly transfer'. On the checklist, change 'Set a $50 weekly transfer' to 'Set a $200 payday transfer'. Redo the bars and math in months: $700 takes about 3.5 months, and $200 x 12 = $2,400 a year. This matches the real pay moment and the playbook's payday-scene rule.", "The bars slide has real problems. Items like ['One week','14 weeks'] are strings, and the renderer needs numeric values. Pass 14, 20 and 182 as numbers. Also, 14 vs 20 will look almost identical next to a 182 bar. Cut it to two bars (one week vs three months) so the wall is the visual. The 'First $1,000' row can go."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 1 (cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
