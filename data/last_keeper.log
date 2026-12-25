@@ -62,3 +62,20 @@
 [autopilot] llm[editor-carousel] ok
 [autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 1 (cover)', 'msg': 'hook has 11 words (max 10)'}]
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] generate: 2026-12-31-1000-start-your-cushion-with-one-week-of-bill (carousel, editor 6.5, hook #12 score 84, grade 3.8, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-31 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2026-12-31 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Hook: 'You added $12 to dodge $6 of shipping.' The scene is relatable, but the irony only lands after a beat of mental math ($12 to save $6). It also doesn't name a feeling. Try the scene first: 'That candle wasn't a gift. It was shipping.' Or use your own #3 hook with a named item: 'You bought a $12 candle to save $6.' This keeps one scene and the same two numbers, and it reads faster.", "Beats 2 and 3 show the same idea twice. The receipt already proves $50 vs $44, and the versus repeats it. Cut one. Keep the receipt, with the shipping line crossed out, and put the 'pay the $6, spend $44' point into the versus. Or turn beat 3 into the permission angle, 'You're allowed to pay the $6.' That's the boldest line in your hook bank and is the one most likely to get 'this is me' replies."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the $144 claim is mislabeled. Each pad costs $12 for the candle and saves $6 of shipping, so the loss is $6 a time. Twice a month that's $144 a year of net loss. But it's $288 spent on stuff you didn't want. Change the count label 'a year on stuff you ==didn't want==' and the caption line 'about $144 a year on stuff you didn't want' to '$144 a year ==more== than just paying shipping'. Alternatively say 'you spent $288 to save $144'.", "Beat 2 text says 'Pay the $6, spend $44', but the receipt only shows $50 and the $44 never appears on screen. Sound-off viewers have to do the subtraction. Add a second total line, such as 'Pay shipping instead: $44', or flip the receipt so the $44 versus $50 contrast is visible. Keep it to two numbers in the frame's focus."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ['The math checks out. $38 + $6 = $44, and $12 of filler to skip $6 costs $6 extra each time. Twice a month is 24 times, so $144 a year. Keep every number as it is.', "Beat 3 says 'twice a month' only in the voiceover. A sound-off viewer sees '$144' with no reason for it. Change the count label to 'a year, padding twice a month ==more== than paying shipping'. Or put a small '2x a month' tag on the screen."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 3 lines, 11.7s

@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-31",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Free shipping filler items",
+  "angle": "Example: a $38 cart padded with a $12 filler to reach $50 free shipping, when shipping was $6, is about $144 a year if you do it twice a month.",
+  "pillar": "spending_traps",
+  "score": 68,
+  "hook_formula": 17,
+  "hook": "You bought a ==$12== candle to save $6.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "You bought a ==$12== candle to save $6.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to pay the ==$6== shipping.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Free shipping isn't free. The ==filler== is.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you free shipping costs ==$144==.",
+      "score": 63
+    },
+    {
+      "formula": 10,
+      "text": "If you've ever padded a cart, ==read this==.",
+      "score": 58
+    }
+  ],
+  "caption": "You bought a $12 candle to save $6.\nExample: a $38 cart padded to $50 for free shipping, when shipping was $6. Do that twice a month and you spend $288 on filler to save $144. That's $144 a year more than just paying shipping. Paying the $6 is the cheaper move.\nNext time the free-shipping bar nags you, price the shipping first.\nSend this to the friend who pads every cart to hit $50.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 73,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out. $38 + $6 = $44, and $12 of filler to skip $6 costs $6 extra each time. Twice a month is 24 times, so $144 a year. Keep every number as it is.",
+      "Beat 3 says 'twice a month' only in the voiceover. A sound-off viewer sees '$144' with no reason for it. Change the count label to 'a year, padding twice a month ==more== than paying shipping'. Or put a small '2x a month' tag on the screen.",
+      "The receipt in beat 2 shows 4 numbers ($38, $12, $6, $50), which breaks the 2-numbers-per-frame rule. The 'Shipping you dodged [-$6]' row is also confusing, because it sits above a $50 total. Cut it to 'Padded cart $50' vs 'Cart + shipping $44' as a two-line receipt. Also drop the square brackets around the values, since they look like template leftovers.",
+      "The beat 3 on-screen text 'Check the cart before you pad it' is vague. The rule to remember should be concrete. Use 'Price the shipping first.' or 'Paying $6 beats a $12 filler.' Make the caption's action match it.",
+      "The caption chains numbers: 'spend $288 on filler to save $144... $144 a year more'. The $288 muddies the one number that matters. Cut it to: 'Do that twice a month and you pay $144 a year more than just paying the $6.'",
+      "Beat 1's versus card puts $6 against $12, but 'pay shipping $6' has the note 'and no candle'. That reads as a loss, so the dry point gets lost. Try left: 'Pay shipping, $6 out', right: 'Buy filler, $12 out'. Then add a short caveat in the caption: 'If you wanted the candle anyway, that's different.'",
+      "The caption opens by repeating the hook word for word and then starts 'Example:', which sounds like a worksheet. Open with a feeling instead, such as 'That free-shipping bar is doing its job.', then give the one example without the label."
+    ]
+  },
+  "scheduled_at": "2026-12-31T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 168",
+  "beats": [
+    {
+      "line": "You bought a twelve dollar candle to save six.",
+      "text": "You bought a ==$12== candle to save $6.",
+      "label": "the cart trick",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "pay shipping",
+          "value": "$6",
+          "note": "and no candle"
+        },
+        "right": {
+          "label": "buy the candle",
+          "value": "$12",
+          "note": "to skip that $6"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "With the candle, it's fifty. Just pay shipping and it's forty-four.",
+      "text": "Pay shipping, spend ==$44==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The cart",
+        "items": [
+          [
+            "Things you needed",
+            "[-$38]"
+          ],
+          [
+            "Filler candle",
+            "[-$12]"
+          ],
+          [
+            "Shipping you dodged",
+            "[-$6]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Padded total",
+          "[-$50]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twice a month, that's a hundred forty-four dollars a year more than shipping. The candle's still not free.",
+      "text": "Check the cart before you pad it",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$144",
+        "label": "a year ==more== than just paying shipping"
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "$12 candle to save $6",
+  "cover_sub": "free shipping isn't free",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.676
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-31T14:00:00-05:00",
+    "status": "queued"
+  }
+}
