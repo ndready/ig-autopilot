@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "time": "09:37",
+  "scheduled_at": "2027-01-01T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "the december hangover receipt:\n\ngifts: opened\nstore card: still open\ninterest: $25 a month, mostly for a sweater",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 56,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The receipt format is fresh and fits the playbook. Keep it.",
+      "'about $25 a month' hangs with no context. Make it a plain example and attach it to a named item.",
+      "The post ends on a number with no stance. Add one dry punchline."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-01-0937-the-december-hangover-re.jpg",
+  "card": "$1,000 on a store card costs ==$25== a month in interest"
+}

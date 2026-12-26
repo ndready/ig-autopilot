@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "time": "13:37",
+  "scheduled_at": "2027-01-01T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your gym membership isn't a motivation plan. at $40 a month it's a donation with good intentions.\n\ngo twice a week or cancel. both are fine.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "The 'donation with good intentions' line is dry and good. Keep it.",
+      "No number anywhere, so the stakes are nil. Add one: '$40 a month' is believable.",
+      "End on a stance people can argue with, like 'go twice a week or cancel. both are fine.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-01-1337-your-gym-membership-isn.jpg",
+  "card": "A gym membership isn't a ==motivation== plan."
+}

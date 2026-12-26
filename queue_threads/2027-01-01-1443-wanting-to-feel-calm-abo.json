@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "time": "14:43",
+  "scheduled_at": "2027-01-01T14:43:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "wanting to feel calm about money is a real goal. it doesn't need a number.\n\nbut which one's yours?",
+  "topic_tag": "Personal Finance",
+  "poll": [
+    "A number",
+    "A feeling"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Opening on a quoted goal is slow. Take the reader's side first: you're allowed to want calm.",
+      "The poll question has no point of view. Say what you think.",
+      "The options are clear and short. Keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-01-1443-wanting-to-feel-calm-abo.jpg",
+  "card": "2027 money goal: ==a number== or a feeling?"
+}

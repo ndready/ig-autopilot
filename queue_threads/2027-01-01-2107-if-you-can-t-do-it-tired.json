@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "time": "21:07",
+  "scheduled_at": "2027-01-01T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "if you can't do it tired, on a tuesday, it's not a money habit.\n\nit's a hobby. a payday transfer takes 40 seconds.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'the best money habit is...' opens with a rule, which the playbook says to stop. Open with the tired Tuesday scene.",
+      "'everything else is a hobby' is a good bold close. Keep it.",
+      "Add one number to ground it, like '40 seconds', and name the habit."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-01-2107-if-you-can-t-do-it-tired.jpg",
+  "card": "The best money habit works when you're ==tired==."
+}

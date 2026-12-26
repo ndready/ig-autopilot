@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "time": "08:33",
+  "scheduled_at": "2027-01-01T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'i'm bad at saving' is a story. you've paid rent on time every month for years.\n\nsame skill, just pointed at you.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'myth: ... math:' is the same template as post 9. Keep it in only one post.",
+      "The rent point is the good part. Lead with it and cut the label.",
+      "'math:' promises numbers and then gives none. Drop it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-01-0833-i-m-bad-at-saving-is-a-s.jpg",
+  "card": "Bad at saving? You pay rent ==on time== every month."
+}

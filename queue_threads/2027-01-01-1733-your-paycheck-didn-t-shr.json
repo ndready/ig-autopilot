@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "time": "17:33",
+  "scheduled_at": "2027-01-01T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your paycheck didn't shrink. the quick store runs got bigger.\n\ntwenty extra a week adds up to $1,040 a year.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "The $1,040 math is right ($20 x 52). Keep it.",
+      "'myth: / math:' is the same template as post 2.",
+      "Two numbers chain ($20 then $1,040). Use one numeral so the number lands in one second."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-01-1733-your-paycheck-didn-t-shr.jpg",
+  "card": "Your paycheck didn't shrink. Groceries added ==$1,040== a year."
+}

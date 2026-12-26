@@ -124,3 +124,9 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.1s
+[autopilot] generate: 2027-01-01-2045-three-only-12-subscriptions (reel, editor 6.7, hook #12 score 82, grade 0.7, gate pass)
+[autopilot] llm[threads] ok
+[autopilot] llm[editor-threads] ok
+[autopilot] editor: threads reviewed 12, rewrote 12
+[autopilot] threads: 12 posts queued
+[autopilot] keeper: {"at": "2026-12-26T00:04:00.500665-05:00", "fresh_ideas": 145, "filled_ig": 6, "filled_threads": 12, "replaced": [{"post": "2026-12-31-1000-start-your-cushion-with-one-week-of-bill", "why": "design lint error", "new": "2026-12-31-1000-start-your-cushion-with-one-week-of-bill-r1"}, {"post": "2026-12-31-1200-free-shipping-filler-items", "why": "gate: Include at least one worked calculation with real example numbers (2+ numbers).", "new": "2026-12-31-1200-free-shipping-filler-items-r1"}], "timely": null}

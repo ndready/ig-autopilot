@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "time": "15:43",
+  "scheduled_at": "2027-01-01T15:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "on payday, you're last in line to get paid.\n\nrent, the card, or you first? be honest.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'the first dollar goes to ___' is the same blank template as post 1. Replace it with a bold line.",
+      "'you're last in line to get paid' is a belief-flip people will answer. Lead with that.",
+      "'no judging' is filler. 'be honest' works better and ends the post."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

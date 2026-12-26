@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-01",
+  "time": "19:47",
+  "scheduled_at": "2027-01-01T19:47:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "guilt about december is a bill with no due date.\n\nyou can't pay it off. pay the card instead, and let the guilt go unpaid.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 64,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "'a bill with no due date' is a good belief-flip. Keep it.",
+      "'stop carrying it' is soft. Give the reader something to do with the guilt.",
+      "Post 0 is also december guilt. Move this one to a different day or change the angle."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-01-1947-guilt-about-december-is.jpg",
+  "card": "Guilt is a bill with ==no due date==."
+}

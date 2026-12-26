@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "time": "10:53",
+  "scheduled_at": "2027-01-01T10:53:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "december did something to your card statement.\n\nrate it 1 to 10. gifts, travel, or 'just this once' dinners dragged it down?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 65,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 4.9,
+    "pass": false,
+    "notes": [
+      "'rate your december, 1 to 10' is a generic engagement prompt. Open with a feeling about the card statement.",
+      "'what dragged the score down?' is open-ended. Offer three named choices so it can be answered in 3 words.",
+      "No stance. Say what you think dragged it down so people can push back."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
