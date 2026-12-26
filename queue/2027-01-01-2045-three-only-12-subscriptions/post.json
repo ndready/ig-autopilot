@@ -1,0 +1,170 @@
+{
+  "date": "2027-01-01",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Three 'only $12' subscriptions",
+  "angle": "Receipt with three example items, strike out two, count $432 a year ($36 a month). Action: a 10-minute card statement check, no shame.",
+  "pillar": "spending_traps",
+  "score": 72,
+  "hook_formula": 12,
+  "hook": "'It's only $12.' Three of them cost ==$432== a year.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "'It's only $12.' Three of them cost ==$432== a year.",
+      "score": 82
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who says 'it's only ==$12==.'",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==cancel== the thing you forgot.",
+      "score": 64
+    },
+    {
+      "formula": 22,
+      "text": "Your latte isn't the leak. Three ==$12== charges are.",
+      "score": 66
+    },
+    {
+      "formula": 6,
+      "text": "One card ==statement==, line by line.",
+      "score": 55
+    }
+  ],
+  "caption": "'It's only $12.' Three of them cost $432 a year.\nThree small charges is $36 a month. Ten minutes with your card statement, no shame, and you can cancel two of them. Example numbers.\nSave this for payday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.7,
+    "hook_words": 10,
+    "numbers": 5,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 ('the twist', 'Times twelve: $432 a year') repeats the number the hook already gave, so there's no surprise left. Make the turn the strike-out instead. Beat 3 line: 'Cancel two. Keep one. That's $144 a year, not $432.' The on-screen count could animate from $432 down to $144, which also pays off the closing line 'only $12 is true again'.",
+      "Beat 1 has no visual (null) and is plain text. The playbook says every beat needs something to see. Show three $12 price tags or three receipt lines stamped 'only $12' sliding in, so a sound-off viewer sees the scene and not just a sentence.",
+      "The caption's stuck-on 'Example numbers.' is the kind of disclaimer the playbook says to stop. Delete it, and don't replace it with a repeat. Use one plain line about the stakes: 'Nobody notices $12. Everybody notices $432.'",
+      "Shareability is weak because 'Save this for payday' names nobody. Last action: 'Send this to the friend who says \"it's only $12.\"' The brief didn't ask for a send CTA, and the playbook says to alternate save and send, so use send here if the last post used save. If you keep save, make it concrete: 'Save this for your first Sunday card check.'",
+      "The receipt items are vague ('Fitness app', 'Cloud storage'), and 'Cancel two' tells the viewer which to cut without knowing what they use. Use items people own, like 'Streaming', 'Meditation app', 'Extra cloud storage'. Make the action 'Cancel the two you forgot about'. Then the checklist step 'Circle every $12 charge' fits any statement: 'Circle charges you forgot about'.",
+      "The hook needs a quick think: 'Three of them cost $432 a year' asks the viewer to multiply. The number holds up, but it's only mild stakes. Consider the feeling-first version 'You've said \"it's only $12\" three times.' and let beat 2 land $432. 'Your latte isn't the leak' (formula 22) is a bolder, more arguable alternative that could drive more replies, but it risks sounding like the latte-myth trope. Test it, don't swap blindly."
+    ]
+  },
+  "scheduled_at": "2027-01-01T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 176",
+  "beats": [
+    {
+      "line": "It's only $12. Three of them cost $432 a year.",
+      "text": "'It's only $12.' Three of them cost ==$432== a year.",
+      "label": "sound familiar?",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Three small charges. $36 a month.",
+      "text": "Three charges, one statement",
+      "label": "the statement",
+      "visual": {
+        "type": "receipt",
+        "title": "Three ==$12== charges",
+        "items": [
+          [
+            "Streaming app",
+            "[-$12]"
+          ],
+          [
+            "Fitness app",
+            "[-$12]",
+            "cut"
+          ],
+          [
+            "Cloud storage",
+            "[-$12]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "A month",
+          "[-$36]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Times twelve: $432 a year.",
+      "text": "$432 a year",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$432",
+        "label": "a year from three ==$12== charges"
+      },
+      "cta": false
+    },
+    {
+      "line": "Ten minutes, no shame. Cancel two and 'only $12' is true again. Save this for payday.",
+      "text": "Ten minutes. Cancel two.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your card statement",
+          "Circle every $12 charge",
+          "Cancel two"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "'It's only $12.' Three of them cost ==$432== a year.",
+  "cover_sub": "bigger than you'd guess",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.08
+  }
+}

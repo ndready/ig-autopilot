@@ -111,3 +111,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.3s
+[autopilot] generate: 2027-01-01-1830-check-left-to-spend-before-you-tap-buy (reel, editor 6.6, hook #2 score 78, grade 2.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Beat 3 ('the twist', 'Times twelve: $432 a year') repeats the number the hook already gave, so there's no surprise left. Make the turn the strike-out instead. Beat 3 line: 'Cancel two. Keep one. That's $144 a year, not $432.' The on-screen count could animate from $432 down to $144, which also pays off the closing line 'only $12 is true again'.", "Beat 1 has no visual (null) and is plain text. The playbook says every beat needs something to see. Show three $12 price tags or three receipt lines stamped 'only $12' sliding in, so a sound-off viewer sees the scene and not just a sentence."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.7) -> rewrite: ['Beat 1 receipt total reads "Said three times / only $12". Three $12 charges don\'t total $12, and it blurs the joke. Write the total as "Total / $36 a month", or hold the total back so the count beat lands the reveal.', 'Beat 3 line "Cancel the two you forgot. $144, not $432." leaves out the number that feels good: you keep $288. Write "Cancel two. Keep $288 a year." Show $144 only as what\'s left, so the beat holds one idea and 2 numbers at most.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.7) -> rewrite: ['Shareability and CTA: nothing asks for a save or send, and every beat has cta:false. Add one CTA only, since the playbook says to alternate save and send. Save is the better fit here. Change the last line to \'Save this for your next statement check.\' Or use a send line that names a friend: \'Send to the friend who says "it\'s only $12".\'', "Beat 3 is the number pile-up. The versus shows $432, $144 and the spoken $288, which breaks the max of 2 numbers per frame. Drop $432 from the versus (it was already shown on beat 2). Show only 'cancel two = $288 kept' against 'keep one = $144 left', or use a single $288 as the focal number."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.1s
