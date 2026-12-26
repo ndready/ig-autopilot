@@ -1,0 +1,159 @@
+{
+  "date": "2027-01-01",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Check 'left to spend' before you tap buy",
+  "angle": "Do-it-tonight checklist: open your balance, subtract bills due before payday, write one left-to-spend number, check it before any buy. Save CTA.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 2,
+  "hook": "Stop checking your balance ==after== you tap buy.",
+  "style": "checklist",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Stop checking your balance ==after== you tap buy.",
+      "score": 78
+    },
+    {
+      "formula": 22,
+      "text": "Your balance is ==not== what you can spend.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke by the 20th, check ==before== you buy.",
+      "score": 72
+    },
+    {
+      "formula": 12,
+      "text": "\"My balance looks fine.\" That's the ==problem==.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to check first, ==then== buy.",
+      "score": 62
+    }
+  ],
+  "caption": "Stop checking your balance after you tap buy.\nSubtract the bills due before payday and write one number. In our example, a $1,450 balance is really $270 left to spend.\nSave this for payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 65,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 9,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 ('Stop checking your balance ==after== you tap buy.', label 'sound familiar?') is text only. A sound-off viewer gets no scene. Add a visual: a checkout screen with a 'Buy' button next to a balance reading $1,450, or a flip showing 'tap buy' then 'check balance'. The question label also needs a better line. Try 'the order you do it in'.",
+      "The hook is clear and needs no math, but 'Stop...' is an order, and the playbook says to take the reader's side first. Try the draft's own alt, 'Your balance is ==not== what you can spend.' It's a belief flip with no number. Or keep the scene and soften it: 'Most of us check our balance ==after== we tap buy.' That reads like the older sibling, not a scold.",
+      "Stakes are weak. $270 left to spend is a fact, not a feeling. Add the consequence in plain words on the twist beat, for example 'That $200 order? It's most of what you've got until payday.' Don't invent a stat. Show the pain with a named item ('the Target run', 'Friday takeout') against the $270.",
+      "Beat 2 repeats itself. The headline text says 'Do it ==tonight==', and the checklist title says 'Do this tonight'. Make the headline the payoff, like 'One number. Written down.', and keep the title as is. Beat 3 also shows $270 in the text and again in the versus card. Keep the text to 'Really ==$270== left' and let the versus card carry $1,450.",
+      "The ending misses the dry loop-back to the hook. The last beat 'Check ==$270== first, then buy' has no visual, and the CTA line is flat. Show a receipt-style 'left to spend: $270' sticky note, then close with 'Check first. Tap second. Save this for payday.' That loops to the hook and keeps one save CTA.",
+      "Talkability is low because nothing invites a reply. The caption just repeats the hook and the math. End it with a 3-word question such as 'What's your number?', or add a bold line like 'Your banking app is lying by omission.' It also helps to say who it's for: 'for anyone broke by the 20th'."
+    ]
+  },
+  "scheduled_at": "2027-01-01T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 175",
+  "beats": [
+    {
+      "line": "Stop checking your balance after you tap buy.",
+      "text": "Stop checking your balance ==after== you tap buy.",
+      "label": "sound familiar?",
+      "cta": false
+    },
+    {
+      "line": "Tonight, subtract bills due before payday. Write one number.",
+      "text": "Do it ==tonight==",
+      "label": "the steps",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your balance",
+          "Subtract bills due before payday",
+          "Write one left-to-spend number",
+          "Check it before any buy"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$1,450 balance, $1,180 in bills. Really $270 left to spend.",
+      "text": "Really ==$270== left to spend",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "your balance",
+          "value": "$1,450",
+          "note": "what the app shows"
+        },
+        "right": {
+          "label": "left to spend",
+          "value": "$270",
+          "note": "after bills, before payday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Check $270 first, then tap buy. Save this for payday.",
+      "text": "Check ==$270== first, then buy",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Check before you tap buy",
+  "cover_sub": "your balance is lying",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.277
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-01T20:30:00-05:00",
+    "status": "queued"
+  }
+}

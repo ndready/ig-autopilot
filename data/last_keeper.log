@@ -94,3 +94,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.0s
+[autopilot] generate: 2027-01-01-1200-a-2-400-paycheck-in-four-lines (reel, editor 6.4, hook #The Callout score 82, grade 1.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-01 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Beat 1 ('Stop checking your balance ==after== you tap buy.', label 'sound familiar?') is text only. A sound-off viewer gets no scene. Add a visual: a checkout screen with a 'Buy' button next to a balance reading $1,450, or a flip showing 'tap buy' then 'check balance'. The question label also needs a better line. Try 'the order you do it in'.", "The hook is clear and needs no math, but 'Stop...' is an order, and the playbook says to take the reader's side first. Try the draft's own alt, 'Your balance is ==not== what you can spend.' It's a belief flip with no number. Or keep the scene and soften it: 'Most of us check our balance ==after== we tap buy.' That reads like the older sibling, not a scold."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.6) -> rewrite: ["The hook and beat 1 don't match. The brief hook is 'You check your balance ==after== you tap buy.', but beat 1 opens with 'Your balance is ==not== what you can spend.' Pick one. The belief flip (formula 22, score 78) is clearer and nobody can answer 'no' to it. If you keep the 'after you tap buy' version, make it a named scene instead of a blanket claim, e.g. 'You check your balance after the Target checkout.'", "The receipt in beat 4 has four dollar amounts ($1,450, -$1,180, -$200, $270) on one frame. The playbook caps frames at 2 numbers. Cut it to 'Balance $1,450' and 'Left to spend $270', or show only 'Bills before payday -$1,180' and 'Left $270'. Also, $1,450 - $1,180 - $200 is $70, so a $270 total under a 'cut' line reads as a math error. Drop the Target row from the receipt, because the versus beat already covers it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] generate: editor 6.3 (best 6.6) -> rewrite: ["The hook and beat 1 don't match. The brief hook is 'You check your balance ==after== you tap buy.', but beat 1 opens with 'Your balance is ==not== what you can spend.' Pick one. The belief flip (formula 22, score 78) is clearer and nobody can answer 'no' to it. If you keep the 'after you tap buy' version, make it a named scene instead of a blanket claim, e.g. 'You check your balance after the Target checkout.'", "The receipt in beat 4 has four dollar amounts ($1,450, -$1,180, -$200, $270) on one frame. The playbook caps frames at 2 numbers. Cut it to 'Balance $1,450' and 'Left to spend $270', or show only 'Bills before payday -$1,180' and 'Left $270'. Also, $1,450 - $1,180 - $200 is $70, so a $270 total under a 'cut' line reads as a math error. Drop the Target row from the receipt, because the versus beat already covers it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 18.3s
