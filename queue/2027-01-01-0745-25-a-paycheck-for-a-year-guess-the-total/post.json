@@ -1,0 +1,172 @@
+{
+  "date": "2027-01-01",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "$25 a paycheck for a year: guess the total",
+  "angle": "Quiz with options $250, $650, $1,300. Answer is $650 (26 paychecks, example). Starts the year with a tiny first step.",
+  "pillar": "first_1000",
+  "score": 75,
+  "hook_formula": 12,
+  "hook": "You think $25 a paycheck is ==nothing==. Guess again.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "You think $25 a paycheck is ==nothing==. Guess again.",
+      "score": 78
+    },
+    {
+      "formula": 22,
+      "text": "Saving $25 isn't pointless. It's ==$650==.",
+      "score": 68
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who says $25 is ==nothing==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you how fast ==$25== adds up.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to start ==small==.",
+      "score": 62
+    }
+  ],
+  "caption": "You think $25 a paycheck is nothing. Guess again.\nPaid every two weeks, $25 a paycheck adds up to $650 in a year. That's 65% of your first $1,000, and it's just an example. Paid monthly, the same $25 is $300.\nSend this to the friend who says $25 is nothing.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 9,
+    "numbers": 10,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook 'You think $25 a paycheck is ==nothing==. Guess again.' leans on one highlighted abstract word, which the playbook says to stop. It also tells the viewer what they think. Name a scene and a feeling instead, e.g. 'Your $25 a paycheck feels like a rounding error. It isn't.' Keep $25 as the only number and highlight $25 or the scene, not 'nothing'.",
+      "The audience is paid monthly, but the whole example uses 26 biweekly paychecks. The monthly figure ($300) is buried in the caption, so for most viewers the reel's $650 isn't their number. Either make the quiz match monthly pay ('$25 a month for a year? $120, $300, $600') or put 'paid every 2 weeks' on screen in beat 1, not only as a small label in beat 2.",
+      "Beat 2 line '26 paychecks a year. $250, $650 or $1,300?' is a chain of four numbers, and the quiz frame shows $25 plus three options. Cut the spoken line to 'Paid every two weeks. Pick one.' and let the screen carry the options. That keeps the quiz readable without doing math.",
+      "Beat 3 voice adds '65% of your first $1,000' on top of 26 x $25 = $650, plus four growth rows. That's too many numbers in one frame, and the percentage is a flagged weak pattern. Say 'That's most of your first $1,000' or 'Two-thirds of the way to $1,000' and keep the growth visual to 3 rows (pay 1, pay 13, pay 26).",
+      "Beat 4 'Nothing, it turns out, is $650.' is clumsy, and it stacks an action on top of the caption's send CTA, which breaks the one-CTA rule. Replace with a dry loop-back like 'So, $25 was never nothing. Set a $25 transfer for payday.' Then make the caption CTA either save or send, not both an action and a send. Keep the 'friend who says $25 is nothing' line only if you drop the on-screen action."
+    ]
+  },
+  "scheduled_at": "2027-01-01T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 171",
+  "beats": [
+    {
+      "line": "You think $25 a paycheck is nothing? Guess again.",
+      "text": "You think $25 a paycheck is ==nothing==. Guess again.",
+      "label": "guess",
+      "cta": false
+    },
+    {
+      "line": "26 paychecks a year. $250, $650 or $1,300?",
+      "text": "Guess the ==total==",
+      "label": "example: paid every 2 weeks",
+      "visual": {
+        "type": "quiz",
+        "question": "$25 a paycheck for a year?",
+        "options": [
+          "$250",
+          "$650",
+          "$1,300"
+        ],
+        "answer": "$650"
+      },
+      "cta": false
+    },
+    {
+      "line": "It's $650. That's 65% of your first $1,000.",
+      "text": "26 x $25 = ==$650==",
+      "label": "the twist",
+      "visual": {
+        "type": "growth",
+        "title": "$25 a paycheck, ==26== times",
+        "items": [
+          [
+            "pay 1",
+            "$25"
+          ],
+          [
+            "pay 6",
+            "$150"
+          ],
+          [
+            "pay 13",
+            "$325"
+          ],
+          [
+            "pay 26",
+            "$650"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Nothing, it turns out, is $650. Set a $25 transfer for payday.",
+      "text": "Nothing = ==$650==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$650",
+        "label": "Set a ==$25== transfer for payday"
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "$25 is nothing?",
+  "cover_sub": "most people guess wrong",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 21.712
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-01T09:45:00-05:00",
+    "status": "queued"
+  }
+}

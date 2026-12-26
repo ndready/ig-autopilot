@@ -34,3 +34,20 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-26 05:12:54.817209999 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 15.6s
+[autopilot] generate: 2026-12-31-1200-free-shipping-filler-items-r1 (reel, editor 6.9, hook #17 score 86, grade -0.5, gate pass)
+[autopilot] keeper: replaced 2026-12-31-1200-free-shipping-filler-items (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2026-12-31-1200-free-shipping-filler-items-r1
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking', 'text'], 4614 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Hook 'A $25 transfer feels like nothing. Guess the total.' opens with a feeling, which is good. 'Guess the total' is a homework prompt, though, and the screen doesn't show the three options yet. Try 'You think $25 a paycheck is nothing. Guess again.' Or put the quiz options on beat 1 so the thumb has something to play with.", "Stakes are weak. $650 is a small number, and the quiz makes it a trick question where $250 and $1,300 are obvious decoys. Keep $650 but frame the feeling, e.g. 'That's a free month of rent cushion.' Or raise the example: $50 a paycheck is $1,300, which is most of the $1,000 promise. If you keep $25, tie it to the first $1,000: 'Add $25 a paycheck and you're 65% to your first $1,000.' That is one number the viewer can feel."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook 'You think $25 a paycheck is ==nothing==. Guess again.' leans on one highlighted abstract word, which the playbook says to stop. It also tells the viewer what they think. Name a scene and a feeling instead, e.g. 'Your $25 a paycheck feels like a rounding error. It isn't.' Keep $25 as the only number and highlight $25 or the scene, not 'nothing'.", "The audience is paid monthly, but the whole example uses 26 biweekly paychecks. The monthly figure ($300) is buried in the caption, so for most viewers the reel's $650 isn't their number. Either make the quiz match monthly pay ('$25 a month for a year? $120, $300, $600') or put 'paid every 2 weeks' on screen in beat 1, not only as a small label in beat 2."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 6.5) -> rewrite: ["Stakes are weak and the draft drifts from the brief. The brief's answer was $650 (26 paychecks), but the draft switched to paid monthly and 12 x $25 = $300. The math is right, but a $300 reveal is a small 'no way'. Keep the brief's 26 paychecks: 'Paid every two weeks' with options $250 / $650 / $1,300, answer $650, and 'Two thirds of your first $1,000.' If you keep monthly, say so in the hook scene and raise the number, for example $50 a paycheck = $600.", "Beat 1 has no visual, just text. The hook beat is the one a sound-off viewer sees first. Show a payday notification or receipt with a '$25 transfer' line next to a tiny coin or 'rounding error' stamp. Then the quiz starts on beat 2 with something already on screen."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 21.7s
