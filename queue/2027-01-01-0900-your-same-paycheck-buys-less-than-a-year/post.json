@@ -1,0 +1,174 @@
+{
+  "date": "2027-01-01",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Your same paycheck buys less than a year ago",
+  "angle": "Example: a $3,000 month buys what $2,893 did a year ago at 3.7% prices (Nov CPI), so $107 less. Then one small bump to your payday transfer.",
+  "pillar": "paycheck_math",
+  "score": 70,
+  "hook_formula": 22,
+  "hook": "Your paycheck is ==not== smaller. Groceries cost more.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your paycheck is ==not== smaller. Groceries cost more.",
+      "score": 82
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who feels ==poorer== on the same pay.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the same paycheck ==shrinks==.",
+      "score": 64
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to feel ==poorer== on the same pay.",
+      "score": 62
+    },
+    {
+      "formula": 10,
+      "text": "If your pay hasn't moved, ==read this==.",
+      "score": 58
+    }
+  ],
+  "caption": "Your paycheck isn't smaller. Groceries cost more.\nExample: at 3.7% prices (Nov CPI, a national average), your $3,000 buys what $2,893 did a year ago. That's about $107 less a month, about $1,284 a year. The item split is an illustration, not your bill. Small move: raise your payday transfer from $50 to $70.\nSend this to the friend whose raise vanished.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 89,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.3,
+    "hook_words": 8,
+    "numbers": 5,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the core math checks out ($3,000 / 1.037 = $2,893, $107 x 12 = $1,284, and the receipt lines sum to $1,284). The problem is the story around it. The 3.7% is a headline inflation figure, not a grocery figure, so 'Groceries cost more' in the hook and caption overclaims. Change the hook to 'Your paycheck is ==not== smaller. Everything costs more.' or 'Same pay. Everything quietly costs more.' Also confirm the 3.7% Nov CPI number against the real release before publishing.",
+      "Receipt beat: the 4 line items ($480, $300, $204, $300) plus the $1,284 total and title put 6 numbers on one frame, which breaks the 2-number rule. The split is also invented, and a caption disclaimer doesn't fix that for a sound-off viewer. Cut to 3 lines with no dollar amounts on the items, such as Groceries, Gas, Friday takeout, and let the single $1,284 total be the only number. Or drop the receipt and use a 12-month count-up to $1,284.",
+      "Beat 1 is text only, so it's the weakest frame for a sound-off viewer. Give it a visual. For example, a paycheck showing $3,000 on both sides, with a grocery receipt next to it that has a 'Friday takeout' line, so the contradiction is seen and not just read.",
+      "Final beat: three ideas in one (raise the transfer to $70, 'Prices moved. So did you.', send to a friend). $70 is arbitrary, and the voice never says 'from $50', so most viewers won't know what it's up from. Write 'Add $20 to your payday transfer.' with the count visual reading '+$20'. Add a dry loop-back like 'Your paycheck didn't shrink. Your transfer can grow.' Keep the send CTA to one line.",
+      "CTA wording clashes with the premise: 'Send this to whoever's raise vanished' implies they got a raise, but the post is about pay that didn't move. Use 'Send this to the friend who says their pay feels smaller.' This matches the playbook's rule of naming a friend that fits the topic. Also trim the caption, which repeats the whole reel."
+    ]
+  },
+  "scheduled_at": "2027-01-01T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 172",
+  "beats": [
+    {
+      "line": "Your paycheck is not smaller. Groceries cost more.",
+      "text": "Your paycheck is ==not== smaller. Groceries cost more.",
+      "label": "same pay",
+      "cta": false
+    },
+    {
+      "line": "Your $3,000 buys what $2,893 did. About $107 less.",
+      "text": "About ==$107== less a month",
+      "label": "the gap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "a year ago",
+          "value": "$2,893",
+          "note": "paid for one basket"
+        },
+        "right": {
+          "label": "today",
+          "value": "$3,000",
+          "note": "pays for it now"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "About $1,284 a year.",
+      "text": "Where it ==hides==",
+      "label": "the year",
+      "visual": {
+        "type": "receipt",
+        "title": "Where ==$1,284== hides, a year",
+        "items": [
+          [
+            "Groceries",
+            "[-$480]"
+          ],
+          [
+            "Gas",
+            "[-$300]"
+          ],
+          [
+            "Friday takeout",
+            "[-$204]"
+          ],
+          [
+            "Everything else",
+            "[-$300]"
+          ]
+        ],
+        "total": [
+          "About a year",
+          "[-$1,284]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Raise your payday transfer to $70. Prices moved. So did you. Send this to whoever's raise vanished.",
+      "text": "Prices moved. So did ==you==.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$70",
+        "label": "payday transfer, up from ==$50=="
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Same paycheck, pricier groceries",
+  "cover_sub": "Prices ate it quietly",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.536
+  }
+}

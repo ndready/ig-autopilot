@@ -51,3 +51,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 21.7s
+[autopilot] generate: 2027-01-01-0745-25-a-paycheck-for-a-year-guess-the-total (reel, editor 6.5, hook #12 score 78, grade 0.6, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.2 (best 5.2) -> rewrite: ["Accuracy: beat 2 says 'Prices rose 3.7%. That's $107 off your $3,000.' But 3.7% of $3,000 is $111, not $107. The $107 comes from $3,000 minus $2,893, which is the price-rise math run backwards. Anyone who checks will find the gap. Write 'Prices rose 3.7%. Your $3,000 now buys what $2,893 did.' Then the $107 follows cleanly.", "Accuracy: the 3.7% is Nov CPI, a national average over 12 months, but the copy says 'last January' and states it as your personal loss. Say 'about $107 less' and name the source once in the caption, e.g. 'at 3.7% prices (Nov CPI)'. Don't present an average as your own bill."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: the core math checks out ($3,000 / 1.037 = $2,893, $107 x 12 = $1,284, and the receipt lines sum to $1,284). The problem is the story around it. The 3.7% is a headline inflation figure, not a grocery figure, so 'Groceries cost more' in the hook and caption overclaims. Change the hook to 'Your paycheck is ==not== smaller. Everything costs more.' or 'Same pay. Everything quietly costs more.' Also confirm the 3.7% Nov CPI number against the real release before publishing.", "Receipt beat: the 4 line items ($480, $300, $204, $300) plus the $1,284 total and title put 6 numbers on one frame, which breaks the 2-number rule. The split is also invented, and a caption disclaimer doesn't fix that for a sound-off viewer. Cut to 3 lines with no dollar amounts on the items, such as Groceries, Gas, Friday takeout, and let the single $1,284 total be the only number. Or drop the receipt and use a 12-month count-up to $1,284."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 6.4) -> rewrite: ["Hook: 'Your paycheck is ==not== smaller. Everything costs more.' is easy to get with no math, but it drops the brief's strongest number and highlights the abstract word 'not'. The playbook says to stop single abstract-word highlights, and this is a cousin of the 'You're not bad with money' flip that flopped. Try 'Your same paycheck buys ==$107== less than last January.' or 'Same $3,000 paycheck. ==$107== less life.' Feeling first, one number, highlight the number.", "Beat 1 visual: a versus showing $3,000 on both sides gives a sound-off viewer nothing to see, and the cost-up point is carried only by a small note. Show the contrast with named items instead, for example a receipt 'Friday takeout' / 'Target run' / 'Groceries' with last year's price crossed out next to this year's. Keep it to 2 numbers per frame."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 19.5s
