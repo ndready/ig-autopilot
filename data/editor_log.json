@@ -1,53 +1,5 @@
 [
   {
-    "kind": "carousel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Cover: 'Saving feels huge because it's ==monthly==, not weekly.' reads like an explanation. It has no number and leans on the abstract word 'monthly', which the playbook says to stop. The brief's hook was better. Use it: 'Saving $217 a month feels huge. ==$50== a week doesn't.' The two numbers are a direct A-vs-B contrast, so that's allowed. Keep 'Same $1,000. Smaller bites.' as the sub.",
-      "Accuracy and consistency: the checklist item 'Paid monthly? Move $200 on payday' brings in a third number that matches nothing else. $200 a month is not the $217 on the versus slide. It also gives $800 after 4 months and $1,000 only after 5 months, so it breaks the '20 weeks' promise. The audience is paid monthly, so fix it properly. Write 'Paid monthly? Move $217 on payday' and keep the 20-week page, or lead with the $217 monthly version. Either way, use only $50 and $217.",
-      "Table slide: the values '[+$250]' and '[+$500]' are wrapped in square brackets. If that isn't the renderer's highlight syntax, the brackets will show on screen and look like leftover placeholders. The earlier lint error was a design problem, so confirm the format, or write '$250', '$500', '$750' and '$1,000' plainly. Also add 'Week 1 $50' as the first row so the climb starts at the first transfer.",
-      "Stakes are low. The only big number is $1,000 and it's buried. The $2,600 for a year appears only in the caption. Add it on the big-number slide or the table as one line: '$50 x 52 = $2,600 in a year.' Drop the 'in 20 weeks' framing on slide 3 if it crowds the slide. The reader should see a year-sized payoff, not just a first win.",
-      "Talkability: it's helpful but safe, and nothing is a little bold. Add a stance on slide 2 or the CTA that takes the reader's side. For example, change 'Big monthly goals get ==skipped==' to 'Your savings goal isn't too big. It's too monthly.' Slides 2 and 5 are text-only paragraphs between the visual slides. Trim each body to one short line, or turn slide 5 into a mini steps layout, so a sound-off viewer isn't reading paragraphs."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Cover and slide 4 both lean on the same $217-vs-$50 contrast, and the cover needs a beat of mental math. The line 'Saving $217 a month feels huge. $50 a week doesn't.' names no scene the reader owns. Try leading with the feeling: 'Saving $217 a month feels impossible. $50 a week doesn't.' Keep the sub as is, but swap 'Same $1,000. Smaller bites.' for 'Same money. Different feeling.' so the cover doesn't repeat the caption.",
-      "The audience is paid monthly, yet the checklist says 'Set the $50 auto transfer' weekly, and the last item says 'Paid monthly? Move $217 on payday'. That cancels the weekly trick. Replace the four items with three, as the brief says: 'Pick Friday as transfer day', 'Set a $50 weekly auto transfer', 'Name it First $1,000'. Then add one line on slide 4 or 5: 'Paid monthly? Pre-fund 4 weeks on payday.' Otherwise the reader won't know how to do it.",
-      "Slide 2 title 'Your savings goal isn't too big. It's too monthly.' is clever but abstract, and its body 'Rent and cards all land at once' carries the real point. Make the felt scene the title: 'Rent, cards and a $217 transfer all hit on payday.' Keep $50 for the body: '$50 on a Friday slips past them.' That is the bold, side-taking line people will reply to.",
-      "Slide 3 sets '$2,600 in a year' as the big number, but the post is about the first $1,000. Two targets blur the one idea. Also $217 x 12 = $2,604, not $2,600, so a sharp reader may notice the rounding. Either make the big number '$1,000 in 20 weeks' (the promise) and put $2,600 in the body as 'and $2,600 by next December', or say '$217 a month is about $50 a week'.",
-      "Slide 6 'if you slip' has an empty body and three math lines that read like a ledger: '1 week missed [-$50]' is confusing. Rewrite as plain text: title 'Missed a week? Add a week.', body 'Week 20 becomes week 21. You still land on $1,000.' The CTA 'Send this to the friend who says $217 a month is impossible' is 12 words. Cut to 'Send this to the friend who says saving is impossible.' Also vary it from the last send CTA if one ran recently."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Slide 4 breaks the idea and the math. 'Paid monthly? Pre-fund 4 weeks on payday' shows 4 x $50 = $200, not the $217 from the cover. It also undercuts 'Friday is quieter than payday' and the 'pick Friday' step. Replace it with a compare slide using bars: '$217 on payday' vs '$50 on a Friday', with one line saying it's the same money over a year. Or drop the pre-fund idea entirely.",
-      "The checklist doesn't match the brief. It says 'Pick Friday as transfer day', but the brief and the audience (paid monthly, broke before payday) point to picking the payday. Use 'Pick the day: payday or Friday', then 'Set a $50 weekly auto transfer', then 'Name it First $1,000'. If Friday stays, say it comes out of money already budgeted, or you'll feel the squeeze before payday.",
-      "The table slide shows '[+$50]', '[+$250]' with literal square brackets. That reads like unfilled placeholders and was probably the earlier design-lint failure. Write '+$50', '+$250', '+$500', '+$750' and '+$1,000' with no brackets. Add a Week 20 row label like 'First $1,000 done' so the slide pays off the hook.",
-      "The cover works, but 'impossible' is stronger than the brief's 'huge' and slightly overclaims. Because $217 vs $50 needs a beat to see it's the same money, put the answer on the cover sub: 'Same money: $50 x 52 weeks is about $217 a month.' The hook then lands in one second and the sub carries the proof. 'Same money. Different feeling.' appears again in the CTA body, so vary the CTA.",
-      "The big slide's 'Keep going and it's $2,600 by next December' adds a third number to a slide whose point is $1,000. It dilutes the payoff and sounds like a promise. Cut it, or move it to the missed-week slide as a single line. Also make the CTA body specific: 'Send this to the friend who says it's only $10 a week, it won't add up.' That tags a person and adds a bit of bite."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Accuracy: beat 2 says \"Withholding takes $220. Payroll tax takes $77.\" Payroll tax is withheld too, so this reads as two different things. Write \"Federal tax takes $220. Payroll tax takes $77.\" The $77 is also rounded from $76.50, so the total is $703.50. Keep $703 but say \"about $703\" on screen, as the brief does.",
-      "Accuracy: the 22% is only withholding, not the final bill, and some can come back at filing. The close \"The $1,000 was never all yours\" overstates it. Replace it with a dry loop-back like \"Spend the $703. The other $297 was never in the plan.\" Add \"Example numbers, your rate may differ\" on screen or in the caption.",
-      "Visual: beats 1 and 4 have no visual, so half the reel is text on paper. For beat 1, show a $1,000 bar shrinking to a $703 bar (versus or bars). For beat 4, show a checklist or a $703 stack. The last beat should return to the hook's image.",
-      "Visual and structure: beats 2 and 3 both end on $703 (split \"You keep $703\", then count $703), so the twist adds nothing new. Make beat 3 the real twist, \"State tax takes more\", with a count showing a range like \"$650-$700\". Or drop the \"You keep\" row from the split and let beat 3 reveal it.",
-      "Hook consistency: the on-screen hook says \"lands as $700\" and the body says $703. Use \"about $700\" or \"~$700\" in the beat text so the number matches everywhere. The hook is otherwise strong: a thing they own, one A-vs-B contrast, no math needed."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.6,
     "pass": false,
@@ -3464,6 +3416,54 @@
       "'before or after, which one are you?' has no clear referent. Spell out the two habits.",
       "Tapping buy first and checking after is the scene, and guilt is the feeling. Use both.",
       "End with a 3-word answer: before or after."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Every calculation checks out: 13 x $700 = $9,100, $700 / $50 = 14 weeks, $9,100 / $50 = 182 weeks, $1,000 / $50 = 20 weeks, 52 x $50 = $2,600. The problem is the premise. $700 a week in bills is about $3,000 a month, which is more than the $2,800 take-home this audience typically has. Use $400 a week instead: three months is $5,200, one week is $400, and $50 a week gets there in 8 weeks. Update every slide and the caption to match.",
+      "Slides 4, 5, 6 and 9 repeat the same $50-a-week, 14-week numbers four times, and the slide 4 versus card is a chain of numbers ($9,100, 182 weeks, $700, 14 weeks). Cut the table slide, which duplicates the checklist and bars. Merge the math slide into the versus slide, or drop the versus 'note' lines and let the bars show the gap. That gives a tighter 8 slides with a different visual on each.",
+      "Slide 2 body: 'It's also where a lot of people quit.' 'A lot' is vague and reads like an invented stat. Write 'Sounds responsible. It's also where you quit by week three.' or 'It's also where the plan dies.' Keep the felt problem and drop the claim.",
+      "Slide 10 body: 'Examples, not advice.' is a stuck-on disclaimer, which the playbook says to stop. Replace it with a dry loop-back to the hook, e.g. 'One week first. Three months can stop sounding fake later.' The caption also has no today-action line. Add 'Set a $50 transfer for payday.'",
+      "Slide 6 labels like 'Week 14: one week' are clumsy, and the '[+$50]' brackets look like leftover markup. Use 'Week 14 / one week of bills' as label and value, drop the brackets, and keep at most 2 numbers per row. For talkability, make slide 7 bolder than 'too small to matter'. Try '\"$400 won't fix anything.\" It fixes the $400 surprise.' That is a line people will reply to."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Pay cycle clash. The checklist says 'Move $50 a week' and the caption says 'Set a $50 transfer for payday', but this audience is paid monthly. One $50 transfer a month takes 8 months, not 8 weeks. Pick one: 'Move $200 on payday ($50 a week)' in both places, and say 'about 2 months' instead of 'in 8' weeks if you go monthly.",
+      "Hook: 'sounds fake' is vague. Does it mean untrue or out of reach? Try 'Three months of bills feels impossible. Start with ==one week==.' It names the feeling clearly, still has no math and stays under 10 words. Keep ==one week== as the only highlight.",
+      "The caption ends with two CTAs: 'Set a $50 transfer for payday' and then 'Send this to the friend...'. The playbook says one CTA per post. Keep the do-it-today action in the caption and let the final slide carry the send prompt. Or cut the action line and keep only the send line. Also add a 3-word comment question to the caption, for example 'What's your week?'.",
+      "Too many ideas on one post. Slide 4 puts three goals on one set of bars ($400, $1,000, $5,200), and the table adds a fourth number, $2,600. The post is meant to be one idea: start with one week. Cut the $1,000 bar to a 2-bar compare of $400 vs $5,200. Move the $1,000 and $2,600 to a single payoff line, since the $1,000 is the account's promise. Also, the table's 'total' row reads 'Every week / $50', which isn't a total. Change it to 'Year one: $2,600'.",
+      "Weak spots in the copy. 'The one that usually lands on a card' is an unsupported claim, so write 'The one that lands on a card if you have no cushion.' Two 'myth' step slides (2 and 5) use the same format. Make slide 5 a compare or a flip instead. The brief example was $700 a week ($9,100), but the draft uses $400 and $5,200. That's fine if every slide matches. Check the cover sub, which could carry '$400 a week' so the reader pictures it. Also confirm 'step', 'big' and 'table' match the renderer's layout names, since the last version failed a design lint."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Slide 5 (versus) has the values swapped. 'no cushion' shows $400 and 'one week saved' shows $0, which is backwards and contradicts the notes next to them. Fix: left 'no cushion' = $0, 'Surprise bill goes on a card'. Right 'one week saved' = $400, 'Surprise bill gets paid in cash'. This is the one accuracy error that must be fixed before publishing.",
+      "Slide 5 is also a weak idea. The quote '$400 won't fix anything.' is a straw man nobody said, so the versus slide doesn't push the story forward. Rewrite the title as a feeling the reader has, like 'A $400 cushion is too small to matter.', then let the versus disprove it with a real scene such as a $380 car repair.",
+      "Slide 8 (table) is ambiguous. The rows are running balances ($400, $1,000, $1,600) but they're labelled '+$', so a reader will add them up and expect more than the $2,400 total. Change the cells to plain balances ('$400', '$1,000', '$1,600') and label the column 'Saved so far'. Or give the rows as paydays: 'Month 2 / $400', 'Month 5 / $1,000', 'Month 12 / $2,400'. Drop 'Month 8: keep going', which is filler.",
+      "Slides 3 and 4 repeat each other. The big $5,200 and the bars both say 'one week is small, three months is huge'. Merge them: keep the bars slide with the 13 x $400 line as its subtitle, and free a slide for the felt problem (the scene of a surprise bill hitting the card). That also stops the draft stacking big, bars and versus, which are all number-vs-number slides.",
+      "Cut the repeated 'Example:' labels and the stuck-on 'Examples, not advice.' in the CTA, because the playbook says to stop stuck-on disclaimers. Trim the cover hook to 10 words or fewer, e.g. 'Three months of bills feels fake. Start with ==one week==.' The caption closer 'What's your week?' is vague, so use 'What's your weekly bill number?' if you want a 3-word answer."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Slide 5 title \"A $400 cushion is too small to matter.\" reads as the claim the post argues against, so a skimmer could take it as the post's own advice. Rewrite it as the real point: \"$400 is small. It still beats $0 when the repair shop calls.\"",
+      "Slide 2 body \"It's also where a lot of plans quit.\" uses a vague phrase and an unbacked claim. Replace it with a plain feeling: \"Sounds responsible. Feels impossible on a $2,800 paycheck.\" That takes the reader's side and drops the stat nobody can verify.",
+      "Slide 4 is all text and no visual. \"That's why one week matters more than it looks\" is filler. Turn it into a receipt or flip: \"$380 repair, no cushion = card\" and let the versus slide carry the payoff. Or cut the slide and the deck tightens to 8.",
+      "Stakes are soft. $400 and $5,200 are fine, but the pull is in the table's $2,400 in a year and the first $1,000 by month 5. Put \"$1,000 by month 5\" on the cover sub or the cta so the reader sees where one week leads. The brief promised it, and the draft only hints at it.",
+      "The deck has two CTAs: a send prompt on the last slide and \"What's your weekly bill number?\" in the caption. The playbook says one CTA only. Keep the send line and end the caption on the do-it-today action: \"Add up one week of bills tonight.\" Also add one dry loop-back to the hook, e.g. \"Three months can wait. One week can't.\""
     ]
   }
 ]

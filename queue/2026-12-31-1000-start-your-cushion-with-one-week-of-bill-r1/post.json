@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-31",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "myth",
+  "hook_formula": 12,
+  "topic": "Start your cushion with one week of bills, not three months",
+  "angle": "Example: bills of $700 a week make three months about $9,100, so the big number is why people quit, while one week plus your first $1,000 is doable. (rewrite: previous version was weak: design lint error)",
+  "hook": "Three months of bills sounds fake. Start with ==one week==.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "Three months of bills sounds fake. Start with ==one week==.",
+      "score": 88
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to start with ==one week== of bills.",
+      "score": 79
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "The three-month rule is why you ==quit==.",
+      "score": 76
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "Your first cushion is ==$700==, not $9,100.",
+      "score": 72
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "If three months of bills feels fake, ==read this==.",
+      "score": 70
+    }
+  ],
+  "caption": "Three months of bills sounds fake. Start with one week.\nExample: if your bills are $700 a week, three months is $9,100. One week is $700, and $50 a week gets you there in 14.\nSend this to the friend who thinks it's three months or nothing.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 10,
+    "numbers": 28,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Every calculation checks out: 13 x $700 = $9,100, $700 / $50 = 14 weeks, $9,100 / $50 = 182 weeks, $1,000 / $50 = 20 weeks, 52 x $50 = $2,600. The problem is the premise. $700 a week in bills is about $3,000 a month, which is more than the $2,800 take-home this audience typically has. Use $400 a week instead: three months is $5,200, one week is $400, and $50 a week gets there in 8 weeks. Update every slide and the caption to match.",
+      "Slides 4, 5, 6 and 9 repeat the same $50-a-week, 14-week numbers four times, and the slide 4 versus card is a chain of numbers ($9,100, 182 weeks, $700, 14 weeks). Cut the table slide, which duplicates the checklist and bars. Merge the math slide into the versus slide, or drop the versus 'note' lines and let the bars show the gap. That gives a tighter 8 slides with a different visual on each.",
+      "Slide 2 body: 'It's also where a lot of people quit.' 'A lot' is vague and reads like an invented stat. Write 'Sounds responsible. It's also where you quit by week three.' or 'It's also where the plan dies.' Keep the felt problem and drop the claim.",
+      "Slide 10 body: 'Examples, not advice.' is a stuck-on disclaimer, which the playbook says to stop. Replace it with a dry loop-back to the hook, e.g. 'One week first. Three months can stop sounding fake later.' The caption also has no today-action line. Add 'Set a $50 transfer for payday.'",
+      "Slide 6 labels like 'Week 14: one week' are clumsy, and the '[+$50]' brackets look like leftover markup. Use 'Week 14 / one week of bills' as label and value, drop the brackets, and keep at most 2 numbers per row. For talkability, make slide 7 bolder than 'too small to matter'. Try '\"$400 won't fix anything.\" It fixes the $400 surprise.' That is a line people will reply to."
+    ]
+  },
+  "scheduled_at": "2026-12-31T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 167",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Three months of bills sounds fake. Start with ==one week==.",
+      "sub": "A cushion you'll actually build",
+      "kicker": "myth or math"
+    },
+    {
+      "template": "step",
+      "label": "myth",
+      "title": "\"Save ==three months== of bills first.\"",
+      "body": "Sounds responsible. It's also where a lot of people quit."
+    },
+    {
+      "template": "big",
+      "number": "$9,100",
+      "title": "Three months of bills. Example: $700 a week.",
+      "body": "13 weeks x $700. No wonder it feels fake."
+    },
+    {
+      "template": "versus",
+      "title": "Same $50 a week, two goals",
+      "left": {
+        "label": "three months",
+        "value": "$9,100",
+        "note": "182 weeks"
+      },
+      "right": {
+        "label": "one week",
+        "value": "$700",
+        "note": "14 weeks"
+      }
+    },
+    {
+      "template": "step",
+      "label": "math",
+      "title": "$50 a week, ==14 weeks==",
+      "math": [
+        "One week of bills $700",
+        "Saved each week [+$50]",
+        "= 14 weeks"
+      ]
+    },
+    {
+      "template": "bars",
+      "title": "Same $50 a week, ==one year==",
+      "items": [
+        [
+          "Week 14: one week",
+          "$700"
+        ],
+        [
+          "Week 20: $1,000",
+          "$1,000"
+        ],
+        [
+          "Week 52: one year",
+          "$2,600"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "myth",
+      "title": "\"One week of bills is ==too small== to matter.\"",
+      "body": "Tell that to a missed shift. Surprises go on cards."
+    },
+    {
+      "template": "checklist",
+      "title": "Start this payday",
+      "items": [
+        "Add up one week of bills",
+        "Set a $50 weekly transfer",
+        "Name it week one",
+        "Leave it alone"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your cushion, one page",
+      "rows": [
+        [
+          "One week of bills",
+          "$700"
+        ],
+        [
+          "Saved each week",
+          "[+$50]"
+        ],
+        [
+          "Weeks to $1,000",
+          "20"
+        ]
+      ],
+      "total": [
+        "One year saved",
+        "[+$2,600]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who thinks it's three months or nothing.",
+      "body": "One week first. Three months can wait. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits in a myth-or-math style. In the example, three months of bills is $9,100, which feels impossible. One week of bills is $700, which takes 14 weeks at $50 a week. It ends with a checklist and a table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg",
+    "slide_10.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 1 (cover)",
+      "msg": "hook has 11 words (max 10)"
+    },
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-31T12:00:00-05:00",
+    "status": "queued"
+  }
+}
