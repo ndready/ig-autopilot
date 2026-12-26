@@ -1,0 +1,186 @@
+{
+  "date": "2027-01-01",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Your budget never had a fun line",
+  "angle": "Myth/math: 'fun money is why you're broke' vs $25 a week planned, $1,300 a year, a line not a leak. Ends with a save CTA.",
+  "pillar": "guilt_free",
+  "score": 75,
+  "hook_formula": "Named scene + contrast",
+  "hook": "Rent has a budget line. ==Friday== never got one.",
+  "style": "myth",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "Named scene + contrast",
+      "text": "Rent has a budget line. ==Friday== never got one.",
+      "score": 86
+    },
+    {
+      "formula": "20 Permission (not-your-fault flip)",
+      "text": "Your budget didn't fail. It had no ==fun line==.",
+      "score": 78
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"Fun money is why I'm broke.\" ==Zero== fun is worse.",
+      "score": 77
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Cutting fun to $0 won't fix it. A ==line== will.",
+      "score": 66
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If Fridays leave you guilty, ==read this==.",
+      "score": 64
+    }
+  ],
+  "caption": "Rent has a budget line. Friday never got one.\nA planned $25 a week is $1,300 a year, about 4% of a $2,800-a-month take-home. A line, not a leak.\nSave this for payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 9,
+    "numbers": 18,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Slide 3 bars compare one $60 night with a $25 week. That isn't like for like, and a reader may wonder if the $60 happens every Friday. Make both bars weekly: 'Unplanned Friday: $60' vs 'Planned fun line: $25'. Then add one line: 'Same Friday, $35 less.'",
+      "Slide 2 states 'Cut it to $0 and a rough Friday spends for you' as a fact. Soften it to something the reader recognises: 'Cut fun to $0 and Friday still happens. You just pay for it in guilt.' This keeps the feeling first and avoids a claim you can't back up.",
+      "The CTA slide ends with 'Examples, not advice.' The playbook says to stop stuck-on disclaimers. Replace it with a do-it-today action: 'Set a $25 transfer to your fun line on payday.' Then the CTA slide is save plus one action.",
+      "Slide 7 (the table) mostly repeats slide 4's $25 x 52 math, so the stakes feel diluted. Either cut slide 4's body line and let the table carry the proof, or keep the big $1,300 and turn the table into a 'what's your number?' slide. Add a 3-word comment prompt, 'What's your fun number?', to the caption, since talkability is the weak spot.",
+      "The arc skips the felt-problem slide. Add or fold in a short text slide after the cover, like 'Every Friday dinner ends in a little guilt.' That gives the 'this is me' moment before the myth slide. Also, $1,300 a year is a decent but not startling number. Say it in plain words once, 'That's most of a starter emergency fund,' rather than adding more math."
+    ]
+  },
+  "scheduled_at": "2027-01-01T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 173",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Rent has a budget line. ==Friday== never got one.",
+      "sub": "Planned fun costs $25 a week.",
+      "kicker": "guilt-free money"
+    },
+    {
+      "template": "step",
+      "label": "myth",
+      "title": "\"Fun money is why I'm broke.\"",
+      "body": "Cut it to $0 and a rough Friday spends for you: $60 order, rideshare, regret."
+    },
+    {
+      "template": "bars",
+      "title": "Example: Plan ==$25==. Skip the $60 night.",
+      "items": [
+        [
+          "Rough Friday: order, ride, regret",
+          "$60"
+        ],
+        [
+          "Planned fun week",
+          "$25"
+        ]
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$1,300",
+      "title": "a year of guilt-free Fridays, on purpose",
+      "body": "$25 a week x 52 weeks."
+    },
+    {
+      "template": "step",
+      "label": "the flip",
+      "title": "A leak is a surprise. A line is a ==choice==.",
+      "body": "Spend $25 on purpose and it stops feeling like a mistake."
+    },
+    {
+      "template": "checklist",
+      "title": "Give fun a line",
+      "items": [
+        "Name it: fun line",
+        "Move it on payday",
+        "Spend it. No apology."
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "A fun line, a year out",
+      "rows": [
+        [
+          "$15 a week",
+          "$780"
+        ],
+        [
+          "$25 a week",
+          "$1,300"
+        ],
+        [
+          "$40 a week",
+          "$2,080"
+        ]
+      ],
+      "total": [
+        "Your line",
+        "$__ x 52"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Save this for payday.",
+      "body": "Set your fun line when you set your transfers. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel for onepage.habits about giving fun a budget line. A bar chart compares an unplanned rough Friday at $60 with a planned fun week at $25. A big number shows $1,300 a year from $25 a week over 52 weeks. Then a note that a leak is a surprise and a line is a choice, a three-item checklist, and a screenshot table of $15, $25 and $40 a week by the year.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-01T12:00:00-05:00",
+    "status": "queued"
+  }
+}
