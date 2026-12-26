@@ -81,3 +81,16 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2027-01-01-1000-your-budget-never-had-a-fun-line (carousel, editor 7, hook #Named scene + contrast score 86, grade 2.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.2 (best 5.2) -> rewrite: ["Accuracy: the units don't match. The hook says $200 a week, but the split gives $800 a month, and $200 x 52 = $10,400, not the $9,600 on the count slide. $9,600 only works as $800 x 12. Pick one unit. Safest is monthly: hook 'Payday feels like $2,400. Yours is ==$800==.' and the count '$9,600 a year'. Or say 'about $185 a week' everywhere and drop the yearly math.", "Confusing units in beat 2: 'Future you and debt get $200 each' reads as monthly, while the hook's '$200 a week' reads as weekly, so the viewer sees two different $200s. Name the period once, on the first beat, and keep it for every beat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Hook: 'Your monthly ==$2,400== paycheck has four owners.' is a curiosity riddle, not a felt moment. The brief's 'Payday feels like $2,400. Yours is $200 a week.' was closer to a feeling. Try 'Payday feels like $2,400. It isn't.' Or use a scene: 'Rent clears and payday is already gone.' Keep one number.", "Accuracy and clarity: the $9,600 is $800 x 12, the 'yours' slice. But the line 'That's $9,600 a year. Move $200 to savings on payday.' reads as if $200 turns into $9,600. $200 x 12 is $2,400. Fix by making the count beat say '$800 a month yours = $9,600 a year', or drop the $9,600 and use the $200 savings number. One number must carry the payoff."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Stakes: the last beat is a bare '$200', which is a trivial monthly figure. The brief asked for a yearly total. Make the count '$2,400' with the label 'a year to future you, from one $200 transfer'. That also echoes the $2,400 in the hook, so the loop closes.", "Visual repetition: the split, receipt and bars all show the same Bills/Future you/Card/You figures, and each frame carries 4-5 numbers. The playbook says max 2 numbers per frame. Keep the split as a clean 4-way picture with only the $2,400 title and no dollar labels on it. Cut the receipt to a single total row: 'Rent, future you, card: -$1,600'. Put bars on the biggest line only, bills $1,200 against yours $800, and name the items ('Rent and utilities') instead of showing four bars."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 18.0s

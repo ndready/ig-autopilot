@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "Fix the $60 framing. The versus beat says the $60 plan was 'ride there and cover', so you 'planned' a night out with no drinks and no ride home. A tired viewer won't buy that, and it weakens the 'this is me' feeling. Make $60 the number people actually say out loud: 'I'm only spending $60.' Then show the $80 they forgot: drinks $45 and ride home $35. Change the versus note to 'what you said you'd spend' vs 'what midnight cost'.",
-      "The receipt visual contradicts itself. It's titled 'The $60 night out' but the items add up to $140. Retitle it 'The $60 night, itemized' or 'Your NYE receipt'. Better still, mark the first two lines as 'the plan' and the last two as 'the surprise' so the $60 to $140 jump is visible. The math ($35+$25+$45+$35=$140, gap $80) is correct, so keep it.",
-      "Surge pricing is in the closer and the caption, but it's never shown. Relabel the receipt line to 'Ride home (midnight surge) [-$35]', or make it $50 to show surge. Right now the payoff line 'before surge pricing does' points at nothing on screen. Also fix the clunky 'before surge pricing does, not midnight' to 'Pick your cap before surge pricing does.'",
-      "The last beat gives no usable number. 'Pick your cap first' leaves the viewer asking what a cap is. Make the rule concrete: 'Cap it at $90. Rides first, drinks second.' Or show the cap as a stamp over the $140 total. Then end with a dry loop-back as the playbook suggests, e.g. 'Midnight always has a bigger number than you do.' That ties back to the hook and gives people a line to repost.",
-      "Beat 1 has `visual: null`, so the hook frame is text only. Give it a climbing count from $60 to $140, or a split frame, so a sound-off viewer sees the jump in one second. Beat 4 then repeats the $140 count, so use a different visual for it, such as a cap stamp or a checklist of 'cap, ride home booked, one tab'. To make people tag a friend, add a send CTA in the caption: 'Send this to the friend who says it's only $60.'"
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Accuracy: the math adds up ($35+$25+$45+$35=$140, and the $80 gap is drinks plus the ride home). But the 'surge ride home' costs $35, the same as the ride there, so surge isn't shown. Make the ride home $60 or label it 'ride home (surge) $55', then rebuild the totals. The hook, receipt and caption all say surge, so the number has to show it.",
-      "Accuracy and clarity: 'Cap it at $90' comes from nowhere. The plan was $60, the night cost $140, and $90 is never explained. Either show the math (for example '$60 plan + $30 buffer = $90 cap') or drop the number and say 'Cap it before you leave'. Right now the rule-to-remember is the least trustworthy number in the reel.",
-      "Beat 2 text 'The part you forgot' is vague, and the playbook says abstract wording loses viewers. Write 'Drinks + surge ride: $80' or 'The two lines you didn't plan'. That way a sound-off viewer sees the point on the receipt.",
-      "Beat 4 voiceover 'Midnight always has a bigger number than you do' is a clever line, but it's muddy when spoken. End by looping back to the hook, dry-sibling style: 'Your $60 night was never $60. Cap it at $90 before midnight sets the price.' Then the last line matches beat 1 and the cap is stated once.",
-      "Checklist: 'Rides first, drinks second' is unclear. Say 'Book the ride home before you go out'. Cut it to 3 items so it's less of a list lesson (for example 'Cap: $90', 'Book the ride home now', 'One tab, then close it'). The 'Book the ride home' item currently appears twice in different words."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "The $90 cap doesn't fit the receipt. Ride there ($35) plus the surge ride home ($55) is already $90, which leaves nothing for cover or drinks. Either build the cap from the real lines (e.g. 'Cap it at $120: rides $70, cover $25, 2 drinks $30') or move the point to 'book the ride home before you go' and drop the $90 from the last beat, checklist and caption.",
-      "The draft changed the brief's numbers. The brief has a $35 ride home and a $140 total, and the draft uses a $55 surge ride and $160. The sums are internally correct (35+25+45+55=160, and 45+55=100), but the angle was 'pick your cap before surge pricing does'. Keep one version everywhere. If you stay with $160, make sure the surge line is the one the screen highlights.",
-      "Beats 1, 2 and 3 all show the same $60 to $160 gap (count, receipt, then versus). Beat 3 adds nothing new. Cut it or merge it into the receipt, e.g. highlight the $55 and $45 lines in the receipt, and use the saved time for a dry-humour closer such as 'Midnight doesn't do discounts.' That gives 3 tight beats inside 10-18 seconds.",
-      "The plan in beat 3 is '$60 = ride there plus cover', which skips the drinks and the ride home. That makes the viewer think 'who plans that?' Say the plan out loud instead: 'You budgeted the door. Not the drinks, not the ride home.' It's more relatable and more of a 'this is me' line.",
-      "The last voiceover line is long and repeats the hook: 'Your sixty dollar night was never sixty. Cap it at ninety before midnight sets the price.' Shorten it to something like 'Book the ride home first. Then set your cap.' Beat 4's on-screen text should be the one rule to remember, with the number matching the new cap."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Accuracy problem: the hook promises a '$60 New Year's Eve', but nothing on the receipt adds up to $60. Cover $25 plus a ride is $60, yet the voice says 'You budgeted the door' and the door is $25. Fix: use the one number the viewer actually plans for. Hook: 'Your $25 cover is a $140 night.' Beat 2: 'You budgeted the $25 door. Not the drinks. Not the rides.' Keep the receipt as is, since it sums correctly to $140.",
-      "The payoff contradicts the hook. The viewer 'planned $60', and the fix is a $125 cap, which saves only $15 off the $140 receipt. That is a weak reward and a confusing one. Write a cap that visibly bites, such as $100: rides $70, cover $25, 1 drink $5 is not realistic, so instead cut a ride: ride there $35, cover $25, 2 drinks $30, walk or split the ride home $10 = $100. Show '$140 → $100' as a versus on the last beat.",
-      "The brief's angle ('before surge pricing does') is missing from the beats. Add the surge to the receipt: 'Ride home 12:30am $35' vs 'Ride home 11pm $20' as a two-bar compare. That is the dry, specific, fresh part, and it is what makes people say 'this is me'.",
-      "Visuals: beat 1 is only a text card and beat 3 is a checklist of three lines, so the screen is mostly text. Make beat 3 a split or bars (Your night $140 vs Capped night $125 or less) instead of a checklist. The receipt beat is good. The last beat should return to the hook's idea. Replace 'Midnight doesn't do discounts' with an on-screen loop like 'Midnight bills you anyway. Cap it first.'",
-      "Shareability: the caption says 'the friend who says it's only $60', but the video never says 'it's only $60'. After the number fix, change it to 'the friend who says it's only the cover'. The cover line then matches the hook and the CTA. Also drop 'Follow for one money page a day' from the caption if the voiced CTA already sells the send."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.4,
     "pass": false,
     "notes": [
@@ -3464,6 +3416,54 @@
       "The CTA slide ends with 'Examples, not advice.' The playbook says to stop stuck-on disclaimers. Replace it with a do-it-today action: 'Set a $25 transfer to your fun line on payday.' Then the CTA slide is save plus one action.",
       "Slide 7 (the table) mostly repeats slide 4's $25 x 52 math, so the stakes feel diluted. Either cut slide 4's body line and let the table carry the proof, or keep the big $1,300 and turn the table into a 'what's your number?' slide. Add a 3-word comment prompt, 'What's your fun number?', to the caption, since talkability is the weak spot.",
       "The arc skips the felt-problem slide. Add or fold in a short text slide after the cover, like 'Every Friday dinner ends in a little guilt.' That gives the 'this is me' moment before the myth slide. Also, $1,300 a year is a decent but not startling number. Say it in plain words once, 'That's most of a starter emergency fund,' rather than adding more math."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.2,
+    "pass": false,
+    "notes": [
+      "Accuracy: the units don't match. The hook says $200 a week, but the split gives $800 a month, and $200 x 52 = $10,400, not the $9,600 on the count slide. $9,600 only works as $800 x 12. Pick one unit. Safest is monthly: hook 'Payday feels like $2,400. Yours is ==$800==.' and the count '$9,600 a year'. Or say 'about $185 a week' everywhere and drop the yearly math.",
+      "Confusing units in beat 2: 'Future you and debt get $200 each' reads as monthly, while the hook's '$200 a week' reads as weekly, so the viewer sees two different $200s. Name the period once, on the first beat, and keep it for every beat.",
+      "Hook: 'Payday feels like $2,400. Yours is $200 a week.' needs mental math to compare a monthly sum with a weekly one, and it opens on numbers, not a feeling. Try a feeling-first line with one number: 'Payday feels huge. Then bills show up. ==$800== is yours.' Or use the named-scene pattern: 'Your $2,400 paycheck has four owners.'",
+      "Visual: beat 2 (split) and beat 3 (bars) show the same four numbers, so the viewer sees the same data twice. The split slide has 5 numbers on one frame, which breaks the 2-numbers-per-frame rule. Make beat 2 a receipt or split with named items ('Rent and bills', 'Future you', 'Card payment') and put the figures on screen one at a time. Then make beat 3 the bars with only the Yours bar highlighted, as the brief asked. Add a Bills line that grows first, so the biggest bar is the turn.",
+      "Ending: there's no do-it-today action and no dry loop-back to the hook. 'Save this for payday' is a generic CTA. Change the last beat to something like 'Move $200 to savings on payday. The rest is yours.' Put the rule on screen: 'Pay your future self first.' The caption is a restatement with no action, so add the same one-liner and keep the follow line."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your monthly ==$2,400== paycheck has four owners.' is a curiosity riddle, not a felt moment. The brief's 'Payday feels like $2,400. Yours is $200 a week.' was closer to a feeling. Try 'Payday feels like $2,400. It isn't.' Or use a scene: 'Rent clears and payday is already gone.' Keep one number.",
+      "Accuracy and clarity: the $9,600 is $800 x 12, the 'yours' slice. But the line 'That's $9,600 a year. Move $200 to savings on payday.' reads as if $200 turns into $9,600. $200 x 12 is $2,400. Fix by making the count beat say '$800 a month yours = $9,600 a year', or drop the $9,600 and use the $200 savings number. One number must carry the payoff.",
+      "Action conflicts with the split: Future you already gets $200 in beat 2. 'Move $200 to savings on payday' just repeats it. Write a distinct action, e.g. 'Set a $200 transfer for payday, before you spend.' Then make the last on-screen rule match: 'Pay future you first.'",
+      "Beat 2 is number-heavy. The voice chains '$1,200. $200. $200.' and the receipt shows 4 numbers, against the playbook's max of 2 per frame. Keep the named receipt items, but drop the '[-$1,600]' total, or say 'Three owners. $1,600.' once. Also remove the square brackets around the amounts if they render literally.",
+      "Ending: no dry loop-back to the hook, and no save/send CTA. The 'four owners' setup never pays off. Close with something like 'Owner four gets paid last. Flip that.' In the caption, add one CTA, e.g. 'Send this to the friend who's broke by the 20th.' The playbook says to alternate save and send."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Stakes: the last beat is a bare '$200', which is a trivial monthly figure. The brief asked for a yearly total. Make the count '$2,400' with the label 'a year to future you, from one $200 transfer'. That also echoes the $2,400 in the hook, so the loop closes.",
+      "Visual repetition: the split, receipt and bars all show the same Bills/Future you/Card/You figures, and each frame carries 4-5 numbers. The playbook says max 2 numbers per frame. Keep the split as a clean 4-way picture with only the $2,400 title and no dollar labels on it. Cut the receipt to a single total row: 'Rent, future you, card: -$1,600'. Put bars on the biggest line only, bills $1,200 against yours $800, and name the items ('Rent and utilities') instead of showing four bars.",
+      "Hook: 'Payday feels like $2,400. It isn't.' is clear but vague. 'It isn't' doesn't say what it is, and the brief's stronger angle was '$200 a week that's yours'. Try 'Your $2,400 paycheck has four owners. You're last.' That names a scene and has one number. It also sets up the line-four payoff, though 'owners' needs a quick visual in beat 1.",
+      "Consistency: beat 3 says 'line four', beat 4 says 'owner four', and the caption says 'owner-four number'. Beat 4 also says 'Pay future you first' while beat 3 says you're last, which muddles the point. Pick one frame. Either use 'line four' everywhere, or drop it and say 'You get paid last. $800 a month.' The hook's '$200 a week' was dropped, so either use it in beat 3 or stop implying it.",
+      "Caption CTA: it has a send CTA plus a comment question, but the playbook says one CTA only. 'What's your owner-four number?' is jargon and can't be answered in 3 words. Keep one line: 'Send this to the friend who's broke by the 20th.' Drop the question, or replace it with 'What's your number?'. Also add a dry loop-back in the last beat, like 'Payday feels like $2,400. Now it's your plan.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The story contradicts itself. Beat 1 puts 'Future you' second and 'You' last, then the take says 'Paying yourself last is the problem.' But your own split already pays future you before the $800. Make the split match the fix: list 'Future you' FIRST ($200), then rent, then the card, then 'Yours'. Then 'You're last' and 'Pay yourself first' stop fighting each other.",
+      "The $2,400 paycheck and the '$2,400 a year' total are the same number doing two jobs. A tired viewer will think the yearly figure is the paycheck again. Change the paycheck to $2,800, or make the saving $250 a month and the total $3,000. Then rework the split so it still adds up, for example rent $1,300, future you $250, card $250, yours $1,000. Or keep the numbers and drop the yearly total as the closing number.",
+      "'Your $2,400 paycheck' never says monthly on screen. It's only in the caption, and the visuals show nothing about it. Change beat 1's split title to 'Your ==$2,400== month' or add a small 'paid monthly' label. Otherwise '$200 first, every payday' will read as weekly, and the brief's '$200 a week' framing muddles it further.",
+      "The hook is fine but not the strongest. 'You're last' is a decent contradiction, but 'four owners' is abstract and the highlighted word 'last' is the single-abstract-word pattern the playbook warns about. Try a named-thing version: 'Rent gets $1,200 of your paycheck. You get what's left.' Or keep the current hook and show the four owners as named receipt lines (Rent, the card, future you, you) so the cover reads in one second.",
+      "The beat 4 line 'Payday, with a plan.' is filler, and the reel never loops back to the hook. Replace it with a dry close such as '$200 a month, moved before you can spend it. You're no longer last.' Then keep one CTA. The caption's send line is good because it names the friend, so don't add a save CTA on top."
     ]
   }
 ]
