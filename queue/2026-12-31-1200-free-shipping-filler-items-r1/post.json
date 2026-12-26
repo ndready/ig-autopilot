@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-31",
+  "time": "12:00",
+  "format": "reel",
+  "trial": false,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 17,
+  "topic": "Free shipping filler items",
+  "angle": "Example: a $38 cart padded with a $12 filler to reach $50 free shipping, when shipping was $6, is about $144 a year if you do it twice a month. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "You bought a ==$12== candle to save $6.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "You bought a ==$12== candle to save $6.",
+      "score": 86
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==pay== the $6 shipping.",
+      "score": 78
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Free shipping isn't free when you add a ==filler==.",
+      "score": 74
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For everyone who adds a ==filler== to hit free shipping.",
+      "score": 68
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you ==free shipping== has a price.",
+      "score": 66
+    }
+  ],
+  "caption": "You bought a $12 candle to save $6.\nWith the candle you pay $50. Without it, $44. Do that twice a month and it's $144 a year (twice a month is an example, not your number).\nSend this to the friend who adds filler to hit free shipping.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.5,
+    "hook_words": 8,
+    "numbers": 7,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 2, the receipt: it has four dollar amounts ($38, $12, $0, $50). The playbook caps a frame at 2 numbers. Cut the 'Shipping $0' row and make the filler row the hero, e.g. 'Filler candle you didn't want $12'. Then the viewer sees the trap without adding anything up. Also drop the '[-$..]' bracket-and-minus formatting unless the renderer needs it. If it prints literally, it looks like a bug.",
+      "Caption: '(twice a month is an example, not your number)' is the stuck-on disclaimer the playbook says to stop. Delete it. Say 'Do that twice a month and it's $144 a year.' The 'twice a month' wording already makes the example clear.",
+      "Beat 1 has no visual, only the hook text, and the voice line just repeats it. A sound-off viewer sees a text card for the first 2-3 seconds. Show a mini cart with a candle dropping in next to '$6 shipping' or a small versus: '$12 candle' vs '$6 shipping'. Make the scene something you can see.",
+      "Beat 4's voice line is three sentences ('Twice a month is $144 a year. Next cart, pay the $6. Candle stays on the shelf.'). That is a lot for the last beat of a 10-18s reel. Trim to 'Twice a month, that's $144 a year. Pay the $6.' Save the dry candle line for the on-screen text, or cut it. Also the on-screen rule 'Next cart, pay the $6' sits next to the big $144 count and competes with it. Let $144 own the frame.",
+      "Talkability and originality are middling. 'Free shipping filler' is a well-worn tip and the hook is a bit neutral. Give the reader a side to take, e.g. 'Free shipping isn't a deal when you buy a candle you don't want.' Make the caption CTA specific: 'Send this to the friend whose cart always ends at $50.00 exactly.' Also add one caveat in plain words: if you'd have bought the candle anyway, it's not filler."
+    ]
+  },
+  "scheduled_at": "2026-12-31T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 168",
+  "beats": [
+    {
+      "line": "You bought a $12 candle to save $6.",
+      "text": "You bought a ==$12== candle to save $6.",
+      "label": "the scene",
+      "cta": false
+    },
+    {
+      "line": "Cart's $38. Free shipping at $50.",
+      "text": "Cart plus filler, shipping's free",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==free== shipping cart",
+        "items": [
+          [
+            "Your cart",
+            "[-$38]"
+          ],
+          [
+            "Filler candle",
+            "[-$12]"
+          ],
+          [
+            "Shipping",
+            "[-$0]"
+          ]
+        ],
+        "total": [
+          "You paid",
+          "[-$50]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Skip the candle, pay $44.",
+      "text": "$50 with it, $44 without",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "Free shipping saved me $6",
+        "fact": "$50 with the candle. $44 without.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Twice a month is $144 a year. Next cart, pay the $6. Candle stays on the shelf.",
+      "text": "Next cart, pay the $6",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$144",
+        "label": "extra a year for ==free== shipping"
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "A $12 candle to save $6",
+  "cover_sub": "free shipping isn't free",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.611
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-31T14:00:00-05:00",
+    "status": "queued"
+  }
+}

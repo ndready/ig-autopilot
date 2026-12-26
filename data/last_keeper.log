@@ -19,3 +19,18 @@
 [autopilot] llm[editor-carousel] ok
 [autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 1 (cover)', 'msg': 'hook has 11 words (max 10)'}]
 [autopilot] ds: lint errors in reel-cover: [{'level': 'error', 'at': 'item 1 (reel_cover)', 'msg': 'hook has 11 words (max 10)'}]
+[autopilot] generate: 2026-12-31-1000-start-your-cushion-with-one-week-of-bill-r1 (carousel, editor 7.3, hook #12 score 88, grade 1.8, gate pass)
+[autopilot] keeper: replaced 2026-12-31-1000-start-your-cushion-with-one-week-of-bill (design lint error) -> 2026-12-31-1000-start-your-cushion-with-one-week-of-bill-r1
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Beat 3 says 'You paid $12 to dodge $6. That's $6 lost.' The $6 loss is only clear if the viewer does the math ($50 with the candle vs $44 without). Show that on screen instead. Make the versus 'With candle $50' vs 'Just pay shipping $44', and say 'You paid $6 extra for a candle you didn't want.' The current versus ($12 paid, $6 saved) makes viewers wonder why the loss isn't $12.", "The $144 comes from $6 x 24, but that step never appears. Viewers will see $12, $6, $38, $50 and $144, and some will guess $12 x 24 = $288. Add one payoff line: '$6 x 24 = $144'. Change the count label to 'a year in filler regret', or 'a year, for candles you didn't want'. Cut the number of figures per frame to 2."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beat 4 line is a wall of speech: '$6 times 24 is $144. Filler isn't free shipping. Add only what's on your list.' Cut it to '$6 extra, twice a month, is $144 a year. Before you add filler, price the shipping alone.' That gives one do-it-today action and a dry loop-back, which the playbook asks for.", "Beat 4 on-screen text 'The candle was the shipping fee.' is a joke, not a rule to remember. Use 'Filler costs more than shipping' or 'Price the shipping alone first'. Also change the count label 'a year of filler regret': it leans on shame, so write 'a year of filler you didn't want'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ['Accuracy: the count beat reads \'$144 a year of filler you didn\'t want\'. $144 is the extra you pay ($6 x 24), not the filler. Twenty-four $12 candles is $288. Change the label to \'extra a year for "free" shipping\' and keep $144 as the one number.', "The receipt never shows the proof. It has $38 + $12 + $0 = $50 but not the $44 you'd have paid without the filler. Add a second line, or a split with '$50 with filler' and '$44 without'. Then the viewer sees the $6 loss without doing math."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[0;93m2026-12-26 05:12:54.817209999 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 15.6s
