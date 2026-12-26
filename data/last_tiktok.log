@@ -1,18 +1,13 @@
-[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 5437 chars), retrying with 12000
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: PV GAS lãi kỷ lục 2026 nhưng đặt kế hoạch lãi 2027 thấp hơn 43%. Vì sao cổ phiếu vẫn bị bán?
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 5811 chars), retrying with 32000
+[autopilot] tiktok topic: Gỡ lệnh cấm xuất cảnh vì nợ thuế (Nghị quyết 51/2026/NQ-CP): hơn 450.000 thông báo, gần 200.000 trường hợp được gỡ trong một đêm
+[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 1485 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
-[autopilot] tiktok script lint (try 1): ['estimated length 93s, need 60-90s (about 264-396 spoken syllables)']
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
-[autopilot] llm[tiktok-script] ok
-[autopilot] tiktok script lint (try 2): ['estimated length 99s, need 60-90s (about 264-396 spoken syllables)']
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 3992 chars), retrying with 32000
-[autopilot] llm[tiktok-script] ok
-[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 8734 chars), retrying with 24000
+[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 8844 chars), retrying with 24000
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok voice: edge, 10 lines, 95.2s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-25/video.mp4 in 272s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-25 (95s, voice edge, check fixed)
+[autopilot] tiktok voice: edge failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o
+[autopilot] tiktok voice: elevenlabs failed: ELEVENLABS_API_KEY / voice id not set
+[autopilot] tiktok voice: fpt failed: FPT_TTS_API_KEY not set
+[0;93m2026-12-26 15:50:01.352130100 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] tiktok voice: piper, 10 lines, 80.1s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-26/video.mp4 in 186s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-26 (80s, voice piper, check fixed)
