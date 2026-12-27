@@ -1,46 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 4.8,
-    "pass": false,
-    "notes": [
-      "'plenty of people your age are winging it' is the generic reassurance post. Open on the reader's own scene: 'your card statement isn't the only messy one.'",
-      "Name a thing they own (group chat, card statement). 'Winging it' is vague.",
-      "Add a stance, like 'you're not behind', so people have something to agree with."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.4,
-    "pass": false,
-    "notes": [
-      "'rate your december spending 1-10' is a survey prompt, not a feeling. Open with 'december spending: be honest.'",
-      "The 1-to-10 scale is good. End on 'what's your number?' so the reply is easy.",
-      "Low usefulness, but that's fine for an engagement post."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "The hook is good. The second line stacks $30, 36 and $1,080, which is a chain of math.",
-      "Keep only $1,080 and let 'it just bills you slowly' carry the idea.",
-      "Callouts for the stakes land harder as one total than as a formula."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.3,
-    "pass": false,
-    "notes": [
-      "'a small win counts even when it's $10' is a bland motivational line. Open on the feeling: 'saving $10 and feeling silly?'",
-      "'the habit is what you're building' is the generic lesson. Add the dry line about the balance showing up later.",
-      "Name the reader's scene so it feels like a person talking."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.2,
     "pass": false,
     "notes": [
@@ -3441,6 +3401,54 @@
       "The receipt line \"Everything else [-$1,646]\" is the vaguest line in the reel and the playbook wants named items. Don't invent a breakdown the source doesn't give. Rename the row to something the viewer owns, like \"Everything else (food, travel, parties)\", only if the source supports it. Otherwise keep the row and say 'average' in the voiceover so the figure isn't read as the viewer's own.",
       "Beat 4 has a mismatch. The voiceover says one action, \"Budget the whole month\", but the checklist shows 3 steps, and \"Make a savings line\" and \"Name it December\" overlap. Cut it to one do-it-today step: \"Set a $50 payday transfer called December.\" Make the on-screen rule \"Pay December in 12 pieces\" instead of \"Budget the ==whole== December\". That loops back to the hook with a dry line, e.g. \"December always invoices. Pay it monthly.\"",
       "Beat 3 says \"$210 a month\" and the count label \"a month for ==next December== (average)\" is too long. $2,525 / 12 = $210 is correct, but cut the label to \"a month = next December\". Then the caption can drop two of its three 'average' mentions (it has three now). One clear label on the receipt is enough, and the caption's last line is a stance people can argue with."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Accuracy is the biggest problem: $300 is 30% of $1,000, but the win beat says 'in one day' and the caption says 'done in one day'. Done is false. You're 30% of the way there. Change the caption to 'That's 30% of your first $1,000 in one day.' And never imply the goal is finished.",
+      "The hook is a feeling plus a dollar amount, but it's a command, not a felt scene. 'Found $400? Don't save all of it.' is fine, but it's unclear who it's for. Try 'Surprise money isn't a reason to feel guilty.' or 'Tax refund hit? Don't save all of it.' A named scene (tax refund, birthday cash, bonus) lets a tired thumb say 'that's me' in one second. Also drop the weak 'Found' wording: nobody 'finds' $400.",
+      "Beat 1 has no visual (null) and beat 4 has none either (null). Sound-off, that's two text-only frames out of four. Give beat 1 a visual of a $400 stack or receipt with 'Tax refund' and 'Birthday cash' labels. Beat 4 can reuse the split with a dry loop-back, like a $100 treat line item named 'Target run'.",
+      "The beats say the same thing three times (hook, split, remember). Beat 4's line 'Save most of it, not all' just repeats the hook. Replace it with the one do-it-today action: 'Move $300 to savings before you spend a dollar.' Then end the on-screen rule on that. No CTA beat or action exists right now.",
+      "Beat 3's 30% count is a percentage-built beat, which the playbook flags as a weak pattern. Show it as '$300 of $1,000' on a progress bar instead, with one number, so it reads without doing math. Beat 2's on-screen text and visual title also repeat $400, $300 and $100. Cap it at 2 numbers per frame."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Beat 4 repeats beat 2. Both are a split with $300 and $100, so the last beat adds nothing and the visual variety drops. Replace beat 4 with a visual that shows something new, such as a checklist ('1. Move $300 to savings. 2. Spend $100 on purpose. 3. Don't explain it to anyone'), or a bar that is 30% full toward $1,000. The rule line can stay in the voiceover.",
+      "Beat 2 voiceover: 'Otherwise you'll quit.' is a claim with no proof and it comes after the point. Show the feeling instead: 'Save all $400 and you'll resent it by Friday.' Then SHOW it on screen, for example a 'Hoard it all' option crossed out next to 'Blow it all'. The current visual only lists the two buckets.",
+      "The ending has no dry loop-back to the hook, which the playbook asks for. Close with something like 'Tax refund hit. $300 saved, $100 enjoyed. Nobody has to feel bad.' Put the rule on screen as 'Save $300. Spend $100. Zero guilt.' The current 'Save $300 before you spend' is a plain instruction with no payoff.",
+      "Stakes are low. $300 is only a number, and 'one day' doesn't make it feel big. Use the stakes angle that is already in the draft, either the $300 as a third of the first $1,000 or '3 refunds like this = your first $1,000.' Put one of those on the bars beat instead of 'After today'.",
+      "The hook swaps the brief's 'Found $400?' for 'Tax refund hit?', which is good because it names a real scene. But the highlighted word 'all' is abstract, and the playbook flagged hooks built on one highlighted abstract word. Highlight '$400' or 'refund' instead, or show the $400 big on screen at the first frame. Also, 'surprise money' (the label) and 'tax refund' pull in different directions. Pick one and keep it in the hook, label and caption. A refund isn't really a surprise, but a found $400 is."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Beat 4 carries too many numbers: $300, $1,000, 30% on the bars, plus $300 and $100 in the text. The playbook caps it at 2 per frame. Cut the percentage from the visual and keep it in the voice line. Make the bars $300 vs $1,000 with the title 'Your first $1,000'. Make the on-screen text 'Day one: $300 closer.'",
+      "'Found $400?' is vague. 'Found' reads like a wallet on the sidewalk, not a named scene. Swap in something the reader actually gets, e.g. 'Tax refund hit? Don't save all of it.' or 'Got a $400 bonus? Don't save all of it.' That is a thing they own or did, so it's a stronger one-second read. The reader will also say 'this is me' about a refund or bonus.",
+      "The reel has no do-it-today action. The last beat 'Save $300. Spend $100. Zero guilt.' just repeats beat 3. Replace it with the action and a dry loop-back, e.g. line: 'Move the $300 before you spend the $100.' on-screen: 'Move $300 first.' That makes beat 3 the split and beat 4 the action, and it keeps one rule to remember.",
+      "Beats 3 and 4 show the same split twice (split card, then bars). That wastes a beat and the visuals feel repetitive. Merge them, or make beat 4 a new visual: a 'first $1,000' progress bar going from $0 to $300, with the $100 treat shown as a separate small item.",
+      "Beat 2's on-screen text 'Hoard it all. Resent it by Friday.' is clumsy and repeats the versus card. Use 'Hoard it: resent by Friday. Blow it: gone by Sunday.' only in the visual, and make the text a short stance, e.g. 'Both ways lose.' That is also a line people can argue with in the comments."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: 'Four bonuses like this, and $1,000 is done' doesn't add up. 4 x $300 is $1,200, and $1,000 is reached partway through the fourth. Fix the voiceover, caption and bars beat to match. Say 'Four of these and you're past $1,000', or use a split that gives a clean $1,000 total. Keep one version of the claim in all three places.",
+      "Hook: 'Got a $400 bonus?' is a question the viewer can answer 'no' and move on, which the copy rules warn against. Make it a statement: 'Don't save all of your $400 bonus.' That keeps the bold contradiction and the single number, and it takes the reader's side. Also pick one word for the money. The brief says 'found $400', the draft says 'bonus' and the alternates say 'refund'. 'Bonus' is the clearest.",
+      "Beat 2 invents specifics: 'resented by Friday' and 'gone by Sunday'. They read as made-up facts. Use named, recognisable scenes instead, such as 'Sits there, feels like a rule' against 'Target run, then Friday takeout', so the versus shows real things the viewer does. The $0 on the right side is also a bit of a stretch. Try '$400 gone, nothing to show'.",
+      "Last beat is overloaded and doesn't loop back to the hook. The voiceover has two ideas ('Move the $300 first' and the four-bonus math) and the on-screen text 'Day one: $300 closer' isn't a rule to remember. Cut the four-bonus math from the voice. Use 'Move the $300 first. Spend the $100 guilt-free.' with on-screen text like 'Save most. Spend some.', and end on a dry loop-back such as 'Spending $100 on purpose isn't the problem.'",
+      "Stakes are small. $300 is a bit of progress, not a big number. Anchor it in one felt number, for example the share of the first $1,000: '$300 is 30% of your first $1,000 in one afternoon.' Say whether the $400 is after tax, so the 'found money' framing holds. The CTA is fine: the send line names the friend. Keep it as the single CTA, with no save line on top."
     ]
   }
 ]

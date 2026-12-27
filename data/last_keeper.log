@@ -33,3 +33,16 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-27 05:16:14.370742640 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 18.1s
+[autopilot] generate: 2027-01-02-0745-what-december-really-cost-vs-the-gifts-y (reel, editor 6.6, hook #6 score 80, grade 3.5, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Accuracy is the biggest problem: $300 is 30% of $1,000, but the win beat says 'in one day' and the caption says 'done in one day'. Done is false. You're 30% of the way there. Change the caption to 'That's 30% of your first $1,000 in one day.' And never imply the goal is finished.", "The hook is a feeling plus a dollar amount, but it's a command, not a felt scene. 'Found $400? Don't save all of it.' is fine, but it's unclear who it's for. Try 'Surprise money isn't a reason to feel guilty.' or 'Tax refund hit? Don't save all of it.' A named scene (tax refund, birthday cash, bonus) lets a tired thumb say 'that's me' in one second. Also drop the weak 'Found' wording: nobody 'finds' $400."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 4 repeats beat 2. Both are a split with $300 and $100, so the last beat adds nothing and the visual variety drops. Replace beat 4 with a visual that shows something new, such as a checklist ('1. Move $300 to savings. 2. Spend $100 on purpose. 3. Don't explain it to anyone'), or a bar that is 30% full toward $1,000. The rule line can stay in the voiceover.", "Beat 2 voiceover: 'Otherwise you'll quit.' is a claim with no proof and it comes after the point. Show the feeling instead: 'Save all $400 and you'll resent it by Friday.' Then SHOW it on screen, for example a 'Hoard it all' option crossed out next to 'Blow it all'. The current visual only lists the two buckets."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.5) -> rewrite: ["Beat 4 carries too many numbers: $300, $1,000, 30% on the bars, plus $300 and $100 in the text. The playbook caps it at 2 per frame. Cut the percentage from the visual and keep it in the voice line. Make the bars $300 vs $1,000 with the title 'Your first $1,000'. Make the on-screen text 'Day one: $300 closer.'", "'Found $400?' is vague. 'Found' reads like a wallet on the sidewalk, not a named scene. Swap in something the reader actually gets, e.g. 'Tax refund hit? Don't save all of it.' or 'Got a $400 bonus? Don't save all of it.' That is a thing they own or did, so it's a stronger one-second read. The reader will also say 'this is me' about a refund or bonus."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.8s

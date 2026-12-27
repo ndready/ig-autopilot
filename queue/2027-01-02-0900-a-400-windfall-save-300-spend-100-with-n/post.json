@@ -1,0 +1,176 @@
+{
+  "date": "2027-01-02",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "A $400 windfall: save $300, spend $100 with no guilt",
+  "angle": "Split beat shows $400 carved into $300 saved (30% of the first $1,000) and a $100 treat, so the surprise money doesn't vanish or get hoarded.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 2,
+  "hook": "Got a ==$400== bonus? Don't save all of it.",
+  "style": "breakdown",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 2,
+      "text": "Got a ==$400== bonus? Don't save all of it.",
+      "score": 84
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to spend ==$100== of that bonus.",
+      "score": 78
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Saving every bonus dollar is how you ==quit==.",
+      "score": 72
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For anyone who feels guilty spending a ==refund==.",
+      "score": 69
+    },
+    {
+      "formula": "7 Wrong Way, Right Way",
+      "text": "Hoard it or blow it. Both ==lose==.",
+      "score": 66
+    }
+  ],
+  "caption": "Got a $400 bonus? Don't save all of it.\nSave $300, spend $100 with no guilt. Four bonuses like this and your first $1,000 is done.\nSend this to the friend who says found money doesn't count.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.4,
+    "hook_words": 9,
+    "numbers": 5,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 6,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 5,
+      "visual": 8
+    },
+    "notes": [
+      "Accuracy: 'Four bonuses like this, and $1,000 is done' doesn't add up. 4 x $300 is $1,200, and $1,000 is reached partway through the fourth. Fix the voiceover, caption and bars beat to match. Say 'Four of these and you're past $1,000', or use a split that gives a clean $1,000 total. Keep one version of the claim in all three places.",
+      "Hook: 'Got a $400 bonus?' is a question the viewer can answer 'no' and move on, which the copy rules warn against. Make it a statement: 'Don't save all of your $400 bonus.' That keeps the bold contradiction and the single number, and it takes the reader's side. Also pick one word for the money. The brief says 'found $400', the draft says 'bonus' and the alternates say 'refund'. 'Bonus' is the clearest.",
+      "Beat 2 invents specifics: 'resented by Friday' and 'gone by Sunday'. They read as made-up facts. Use named, recognisable scenes instead, such as 'Sits there, feels like a rule' against 'Target run, then Friday takeout', so the versus shows real things the viewer does. The $0 on the right side is also a bit of a stretch. Try '$400 gone, nothing to show'.",
+      "Last beat is overloaded and doesn't loop back to the hook. The voiceover has two ideas ('Move the $300 first' and the four-bonus math) and the on-screen text 'Day one: $300 closer' isn't a rule to remember. Cut the four-bonus math from the voice. Use 'Move the $300 first. Spend the $100 guilt-free.' with on-screen text like 'Save most. Spend some.', and end on a dry loop-back such as 'Spending $100 on purpose isn't the problem.'",
+      "Stakes are small. $300 is a bit of progress, not a big number. Anchor it in one felt number, for example the share of the first $1,000: '$300 is 30% of your first $1,000 in one afternoon.' Say whether the $400 is after tax, so the 'found money' framing holds. The CTA is fine: the send line names the friend. Keep it as the single CTA, with no save line on top."
+    ]
+  },
+  "scheduled_at": "2027-01-02T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 178",
+  "beats": [
+    {
+      "line": "Got a $400 bonus? Don't save all of it.",
+      "text": "Got a ==$400== bonus? Don't save all of it.",
+      "label": "surprise money",
+      "visual": {
+        "type": "count",
+        "number": "$400",
+        "label": "bonus, ==just landed=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Hoard it and you'll resent it. Blow it, it's gone.",
+      "text": "==Both== ways lose.",
+      "label": "the trap",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Hoard it",
+          "value": "$400",
+          "note": "resented by Friday"
+        },
+        "right": {
+          "label": "Blow it",
+          "value": "$0",
+          "note": "gone by Sunday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Save $300. Spend $100 on purpose.",
+      "text": "==$300== saved. $100 spent.",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$400== bonus",
+        "items": [
+          [
+            "Saved",
+            "$300"
+          ],
+          [
+            "Little treat",
+            "$100"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Move the $300 first. Four bonuses like this, and $1,000 is done.",
+      "text": "Day one: ==$300== closer.",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "Your first ==$1,000==",
+        "items": [
+          [
+            "Saved today",
+            "$300"
+          ],
+          [
+            "Goal",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Got a ==$400== bonus? Don't save all of it.",
+  "cover_sub": "most people pick one",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.821
+  }
+}
