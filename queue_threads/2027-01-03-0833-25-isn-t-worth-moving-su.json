@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "08:33",
+  "scheduled_at": "2027-01-03T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "'$25 isn't worth moving.' sure, until it's every friday.\n\nthat's $1,300 a year you'd barely feel leave.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "The math is right ($25 x 52 = $1,300) and the quote opener is a real voice. The closing 'you never had to miss' is vague.",
+      "'isn't worth moving' is a bit abstract. Say 'sure, until it's every friday' so the take has a side.",
+      "Keep the $25 vs $1,300 contrast as the only two numbers."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-0833-25-isn-t-worth-moving-su.jpg",
+  "card": "'$25 isn't worth moving.' It's ==$1,300== a year."
+}

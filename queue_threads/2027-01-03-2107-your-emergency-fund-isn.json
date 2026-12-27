@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "21:07",
+  "scheduled_at": "2027-01-03T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your emergency fund isn't for disasters.\n\nit's for the $400 tire and the cracked phone. the ones you didn't plan for.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Strong belief flip with named things (tires, cracked phones). It has no number, so the stakes stay abstract.",
+      "'nobody's emergency was the one they planned for' is an absolute claim. Soften it or cut it.",
+      "Add one price, e.g. a $400 tire, so the reader feels the gap."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-2107-your-emergency-fund-isn.jpg",
+  "card": "Your emergency fund is for ==tires==, not disasters."
+}

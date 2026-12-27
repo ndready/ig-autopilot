@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-03",
+  "time": "15:43",
+  "scheduled_at": "2027-01-03T15:43:00-05:00",
+  "pillar": "bridge",
+  "hook_formula": null,
+  "text": "a tax refund feels like a gift. it's your own money, handed back.\n\ntoday's carousel: what to do with it before it disappears.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 67,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "'puts it back where it came from' is vague. Say what the carousel does with the refund.",
+      "'you never saw the money leave' implies the reader overpaid. The playbook says to avoid claims the post can't back up. Say plainly it's your own money handed back.",
+      "Line 1 is a decent feeling flip, but the bridge line needs a concrete reason to tap."
+    ],
+    "rewritten": true
+  },
+  "style": "bridge",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue/2027-01-03-1000-give-your-tax-refund-a-job-before-it-arr/slide_01.jpg"
+}

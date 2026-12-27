@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "14:43",
+  "scheduled_at": "2027-01-03T14:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you're allowed to enjoy your paycheck.\n\njust let rent and a $25 transfer get paid before the fun does.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Permission opener fits the voice, but 'boring bills and future you get paid first' is the 100th generic money line.",
+      "'future you' is vague. Name the move: a $25 transfer, which also matches the account's top-performing Threads.",
+      "End on a stance with a number, not a mild 'it works better'."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1443-you-re-allowed-to-enjoy.jpg",
+  "card": "Enjoy your paycheck. ==Bills first==, fun second."
+}

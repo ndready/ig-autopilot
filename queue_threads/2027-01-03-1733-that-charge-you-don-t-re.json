@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "17:33",
+  "scheduled_at": "2027-01-03T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "that charge you don't recognize on your statement is probably a free trial you forgot.\n\nfree trials are a bet on your forgetting. $15 a month is $180 a year.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'recognise' is the wrong spelling for a US audience. Use 'recognize'.",
+      "'usually you, eight months ago' invents a fact and a timeline. Use 'probably' and drop the 'eight months'.",
+      "'a bet on your forgetting' is a good closer. Add one number so the stakes are felt: $15 a month is $180 a year."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1733-that-charge-you-don-t-re.jpg",
+  "card": "Free trials are a bet on your ==forgetting==."
+}

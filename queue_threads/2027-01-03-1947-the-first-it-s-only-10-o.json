@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-03",
+  "time": "19:47",
+  "scheduled_at": "2027-01-03T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the first 'it's only $10' of the year shows up fast.\n\nwhat was yours?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 4,
+    "pass": false,
+    "notes": [
+      "Two blanks ('$__' and 'day ___') make line one unreadable in one second.",
+      "'my first...' is a personal claim the account can't back. The bot has no 2027 story to tell.",
+      "'day one, two or three?' doesn't match the blanked-out sentence, so the question is confusing."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

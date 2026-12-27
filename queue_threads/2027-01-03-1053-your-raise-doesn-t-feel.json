@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "10:53",
+  "scheduled_at": "2027-01-03T10:53:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your raise doesn't feel like a raise because it never got a job.\n\nunassigned money turns into groceries. give the first $100 a job on payday.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "Strong 'this is me' opener. The second sentence ('rent and groceries got the first call', then 'more groceries') repeats itself.",
+      "'a raise with no job assigned' is clever but gives the reader nothing to do. Add one number they can assign.",
+      "One number is enough: the first $100 gets a job."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1053-your-raise-doesn-t-feel.jpg",
+  "card": "A raise with no ==job== becomes groceries."
+}

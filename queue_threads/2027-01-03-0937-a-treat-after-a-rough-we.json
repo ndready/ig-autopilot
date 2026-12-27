@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-03",
+  "time": "09:37",
+  "scheduled_at": "2027-01-03T09:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "a treat after a rough week is allowed.\n\nwhat's your move: sleep on it or add to cart?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "sleep on it",
+    "add to cart"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "The permission opener is good and follows the playbook, but the question restates the options with no stance.",
+      "'24-hour wait first, or buy it now?' is a generic habit-tip poll. Ask it in the reader's own voice.",
+      "No concrete noun. 'a treat' could be named, e.g. add to cart."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-0937-a-treat-after-a-rough-we.jpg",
+  "card": "Treat now, or ==wait a day==?"
+}

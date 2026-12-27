@@ -3,29 +3,12 @@
 [autopilot] llm[viral] ok
 [autopilot] viral: 10 outliers from 3 accounts, 1 skipped
 [autopilot] threads insights: 50 posts, 2 winners for Instagram
-[autopilot] threads token refreshed, valid 60 days
-[autopilot] timing: ['Threads: 09:37 -> 14:43']
-[autopilot] llm[playbook] cut off at max_tokens (blocks: ['thinking', 'text'], 2041 chars), retrying with 6000
+[autopilot] threads token refreshed, valid 59 days
+[autopilot] timing: no change (not enough data yet)
 [autopilot] llm[playbook] ok
-[autopilot] playbook: 12 rules
-[autopilot] topics: r/personalfinance 404
-[autopilot] topics: r/povertyfinance 404
-[autopilot] topics: r/Frugal 429
-[autopilot] topics: r/budget 429
-[autopilot] llm[research] ok
-[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
-[autopilot] llm[plan] ok
-[autopilot] plan: 6 posts, 3 accounts to engage
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.6 (best 5.6) -> rewrite: ["Beat 1 and beat 4 have visual: null, so half the reel is plain text. The playbook says every beat needs something to see. Put a mock YouTube TV card statement line on beat 1 (old $83 struck through, new $90 highlighted). On beat 4, show a two-option split, 'Keep' vs 'Cancel', with a calendar date.", "Beats 2 and 3 say the same thing twice. The count-up shows $84 more, then the versus shows $996 vs $1,080, so the reel has no real turn. Merge them into one versus that ends on a big $84 gap. Use the freed beat for something new, such as '$84 is about 7 months of a $12 streaming add-on' or 'that's one Target run you didn't plan'. Don't use that example unless you check it."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Beat 1 receipt buries the hook. It shows monthly $83, $90 and $7 under a hook that says $84 a year, so the viewer sees four numbers and the one that matters isn't on screen. Rebuild it as yearly: 'Old bill a year $996', 'New bill a year $1,080', total 'Extra $84'. Then the hook and the receipt match and nothing needs math.", "The receipt values are written as '[-$83]', '[-$90]' and '[-$7]'. The old price is not a negative, and the brackets may render literally. Use plain '$996' and '$1,080', and mark only the total as the cost."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.6 (best 5.8) -> rewrite: ["Beat 2 text 'Same channels. ==$0== extra.' says the opposite of your point. A tired viewer reads '$0 extra' as 'costs nothing more'. The count visual 'new channels for your $84' is also muddled. Write 'Same channels. ==$84== more.' and make the count visual a plain '$84' with the label 'more for the same channels'. Cut the voice line 'Zero extra to watch' and say 'Same channels. Costs $84 more.'", "The flip in beat 3 is wrong and contradicts itself. 'Cancel before Jan 6 and the $84 never happens' is wrong on two counts. Canceling avoids the whole $1,080, not just the $84, and keeping it triggers the $84 whatever the date. 'It's $1,080 a year now' also isn't a myth worth flipping. The caption and voice say 'first bill on or after Jan 6', while this beat says 'before Jan 6'. Pick one date rule and use it everywhere. Suggested flip: myth 'It's only $7 a month.' / fact 'Keep it all year and that's $84. Cancel and it's $0.' Then flip_at can stay."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[0;93m2026-12-27 13:12:14.931081325 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] voice: 3 lines, 14.4s
+[autopilot] playbook: 14 rules
+[autopilot] llm[threads] ok
+[autopilot] llm[editor-threads] ok
+[autopilot] editor: threads reviewed 12, rewrote 12
+[autopilot] threads: 12 posts queued
+[autopilot] llm[collabs] ok

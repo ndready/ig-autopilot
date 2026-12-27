@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-03",
+  "time": "12:13",
+  "scheduled_at": "2027-01-03T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "not looking at your balance doesn't make it smaller.\n\nsunday night: look or hide?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Great named scene. But there is no stance. 'look now or hide?' is neutral, and the playbook says to take one side.",
+      "Add a bold line: not looking doesn't make the number smaller.",
+      "Keep the 3-word either/or ending."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

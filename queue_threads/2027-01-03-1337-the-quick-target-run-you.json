@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "13:37",
+  "scheduled_at": "2027-01-03T13:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "the 'quick' target run: you went in for one thing and left with a candle, snacks and a phone case.\n\n$41, and you still forgot the thing.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Lint fail: 6 lines. Threads posts here are 1-3 short lines. Collapse the list into one sentence.",
+      "The 'forgot the thing you came for' joke is the best part. Make it the closer.",
+      "$41 is a thin-stakes number. It works as a scene, not as a money lesson, so keep it to one number."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1337-the-quick-target-run-you.jpg",
+  "card": "Quick run: candle, snacks, case. ==$41==, forgot the thing."
+}
