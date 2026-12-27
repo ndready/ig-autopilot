@@ -1,0 +1,173 @@
+{
+  "date": "2027-01-03",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Delivery fees add up to $936 a year",
+  "angle": "Versus: $9 fee per order vs two orders a week for a year. Label it an example. Do-it-today action: look at your last delivery receipt and find the fee line.",
+  "pillar": "spending_traps",
+  "score": 77,
+  "hook_formula": 6,
+  "hook": "Your delivery fee costs ==$936== a year.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Your delivery fee costs ==$936== a year.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "'It's just a $9 fee.' It's ==$936== a year.",
+      "score": 78
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lattes isn't the fix. ==Delivery fees== are.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to order in. Just ==see the fee==.",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If you order in twice a week, ==read this==.",
+      "score": 62
+    }
+  ],
+  "caption": "Your delivery fee costs $936 a year.\nExample: a $9 fee, 2 orders a week, 52 weeks. On a $25 order, that fee is over a third of the bill. Order in if you want, just know the fee.\nSave this for your next order.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 7,
+    "numbers": 2,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 has no visual, only text and a label. Add a receipt visual with three named lines (Food $16, Delivery fee $9, Total $25) so the fee is on screen at second one. Keep $936 as the one big number.",
+      "Beat 3 is number-heavy: $25, $16, $9 and '36%'. The playbook says to avoid percentages and keep at most 2 numbers per frame. Change the text 'The fee is 36% of dinner' to 'The fee is a third of dinner'. Keep the split visual to $16 vs $9 and drop the $25 from the title: 'Dinner vs the ==fee=='.",
+      "Beat 3 repeats the idea from beat 2 and adds a second point (fee share of the order). This is a mild one-idea violation. Either cut it and use the time for the action, or make it the twist that matters: 'Two orders a week is 104 fees.' That is the one fresh number the viewer didn't do themselves.",
+      "The checklist item 'Order twice a week? Times 52' is unclear, because it reads as 2 x 52 with no fee in it. Write 'Fee x 2 x 52 = your year'. Then the viewer can reproduce the $936 with their own fee.",
+      "The ending is soft: 'Order in. Just know the fee.' and 'Order in, just know the fee.' repeat the same line. Make it a stance plus a dry loop-back to the hook: 'Order in. Just don't call $936 a fee.' Put 'Example: $9 fee, 2 orders a week' on screen in the last beat too, since the caveat should not live only in the caption.",
+      "Talkability is low: there is no stance to argue with and no comment prompt. Add a 3-word comment question to the caption such as 'What's your fee?'. Alternatively, use a send CTA naming the friend who says 'it's only $9'. The caption currently uses a generic 'Save this for your next order', which is weak for a one-time action.",
+      "The caption repeats the hook verbatim and then restates the whole math. Trim it to the example label and the one action: 'Example: $9 fee, 2 orders a week, 52 weeks. Find the fee line on your last receipt.'"
+    ]
+  },
+  "scheduled_at": "2027-01-03T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 186",
+  "beats": [
+    {
+      "line": "Your delivery fee costs $936 a year.",
+      "text": "Your delivery fee costs ==$936== a year.",
+      "label": "2 orders a week",
+      "cta": false
+    },
+    {
+      "line": "Twice a week is a subscription you never signed up for.",
+      "text": "A subscription you never signed up for",
+      "label": "example math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one order",
+          "value": "$9",
+          "note": "feels like nothing"
+        },
+        "right": {
+          "label": "2 a week, 1 year",
+          "value": "$936",
+          "note": "Example: $9 fee each time"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "On a $25 order, over a third is the fee.",
+      "text": "The fee is 36% of dinner",
+      "label": "the twist",
+      "visual": {
+        "type": "split",
+        "title": "A ==$25== order",
+        "items": [
+          [
+            "Food",
+            "$16"
+          ],
+          [
+            "Delivery fee",
+            "$9"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Check your receipt. Order in, just know the fee.",
+      "text": "Order in. Just know the ==fee==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Find the 'just $9' on your ==receipt==",
+        "items": [
+          "Open your last order",
+          "Find the fee line",
+          "Order twice a week? Times 52"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your delivery fee: $936 a year",
+  "cover_sub": "2 orders a week",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.667
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-03T14:00:00-05:00",
+    "status": "queued"
+  }
+}
