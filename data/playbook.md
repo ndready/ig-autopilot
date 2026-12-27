@@ -1,19 +1,19 @@
-# Playbook (updated 2026-12-20, from our own results)
+# Playbook (updated 2026-12-27, from our own results)
 
 ## KEEP DOING
-- Open Threads with a named scene or belief flip and no math. The december post got 35 views and 2 replies, the best Threads result (early signal).
-- Tie Threads to a dated pay moment, like December or a third paycheck. The only two posts with replies did this (early signal).
-- Give every reel beat something to see, like a versus or a receipt with named items ('Friday takeout', 'Target run'). Keep at most 2 numbers per frame (editor's most repeated note).
-- End every post with one do-it-today action and a dry loop-back to the hook. Use one CTA only, alternating save and send (editor notes, early signal).
+- Open reels with 'Your [named thing] ... $X' and one number. The top watch times were rent renewal $900 (1.3s) and card balance $396 (0.9s).
+- Open Threads on a dated pay scene (December, January, a third paycheck) with no math. All 5 Threads that got replies did this (early signal).
+- Give every reel beat something to see, like a receipt with named items. Keep at most 2 numbers per frame and show the one number that matters on screen, not only in the caption (editor's most repeated note).
+- End every post with one do-it-today action and a dry loop-back to the hook. Use one CTA only, and put the caveat ('if you carry it for a year') on screen, not just in the caption.
 
 ## STOP DOING
-- Stop reel hooks that start 'You're not bad with money.' It was 5 of 14 reel hooks, and none passed 4 views or held watch time.
-- Stop reel hooks built on one highlighted abstract word or a percentage. 'Saving 15%... month two' held 0.5s, the lowest of all reels.
-- Stop Threads that open with a rule or a number claim ('Willpower is...', 'a $3 ATM fee...'). Most of the 8 lowest Threads opened this way and got 0 views.
-- Stop numbers the post can't back up, and stuck-on disclaimers. Don't say moving due dates saves $3,240. Use one round example and say the stakes in plain words (editor notes).
+- Stop reel hooks that start 'You're not bad with money.' It was 5 hooks, none above 4 views and none in the top watch times.
+- Stop reel hooks built on one abstract word ('tap', 'be honest') or a percentage ('rent eats 43%'). The abstract ones held 0.4 to 0.5s, and the percentage hook got 0 views.
+- Stop posting the same Threads text again and again, and stop asking for a percent or a 1-10 score. The rent line ran 6 times and the take-home percent question and the 1-10 rating all got 0 views and 0 replies.
+- Stop hooks and numbers the post can't back up. Don't call a $6 net gap a '$36 cost', don't use thin stakes, and don't end Threads on soft filler like 'no judgment' (editor notes).
 
 ## TRY THIS WEEK
-- Try 3 reels that open 'You budget $X for your [named thing]. It costs $Y.' The car hook had the most watch-time views (5), so aim to beat its 0.8s and the 1.1s best.
-- Try 3 Threads that end on a stance people can argue with and no question, against 3 that end on an either/or question. Compare replies.
-- Try 3 Threads that open on a pay-cycle or January scene (paid monthly, the annual insurance bill) with 0 or 1 dollar amounts. Compare views against this week's lowest Threads.
-- Try a send CTA that names a friend matching the topic, at most every other post, with a save CTA in between. Shares and saves are all 0 now, so treat results as early signal.
+- Try 3 reels that open 'Your [named thing] costs $X a year' or 'is a $X pay cut', and aim to beat the 1.3s best watch time.
+- Try 3 Threads that end on a stance people can argue with and no question, against 3 that end on an either/or question like 'please don't ask or we're good?'. Compare replies.
+- Try 3 Threads that open on a pay-cycle or January scene with 0 or 1 dollar amounts and a concrete noun (the bank app, the card statement). Compare views against this week's lowest Threads, which got 0 to 1.
+- Try one reel with bigger stakes, like a $2,000 TV with $400 off and about $80 net behind if carried. Show the net number in the last beat, and use a send CTA naming a matching friend at most every other post, with a save CTA in between (early signal).

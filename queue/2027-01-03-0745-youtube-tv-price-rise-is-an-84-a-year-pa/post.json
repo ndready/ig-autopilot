@@ -1,0 +1,158 @@
+{
+  "date": "2027-01-03",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "YouTube TV price rise is an $84 a year pay cut if you keep it",
+  "angle": "Old $996 bill vs new $1,080, show $84 as the one number, caveat 'if you keep it all year' on screen, end with decide keep or cancel before the first bill on or after Jan 6.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "Your YouTube TV is now an ==$84== pay cut.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your YouTube TV is now an ==$84== pay cut.",
+      "score": 78
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a price rise is a ==pay cut==.",
+      "score": 56
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who forgot they ==pay== for YouTube TV.",
+      "score": 52
+    },
+    {
+      "formula": 10,
+      "text": "If you stream on YouTube TV, ==watch this==.",
+      "score": 58
+    },
+    {
+      "formula": 19,
+      "text": "Decide on YouTube TV before your ==next bill==.",
+      "score": 64
+    }
+  ],
+  "caption": "Your YouTube TV is now an $84 pay cut.\nIf your price goes from $83 to $90 a month, that's $84 more a year for the same channels. It only costs you if you keep it all year, so check your price and decide before your next bill.\nSend this to the friend who never cancels anything.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the math holds up ($83x12=$996, $90x12=$1,080, a gap of $84). But the hook, 'Your YouTube TV is now an $84 pay cut', states the price rise as fact for everyone. Beat 2 then says 'If yours goes from $83 to $90'. Pick one framing. Either confirm the price change in the brief, or soften the first receipt row to 'Old bill a year (at $83/mo)' so nothing reads as invented.",
+      "Flip beat: 'Cancel and it's $0' is muddled. Cancelling saves $996, not $0. Rewrite the fact as 'Keep it all year: $84 more. Cancel: $996 back.' Or cut the cancel half and keep 'Keep it: $84 more a year.' The myth line 'It's only $7 a month' is a good, relatable thing to push against. Keep it.",
+      "Beat 3 drops the actual deadline from the brief. 'Decide before your next bill' is vague. Use 'Decide before your first bill on or after Jan 6' in the spoken line and on screen. That makes it a do-it-today action with a date. Replace 'The pay cut's optional.' with a drier loop-back such as 'Optional pay cuts are the best kind.'",
+      "Stakes are thin. $84 a year, or $7 a month, is the kind of small number the playbook warns about. Show the stronger frame on screen in the last beat: 'Cancel it and $996 stays yours.' Alternatively, pair it with 'about $7 a month, forever'. Keep it to one number and don't add a chain of math.",
+      "The caveat 'if you keep it all year' appears only in the receipt title. The playbook wants it on screen. Put it in the beat 2 text, e.g. 'Same channels. ==$84== more, if you keep it.' Beat 2 also repeats the hook's number without adding anything new. Use that beat to show a named scene, such as the card statement line item or the auto-renew email."
+    ]
+  },
+  "scheduled_at": "2027-01-03T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 183",
+  "beats": [
+    {
+      "line": "Your YouTube TV is now an $84 pay cut.",
+      "text": "Your YouTube TV is now an ==$84== pay cut.",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==YouTube TV==, if you keep it all year",
+        "items": [
+          [
+            "Old bill a year",
+            "$996"
+          ],
+          [
+            "New bill a year",
+            "$1,080"
+          ]
+        ],
+        "total": [
+          "Extra if you keep it",
+          "[-$84]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "If yours goes from $83 to $90 a month, same channels. Costs $84 more.",
+      "text": "Same channels. ==$84== more.",
+      "label": "the sting",
+      "visual": {
+        "type": "count",
+        "number": "$84",
+        "label": "more for the same channels"
+      },
+      "cta": false
+    },
+    {
+      "line": "Open the app. Check your price. Decide before your next bill. The pay cut's optional.",
+      "text": "Decide before your ==next bill==",
+      "label": "remember",
+      "visual": {
+        "type": "flip",
+        "myth": "It's only $7 a month.",
+        "fact": "Keep it all year and that's $84. Cancel and it's $0.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "YouTube TV: an ==$84== pay cut",
+  "cover_sub": "only if you keep it",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.428
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-03T09:45:00-05:00",
+    "status": "queued"
+  }
+}
