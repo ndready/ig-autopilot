@@ -1,0 +1,179 @@
+{
+  "date": "2027-01-03",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "A 10-minute Sunday money check",
+  "angle": "Checklist of 4 steps for tonight: open the bank app, write 'left to spend', list the next 3 bills, move $25. Dry loop-back to the dread. Save CTA.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": "Contrarian Flip",
+  "hook": "Your Sunday bank app dread is ==not== a money problem.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": "Contrarian Flip",
+      "text": "Your Sunday bank app dread is ==not== a money problem.",
+      "score": 80
+    },
+    {
+      "formula": "If This, Then Watch",
+      "text": "If Sunday night means ==bank app dread==, watch this.",
+      "score": 72
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to open your bank app ==without dread==.",
+      "score": 66
+    },
+    {
+      "formula": "Negative Command",
+      "text": "Stop opening your bank app ==just to look==.",
+      "score": 64
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you the dread is ==the whole problem==.",
+      "score": 58
+    }
+  ],
+  "caption": "Your Sunday bank app dread is not a money problem.\nExample: $1,640 in the account minus $1,340 in bills leaves $300 left to spend. Move $25 and you're done in 10 minutes.\nSave this for Sunday night.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.1,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 70,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Stakes are the weak spot. '$25 moved' is trivial, and the payoff says 'dread gone' with no number behind it. Add one yearly figure in the last beat: 'Every Sunday, $25 x 52 = $1,300'. That also ties to the 'first $1,000' promise. Change the count visual to '$1,300 a year' with the label 'from one 10-minute Sunday'.",
+      "Beat 1 has no visual (visual: null) and the hook is only words on a plain card. Give it something to see: a phone screen mock of a bank app with the balance blurred and a '9:47 pm Sunday' stamp. A sound-off viewer needs a picture in the first second.",
+      "The checklist order doesn't match the voiceover or the brief. The checklist says 'List the next 3 bills' then 'Write left to spend', but the voice says open, list bills, subtract, move. Reorder the items to: 'Open the bank app', 'List the next 3 bills', 'Write \"left to spend\"', 'Move $25 to savings'. The receipt then follows in the same order.",
+      "The line 'Say $1,640 minus $1,340 in bills leaves $300.' uses the banned 'Say...' setup and reads out a chain of three numbers. Replace it with 'Rent, card, phone. Take them out. $300 is yours to spend.' Let the receipt carry the math. The receipt frame also has 6 numbers on screen against the max of 2. Cut it to the $1,640 start and the big $300 result, and show the bills as named lines without all their amounts, or group them as '3 bills: $1,340'.",
+      "The hook 'is not a money problem' is a bold claim, but the reel then does money math, so it sounds contradictory. Either make the loop-back explicit ('The dread was not knowing. Now you know: $300.') or soften the hook to 'Sunday bank app dread is mostly not knowing.' The dry loop-back is weak as written. 'Dread gone' is a tidy claim, not a dry joke. Try 'Dread, meet a number.'",
+      "Talkability and shareability are thin because the only CTA is 'Save this'. Add a rule or a named person worth sending to, for example 'Send this to the friend who checks their balance through one eye', and save it only if the reel earns it. Per the playbook, alternate send and save CTAs. Keep a single CTA on the last beat and drop the duplicate 'Save this for Sunday night' in the caption.",
+      "Small accuracy point: after moving $25, 'left to spend' is really $275, not $300. Put 'Move $25 of the $300' on screen so the numbers stay consistent. Also name the caveat on screen: it's an example, not your balance."
+    ]
+  },
+  "scheduled_at": "2027-01-03T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 187",
+  "beats": [
+    {
+      "line": "Your Sunday bank app dread is not a money problem.",
+      "text": "Your Sunday bank app dread is ==not== a money problem.",
+      "label": "sunday night",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Open it. List three bills. Subtract. Move twenty-five.",
+      "text": "Four steps for ==tonight==",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==tonight==",
+        "items": [
+          "Open the bank app",
+          "List the next 3 bills",
+          "Write 'left to spend'",
+          "Move $25 to savings"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Say $1,640 minus $1,340 in bills leaves $300.",
+      "text": "==$300== left to spend",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$300== left to spend",
+        "items": [
+          [
+            "In the account",
+            "[+$1,640]"
+          ],
+          [
+            "Rent",
+            "[-$1,100]"
+          ],
+          [
+            "Card",
+            "[-$180]"
+          ],
+          [
+            "Phone",
+            "[-$60]"
+          ]
+        ],
+        "total": [
+          "Left to spend",
+          "[+$300]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Move twenty-five. The dread was just not knowing. Save this.",
+      "text": "Dread was ==not knowing==",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$25",
+        "label": "moved in ==10 minutes==, dread gone"
+      },
+      "cta": true
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Your Sunday bank app dread is ==not== a money problem.",
+  "cover_sub": "ten minutes fixes it",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.253
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-03T20:30:00-05:00",
+    "status": "queued"
+  }
+}
