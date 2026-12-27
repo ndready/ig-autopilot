@@ -15,3 +15,21 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2026-12-31-1000-if-rent-eats-over-half-your-paycheck-you-r2 (carousel, editor 7.2, hook #Named scene + belief flip (brand feeling-first) score 86, grade 5.1, gate pass)
+[autopilot] keeper: replaced 2026-12-31-1000-start-your-cushion-with-one-week-of-bill-r1 (design lint error) -> 2026-12-31-1000-if-rent-eats-over-half-your-paycheck-you-r2
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 2 text 'Gifts were the small part' is wrong. $879 of $2,525 is about 35%, so gifts aren't 'small'. Write 'Gifts were the smaller part', or better, 'Gifts were 1 of 3 dollars'. Keep the spoken line 'Nearly double the gifts' (1,646 / 879 = 1.87), which is accurate.", "'Everything else' is the whole twist, but it's an abstract label and the viewer can't picture it. The playbook says to give receipt items named things (travel, party outfits, takeout, decorations). Split the receipt into 2-3 named lines with no invented amounts, e.g. 'Travel, food, parties' under Everything else. Only do this if the NerdWallet source supports those categories; if it doesn't, keep the label but have the voice say 'the stuff nobody lists'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Beat 4 is the weak spot. 'start a note: December 2027' doesn't use the $210 you just showed. Change it to a do-it-today step tied to the number: 'Set a $210 transfer on payday. Name it December.' If $210 feels big on a $2,800 take-home, say 'Start with $50 on payday.' Then the viewer's action matches the count.", "Beat 4 has three jobs in one line: a note, a loop-back and a send CTA. The playbook says one CTA only. Cut the voiced 'Send this to the gifts-only friend' and keep the send ask in the caption. Close the voice on a dry loop-back to the hook, like 'Next December, the bill won't be a surprise.' Make the on-screen rule short, like 'Save $210 a month'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: beat 1 labels $879 'planned' and 'gifts you planned for'. NerdWallet's figure is average gift spending, not what people budgeted. Change the left side to 'gifts (average)' and the right to 'December total (average)'. Hook line: 'You budgeted the gifts' is fine as a scene, but don't present $879 as the reader's budget.", "Accuracy: 'The party, the trip, the groceries' (line, receipt item and beat 2 voiceover) is an invented breakdown. The brief only gives 'Everything else'. Use 'Everything else [-$1,646]' on screen and say 'Everything else was $1,646. Nearly double.' Also drop 'bill' for 'spend'. 'December billed' implies one invoice. Try 'The average December spend: $2,525.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[0;93m2026-12-27 05:16:14.370742640 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 18.1s

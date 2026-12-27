@@ -1,0 +1,181 @@
+{
+  "date": "2027-01-02",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "What December really cost vs the gifts you planned for",
+  "angle": "Receipt with Gifts [-$879] and Everything else [-$1,646], total [-$2,525] (NerdWallet 2026 average, label it an average), then a count and one do-it-today step.",
+  "pillar": "spending_traps",
+  "score": 78,
+  "hook_formula": 6,
+  "hook": "You budgeted the gifts. The average December bill: ==$2,525==.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "You budgeted the gifts. The average December bill: ==$2,525==.",
+      "score": 80
+    },
+    {
+      "formula": 22,
+      "text": "Gift budgets aren't the problem. ==Everything else== is.",
+      "score": 68
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you December has a ==second== bill.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==only== budgeted the gifts.",
+      "score": 62
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to be ==surprised== by December's bill.",
+      "score": 55
+    }
+  ],
+  "caption": "You budgeted the gifts. The average December bill: $2,525.\nThat's an average (NerdWallet 2026): $879 on gifts, $1,646 on everything else. About $210 a month covers it, or start with $50 on payday.\nSend this to the friend who thinks gifts are the whole December bill.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.5,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 5,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: beat 1 labels $879 'planned' and 'gifts you planned for'. NerdWallet's figure is average gift spending, not what people budgeted. Change the left side to 'gifts (average)' and the right to 'December total (average)'. Hook line: 'You budgeted the gifts' is fine as a scene, but don't present $879 as the reader's budget.",
+      "Accuracy: 'The party, the trip, the groceries' (line, receipt item and beat 2 voiceover) is an invented breakdown. The brief only gives 'Everything else'. Use 'Everything else [-$1,646]' on screen and say 'Everything else was $1,646. Nearly double.' Also drop 'bill' for 'spend'. 'December billed' implies one invoice. Try 'The average December spend: $2,525.'",
+      "Beat 2 on-screen text 'Gifts: the small part' contradicts the receipt, since $879 isn't small. Replace with 'Gifts were $879. Everything else was $1,646.' or 'The gifts weren't the big part.' That is true and keeps the flip.",
+      "Loop-back is missing. The last beat ends on 'Next year, no surprise', which doesn't echo the hook. Close with something like 'Budget the whole December, not just the gifts.' and keep the checklist short. The checklist frame also carries $210 and $50 (two numbers), so cut 'Tight? Start with $50' from the screen and leave it in the caption.",
+      "Talkability: the lesson is correct but bland. Add one stance in the caption that people can argue with, e.g. 'December isn't a gift problem, it's a everything-else problem.' Add a 3-word comment prompt, or keep the send CTA, but use only one. The send CTA is good because it names the friend ('thinks gifts are the whole December bill'). Check it isn't the same CTA as the last post, and alternate with a save CTA.",
+      "Receipt frame has three dollar amounts at once ($879, $1,646, $2,525). That is allowed here because the receipt is the payoff, but keep the on-screen item labels very short and reveal the total last so the eye lands on $2,525."
+    ]
+  },
+  "scheduled_at": "2027-01-02T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 177",
+  "beats": [
+    {
+      "line": "You budgeted the gifts. The average December bill: $2,525.",
+      "text": "You budgeted the gifts. The average December bill: ==$2,525==.",
+      "label": "december",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "planned",
+          "value": "$879",
+          "note": "gifts you planned for"
+        },
+        "right": {
+          "label": "billed",
+          "value": "$2,525",
+          "note": "NerdWallet 2026 average"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Gifts were $879. The party, the trip, the groceries? Nearly double.",
+      "text": "Gifts: the ==small== part",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "The December ==average== (NerdWallet 2026)",
+        "items": [
+          [
+            "Gifts you planned",
+            "[-$879]"
+          ],
+          [
+            "The party, the trip, the groceries",
+            "[-$1,646]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$2,525]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $210 a month.",
+      "text": "About $210 a month",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$210",
+        "label": "a month covers ==December== (average)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Set $210 aside on payday. Name it December. Next year, no surprise.",
+      "text": "Save ==$210== a month",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this on payday",
+        "items": [
+          "Set a $210 transfer",
+          "Name it December",
+          "Tight? Start with $50"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "The average December: $2,525",
+  "cover_sub": "it wasn't just gifts",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.149
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-02T09:45:00-05:00",
+    "status": "queued"
+  }
+}
