@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "21:07",
+  "scheduled_at": "2027-01-03T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "closing the cart tab is the quickest saving you'll do all week.\n\nnobody claps for the $68 you didn't spend. it counts anyway.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "There's no number, so the stakes are invisible. Add one cart total, like $68, so people can picture it.",
+      "'quickest saving you'll do all week' is a claim with no proof. Anchor it with the number.",
+      "'it doesn't feel like winning. it counts anyway.' is a good dry ending. Keep the tone."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-2107-closing-the-cart-tab-is.jpg",
+  "card": "Closing the cart is the fastest ==saving== of the week"
+}

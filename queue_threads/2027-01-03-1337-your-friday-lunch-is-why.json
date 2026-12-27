@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-03",
+  "time": "13:37",
+  "scheduled_at": "2027-01-03T13:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "'your friday lunch is why you're broke' is a lazy take.\n\nwhat actually wrecks your month?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "rent and bills",
+    "the small stuff"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'which line actually decides your payday?' is muddy. Ask 'what actually wrecks your month?' instead.",
+      "The options 'the lunch' and 'the rent' are lopsided because the question already gives away the answer. Use 'rent and bills' vs 'the small stuff'.",
+      "The quoted lazy take is a good opener. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1337-your-friday-lunch-is-why.jpg",
+  "card": "Lunch or ==rent==: which decides payday?"
+}

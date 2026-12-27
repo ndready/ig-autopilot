@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "19:47",
+  "scheduled_at": "2027-01-03T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "running out before payday is rarely random. it's often the same week every month, the one with rent and the card.\n\nwhich week is yours?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'it's usually the same week' is a claim with no source. Frame it as a pattern the reader can check in their own bank app.",
+      "There's no number or noun. Name what hits that week: rent, the card, the car payment.",
+      "'which week is yours?' is a good 3-word-answerable close. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1947-running-out-before-payda.jpg",
+  "card": "Running out is a ==timing== pattern, not a flaw"
+}

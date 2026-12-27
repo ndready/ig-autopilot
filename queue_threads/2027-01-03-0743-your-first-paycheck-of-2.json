@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-03",
+  "time": "07:43",
+  "scheduled_at": "2027-01-03T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "your first paycheck of 2027 is already spoken for. rent, the card, that one group trip.\n\nwhich one's yours? one word.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "'spoken for by ___' is abstract. Name candidates (rent, the card, the group trip) so people can say 'this is me'.",
+      "The fill-in-the-blank is correct but generic. Give it a dated pay scene with a concrete noun.",
+      "'three words max' is fine, but the setup needs to carry the post."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

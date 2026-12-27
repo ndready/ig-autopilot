@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "17:33",
+  "scheduled_at": "2027-01-03T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'three months of bills' sounds fake when you're broke by the 20th.\n\nstart with one week of bills. it's a few hundred dollars, and that one's real.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "'one week of bills' has no number, so it's vague. Say 'a few hundred dollars' to make it real.",
+      "Good feeling-first hook ('broke by the 20th'). Keep it.",
+      "'that one's real' is a bit flat. Say why it's real: you can reach it by next month."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1733-three-months-of-bills-so.jpg",
+  "card": "Skip three months of bills. Start with ==one week==."
+}

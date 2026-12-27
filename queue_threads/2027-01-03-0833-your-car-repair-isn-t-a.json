@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "08:33",
+  "scheduled_at": "2027-01-03T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your car repair isn't a surprise. it's a bill that never sent a calendar invite.\n\nthat's why the first $1,000 matters more than a pep talk.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "'most emergencies aren't surprises' overclaims and can't be backed up. Use one named example instead, like a car repair.",
+      "'a first $1,000 beats a pep talk' is good. Keep the stance but tie it to the named bill.",
+      "The calendar-invite line is the strongest thing here. Lead with it so the scene comes first."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-0833-your-car-repair-isn-t-a.jpg",
+  "card": "Emergencies aren't surprises. They're ==bills== with no invite."
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "09:37",
+  "scheduled_at": "2027-01-03T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your card balance charges rent and never sent you a lease.\n\ncarry $3,000 for a year at a typical card rate and it's about $600 gone.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'$3,000 ... about $50 a month' only works at roughly 20% interest and the post never says so. State the 'carry it for a year' caveat.",
+      "Say the yearly total (about $600) instead of the monthly $50. It's a bigger stake in one number.",
+      "The lease joke is good, but 'your card balance charges rent' should say you're carrying it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-0937-your-card-balance-charge.jpg",
+  "card": "A $3,000 balance costs about ==[-$50]== a month"
+}

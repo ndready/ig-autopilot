@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "14:43",
+  "scheduled_at": "2027-01-03T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "that charge on your statement you don't recognize is usually a subscription you forgot.\n\nthree of those is $432 a year for nothing.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "'three of them at $12 each: $432 a year' is a chain of numbers. Keep only $432.",
+      "'recognise' is British spelling. Use 'recognize'.",
+      "The opener is a fact, not a feeling. Open on the 'what is that charge?' moment."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1443-that-charge-on-your-stat.jpg",
+  "card": "3 forgotten subs at [-$12] = ==[-$432]== a year"
+}

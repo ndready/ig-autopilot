@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-03",
+  "time": "10:53",
+  "scheduled_at": "2027-01-03T10:53:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "the third paycheck month feels like a bonus. it isn't.\n\nit's a regular $1,400 your budget never gave a job. let it become the emergency fund, not the Target run.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "There's no number, so the stakes stay abstract. Add one paycheck amount, like $1,400.",
+      "The line gives no direction. End on a stance about where that check should go.",
+      "'third paycheck month' lands for biweekly earners. Keep it, since the pay-scene opener is working for us."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-03-1053-the-third-paycheck-month.jpg",
+  "card": "A third paycheck isn't a bonus. It needs a ==job==."
+}
