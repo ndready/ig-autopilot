@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-31",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "first_1000",
+  "style": "versus",
+  "hook_formula": "Named scene + belief flip (brand feeling-first)",
+  "topic": "If rent eats over half your paycheck, you're not bad with money",
+  "angle": "Example: $3,000 take-home. Rent at 55% is $1,650, leaving $1,350. Rent at 30% is $900, leaving $2,100. The gap is $750 a month, or $9,000 a year. Habit: know your rent share as one number, then plan the rest around what's left. | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap | lead with: Rent at 55% vs 30% is a $9,000 a year gap",
+  "hook": "Rent eats over half your paycheck? That's ==hard mode==.",
+  "source": "daily-scan",
+  "why_now": "The Gen Z affordability debate is still circulating. A viral clip from Jubilee's \"Surrounded\" had a worker saying 55% of his income goes to rent. The debate was reported Nov 16, so it's older than 72 hours but still running. On Dec 8, a column on the Fed's Survey of Consumer Finances said under-35 median wealth in 2025 was about 20% lower than in 2022.",
+  "variant": "r2",
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": "Named scene + belief flip (brand feeling-first)",
+      "text": "Rent eats over half your paycheck? That's ==hard mode==.",
+      "score": 86
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"I'm bad with money.\" Check your ==rent== first.",
+      "score": 78
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For everyone whose ==rent== takes half of payday.",
+      "score": 76
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Budgeting harder won't fix a ==55%== rent.",
+      "score": 72
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to feel ==stuck== at 55% rent.",
+      "score": 66
+    }
+  ],
+  "caption": "Rent eats over half your paycheck? That's hard mode.\nExample: on $3,000 take-home, rent at 55% leaves $1,350. Rent at 30% leaves $2,100. That's $750 a month, or $9,000 a year.\nSend this to the friend on hard mode.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 85,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.1,
+    "hook_words": 9,
+    "numbers": 40,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 8,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Cover: 'That's ==hard mode==.' highlights one abstract, gamer-ish word, which the playbook says to stop. The gap is also named only in the sub, so the cover doesn't show it. Highlight the 55% instead, or use a plain-words flip: 'Rent eating half your paycheck isn't a budgeting problem.' Keep it under 10 words and keep the feeling first.",
+      "Redundancy: the same $1,650/$1,350/$900/$2,100 pair appears on the big, versus, math and table slides. That's four slides repeating one example. Cut the table slide, or the math slide, and use the space for something new, such as the one-line rule 'Rent / take-home = your number'. That gives people a save-worthy formula instead of a second copy of the receipt.",
+      "Usefulness gap: the reader at 55% can't move to 30% today, so the versus feels like a gap they can't close. Add one honest action slide for the person stuck at 55%, for example 'Pay the other bills from the $1,350 first, then set one fixed $25 transfer'. Or say plainly that the 30% rent is a comparison, not an order. The checklist title 'Know your one number, then $25' also adds a new number that nothing earlier sets up.",
+      "Split slide: the '$1,350 month' breakdown (Groceries $400, Car $350, Phone $90, Fun $510) is invented but adds up. Label it 'One example month' so it doesn't read as a universal budget. 'Fun, savings, surprises' is vague. Swap it for 'Fun + savings: $510', so the squeeze shows. A reader who sees that $510 has to cover both fun and savings will feel it.",
+      "Table slide values like '[-$1,650]' and '[+$1,350]' look like raw formatting markup. Check they render as clean money values. Also confirm the 30% benchmark is framed as a rule of thumb ('often 30%') and not as advice. Without that line the post could read as 'you should pay 30%'."
+    ]
+  },
+  "scheduled_at": "2026-12-31T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 167",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Rent eats over half your paycheck? That's ==hard mode==.",
+      "sub": "Same paycheck, two rents, one $9,000 gap.",
+      "kicker": "rent math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Rent gets paid ==first==",
+      "body": "You're broke on the 20th because rent took $1,650 on the 1st, not because of the Target run.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$9,000",
+      "title": "a year. Same paycheck, different rent share.",
+      "body": "Example: $3,000 take-home a month, rent at 55% vs 30%."
+    },
+    {
+      "template": "versus",
+      "title": "Same $3,000 paycheck",
+      "left": {
+        "label": "Rent at 55%",
+        "value": "$1,650",
+        "note": "$1,350 left for everything else"
+      },
+      "right": {
+        "label": "Rent at 30%",
+        "value": "$900",
+        "note": "$2,100 left for everything else"
+      }
+    },
+    {
+      "template": "split",
+      "title": "What a ==$1,350== month covers",
+      "items": [
+        [
+          "Groceries",
+          "$400"
+        ],
+        [
+          "Car",
+          "$350"
+        ],
+        [
+          "Phone",
+          "$90"
+        ],
+        [
+          "Fun, savings, surprises",
+          "$510"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "The gap, as money ==left over==",
+      "body": "",
+      "math": [
+        "$2,100 left at 30% rent",
+        "- $1,350 left at 55% rent",
+        "= $750 more every month",
+        "= $750 x 12 = $9,000"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Know your one number, then $25",
+      "items": [
+        "Rent divided by take-home pay",
+        "Write that one percent down",
+        "Plan bills around what's left",
+        "Move $25 to savings on payday"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Example: $3,000 take-home, two rents",
+      "rows": [
+        [
+          "Rent at 55%",
+          "[-$1,650]"
+        ],
+        [
+          "Left at 55%",
+          "[+$1,350]"
+        ],
+        [
+          "Rent at 30%",
+          "[-$900]"
+        ],
+        [
+          "Left at 30%",
+          "[+$2,100]"
+        ]
+      ],
+      "total": [
+        "Gap a year",
+        "$9,000"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend on hard mode.",
+      "body": "Hard mode isn't a personality flaw. It's a rent share."
+    }
+  ],
+  "alt_text": "Carousel on a $3,000 monthly take-home example. Rent at 55% is $1,650 and leaves $1,350, which covers groceries, car and phone with little left. Rent at 30% is $900 and leaves $2,100. The gap is $750 a month, or $9,000 a year. A checklist ends with moving $25 to savings on payday, and a table summarizes both rents.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "warn",
+      "at": "item 1 (cover)",
+      "msg": "hook has no number or contradiction"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2026-12-31T12:00:00-05:00",
+    "status": "queued"
+  }
+}
