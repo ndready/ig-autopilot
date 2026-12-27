@@ -46,3 +46,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.8s
+[autopilot] generate: 2027-01-02-0900-a-400-windfall-save-300-spend-100-with-n (reel, editor 6.6, hook #2 score 84, grade -0.4, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2027-01-02 gate failed (1): ['Slides [4] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ['The numbers check out: $60 is 4 hours, $6 is 24 min, $120 is 8 hours, and $6 x 5 x 52 = $1,560, which is 104 hours at $15. Keep them as they are.', "The versus slide says the coffee is 'Quick. Barely a blip.' Two slides earlier, the big number says the same coffee is 104 hours a year. Change the coffee note to 'Small. Until you do it 260 times.' so the story holds together. Also swap the $120 shoes for the $60 jacket, since the jacket is the hook's hero."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] generate: editor 7.1 (best 7.1) -> rewrite: ['The numbers check out: $60 is 4 hours, $6 is 24 min, $120 is 8 hours, and $6 x 5 x 52 = $1,560, which is 104 hours at $15. Keep them as they are.', "The versus slide says the coffee is 'Quick. Barely a blip.' Two slides earlier, the big number says the same coffee is 104 hours a year. Change the coffee note to 'Small. Until you do it 260 times.' so the story holds together. Also swap the $120 shoes for the $60 jacket, since the jacket is the hook's hero."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7.5 (best 7.5) -> rewrite: ['The math checks out. $6/$15 = 24 min, $60/$15 = 4 h, $120/$15 = 8 h, 260 x $6 = $1,560 = 104 h, and $2,400/160 = $15. No fixes needed there.', "Slide 3 and the bars slide add a second idea (a year of coffee: 104 hours, 260 days, $1,560), and the table then goes back to one-off prices. That is 4+ new numbers on top of the hook. Cut the bars slide, or make it the jacket vs the coffee habit in hours (4 h vs 104 h). A single contrast carries the stakes. Right now '$60 vs $1,560' is dollars, which undoes the 'hours' hook."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

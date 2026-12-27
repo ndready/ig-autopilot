@@ -1,0 +1,196 @@
+{
+  "date": "2027-01-02",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Price tags in hours of work",
+  "angle": "Example $15 an hour take-home: a table turns a $6 coffee, $60 jacket and $120 shoes into hours, ending on the one number to check before you tap buy.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": "Cold Open Demo / named scene + one number (feeling added)",
+  "hook": "That $60 jacket? ==Four hours== of your life.",
+  "style": "notebook",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "Cold Open Demo / named scene + one number (feeling added)",
+      "text": "That $60 jacket? ==Four hours== of your life.",
+      "score": 88
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "That jacket wasn't $60. It was ==four hours==.",
+      "score": 79
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to buy the jacket. Know the ==hours==.",
+      "score": 78
+    },
+    {
+      "formula": "The Objection",
+      "text": "\"It's only $60.\" Your ==4 hours== disagree.",
+      "score": 76
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you the ==price tag== is in the wrong unit.",
+      "score": 68
+    }
+  ],
+  "caption": "That $60 jacket? Four hours of your life.\nPrice divided by your hourly pay gives you hours. Example math: a $6 weekday coffee is 104 hours a year.\nSend this to whoever just said \"it's only $60.\"\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.0,
+    "hook_words": 8,
+    "numbers": 23,
+    "humanizer": 88,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "scores": {
+      "hook": 8,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 7
+    },
+    "notes": [
+      "The math checks out. $6/$15 = 24 min, $60/$15 = 4 h, $120/$15 = 8 h, 260 x $6 = $1,560 = 104 h, and $2,400/160 = $15. No fixes needed there.",
+      "Slide 3 and the bars slide add a second idea (a year of coffee: 104 hours, 260 days, $1,560), and the table then goes back to one-off prices. That is 4+ new numbers on top of the hook. Cut the bars slide, or make it the jacket vs the coffee habit in hours (4 h vs 104 h). A single contrast carries the stakes. Right now '$60 vs $1,560' is dollars, which undoes the 'hours' hook.",
+      "Slide 3 stakes: '104 hours' is abstract. Rewrite the label as 'of work for a weekday coffee. That's 2.5 work weeks.' It lands in one second. Also move it after the formula so readers know how you got it.",
+      "The formula slide and the checklist repeat each other (hourly = monthly / 160, price / hourly pay = hours). Cut the checklist to 3 do-it-today actions: 'Divide your take-home by 160', 'Say the price in hours out loud', 'Wait 24 hours if it's over 8'. Keep 'Still worth it? Buy it, guilt-free' as the last line. It's your best permission line.",
+      "The table total says 'The number to check: price / hourly pay'. That's a formula, not a number. The brief promised one number to check. Change it to 'Check: hours, not dollars' with '$15 = your hourly number', or end on '8 hours' as the shoes line.",
+      "Cover hook: 'Four hours of your life' overshoots. It's four hours of work, and 'life' can read as hype. Try 'That $60 jacket? Four hours of work.' Plain words fit the voice better, and it's easier to defend.",
+      "Step slides 2 and 5 have long body copy (slide 2 is three sentences). Shorten slide 2 to 'You earn in hours. Tags show dollars.' and let slide 5's math lines carry the weight."
+    ]
+  },
+  "scheduled_at": "2027-01-02T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 179",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "That $60 jacket? ==Four hours== of your life.",
+      "sub": "Example: $15 an hour take-home",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Price tags hide the hours.",
+      "body": "You earn in hours. The tag only shows dollars. Nobody converts it for you at the register.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "104 hours",
+      "title": "of work for a $6 weekday coffee, all year",
+      "body": "Small. Until you do it 260 times."
+    },
+    {
+      "template": "bars",
+      "title": "One ==jacket== vs a year of coffee",
+      "items": [
+        [
+          "Jacket, once",
+          "$60"
+        ],
+        [
+          "Coffee, 260 days",
+          "$1,560"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the formula",
+      "title": "Turn any price into hours",
+      "body": "",
+      "math": [
+        "Hourly = monthly take-home / 160",
+        "[+$2,400] / 160 = $15 an hour",
+        "Jacket [-$60] / $15",
+        "= 4 hours"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Price tags in hours",
+      "rows": [
+        [
+          "Coffee [-$6]",
+          "24 min"
+        ],
+        [
+          "Jacket [-$60]",
+          "4 hours"
+        ],
+        [
+          "Shoes [-$120]",
+          "8 hours"
+        ]
+      ],
+      "total": [
+        "The number to check",
+        "price / hourly pay"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Before you tap buy",
+      "items": [
+        "Hourly take-home = monthly / 160",
+        "Price / hourly take-home = hours",
+        "Say the hours out loud",
+        "Still worth it? Buy it, guilt-free"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever just said \"it's only $60\"",
+      "body": "Four hours for a jacket. Worth it? Maybe. Now you'll know."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits that turns prices into hours of work at an example $15 an hour take-home. A $6 weekday coffee adds up to 104 hours a year and $1,560, which is 26 jackets at $60. The formula is monthly take-home divided by 160 for hourly pay, then price divided by hourly pay. A table shows a $6 coffee is 24 minutes, a $60 jacket is 4 hours and $120 shoes are 8 hours, followed by a checklist to run before you buy.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-02T12:00:00-05:00",
+    "status": "queued"
+  }
+}

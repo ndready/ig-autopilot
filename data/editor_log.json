@@ -1,36 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "The hook is two ideas: cash back is better, and which are you taking. Lead with the bold claim.",
-      "Put 'dies in a drawer' in line one, as that's the vivid image.",
-      "The poll options are fine. Keep them."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "The fill-in-the-blank hook is weak, so start with 'be honest'.",
-      "Name the object: 'on your phone right now'.",
-      "Keep 'zero is allowed. so is five.' It takes no side but removes shame, which fits the voice."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.4,
-    "pass": false,
-    "notes": [
-      "The hook is strong and takes the reader's side. Keep it.",
-      "'a $25 a month line called december' is a bit tangled. Say 'give it a line in the budget'.",
-      "Stakes are small. Skip adding a second number and let the stance carry it."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6,
     "pass": false,
     "notes": [
@@ -3449,6 +3419,42 @@
       "Beat 2 invents specifics: 'resented by Friday' and 'gone by Sunday'. They read as made-up facts. Use named, recognisable scenes instead, such as 'Sits there, feels like a rule' against 'Target run, then Friday takeout', so the versus shows real things the viewer does. The $0 on the right side is also a bit of a stretch. Try '$400 gone, nothing to show'.",
       "Last beat is overloaded and doesn't loop back to the hook. The voiceover has two ideas ('Move the $300 first' and the four-bonus math) and the on-screen text 'Day one: $300 closer' isn't a rule to remember. Cut the four-bonus math from the voice. Use 'Move the $300 first. Spend the $100 guilt-free.' with on-screen text like 'Save most. Spend some.', and end on a dry loop-back such as 'Spending $100 on purpose isn't the problem.'",
       "Stakes are small. $300 is a bit of progress, not a big number. Anchor it in one felt number, for example the share of the first $1,000: '$300 is 30% of your first $1,000 in one afternoon.' Say whether the $400 is after tax, so the 'found money' framing holds. The CTA is fine: the send line names the friend. Keep it as the single CTA, with no save line on top."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "The numbers check out: $60 is 4 hours, $6 is 24 min, $120 is 8 hours, and $6 x 5 x 52 = $1,560, which is 104 hours at $15. Keep them as they are.",
+      "The versus slide says the coffee is 'Quick. Barely a blip.' Two slides earlier, the big number says the same coffee is 104 hours a year. Change the coffee note to 'Small. Until you do it 260 times.' so the story holds together. Also swap the $120 shoes for the $60 jacket, since the jacket is the hook's hero.",
+      "The table slide repeats the versus slide and sits after the checklist, so the deck ends on a list instead of the one number to check. Move the table before the checklist, or cut the versus slide. Then the arc is cover, problem, big number, math, table (screenshot this), checklist, cta.",
+      "The checklist step 'Divide by your hourly take-home' stalls anyone who doesn't know that number. Add a step or line: 'Hourly take-home = monthly take-home / 160'. That gives the save slide a formula people will need again.",
+      "'Example: $15 an hour take-home' appears on the cover, slide 2, the big-number slide, the caption and the cta. Keep it on the cover and in the math. Cut it from slides 2 and 3."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "The math checks out. $6/$15 = 24 min, $60/$15 = 4 h, $120/$15 = 8 h, 260 x $6 = $1,560 = 104 h, and $2,400/160 = $15. No fixes needed there.",
+      "Slide 3 and the bars slide add a second idea (a year of coffee: 104 hours, 260 days, $1,560), and the table then goes back to one-off prices. That is 4+ new numbers on top of the hook. Cut the bars slide, or make it the jacket vs the coffee habit in hours (4 h vs 104 h). A single contrast carries the stakes. Right now '$60 vs $1,560' is dollars, which undoes the 'hours' hook.",
+      "Slide 3 stakes: '104 hours' is abstract. Rewrite the label as 'of work for a weekday coffee. That's 2.5 work weeks.' It lands in one second. Also move it after the formula so readers know how you got it.",
+      "The formula slide and the checklist repeat each other (hourly = monthly / 160, price / hourly pay = hours). Cut the checklist to 3 do-it-today actions: 'Divide your take-home by 160', 'Say the price in hours out loud', 'Wait 24 hours if it's over 8'. Keep 'Still worth it? Buy it, guilt-free' as the last line. It's your best permission line.",
+      "The table total says 'The number to check: price / hourly pay'. That's a formula, not a number. The brief promised one number to check. Change it to 'Check: hours, not dollars' with '$15 = your hourly number', or end on '8 hours' as the shoes line."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "Accuracy: the versus note says \"$6 x 260 days: 2.5 work weeks\". 104 hours / 40 is 2.6 weeks. Write \"13 full workdays\" instead (104 / 8). It's exact and easier to picture. Use the same figure in the caption.",
+      "Accuracy: the checklist says \"Over 8 hours? Wait 24\", but the shoes in your own table are exactly 8 hours, so they wouldn't trigger it. Write \"A full workday or more? Wait 24 hours.\" The bare \"24\" also needs its unit.",
+      "Order: the table is the screenshot-worthy payoff but it sits after the checklist. Put it right after the formula slide: cover, why, big, formula, table, versus, checklist, cta. That way the save slide (checklist) is the last teaching slide before the CTA. Also drop the repeated jacket math in the table or the big slide. Right now the jacket's 4 hours appears on 4 slides.",
+      "Last row of the table: \"Check | hours, not dollars\" is vague. The brief says to end on the one number to check. Write [\"Your number\", \"take-home / 160 = $/hr\"], or end the table with the user's own hourly rate, so the last thing they see is the number to check.",
+      "CTA: remove \"Examples, not advice.\" The playbook says to stop stuck-on disclaimers, and nothing here reads as advice. Replace it with the dry loop-back: \"Four hours for a jacket? Fine. Just know it before you tap buy.\""
     ]
   }
 ]
