@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "time": "15:43",
+  "scheduled_at": "2027-01-02T15:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your $400 bonus has a mystery chunk that's gone by friday.\n\ngive the rest a job before it lands.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Lint fail: more than 4 lines. Cut it to 2.",
+      "The itemised list is a template (same as post 3). Use a different shape.",
+      "'big chunk: future you' is vague. Say plainly what the chunk is for."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-02-1543-your-400-bonus-has-a-mys.jpg",
+  "card": "Your [+$400] bonus: big chunk future you, small chunk ==you=="
+}

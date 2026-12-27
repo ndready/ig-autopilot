@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "time": "19:47",
+  "scheduled_at": "2027-01-02T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "your quietest money win of 2026 still counts.\n\nsmall is allowed. what's yours?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.2,
+    "pass": false,
+    "notes": [
+      "'my money move i'm quietly proud of' implies a personal result we haven't given. Don't write it as the account's own.",
+      "'___' fill-in-the-blank is generic and weak as a hook.",
+      "Open with a validating statement, not a prompt."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

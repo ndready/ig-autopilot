@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "time": "08:33",
+  "scheduled_at": "2027-01-02T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'at least you got a raise.'\n\nif rent rose faster than your 3% raise, that's a pay cut with a nicer email.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "'A pay cut with a nicer email' is the best line in the batch and takes the reader's side. Keep it.",
+      "It's all abstract. One real number would make it land, like a 3% raise against rent.",
+      "Add one concrete thing that rose, like rent or groceries, so the reader can picture it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-02-0833-at-least-you-got-a-raise.jpg",
+  "card": "==Raise== smaller than prices? Pay cut, nicer email."
+}

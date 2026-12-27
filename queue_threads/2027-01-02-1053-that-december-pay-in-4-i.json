@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "time": "10:53",
+  "scheduled_at": "2027-01-02T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "that december pay-in-4 is still charging you in january.\n\nrule: no new plan until the old one hits $0. fair or too strict?",
+  "topic_tag": "Debt",
+  "poll": [
+    "fair rule",
+    "too strict"
+  ],
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'is still alive' is cute but vague. 'is still charging you' says what's actually happening.",
+      "The rule plus 'fair or too strict?' is a good poll and gives people something to argue with. Keep the options.",
+      "The hook needs a clearer feeling. Make it second person and name the cost."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-02-1053-that-december-pay-in-4-i.jpg",
+  "card": "No new pay-in-4 until the old one hits ==$0=="
+}

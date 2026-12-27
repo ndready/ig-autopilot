@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "time": "09:37",
+  "scheduled_at": "2027-01-02T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "nobody's first $1,000 came from one big week.\n\nit's a pile of boring ones. that's the whole method.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "Lint fail: the post is more than 4 lines. Cut it to 2 short lines.",
+      "Line one is a receipt gimmick and the point is buried at the end. Lead with 'nobody's first $1,000 came from one big week'.",
+      "'week 1: boring... week 20: done' is a list. Say it in one sentence."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-02-0937-nobody-s-first-1-000-cam.jpg",
+  "card": "First ==$1,000==: 20 boring weeks, zero big ones"
+}

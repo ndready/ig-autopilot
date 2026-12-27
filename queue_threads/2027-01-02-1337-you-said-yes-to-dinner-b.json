@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "time": "13:37",
+  "scheduled_at": "2027-01-02T13:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "you said yes to 'dinner?' before checking your balance.\n\nno judgment. worth it or regret?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 58,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "notes": [
+      "The group chat scene is instantly relatable. Keep it.",
+      "'rate that dinner, 1 to 10' needs a number and a judgment call. 'worth it or regret?' is a 3-word answer.",
+      "It's a long first line. Shorten it to 'you said yes to dinner? before checking your balance'."
+    ],
+    "rewritten": true
+  },
+  "style": "rate-it",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

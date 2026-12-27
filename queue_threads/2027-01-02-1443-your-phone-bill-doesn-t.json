@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "time": "14:43",
+  "scheduled_at": "2027-01-02T14:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your phone bill doesn't know when payday is.\n\nmoving the due date beats trying harder. worth one call.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Good personification, but 'twelve days' adds a number that does nothing for the point. Drop it.",
+      "The post ends on a tip. Close on a stance people can push back on.",
+      "'and way less annoying' is filler. Cut it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-02-1443-your-phone-bill-doesn-t.jpg",
+  "card": "Your phone bill doesn't know ==payday== is 12 days away."
+}

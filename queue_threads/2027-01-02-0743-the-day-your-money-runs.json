@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-02",
+  "time": "07:43",
+  "scheduled_at": "2027-01-02T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the day your money runs out isn't a character flaw.\n\nit's a timing problem. what's your date?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.7,
+    "pass": false,
+    "notes": [
+      "'my money's usually gone by the ___' is a fill-in-the-blank template. It's generic and has no point of view.",
+      "'no shame' on its own is filler. Put the belief-flip in line one.",
+      "Keep the ask answerable in a word: a date."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

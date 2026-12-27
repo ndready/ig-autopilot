@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "time": "07:13",
+  "scheduled_at": "2027-01-02T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "it's january 2 and your balance is still december's balance.\n\nthat's not failing. it's the page you start on.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Strong dated scene, but 'that's just where the page starts' is soft. Give the reader a stance to nod at.",
+      "Nothing concrete is named. Swap 'balance' for something they feel, like 'the number in your bank app'.",
+      "No tension. 'That's not failing' is gentle but nobody argues with it, so replies will be thin."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-02-0713-it-s-january-2-and-your.jpg",
+  "card": "January 2: same balance as December. ==That's fine.=="
+}

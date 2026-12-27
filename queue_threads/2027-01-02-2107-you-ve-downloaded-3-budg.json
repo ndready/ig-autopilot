@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-02",
+  "time": "21:07",
+  "scheduled_at": "2027-01-02T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you've downloaded 3 budgeting apps. payday week still hurts.\n\nit's the boring page, not the app.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 72,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Good belief-flip on line one, but 'a fancier app' is generic. Name the reader's own history with apps.",
+      "'the same boring page' is the account's thesis but nobody sees it. Use it as the closing stance.",
+      "Add one number, like how many apps they've tried, to make it feel specific."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-02-2107-you-ve-downloaded-3-budg.jpg",
+  "card": "A fancier app won't fix ==payday week==."
+}
