@@ -1,0 +1,202 @@
+{
+  "date": "2027-01-03",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Give your tax refund a job before it arrives",
+  "angle": "Example $1,500 refund: first $1,000 goes to the cushion, $500 is a guilt-free small win. Table as the plan, save CTA. Examples, not advice.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 22,
+  "hook": "That refund isn't a bonus. It's ==your money==, late.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "That refund isn't a bonus. It's ==your money==, late.",
+      "score": 86
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to enjoy part of your ==tax refund==.",
+      "score": 79
+    },
+    {
+      "formula": "19 The Deadline",
+      "text": "Give your refund a job before it ==lands==.",
+      "score": 77
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your tax refund has a ==$1,000== job waiting.",
+      "score": 72
+    },
+    {
+      "formula": "Quiet truth",
+      "text": "Refund day won't make you ==more disciplined==.",
+      "score": 70
+    }
+  ],
+  "caption": "That refund isn't a bonus. It's your money, late.\nExample: a $1,500 refund. $1,000 goes to the cushion, so a $400 car repair stays off the card. The other $500 is a guilt-free small win.\nSave this for February, when the refund email lands. What's your refund job?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 87,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.7,
+    "hook_words": 9,
+    "numbers": 21,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Slides 5 and 6 repeat each other. The $400 car repair appears twice, first as a big number and then as a step with math. Merge them into one `math` slide: '$1,000 cushion / - $400 car repair / = $600 still there, $0 on the card'. That also takes the deck from 9 slides to 8 and gives the cushion payoff more room.",
+      "Slide 4 (versus) and slide 8 (table) show the same $1,000 + $500 split. Keep the table as the screenshot slide. Turn the versus into a 'what happens to the $1,500' contrast with no repeated numbers, or drop it. Right now the reader sees the same split three times, counting the checklist.",
+      "Unsupported claims. 'gone by March, nothing saved' is invented as fact, so soften it to 'drifts into groceries and the card'. 'You overpaid during the year' isn't true for every refund, since some come from credits. Write 'For most people, a refund is tax you overpaid'. Slide 2 is also too wordy for sound-off viewing: cut the body line and keep two math lines.",
+      "Stakes are light and the caveat is missing. $400 on a card sounds trivial. Put the carrying cost on screen, e.g. 'Carry that $400 for a year at 24% and it's about $96 extra'. That's the number that proves the cushion matters. Alternatively, make the big number '$1,000 in one deposit', not '20 weeks', so the one number that matters is the cushion.",
+      "The CTA is shaming and doubled. 'Spending all $1,500 is [failing]' judges the reader, and the voice says never shame. Rewrite it as 'Spending $500 on purpose beats drifting $1,500.' The caption has both a save CTA and a comment question, so keep one. Say 'Save this for the day the refund hits your bank app' (the IRS doesn't send a 'refund email'), or use a send CTA: 'Send to the friend who's already planning the TV.'"
+    ]
+  },
+  "scheduled_at": "2027-01-03T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 185",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "That refund isn't a bonus. It's ==your money==, late.",
+      "sub": "For anyone expecting a refund this spring.",
+      "kicker": "tax refund"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "You ==overpaid== during the year",
+      "body": "Now it comes back. It isn't a gift.",
+      "math": [
+        "Extra tax taken from paychecks [-$1,500]",
+        "Refund comes back [+$1,500]",
+        "= your money, paid back late"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "20 weeks",
+      "title": "of saving ==$50== a week. Your refund does it in one deposit."
+    },
+    {
+      "template": "versus",
+      "kicker": "example $1,500 refund",
+      "left": {
+        "label": "no job",
+        "value": "$1,500",
+        "note": "gone by March, nothing saved"
+      },
+      "right": {
+        "label": "has a job",
+        "value": "$1,000 + $500",
+        "note": "cushion, plus a treat on purpose"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$400",
+      "title": "car repair. With no cushion, it goes on the ==card==."
+    },
+    {
+      "template": "step",
+      "label": "the payoff",
+      "title": "$1,000 means a surprise bill, ==no card==",
+      "body": "The cushion takes the hit, not your credit card.",
+      "math": [
+        "Cushion $1,000",
+        "Car repair [-$400]",
+        "= $600 still in the cushion"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this before it arrives",
+      "items": [
+        "Open a separate savings account",
+        "Name it 'cushion'",
+        "Pick your $500 small win",
+        "Move $1,000 on refund day"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Refund plan (example)",
+      "rows": [
+        [
+          "Refund",
+          "$1,500"
+        ],
+        [
+          "To the cushion",
+          "$1,000"
+        ],
+        [
+          "Small win, spent on purpose",
+          "$500"
+        ]
+      ],
+      "total": [
+        "Left to drift",
+        "$0"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Save this for February, when the refund email lands",
+      "body": "A $500 treat isn't failing. Spending all $1,500 is. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel from onepage.habits on giving a tax refund a job before it arrives. Example $1,500 refund: $1,000 goes to a savings cushion, which equals 20 weeks of saving $50 a week, and $500 is a guilt-free small win. Shows how the cushion covers a $400 car repair without a credit card, then a checklist and a plan table to screenshot.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-03T12:00:00-05:00",
+    "status": "queued"
+  }
+}
