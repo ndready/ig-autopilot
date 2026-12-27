@@ -1,0 +1,176 @@
+{
+  "date": "2027-01-03",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "First student loan bill is a new line in the budget",
+  "angle": "Feeling first (dread of the notice), then a receipt line 'Student loan: $___', one move: pick a payday transfer date. Caveat on screen: if your servicer sent a notice.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 22,
+  "hook": "Your student loan bill is back. It's ==one line==.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your student loan bill is back. It's ==one line==.",
+      "score": 80
+    },
+    {
+      "formula": 19,
+      "text": "Your student loan bill is back. You get ==three== paychecks.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==dreads== the loan notice.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the loan bill is just ==one line==.",
+      "score": 68
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==breathe== when the loan bill shows up.",
+      "score": 62
+    }
+  ],
+  "caption": "Your student loan bill is back. It's one line.\nIn an example $3,000 month, a $180 loan still leaves $1,340. Paid twice a month, that's $90 a payday. Pick the date and set the transfer.\nSave this for payday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.1,
+    "hook_words": 9,
+    "numbers": 5,
+    "humanizer": 77,
+    "fails": []
+  },
+  "editor": {
+    "overall": 5.8,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Hook 'Your student loan bill is back. It's one line.' names the bill but not the feeling, and 'one line' means nothing until beat 2. Name the dread first: 'Your first student loan notice just landed. Breathe.' The $___ receipt line then becomes the turn. Also, 'back' contradicts the brief's 'first student loan bill'. Pick one story and use it in the hook and caption.",
+      "Beat 1 has `visual: null`, and the hook is the beat that most needs something to see. Show a notice or receipt card with a blank line, 'Student loan: $___', that fills in on the next beat. That's the brief's own idea and it holds a sound-off viewer.",
+      "The pay frequency is inconsistent. The receipt shows one 'Paycheck +$3,000', then beats 3 and 4 say '$90 a payday, twice a month'. Your audience is paid monthly, and a $3,000 paycheck can't be split twice a month. Cut the $90 and keep one number: '$180 on payday'. Last beat: 'Scary bill, $180 on payday.' Beat 3 checklist: replace '$180 a month = $90 a payday' with 'Set a $180 transfer for payday'.",
+      "The voiceover in beat 2, 'Example: $3,000 in. Rent, food, phone, $180 loan. $1,340 left.', is a chain of numbers read aloud. Say only the payoff: 'Add $180 and you still have $1,340.' Also change the on-screen text 'One new line', which repeats the hook, to 'Still ==$1,340== left'. That's the number that reassures.",
+      "Talkability and stakes are weak. The post is a correct but bland 'it's fine' lesson with no side taken. Add one bold stance, such as 'A loan bill isn't an emergency. Ignoring it is.' Show the yearly total ($180 x 12 = $2,160) only if it helps the point. Use a send CTA that names a person: 'Send to the friend who got their first notice.' Right now the CTA is a generic 'Save this for payday'.",
+      "The ending doesn't loop back to the hook, and the do-it-today action sits in beat 3 instead of the close. Make the last beat both: 'It's one line. Set the transfer today.' Keep 'If your servicer sent a notice' on screen through the final beat, since the caveat is part of the claim."
+    ]
+  },
+  "scheduled_at": "2027-01-03T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 184",
+  "beats": [
+    {
+      "line": "Your student loan bill is back. It's one line.",
+      "text": "Your student loan bill is back. It's ==one line==.",
+      "label": "the dread",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Example: $3,000 in. Rent, food, phone, $180 loan. $1,340 left.",
+      "text": "One new ==line==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "A $3,000 month, ==one new line==",
+        "items": [
+          [
+            "Paycheck",
+            "[+$3,000]"
+          ],
+          [
+            "Rent",
+            "[-$1,100]"
+          ],
+          [
+            "Groceries",
+            "[-$320]"
+          ],
+          [
+            "Phone",
+            "[-$60]"
+          ],
+          [
+            "Student loan",
+            "[-$180]"
+          ]
+        ],
+        "total": [
+          "Left to spend",
+          "[+$1,340]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pick a payday. Twice a month, that's $90.",
+      "text": "Pick the ==payday==",
+      "label": "one move",
+      "visual": {
+        "type": "checklist",
+        "title": "If your servicer sent a notice",
+        "items": [
+          "Find the amount on it",
+          "$180 a month = $90 a payday",
+          "Set the transfer that day"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "The scary bill is $90 a payday. Save this for payday.",
+      "text": "Scary bill, ==$90== a payday",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$90",
+        "label": "a ==payday==, if you're paid twice a month"
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your student loan bill is back",
+  "cover_sub": "if a notice came",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.573
+  }
+}

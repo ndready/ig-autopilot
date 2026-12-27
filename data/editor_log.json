@@ -1,18 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Accuracy: the timing contradicts itself. Four monthly paydays starting in January means the last $30 lands in April. The count beat says '$0 left on the card by April' and the caption says 'clears it by April'. The brief's promise is that it's NOT still on the card in April, and the first payment is a week away. Make it precise: 'Cleared on the April payday' or 'Last $30 goes out in April'. Use the same wording on screen, in the voice line and in the caption.",
-      "Consistency: beat 2 says '$30 a payday, 4 months' on the text line but 'Your $120 leftover, $30 a month' in the split title. Pick one. Playbook says match the monthly paycheck, so use 'payday' everywhere, e.g. title 'Your $120, $30 each payday'. Label the split rows 'Jan payday', 'Feb payday' and so on, or keep the bare month names.",
-      "Stakes and talkability: $120 is a small number, so the post stays correct and bland. Make one line bolder and arguable, such as 'A $30 Target run isn't a treat. It's a fifth payday.' Move the twist beat's strongest phrase into the on-screen text, which is currently the flat 'One slip adds a fifth payday'. Add a comment hook in the caption that takes 3 words, e.g. 'What's your January number?'.",
-      "Shareability: 'the friend who says gifts are a one-month thing' is an odd person that nobody says out loud. Name a real line instead: 'Send this to the friend who says \"I'll clear it after the holidays.\"' Also, the beat 1 visual label repeats the on-screen text ('last Christmas' twice). Change the label to 'still on the card' and let the headline carry the phrase.",
-      "Loop-back: the last beat is a rule, which is fine, but the playbook suggests testing a dry-humour closer. Try 'January you stays just as tired. The $30 still goes out.' as the last voice line, and keep '$0 by April' on screen so the ending returns to the hook's $120. Also swap the second 'count' visual for a checklist or a before/after ('Nothing new' vs 'One slip') so the visuals vary more than count, split, bars, count."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 5.6,
     "pass": false,
     "notes": [
@@ -3469,6 +3457,18 @@
       "Beat 3 drops the actual deadline from the brief. 'Decide before your next bill' is vague. Use 'Decide before your first bill on or after Jan 6' in the spoken line and on screen. That makes it a do-it-today action with a date. Replace 'The pay cut's optional.' with a drier loop-back such as 'Optional pay cuts are the best kind.'",
       "Stakes are thin. $84 a year, or $7 a month, is the kind of small number the playbook warns about. Show the stronger frame on screen in the last beat: 'Cancel it and $996 stays yours.' Alternatively, pair it with 'about $7 a month, forever'. Keep it to one number and don't add a chain of math.",
       "The caveat 'if you keep it all year' appears only in the receipt title. The playbook wants it on screen. Put it in the beat 2 text, e.g. 'Same channels. ==$84== more, if you keep it.' Beat 2 also repeats the hook's number without adding anything new. Use that beat to show a named scene, such as the card statement line item or the auto-renew email."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Hook 'Your student loan bill is back. It's one line.' names the bill but not the feeling, and 'one line' means nothing until beat 2. Name the dread first: 'Your first student loan notice just landed. Breathe.' The $___ receipt line then becomes the turn. Also, 'back' contradicts the brief's 'first student loan bill'. Pick one story and use it in the hook and caption.",
+      "Beat 1 has `visual: null`, and the hook is the beat that most needs something to see. Show a notice or receipt card with a blank line, 'Student loan: $___', that fills in on the next beat. That's the brief's own idea and it holds a sound-off viewer.",
+      "The pay frequency is inconsistent. The receipt shows one 'Paycheck +$3,000', then beats 3 and 4 say '$90 a payday, twice a month'. Your audience is paid monthly, and a $3,000 paycheck can't be split twice a month. Cut the $90 and keep one number: '$180 on payday'. Last beat: 'Scary bill, $180 on payday.' Beat 3 checklist: replace '$180 a month = $90 a payday' with 'Set a $180 transfer for payday'.",
+      "The voiceover in beat 2, 'Example: $3,000 in. Rent, food, phone, $180 loan. $1,340 left.', is a chain of numbers read aloud. Say only the payoff: 'Add $180 and you still have $1,340.' Also change the on-screen text 'One new line', which repeats the hook, to 'Still ==$1,340== left'. That's the number that reassures.",
+      "Talkability and stakes are weak. The post is a correct but bland 'it's fine' lesson with no side taken. Add one bold stance, such as 'A loan bill isn't an emergency. Ignoring it is.' Show the yearly total ($180 x 12 = $2,160) only if it helps the point. Use a send CTA that names a person: 'Send to the friend who got their first notice.' Right now the CTA is a generic 'Save this for payday'."
     ]
   }
 ]
