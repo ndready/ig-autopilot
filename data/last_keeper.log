@@ -74,3 +74,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.1s
+[autopilot] generate: 2027-01-02-1200-skipping-the-80-group-dinner-is-allowed (reel, editor 6.6, hook #14 score 80, grade 0.2, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.2 (best 5.2) -> rewrite: ["Hook grammar: 'Week one you is robbing week four.' reads as a typo. Write 'Week-one you is robbing week-four you.' or, cleaner, 'Payday you is robbing the 25th you.' Also drop the one highlighted abstract word trick on 'robbing'. Highlight 'week four' instead, so the eye lands on the scene.", "The mechanic doesn't match the promise. If the full $800 sits in checking until each Sunday, week one can still spend all of it. Fix beat 3 and the caption: 'On payday, move $600 out of reach. Keep $200 for this week. Each Sunday, $200 moves back.' Or 'Payday: park $800 in a separate spot. Each Sunday, move $200 to spending.' Then 'where week one can't reach' is actually true. The month also has about 4.3 weeks, so say 'about four weeks' in the caption."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Hook: 'Payday you is robbing the 25th you.' It has a feeling and one number, but 'payday you' vs '25th you' takes a second to decode, and it's clunky. Make the scene plain: 'Payday you is spending the 25th you's rent.' Or keep the brief's 'Paid monthly? Week one you is robbing week four.' That tells a monthly-paid reader straight away that it's about them. Don't lean on the highlighted date alone.", "Beat 2 versus contradicts the fix. The right card ('four Sundays, $200') has the note 'the 25th still eats', which reads as the plan failing. Change it to 'week four still has $200'. Keep the left note 'week one spends it all'. The point is one pile vs four paydays, and the 25th should end up fine."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 6.1) -> rewrite: ["Hook: 'Week one you is robbing week four.' is clumsy grammar, and 'robbing' is the single highlighted abstract word the playbook says to stop using. Swap in your own #2: 'Broke by the ==25th== isn't willpower. It's timing.' It's 8 words, opens on a feeling the audience knows, has one number, and takes the reader's side. If you keep the original, write 'Paid monthly? Week one is spending week four's money.'", "Beat 2 contradicts itself. The line says 'Spend half early and week four starts at $0', but the versus card says 'week one spends it all', and the brief's example is $800 left. Half of $800 is $400, not $0. Write 'Leave $800 in checking and week one spends it all. Week four starts at $0.' Use the same wording on the card."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.5s

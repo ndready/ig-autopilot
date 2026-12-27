@@ -1,0 +1,197 @@
+{
+  "date": "2027-01-02",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Paid monthly: give week four its own money on payday",
+  "angle": "Example $800 left after bills, move $200 a week into a separate spot each Sunday so week one can't spend week four, then one count of $200.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": 10,
+  "hook": "Payday you is robbing the ==25th== you.",
+  "style": "notebook",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 76,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Payday you is robbing the ==25th== you.",
+      "score": 76
+    },
+    {
+      "formula": 22,
+      "text": "Broke by the ==25th== isn't willpower. It's timing.",
+      "score": 70
+    },
+    {
+      "formula": 2,
+      "text": "Stop letting ==week one== spend your whole paycheck.",
+      "score": 66
+    },
+    {
+      "formula": 20,
+      "text": "Week four you ==deserves== a paycheck too.",
+      "score": 62
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you monthly pay is ==four== budgets.",
+      "score": 61
+    }
+  ],
+  "caption": "Payday you is robbing the 25th you.\nIf you have $800 left after bills, it's four weeks of money, not one pile. Park it on payday and move $200 to spending each Sunday. A month is about four weeks, so this is an example, not your exact numbers.\nSend this to the friend who's out of money by the 20th.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Payday you is robbing the 25th you.' It has a feeling and one number, but 'payday you' vs '25th you' takes a second to decode, and it's clunky. Make the scene plain: 'Payday you is spending the 25th you's rent.' Or keep the brief's 'Paid monthly? Week one you is robbing week four.' That tells a monthly-paid reader straight away that it's about them. Don't lean on the highlighted date alone.",
+      "Beat 2 versus contradicts the fix. The right card ('four Sundays, $200') has the note 'the 25th still eats', which reads as the plan failing. Change it to 'week four still has $200'. Keep the left note 'week one spends it all'. The point is one pile vs four paydays, and the 25th should end up fine.",
+      "The caption says 'out of money by the 20th' but the hook and visuals say the 25th. Use one date everywhere. Also fix the send CTA: 'Send this to the friend who's broke by the 25th and says payday fixes it.' The 'a month is about four weeks, so this is an example' line is a stuck-on disclaimer. Cut it, or shorten it to 'Your numbers will differ.'",
+      "The mechanics are vague, and the beats repeat each other. 'Park it on payday' never says where. Beat 3's line should read: 'Payday: leave $800 in savings. Each Sunday, move $200 to checking.' Beats 3 and 4 both just show four $200s (count, then split), so the reel repeats itself. Make beat 4 the payoff instead: a flip or receipt showing the 25th with $200 still in checking, with the text 'Week four still has $200.'",
+      "Stakes are low and the end rule is weak. $800 split four ways doesn't land as a big number. Add one gap in plain words, like 'Spend $400 in week one and week four starts at $0.' Replace the last on-screen text 'Four $200 Sundays' with a rule worth saving, like 'Give week four its own money.' The beat 4 visual also repeats $800 and $200 five times, which is too many numbers."
+    ]
+  },
+  "scheduled_at": "2027-01-02T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 181",
+  "beats": [
+    {
+      "line": "Payday you is robbing the 25th you.",
+      "text": "Payday you is robbing the ==25th== you.",
+      "label": "payday problem",
+      "visual": {
+        "type": "bars",
+        "title": "Week one, ==payday spree==",
+        "items": [
+          [
+            "Week 1 spree",
+            "$800"
+          ],
+          [
+            "Week 2",
+            "$0"
+          ],
+          [
+            "Week 3",
+            "$0"
+          ],
+          [
+            "Week 4",
+            "$0"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$800 after bills is four weeks, not one pile.",
+      "text": "$800 isn't one ==pile==",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one pile",
+          "value": "$800",
+          "note": "week one spends it all"
+        },
+        "right": {
+          "label": "four Sundays",
+          "value": "$200",
+          "note": "the 25th still eats"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Park it on payday. Each Sunday, move $200 to spending.",
+      "text": "$200 every Sunday",
+      "label": "sunday rule",
+      "visual": {
+        "type": "count",
+        "number": "$200",
+        "label": "moves to spending every ==Sunday=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Set the $200 Sunday transfer today. The 25th you stays quiet.",
+      "text": "Four ==$200== Sundays",
+      "label": "remember",
+      "visual": {
+        "type": "split",
+        "title": "Your ==$800==, four Sundays",
+        "items": [
+          [
+            "Sunday 1",
+            "$200"
+          ],
+          [
+            "Sunday 2",
+            "$200"
+          ],
+          [
+            "Sunday 3",
+            "$200"
+          ],
+          [
+            "Sunday 4",
+            "$200"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Payday you is robbing the ==25th== you.",
+  "cover_sub": "broke by the 25th",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.523
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-02T20:30:00-05:00",
+    "status": "queued"
+  }
+}
