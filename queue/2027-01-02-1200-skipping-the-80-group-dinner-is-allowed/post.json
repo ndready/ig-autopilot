@@ -1,0 +1,189 @@
+{
+  "date": "2027-01-02",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Skipping the $80 group dinner is allowed",
+  "angle": "Versus: say yes to all 12 dinners is $960 a year, pick 6 is $480, so you choose which ones and skip the rest without guilt.",
+  "pillar": "guilt_free",
+  "score": 75,
+  "hook_formula": 14,
+  "hook": "Group chat: ==dinner== again? $80 each.",
+  "style": "versus",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 80,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Group chat: ==dinner== again? $80 each.",
+      "score": 80
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to skip the ==$80== dinner.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you group dinners cost ==$960== a year.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "Saying yes to every dinner isn't ==friendship==. It's $960.",
+      "score": 64
+    },
+    {
+      "formula": 17,
+      "text": "12 dinners vs 6: the ==$480== gap",
+      "score": 60
+    }
+  ],
+  "caption": "Group chat says dinner again. $80 each.\nTwelve yeses is $960 a year. Pick six and it's $480, and you choose which ones.\nSend this to the friend who books dinner 12 of 12.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 6,
+    "numbers": 3,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 has `visual: null`, so the hook is plain text on screen. The playbook says every beat needs something to see. Show a group-chat bubble stack with 'dinner again?' and a '$80 each' tag, or a calendar with 12 dinner dots.",
+      "Beat 3 receipt has six dollar figures ($80 x4, $240, $480), which breaks the max-2-numbers-per-frame rule. Cut it to the 3 named dinners, then a struck-through 'Tuesday dinner again? $80 (skipped)', and put only the $480 total in bold. Drop the '3 more you chose, $240' row.",
+      "The receipt mixes two ideas: 'your 6 dinners' totalling $480 and a 7th 'cut' item. A viewer will wonder whether you're skipping one or six. Make the twist one clean image: 12 dots, 6 greyed out, label 'skipped: $480 back'. Say plainly that you skip six, not one.",
+      "Beat 4 line 'Skip one, keep $80' adds a third number and a different scale from the $960 vs $480 gap. Loop back to the hook instead: 'Pick your six tonight. The other six get a dry 'can't make it'.' Keep $480 as the one number that matters.",
+      "Guilt is the pillar but only shows up in the last checklist item. Add a feeling line in beat 2 or 3, for example 'Skipping isn't ditching. It's budgeting.' That gives people something to agree with out loud. Caption: the send CTA is good, but add a 3-word comment question like 'How many dinners?' only if you swap the CTA. Keep one CTA."
+    ]
+  },
+  "scheduled_at": "2027-01-02T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 180",
+  "beats": [
+    {
+      "line": "Group chat says dinner again. Eighty dollars each.",
+      "text": "Group chat: ==dinner== again? $80 each.",
+      "label": "the text",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Twelve yeses is $960 a year. Pick six, keep $480.",
+      "text": "Yes to all vs pick six",
+      "label": "the math",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "yes to all 12",
+          "value": "$960",
+          "note": "every group dinner"
+        },
+        "right": {
+          "label": "pick 6",
+          "value": "$480",
+          "note": "you choose which"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "You still go to the six you want.",
+      "text": "You still go to ==6==",
+      "label": "the twist",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==6== dinners",
+        "items": [
+          [
+            "Mia's birthday",
+            "[-$80]"
+          ],
+          [
+            "Wedding weekend",
+            "[-$80]"
+          ],
+          [
+            "Best friend's night",
+            "[-$80]"
+          ],
+          [
+            "3 more you chose",
+            "[-$240]"
+          ],
+          [
+            "Tuesday 'dinner again?'",
+            "[-$80]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Six you wanted",
+          "[-$480]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Pick your six tonight. Skip one, keep $80.",
+      "text": "Pick your ==6== tonight",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open the group chat",
+          "Pick your 6 dinners",
+          "Skip the rest, no guilt"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Group chat: ==dinner== again?",
+  "cover_sub": "$80 each. Again.",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.051
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-02T14:00:00-05:00",
+    "status": "queued"
+  }
+}

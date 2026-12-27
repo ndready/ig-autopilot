@@ -1,46 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "'a month that doesn't exist' is clever but takes two reads. Say 'a december with no gifts'.",
-      "This is too close to post 6, since both are about planning december. Differentiate or drop one.",
-      "'make the plan fit the real one' is a vague closer. Name the thing: gifts."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "'saving what's left sounds reasonable' is a soft opener. Be blunt: 'i'll save whatever's left never works.'",
-      "'by the 20th there's nothing left' is the good line. Keep it.",
-      "The bridge line is clear. Keep it short."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.2,
-    "pass": false,
-    "notes": [
-      "The quote hook is good and everyone has said it. Add the consequence in line one: 'is how you end up with three.'",
-      "$25 vs $75 works as an A-vs-B contrast. 'every two weeks' is correctly labeled for pay-in-4.",
-      "'january didn't budget for that' is good and dry. Keep that voice."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "'forgive your december' is kind but soft. Make it a belief-flip: 'december isn't a verdict on you.'",
-      "Split the actions: forgive tonight, fix on payday.",
-      "No number is fine here, but the post needs one more concrete noun (the card statement)."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 5.3,
     "pass": false,
     "notes": [
@@ -3455,6 +3415,54 @@
       "Order: the table is the screenshot-worthy payoff but it sits after the checklist. Put it right after the formula slide: cover, why, big, formula, table, versus, checklist, cta. That way the save slide (checklist) is the last teaching slide before the CTA. Also drop the repeated jacket math in the table or the big slide. Right now the jacket's 4 hours appears on 4 slides.",
       "Last row of the table: \"Check | hours, not dollars\" is vague. The brief says to end on the one number to check. Write [\"Your number\", \"take-home / 160 = $/hr\"], or end the table with the user's own hourly rate, so the last thing they see is the number to check.",
       "CTA: remove \"Examples, not advice.\" The playbook says to stop stuck-on disclaimers, and nothing here reads as advice. Replace it with the dry loop-back: \"Four hours for a jacket? Fine. Just know it before you tap buy.\""
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Beat 4 line and text: 'Skipping the dinner isn't rude. It's a $480 choice.' Skipping one dinner is $80, and $480 only comes from skipping six, so the loop-back to the $80 hook doesn't hold. Write: 'Skip six. Keep $480.' Or end on the hook: 'Skipping one dinner is $80. Skipping six is $480. Rude is optional.'",
+      "Beat 3 ('$480 stays with you', count visual) repeats the $480 from beat 2 and adds no turn. Show something new instead: a receipt with 'Group dinner $80 x 6 skipped' beside 'Pick your 6 in January'. If the turn has to be a number, make it a reward like '6 dinners you actually wanted'.",
+      "Nothing in the reel asks the viewer to act today, and the caption only has 'Follow'. Make the last beat the one action: 'Pick your 6 dinners now.' Then use ONE CTA in the caption. A send line that names a friend works: 'Send this to the friend who books dinner 12 of 12.' That also fixes the 0 shares and saves problem.",
+      "Beats 1 and 4 have visual: null, so half the reel is text on a background, which the playbook says to avoid. Beat 1 should show a phone with a group-chat message ('Dinner Friday? $80 each') with the $80 highlighted. Beat 4 should show a 12-box grid with 6 crossed out.",
+      "The hook is a permission line, and permission hooks are close to the 'You're not bad with money' pattern the playbook says to stop. Test a named scene instead: 'The group chat just said 'dinner again?'' followed by the $80. Or try the playbook's 'You budget $0 for dinners. They cost $960.' Keep the $80 in the hook only if the payoff stays about one dinner."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Beat 1 has `visual: null`, so the hook is plain text on screen. The playbook says every beat needs something to see. Show a group-chat bubble stack with 'dinner again?' and a '$80 each' tag, or a calendar with 12 dinner dots.",
+      "Beat 3 receipt has six dollar figures ($80 x4, $240, $480), which breaks the max-2-numbers-per-frame rule. Cut it to the 3 named dinners, then a struck-through 'Tuesday dinner again? $80 (skipped)', and put only the $480 total in bold. Drop the '3 more you chose, $240' row.",
+      "The receipt mixes two ideas: 'your 6 dinners' totalling $480 and a 7th 'cut' item. A viewer will wonder whether you're skipping one or six. Make the twist one clean image: 12 dots, 6 greyed out, label 'skipped: $480 back'. Say plainly that you skip six, not one.",
+      "Beat 4 line 'Skip one, keep $80' adds a third number and a different scale from the $960 vs $480 gap. Loop back to the hook instead: 'Pick your six tonight. The other six get a dry 'can't make it'.' Keep $480 as the one number that matters.",
+      "Guilt is the pillar but only shows up in the last checklist item. Add a feeling line in beat 2 or 3, for example 'Skipping isn't ditching. It's budgeting.' That gives people something to agree with out loud. Caption: the send CTA is good, but add a 3-word comment question like 'How many dinners?' only if you swap the CTA. Keep one CTA."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The $480 means two things. In beat 2 'pick 6' costs $480, and in beats 3 and 4 skipping 6 'keeps $480'. A sound-off viewer will stumble here. Pick one frame: beat 2 'Yes to all 12: $960. Pick 6: $480.' Beat 4 'Skip 6. Keep $480.' Drop 'pick 6 is $480' as a cost, or label it 'you spend $480'.",
+      "Beat 3 (split) repeats beat 2 (versus) with the same numbers, so the reel stalls. Replace it with the new thing a viewer can see: a receipt or calendar with named dinners ('Sam's birthday', 'the work thing', 'Friday tapas') where 6 are ticked and 6 are crossed out. That fits the playbook's 'named items' rule and shows the 'you choose' idea instead of restating it.",
+      "Beat 3 is number-heavy: '12', '6', '6', '$480', '$480 back', plus the label 'skipped: $480 back'. The playbook allows at most 2 numbers per frame. Cut it to one number: title 'Your 12 dinners', with the rows labeled 'keep' and 'skip' and the one figure '$480 back'.",
+      "The caption CTA 'Send this to the friend who says yes to every dinner' points at the wrong person. That friend is the one who gets lectured. Write 'Send this to the friend dreading Saturday's $80 dinner.' That person would actually relate and reply. Keep it as the one CTA, and make sure last post's CTA wasn't a send.",
+      "The close 'Pick six tonight' is vague, since dinners happen across the year. Give the do-it-today action: 'Open the group chat. Mark the six you're in for.' Then loop back dryly to the hook, e.g. 'The other six get a polite no. You're allowed.' That is bolder, and it gives people something to argue about in the replies."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Accuracy: the receipt lists 3 'skip' rows (Friday tapas, Brunch again, Office karaoke) but the total says 'Skipped [+$480]'. Three skips at $80 is $240. Show all 6 skips (3 keep, 3 skip is only half the list) or make the total '$240 so far'. Best fix: list 12 rows in a compressed grid with 6 struck through, so $480 is visibly earned.",
+      "Two different $480s collide. Beat 2 says 'Pick six, spend $480' and beat 4 says 'keep $480'. A tired viewer can't tell whether $480 is spent or saved. Pick one framing: 'Skip six. That's $480 you keep.' Drop 'spend $480' from the voice line. Show $960 only as the crossed-out number.",
+      "The 12 dinners are never explained. Why twelve? Add 'one a month' to beat 2 or beat 3: 'One group dinner a month is $960 a year.' Without it the $960 looks invented. Keep the example round and say the stakes in plain words.",
+      "Beat 1 has no visual, only text. The playbook says every beat should have something to see. Put a group chat notification or a $80 receipt line on screen ('Dinner Sat, split evenly, $80'). The hook then lands as a scene before the permission line.",
+      "Beat 2 puts too many numbers in one frame: 12, 6, $960 and $480 on a versus card plus the text 'All 12 vs pick 6'. Cut the on-screen text to 'Yes to all vs pick your six'. Keep only the two dollar values on the versus card. Cut the final voice line to about 10 words: 'Mark your six. Skip the rest. Keep $480.' The caption already says 'You're allowed', so the loop-back to the hook can be dry rather than repeated."
     ]
   }
 ]

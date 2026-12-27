@@ -61,3 +61,16 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2027-01-02-1000-price-tags-in-hours-of-work (carousel, editor 7.5, hook #Cold Open Demo / named scene + one number (feeling added) score 88, grade 3.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 4 line and text: 'Skipping the dinner isn't rude. It's a $480 choice.' Skipping one dinner is $80, and $480 only comes from skipping six, so the loop-back to the $80 hook doesn't hold. Write: 'Skip six. Keep $480.' Or end on the hook: 'Skipping one dinner is $80. Skipping six is $480. Rude is optional.'", "Beat 3 ('$480 stays with you', count visual) repeats the $480 from beat 2 and adds no turn. Show something new instead: a receipt with 'Group dinner $80 x 6 skipped' beside 'Pick your 6 in January'. If the turn has to be a number, make it a reward like '6 dinners you actually wanted'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Beat 1 has `visual: null`, so the hook is plain text on screen. The playbook says every beat needs something to see. Show a group-chat bubble stack with 'dinner again?' and a '$80 each' tag, or a calendar with 12 dinner dots.", "Beat 3 receipt has six dollar figures ($80 x4, $240, $480), which breaks the max-2-numbers-per-frame rule. Cut it to the 3 named dinners, then a struck-through 'Tuesday dinner again? $80 (skipped)', and put only the $480 total in bold. Drop the '3 more you chose, $240' row."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.6) -> rewrite: ["The $480 means two things. In beat 2 'pick 6' costs $480, and in beats 3 and 4 skipping 6 'keeps $480'. A sound-off viewer will stumble here. Pick one frame: beat 2 'Yes to all 12: $960. Pick 6: $480.' Beat 4 'Skip 6. Keep $480.' Drop 'pick 6 is $480' as a cost, or label it 'you spend $480'.", "Beat 3 (split) repeats beat 2 (versus) with the same numbers, so the reel stalls. Replace it with the new thing a viewer can see: a receipt or calendar with named dinners ('Sam's birthday', 'the work thing', 'Friday tapas') where 6 are ticked and 6 are crossed out. That fits the playbook's 'named items' rule and shows the 'you choose' idea instead of restating it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.1s
