@@ -1,0 +1,170 @@
+{
+  "date": "2027-01-02",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "The store card's 20% off can cost more than it saves",
+  "angle": "Example $150 order: $30 off, then the $120 carried a year at 30% APR is about $36 interest, so you end $6 behind.",
+  "pillar": "debt_basics",
+  "score": 72,
+  "hook_formula": 17,
+  "hook": "The couch was $100 off. The card wanted ==$120==.",
+  "style": "showdown",
+  "source": "remix",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "The couch was $100 off. The card wanted ==$120==.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Store card discounts can cost ==more== than they save.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "Said yes to 20% off at checkout? ==Read this==.",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"It's 20% off, so it's fine.\" ==Not== on the card.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the ==catch== on store card discounts.",
+      "score": 60
+    }
+  ],
+  "caption": "The couch was $100 off. The card wanted $120.\nOn a $500 couch, 20% off is $100. Carry the other $400 for a year at 30% APR and that's about $120 in interest, so you end $20 behind. It only bites if the balance carries, which is why it's so easy to miss. Store card discounts are a loan with a coupon on it.\nSend this to the friend who says it's only 20% off.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 90,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.7,
+    "hook_words": 9,
+    "numbers": 10,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 has no visual, so the hook is just text on screen. Give it something to see, like a checkout screen with 'Extra 20% off with store card: -$100' highlighted. Then the $120 reveal in beat 3 lands as a surprise. Right now the hook gives away the twist and beat 3 repeats it ('$100 off. $120 owed.').",
+      "Beat 2 is the heaviest frame: the receipt shows $500, -$100, 30% APR and $400, and the spoken line adds 'about $120 interest'. That breaks the two-numbers-per-frame rule. Cut the 30% APR row from the receipt, say 'carry $400 a year' in the line, and keep 30% only in the caption. Change the third row to something like 'Balance you carry: $400'.",
+      "'No payments for a year | 30% APR' mixes a promo-financing idea with a plain 30% card. A reader may wonder if this is deferred interest. Use 'Left on the card for a year' as the row label. Also, the beat-3 note 'about, $400 at 30% APR' reads awkwardly. Use 'interest on the $400 you carry'.",
+      "Stakes are thin at $20 behind, and the reel never says the real point, which is that the 'discount' is a loan. Either scale up to a $2,000 TV ($400 off, $1,600 carried, about $480 interest, so $80 behind) or put the line 'A store card discount is a loan with a coupon on it' on screen in the last beat. It's currently only in the caption and it's your best line.",
+      "The ending has no dry loop-back and the rule is soft. Change the last beat text to 'Pay it in month one or skip the 20%'. Keep the count visual at $20 and add a closing line like 'The couch was $100 off. Cost you $20.' so the hook resolves. The caption send CTA names a friend, which is good. Make sure the previous post didn't also end on 'send this to', since the playbook says every other post at most."
+    ]
+  },
+  "scheduled_at": "2027-01-02T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 182",
+  "beats": [
+    {
+      "line": "The couch was $100 off. The card wanted $120.",
+      "text": "The couch was $100 off. The card wanted ==$120==.",
+      "label": "the checkout",
+      "cta": false
+    },
+    {
+      "line": "$500 couch, 20% off. Carry $400 a year at 30%: about $120 interest.",
+      "text": "$500 couch, carried a year",
+      "label": "the setup",
+      "visual": {
+        "type": "receipt",
+        "title": "The ==$500== couch",
+        "items": [
+          [
+            "Couch",
+            "$500"
+          ],
+          [
+            "Card discount, 20% off",
+            "-$100"
+          ],
+          [
+            "No payments for a year",
+            "30% APR"
+          ]
+        ],
+        "total": [
+          "Balance carried",
+          "$400"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$100 off, $120 owed. $20 behind.",
+      "text": "$100 off. $120 owed.",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "saved today",
+          "value": "$100",
+          "note": "20% off the couch"
+        },
+        "right": {
+          "label": "owed in a year",
+          "value": "$120",
+          "note": "about, $400 at 30% APR"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay it off in month one, or skip the card.",
+      "text": "Month one, or skip the card",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$20",
+        "label": "behind on a $500 couch, if you ==carry== it"
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "$100 off, ==$120== owed",
+  "cover_sub": "the cashier won't say",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.941
+  }
+}

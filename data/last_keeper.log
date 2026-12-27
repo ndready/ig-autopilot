@@ -87,3 +87,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.5s
+[autopilot] generate: 2027-01-02-1830-paid-monthly-give-week-four-its-own-mone (reel, editor 6.1, hook #10 score 76, grade 1.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ['Stakes: "$6 behind" is too small to feel. The real gap is $30 saved against $36 owed, and that contrast is already on screen in beat 2. Make that the hook and payoff: "The store card\'s $30 off costs $36." Keep $6 as a small line, not the headline.', 'Hook ("That store card\'s 20% off left you $6 behind."): it states as fact something that only happens if you carry the balance for a year, and it carries two numbers. Name the scene and the catch in plain words with no math, e.g. "Said yes to the store card at checkout? Read this." Or use the playbook\'s winning pattern: "You saved $30 at checkout. It cost $36."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["The $6 gap is the real payoff, but it never appears on screen. It only shows up in the caption. Beat 2 text '$30 saved. $36 owed.' should end on '$6 behind', or beat 3 should show '$6 behind' as a big number. A sound-off viewer should leave with the one number that matters.", "The hook 'It cost $36' overstates. The net cost of the deal is $6, and $36 is the interest. Either keep the contrast and make beat 2 close the loop ('$30 off. $36 interest. You're $6 behind.'), or use the brief's version with the net number. Then hook, beats and caption agree on what 'cost' means."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Beat 1 has no visual, so the hook is just text on screen. Give it something to see, like a checkout screen with 'Extra 20% off with store card: -$100' highlighted. Then the $120 reveal in beat 3 lands as a surprise. Right now the hook gives away the twist and beat 3 repeats it ('$100 off. $120 owed.').", "Beat 2 is the heaviest frame: the receipt shows $500, -$100, 30% APR and $400, and the spoken line adds 'about $120 interest'. That breaks the two-numbers-per-frame rule. Cut the 30% APR row from the receipt, say 'carry $400 a year' in the line, and keep 30% only in the caption. Change the third row to something like 'Balance you carry: $400'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 19.9s
