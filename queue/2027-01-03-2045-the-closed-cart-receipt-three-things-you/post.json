@@ -1,0 +1,181 @@
+{
+  "date": "2027-01-03",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "The closed-cart receipt: three things you didn't buy",
+  "angle": "Receipt of three example price tags ($18, $32, $45) struck out, total $95 stays in your account. Label it an example, not a personal result. Loop-back: the cart gave up first.",
+  "pillar": "guilt_free",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "Your closed cart could be worth ==$1,140== a year.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your closed cart could be worth ==$1,140== a year.",
+      "score": 84
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who ==closed the cart==.",
+      "score": 74
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==close the cart==.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a closed cart is a ==$95== win.",
+      "score": 68
+    },
+    {
+      "formula": 7,
+      "text": "Closing the cart isn't ==saving==. Moving it is.",
+      "score": 66
+    }
+  ],
+  "caption": "You closed the cart. Nice. Now finish the job.\nIn this example, a sweater, a lamp and a phone case add up to $95. Skip a cart like that every month and move the money, and it's $1,140 a year. Example numbers, not a personal result.\nSave this for payday. Rule: skipped + moved = saved.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 9,
+    "numbers": 2,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your closed cart could be worth $1,140 a year.' 'Could be worth' is soft hedging. Write 'Your closed cart is a $1,140 a year habit.' or 'Your closed cart is worth $1,140 a year.' The playbook says to open with a named thing and one number. Keep the caveat on screen, where beat 1 already has it: '$95 skipped every month (example)'.",
+      "Beat 3 versus: both sides read $95, so nothing contrasts and the visual looks like a mistake. Make the contrast about where the money sits, not the amount. Use left 'checking: $95, gone by the 20th' and right 'savings: $95, still there'. Or show the $1,140 growing only on the savings side.",
+      "CTA conflict in beat 4: 'Move it tonight' and 'Save this for payday' are two actions, and 'tonight' contradicts 'payday'. Keep one do-it-today action: 'Move it tonight. The cart gave up first.' Move the save CTA to the caption, which already has one.",
+      "Beat 4 checklist: 'Move the $95' treats the example as the reader's own number. Write 'Move what you skipped' or 'Move your $95-ish'. Also fix the line order in beat 2: the voice says 'Sweater, lamp, phone case' but the receipt runs phone case, lamp, sweater. Match them, and drop the '+$95' on the total (nothing was earned, it stayed). Use 'Still yours: $95'.",
+      "Talkability and loop-back are weak. The 'cart gave up first' payoff never connects to the hook, and nothing invites a reply or a send. Add a stance in the caption, such as 'A closed cart isn't a win until the money moves.' End with a 3-word question ('What's your cart?') or a send line naming the friend who 'only needs one more thing'. Use a send CTA only if the last post used save."
+    ]
+  },
+  "scheduled_at": "2027-01-03T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 188",
+  "beats": [
+    {
+      "line": "Your closed cart could be worth $1,140 a year.",
+      "text": "Your closed cart could be worth ==$1,140== a year.",
+      "label": "the stakes",
+      "visual": {
+        "type": "count",
+        "number": "$1,140",
+        "label": "a year from ==$95== skipped every month (example)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Sweater, lamp, phone case. $95 still yours.",
+      "text": "3 things you ==skipped==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "An ==example== closed cart",
+        "items": [
+          [
+            "Phone case",
+            "[-$18]",
+            "cut"
+          ],
+          [
+            "Desk lamp",
+            "[-$32]",
+            "cut"
+          ],
+          [
+            "Sweater",
+            "[-$45]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Still in your account",
+          "[+$95]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Skipped isn't saved until it moves.",
+      "text": "Skipped isn't saved until you ==move== it",
+      "label": "the catch",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "checking",
+          "value": "$95",
+          "note": "mixed in with rent money"
+        },
+        "right": {
+          "label": "savings",
+          "value": "$95",
+          "note": "its own account"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Move it tonight. The cart gave up first. Save this for payday.",
+      "text": "Cart closed. ==$95== moved.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Tonight",
+        "items": [
+          "Open your savings",
+          "Move the $95"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Closed the cart?",
+  "cover_sub": "now finish the job",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.285
+  }
+}
