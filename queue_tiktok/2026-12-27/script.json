@@ -1,0 +1,256 @@
+{
+  "topic": "Lương tối thiểu vùng tăng từ 1/1/2027 (Nghị định 399/2026/NĐ-CP): ai thực sự được tăng lương và ai bị trừ thêm",
+  "episode": "Lương sàn 2027",
+  "beats": [
+    {
+      "say": "Sàn lương vùng I tăng 390.000 đồng. Bạn được thêm bao nhiêu?",
+      "scene": {
+        "type": "hook",
+        "kicker": "LƯƠNG TỐI THIỂU 2027",
+        "title": "Sàn lương vùng I tăng ==390.000== đồng",
+        "sub": "Bạn được thêm bao nhiêu?"
+      }
+    },
+    {
+      "say": "Người ở sát sàn thực nhận thêm khoảng 349.000 đồng. Còn giả sử bạn lương 20 triệu, luật không buộc công ty tăng đồng nào. Vì sao?",
+      "scene": {
+        "type": "bars",
+        "kicker": "CÂU TRẢ LỜI NGẮN",
+        "title": "Thêm bao nhiêu mỗi tháng?",
+        "items": [
+          {
+            "label": "Người sát sàn vùng I",
+            "value": 349000,
+            "display": "≈ 349.000",
+            "hl": true,
+            "tone": "up",
+            "cue": "sát sàn"
+          },
+          {
+            "label": "Người lương 20 triệu",
+            "value": 0,
+            "display": "0 đồng bắt buộc",
+            "tone": "down",
+            "cue": "20 triệu"
+          }
+        ],
+        "note": "Số minh họa: lương 20 triệu. 349.000 là số tự tính.",
+        "source": "VnExpress; Thư viện Pháp luật"
+      }
+    },
+    {
+      "say": "Ba mảnh ghép. Một, đây là mức sàn, không phải mức tăng chung. Hai, bảo hiểm trừ bớt. Ba, trần trợ cấp thất nghiệp tăng theo.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 MẢNH GHÉP",
+        "title": "Lộ trình tập này",
+        "items": [
+          {
+            "title": "Mức sàn, không phải tăng chung",
+            "sub": "Ai thật sự được tăng?",
+            "cue": "mức sàn"
+          },
+          {
+            "title": "Bảo hiểm trừ bớt",
+            "sub": "Thực nhận không đủ 390.000",
+            "tone": "bad",
+            "cue": "bảo hiểm trừ bớt"
+          },
+          {
+            "title": "Trợ cấp thất nghiệp",
+            "sub": "Trần mới ở vùng I",
+            "tone": "good",
+            "cue": "trợ cấp thất nghiệp"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh một. Vùng I tăng từ 5,31 lên 5,7 triệu đồng một tháng. Cả bốn vùng tăng từ 310.000 đến 390.000, tức khoảng 7,3% đến 9,2%.",
+      "scene": {
+        "type": "stat",
+        "kicker": "MẢNH 1 · MỨC SÀN",
+        "value": 5.7,
+        "display": "5,7",
+        "unit": "triệu đồng/tháng",
+        "label": "Lương tối thiểu vùng I từ 1/1/2027",
+        "delta": {
+          "dir": "up",
+          "text": "từ 5,31 · tăng 390.000"
+        },
+        "note": "Cả 4 vùng: tăng 310.000–390.000, tức 7,3%–9,2%",
+        "source": "VnExpress; Dân trí"
+      }
+    },
+    {
+      "say": "Nghị định chỉ cấm trả dưới sàn. Ai đã cao hơn sàn, luật không buộc công ty tăng thêm. Công ty chỉ phải rà soát hợp đồng, và không được cắt tiền làm thêm, làm đêm.",
+      "scene": {
+        "type": "doc",
+        "kicker": "NGHỊ ĐỊNH 399/2026/NĐ-CP · TÓM TẮT",
+        "source": "Vietnamplus; Báo Sức khỏe & Đời sống (11/2026)",
+        "title": "Tăng lương tối thiểu vùng từ 1/1/2027",
+        "quote": "Doanh nghiệp phải ==rà soát== hợp đồng, quy chế lương. Không được xóa hoặc ==cắt chế độ lương làm thêm giờ, làm đêm==."
+      }
+    },
+    {
+      "say": "Mảnh hai. Người lao động đóng 10,5% lương cho bảo hiểm. Gồm 8% hưu trí, 1,5% y tế, 1% thất nghiệp.",
+      "scene": {
+        "type": "stack",
+        "kicker": "MẢNH 2 · BẢO HIỂM",
+        "title": "10,5% lương đi đâu?",
+        "parts": [
+          {
+            "label": "Hưu trí, tử tuất",
+            "value": 8,
+            "display": "8%",
+            "cue": "8% hưu trí"
+          },
+          {
+            "label": "Bảo hiểm y tế",
+            "value": 1.5,
+            "display": "1,5%",
+            "cue": "1,5% y tế"
+          },
+          {
+            "label": "Thất nghiệp",
+            "value": 1,
+            "display": "1%",
+            "cue": "1% thất nghiệp"
+          }
+        ],
+        "note": "Phần người lao động đóng",
+        "source": "Thư viện Pháp luật"
+      }
+    },
+    {
+      "say": "Sàn đóng bảo hiểm cũng tăng theo lương tối thiểu. Nên 390.000 bị trừ 10,5%, còn khoảng 349.000 đồng. Phần bị trừ không biến mất, nó chảy vào các quỹ.",
+      "scene": {
+        "type": "flow",
+        "kicker": "NGƯỜI ĐÚNG MỨC SÀN VÙNG I",
+        "title": "390.000 về ví còn bao nhiêu?",
+        "steps": [
+          {
+            "title": "Sàn tăng +390.000",
+            "sub": "Căn cứ đóng bảo hiểm tăng theo",
+            "cue": "390.000"
+          },
+          {
+            "title": "Trừ 10,5% bảo hiểm",
+            "sub": "Vào quỹ hưu trí, y tế, thất nghiệp",
+            "cue": "trừ 10,5%"
+          },
+          {
+            "title": "Thực nhận ≈ 349.000",
+            "sub": "Số tự tính: 390.000 × (1 − 10,5%)",
+            "cue": "349.000 đồng"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh ba. Trợ cấp thất nghiệp bằng 60% lương đóng bình quân sáu tháng gần nhất, tối đa 28,5 triệu ở vùng I. Giả sử lương đóng 20 triệu, bạn nhận khoảng 12 triệu, nếu đủ điều kiện hưởng. Muốn chạm trần, lương đóng bình quân phải khoảng 47,5 triệu. Trần này chủ yếu dành cho nhóm lương rất cao.",
+      "scene": {
+        "type": "compare",
+        "kicker": "MẢNH 3 · THẤT NGHIỆP",
+        "title": "Trợ cấp 60% lương đóng",
+        "left": {
+          "label": "Lương đóng 20 triệu",
+          "value": "≈ 12 triệu",
+          "desc": "60% × 20 triệu · Số minh họa",
+          "tone": "bad",
+          "cue": "12 triệu"
+        },
+        "right": {
+          "label": "Muốn chạm trần 28,5 triệu",
+          "value": "47,5 triệu",
+          "desc": "Lương đóng bình quân cần có · tự tính: 28,5 ÷ 0,6",
+          "tone": "win",
+          "cue": "47,5 triệu"
+        },
+        "note": "Trần = 5 lần lương tối thiểu vùng I. Số minh họa: 20 triệu.",
+        "source": "Báo Sức khỏe & Đời sống"
+      }
+    },
+    {
+      "say": "Còn 5 ngày nữa là đến 1/1/2027. Khi nhận bảng lương mới, soi ba thứ: lương cơ bản, khoản trừ bảo hiểm, tiền làm thêm.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "VIỆC CẦN LÀM",
+        "title": "Từ giờ đến bảng lương mới",
+        "points": [
+          {
+            "label": "27/12",
+            "value": "Còn 5 ngày",
+            "cue": "5 ngày"
+          },
+          {
+            "label": "1/1/2027",
+            "value": "Nghị định 399 có hiệu lực",
+            "cue": "1/1/2027"
+          },
+          {
+            "label": "Bảng lương mới",
+            "value": "Soi 3 khoản",
+            "desc": "Lương cơ bản, trừ bảo hiểm, làm thêm",
+            "cue": "bảng lương mới"
+          }
+        ],
+        "source": "Vietnamplus (TTXVN), 27/12/2026"
+      }
+    },
+    {
+      "say": "Nhớ một câu. Lương tối thiểu là cái sàn, không phải mức tăng chung. Tập sau, mình bóc bảng lương gross và net, xem tiền về ví khác lương hợp đồng thế nào.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "GHI NHỚ",
+        "title": "Sàn tăng không có nghĩa lương bạn tăng",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: lương gross và net"
+      }
+    }
+  ],
+  "caption": "Sàn lương vùng I tăng 390.000 đồng, nhưng người lương cao hơn sàn không tự động được tăng, còn người sát sàn thực nhận ít hơn 390.000 vì phần đóng bảo hiểm. Bạn đã kiểm tra hợp đồng lương của mình chưa? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#luongtoithieu",
+    "#bhxh",
+    "#baohiemthatnghiep",
+    "#taichinhcanhan",
+    "#kinhte",
+    "#mosexe90s"
+  ],
+  "sources": [
+    {
+      "name": "VnExpress – Lương tối thiểu vùng tăng 310.000–390.000 đồng từ năm 2027 (03/11/2026)",
+      "url": "https://vnexpress.net/luong-toi-thieu-vung-tang-310-000-390-000-dong-tu-nam-2027-5140183.html"
+    },
+    {
+      "name": "Báo Dân trí – 6 quyền lợi tăng theo lương tối thiểu từ 1/1/2027 (06/11/2026)",
+      "url": "https://dantri.com.vn/lao-dong-viec-lam/6-quyen-loi-tang-theo-luong-toi-thieu-tu-112027-20261106135207500.htm"
+    },
+    {
+      "name": "Báo Sức khỏe & Đời sống – Tăng lương tối thiểu vùng từ 1/1/2027 (05/11/2026)",
+      "url": "https://suckhoedoisong.vn/tin-vui-tu-2027-tang-luong-toi-thieu-vung-tu-310000-390000-dong-thang-16926110314365373.htm"
+    },
+    {
+      "name": "Báo Sức khỏe & Đời sống – Nghỉ việc có thể nhận trợ cấp tối đa 28,5 triệu đồng (05/11/2026)",
+      "url": "https://suckhoedoisong.vn/tu-nam-2027-nghi-viec-co-the-nhan-tro-cap-toi-da-285-trieu-dong-169261105095407751.htm"
+    },
+    {
+      "name": "VnExpress – Trợ cấp thất nghiệp, tiền đóng BHXH tăng theo lương tối thiểu từ 1/1/2027 (03/11/2026)",
+      "url": "https://vnexpress.net/tro-cap-that-nghiep-tien-dong-bhxh-tang-theo-luong-toi-thieu-tu-1-1-2027-5140179.html"
+    },
+    {
+      "name": "Vietnamplus – Lương tối thiểu chính thức tăng từ đầu năm 2027, mức thấp nhất là 4,04 triệu đồng (11/2026)",
+      "url": "https://www.vietnamplus.vn/luong-toi-thieu-chinh-thuc-tang-tu-dau-nam-2027-muc-thap-nhat-la-404-trieu-dong-post1145853.vnp"
+    },
+    {
+      "name": "Vietnamplus (TTXVN) – Nhiều chính sách kinh tế, tài chính, thuế có hiệu lực từ 1/1/2027 (27/12/2026)",
+      "url": "https://www.vietnamplus.vn/nhieu-chinh-sach-kinh-te-tai-chinh-thue-co-hieu-luc-tu-112027-post1156955.vnp"
+    },
+    {
+      "name": "Thư viện Pháp luật – Mức đóng BHXH, BHYT, BHTN 2027",
+      "url": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/muc-dong-bhxh-2027-bhyt-2027-bhtn-2027-bhxh-tu-nguyen-2027-chi-tiet-tung-doi-tuong-theo-luat-moi-ra-307401.html"
+    }
+  ],
+  "est_seconds": 87.6
+}

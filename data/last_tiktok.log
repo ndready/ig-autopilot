@@ -1,13 +1,8 @@
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: Gỡ lệnh cấm xuất cảnh vì nợ thuế (Nghị quyết 51/2026/NQ-CP): hơn 450.000 thông báo, gần 200.000 trường hợp được gỡ trong một đêm
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 1485 chars), retrying with 16000
+[autopilot] tiktok topic: Lương tối thiểu vùng tăng từ 1/1/2027 (Nghị định 399/2026/NĐ-CP): ai thực sự được tăng lương và ai bị trừ thêm
+[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 580 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
-[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 8844 chars), retrying with 24000
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok voice: edge failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o
-[autopilot] tiktok voice: elevenlabs failed: ELEVENLABS_API_KEY / voice id not set
-[autopilot] tiktok voice: fpt failed: FPT_TTS_API_KEY not set
-[0;93m2026-12-26 15:50:01.352130100 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] tiktok voice: piper, 10 lines, 80.1s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-26/video.mp4 in 186s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-26 (80s, voice piper, check fixed)
+[autopilot] tiktok voice: edge, 10 lines, 102.9s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-27/video.mp4 in 235s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-27 (103s, voice edge, check fixed)
