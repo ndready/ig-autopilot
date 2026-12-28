@@ -1,0 +1,169 @@
+{
+  "date": "2027-01-03",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "paycheck_math",
+  "style": "receipt",
+  "hook_formula": 22,
+  "topic": "First student loan bill is a new line in the budget",
+  "angle": "Feeling first (dread of the notice), then a receipt line 'Student loan: $___', one move: pick a payday transfer date. Caveat on screen: if your servicer sent a notice. (rewrite: previous version was weak: editor 5.8 < 6.0)",
+  "hook": "Your student loan bill is back. It's ==$250== a month.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your student loan bill is back. It's ==$250== a month.",
+      "score": 84
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to ==dread== that student loan email.",
+      "score": 74
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "That student loan email can wait. Your ==budget== can't.",
+      "score": 72
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "If your first loan bill just landed, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop ignoring the loan email if you want a ==calmer== payday.",
+      "score": 63
+    }
+  ],
+  "caption": "Your student loan bill is back. It's $250 a month.\nExample: on a $2,800 take-home, you still have $1,100 left after rent, food, phone and the loan. Ignoring the notice doesn't make it smaller. Adding it to the budget does.\nSend this to the friend whose first loan bill just landed.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.5,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 80,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the hook says the bill is 'back', but the brief and the count visual ('Your first payment is due') say it's the FIRST bill. Pick one. If it's new, write 'Your first student loan bill just landed. It's $250 a month.' Don't claim anything about pauses or restarts that the post can't back up.",
+      "Stakes: $250 a month is a monthly line and doesn't bite. Put one yearly number on screen, e.g. '$250 a month is $3,000 a year', in beat 1 or the last beat. Keep $250 off the hook if that makes the hook two numbers. Move the felt cost into the visual instead.",
+      "Talkability: the draft explains and never takes a side. Add a stance with permission, e.g. 'Dread it for a day. Then give it a date.' Right now 'Ignoring the notice won't shrink it' reads as a mild scolding. Replace it with something on the reader's side, like 'The dread is normal. The bill just needs a spot.'",
+      "Repetition and number load: $250 shows in the hook, the count visual, the receipt and the caption. The receipt shows 5 numbers plus '$2,800' in the title and '$1,100' in the beat text. Keep the receipt, but cut the beat 2 text to '$1,100 left' and drop '$2,800' from the receipt title. Change the beat 1 count label to a feeling, e.g. 'New line. Same paycheck.'",
+      "Receipt realism: $1,100 left after rent, food, phone and loan looks comfortable because utilities, transport and fun money are missing. Add a 'Utilities, transit [-$250]' line or label the leftover 'Left for everything else'. Then the $1,100 isn't read as spare cash, and the caveat 'Example' is clearer.",
+      "Ending: the last beat text 'One line. One date.' is vague on its own, since the hook no longer says 'one line'. Make it the rule to remember, e.g. 'Loan date = payday'. Keep the checklist, but cut it to 2 or 3 short items and put the caveat 'If your servicer sent a notice' as a small label rather than the title."
+    ]
+  },
+  "scheduled_at": "2027-01-03T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 184",
+  "beats": [
+    {
+      "line": "Your student loan bill is back. It's $250 a month.",
+      "text": "Your student loan bill is back. It's ==$250== a month.",
+      "label": "the dread",
+      "visual": {
+        "type": "count",
+        "number": "$250",
+        "label": "Your ==first payment== is due"
+      },
+      "cta": false
+    },
+    {
+      "line": "Put it in a $2,800 month and you still keep $1,100.",
+      "text": "==$1,100== left after the bill",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: a ==$2,800== month",
+        "items": [
+          [
+            "Take-home",
+            "[+$2,800]"
+          ],
+          [
+            "Rent",
+            "[-$1,100]"
+          ],
+          [
+            "Groceries",
+            "[-$300]"
+          ],
+          [
+            "Phone",
+            "[-$50]"
+          ],
+          [
+            "Student loan (new)",
+            "[-$250]"
+          ]
+        ],
+        "total": [
+          "Left",
+          "[+$1,100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Ignoring the notice won't shrink it. One line, one date, set for payday.",
+      "text": "One line. One ==date==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "If your servicer sent a notice",
+        "items": [
+          "Find the due date",
+          "Look at your next payday",
+          "Set the transfer for payday"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Student loan bill is back: ==$250==",
+  "cover_sub": "if the notice just landed",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.297
+  }
+}
