@@ -1,8 +1,10 @@
+[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 6962 chars), retrying with 12000
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: Lương tối thiểu vùng tăng từ 1/1/2027 (Nghị định 399/2026/NĐ-CP): ai thực sự được tăng lương và ai bị trừ thêm
-[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 580 chars), retrying with 16000
+[autopilot] tiktok topic: 299 cổ phiếu HNX chuyển sang HOSE từ 28/12/2026: doanh nghiệp không đổi gì, vậy nhà đầu tư nhỏ thực sự bị đổi cái gì?
+[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
 [autopilot] llm[tiktok-script] ok
+[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 10289 chars), retrying with 24000
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok voice: edge, 10 lines, 102.9s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-27/video.mp4 in 235s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-27 (103s, voice edge, check fixed)
+[autopilot] tiktok voice: edge, 10 lines, 109.0s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-29/video.mp4 in 203s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-29 (109s, voice edge, check fixed)

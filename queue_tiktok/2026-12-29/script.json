@@ -1,0 +1,254 @@
+{
+  "topic": "299 cổ phiếu HNX chuyển sang HOSE từ 28/12/2026: doanh nghiệp không đổi gì, vậy nhà đầu tư nhỏ thực sự bị đổi cái gì?",
+  "episode": "HNX sang HOSE",
+  "beats": [
+    {
+      "say": "299 cổ phiếu dọn nhà sang HOSE. Bạn bị đổi gì?",
+      "scene": {
+        "type": "hook",
+        "kicker": "HNX → HOSE",
+        "title": "299 cổ phiếu ==dọn nhà==. Bạn bị đổi gì?",
+        "sub": "Phiên đầu tiên: 28/12"
+      }
+    },
+    {
+      "say": "HNX khép lại 21 năm giao dịch cổ phiếu. Công ty y nguyên. Cái đổi là luật đặt lệnh.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Khép lại một thời kỳ",
+        "value": 21,
+        "display": "21",
+        "unit": " năm",
+        "label": "HNX giao dịch cổ phiếu niêm yết, đến phiên cuối 23/12/2026",
+        "source": "TTXVN qua Bnews, 28/12/2026"
+      }
+    },
+    {
+      "say": "Ba mảnh ghép. Cái không đổi. Cái đổi ngay. Cái chưa chắc đổi.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 mảnh ghép",
+        "title": "Lộ trình 90 giây",
+        "items": [
+          {
+            "title": "Cái không đổi",
+            "sub": "Công ty, quyền sở hữu",
+            "cue": "Cái không đổi"
+          },
+          {
+            "title": "Cái đổi ngay",
+            "sub": "Luật chơi khi đặt lệnh",
+            "cue": "Cái đổi ngay"
+          },
+          {
+            "title": "Cái chưa chắc đổi",
+            "sub": "Dòng tiền",
+            "cue": "Cái chưa chắc đổi"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh một, cái không đổi. Công ty và cổ phiếu của bạn giữ nguyên. Tài khoản, quyền sở hữu và số lượng cổ phiếu không đổi.",
+      "scene": {
+        "type": "doc",
+        "kicker": "Mảnh 1: Không đổi",
+        "source": "VPBankS, thông báo chuyển sàn HNX sang HOSE",
+        "title": "Thông báo chuyển giao cổ phiếu HNX sang HOSE",
+        "quote": "Việc chuyển sàn không làm thay đổi tài khoản chứng khoán, ==quyền sở hữu== và số lượng cổ phiếu"
+      }
+    },
+    {
+      "say": "Cả nhóm chỉ chiếm khoảng 5% vốn hóa HOSE. Theo ước tính của SHS, nếu cả nhóm cùng tăng 1% và các mã khác đứng yên, VN-Index chỉ nhích khoảng 0,8 điểm. Nên riêng chuyện chuyển sàn, tác động lên chỉ số là nhỏ.",
+      "scene": {
+        "type": "stack",
+        "kicker": "Mảnh 1: Không đổi",
+        "title": "Nhóm chuyển sàn nhẹ cân",
+        "parts": [
+          {
+            "label": "299 mã chuyển sàn",
+            "value": 5,
+            "display": "~5%",
+            "color": "accent",
+            "cue": "5% vốn hóa"
+          },
+          {
+            "label": "Các mã còn lại của HOSE",
+            "value": 95,
+            "display": "~95%",
+            "cue": "các mã khác"
+          }
+        ],
+        "source": "SHS ước tính, theo VietnamPlus, 28/12/2026"
+      }
+    },
+    {
+      "say": "Mảnh hai, cái đổi ngay. Biên độ mỗi phiên từ 10% xuống 7%. Với cổ phiếu giả định giá 20.000 đồng, khung cũ là 18.000 đến 22.000. Khung mới là 18.600 đến 21.400. Rơi ít hơn, nhưng cũng bay ít hơn.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh 2: Đổi ngay",
+        "title": "Biên độ hẹp lại",
+        "left": {
+          "label": "Ở HNX",
+          "value": "±10%",
+          "desc": "18.000–22.000 đồng",
+          "tone": "bad",
+          "cue": "10%"
+        },
+        "right": {
+          "label": "Ở HOSE",
+          "value": "±7%",
+          "desc": "18.600–21.400 đồng",
+          "tone": "win",
+          "cue": "7%"
+        },
+        "note": "Số minh họa",
+        "source": "Biên độ theo quy định HOSE, qua VnExpress, 12/2026"
+      }
+    },
+    {
+      "say": "Còn thêm phiên ATO xác định giá mở cửa. Phiên đầu chỉ khớp lô chẵn 100 cổ phiếu. HNX-Index và HNX30 dừng tính. Lệnh điều kiện cũ cần kiểm tra, đặt lại.",
+      "scene": {
+        "type": "list",
+        "kicker": "Mảnh 2: Đổi ngay",
+        "title": "Luật chơi mới khi đặt lệnh",
+        "items": [
+          {
+            "title": "Có phiên ATO",
+            "sub": "Xác định giá mở cửa",
+            "cue": "ATO"
+          },
+          {
+            "title": "Phiên đầu: lô chẵn 100",
+            "sub": "Lô lẻ mở ở các phiên sau",
+            "cue": "lô chẵn"
+          },
+          {
+            "title": "HNX30 dừng tính",
+            "sub": "HNX-Index cũng dừng",
+            "tone": "bad",
+            "cue": "HNX30"
+          },
+          {
+            "title": "Lệnh điều kiện: kiểm tra lại",
+            "sub": "Có công ty chứng khoán hủy lệnh sau 23/12",
+            "tone": "good",
+            "cue": "Lệnh điều kiện"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh ba, cái chưa chắc. Chuyển sàn không tự tạo tiền mới. Nó chỉ mở khả năng được xem xét vào các rổ chỉ số, nếu đủ tiêu chí. Trong 299 mã, chỉ 22 mã vào Prime Board. Cũng không tự gỡ cảnh báo hay cấp margin.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Mảnh 3: Chưa chắc",
+        "value": 22,
+        "display": "22",
+        "unit": "/299 mã",
+        "label": "được xếp vào Prime Board của HOSE",
+        "source": "HOSE công bố 25/12, qua SGGP"
+      }
+    },
+    {
+      "say": "Phiên 28/12 VN-Index giảm 16,2 điểm, với 398 mã giảm, 108 mã tăng. Thanh khoản tăng gần 6%, một phần nhờ nhóm mới chuyển sàn, chưa chắc là tiền mới. Với túi tiền bạn: kiểm tra lại lệnh điều kiện, đừng đoán giá từ chuyện chuyển sàn.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Phiên 28/12: VN-Index -16,2 điểm",
+        "title": "Chuyện giá là chuyện khác",
+        "items": [
+          {
+            "label": "Mã giảm",
+            "value": 398,
+            "display": "398",
+            "hl": true,
+            "tone": "down",
+            "cue": "398 mã giảm"
+          },
+          {
+            "label": "Mã tăng",
+            "value": 108,
+            "display": "108",
+            "tone": "up",
+            "cue": "108 mã tăng"
+          }
+        ],
+        "source": "VietnamPlus, Công Luận, 28/12/2026"
+      }
+    },
+    {
+      "say": "Đây là chuyện đổi hạ tầng, chưa phải đổi giá trị. Tập sau: phiên ATO là gì và ảnh hưởng thế nào tới lệnh của bạn.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Điều cần nhớ",
+        "title": "Đổi hạ tầng, ==chưa đổi giá trị==",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: phiên ATO là gì?"
+      }
+    }
+  ],
+  "caption": "299 cổ phiếu chuyển từ HNX sang HOSE nhưng công ty vẫn y nguyên. Cái đổi nằm ở luật đặt lệnh, còn dòng tiền thì chưa chắc. Bạn có đang giữ mã nào trong nhóm này và đã kiểm tra lại lệnh điều kiện chưa? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#chungkhoan",
+    "#HOSE",
+    "#HNX",
+    "#dautu",
+    "#taichinhcanhan",
+    "#kinhte"
+  ],
+  "sources": [
+    {
+      "name": "Bnews (qua Baomoi) - HOSE chính thức tiếp nhận 299 cổ phiếu HNX (21 năm, 14/7/2005, 23/12/2026)",
+      "url": "https://baomoi.com/hose-chinh-thuc-tiep-nhan-299-co-phieu-hnx-von-hoa-dat-8-11-trieu-ty-dong-c56865903.epi"
+    },
+    {
+      "name": "VPBankS - Thông báo chuyển giao dịch cổ phiếu niêm yết HNX sang HOSE",
+      "url": "https://www.vpbanks.com.vn/post/thong-bao-ve-viec-chuyen-giao-dich-co-phieu-niem-yet-tren-hnx-sang-hose"
+    },
+    {
+      "name": "Hà Nội Mới - Toàn bộ cổ phiếu niêm yết về HOSE (lưu ý lệnh điều kiện)",
+      "url": "https://hanoimoi.vn/toan-bo-co-phieu-niem-yet-ve-hose-trang-moi-cua-thi-truong-chung-khoan-1772834.html"
+    },
+    {
+      "name": "VietnamPlus - Gần 300 cổ phiếu chuyển sang HOSE, cơ hội hút dòng vốn mới (ước tính của SHS)",
+      "url": "https://www.vietnamplus.vn/gan-300-co-phieu-chuyen-sang-hose-mo-rong-co-hoi-tiep-can-dong-von-post1157209.vnp"
+    },
+    {
+      "name": "VnExpress - Cổ phiếu HNX chuyển sang HoSE sẽ có biên độ 7%",
+      "url": "https://vnexpress.net/co-phieu-hnx-chuyen-sang-hose-se-co-bien-do-7-5155186.html"
+    },
+    {
+      "name": "Báo Pháp luật Việt Nam - Gần 300 cổ phiếu HNX chuyển sang HoSE từ 28/12, biên độ còn 7%, dừng tính HNX Index",
+      "url": "https://doanhnhan.baophapluat.vn/gan-300-co-phieu-hnx-chuyen-sang-hose-tu-ngay-28-12-bien-do-giam-con-7-va-dung-tinh-hnx-index.html"
+    },
+    {
+      "name": "Tạp chí Kinh tế Tài chính - HNX–HoSE hợp nhất: 299 cổ phiếu chuyển sàn (HNX-Index, HNX30 dừng tính)",
+      "url": "https://tapchikinhtetaichinh.vn/hnx-hose-hop-nhat-299-co-phieu-chuyen-san-co-hoi-nao-cho-dong-von-175988.html"
+    },
+    {
+      "name": "SGGP - Chỉ 22/299 cổ phiếu chuyển sàn được vào bảng Prime Board của HOSE",
+      "url": "https://www.sggp.org.vn/chi-22299-co-phieu-chuyen-san-duoc-vao-bang-prime-board-cua-hose-post888687.html"
+    },
+    {
+      "name": "Vietnam.vn - Thêm 22 cổ phiếu từ sàn HNX sang HoSE được đưa vào Bảng chính (cảnh báo, margin giữ nguyên)",
+      "url": "https://www.vietnam.vn/them-22-co-phieu-tu-san-hnx-chuyen-sang-hose-duoc-dua-vao-bang-chinh"
+    },
+    {
+      "name": "VietnamPlus - VN-Index giảm hơn 16 điểm trong ngày đầu HOSE tiếp nhận cổ phiếu từ HNX",
+      "url": "https://www.vietnamplus.vn/vn-index-giam-hon-16-diem-trong-ngay-dau-hose-tiep-nhan-co-phieu-tu-hnx-post1157156.vnp"
+    },
+    {
+      "name": "Vietnam.vn - VN-Index giảm mạnh trong phiên đầu tiên cổ phiếu chuyển từ HNX giao dịch trên HOSE (398 giảm / 108 tăng)",
+      "url": "https://www.vietnam.vn/vn-index-giam-manh-trong-phien-dau-tien-co-phieu-chuyen-tu-hnx-giao-dich-tren-hose"
+    },
+    {
+      "name": "Công Luận (qua Vietnam.vn) - Chứng khoán hôm nay 28/12/2026 (thanh khoản tăng khoảng 6%)",
+      "url": "https://www.vietnam.vn/chung-khoan-hom-nay-28-12-2026-vn-index-dao-chieu-giam-sau-thu-thach-khang-cu-1-580-diem"
+    },
+    {
+      "name": "Doanh Nhân Trẻ (qua Baomoi) - TCBS: đổi nơi niêm yết tự thân không tạo thêm dòng tiền mới",
+      "url": "https://baomoi.com/ngay-dau-don-gan-300-ma-moi-hose-co-gi-c56868243.epi"
+    }
+  ],
+  "est_seconds": 85.3
+}
