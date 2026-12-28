@@ -84,7 +84,7 @@
     ]
   },
   "scheduled_at": "2027-01-03T09:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -172,5 +172,6 @@
   "voice": {
     "voice": "af_heart",
     "duration": 17.573
-  }
+  },
+  "cancelled_reason": "replaced (editor 5.8 < 6.0)"
 }
