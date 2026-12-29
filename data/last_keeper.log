@@ -65,3 +65,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.5s
+[autopilot] generate: 2027-01-04-1200-save-first-versus-save-last-one-friday-t (reel, editor 6.7, hook #7 score 84, grade 2.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-04 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-04 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Beat 1 has visual null, so the opening is a text-only card. The playbook says every beat needs something to see. Show a phone card-statement screen with 3 holiday charges highlighted, or a blank '$___' box, behind the hook. Do the same for beat 4: show the $___ box filling in, not plain text.", "Beat 2 text 'Two places. One total.' repeats the hook idea and wastes the 'turn'. Show a split frame: 'Card statement' on the left, 'Pay-later app' on the right, each with a sample line (e.g. 'Target $212', 'Afterpay $180 left'), then a plus sign. It shows where the total hides, which is the surprising bit."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Beat 1 and the hook: 'The holiday total you haven't said out loud.' is a feeling, but it has no concrete noun a stranger owns. Try 'Your holiday card statement is hiding a number.' It matches the playbook's named-thing pattern and puts the statement on screen. Keep the 'said out loud' idea for beat 4.", "Stakes: $800 is a mild number and the reel never shows what it costs you. Add one consequence in beat 3, e.g. 'Carried at 24%, $800 costs about $192 extra over a year' (800 x 0.24 = $192), flagged as an example. Alternatively raise the example to $1,400 so the total hurts a bit. Keep it to one new number per beat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6.7) -> rewrite: ['Hook: "Your holiday card statement is hiding a number." names a thing they own, but it\'s abstract and has no number on screen. The brief\'s own line, "The holiday total you haven\'t said out loud.", is the stronger feeling hook, so use it. Or make it a named scene with a real number, like "Your holiday card statement says $800." The playbook says a named thing plus one number held best. A $___ blank doesn\'t count.', 'Accuracy: "At 24%, a year adds $192" is simple interest on $800. It only holds if the whole balance sits unpaid for a year, and many pay-later plans charge 0% or a flat fee, not 24%. Put the caveat on screen: "Example: $800 on a card at 24%, nothing paid for a year". Or apply the 24% only to the card\'s $520, about $125. Don\'t imply the pay-later $280 carries that rate.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.5s

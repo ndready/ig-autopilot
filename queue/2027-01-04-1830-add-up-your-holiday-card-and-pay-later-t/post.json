@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-04",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Add up your holiday card and pay-later totals in 5 minutes",
+  "angle": "Feeling first: the total you haven't said out loud. One number: your real total, shown as $___. Context: a Dec 8 DOSS survey found 14% hid holiday debt from a partner or family.",
+  "pillar": "guilt_free",
+  "score": 76,
+  "hook_formula": 14,
+  "hook": "The holiday total you haven't ==said out loud==.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "The holiday total you haven't ==said out loud==.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==look== at your holiday total.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If you're dreading the ==card statement==, watch this.",
+      "score": 71
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the holiday bill hides in ==two places==.",
+      "score": 68
+    },
+    {
+      "formula": 2,
+      "text": "Stop ==avoiding== your holiday card statement.",
+      "score": 66
+    }
+  ],
+  "caption": "The holiday total you haven't said out loud.\nIt hides in two places: your card statement and your pay-later apps. Add them up and you get one real number. Example: $520 + $280 = $800.\nSend this to the friend who'll look at it in February.\nHigher or lower than $800?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 82,
+    "fails": [
+      "Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number."
+    ]
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 and the hook: 'The holiday total you haven't said out loud.' is a feeling, but it has no concrete noun a stranger owns. Try 'Your holiday card statement is hiding a number.' It matches the playbook's named-thing pattern and puts the statement on screen. Keep the 'said out loud' idea for beat 4.",
+      "Stakes: $800 is a mild number and the reel never shows what it costs you. Add one consequence in beat 3, e.g. 'Carried at 24%, $800 costs about $192 extra over a year' (800 x 0.24 = $192), flagged as an example. Alternatively raise the example to $1,400 so the total hurts a bit. Keep it to one new number per beat.",
+      "Beat 2 stacks $520 and $280, and beat 3 repeats both and adds $800. That is the number chain the playbook says to stop. On the beat 2 visual, drop the dollar values and show two icons or empty $___ boxes: 'Card statement' and 'Pay-later app'. Then reveal $520 + $280 = $800 once, in beat 3.",
+      "Beat 2 line 'You're not behind. You're just not looking yet.' is close to the stopped 'You're not bad with money' pattern. Replace it with a stance plus permission: 'Look tonight. It's smaller on paper than in your head.' Also 'smaller than in your head' is a claim you can't back up, so say 'It's a number, not a verdict.'",
+      "Caption: the DOSS 14% stat from the brief is unused, and it's the best reply driver. Add 'A Dec 8 survey found 14% hid holiday debt from someone close.' Check the source before stating it as fact. Also the caption has two CTAs (send and 'Higher or lower than $800?'). Keep one. Use the send line and name the friend: 'Send this to the friend who says \"I'll look in February.\"' Drop the higher/lower question, since a 'what's your number?' prompt is a better 3-word comment and the previous playbook notes show score-type questions underperform.",
+      "Visual and format: the 4 beats are right and the types vary (count, versus, count, checklist), but beats 1 and 3 are both 'count', so change beat 3 to a receipt or a split showing $520 + $280 stacking into $800. The final checklist has 4 items, which is a lot to read in a few seconds. Cut it to 3 and shorten 'Card: holiday charges' to 'Card total'. The loop back to the $___ in beat 1 is good, so end on the blank filling in."
+    ]
+  },
+  "scheduled_at": "2027-01-04T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 193",
+  "beats": [
+    {
+      "line": "The holiday total you haven't said out loud.",
+      "text": "The holiday total you haven't ==said out loud==.",
+      "label": "january",
+      "visual": {
+        "type": "count",
+        "number": "$___",
+        "label": "your holiday ==total=="
+      },
+      "cta": false
+    },
+    {
+      "line": "You're not behind. You're just not looking yet.",
+      "text": "Not behind. Just ==not looking== yet.",
+      "label": "two places",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Card statement",
+          "value": "$520",
+          "note": "holiday charges"
+        },
+        "right": {
+          "label": "Pay-later app",
+          "value": "$280",
+          "note": "plus what's left to pay"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "$520 on the card plus $280 left on pay later. That's $800.",
+      "text": "Example only: ==$800==",
+      "label": "example",
+      "visual": {
+        "type": "count",
+        "number": "$800",
+        "label": "card + ==pay later==. Example only, yours will differ."
+      },
+      "cta": false
+    },
+    {
+      "line": "Write yours in your notes tonight. Now it's said.",
+      "text": "Write it down ==tonight==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Card: holiday charges",
+          "Pay later: what's left",
+          "Add the two",
+          "Write your $___ in notes"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "The holiday total you haven't said out loud",
+  "cover_sub": "you already suspect it",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.523
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-04T20:30:00-05:00",
+    "status": "queued"
+  }
+}

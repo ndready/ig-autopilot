@@ -1,53 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "The math checks out: $120+$30+$60+$60 = $270. Keeping the priciest two ($180) saves $90, and keeping the cheapest two ($90) saves $180. $90 x 12 = $1,080. But the final line, 'Even the priciest pair saves $1,080 a year', reads as if you cut the priciest pair. Rewrite: 'Keep the two priciest and you still save $1,080 a year.'",
-      "Beat 3 to beat 4 is a chain of numbers: $270, then $90-$180, then $1,080. The range is mushy and gives a tired viewer two numbers to compare. Pick one worked case for the versus, e.g. right side 'keep takeout + dinners: $90 a month saved', and let the $1,080 be the only payoff number. Drop the range from the on-screen text.",
-      "The receipt frame shows five dollar figures at once, and the playbook says at most 2 per frame. Keep the named items (takeout, streaming, group chat dinners, coffee) and cut the per-item amounts to the two that matter, or fade the total in last. Say $270 in the voiceover, not on all four rows.",
-      "The last beat ends on 'Which two?' and has no dry loop-back to the hook, which the playbook says to do. Spoken line: 'Keep two. Still save $1,080 a year. Which two?' On-screen rule: 'Keep two. Skip the guilt.' This also gives the beat one idea instead of a number plus a question.",
-      "Beat 1 has no visual, so a sound-off viewer sees only text. Show four small icons or labels (takeout, streaming, dinners, coffee) with two crossing out or ticking, so the hook is visible, not just read. Shareability is weak with no send CTA. Alternate the comment prompt with: 'Send this to the friend who says cut everything.' Also drop the unsourced 'Cutting all four rarely lasts' in the caption, or say 'cutting everything is hard to keep up'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Accuracy/specificity: the math can't be checked on screen. $270 total and $90 saved only work if takeout + dinners = $180 and streaming + coffee = $90, but no item has a price. Put prices on the receipt (e.g. Takeout $110, Group chat dinners $70, Streaming $20, Coffee $70). Then the cut total, $90, is visible, and $90 x 12 = $1,080 follows.",
-      "Brief mismatch: the brief says the comment prompt is 'which two?', but neither the voiceover, the on-screen text nor the caption asks it. The final beat only has a send CTA. Add 'Which two would you keep?' to the caption and the last line. Make the on-screen prompt 'Which two?'.",
-      "CTA load: the last voice line packs the rule, a $1,080 stat and a send CTA ('Send this to the friend who says cut everything') into about 16 words. Split it: 'Keep two. Skip the guilt.' on screen with the loop-back, and put the send line in the caption only. Playbook: a send CTA at most every other post, so use 'which two?' as the reel CTA.",
-      "Hook: 'Takeout, streaming, dinners, coffee. Keep two.' is a list, not a feeling. Playbook and copywriting say feeling first. Try 'You don't have to cut all four.' (formula 20) as the spoken hook, and keep the four-item receipt as the first visual. Also, 'dinners' alone is vague. 'Group chat dinners' is the better noun, so say it aloud.",
-      "Visuals: beats 2 and 4 are both big-number 'count' cards, so the middle is flat. Make beat 2 a receipt total with the four priced lines adding to $270. Keep beat 3 as the versus. Beat 4 can be the $1,080 count, or a dry loop-back like 'Four treats. Two stay. Zero guilt.' The 'skip, cut' item format is inconsistent, so check that the renderer handles it."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Slide 4 stakes are misleading. \"$3,240 of bills a year leave in your thinnest days\" is just your yearly bills, and moving a date doesn't change that total. Nothing is saved or lost, so the big number doesn't prove the point. Use a feeling-first number that fits the real gap, e.g. \"$270 leaves 12 days before your paycheck lands.\" Then drop $3,240 from the slide and the caption, or say plainly that it's the yearly total of bills that hit early.",
-      "Slides 3, 6 and 8 show the same three bills ($90, $70, $110 = $270) three times. That's repetition, not progression, and it wastes the save slide. Cut slide 8 (the table). Or replace slide 6 with a phone-call script: \"Hi, can you move my due date to the 16th?\" That's the part people will actually screenshot.",
-      "The math signs are confusing on slides 6 and 8. \"Phone [-$90] to the 16th\" and \"= [-$270] after payday\" read like you're losing money. Write \"Phone $90: 3rd -> 16th\" and end with \"= $270 now due after payday.\"",
-      "Missing caveat that matters. Some billers won't move a date, and the 16th is cutting it close if payday lands on a weekend. Add a line on the checklist or in the caption: \"Ask for the 18th if your payday slips.\" Keep it plain and say it as an example, not advice.",
-      "The talkability hook is soft. Slide 2 is a bland restatement of the cover, so the reader gets nothing new. Swap it for a take-their-side line that names the feeling, like \"Broke before payday isn't a spending problem. It's a calendar problem.\" Also add a 3-word comment prompt to the caption (\"What date hits first?\") alongside the send CTA, since the caption only has the one send CTA."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Stakes are thin. $270 a month before payday is relatable, but nothing says what it costs you. Add one line on the big slide, e.g. body: '$270 gone 12 days before you're paid. Every month.' Or use one plain cost like 'one overdraft fee'. Don't invent a statistic.",
-      "Slide 3 splits the focus between '12 days' and '$270'. The number that matters is $270, and the next slide repeats it. Make the big number '$270' with label 'gone before a 15th payday'. Then drop '12 days' from this slide, or keep it only on the versus slide. Slides 3 and 4 also say nearly the same thing, so cut one or make slide 3 the felt moment ('Rent's fine. It's the phone bill on the 3rd.').",
-      "The checklist isn't a checklist. 'Some won't move. Fine.' and 'Payday slips? Ask for the 18th' aren't tickable actions, and 'Payday slips' is unclear. Rewrite as: 'List each bill's due date', 'Call and ask for the 16th', 'Pick the 18th if payday lands on a weekend', 'Match autopay to the new date'. Keep 'Some won't move' for the caption or the table.",
-      "Slide 2 over-claims: 'Broke before payday isn't a spending problem.' Timing is one cause, not the only one. Soften to 'Broke before payday is often a calendar problem.' The cover is still strong: feeling first, no math.",
-      "The close has no do-it-today action. The CTA slide only says send, and the caption stacks a send CTA and a question. Make the CTA title 'Call one biller today.' with the send line in the body ('Send it to the friend whose bills hit before payday.'). Alternate save and send across posts, since the playbook says to use a send CTA at most every other post."
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 6.8,
     "pass": false,
@@ -3462,6 +3414,54 @@
       "Beat 2 has too many ideas: 'What's left is a rumor' (a dry line, good), plus $0, $25 and 'moved before you spend' in one frame. That's three numbers across the versus box and the voice. Cut the $25 from the visual. Use left '$0' and right '$1,300 a year', and let the line say 'Move $25 first.'",
       "Accuracy: $25 x 52 = $1,300 is correct, but beat 1 says 'Friday night, $0 in checking' while the brief's $0 is a claim about 'whatever's left'. The 'often $0' is not backed up. Put the caveat on screen as '(example: $25 a week)' in the beat 3 label, and add 'for many people' to the line instead of implying it's universal. Also 'Every Friday adds up to $1,300 a year' should say '52 Fridays'. That makes the math visible without a formula chain.",
       "The end beat has no stance or loop-back to the hook, and the checklist is a three-item list in a 10-18 second reel. Replace 'Set it today. Saving stops being what's left.' with one action: 'Schedule $25 for Friday morning, before the bank app shows $0.' Cut the checklist to one line, or use one visual, such as a phone showing the scheduled transfer."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "Beat 1 has visual null, so the opening is a text-only card. The playbook says every beat needs something to see. Show a phone card-statement screen with 3 holiday charges highlighted, or a blank '$___' box, behind the hook. Do the same for beat 4: show the $___ box filling in, not plain text.",
+      "Beat 2 text 'Two places. One total.' repeats the hook idea and wastes the 'turn'. Show a split frame: 'Card statement' on the left, 'Pay-later app' on the right, each with a sample line (e.g. 'Target $212', 'Afterpay $180 left'), then a plus sign. It shows where the total hides, which is the surprising bit.",
+      "Example '$800' is a bare round number with no breakdown, so it feels invented and has low stakes. Make it a split: '$520 on the card + $280 left on pay later = $800'. That's 3 numbers, so keep only the $800 on screen and put the split in the voice line. Add the caveat on screen: 'Example only, yours will differ.'",
+      "Ending is weak. 'Said out loud, $800 is just a plan' is vague and mixes 'out loud' with 'write it down'. Loop back to the hook with one do-it-today action: 'Write your $___ in your notes app tonight.' Then use one CTA. Right now the caption and beat 4 hold a save CTA plus 'Follow', which is two.",
+      "Shareability is low: 'Save this for payday' names no one. Since the last post's CTA type is unknown, either keep save (a rule: 'Card + pay later = your real total') or send with a named person: 'Send to the friend who says they'll look at it in February.' Also the DOSS stat from the brief is unused. Either cite it in the caption as 'A Dec 8 DOSS survey found 14% hid holiday debt' (only if you can verify it) or drop it. Don't leave it half-implied."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Beat 1 and the hook: 'The holiday total you haven't said out loud.' is a feeling, but it has no concrete noun a stranger owns. Try 'Your holiday card statement is hiding a number.' It matches the playbook's named-thing pattern and puts the statement on screen. Keep the 'said out loud' idea for beat 4.",
+      "Stakes: $800 is a mild number and the reel never shows what it costs you. Add one consequence in beat 3, e.g. 'Carried at 24%, $800 costs about $192 extra over a year' (800 x 0.24 = $192), flagged as an example. Alternatively raise the example to $1,400 so the total hurts a bit. Keep it to one new number per beat.",
+      "Beat 2 stacks $520 and $280, and beat 3 repeats both and adds $800. That is the number chain the playbook says to stop. On the beat 2 visual, drop the dollar values and show two icons or empty $___ boxes: 'Card statement' and 'Pay-later app'. Then reveal $520 + $280 = $800 once, in beat 3.",
+      "Beat 2 line 'You're not behind. You're just not looking yet.' is close to the stopped 'You're not bad with money' pattern. Replace it with a stance plus permission: 'Look tonight. It's smaller on paper than in your head.' Also 'smaller than in your head' is a claim you can't back up, so say 'It's a number, not a verdict.'",
+      "Caption: the DOSS 14% stat from the brief is unused, and it's the best reply driver. Add 'A Dec 8 survey found 14% hid holiday debt from someone close.' Check the source before stating it as fact. Also the caption has two CTAs (send and 'Higher or lower than $800?'). Keep one. Use the send line and name the friend: 'Send this to the friend who says \"I'll look in February.\"' Drop the higher/lower question, since a 'what's your number?' prompt is a better 3-word comment and the previous playbook notes show score-type questions underperform."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Hook: \"Your holiday card statement is hiding a number.\" names a thing they own, but it's abstract and has no number on screen. The brief's own line, \"The holiday total you haven't said out loud.\", is the stronger feeling hook, so use it. Or make it a named scene with a real number, like \"Your holiday card statement says $800.\" The playbook says a named thing plus one number held best. A $___ blank doesn't count.",
+      "Accuracy: \"At 24%, a year adds $192\" is simple interest on $800. It only holds if the whole balance sits unpaid for a year, and many pay-later plans charge 0% or a flat fee, not 24%. Put the caveat on screen: \"Example: $800 on a card at 24%, nothing paid for a year\". Or apply the 24% only to the card's $520, about $125. Don't imply the pay-later $280 carries that rate.",
+      "Number stacking: beat 3 shows $520, $280, $800 and $192, and the caption repeats all four. That breaks the one-new-number-per-beat rule. Pick $800 as the single number. Drop $192 from the beat, or move the interest to its own beat. Cut the line items to the two labels, or keep the receipt and cut the interest line.",
+      "Stakes: $800 total and $192 extra is a modest number. The playbook says to try bigger stakes. Raise the example to something like $1,400 owed (card $900 plus pay-later $500). Show one consequence number in the last beat. Or make the point about the cost of not looking, not an interest figure that rests on assumptions.",
+      "Beat 4 logic and CTA: \"Write yours down tonight. Now it's out loud.\" isn't saying it out loud, so change it to \"Say it to one person\" or \"Write it down. That's step one.\" The checklist also repeats beat 2's two places. Make it one action loop, such as \"Add both. Write your $___\", and tie it back to the hook. The beats have cta false, so put the send CTA on the last beat as well as the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Hook 'The holiday total you haven't said out loud.' is a good feeling-first line but has no number and no named thing. The playbook's best holds were 'Your [named thing] ... $X'. Try 'Your holiday total is a number you're avoiding.' and put $___ on the cover frame, so a stranger sees the blank to fill in. Keep the current hook as the backup.",
+      "Beat 1 shows only text. Sound-off viewers get a feeling but nothing to look at. Show a card statement with a blurred total, or a phone with a pay-later app and '$___' circled. Every beat needs something to see.",
+      "Beat 2 uses the 'versus' visual with $900 and $500, then beat 3 shows $1,400 as a count. That's three numbers on screen across two beats and it breaks the one-number rule. Cut the versus values to '$___' and '$___' (or just the two labels) and reveal $1,400 only in beat 3. The playbook says one new number per beat.",
+      "Line 'Example: $900 plus $500 is $1,400.' and the beat 3 text 'Example: $1,400 owed' repeat the same number, which the playbook warns against. Keep the caveat 'Example only' on screen but change beat 3's text to 'Add both. That's your number.' so the number isn't stated twice.",
+      "The CTA beat packs three things: add, say it out loud, and send to a friend. The brief's one number is 'your real total, $___', but the checklist has three actions. Cut it to one do-it-today action, 'Add both tonight. Write your $___.' Use either a send or a save CTA, not both. 'Say it to one person' is the best line, so make that the single action if you keep it. A send CTA is fine here, since it names the 'I'll look in February' friend."
     ]
   }
 ]
