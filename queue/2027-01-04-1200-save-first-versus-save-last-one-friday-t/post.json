@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-04",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Save first versus save last, one Friday transfer",
+  "angle": "Same paycheck, different order. Example: $25 moved every Friday is $1,300 a year; whatever's left is often $0.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 7,
+  "hook": "Saving ==what's left== is how you end up with $0.",
+  "style": "versus",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 7,
+      "text": "Saving ==what's left== is how you end up with $0.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==spend== what's left.",
+      "score": 70
+    },
+    {
+      "formula": 14,
+      "text": "For everyone whose savings is always ==$0==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==when== you save matters.",
+      "score": 63
+    },
+    {
+      "formula": 2,
+      "text": "Stop saving ==what's left== on payday.",
+      "score": 68
+    }
+  ],
+  "caption": "Saving what's left is how you end up with $0.\nSame paycheck, different order. Example: one Friday transfer adds up to $1,300 a year, enough for your first $1,000 by October.\nSend this to the friend who says they'll save what's left.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.0,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 83,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 4,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 3 stacks $25, $1,300 and $1,000 in one frame. The line says 'Your first $1,000 by October' while the big number says $1,300, so two goals compete. Keep $1,300 as the one number and cut the $1,000 line. Or make the $1,000 the payoff and put '40 Fridays' on screen, since $25 x 40 = $1,000. Either way, one new number per beat.",
+      "'By October' is loose. The first transfer lands Fri Jan 8 and the 40th lands Oct 8, so the line is only true if October counts. Write 'by early October' or 'in 40 Fridays'. Don't promise a month.",
+      "Beat 1 shows $0.40 left while the hook says $0. A tired viewer reads that as two numbers. Make the visual a bank balance reading $0 (or $0.40 as the only number) and drop 'saved: $0' from the label, so the hook and the screen agree.",
+      "The angle is the generic 'pay yourself first' tip. Make it a named scene, such as 'Friday night, $0.40 in checking, and you call it saving'. Or add one dry line in beat 2, such as 'What's left is a rumor.', so it sounds like you and not the 100th money tip.",
+      "The caption's send CTA ('the friend who says they'll save what's left') is good, but the playbook says to use a send CTA at most every other post. Check the last post. If it also used send, switch to a save CTA like 'Save this for payday'. Also, the final beat repeats $25 in the checklist after beat 3 already used it; keep the checklist to 'Every Friday / Set it today' so the number isn't repeated."
+    ]
+  },
+  "scheduled_at": "2027-01-04T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 192",
+  "beats": [
+    {
+      "line": "Saving what's left is how you end up with $0.",
+      "text": "Saving ==what's left== is how you end up with $0.",
+      "label": "friday night",
+      "visual": {
+        "type": "count",
+        "number": "$0.40",
+        "label": "left on Friday night. ==saved: $0== (example)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Same paycheck, different order. Move it Friday, then spend.",
+      "text": "Same paycheck, new order",
+      "label": "the order",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "save last",
+          "value": "$0",
+          "note": "Friday: $0 left, nothing saved"
+        },
+        "right": {
+          "label": "save first",
+          "value": "$25",
+          "note": "Friday: moved before you see it"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $1,300 a year. Your first $1,000 by October.",
+      "text": "==$1,300== a year",
+      "label": "first $1,000 by October",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "a year. $25 x 52 (example)"
+      },
+      "cta": false
+    },
+    {
+      "line": "Set the transfer today. Friday does the rest.",
+      "text": "Move it Friday. Spend ==what's left==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Scheduled ==transfer==",
+        "items": [
+          "Every Friday",
+          "$25 to Savings",
+          "Set it today"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Saving what's left = $0",
+  "cover_sub": "most people save last",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.48
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-04T14:00:00-05:00",
+    "status": "queued"
+  }
+}
