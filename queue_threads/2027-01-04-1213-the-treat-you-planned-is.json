@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-04",
+  "time": "12:13",
+  "scheduled_at": "2027-01-04T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the treat you planned is a treat. the $14 coffee run because you were tired is a toll.\n\nwhich was today's?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'the one you grabbed' has no noun. Use '$14 coffee run' so the reader sees it.",
+      "The treat/toll contrast is the strongest part. Keep it.",
+      "'which was today's?' works as a closer because it can be answered in a word."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-04-1213-the-treat-you-planned-is.jpg",
+  "card": "A planned treat is a treat. A tired one's a ==toll==."
+}

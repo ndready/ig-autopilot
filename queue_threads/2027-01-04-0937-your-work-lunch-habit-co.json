@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-04",
+  "time": "09:37",
+  "scheduled_at": "2027-01-04T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your work lunch habit costs $7,280 a year.\n\nthat's $28 a lunch, every workday. keep the lunch. just plan it on purpose.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'one planned lunch a week' then 'five $28 lunches' contradicts itself. It isn't clear that the five is per week. $28 x 5 x 52 = $7,280 is correct, but the post doesn't say so.",
+      "The hook is a defence of lunch, which is a weak opener. Lead with the yearly number: 'your work lunch costs $7,280 a year.'",
+      "The ending 'plan the number, keep the lunch' is good permission. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-04-0937-your-work-lunch-habit-co.jpg",
+  "card": "One lunch out is fine. Five is ==$7,280==."
+}

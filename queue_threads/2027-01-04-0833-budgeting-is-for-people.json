@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-04",
+  "time": "08:33",
+  "scheduled_at": "2027-01-04T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'budgeting is for people with money left over.'\n\nit's the opposite. when you've got $200 of slack, one written-down line decides where it goes.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "'one written-down line' is vague. Say what the line holds, e.g. a $200 gap.",
+      "'the less you have, the more... matters' is a bland lesson. Put one number in a real scene instead.",
+      "The quoted myth is a strong opener. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-04-0833-budgeting-is-for-people.jpg",
+  "card": "Budgets are for people who ==don't== have extra"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-04",
+  "time": "17:33",
+  "scheduled_at": "2027-01-04T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your card works harder than your savings account. just in the wrong direction.\n\nexample: $40 a year earned vs $198 charged, on the same $1,000.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Line one opens with a calculation, which our data says gets few views. Start with the feeling or the belief flip.",
+      "The rates behind $40 and $198 aren't stated. Mark them as an example.",
+      "'same money, opposite directions' is a good closer. Keep it."
+    ],
+    "lint": [
+      "3 dollar amounts; keep one (two only as an A-vs-B contrast). No worked examples on Threads."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-04-1733-your-card-works-harder-t.jpg",
+  "card": "Same money: savings [+$40], card [-$198] a year"
+}

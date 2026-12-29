@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-04",
+  "time": "10:53",
+  "scheduled_at": "2027-01-04T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "one lump of fun money on payday feels rich for about a weekend.\n\nweekly pieces feel slower. which works for you?",
+  "topic_tag": "Money Tips",
+  "poll": [
+    "weekly pieces",
+    "one lump on payday"
+  ],
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "'most lumps are gone by day 3' is an invented statistic. Cut it.",
+      "Line one is a tip, not a feeling. Open on the payday scene.",
+      "The poll options are short and clear. Keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-04-1053-one-lump-of-fun-money-on.jpg",
+  "card": "Fun money: ==weekly== pieces or one lump?"
+}

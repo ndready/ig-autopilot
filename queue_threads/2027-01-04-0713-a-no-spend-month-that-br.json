@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-04",
+  "time": "07:13",
+  "scheduled_at": "2027-01-04T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a no-spend month that breaks on day 6 doesn't mean you're weak.\n\nit means the plan had no room. write the $5 coffee in.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "notes": [
+      "'isn't a weak you' reads awkwardly. Write 'doesn't mean you're weak'.",
+      "'write the coffee in' is the right action but it has no price. Write 'write the $5 coffee in' so the reader can see it.",
+      "Stakes are low. One concrete number is enough here, so don't stack more."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-04-0713-a-no-spend-month-that-br.jpg",
+  "card": "No-spend plans with ==no room== break by day 6"
+}

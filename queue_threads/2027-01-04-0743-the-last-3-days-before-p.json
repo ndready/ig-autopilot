@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-04",
+  "time": "07:43",
+  "scheduled_at": "2027-01-04T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the last 3 days before payday have a meal.\n\ntoast, cereal, or the sad pasta?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'be honest' is the abstract word the playbook flags. Replace it with named options: 'toast, cereal, or the sad pasta?'.",
+      "'the week before payday' is vague. Use 'the last 3 days before payday' for a sharper scene.",
+      "Offering three named meals makes it easier to reply in a word or two."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

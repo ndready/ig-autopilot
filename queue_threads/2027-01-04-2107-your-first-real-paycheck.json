@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-04",
+  "time": "21:07",
+  "scheduled_at": "2027-01-04T21:07:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "your first real paycheck mostly went on ___.\n\nrent, takeout, or a couch?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 64,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.4,
+    "pass": false,
+    "notes": [
+      "'my first real paycheck' implies a personal experience the account can't back up. Switch to 'your'.",
+      "'be honest' is filler. Give named options: rent, takeout, or a couch.",
+      "Offering options makes it easy to reply in a word."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

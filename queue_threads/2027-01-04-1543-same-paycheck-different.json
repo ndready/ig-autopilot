@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-04",
+  "time": "15:43",
+  "scheduled_at": "2027-01-04T15:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "same paycheck, different order.\n\nsave $100 first and you live on the rest. save last and the rest is everything.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'the rest is usually everything' is vague and 'usually' is an unbacked claim. Use a concrete amount.",
+      "'save first' is a common tip. Add one named number to make it fresher.",
+      "The 'same paycheck, different order' opener is strong. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-04-1543-same-paycheck-different.jpg",
+  "card": "Same paycheck. ==Different== order."
+}
