@@ -1,0 +1,289 @@
+{
+  "topic": "BHXH tự nguyện: chuẩn nghèo nông thôn tăng lên 2,2 triệu đồng thì mức đóng tối thiểu tăng từ 330.000 lên 484.000 đồng/tháng từ 1/1/2027",
+  "episode": "BHXH tự nguyện 2027",
+  "beats": [
+    {
+      "say": "Chuẩn nghèo tăng, sao sàn đóng BHXH tự do lại tăng 154.000 đồng?",
+      "scene": {
+        "type": "hook",
+        "kicker": "BHXH tự nguyện",
+        "title": "Chuẩn nghèo tăng, vì sao sàn đóng BHXH tăng ==154.000==?",
+        "sub": "Từ 1/1/2027 · trước khi trừ hỗ trợ"
+      }
+    },
+    {
+      "say": "Vì sàn này bám theo chuẩn nghèo. Từ 1/1/2027, mức tối thiểu tăng từ 330.000 lên 484.000 đồng mỗi tháng, trước khi trừ hỗ trợ.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mức đóng tối thiểu",
+        "title": "Sàn đóng mỗi tháng (trước hỗ trợ)",
+        "left": {
+          "label": "Hiện nay",
+          "value": "330.000",
+          "desc": "3,96 triệu đồng/năm",
+          "cue": "330.000"
+        },
+        "right": {
+          "label": "Từ 1/1/2027",
+          "value": "484.000",
+          "desc": "+154.000 đồng (+46,7%) · 5,808 triệu/năm",
+          "tone": "bad",
+          "cue": "484.000"
+        },
+        "source": "Báo Gia Lai (dẫn BHXH Gia Lai); Tạp chí Kinh tế và Tài chính"
+      }
+    },
+    {
+      "say": "Ba mảnh ghép. Một, sợi dây chuẩn nghèo. Hai, nhà nước bù bao nhiêu. Ba, đổi lại được gì.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 mảnh ghép",
+        "title": "Lộ trình tập này",
+        "items": [
+          {
+            "title": "Sợi dây chuẩn nghèo",
+            "sub": "Vì sao sàn tăng",
+            "cue": "sợi dây"
+          },
+          {
+            "title": "Nhà nước hỗ trợ",
+            "sub": "Bù bao nhiêu, bù trên cái gì",
+            "cue": "nhà nước bù"
+          },
+          {
+            "title": "Đổi lại được gì",
+            "sub": "Lương hưu và bẫy thời gian",
+            "cue": "đổi lại"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Luật lấy chuẩn nghèo nông thôn làm mức thu nhập thấp nhất để tính tiền đóng. 2,2 triệu nhân 22% ra 484.000 đồng.",
+      "scene": {
+        "type": "flow",
+        "kicker": "Mảnh 1 · Sợi dây",
+        "title": "Từ chuẩn nghèo ra tiền đóng",
+        "steps": [
+          {
+            "title": "Chuẩn nghèo nông thôn 2,2 triệu",
+            "sub": "Nghị định 351/2025",
+            "cue": "2,2 triệu"
+          },
+          {
+            "title": "Nhân tỷ lệ đóng 22%",
+            "sub": "Luật BHXH 2024",
+            "cue": "22%"
+          },
+          {
+            "title": "Sàn đóng 484.000 đồng/tháng",
+            "sub": "Áp dụng từ 1/1/2027",
+            "cue": "484.000 đồng"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Nhà nước bù 50% cho hộ nghèo, 40% cận nghèo, 30% dân tộc thiểu số, 20% nhóm khác. Nhưng chỉ bù trên cái sàn.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh 2 · Nhà nước bù",
+        "title": "Tiền hỗ trợ mỗi tháng (đồng)",
+        "items": [
+          {
+            "label": "Hộ nghèo · 50%",
+            "value": 242000,
+            "display": "242.000",
+            "hl": true,
+            "cue": "hộ nghèo"
+          },
+          {
+            "label": "Cận nghèo · 40%",
+            "value": 193600,
+            "display": "193.600",
+            "cue": "cận nghèo"
+          },
+          {
+            "label": "Dân tộc thiểu số · 30%",
+            "value": 145200,
+            "display": "145.200",
+            "cue": "dân tộc thiểu số"
+          },
+          {
+            "label": "Nhóm khác · 20%",
+            "value": 96800,
+            "display": "96.800",
+            "cue": "nhóm khác"
+          }
+        ],
+        "source": "Nghị định 159/2025 (Soha); Vietnam.vn"
+      }
+    },
+    {
+      "say": "Số minh họa: thu nhập chọn đóng 5 triệu, tiền đóng 1,1 triệu. Nhóm khác vẫn chỉ được bù 96.800 đồng, khoảng 8,8%.",
+      "scene": {
+        "type": "stack",
+        "kicker": "Hỗ trợ không tăng theo",
+        "title": "Đóng 1,1 triệu: ai bỏ ra bao nhiêu",
+        "parts": [
+          {
+            "label": "Tự đóng",
+            "value": 1003200,
+            "display": "1.003.200",
+            "color": "red",
+            "cue": "1,1 triệu"
+          },
+          {
+            "label": "Nhà nước bù (8,8%)",
+            "value": 96800,
+            "display": "96.800",
+            "color": "green",
+            "cue": "96.800 đồng"
+          }
+        ],
+        "note": "Số minh họa"
+      }
+    },
+    {
+      "say": "Từ 1/7/2025, đủ tuổi nghỉ hưu và đóng 15 năm là có lương hưu. Trước đó cần 20 năm. Nhưng nhà nước chỉ hỗ trợ tối đa 10 năm.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "Mảnh 3 · Đổi lại được gì",
+        "title": "Thời gian đóng để có lương hưu",
+        "points": [
+          {
+            "label": "Trước 1/7/2025",
+            "value": "20 năm",
+            "desc": "Thời gian đóng tối thiểu",
+            "cue": "20 năm"
+          },
+          {
+            "label": "Từ 1/7/2025",
+            "value": "15 năm",
+            "desc": "Đủ tuổi nghỉ hưu + đóng đủ",
+            "cue": "15 năm"
+          },
+          {
+            "label": "Hỗ trợ tối đa",
+            "value": "10 năm",
+            "desc": "120 tháng",
+            "cue": "10 năm"
+          }
+        ],
+        "source": "Luật BHXH 2024 (LuatVietnam; Thư viện Pháp luật)"
+      }
+    },
+    {
+      "say": "Đóng đúng 15 năm là 180 tháng, mà hỗ trợ chỉ 120 tháng. Còn khoảng 5 năm, bạn tự đóng toàn bộ.",
+      "scene": {
+        "type": "stack",
+        "kicker": "Cái bẫy thời gian",
+        "title": "180 tháng đóng: ai trả",
+        "parts": [
+          {
+            "label": "Có hỗ trợ (tháng)",
+            "value": 120,
+            "display": "120",
+            "color": "green",
+            "cue": "120 tháng"
+          },
+          {
+            "label": "Tự đóng toàn bộ (tháng)",
+            "value": 60,
+            "display": "60",
+            "color": "red",
+            "cue": "5 năm"
+          }
+        ],
+        "note": "Tự tính từ quy định · giả định đóng đúng 15 năm",
+        "source": "Luật BHXH 2024; Nghị định 159/2025"
+      }
+    },
+    {
+      "say": "Số minh họa: đóng sàn 2,2 triệu suốt 15 năm, nữ hưởng 45%, ra khoảng 990.000 đồng mỗi tháng, chưa tính trượt giá.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Lương hưu nếu đóng sàn",
+        "value": 990000,
+        "display": "990.000",
+        "unit": "đồng/tháng",
+        "label": "Nữ, đóng sàn 2,2 triệu suốt 15 năm",
+        "delta": {
+          "dir": "down",
+          "text": "Bằng 45% mức sàn 2,2 triệu"
+        },
+        "note": "Số minh họa · chưa tính trượt giá"
+      }
+    },
+    {
+      "say": "Chuẩn nghèo tăng, sàn bảo hiểm tuổi già tăng theo. Tập sau: đóng cao hơn sàn thì lương hưu ra sao?",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Chốt lại",
+        "title": "Chuẩn nghèo tăng, sàn bảo hiểm tuổi già tăng theo",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: đóng cao hơn sàn thì hưu ra sao?"
+      }
+    }
+  ],
+  "caption": "Từ 1/1/2027, mức đóng BHXH tự nguyện tối thiểu (trước khi trừ hỗ trợ của Nhà nước) tăng từ 330.000 lên 484.000 đồng/tháng vì chuẩn nghèo nông thôn tăng. Một số địa phương còn hỗ trợ thêm nên con số thực tế mỗi nơi có thể khác. Bạn đang tự đóng BHXH hay còn phân vân? Kể mình nghe ở bình luận. Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#bhxh",
+    "#bhxhtunguyen",
+    "#luonghuu",
+    "#tienbac",
+    "#luatmoi",
+    "#moxe90s"
+  ],
+  "sources": [
+    {
+      "name": "VietnamPlus - Nghị định 351/2025 về chuẩn nghèo",
+      "url": "https://www.vietnamplus.vn/ban-hanh-quy-dinh-ve-chuan-ngheo-da-chieu-quoc-gia-giai-doan-2026-2030-post1086100.vnp"
+    },
+    {
+      "name": "Lawgical - Nghị định 351/2025/NĐ-CP",
+      "url": "https://lawgical.vn/tra-cuu/van-ban/nghi-dinh-351-2025-nd-cp-vbpl"
+    },
+    {
+      "name": "Công đoàn tỉnh Gia Lai - Luật BHXH 2024",
+      "url": "https://congdoan.gialai.gov.vn/vi/news/chuyen-de/luat-bao-hiem-xa-hoi-sua-doi-quy-dinh-muc-tham-chieu-va-dieu-kien-huong-luong-huu-sau-15-nam-lam-viec-nhu-the-nao-1636.html"
+    },
+    {
+      "name": "Báo Gia Lai (dẫn BHXH tỉnh Gia Lai)",
+      "url": "https://baogialai.com.vn/dieu-chinh-muc-dong-bhxh-tu-nguyen-toi-thieu-len-484000-dongnguoithang-tu-1-1-2027-post609843.html"
+    },
+    {
+      "name": "Tạp chí Kinh tế và Tài chính - Ansinh (mức đóng, hỗ trợ 2027)",
+      "url": "https://ansinh.tapchikinhtetaichinh.vn/chi-tiet-muc-dong-va-ho-tro-dong-bao-hiem-xa-hoi-tu-nguyen-tu-1-1-2027-173280.html"
+    },
+    {
+      "name": "Báo Người Lao Động (dẫn BHXH Việt Nam)",
+      "url": "https://tuoitre.vn/nld/muon-luong-huu-7-trieu-dong-can-dong-bhxh-tu-nguyen-bao-nhieu-196260412082925655.htm"
+    },
+    {
+      "name": "Soha - Điều 5 Nghị định 159/2025",
+      "url": "https://soha.vn/tat-ca-nguoi-dan-dong-bhxh-tu-nguyen-tren-ca-nuoc-chu-y-thay-doi-moi-nhat-tu-1-1-2027-198261120150812731.htm"
+    },
+    {
+      "name": "LuatVietnam - Mức đóng BHXH tự nguyện từ 2027",
+      "url": "https://luatvietnam.vn/bao-hiem/tu-2027-nguoi-tham-gia-bhxh-tu-nguyen-phai-dong-toi-thieu-bao-nhieu-tien-563-116387-article.html"
+    },
+    {
+      "name": "Vietnam.vn - Mức đóng, hỗ trợ BHXH tự nguyện từ 1/1/2027",
+      "url": "https://www.vietnam.vn/tang-muc-dong-toi-thieu-ho-tro-bao-hiem-xa-hoi-tu-nguyen-tu-1-1-2027"
+    },
+    {
+      "name": "Thư viện Pháp luật - Thông báo 10865/TB-BHXH",
+      "url": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/muc-ho-tro-dong-bhxh-tu-nguyen-2027-tu-ngan-sach-nha-nuoc-theo-thong-bao-10865tb-bhxh-51603.html"
+    },
+    {
+      "name": "LuatVietnam - Điều 98 Luật BHXH 2024",
+      "url": "https://luatvietnam.vn/bao-hiem/tinh-luong-huu-khi-tham-gia-bhxh-tu-nguyen-563-27718-article.html"
+    },
+    {
+      "name": "Thư viện Pháp luật - Điều 99 Luật BHXH 2024",
+      "url": "https://thuvienphapluat.vn/lao-dong-tien-luong/dong-bhxh-tu-nguyen-bao-lau-thi-duoc-huong-luong-huu-38539.html"
+    }
+  ],
+  "est_seconds": 71.9
+}

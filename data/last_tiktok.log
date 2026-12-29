@@ -1,10 +1,17 @@
-[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 6962 chars), retrying with 12000
+[autopilot] llm[tiktok-topic] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'web_search_tool_result', 'thinking', 'text'], 5539 chars), retrying with 12000
 [autopilot] llm[tiktok-topic] ok
-[autopilot] tiktok topic: 299 cổ phiếu HNX chuyển sang HOSE từ 28/12/2026: doanh nghiệp không đổi gì, vậy nhà đầu tư nhỏ thực sự bị đổi cái gì?
+[autopilot] tiktok topic: BHXH tự nguyện: chuẩn nghèo nông thôn tăng từ 1,5 lên 2,2 triệu đồng thì mức đóng tối thiểu tăng từ 330.000 lên 484.000 đồng/tháng từ 1/1/2027
 [autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 16000
+[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 5175 chars), retrying with 32000
 [autopilot] llm[tiktok-script] ok
-[autopilot] llm[tiktok-check] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 10289 chars), retrying with 24000
 [autopilot] llm[tiktok-check] ok
-[autopilot] tiktok voice: edge, 10 lines, 109.0s
-[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-29/video.mp4 in 203s
-[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-29 (109s, voice edge, check fixed)
+[autopilot] tiktok post-check lint: ['estimated length 99s, need 60-90s (about 264-396 spoken syllables)']
+[autopilot] llm[tiktok-script] cut off at max_tokens (blocks: ['thinking', 'text'], 1326 chars), retrying with 16000
+[autopilot] llm[tiktok-script] ok
+[autopilot] tiktok voice: edge failed: The service closed the connection before sending any audio (close code 1006, received: turn.start, response). This is usually a temporary problem with the voice on the service side, or rate limiting o
+[autopilot] tiktok voice: elevenlabs failed: ELEVENLABS_API_KEY / voice id not set
+[autopilot] tiktok voice: fpt failed: FPT_TTS_API_KEY not set
+[0;93m2026-12-29 17:26:24.733408535 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] tiktok voice: piper, 10 lines, 68.9s
+[autopilot] render: done /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-30/video.mp4 in 128s
+[autopilot] tiktok: made /home/runner/work/ig-autopilot/ig-autopilot/queue_tiktok/2026-12-30 (69s, voice piper, check fixed)
