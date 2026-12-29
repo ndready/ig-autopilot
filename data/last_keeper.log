@@ -38,3 +38,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 11.5s
+[autopilot] generate: 2027-01-04-0900-a-4-coffee-on-a-near-zero-balance-and-th (reel, editor 6.6, hook #21 score 78, grade 2.1, gate FLAGGED 1)
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Accuracy: the carousel says 'Payroll tax comes on top', then tells people to 'Plan with $156, not $200' and shows '$156 stays yours'. Payroll tax (7.65%, about $15) takes it to roughly $141. Either make the example federal-only and say so on the math slide, e.g. 'Income tax only. Payroll tax takes about $15 more.' Or plan on about $140 and use that number everywhere. As written, the checklist advice overstates what lands in their account.", "Redundancy: slide 6 ('Your old pay doesn't get taxed more') repeats slide 4 ('Only the extra dollars get the higher rate'). That is one idea said twice. Cut slide 6, or replace it with the real reason people feel taxed away: extra pay is often withheld at a higher rate, so the check looks small, and some of it comes back at tax time. That gives the reader the answer to 'why does my check feel smaller?'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy: the math checks out ($44 + $15.30 = $59.30, so $140.70 kept; $141 x 12 = $1,692, x 24 = $3,384, x 52 = $7,332). But the brief said 'before other taxes' and the draft drops that. Add to slide 4 or the CTA caveat: 'Federal + payroll only. State tax is extra.' Right now '$141 kept' reads as a final number.", "Slide 4 title 'Only the extra pay is taxed higher' is the whole myth-buster, but it's ambiguous and sits on a math slide with no explanation. Rewrite as 'Only the extra $200 gets the 22% rate. Not your whole check.' That is the point the reader is missing."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ['Cover: "Your extra shift check felt small. It\'s not gone." is soft, because "it\'s not gone" doesn\'t say what is left. The myth line is the clearer contradiction. Try "Saying no to the extra shift over taxes? You\'d keep $141 of $200." Or lead with the myth, "The extra shift doesn\'t get taxed away.", and put the number on the next slide.', 'Clarity: the deck uses 22%, 12%, 7.65%, $44, $15, $59, $141, $161, $200 and three yearly totals. That\'s too many for one idea. Cut the 12% versus slide, or drop the payroll split into one line. The one number to keep is "You keep $141 of $200." The playbook also says to stop repeating numbers, and $141 appears on four slides plus the caption.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

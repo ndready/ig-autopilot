@@ -1,0 +1,200 @@
+{
+  "date": "2027-01-04",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "The extra shift is not taxed away",
+  "angle": "Myth then math: only the extra pay is taxed at the higher rate. Example: $200 extra at 22% keeps about $156 before other taxes.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": 12,
+  "hook": "The extra shift is ==not== taxed away.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "The extra shift is ==not== taxed away.",
+      "score": 84
+    },
+    {
+      "formula": "Quiet truth (feeling first)",
+      "text": "Saying no over a tax myth isn't ==discipline==.",
+      "score": 80
+    },
+    {
+      "formula": "20 Permission (feeling first)",
+      "text": "You're allowed to ==keep== what an extra shift pays.",
+      "score": 70
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "If you said no to a shift over taxes, ==read this==.",
+      "score": 73
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your extra $200 shift keeps ==$141==.",
+      "score": 72
+    }
+  ],
+  "caption": "The extra shift is not taxed away.\nOnly the extra pay gets the higher rate. Example: a $200 shift keeps about $141, before state tax.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 52,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 5.7,
+    "hook_words": 7,
+    "numbers": 21,
+    "humanizer": 93,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Cover: 'The extra shift is ==not== taxed away.' is a clear contradiction but it opens cold, with no feeling or named thing. Try 'Your extra shift isn't taxed away. Here's what you keep.' Or use your own alt hook, 'Your extra $200 shift keeps ==$141==.', which follows the playbook's 'Your [named thing] ... $X' pattern. Highlight 'taxed away', not 'not'.",
+      "Slide 2 repeats hook #2 ('Saying no over a tax myth isn't discipline') and then adds 'It's a pay cut you gave yourself.' That second line shames the reader, which breaks the take-their-side rule. Replace it with something like 'You're not dumb for believing it. Payday checks really do look smaller.' Then lead the slide with the feeling, not a repeat of the cover.",
+      "Number stacking: $200 and $141 appear on the cover, bars, math, table and caption, and the checklist adds '70%'. The playbook says one new number per beat. Keep $141 on the bars and in the table total. In the math slide, show '$200 - $59 = $141' once and drop the 22% and 7.65% line items, or move them to small labels. Change the checklist line to 'Expect to keep about 7 of every 10 dollars'.",
+      "Accuracy and caveats: the brief's angle says about $156 (income tax only) but the draft uses $141 (income tax plus payroll tax). The draft is consistent with itself, but the caption and bars should say 'after income and payroll tax' so $141 isn't read as a mistake. 'Only the extra pay gets the higher rate' is loose. Write 'Only the extra pay is taxed at your top rate, not your whole check.' Put the '22% bracket, no state tax' caveat in the caption, not only on the last slide.",
+      "CTA and slide polish: the draft has two CTAs, a send CTA on the last slide and 'Follow' in the caption, so use one. Keep the send line naming who (it's good) and let the caption carry only the caveat. 'Send a little to savings' is vague. Make it 'Move $50 of the $141 to savings on payday'. The versus slide's 'more withheld' / 'you get it back' is soft. Change it to 'Withholding can look bigger on payday. It's an estimate, not your final tax.'"
+    ]
+  },
+  "scheduled_at": "2027-01-04T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 191",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "The extra shift is ==not== taxed away.",
+      "sub": "Here's what you actually keep.",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "the myth",
+      "title": "Saying no over a tax myth isn't ==discipline==.",
+      "body": "It's a pay cut you gave yourself.",
+      "math": []
+    },
+    {
+      "template": "bars",
+      "title": "A ==$200== shift, split",
+      "items": [
+        [
+          "Tax",
+          "$59"
+        ],
+        [
+          "You keep",
+          "$141"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "22% bracket example",
+      "title": "Only the extra ==$200== is taxed 22%.",
+      "body": "Payroll tax: 7.65% from dollar one.",
+      "math": [
+        "22% tax [-$44]",
+        "Payroll [-$15]",
+        "= $141 kept"
+      ]
+    },
+    {
+      "template": "versus",
+      "title": "Why it feels ==taxed away==",
+      "left": {
+        "label": "payday",
+        "value": "more withheld",
+        "note": "a big check can withhold more"
+      },
+      "right": {
+        "label": "filing",
+        "value": "you get it back",
+        "note": "if too much was withheld"
+      }
+    },
+    {
+      "template": "checklist",
+      "title": "Before you say no",
+      "items": [
+        "Expect about 70%, before state tax",
+        "Check your paystub withholding",
+        "Send a little to savings"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "A year, if you want the hours",
+      "rows": [
+        [
+          "1/month",
+          "[+$1,692]"
+        ],
+        [
+          "2/month",
+          "[+$3,384]"
+        ],
+        [
+          "3/month",
+          "[+$5,076]"
+        ]
+      ],
+      "total": [
+        "$141 per shift",
+        "before state tax"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever said \"it's not worth the taxes\"",
+      "body": "Example: $200 shift, 22% bracket, no state tax. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel on a paper-style background that flips the myth that an extra shift gets taxed away. A bar chart splits an example $200 shift into $59 of tax and $141 kept. A math slide for the 22% bracket shows $44 income tax and $15 payroll tax, with payroll tax at 7.65% from the first dollar. A versus slide explains that a bigger check can withhold more on payday and you get it back at filing if too much was withheld. A checklist says to expect about 70% before state tax. A table shows what one, two and three extra shifts a month keep over a year, ending with a send-to-a-friend prompt.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-04T12:00:00-05:00",
+    "status": "queued"
+  }
+}

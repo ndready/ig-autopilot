@@ -1,50 +1,5 @@
 [
   {
-    "kind": "threads",
-    "overall": 8,
-    "pass": false,
-    "notes": [
-      "Strong, takes the reader's side, and '40 categories is a second job' is a vivid image.",
-      "It's close to our top post ('budgeting apps don't fail because you're lazy'). Keep it, but add something new.",
-      "It names the problem and never gives the fix. Add a one-line direction: a budget that fits on a sticky note.",
-      "Don't use the same 'you don't have to...' opener again in post 10."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.9,
-    "pass": false,
-    "notes": [
-      "'before friday' is unclear. Our readers are paid monthly, so say 'until payday'.",
-      "Too close to post 9 (same 'you don't have to / you just' shape on the same theme).",
-      "'you don't have to love budgeting' is a soft opener with no stance. Make it bolder.",
-      "One number: 'what's left until payday' is the real system. Make that the stance."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Three numbers ($3,000, 30%, 55%) in line 2 means the reader has to do math. Cut to the $750 gap.",
-      "'myth: / math:' is the same template as post 2.",
-      "The math is right (55% - 30% = 25% of $3,000 = $750), but it's too much to compute on a scroll.",
-      "Make it personal: 'your friend who saves so easily' is the scene people will tag someone in."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "The math checks out ($40 x 12 = $480, /5 = $96, /40 = $12) and it's consistent across beats and caption. But the reel states it as fact about the viewer ('Your gym membership', 'You went five times'), and 'Example' only appears in the caption. Fix beat 2 line: 'Say it's $40 a month and five visits all year' is banned, so write 'Pay $40 a month, go five times all year? That's $480.' Keep the on-screen text as 'Example: $40 a month, 5 visits'.",
-      "The $40 a month never appears on screen or in the voice. A sound-off viewer sees '$480 a year' with no source. Add '$40 x 12' to the versus card, for example the left note 'a year ($40 x 12)', so the $96 can be traced.",
-      "Beat 3 breaks the 'max 2 numbers per frame' rule. The bars frame shows $480, $96, $12, 5 and 40 at once. Cut the title to 'Same card, different visits' and drop the '$480' from it. Keep only the two bar values, $96 and $12, with the visit counts as labels.",
-      "The last beat is weak. 'January you sets the price' is vague, has no visual, and gives no action. It also doesn't loop back to $96. Replace it with a dry loop-back and a rule, e.g. text 'Use it or cancel it.', line 'Go 40 times or cancel by the 1st. Either way, stop paying $96 a visit.' Show a cancel-date checklist or a flip from $96 to $12 so the final frame isn't text only.",
-      "Originality and sharing are thin. The 'gym costs $96 a visit' idea is the example straight from our own pattern bank, and every January feed has it. Give it a named-friend send CTA in the caption, e.g. 'Send this to the friend who joined on January 2nd.' Add a 3-word comment prompt such as 'How many visits?' The caption currently only repeats the hook and adds the generic follow line."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.3,
     "pass": false,
@@ -3459,6 +3414,54 @@
       "The $840 beat quietly changes the unit. $39 is coffee plus fee, but $840 is 2 fees x $35 x 12, with no coffee. Viewers who multiply $39 x 2 x 12 get $936 and distrust the post. Fix the on-screen label to '$840 a year in fees alone. Example: 2 fees a month.' and keep the caveat on screen.",
       "The hook is fine but not the strongest line in the draft. '...and that's how' starts mid-story with no feeling. The caption line 'You're allowed a $4 coffee. Not the $35 fee.' gives permission and takes a side, which the playbook rewards. Either use it as the beat 1 text, or open the voice with 'Your $4 coffee can cost $39.' to match the best-performing 'Your [named thing]' pattern.",
       "There's no reason to reply or send, and every beat has cta false. Replace the last checklist line or the caption's end with a 3-word comment prompt such as 'Is yours on? Yes, no, idk' to get replies. The caption's follow CTA is fine as the one CTA. If this is a save post, make the rule explicit: 'Before a small buy, check balance and overdraft setting.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the carousel says 'Payroll tax comes on top', then tells people to 'Plan with $156, not $200' and shows '$156 stays yours'. Payroll tax (7.65%, about $15) takes it to roughly $141. Either make the example federal-only and say so on the math slide, e.g. 'Income tax only. Payroll tax takes about $15 more.' Or plan on about $140 and use that number everywhere. As written, the checklist advice overstates what lands in their account.",
+      "Redundancy: slide 6 ('Your old pay doesn't get taxed more') repeats slide 4 ('Only the extra dollars get the higher rate'). That is one idea said twice. Cut slide 6, or replace it with the real reason people feel taxed away: extra pay is often withheld at a higher rate, so the check looks small, and some of it comes back at tax time. That gives the reader the answer to 'why does my check feel smaller?'.",
+      "Number repetition: $156 and $200 show up on the versus, math, checklist and table slides, and the table repeats the math slide line for line. The playbook says to stop repeating one number across slides. Drop the table slide, or make it the only place the full breakdown appears. Keep the math slide as the single worked example. Use the freed slide for the stakes line below.",
+      "The versus slide's 'the myth: $0' is a strawman, since nobody thinks the shift pays $0. Reword the left side to what people actually say: 'The myth: it all goes to tax' with a value like '$200 gone'. Or show bars of $200 vs $156 so the eye sees how little was lost, which makes the contradiction obvious without math.",
+      "Hook and talkability: 'The extra shift didn't get taxed away' is correct but a bit bland. Lead with the feeling they have at the check, e.g. 'That extra shift paid less than you expected.' Then flip it on slide 2. For replies, take a side on the cover or CTA, e.g. 'Turning down a shift over taxes is costing you $1,872 a year.' Also change the sub 'Myth, then the math.' to name the person: 'For anyone who's said no to a shift.'"
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the math checks out ($44 + $15.30 = $59.30, so $140.70 kept; $141 x 12 = $1,692, x 24 = $3,384, x 52 = $7,332). But the brief said 'before other taxes' and the draft drops that. Add to slide 4 or the CTA caveat: 'Federal + payroll only. State tax is extra.' Right now '$141 kept' reads as a final number.",
+      "Slide 4 title 'Only the extra pay is taxed higher' is the whole myth-buster, but it's ambiguous and sits on a math slide with no explanation. Rewrite as 'Only the extra $200 gets the 22% rate. Not your whole check.' That is the point the reader is missing.",
+      "Slide 5 ('looks small' vs 'some comes back') is vague and hedged: 'often withheld higher', 'some comes back'. It restates the myth and adds no number. Cut it, or turn it into a big_number slide: '$59 of $200 goes to tax. You keep $141.' Then the arc runs myth, math, keep number, checklist, table, without a soft middle.",
+      "The $141 shows up on 5 slides plus the caption. The playbook says one new number per beat. Keep it as the hero on the versus slide and the table total. Make the checklist say 'Plan on about 70% of the shift' and drop the repeat. Also note that 22% is a mid bracket, and many first or second jobs sit at 12%. Add 'at 12% you'd keep about $161' as a one-line caveat, or the stranger on a lower salary will say 'that's not me'.",
+      "Stakes and talkability are the weak spots. $1,692 a year for one shift a month is mild, and '1 a week = $7,332' is the real hook but it's buried in the table. Lead the table with the weekly row, or add a take-a-side line such as 'Turning down a $200 shift over tax costs you $141. That's the real loss.' Visually, slides 2 and 4 are text and math lines and slide 3 is the only picture. Use bars on slide 3 ($200 vs $141 vs $59 gone) so a sound-off viewer sees the gap."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Cover: \"Your extra shift check felt small. It's not gone.\" is soft, because \"it's not gone\" doesn't say what is left. The myth line is the clearer contradiction. Try \"Saying no to the extra shift over taxes? You'd keep $141 of $200.\" Or lead with the myth, \"The extra shift doesn't get taxed away.\", and put the number on the next slide.",
+      "Clarity: the deck uses 22%, 12%, 7.65%, $44, $15, $59, $141, $161, $200 and three yearly totals. That's too many for one idea. Cut the 12% versus slide, or drop the payroll split into one line. The one number to keep is \"You keep $141 of $200.\" The playbook also says to stop repeating numbers, and $141 appears on four slides plus the caption.",
+      "Accuracy: slide 4 says \"Only the extra $200 gets the 22% rate\" and then adds 7.65% payroll tax. That makes it look like one rate. Reword to \"Only the extra $200 is taxed at 22%. Payroll tax is 7.65% from the first dollar.\" Also the myth usually comes from withholding on a big check, so add \"A bigger check can withhold more. You get it back at filing.\" That is the real reason people feel taxed away. Also state the 22% bracket assumption on the math slide, not only in the CTA.",
+      "Stakes and tone: the yearly table assumes one extra shift every week ($7,332), and that's a lot for most people. It also pushes toward hustle tone. Make the main frame \"2 a month = $3,384\", or add \"if you want the hours\". The checklist line \"Plan on about 70% of the shift\" needs \"before state tax\". Otherwise it's a promise the example can't back up.",
+      "Talkability and share: the cover and CTA take the reader's side, which is good. But the CTA \"Send this to the friend who turns down shifts over taxes\" is a plain template. Add a stance on slide 2, e.g. \"Turning down $141 because of a myth isn't discipline.\" That gives people something to reply to. Also swap the table's odd total row \"Each shift, after tax\" for a plain footer, \"$141 per shift, before state tax\"."
+    ]
+  },
+  {
+    "kind": "carousel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Cover: 'The extra shift is ==not== taxed away.' is a clear contradiction but it opens cold, with no feeling or named thing. Try 'Your extra shift isn't taxed away. Here's what you keep.' Or use your own alt hook, 'Your extra $200 shift keeps ==$141==.', which follows the playbook's 'Your [named thing] ... $X' pattern. Highlight 'taxed away', not 'not'.",
+      "Slide 2 repeats hook #2 ('Saying no over a tax myth isn't discipline') and then adds 'It's a pay cut you gave yourself.' That second line shames the reader, which breaks the take-their-side rule. Replace it with something like 'You're not dumb for believing it. Payday checks really do look smaller.' Then lead the slide with the feeling, not a repeat of the cover.",
+      "Number stacking: $200 and $141 appear on the cover, bars, math, table and caption, and the checklist adds '70%'. The playbook says one new number per beat. Keep $141 on the bars and in the table total. In the math slide, show '$200 - $59 = $141' once and drop the 22% and 7.65% line items, or move them to small labels. Change the checklist line to 'Expect to keep about 7 of every 10 dollars'.",
+      "Accuracy and caveats: the brief's angle says about $156 (income tax only) but the draft uses $141 (income tax plus payroll tax). The draft is consistent with itself, but the caption and bars should say 'after income and payroll tax' so $141 isn't read as a mistake. 'Only the extra pay gets the higher rate' is loose. Write 'Only the extra pay is taxed at your top rate, not your whole check.' Put the '22% bracket, no state tax' caveat in the caption, not only on the last slide.",
+      "CTA and slide polish: the draft has two CTAs, a send CTA on the last slide and 'Follow' in the caption, so use one. Keep the send line naming who (it's good) and let the caption carry only the caveat. 'Send a little to savings' is vague. Make it 'Move $50 of the $141 to savings on payday'. The versus slide's 'more withheld' / 'you get it back' is soft. Change it to 'Withholding can look bigger on payday. It's an estimate, not your final tax.'"
     ]
   }
 ]
