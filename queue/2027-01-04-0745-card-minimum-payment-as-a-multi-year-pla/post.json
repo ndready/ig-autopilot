@@ -1,0 +1,191 @@
+{
+  "date": "2027-01-04",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Card minimum payment as a multi-year plan",
+  "angle": "Example: $3,000 at 24% with a fixed $100 a month takes about 4 years and about $1,600 in interest; $200 a month is about 1.5 years.",
+  "pillar": "debt_basics",
+  "score": 77,
+  "hook_formula": 20,
+  "hook": "$100 a month feels like ==progress==. Here's the catch.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 79,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "$100 a month feels like ==progress==. Here's the catch.",
+      "score": 79
+    },
+    {
+      "formula": "24 The Reveal (quiz)",
+      "text": "Your $3,000 card at $100 a month: guess the ==years==.",
+      "score": 72
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For everyone paying the same ==$100== every month.",
+      "score": 66
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "$100 vs $200 a month: the ==years== gap.",
+      "score": 69
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Staying stuck on one card isn't ==laziness==. It's the design.",
+      "score": 65
+    }
+  ],
+  "caption": "$100 a month feels like progress. Here's the catch.\nExample: $3,000 at 24% with a fixed $100 a month takes about 4 years and about $1,600 in interest. At $200 a month it's about 1.5 years and about $600.\nSend this to the friend who only pays the minimum.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 92,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 9,
+    "numbers": 3,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 7,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beats 2 and 3 show the same quiz with the same three options, so the reveal repeats the question. Make beat 2 the question card (hold on the 3 options for a beat). Make beat 3 a growth or count visual: the balance still sitting at about $1,500 after 2 years of $100 payments, or a counter ticking up to 48 months. That's a fresh thing to see, not the same card again.",
+      "Beat 3 text '==4 years==, $1,600 interest' puts two new numbers in one frame. The playbook says one new number per beat. Put only '==4 years==' on screen there. Let the $1,600 land in the versus card, where it's already shown as a note.",
+      "Beat 1 receipt: the total line 'Still owed / most of it' is vague, and the brackets in '[-$3,000]' may render as literal characters. Use '$3,000 balance', '$100 payment' and a total of 'Interest that month: $60'. That's a real number, it's accurate at 24%, and it makes the catch visible in beat 1 instead of just announcing it.",
+      "The hook ends on 'Here's the catch.', which is a generic teaser. Make it a sided line, e.g. '$100 a month feels like progress. The card disagrees.' or '$100 a month isn't the plan you think it is.' Also, the brief says 'minimum' but the draft says fixed $100. Keep 'fixed $100' in the caption and on screen, because real minimums shrink and the example only holds for a fixed payment.",
+      "Beat 4 voice line is too long for the screen time: 'Add $100 on payday: a year and a half. Send this to the friend...'. Split the idea from the CTA. Line: 'Double it and it's 1.5 years.' Then a short end card: 'Send this to the friend who only pays the minimum.' The versus visual is good. The last-beat rule text should be the rule to remember, e.g. 'Fixed $100 = 4 years. Fixed $200 = 1.5.'",
+      "The caption repeats the hook verbatim and then restates all the numbers. Give it a stance and one do-it-today action, e.g. 'Pick your card, set one extra $100 transfer for payday.' Drop the second number string. Check that the send CTA wasn't used on the previous post, and swap to a save CTA if it was."
+    ]
+  },
+  "scheduled_at": "2027-01-04T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 189",
+  "beats": [
+    {
+      "line": "$100 a month feels like progress. Here's the catch.",
+      "text": "$100 a month feels like ==progress==. Here's the catch.",
+      "label": "your card",
+      "visual": {
+        "type": "receipt",
+        "title": "Your card ==statement==",
+        "items": [
+          [
+            "Balance",
+            "[-$3,000]"
+          ],
+          [
+            "Payday payment",
+            "[+$100]"
+          ],
+          [
+            "Feels like",
+            "progress"
+          ]
+        ],
+        "total": [
+          "Still owed",
+          "most of it"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Guess how long.",
+      "text": "How long? ==Guess.==",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$3,000 at $100 a month. How long?",
+        "options": [
+          "2 years",
+          "4 years",
+          "8 years"
+        ],
+        "answer": "4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "About four years, $1,600 interest. Not laziness.",
+      "text": "==4 years==, $1,600 interest",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "Example: $3,000, 24%, fixed $100/mo",
+        "options": [
+          "2 years",
+          "4 years",
+          "8 years"
+        ],
+        "answer": "4 years"
+      },
+      "cta": false
+    },
+    {
+      "line": "Add $100 on payday: a year and a half. Send this to the friend who only pays the minimum.",
+      "text": "$200 a month: ==1.5 years==",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "$100 a month",
+          "value": "4 years",
+          "note": "$1,600 interest"
+        },
+        "right": {
+          "label": "$200 a month",
+          "value": "1.5 years",
+          "note": "$600 interest"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "$100 feels like progress",
+  "cover_sub": "most people guess wrong",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.8
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-04T09:45:00-05:00",
+    "status": "queued"
+  }
+}

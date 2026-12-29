@@ -1,22 +1,21 @@
-[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 5540 chars), retrying with 12000
+[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 7037 chars), retrying with 12000
 [autopilot] llm[daily-scan] ok
-[autopilot] keeper: daily scan +8 ideas
+[autopilot] keeper: daily scan +9 ideas
 [autopilot] llm[rescore] ok
 [autopilot] keeper: rescored 80 ideas
-[autopilot] llm[reel] ok
-[autopilot] generate: 2027-01-03 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 63/100): cut filler words, vary sentence length, use 'you'."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6 (best 6) -> rewrite: ["Hook 'Your student loan bill is back. It's one line.' names the thing but not the feeling, and it has no number. The playbook's best holds are 'Your [named thing] ... $X'. Try 'Your student loan bill is back. It's $250 a month.' or lead with the dread: 'That student loan email can wait. Your budget can't.' Keep it to 10 words or fewer and no em dashes.", "Beat 3 ('Paid twice a month? $250 ÷ 2 = $125') doesn't fit. Our audience is paid monthly, and it repeats $250 while adding $125, which breaks the 'one new number per beat' rule. Cut it. Replace it with the number that makes the bill feel real: add '$2,800 take-home' to the receipt and show '$1,100 left' as the new total line. That gives one before/after and a clear feeling of what the loan leaves."]
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6 (best 6) -> rewrite: ["Accuracy: the hook says the bill is 'back', but the brief and the count visual ('Your first payment is due') say it's the FIRST bill. Pick one. If it's new, write 'Your first student loan bill just landed. It's $250 a month.' Don't claim anything about pauses or restarts that the post can't back up.", "Stakes: $250 a month is a monthly line and doesn't bite. Put one yearly number on screen, e.g. '$250 a month is $3,000 a year', in beat 1 or the last beat. Keep $250 off the hook if that makes the hook two numbers. Move the felt cost into the visual instead."]
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Accuracy: the math checks out. $3,000 at 24% with a fixed $100 is about 46 months and about $1,630 in interest. $200 is about 18 months. But the hook, beat 1 and the caption say 'at the minimum', and a real minimum is a % of the balance that shrinks, so it takes far longer than 4 years. Say 'a fixed $100 a month' where you now say 'at the minimum'. Rewrite the hook as 'Your $3,000 card at $100 a month: guess the ==years==.' Drop the 'Nobody tells you the minimum is a 4-year plan' alternate, since it's false.", "Caveat: put it on screen, not only in the caption. Add a small label on beat 2 or 3: 'Example: $3,000, 24%, fixed $100/mo'. The playbook asks for this."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Beats 2 and 3 show the same quiz with the same three options, so the reveal repeats the question. Make beat 2 the question card (hold on the 3 options for a beat). Make beat 3 a growth or count visual: the balance still sitting at about $1,500 after 2 years of $100 payments, or a counter ticking up to 48 months. That's a fresh thing to see, not the same card again.", "Beat 3 text '==4 years==, $1,600 interest' puts two new numbers in one frame. The playbook says one new number per beat. Put only '==4 years==' on screen there. Let the $1,600 land in the versus card, where it's already shown as a note."]
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
-[autopilot] generate: editor 6 (best 6) -> rewrite: ["Accuracy: the hook says the bill is 'back', but the brief and the count visual ('Your first payment is due') say it's the FIRST bill. Pick one. If it's new, write 'Your first student loan bill just landed. It's $250 a month.' Don't claim anything about pauses or restarts that the post can't back up.", "Stakes: $250 a month is a monthly line and doesn't bite. Put one yearly number on screen, e.g. '$250 a month is $3,000 a year', in beat 1 or the last beat. Keep $250 off the hook if that makes the hook two numbers. Move the felt cost into the visual instead."]
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["Beats 2 and 3 show the same quiz with the same three options, so the reveal repeats the question. Make beat 2 the question card (hold on the 3 options for a beat). Make beat 3 a growth or count visual: the balance still sitting at about $1,500 after 2 years of $100 payments, or a counter ticking up to 48 months. That's a fresh thing to see, not the same card again.", "Beat 3 text '==4 years==, $1,600 interest' puts two new numbers in one frame. The playbook says one new number per beat. Put only '==4 years==' on screen there. Let the $1,600 land in the versus card, where it's already shown as a note."]
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
-[autopilot] voice: 3 lines, 13.3s
-[autopilot] generate: 2027-01-03-0900-first-student-loan-bill-is-a-new-line-in-r1 (reel, editor 6, hook #22 score 84, grade 0.5, gate pass)
-[autopilot] keeper: replaced 2027-01-03-0900-first-student-loan-bill-is-a-new-line-in (editor 5.8 < 6.0) -> 2027-01-03-0900-first-student-loan-bill-is-a-new-line-in-r1
-[autopilot] keeper: {"at": "2026-12-28T00:04:13.891738-05:00", "fresh_ideas": 169, "filled_ig": 0, "filled_threads": 0, "replaced": [{"post": "2027-01-03-0900-first-student-loan-bill-is-a-new-line-in", "why": "editor 5.8 < 6.0", "new": "2027-01-03-0900-first-student-loan-bill-is-a-new-line-in-r1"}], "timely": null}
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.8s
