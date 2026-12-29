@@ -1,0 +1,172 @@
+{
+  "date": "2027-01-04",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Rent renewal bump as a pay cut",
+  "angle": "Example: a $75 a month rent bump is $900 a year, so plan the line before you sign. Show $900 as the one number and put the 'example' caveat on screen.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 22,
+  "hook": "Your rent renewal is a ==$900== pay cut.",
+  "style": "countup",
+  "source": "remix",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your rent renewal is a ==$900== pay cut.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==push back== on your rent renewal.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your rent bump is a ==pay cut==.",
+      "score": 71
+    },
+    {
+      "formula": 2,
+      "text": "Stop signing your lease ==without asking==.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If your lease is up soon, ==read this==.",
+      "score": 62
+    }
+  ],
+  "caption": "Your rent renewal is a pay cut you can plan for.\nExample: a $75 a month bump is $900 a year on the same paycheck. Asking costs you one email.\nSend this to the friend whose lease is up in March.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 8,
+    "numbers": 4,
+    "humanizer": 82,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the spoken line 'Worst case, it's still $75. Best case, $0.' is wrong. Worst case could be a higher bump, and 'sign as is' only costs $75 a month if they actually raise it. Write 'If they say no, you're where you started. If they say yes, you keep $900.' Also the versus card shows '$75' next to '$0', which mixes monthly and yearly. Use $900 vs $0 a year.",
+      "Number consistency: the brief says $900 is the one number, but beat 2 says '$75, twelve times', beat 3 says '$1,200' and beat 4 says '$75' and '$0'. That is four numbers across four beats. Drop the $1,200 email line or make it 'Can we keep rent the same?'. Keep $75 only in beat 2, and end on $900 so the last beat loops back to the hook.",
+      "Hook: 'Your rent renewal is a $900 pay cut' is the right pattern, and it matches our best watch time. But it hasn't been tested with 'Example' on screen at the same moment, so a viewer may take $900 as their own number. Put a small 'Example: $75/mo' tag under the count in beat 1 so it reads as a scene, not a claim. Don't change the hook text.",
+      "Talkability and CTA: 'Most of us just sign.' is the most relatable line, but it is buried on beat 3. Move it to the voice line in beat 2 to get a 'this is me' reaction. The send CTA, 'Send this to a friend whose lease is up', is generic. Name the person: 'the friend who says 'I'll just sign it''. Playbook says send CTAs at most every other post, so check that the last post wasn't a send. Otherwise switch to a save CTA.",
+      "Visual and pacing: the receipt beat is a stack of brackets and a 'same' total, which is hard to read sound-off. Show a paycheck bar next to a rent bar that grows by $75, with $900 as the end number. Also add a do-it-today action beat, such as 'Email before you sign', as the one on-screen instruction. Four beats is fine, but keep each text line to 7 words or fewer. 'Same paycheck, higher rent' is OK. 'Ask before you sign.' repeats beat 3."
+    ]
+  },
+  "scheduled_at": "2027-01-04T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 194",
+  "beats": [
+    {
+      "line": "Your rent renewal is a $900 pay cut.",
+      "text": "Your rent renewal is a ==$900== pay cut.",
+      "label": "renewal letter",
+      "visual": {
+        "type": "count",
+        "number": "$900",
+        "label": "Example: $75 a month bump"
+      },
+      "cta": false
+    },
+    {
+      "line": "$75, twelve times.",
+      "text": "Same paycheck, higher rent",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Rent bump (==example==)",
+        "items": [
+          [
+            "Rent bump",
+            "[-$75] a month"
+          ],
+          [
+            "Example year",
+            "[-$900]"
+          ]
+        ],
+        "total": [
+          "Your paycheck",
+          "same"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "You're allowed to ask. Email before you sign.",
+      "text": "Most of us just sign.",
+      "label": "your move",
+      "visual": {
+        "type": "flip",
+        "myth": "Just sign what they send",
+        "fact": "Email: Can we keep rent at $1,200?",
+        "flip_at": 1.5
+      },
+      "cta": false
+    },
+    {
+      "line": "Worst case, it's still $75. Best case, $0. Send this to a friend whose lease is up.",
+      "text": "Ask before you sign.",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "sign as is",
+          "value": "$75",
+          "note": "more every month"
+        },
+        "right": {
+          "label": "if they say yes",
+          "value": "$0",
+          "note": "Example: not every landlord says yes"
+        }
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your rent renewal is a ==$900== pay cut.",
+  "cover_sub": "before you sign",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.459
+  }
+}

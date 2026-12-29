@@ -82,3 +82,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.5s
+[autopilot] generate: 2027-01-04-1830-add-up-your-holiday-card-and-pay-later-t (reel, editor 6.7, hook #14 score 82, grade 1.2, gate FLAGGED 1)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Accuracy and logic: the last line, 'Plan the $900 now and it's not a pay cut', is false. Planning removes the surprise, not the cost. Write: 'Plan the $75 now and it's a line, not a shock.' Change the versus card to 'surprise' vs 'planned' (not 'pay cut' vs 'plan'), because that contrast is the true one.", "The reel takes no side. Add the permission and stance the playbook asks for, for example 'Renewals are negotiable. Ask before you sign.' Hook option 3 ('You're allowed to push back') is the bolder angle and would get more replies. Right now it's correct but bland."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: 'a $900 pay cut' is stated flat in the hook and caption, but the $75 bump is only an example. The caveat sits in the receipt title and the count label, yet the hook itself reads as a fact. Fix: keep the hook, and make the caveat a persistent on-screen tag in beat 1, e.g. 'Example: $75 a month bump'. In the caption, open with 'Example: a $75 bump is $900 a year', not the flat claim.", "Number stacking: beat 1 shows $75 twice ('[-$75] a month' and '[-$75] more'), plus $900 in the hook. Playbook says one new number per beat, max 2 per frame. Fix: drop the receipt total row or change it to 'x 12 months'. Beat 1 then carries only $900, and $75 is revealed once in beat 2."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the draft treats $75 a month as a $900 pay cut but never says it's an example until beat 1's small label. The hook 'Your rent renewal is a $900 pay cut' reads as a fact about the viewer. Put 'Example: $75 a month bump' on screen in beat 1 and keep $900 as the big number. Also, 'a pay cut you can see coming' in the caption is fine, but the line 'Your landlord expects you to ask' is an unbacked claim. Replace it with 'Asking costs you one email.'", "Number discipline: beat 2 shows $75, x12, $0 and $900 on one receipt, and the line says 'twelve times'. That is 4 numbers on a frame, above the playbook's max of 2. Cut the 'Months you pay it x 12' row and the 'Raise at work $0' row. Use two rows only: 'Rent bump $75/mo' and 'Example year -$900'. Say 'twelve times' in voice only."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.5s
