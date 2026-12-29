@@ -19,3 +19,22 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.8s
+[autopilot] generate: 2027-01-04-0745-card-minimum-payment-as-a-multi-year-pla (reel, editor 6.9, hook #20 score 79, grade 1.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-04 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 64/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-04 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 63/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Accuracy: the yearly number is inflated. $39 x 24 = $936 is correct arithmetic, but $96 of that is coffee she'd buy anyway. The brief's own figure is $840 (the fee, $35 x 24). Use $840 everywhere: beat 3 text 'Two fees a month = $840 a year', the count visual '$840', and the caption. Drop 'x 24 swipes'. Then the number can't be argued with.", "Too many numbers. The reel carries $4, $35, $39, 24 and $936, and beat 3 shows the math twice (text '$39 x 24 = $936' plus the visual label '$39 x 24 swipes'). The playbook says one new number per beat. Beat 3 should be one huge '$840' with the small label 'a year in fees, 2 a month'. Cut the '$39 x 24' line."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 4 rule is wrong. 'Balance over $40 before you tap' and 'Over $40? Buy the coffee. Under? Wait for payday' don't match the story. A $4 coffee only overdraws a balance under $4, so someone with $20 is fine. Change the text to '==Under $4?== Skip the tap'. Use checklist items 'Check balance before small buys', 'Over $4? You're fine', 'Under $4? Wait for payday'. That keeps $4 as the one number and ends on a clear do-it-today action.", "Beat 3 voice line 'Twice a month, that's eight hundred forty dollars a year' is ambiguous right after the $39 receipt. A viewer will do 2 x $39 x 12 = $936. The $840 is fees only (2 x $35 x 12). Say 'Two fees a month is eight hundred forty dollars a year.' Make the on-screen label '==$840== a year in fees only (2 x $35 x 12)'. Do the same in the caption, which currently says 'Twice a month' with no mention of fees only."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Beat 4 contradicts itself. The voice says 'Buy the coffee. Just check your balance first.' The screen says '==Under $4?== Skip the tap'. 'Tap' is also an abstract word the playbook says to drop. Make the screen text match the voice and take the reader's side: 'Buy the coffee. ==Check balance first.==' The permission-first stance is what people will reply to.", "The only do-it-today action is 'check your balance', which every reader already knows. The real fix is sitting in the caption: 'many banks let you opt out of overdraft.' Move it on screen as the last checklist item ('Turn off overdraft or set a low-balance alert') and end the voice on it. That gives one concrete action and loops back to the $39 hook."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 11.5s

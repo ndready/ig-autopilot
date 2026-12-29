@@ -1,0 +1,165 @@
+{
+  "date": "2027-01-04",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "A $4 coffee on a near-zero balance and the overdraft fee",
+  "angle": "Receipt with example items: coffee [-$4], example overdraft fee [-$35], total $39; two a month is $840 a year. Caveat on screen: fees vary by bank.",
+  "pillar": "spending_traps",
+  "score": 76,
+  "hook_formula": 21,
+  "hook": "...and that's how a ==$4== coffee cost $39.",
+  "style": "receipt",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 21,
+      "text": "...and that's how a ==$4== coffee cost $39.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a $4 coffee. Not the ==$35 fee==.",
+      "score": 76
+    },
+    {
+      "formula": 22,
+      "text": "Your $4 coffee isn't the problem. The ==$35 fee== is.",
+      "score": 74
+    },
+    {
+      "formula": 6,
+      "text": "Your $4 coffee can cost ==$39==.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a $4 coffee can ==cost $39==.",
+      "score": 68
+    }
+  ],
+  "caption": "You're allowed a $4 coffee. Not the $35 fee.\nExample: a $4 coffee on a near-zero balance plus a $35 overdraft fee is $39. Two fees a month is $840 a year. Fees vary by bank, and many banks let you opt out of overdraft.\nFollow for one money page a day.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.1,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 65,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 has no visual. '...and that's how a $4 coffee cost $39' lands before the viewer has seen the setup, so a sound-off viewer sees only text. Add a phone bank-app frame: balance '$3.10', then a '-$4 Coffee' charge. The receipt can then pay it off in beat 2.",
+      "The order is backwards. The scene ('Balance near zero. Coffee. Fee.') is in beat 2, after the payoff line in beat 1. Move the near-zero balance into beat 1's visual. Keep beat 2 as the receipt only, so its text becomes 'Coffee plus one fee'.",
+      "The $840 beat quietly changes the unit. $39 is coffee plus fee, but $840 is 2 fees x $35 x 12, with no coffee. Viewers who multiply $39 x 2 x 12 get $936 and distrust the post. Fix the on-screen label to '$840 a year in fees alone. Example: 2 fees a month.' and keep the caveat on screen.",
+      "The hook is fine but not the strongest line in the draft. '...and that's how' starts mid-story with no feeling. The caption line 'You're allowed a $4 coffee. Not the $35 fee.' gives permission and takes a side, which the playbook rewards. Either use it as the beat 1 text, or open the voice with 'Your $4 coffee can cost $39.' to match the best-performing 'Your [named thing]' pattern.",
+      "There's no reason to reply or send, and every beat has cta false. Replace the last checklist line or the caption's end with a 3-word comment prompt such as 'Is yours on? Yes, no, idk' to get replies. The caption's follow CTA is fine as the one CTA. If this is a save post, make the rule explicit: 'Before a small buy, check balance and overdraft setting.'"
+    ]
+  },
+  "scheduled_at": "2027-01-04T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 190",
+  "beats": [
+    {
+      "line": "And that's how a four dollar coffee cost thirty-nine.",
+      "text": "...and that's how a ==$4== coffee cost $39.",
+      "label": "the scene",
+      "cta": false
+    },
+    {
+      "line": "Add a thirty-five dollar fee, if overdraft's on.",
+      "text": "Balance near zero. Coffee. ==Fee.==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Coffee plus one ==fee==",
+        "items": [
+          [
+            "Coffee",
+            "[-$4]"
+          ],
+          [
+            "Example overdraft fee",
+            "[-$35]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$39]"
+        ],
+        "note": "Example: fees vary, only if you've opted in."
+      },
+      "cta": false
+    },
+    {
+      "line": "Two fees a month? Eight hundred forty a year.",
+      "text": "Two fees, ==$840== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$840",
+        "label": "a year. Example: ==2 fees== a month."
+      },
+      "cta": false
+    },
+    {
+      "line": "Buy the coffee. Then turn off overdraft, or set an alert.",
+      "text": "Buy the coffee. ==Overdraft off.==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Keep it a ==$4== coffee:",
+        "items": [
+          "Check your balance first",
+          "See if overdraft is on",
+          "Overdraft off, or set an alert"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your ==$4== coffee can cost $39",
+  "cover_sub": "the fee you didn't see",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.493
+  }
+}
