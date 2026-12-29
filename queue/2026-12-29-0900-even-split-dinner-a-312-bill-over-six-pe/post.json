@@ -187,7 +187,12 @@
   },
   "facebook": {
     "attempts": 1,
-    "status": "error",
-    "error": "upload: 500 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}"
+    "status": "published",
+    "error": "upload: 500 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"unknown error\\\"}}\"}}",
+    "published": {
+      "id": "2463052004466074",
+      "permalink": "https://www.facebook.com/reel/2463052004466074/",
+      "at": "2026-12-29T11:36:29.657803-05:00"
+    }
   }
 }
