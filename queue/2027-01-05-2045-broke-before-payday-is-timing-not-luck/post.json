@@ -1,0 +1,163 @@
+{
+  "date": "2027-01-05",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Broke before payday is timing, not luck",
+  "angle": "Flip beat: myth 'bad luck', fact 'bills land before pay'. Then a count of the gap days and one step: move one due date. Bolder outlier-style hook for the trial.",
+  "pillar": "paycheck_math",
+  "score": 74,
+  "hook_formula": 22,
+  "hook": "Broke before payday isn't just bad ==luck==.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Broke before payday isn't just bad ==luck==.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to be ==annoyed== your bills come first.",
+      "score": 64
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke before payday, ==watch this==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you bills don't ==wait== for payday.",
+      "score": 68
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who's broke by ==the 20th==.",
+      "score": 61
+    }
+  ],
+  "caption": "Broke before payday isn't just bad luck.\nIn this example, bills land the 1st and pay lands the 8th. That's 7 days with no pay. Move one due date to the 5th and it's 4 fewer broke days.\nSend this to the friend who's broke the week before payday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.2,
+    "hook_words": 7,
+    "numbers": 3,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 6,
+      "visual": 8
+    },
+    "notes": [
+      "Hook: 'isn't just bad luck' hedges, and the brief asked for a bolder outlier hook. Use the brief's 'Broke before payday isn't bad ==luck==.' or go sharper: 'Broke before payday isn't bad luck. It's your calendar.' Drop 'just'.",
+      "Accuracy and logic: the draft says 'broke before payday' (the end-of-cycle feeling), but the example shows rent due the 1st and pay on the 8th. A viewer will object that the 1st-of-month rent is paid from last month's pay. Say what is actually squeezed, e.g. 'Rent hits the 1st. Pay hits the 8th. That week runs on leftovers.' Then '7 days with no pay' reads as true instead of a stretch.",
+      "The caveat isn't on screen. The playbook says to show it, as in 'Example: $9 fee, 2 orders a week'. Add 'Example: rent due 1st, pay 8th' as a small label on beat 1. Right now the caveat is only in the caption, and sound-off viewers will read it as a universal fact.",
+      "Beat 4 carries too many numbers (5th, 4 fewer, plus 1st and 8th earlier), and the on-screen text 'closer to payday' never shows the payoff. Put the net on screen: '7 gap days -> 3'. Cut the voice line to 'Move one bill to the 5th. Seven broke days become three.' That also loops back to the hook. 'Same bills' adds nothing.",
+      "Stakes are thin and the checklist claim is shaky. Moving one date saves 4 days, but not a dollar amount, so 'so what?' lingers. Reword 'Most bills let you change the date' to 'Many bills let you pick the date', and add a stake like 'No overdraft fee, no card swipe that week'. Don't invent a number. Keep the send CTA, but name who and tie it to the pain: 'Send this to the friend who's always broke by the 3rd.'"
+    ]
+  },
+  "scheduled_at": "2027-01-05T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 200",
+  "beats": [
+    {
+      "line": "Broke before payday isn't just bad luck.",
+      "text": "Broke before payday isn't just bad ==luck==.",
+      "label": "the calendar",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Bills due",
+          "value": "1st",
+          "note": "rent lands first"
+        },
+        "right": {
+          "label": "Pay lands",
+          "value": "8th",
+          "note": "a week later"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "It's not you. It's the calendar.",
+      "text": "It's ==timing==",
+      "label": "the flip",
+      "visual": {
+        "type": "flip",
+        "myth": "Bad luck",
+        "fact": "Bills land before pay does",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "That's 7 days of bills with no pay.",
+      "text": "==7 days== with no pay",
+      "label": "the gap",
+      "visual": {
+        "type": "count",
+        "number": "7",
+        "label": "days with bills due and ==no pay=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Move one due date to the 5th. Same bills, 4 fewer broke days. Timing, not luck.",
+      "text": "Move one due date ==closer to payday==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Most bills let you ==change== the date",
+        "items": [
+          "Open the bill's app",
+          "Find 'due date'",
+          "Pick a day nearer pay"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Broke before payday isn't ==luck==",
+  "cover_sub": "it's the calendar",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.728
+  }
+}

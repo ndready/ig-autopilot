@@ -116,3 +116,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.5s
+[autopilot] generate: 2027-01-05-1830-owed-1-000-vs-saved-1-000 (reel, editor 6.5, hook #Named thing + one number (playbook) score 85, grade 1.3, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-05 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Beat 1 is text only. Hook: 'Broke before payday isn't bad ==luck==.' Give it something to see, such as a phone bank app with a $0 balance on the 6th and a 'Pay: the 8th' badge. Then the flip in beat 2 lands with a picture behind it, not just the hook words repeated.", "The brief promised a count of the gap days, and the draft doesn't have one. Beat 3 says 'Bills first, ==pay== later' while the visual shows '1st' vs '8th'. Change the beat text to '==7 days== with no pay', and show a 1-to-8 calendar strip with the 7 empty days shaded. That is the one number that matters, and it's what a stranger will feel."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.1 (best 6.1) -> rewrite: ["Accuracy: the $900 appears only inside the final bars visual, and beat 1 shows a $0 balance. Moving one $300 bill to the 9th doesn't put money in the account. It only shrinks what's due before pay. Say what the numbers mean. Add a line like 'Bills due before the 8th: $900' in beat 3, and have the last beat say 'Move one $300 bill past the 8th. $900 due before pay becomes $600.'", "Beat 4 voiceover: 'Now you cover $600' is vague. Cover it with what? Change it to 'Only $600 is due before pay.' That is the one number that matters, and it matches the bars ('Before $900' / 'After $600')."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 1 is text only. The hook has no visual, so the opener has nothing to look at in the first second. Add a bank-app screen showing a low balance on the 6th with 'Pay: the 8th' circled. Or open on a calendar with the bill dates landing before a payday marker.", "The brief promised 'a count of the gap days' and the draft drops it. Change beat 3 to 'Pay's the 8th. Rent hits the 1st.' and have the count visual tick up the gap days. It would make the timing flip feel real, and you only need one number ($900 or the days), not both."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 11.7s
