@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "time": "12:13",
+  "scheduled_at": "2027-01-05T12:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "buy now, pay later never felt like debt because it never felt like a bill.\n\nthree of them is twelve small bills in a trench coat.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 54,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 8.1,
+    "pass": false,
+    "notes": [
+      "Strong opener. 'never felt like a bill' names the exact feeling. Keep it.",
+      "'four small bills in a trench coat' is fresh and dry. Keep it, and make the stakes land with one scaled-up number.",
+      "Stakes are light with no number. Three pay-in-4 orders is twelve small bills. That's one clear number and it's accurate."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-05-1213-buy-now-pay-later-never.jpg",
+  "card": "BNPL is ==four small bills== in a trench coat"
+}

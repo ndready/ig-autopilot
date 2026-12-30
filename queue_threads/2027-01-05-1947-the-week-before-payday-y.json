@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "time": "19:47",
+  "scheduled_at": "2027-01-05T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "the week before payday you're either calm or opening your bank app twice a day.\n\nwhich one?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'calm or counting' is neat but abstract. Name the behaviour: checking your balance twice a day.",
+      "'be honest' is the soft filler our playbook says to avoid. End on '3 words' instead.",
+      "This is relatable, since payday week is a real pain, but it's a generic either/or. Make it specific."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-05-1947-the-week-before-payday-y.jpg",
+  "card": "The week before payday: ==calm== or counting?"
+}

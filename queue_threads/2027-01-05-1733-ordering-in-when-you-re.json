@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "time": "17:33",
+  "scheduled_at": "2027-01-05T17:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "ordering in when you're tired is allowed.\n\njust know the price: delivery fees can run $936 a year (example: two orders a week).",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The math is right: $9 x 2 x 52 = $936. But two dollar amounts plus 'twice a week' is a chain, and our playbook says to stop stacking $9 and $936.",
+      "'(example)' sits in the middle of the sentence and reads like a footnote. Move the caveat to the end.",
+      "The permission line is good. Keep 'ordering in when you're tired is allowed' as line 1."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-05-1733-ordering-in-when-you-re.jpg",
+  "card": "[-$9] fee x 2 a week = ==[-$936]== a year"
+}

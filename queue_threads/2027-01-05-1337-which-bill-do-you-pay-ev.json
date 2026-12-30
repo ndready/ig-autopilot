@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-05",
+  "time": "13:37",
+  "scheduled_at": "2027-01-05T13:37:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "which bill do you pay every month and quietly resent?\n\nname it.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 64,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5,
+    "pass": false,
+    "notes": [
+      "Our own data says hooks built on one abstract word ('tap', 'be honest') held about 0.4-0.5s. Drop 'a single tap'.",
+      "'___' and 'no overthinking' read like a form. Ask a real question about a named scene.",
+      "'the one bill you'd cancel' is generic. 'pay every month and quietly resent' names a feeling people have."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

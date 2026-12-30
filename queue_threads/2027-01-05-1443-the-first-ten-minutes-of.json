@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "time": "14:43",
+  "scheduled_at": "2027-01-05T14:43:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "the first ten minutes of payday are the only time the money is still yours.\n\nafter that, the card statement and the group chat dinner have plans.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 54,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Strong dry voice. 'after that, it has plans' is the best line.",
+      "'it has plans' is abstract. Name who has plans: the card statement, the group chat dinner.",
+      "'the only time the money is still yours' is slightly absolute. It's fine as a take, but don't turn it into a rule."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-05-1443-the-first-ten-minutes-of.jpg",
+  "card": "The first ==ten minutes== of payday are yours"
+}

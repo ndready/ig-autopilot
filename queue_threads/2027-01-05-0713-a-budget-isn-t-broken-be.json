@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "time": "07:13",
+  "scheduled_at": "2027-01-05T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a budget isn't broken because you skipped a day.\n\nit's broken when it needs you to be perfect. a $25 transfer doesn't care about your tuesday.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 66,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Good belief-flip opener. Keep it.",
+      "Line 2 stays abstract: 'needs you to be perfect'. Name the thing that doesn't need perfect, like an automatic $25 transfer, so there's something to do.",
+      "No concrete noun or number anywhere. Add one scene (a Tuesday, payday) and at most one number."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-05-0713-a-budget-isn-t-broken-be.jpg",
+  "card": "A budget that needs ==perfect== isn't a budget"
+}

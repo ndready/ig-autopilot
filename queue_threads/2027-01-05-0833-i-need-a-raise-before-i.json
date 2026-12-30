@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-05",
+  "time": "08:33",
+  "scheduled_at": "2027-01-05T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "'i need a raise before i can save' feels true every month.\n\nit isn't. $50 a week is your first $1,000 in 20 weeks.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "The math is right: $50 x 20 = $1,000. Keep that.",
+      "Three numbers ($1,000, $50, 20 weeks) is more than line 1 needs. Make line 1 the feeling and let the number come second.",
+      "Take the reader's side first. 'i need a raise first' is a real excuse. Say why it feels true before you answer it."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-05-0833-i-need-a-raise-before-i.jpg",
+  "card": "No raise needed: ==$50== a week, $1,000 in 20 weeks"
+}

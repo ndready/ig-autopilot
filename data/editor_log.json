@@ -1,141 +1,5 @@
 [
   {
-    "kind": "threads",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "It opens with a rule claim, which the playbook says to stop. Open with a feeling or a scene.",
-      "'around $16' depends on an APR you never state, so it reads as shaky.",
-      "$16 a month is too small to feel. Use the yearly figure, about $200 per $1,000.",
-      "Say it dry and human: card interest is rent on dinners you already ate."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "The poll is lopsided. Nobody picks 'One big week' publicly, so there's no debate.",
-      "'which are you counting on?' is a slightly clumsy question. Use 'be honest, which are you waiting on?'",
-      "Make the options concrete and a bit funny: 'Boring $25 weeks' vs 'Waiting for a windfall'.",
-      "Keep one number only: the $1,000."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Strong belief flip, but 'the car breaks' has no price. Add '$600'.",
-      "Make the scene a day: 'the Tuesday the car needs $600'.",
-      "It ends without a stance. The number does that job once it's added."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7,
-    "pass": false,
-    "notes": [
-      "Open with the quote and drop the 'the group chat just said' setup. It's slightly hypothetical.",
-      "Add one price so the unfairness is visible: '$14 salad'.",
-      "Give the other side a named item: 'they had three cocktails'.",
-      "'speak up or pay up?' is a good 2-option closer. Keep it."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "'3.7% year' is a specific inflation figure that could be wrong or dated. Don't state stats you can't back up.",
-      "Two percentages force the reader to do math to get the point.",
-      "The myth/math template repeats post 2. Change the opener.",
-      "Lead with the feeling: a raise smaller than inflation is a pay cut with a nicer email.",
-      "End with a 3-word question so people answer."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Good nuance, but 'the trouble' is vague. Say what it costs.",
-      "Add one number: a few plans of $50 each is $150 every two weeks.",
-      "'a tab nobody keeps open' is a nice line. Keep it.",
-      "Pay-in-4 creep is a named pain for this audience, so make the ending land harder."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.9,
-    "pass": false,
-    "notes": [
-      "Best hook of the set: a named scene plus permission, with no math.",
-      "The bridge line is vague ('the gentle way back in'). Say what the carousel gives them: one number, no spreadsheet.",
-      "Use 'balance' instead of 'number', which is clearer.",
-      "Tie the bridge to the account promise."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.7,
-    "pass": false,
-    "notes": [
-      "The math is right ($15 x 52 = $780), but two numbers in two lines reads like a worked example. Keep only $780.",
-      "The 'small habit costs a lot per year' framing is common. The dry opener is what makes it fresh.",
-      "End with a stance or a permission line so people argue back.",
-      "Name the stuff: 'the while-i'm-here candy and phone cables'."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 4.8,
-    "pass": false,
-    "notes": [
-      "'the year's almost over' is a flat, generic opener. Use a feeling.",
-      "'(money edition)' reads like an AI-style template.",
-      "The fill-in-the-blank shape repeats post 1. Change the structure.",
-      "Tie it to a dated moment: december you vs january you.",
-      "Ask for one promise they'll actually keep."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 5.5,
-    "pass": false,
-    "notes": [
-      "Usefulness: the reel never says what goes on the one page, so there's nothing to do today. The caption's 'Save this for payday' is the only action. Add a last-beat action like 'Write rent, bills, and one $25 transfer on one page.' Put it on screen too, since the beats have cta:false.",
-      "Accuracy: 'Once' (beat 3) clashes with 'once, on payday' (beats 3 and 4). Paid monthly, that's 5 minutes a month, not once ever. Write 'every payday, 5 minutes' or 'once a month'. The math 15 x 30 = 450 min = 7.5 hrs is right.",
-      "Accuracy: 'The one you quit took fifteen minutes a day' states an invented fact about the viewer's app. 'Five minutes fixes payday week. Not the app.' also overclaims. Rewrite beat 2 as 'Say an app takes 15 minutes a day' (illustrative, on screen). Soften the last beat to 'Five minutes helps more than fancier.' The caption's 'just an example' tag covers only the page, so extend it to the app time.",
-      "Stakes: 7.5 hours a month is easy to shrug off. Use one bigger number, '90 hours a year', in the flip's fact line: 'That's ==90 hours== a year.' Then versus it with '1 hour a year' on the one-page side. Keep to 2 numbers per frame.",
-      "Visual: beat 1 has visual:null, so it's a text-only opener, and the playbook says every beat needs something to see. Show a versus of a glossy app icon with 'payday week' next to a blank page, or a calendar with the payday week circled. Beat 2's on-screen text, '15 minutes a day adds up', is vague, so use '15 min x 30 days'."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Beat 1 opens 'You didn't quit the app because you're lazy.' That is the 'you're not bad with money' pattern the playbook says to stop, and it isn't the brief's hook. Open with the brief hook, 'A fancier budgeting app won't fix ==payday week==.' It is a clear contradiction and names a scene the reader owns. Keep the 'not lazy' line for the caption.",
-      "The beat 2 on-screen text '15 min x 30 days' doesn't produce 90 hours. It is 450 minutes, or 7.5 hours a month. Change it to '15 min x 365 days = ~90 hrs' or '7.5 hrs a month'. Then the flip card ('Say 15 min a day. That's 90 hours a year.') matches the line above it.",
-      "The voiceover line 'Say an app eats fifteen minutes a day.' uses the banned 'Say...' setup. Write 'Budgeting apps want fifteen minutes a day. That's ninety hours a year.' Also drop 'Say' from the flip card fact and the caption.",
-      "Cut the '(both just examples)' disclaimer from the caption, since the playbook says to stop stuck-on disclaimers. State the example in plain words: 'If an app takes 15 minutes a day...'. Also say 'paid monthly' somewhere, because '5 minutes a payday = 1 hour a year' only works with 12 paydays.",
-      "Beat 3 repeats the numbers of beats 1 and 2, with '90 hours vs 1 hour' beside the 5-minute and 90-hour figures. The last beat's text, 'Rent, bills, $25 transfer', is a list, not the rule to remember. Make beat 4 text 'One page. Five minutes. Payday.' and give it a dry loop-back like 'The app can stay fancy. Payday week won't.' Make the checklist title clearer too: 'Your payday page'. The caption's 'Send this to the friend on their 4th budgeting app' is a good named-friend CTA, so keep it."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "Beats 2 and 3 each carry 3 numbers (15, 365, 90 on one; 5, 12, 1 on the other). The playbook caps frames at 2. Cut the on-screen text to 'Apps: 90 hrs a year' and 'One page: 1 hr'. Keep the multiplication in the voice line, or drop it. The flip fact line '15 min x 365 days is 90 hours' should become just '90 hours a year'.",
-      "The close, 'The app can stay fancy. Payday week won't.', is ambiguous. It reads as if payday week won't stay fancy. Replace it with a dry loop-back to the hook plus a do-it-today action, e.g. 'Fancy app, same broke payday week. Open a note and list rent, bills, and one transfer.' Right now there's no clear action the viewer can take today.",
-      "'Apps want fifteen minutes a day' is stated as fact, but it's an invented figure and the reel never says it's an example. Rewrite it as 'Say an app takes fifteen minutes a day' (avoid the banned 'Say you...' setup by using 'Picture 15 minutes a day'), or label the on-screen versus as 'example'. The caption hedges with 'If', but the voiceover doesn't.",
-      "The comparison is not fair. 15 minutes of daily app use is set against one page used only on payday, so 90 hrs vs 1 hr overstates the gap and the claim that this 'fixes payday week' is unproven. Soften the claim to 'less to quit on', or show what the 5 minutes actually produces (a transfer set up before the money is spent). The reader needs to see why one page works, not only that it's shorter.",
-      "The hook highlights the abstract phrase 'payday week'. The playbook says to stop hooks built on one highlighted abstract word. Add a named scene or thing they own, e.g. 'Your 4th budgeting app won't fix the week before payday.' That also matches the send CTA about the 4th app. Beat 1 also has no visual beyond text, so give it something to see, such as app icons crossed off or a calendar with payday circled."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 5.9,
     "pass": false,
@@ -3454,6 +3318,142 @@
       "The caveat isn't on screen. The playbook says to show it, as in 'Example: $9 fee, 2 orders a week'. Add 'Example: rent due 1st, pay 8th' as a small label on beat 1. Right now the caveat is only in the caption, and sound-off viewers will read it as a universal fact.",
       "Beat 4 carries too many numbers (5th, 4 fewer, plus 1st and 8th earlier), and the on-screen text 'closer to payday' never shows the payoff. Put the net on screen: '7 gap days -> 3'. Cut the voice line to 'Move one bill to the 5th. Seven broke days become three.' That also loops back to the hook. 'Same bills' adds nothing.",
       "Stakes are thin and the checklist claim is shaky. Moving one date saves 4 days, but not a dollar amount, so 'so what?' lingers. Reword 'Most bills let you change the date' to 'Many bills let you pick the date', and add a stake like 'No overdraft fee, no card swipe that week'. Don't invent a number. Keep the send CTA, but name who and tie it to the pain: 'Send this to the friend who's always broke by the 3rd.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "Good belief-flip opener. Keep it.",
+      "Line 2 stays abstract: 'needs you to be perfect'. Name the thing that doesn't need perfect, like an automatic $25 transfer, so there's something to do.",
+      "No concrete noun or number anywhere. Add one scene (a Tuesday, payday) and at most one number.",
+      "The post is correct but a little safe. A bolder end line gives people something to push back on."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The fill-in-the-blank opener is a bit worksheet-like. Make line 1 a statement with a feeling, e.g. 'your next paycheck is already spoken for.'",
+      "'something you'd rather not say' is the best part because it invites a confession. Keep it.",
+      "No stakes, and that's fine for a question post, but one concrete noun (the card statement) would help.",
+      "The three options can be answered in 3 words, which is good. Don't add more."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.5,
+    "pass": false,
+    "notes": [
+      "The math is right: $50 x 20 = $1,000. Keep that.",
+      "Three numbers ($1,000, $50, 20 weeks) is more than line 1 needs. Make line 1 the feeling and let the number come second.",
+      "Take the reader's side first. 'i need a raise first' is a real excuse. Say why it feels true before you answer it.",
+      "'no raise.' is a bit curt. 'you don't need one' lands calmer, in the older-sibling voice.",
+      "The stance is bold but a little preachy. Add 'start smaller if $50 hurts' so you don't shame anyone who's broke before payday."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Line 1 packs a rule and a contrast into one sentence. Split it so the thumb gets it in one second.",
+      "'it's a trap for three things you wanted' is absolute. Say 'risky' to avoid sounding like loan advice, and keep the 'wanted vs needed' split.",
+      "The feeling is missing. Open on how pay-in-4 doesn't feel like debt, which is the real pain.",
+      "'which camp are you in?' is good, and the poll options are short and take sides."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'a week or two' is vague. Say 'about two weeks' or pick a date.",
+      "'the one line that makes a budget last' hides the payoff and gives no reason to tap. Name it as 'the one rule that outlasts the mood'.",
+      "Line 1 is true and relatable. Add a mild stance, like 'then you quit', to give people something to agree with.",
+      "Bridge posts should name what the carousel gives (a rule, a number). Add one."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 8.1,
+    "pass": false,
+    "notes": [
+      "Strong opener. 'never felt like a bill' names the exact feeling. Keep it.",
+      "'four small bills in a trench coat' is fresh and dry. Keep it, and make the stakes land with one scaled-up number.",
+      "Stakes are light with no number. Three pay-in-4 orders is twelve small bills. That's one clear number and it's accurate.",
+      "No habit to act on, but Threads doesn't need one. The stance is enough."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5,
+    "pass": false,
+    "notes": [
+      "Our own data says hooks built on one abstract word ('tap', 'be honest') held about 0.4-0.5s. Drop 'a single tap'.",
+      "'___' and 'no overthinking' read like a form. Ask a real question about a named scene.",
+      "'the one bill you'd cancel' is generic. 'pay every month and quietly resent' names a feeling people have.",
+      "End so it can be answered in 3 words, like 'name it.'",
+      "No stance. Add one concrete example of what people resent (a gym, a streaming app) if you want replies."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "Strong dry voice. 'after that, it has plans' is the best line.",
+      "'it has plans' is abstract. Name who has plans: the card statement, the group chat dinner.",
+      "'the only time the money is still yours' is slightly absolute. It's fine as a take, but don't turn it into a rule.",
+      "One number is already there (ten minutes). Don't add a dollar figure."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "'a lot of' is a vague word. Cut it.",
+      "Our reel data shows 'you're not bad with money' openers flopped. Lead with the tired scene instead.",
+      "'i'm bad with money' in quotes is relatable, but it needs a bolder line, like 'it's usually just i'm tired'.",
+      "Line 2 repeats the point. Replace it with a stance: 'fix the week, then the budget.'",
+      "Soft empathy alone is bland. The stance ('fix the week') is what makes it arguable."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The math is right: $9 x 2 x 52 = $936. But two dollar amounts plus 'twice a week' is a chain, and our playbook says to stop stacking $9 and $936.",
+      "'(example)' sits in the middle of the sentence and reads like a footnote. Move the caveat to the end.",
+      "The permission line is good. Keep 'ordering in when you're tired is allowed' as line 1.",
+      "Show just one number, $936, and put the caveat 'example: two orders a week' after it.",
+      "'just know the price' is a good stance. Keep it."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'calm or counting' is neat but abstract. Name the behaviour: checking your balance twice a day.",
+      "'be honest' is the soft filler our playbook says to avoid. End on '3 words' instead.",
+      "This is relatable, since payday week is a real pain, but it's a generic either/or. Make it specific.",
+      "Add the concrete noun (the bank app) so it passes the one-second test."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "'rent has no idea it's a new year' is a good, dry belief-flip. Keep it.",
+      "'the vibe' is a bit vague. Name the other thing that doesn't care about the new year: the card statement.",
+      "It has a stance, which is good, but it ends on an instruction. Threads should end on a stance, so make it a claim, not an order.",
+      "No number. One dollar figure ($1,200 rent) would add stakes, but only if it doesn't dull the joke."
     ]
   }
 ]

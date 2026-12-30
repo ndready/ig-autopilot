@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-05",
+  "time": "09:37",
+  "scheduled_at": "2027-01-05T09:37:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "pay-in-4 doesn't feel like debt. that's the whole problem.\n\nfine for one thing you need. risky for three you wanted. which camp?",
+  "topic_tag": "Debt",
+  "poll": [
+    "Fine, if it's one",
+    "Trap, every time"
+  ],
+  "humanizer": {
+    "score": 68,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Line 1 packs a rule and a contrast into one sentence. Split it so the thumb gets it in one second.",
+      "'it's a trap for three things you wanted' is absolute. Say 'risky' to avoid sounding like loan advice, and keep the 'wanted vs needed' split.",
+      "The feeling is missing. Open on how pay-in-4 doesn't feel like debt, which is the real pain."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-05-0937-pay-in-4-doesn-t-feel-li.jpg",
+  "card": "Pay-in-4: ==fine== for one, a trap for three"
+}

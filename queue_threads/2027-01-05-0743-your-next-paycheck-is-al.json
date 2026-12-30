@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-05",
+  "time": "07:43",
+  "scheduled_at": "2027-01-05T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "your next paycheck is already spoken for.\n\nrent, the card statement, or something you'd rather not say?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The fill-in-the-blank opener is a bit worksheet-like. Make line 1 a statement with a feeling, e.g. 'your next paycheck is already spoken for.'",
+      "'something you'd rather not say' is the best part because it invites a confession. Keep it.",
+      "No stakes, and that's fine for a question post, but one concrete noun (the card statement) would help."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
