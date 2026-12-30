@@ -1,0 +1,194 @@
+{
+  "date": "2027-01-05",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "First $1,000 is 20 weeks at $50 a week, even in a doom-spend month",
+  "angle": "Guess the number: 10 weeks, 20 weeks or 20 months. Reveal 20 weeks, about $7 a day. Trial with a feeling-first hook and a quiz.",
+  "pillar": "first_1000",
+  "score": 74,
+  "hook_formula": 10,
+  "hook": "Doom spent your paycheck? $1,000 is still ==20 weeks== off.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 10,
+      "text": "Doom spent your paycheck? $1,000 is still ==20 weeks== off.",
+      "score": 78
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to restart after a ==doom== month.",
+      "score": 72
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "One bad month doesn't kill your ==savings plan==.",
+      "score": 69
+    },
+    {
+      "formula": "12 The Objection",
+      "text": "\"I blew this month.\" Your plan is ==still on==.",
+      "score": 66
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone who ==doom spent== their paycheck.",
+      "score": 64
+    }
+  ],
+  "caption": "Doom spent your paycheck? $1,000 is still 20 weeks off.\nAt $50 a week, that's about $7 a day. Example: $50 a week, no skipped weeks. One bad month delays it, it doesn't reset it.\nSend this to the friend who says January's a write-off.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.2,
+    "hook_words": 10,
+    "numbers": 3,
+    "humanizer": 81,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 6,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The hook gives away the quiz answer. 'Doom spent your paycheck? $1,000 is still ==20 weeks== off.' already says 20 weeks, so beat 2 ('Guess the wait') has no suspense. Hide the number in the hook: 'Doom spent your paycheck? Your first $1,000 isn't gone.' Then reveal 20 weeks in beat 3. 'Doom spent' is also slang that some people won't get in one second. Consider 'Blew your whole paycheck? Your first $1,000 is still on.'",
+      "The quiz is too easy. '10 weeks / 20 weeks / 20 months' has an obviously silly third option, and the word 'twenty' has already been said. Use options people might believe, such as '10 weeks / 20 weeks / 1 year'. Better, make the question about the feeling: 'How long to your first $1,000 at $50 a week?'",
+      "The promise contradicts itself. The topic is 'even in a doom-spend month', but the caveat says 'no skipped weeks' and the receipt shows a $0 balance 12 days after payday. Change the on-screen caveat to 'Example: $50 a week. Skip 4 weeks, add 4.' That backs up 'delays it, doesn't reset it'. It also makes the 'Friday' transfer realistic: say 'Set a $50 transfer for payday'.",
+      "The receipt gives the viewer nothing concrete to see. 'Delivery: gone', 'Drinks: gone', 'Doom scroll buys: gone' has no dollar amounts. Name real items with amounts (Delivery $64, Drinks $82, Cart impulse buys $71) and end on Balance $0. Keep it to 1-2 numbers on screen, with the $0 as the one that matters.",
+      "The numbers are repeated: '20 weeks' appears in beats 1 and 3 and '$50' in beats 2 and 4, plus $7 and $1,000. The playbook says to keep one new number per beat. Make beat 3 carry '$7 a day' as the star, since it's the new idea, and keep '20 weeks' as a small label on the growth chart. The stakes are modest too. Consider adding 'skip a month, you're only 4 weeks behind' as the real payoff.",
+      "Set cta to true on the last beat, because the send line only appears in the caption. 'Send this to the friend who says January's a write-off' is good and names who. Check that the last two posts didn't use a send CTA, so you don't repeat it two posts in a row."
+    ]
+  },
+  "scheduled_at": "2027-01-05T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 196",
+  "beats": [
+    {
+      "line": "Doom spent your paycheck? $1,000 is still twenty weeks off.",
+      "text": "Doom spent your paycheck? $1,000 is still ==20 weeks== off.",
+      "label": "doom month",
+      "visual": {
+        "type": "receipt",
+        "title": "Bank app, ==payday== +12 days",
+        "items": [
+          [
+            "Delivery",
+            "gone"
+          ],
+          [
+            "Drinks",
+            "gone"
+          ],
+          [
+            "Doom scroll buys",
+            "gone"
+          ]
+        ],
+        "total": [
+          "Balance",
+          "$0"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "At $50 a week, ten weeks, twenty weeks, or twenty months?",
+      "text": "Guess the ==wait==",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "$1,000 at ==$50== a week takes...?",
+        "options": [
+          "10 weeks",
+          "20 weeks",
+          "20 months"
+        ],
+        "answer": "20 weeks"
+      },
+      "cta": false
+    },
+    {
+      "line": "Twenty weeks. That's about $7 a day.",
+      "text": "==20 weeks==",
+      "label": "the twist",
+      "visual": {
+        "type": "growth",
+        "title": "$7 a day = your first ==$1,000==",
+        "items": [
+          [
+            "wk 0",
+            "$0"
+          ],
+          [
+            "wk 5",
+            "$250"
+          ],
+          [
+            "wk 10",
+            "$500"
+          ],
+          [
+            "wk 15",
+            "$750"
+          ],
+          [
+            "wk 20",
+            "$1,000"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One bad month doesn't reset your twenty weeks.",
+      "text": "Set a ==$50== Friday transfer",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$50",
+        "label": "every Friday. Example: $50 a week, no skipped weeks"
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Doom spent your paycheck?",
+  "cover_sub": "guess the number",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.008
+  }
+}

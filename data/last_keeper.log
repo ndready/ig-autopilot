@@ -59,3 +59,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 13.6s
+[autopilot] generate: 2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d (reel, editor 6.4, hook #12 score 84, grade 2.9, gate FLAGGED 1)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Hook: the brief's hook was 'Doom spent your paycheck? $1,000 is still ==20 weeks== off.' The draft swapped it for '$1,000 is still ==close==.' 'Close' is vague and gives the viewer nothing to react to or guess. Fix: 'Doom spent your paycheck? $1,000 is still 20 weeks away.' That keeps the feeling first and one number second. Or hold the number back for the quiz: 'Doom spent your paycheck? Your first $1,000 isn't gone.' Either way, don't call the wait 'close' and then ask people to guess how long it is.", "Beat 1 gives away the answer to the quiz. If the hook says 'close', the 'guess the number' beat has no tension, and '20 months' is an obvious wrong option. Make the hook the felt scene only. Then use the quiz as the turn. Also change the options to ones that tempt people. '10 weeks' (too fast) and '20 months' (too slow) bracket the answer too neatly. Try '10 weeks / 20 weeks / 1 year', so the reveal lands as 'oh, that's shorter than I thought'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 6) -> rewrite: ["Accuracy: the hook says 'Your $1,000 isn't gone', but the viewer never had $1,000 saved, so it reads as a false premise. Use the brief's framing: 'Doom spent your paycheck? $1,000 is still 20 weeks off.' It is true, it names the feeling, and it sets up the quiz.", "Accuracy and clarity: the closing beat says 'Set $50 for payday', but the math is $50 a week and this audience is paid monthly. A $50 transfer on payday is $50 a month, which is 20 months, not 20 weeks. Write 'Set $200 for payday' (4 weeks x $50), or 'Set a $50 Friday transfer'. Keep one unit throughout."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["The hook gives away the quiz answer. 'Doom spent your paycheck? $1,000 is still ==20 weeks== off.' already says 20 weeks, so beat 2 ('Guess the wait') has no suspense. Hide the number in the hook: 'Doom spent your paycheck? Your first $1,000 isn't gone.' Then reveal 20 weeks in beat 3. 'Doom spent' is also slang that some people won't get in one second. Consider 'Blew your whole paycheck? Your first $1,000 is still on.'", "The quiz is too easy. '10 weeks / 20 weeks / 20 months' has an obviously silly third option, and the word 'twenty' has already been said. Use options people might believe, such as '10 weeks / 20 weeks / 1 year'. Better, make the question about the feeling: 'How long to your first $1,000 at $50 a week?'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 13.0s
