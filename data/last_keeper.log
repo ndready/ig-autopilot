@@ -20,3 +20,21 @@
 [autopilot] llm[reel] ok
 [0;93m2026-12-30 05:10:00.750921674 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 12.3s
+[autopilot] generate: 2027-01-04-0900-a-4-coffee-on-a-near-zero-balance-and-th-r1 (reel, editor 6.7, hook #21 score 88, grade 1.8, gate FLAGGED 1)
+[autopilot] keeper: replaced 2027-01-04-0900-a-4-coffee-on-a-near-zero-balance-and-th (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2027-01-04-0900-a-4-coffee-on-a-near-zero-balance-and-th-r1
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-04 gate failed (2): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.', 'Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Hook 'The holiday total you're not saying out loud.' names the feeling and reads in one second. But beat 1 only repeats the hook text with no visual. Add a phone or card-statement frame showing a blank '$___' so the viewer sees the hidden number straight away. The cover currently has nothing to look at.", "Beat 3 receipt: the 'Dread about it, $0, cut' line is cute but it's a second joke on a frame that already has three numbers ($410, $230, $640). Keep the receipt to the two real lines plus the total. Drop the dread line, or swap it for the caveat 'Example: your numbers will differ' on screen. Playbook: max 2 numbers per frame."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: the caption says 'Not knowing costs more than knowing.' That is an unbacked claim and the reel never shows it. Replace it with something the post can back up, e.g. 'Spent it? Fine. The total is just a number, and a number you can plan around.' Also the brief's DOSS survey stat (14% hid holiday debt) is never used on screen or in the caption. Either add it as a small label on beat 1 ('1 in 7 hid it') or drop it from the brief. Don't cite a stat you can't verify.", "Beat 3 has two bracketed values, '[-$780]' and '[-$370]'. Check that the receipt renderer doesn't print the square brackets literally. If it does, use '-$780' and '-$370'. The beat also stacks three numbers ($780, $370, $1,150), and the playbook says max 2 per frame. Keep the $1,150 total as the one number that matters and shrink the two line items to small labels. Or simplify the example to '$1,150 total' with the two parts in the caption only."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6.5) -> rewrite: ["Accuracy: beat 3 labels $1,150 as 'example total, due in January', but the caption says only the pay-later part lands with January rent. The $780 card balance isn't due in January. Change the label to 'example total' and say 'pay-later payments often start in January'. Drop the flat 'lands with January rent', which may not match the reader's plan terms.", "Hook: 'Not the spending. The total you haven't said out loud.' never says what total. The brief's 'holiday' is gone, and the first beat label is only 'january'. A stranger gets the feeling but not the scene. Try 'The holiday total you haven't said out loud.' or 'Your holiday total is still unsaid.' That also removes the abstract 'Not the spending' setup, which makes the reader decode a contrast."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] voice: 4 lines, 16.4s

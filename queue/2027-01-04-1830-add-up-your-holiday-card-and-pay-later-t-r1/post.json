@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-04",
+  "time": "18:30",
+  "format": "reel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "checklist",
+  "hook_formula": 14,
+  "topic": "Add up your holiday card and pay-later totals in 5 minutes",
+  "angle": "Feeling first: the total you haven't said out loud. One number: your real total, shown as $___. Context: a Dec 8 DOSS survey found 14% hid holiday debt from a partner or family. (rewrite: previous version was weak: gate: Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.)",
+  "hook": "The holiday total you ==never== said out loud.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "The holiday total you ==never== said out loud.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==look== at your holiday total.",
+      "score": 74
+    },
+    {
+      "formula": 3,
+      "text": "==Nobody== tells you January starts with a number.",
+      "score": 69
+    },
+    {
+      "formula": 10,
+      "text": "If you're dodging your card statement, ==read this==.",
+      "score": 67
+    },
+    {
+      "formula": 2,
+      "text": "Stop ==guessing== what the holidays cost you.",
+      "score": 64
+    }
+  ],
+  "caption": "The holiday total you never said out loud.\nNot knowing costs more than knowing. Example: $780 on the card plus $370 pay later is $1,150. Add yours up tonight.\nWhat's your number?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.9,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 71,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 4,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: the caption says 'Not knowing costs more than knowing.' That is an unbacked claim and the reel never shows it. Replace it with something the post can back up, e.g. 'Spent it? Fine. The total is just a number, and a number you can plan around.' Also the brief's DOSS survey stat (14% hid holiday debt) is never used on screen or in the caption. Either add it as a small label on beat 1 ('1 in 7 hid it') or drop it from the brief. Don't cite a stat you can't verify.",
+      "Beat 3 has two bracketed values, '[-$780]' and '[-$370]'. Check that the receipt renderer doesn't print the square brackets literally. If it does, use '-$780' and '-$370'. The beat also stacks three numbers ($780, $370, $1,150), and the playbook says max 2 per frame. Keep the $1,150 total as the one number that matters and shrink the two line items to small labels. Or simplify the example to '$1,150 total' with the two parts in the caption only.",
+      "Beat 2 text 'Three lines. Five minutes.' is a count that doesn't match. The checklist has 3 items, but the third, 'Add them up', is the sum and not a line to look up. Say 'Two places to check. One total.' and make the checklist items 'Open card statement', 'Open pay-later apps', 'Add the two'. Items are then actions, not categories.",
+      "Talkability and shareability are weak. There's no side taken and nobody to send it to. The final beat 'Spent it? Fine. Know the total.' is permission, which is good, but it's soft. Make it bolder: 'The total isn't the scary part. Not looking is.' For a send CTA, use the caption line 'Send this to the friend who says \"I'll look in February.\"' The playbook says to alternate send and save, and the last post's CTA type isn't visible here. Otherwise end on the stance and keep 'What's your number?' for replies. Pick one CTA, not both.",
+      "Hook is good in feeling ('never said out loud'), but 'never' is an absolute and it slightly assumes shame. The brief's own hook ('haven't said out loud') is gentler and more accurate. Also the beat 4 voiceover has four sentences and repeats 'out loud' from the hook. Cut it to 'Spent it? Fine. Just know the total. Add it up tonight.' to keep the 10-18 second runtime and a clean loop. Stakes are modest because $1,150 is a one-time total. If you want it to hit harder, add one line in beat 3 like 'Pay-later is due in January, on top of rent', which is the real reason to look now."
+    ]
+  },
+  "scheduled_at": "2027-01-04T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 193",
+  "beats": [
+    {
+      "line": "The holiday total you never said out loud.",
+      "text": "The holiday total you ==never== said out loud.",
+      "label": "january",
+      "visual": {
+        "type": "count",
+        "number": "$___",
+        "label": "your ==real== holiday total"
+      },
+      "cta": false
+    },
+    {
+      "line": "Card statement. Pay-later apps. Add them up.",
+      "text": "Three lines. Five minutes.",
+      "label": "tonight",
+      "visual": {
+        "type": "checklist",
+        "title": "Add it up in ==5 minutes==",
+        "items": [
+          "Card: holiday charges",
+          "Pay-later: what you owe",
+          "Add them up"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "$780 card plus $370 pay later is $1,150.",
+      "text": "Example: your numbers will differ",
+      "label": "example",
+      "visual": {
+        "type": "receipt",
+        "title": "Pay later is still ==pay==",
+        "items": [
+          [
+            "Card statement",
+            "[-$780]"
+          ],
+          [
+            "Pay-later apps",
+            "[-$370]"
+          ]
+        ],
+        "total": [
+          "Example total",
+          "[-$1,150]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Spent it? Fine. Know the total. Add it up tonight. Now it's said out loud.",
+      "text": "Spent it? Fine. Know the ==total==.",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "The total you never said",
+  "cover_sub": "Bigger in your head",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.4
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-04T20:30:00-05:00",
+    "status": "queued"
+  }
+}
