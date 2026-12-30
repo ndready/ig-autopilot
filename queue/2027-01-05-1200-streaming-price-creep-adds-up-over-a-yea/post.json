@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-05",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Streaming price creep adds up over a year",
+  "angle": "Count up an example $21 a month more across your apps, which is $252 a year, then a do-it-today step: keep or cancel one. Label as an example.",
+  "pillar": "spending_traps",
+  "score": 70,
+  "hook_formula": 20,
+  "hook": "You're allowed to ==cancel== the third streaming app.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 74,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "You're allowed to ==cancel== the third streaming app.",
+      "score": 74
+    },
+    {
+      "formula": 14,
+      "text": "A $21 price hike is ==$252== a year.",
+      "score": 70
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you streaming raises prices ==quietly==.",
+      "score": 66
+    },
+    {
+      "formula": 10,
+      "text": "If you pay for 4 streaming apps, ==read this==.",
+      "score": 64
+    },
+    {
+      "formula": 19,
+      "text": "Check your streaming apps before ==next payday==.",
+      "score": 60
+    }
+  ],
+  "caption": "You're allowed to cancel the third streaming app.\nExample: 3 apps, $21 more a month is $252 a year. Keep the one you watch, cancel the one you don't.\nSend this to the friend with 4 streaming apps. Which one's yours?\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 8,
+    "numbers": 2,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 5,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the logic breaks at the payoff. The $252 is the total of three price hikes, but cancelling one app saves that app's whole bill, not $252. Beat 4's 'Keep the one you watch. Cancel the one you don't. That's $252, your call.' implies a saving that doesn't exist. Either say 'The hikes cost you $252 a year' and then show what cancelling one app saves (example: 'Cancel a $15 app, keep $180 a year'), or drop 'That's $252' from the cancel step.",
+      "Stakes: the $252 only shows in the last beat, and beat 1 has no number. The playbook's best-held hooks pair a named thing with one yearly number. Use the brief's hook: 'Your streaming apps quietly got $252 pricier.' Alternatively open on 'You're allowed to cancel the third streaming app' and flash $252 on screen in the same beat. Then beat 4 loops back to it.",
+      "Too many numbers in one frame: the receipt shows -$9, -$6, -$6, -$21 and a title with '3 apps'. The playbook says max 2 numbers per frame and one new number per beat. Show only the three app names with 'up $21 a month' as the one number, or let beat 2 carry $21 and beat 4 carry $252. Also remove the square brackets from '[-$9]' and similar, because they will render literally.",
+      "One CTA only: the caption has a send CTA ('Send this to the friend with 4 streaming apps') plus a question ('Which one's yours?'). Keep the send line, since it names who, and cut the question. Or end on a 3-word question and drop the send. The first caption line also just repeats the hook, so lead with the example instead: 'Example: 3 apps, $21 more a month.'",
+      "Visual: beat 1 is plain text with no visual, which is the weakest frame on the reel. Show a phone home screen or a list of 3 app tiles with 'price up' tags while the hook plays. Beat 4's text 'Keep one. Cancel one.' is an action, not the rule to remember. Make it a rule such as 'Pay for what you watch', and keep the 'example' caveat on screen."
+    ]
+  },
+  "scheduled_at": "2027-01-05T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 198",
+  "beats": [
+    {
+      "line": "You're allowed to cancel the third streaming app.",
+      "text": "You're allowed to ==cancel== the third streaming app.",
+      "label": "permission",
+      "cta": false
+    },
+    {
+      "line": "Three small hikes. $21 a month.",
+      "text": "Three small ==hikes==",
+      "label": "how it adds up",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: ==3 apps== crept up",
+        "items": [
+          [
+            "Video app",
+            "[-$9]"
+          ],
+          [
+            "Music app",
+            "[-$6]"
+          ],
+          [
+            "Show app",
+            "[-$6]"
+          ]
+        ],
+        "total": [
+          "More a month",
+          "[-$21]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your card statement. Find the one you skip.",
+      "text": "One tap, ==one== less bill",
+      "label": "do it today",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==today==",
+        "items": [
+          "Open card statement",
+          "Find the app you skip",
+          "Cancel it, keep the rest"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep the one you watch. Cancel the one you don't. That's $252, your call.",
+      "text": "==Keep== one. Cancel one.",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$252",
+        "label": "a year of ==creep==, now your call (example)"
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Cancel the ==third== streaming app",
+  "cover_sub": "you're allowed to",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.837
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-05T14:00:00-05:00",
+    "status": "queued"
+  }
+}

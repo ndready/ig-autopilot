@@ -87,3 +87,18 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 7 (table)', 'msg': 'text still overflows after shrinking: table'}]
+[autopilot] generate: 2027-01-05-1000-give-fun-its-own-line-in-the-january-bud (carousel, editor 6.5, hook #22 score 88, grade 2.7, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-05 gate failed (1): ["Reads machine-written (humanizer 61/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Beat 4 ('Decide on purpose', no visual) is the weakest frame. It's text only and doesn't say what to do. Give it a visual, such as a count or flip showing '$252 back' next to 'Keep or cancel', and make the on-screen text the rule: 'Cancel one, keep $252'. That loops back to the hook and shows the net number.", "Beat 3 says the same thing three times. The line, the beat text 'Find the app you barely watch' and checklist item 2 are identical. Make the beat text the payoff ('One tap. $84 back a year') or cut the checklist to 2 items. The 'open your card statement' step is the useful part, so give it the screen."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6) -> rewrite: ["Accuracy: the logic breaks at the payoff. The $252 is the total of three price hikes, but cancelling one app saves that app's whole bill, not $252. Beat 4's 'Keep the one you watch. Cancel the one you don't. That's $252, your call.' implies a saving that doesn't exist. Either say 'The hikes cost you $252 a year' and then show what cancelling one app saves (example: 'Cancel a $15 app, keep $180 a year'), or drop 'That's $252' from the cancel step.", "Stakes: the $252 only shows in the last beat, and beat 1 has no number. The playbook's best-held hooks pair a named thing with one yearly number. Use the brief's hook: 'Your streaming apps quietly got $252 pricier.' Alternatively open on 'You're allowed to cancel the third streaming app' and flash $252 on screen in the same beat. Then beat 4 loops back to it."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 6) -> rewrite: ["Beat 3 muddles the idea. The $252 is the price creep, but cancelling a $15 app saves $180, which is the whole app and not the creep. Beat 4 then says 'The creep cost $252', so the reader doesn't know which number is theirs. Pick one frame. Either cancel the app that crept up and show the $180, or keep $252 as the whole story and make the action 'Cancel one and you cut the $252'. Drop the $15/$180 pair if you stay with $252.", "Hook: 'quietly got $252 pricier' never says it's per year, so the reader has to guess. Follow the playbook pattern and name the period: 'Your streaming apps cost $252 more this year.' Or lead with the feeling: 'Your streaming bill crept up and you never noticed.' Put the $252 in beat 1 as 'a year'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 12.8s
