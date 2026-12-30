@@ -1,17 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.1,
-    "pass": false,
-    "notes": [
-      "'got an extra $25 this week' reads like a personal result we haven't been given. Make it a scene for the reader: 'an extra $25 shows up.'",
-      "'no wrong answer, but pick a side' is a weak stance. Give a point of view: 'both beat letting it vanish.'",
-      "Both options are fine and under 25 characters, so keep them.",
-      "Keep it as a neutral choice, not a recommendation, to stay clear of financial-advice language."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.9,
     "pass": false,
     "notes": [
@@ -3443,6 +3432,18 @@
       "'my first real paycheck' implies a personal experience the account can't back up. Switch to 'your'.",
       "'be honest' is filler. Give named options: rent, takeout, or a couch.",
       "Offering options makes it easy to reply in a word."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Accuracy is fine: $4 + $35 = $39, and $39 x 24 = $936. The brief's $840 was wrong (it's $35 x 24), so keep the draft's $936 everywhere, including the caption. One caveat: many banks have cut or dropped overdraft fees. 'Fees vary by bank' on the receipt covers it, but say it in the voiceover or caption too: 'Some banks charge this. Check yours.'",
+      "Beat 4 is weak. 'Short balance? The coffee's $39.' repeats $39, which the playbook says to stop doing, and 'Check your balance first' is vague. Replace the line with a do-it-today rule: 'Set a low-balance alert at $50.' Put 'Alert at $50' on screen as the last-beat rule, so it loops back to the coffee.",
+      "Beats 1 and 4 have `visual: null`, so half the reel is text on a plain card. Sound-off viewers need something to see. For beat 1, show a phone checkout with the $4 coffee and a balance of $3.20, with the $4 circled. For beat 4, show a phone alert banner, or a check mark next to 'Low-balance alert'. Keep the receipt and the count as the other two visuals.",
+      "Talkability is bland: the draft teaches but takes no side. Add one line that takes the reader's side with permission, in the playbook's pattern: 'Buy the coffee. Just don't let the bank charge you $35 for it.' The on-screen caveat 'You're allowed a coffee. Not the fee.' (hook 4) is the stronger stance, so use it in beat 4 instead of 'Short balance?'.",
+      "The hook is good, with 2 numbers as a direct A-vs-B contrast, but the leading '...and' is a gimmick. A named-scene alternative may hold better, in the 'Your [named thing] ... $X' form the playbook says holds best: 'Your $4 coffee can cost $39.' It's shorter and clear in one second. Worth testing against the current hook, which is already a decent trial variant. For sends, the caption could name who: 'Send to the friend who taps at $0.'"
     ]
   }
 ]

@@ -1,0 +1,161 @@
+{
+  "date": "2027-01-04",
+  "time": "09:00",
+  "format": "reel",
+  "trial": true,
+  "pillar": "spending_traps",
+  "style": "receipt",
+  "hook_formula": 21,
+  "topic": "A $4 coffee on a near-zero balance and the overdraft fee",
+  "angle": "Receipt with example items: coffee [-$4], example overdraft fee [-$35], total $39; two a month is $840 a year. Caveat on screen: fees vary by bank. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "...and that's how a ==$4== coffee cost $39.",
+  "source": "outlier",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 21,
+      "text": "...and that's how a ==$4== coffee cost $39.",
+      "score": 88
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you a ==$4== coffee can cost $39.",
+      "score": 76
+    },
+    {
+      "formula": 12,
+      "text": "\"It's only $4.\" Not on a ==near-zero== balance.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed a ==coffee==. Not the fee.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who taps at ==$0==.",
+      "score": 61
+    }
+  ],
+  "caption": "...and that's how a $4 coffee cost $39.\nOn a near-zero balance, an example $35 overdraft fee turns one coffee into $39. Two of those a month is $936 a year. Fees vary by bank.\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 8,
+    "numbers": 0,
+    "humanizer": 69,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 7,
+      "accuracy": 9,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy is fine: $4 + $35 = $39, and $39 x 24 = $936. The brief's $840 was wrong (it's $35 x 24), so keep the draft's $936 everywhere, including the caption. One caveat: many banks have cut or dropped overdraft fees. 'Fees vary by bank' on the receipt covers it, but say it in the voiceover or caption too: 'Some banks charge this. Check yours.'",
+      "Beat 4 is weak. 'Short balance? The coffee's $39.' repeats $39, which the playbook says to stop doing, and 'Check your balance first' is vague. Replace the line with a do-it-today rule: 'Set a low-balance alert at $50.' Put 'Alert at $50' on screen as the last-beat rule, so it loops back to the coffee.",
+      "Beats 1 and 4 have `visual: null`, so half the reel is text on a plain card. Sound-off viewers need something to see. For beat 1, show a phone checkout with the $4 coffee and a balance of $3.20, with the $4 circled. For beat 4, show a phone alert banner, or a check mark next to 'Low-balance alert'. Keep the receipt and the count as the other two visuals.",
+      "Talkability is bland: the draft teaches but takes no side. Add one line that takes the reader's side with permission, in the playbook's pattern: 'Buy the coffee. Just don't let the bank charge you $35 for it.' The on-screen caveat 'You're allowed a coffee. Not the fee.' (hook 4) is the stronger stance, so use it in beat 4 instead of 'Short balance?'.",
+      "The hook is good, with 2 numbers as a direct A-vs-B contrast, but the leading '...and' is a gimmick. A named-scene alternative may hold better, in the 'Your [named thing] ... $X' form the playbook says holds best: 'Your $4 coffee can cost $39.' It's shorter and clear in one second. Worth testing against the current hook, which is already a decent trial variant. For sends, the caption could name who: 'Send to the friend who taps at $0.'"
+    ]
+  },
+  "scheduled_at": "2027-01-04T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 190",
+  "beats": [
+    {
+      "line": "...and that's how a four dollar coffee cost thirty-nine.",
+      "text": "...and that's how a ==$4== coffee cost $39.",
+      "label": "the tap",
+      "visual": null,
+      "cta": false
+    },
+    {
+      "line": "Near-zero balance. Coffee clears, then a thirty-five dollar fee.",
+      "text": "Coffee, then the ==fee==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: fees ==vary== by bank",
+        "items": [
+          [
+            "Balance before",
+            "near zero"
+          ],
+          [
+            "Coffee",
+            "[-$4]"
+          ],
+          [
+            "Overdraft fee",
+            "[-$35]"
+          ]
+        ],
+        "total": [
+          "Real cost",
+          "[-$39]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twice a month: nine hundred thirty-six a year.",
+      "text": "Two a month: ==$936== a year",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$936",
+        "label": "a year from ==2== a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "It's thirty-nine if you're short. Check your balance first.",
+      "text": "Short balance? The coffee's ==$39==.",
+      "label": "remember",
+      "visual": null,
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "...and that's how a ==$4== coffee cost $39.",
+  "cover_sub": "the fee, not the coffee",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.283
+  }
+}
