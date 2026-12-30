@@ -1,0 +1,250 @@
+{
+  "topic": "Sàn crypto đầu tiên được cấp phép (SCEX, Giấy phép 01/GP-BTC): sàn chưa mở cửa nhưng đồng hồ 6 tháng đã chạy",
+  "episode": "Sàn coin có phép",
+  "beats": [
+    {
+      "say": "Có phép rồi, sao đồng hồ 6 tháng đã chạy?",
+      "scene": {
+        "type": "hook",
+        "kicker": "SÀN COIN ĐẦU TIÊN",
+        "title": "Có phép rồi, ==đồng hồ 6 tháng== đã chạy",
+        "sub": "Giấy phép 01/GP-BTC"
+      }
+    },
+    {
+      "say": "Vì 6 tháng tính từ ngày cấp phép 24/12/2026, không phải ngày sàn mở. Hạn chót là hết ngày 24/6/2027.",
+      "scene": {
+        "type": "stat",
+        "kicker": "ĐỒNG HỒ 6 THÁNG",
+        "value": 2027,
+        "display": "24/6/2027",
+        "label": "Hết hạn chuyển tiếp",
+        "delta": {
+          "dir": "down",
+          "text": "Tính từ 24/12/2026, không phải ngày sàn mở"
+        },
+        "source": "VnExpress, 29/12/2026"
+      }
+    },
+    {
+      "say": "Có 3 mảnh ghép. Một, đồng hồ chạy từ lúc nào. Hai, vì sao cửa hẹp. Ba, phép không bảo chứng cho người mua.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 MẢNH GHÉP",
+        "title": "Lộ trình 90 giây",
+        "items": [
+          {
+            "title": "Đồng hồ chạy từ lúc nào",
+            "sub": "Mốc 6 tháng",
+            "cue": "đồng hồ chạy"
+          },
+          {
+            "title": "Vì sao cửa hẹp",
+            "sub": "Điều kiện cấp phép",
+            "cue": "cửa hẹp"
+          },
+          {
+            "title": "Phép không bảo chứng",
+            "sub": "Giấy phép chỉ của sàn",
+            "cue": "không bảo chứng"
+          }
+        ]
+      }
+    },
+    {
+      "say": "SCEX được cấp phép ngày 24/12/2026. Hết 24/6/2027 là hết chuyển tiếp. Từ 25/6/2027, giao dịch ngoài sàn có phép có thể bị xử lý.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "MẢNH 1",
+        "title": "Đồng hồ chạy từ ngày cấp phép",
+        "points": [
+          {
+            "label": "24/12/2026",
+            "value": "Cấp phép",
+            "desc": "SCEX nhận giấy phép",
+            "cue": "cấp phép"
+          },
+          {
+            "label": "24/6/2027",
+            "value": "Hết chuyển tiếp",
+            "desc": "Hạn cuối",
+            "cue": "hết chuyển tiếp"
+          },
+          {
+            "label": "25/6/2027",
+            "value": "Bắt đầu xử lý",
+            "desc": "Giao dịch ngoài sàn có phép",
+            "cue": "có thể bị xử lý"
+          }
+        ],
+        "source": "VnExpress, 29/12/2026; Vietstock qua Investing.com, 29/12/2026"
+      }
+    },
+    {
+      "say": "Theo Nghị định 284/2026, tổ chức bị phạt 30-50 triệu. Cá nhân bằng một nửa, tức 15-25 triệu. Nặng hơn có thể bị truy cứu hình sự. Một quan chức UBCKNN từng nói, giữ coin trong ví cá nhân thì không bị phạt.",
+      "scene": {
+        "type": "compare",
+        "kicker": "MẢNH 1",
+        "title": "Mức phạt giao dịch ngoài sàn có phép",
+        "left": {
+          "label": "Tổ chức",
+          "value": "30-50 triệu",
+          "desc": "Nặng hơn: có thể bị truy cứu hình sự",
+          "tone": "bad",
+          "cue": "tổ chức"
+        },
+        "right": {
+          "label": "Cá nhân",
+          "value": "15-25 triệu",
+          "desc": "Bằng một nửa mức của tổ chức",
+          "tone": "bad",
+          "cue": "Cá nhân"
+        },
+        "note": "Giữ coin trong ví cá nhân: ++không bị phạt++ (theo quan chức UBCKNN)",
+        "source": "Nghị định 284/2026/NĐ-CP; LuatVietnam; VnExpress"
+      }
+    },
+    {
+      "say": "Cửa hẹp vì điều kiện nặng. Vốn điều lệ đã góp tối thiểu 10.000 tỷ đồng. Phải tách tiền khách khỏi tiền doanh nghiệp, và đạt an toàn thông tin cấp độ 4.",
+      "scene": {
+        "type": "stat",
+        "kicker": "MẢNH 2: VÌ SAO CỬA HẸP",
+        "value": 10000,
+        "display": "10.000",
+        "unit": "tỷ đồng",
+        "label": "Vốn điều lệ đã góp tối thiểu",
+        "note": "Thêm: tách tiền khách, an toàn thông tin cấp độ 4",
+        "source": "VTV, 29/12/2026; VietnamNet qua Baomoi, 29/12/2026"
+      }
+    },
+    {
+      "say": "Hiện có 1 sàn được cấp phép. 4 hồ sơ khác đang chờ: TCEX, CAEX, VIXEX và Moonbase. Thí điểm tối đa 5 đơn vị.",
+      "scene": {
+        "type": "bars",
+        "kicker": "MẢNH 2",
+        "title": "Sàn có phép và hồ sơ đang chờ",
+        "items": [
+          {
+            "label": "Đã có phép",
+            "value": 1,
+            "display": "1",
+            "hl": true,
+            "tone": "up",
+            "cue": "1 sàn"
+          },
+          {
+            "label": "Đang chờ",
+            "value": 4,
+            "display": "4",
+            "cue": "4 hồ sơ"
+          }
+        ],
+        "note": "TCEX, CAEX, VIXEX, Moonbase. Thí điểm tối đa 5 đơn vị",
+        "source": "VietnamNet qua Baomoi, 29/12/2026; VnExpress qua Vietbao, 29/12/2026"
+      }
+    },
+    {
+      "say": "Giấy phép là của sàn, không bảo chứng cho người mua. SCEX công bố mở từ 5/1/2027. Có phép chỉ nói sàn hợp pháp. Nó không nói giá lên hay xuống.",
+      "scene": {
+        "type": "compare",
+        "kicker": "MẢNH 3",
+        "title": "Giấy phép nói gì, không nói gì",
+        "left": {
+          "label": "Giấy phép nói",
+          "value": "Sàn hợp pháp",
+          "desc": "Sàn đủ điều kiện hoạt động",
+          "tone": "win",
+          "cue": "sàn hợp pháp"
+        },
+        "right": {
+          "label": "Không nói",
+          "value": "Giá lên hay xuống",
+          "desc": "SCEX công bố mở từ 5/1/2027",
+          "tone": "bad",
+          "cue": "giá lên hay xuống"
+        },
+        "source": "Tiền Phong, 30/12/2026"
+      }
+    },
+    {
+      "say": "Sàn phải hoạt động trong 30 ngày kể từ khi cấp phép. Nhà đầu tư trong nước có đến hết 24/6/2027 để tính đường đi.",
+      "scene": {
+        "type": "flow",
+        "kicker": "HỆ QUẢ CHO TÚI TIỀN",
+        "title": "Mốc cần theo dõi",
+        "steps": [
+          {
+            "title": "30 ngày",
+            "sub": "Sàn phải bắt đầu hoạt động",
+            "cue": "30 ngày"
+          },
+          {
+            "title": "24/6/2027",
+            "sub": "Hết hạn chuyển tiếp",
+            "cue": "24/6/2027"
+          },
+          {
+            "title": "Tính đường đi",
+            "sub": "Từ 25/6/2027, giao dịch ngoài sàn có phép có thể bị xử lý",
+            "cue": "tính đường đi"
+          }
+        ],
+        "source": "Nghị quyết 05/2025/NQ-CP; VnExpress, 29/12/2026"
+      }
+    },
+    {
+      "say": "Có phép là sàn hợp pháp, không phải coin sẽ lên. Kênh không khuyến nghị mua hay bán coin nào. Tập sau, mình mổ xẻ tiếp một tin tiền bạc nóng.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "TÓM LẠI",
+        "title": "Có phép là sàn hợp pháp, không phải ++coin sẽ lên++",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: tin tiền bạc nóng trong tuần"
+      }
+    }
+  ],
+  "caption": "Sàn coin đầu tiên của Việt Nam có giấy phép, nhưng đồng hồ 6 tháng đã chạy từ 24/12/2026. Bạn đã biết mốc 24/6/2027 chưa? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#taisanmahoa",
+    "#crypto",
+    "#luatmoi",
+    "#taichinh",
+    "#kinhte",
+    "#mosexe90s"
+  ],
+  "sources": [
+    {
+      "name": "VnExpress - Việt Nam cấp phép sàn giao dịch tài sản mã hóa đầu tiên",
+      "url": "https://vnexpress.net/viet-nam-cap-phep-san-giao-dich-tai-san-ma-hoa-dau-tien-5161557.html"
+    },
+    {
+      "name": "VnExpress - Nhà đầu tư còn 6 tháng để dừng giao dịch trên sàn crypto không phép",
+      "url": "https://vnexpress.net/nha-dau-tu-con-6-thang-de-dung-giao-dich-tren-san-crypto-khong-phep-5161198.html"
+    },
+    {
+      "name": "VTV - Việt Nam cấp giấy phép đầu tiên cho sàn giao dịch tài sản mã hóa",
+      "url": "https://vtv.vn/viet-nam-cap-giay-phep-dau-tien-cho-san-giao-dich-tai-san-ma-hoa-100261229054526983.htm"
+    },
+    {
+      "name": "VietnamNet (qua Baomoi) - SCEX trở thành sàn giao dịch tài sản mã hóa đầu tiên được cấp phép",
+      "url": "https://baomoi.com/scex-tro-thanh-san-giao-dich-tai-san-ma-hoa-dau-tien-duoc-cap-phep-c56868943.epi"
+    },
+    {
+      "name": "Vietstock (qua Investing.com) - Nhà đầu tư crypto chỉ còn 6 tháng để đưa giao dịch về sàn được cấp phép",
+      "url": "https://vn.investing.com/news/economy-news/nha-dau-tu-crypto-chi-con-6-thang-de-dua-giao-dich-ve-san-duoc-bo-tai-chinh-cap-phep-2793190"
+    },
+    {
+      "name": "LuatVietnam - Mua bán tài sản mã hóa không qua sàn được Bộ Tài chính cấp phép bị phạt bao nhiêu",
+      "url": "https://luatvietnam.vn/linh-vuc-khac/mua-ban-tai-san-ma-hoa-khong-qua-san-duoc-bo-tai-chinh-cap-phep-bi-phat-bao-nhieu-883-113084-article.html"
+    },
+    {
+      "name": "Tiền Phong - Bitcoin được giao dịch trên sàn tài sản mã hóa tại Việt Nam từ 5/1/2027",
+      "url": "https://tienphong.vn/bitcoin-duoc-giao-dich-tren-san-tai-san-ma-hoa-tai-viet-nam-tu-512027-post1907569.tpo"
+    },
+    {
+      "name": "Nghị quyết 05/2025/NQ-CP (bản tiếng Anh, LuatVietnam)",
+      "url": "https://english.luatvietnam.vn/resolution-no-05-2025-nq-cp-dated-september-09-2025-of-the-government-on-piloting-the-crypto-asset-market-in-vietnam-410830-doc1.html"
+    }
+  ],
+  "est_seconds": 81.5
+}
