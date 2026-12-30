@@ -102,3 +102,17 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 12.8s
+[autopilot] generate: 2027-01-05-1200-streaming-price-creep-adds-up-over-a-yea (reel, editor 6, hook #20 score 74, grade 1.0, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.9 (best 5.9) -> rewrite: ["Hook: 'Your card balance costs ==5x== what your savings earn.' is a ratio, so the reader has to do math before they feel anything. Use the playbook pattern with a named thing and one dollar number, e.g. 'Your $1,000 card balance costs $198 a year.' Then save 5x for the turn, or drop it. 5x also repeats in the last beat and the caption.", "Feeling first is missing. Nothing names the tired, slightly guilty reader who has both a card balance and a savings account. Try 'Saving while you owe feels responsible. It's costing you.' (no emoji, no em dash). Or open on a scene: 'Your card statement and your savings app disagree.' Then bring in the one number."]
+[autopilot] llm[reel] cut off at max_tokens (blocks: ['thinking', 'text'], 1989 chars), retrying with 16000
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 1 receipt shows $1,000, 19.77% and $198, which is three numbers on one frame. The playbook cap is 2. Cut the Rate row, or change the 'Payment: due soon' row (filler) to a concrete noun. Keep Balance -$1,000 and One year of interest -$198 only.", "Beat 2 text 'Example: $1,000 each, 4% vs 19.77%' plus the versus card puts 5 numbers on screen, and $198 has already been said in beat 1. Round the rate to 20% (about $200 a year vs $40, a clean 5x) and put the caveat in a small label. The versus card should show only '$40 earned' against '$200 owed'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 4 mixes up two different $200s. 'Cushion $200' sits next to a $200 interest figure from beat 1, and 'cuts your bill to $40' doesn't say whether it means the balance or the interest. Fix: line 'Pay $800 of the $1,000. Interest drops from $200 to $40 a year.' Show only 'Card $800' on screen, or make the cushion $250 so the numbers stop colliding.", "The reel has too many numbers: $200, $40, $160, then $800, $200 and $40 again. The playbook says one new number per beat. Beat 2 and beat 3 both restate $40 vs $200. Cut beat 2's second number and let it carry only the 5x gap ('Owed costs 5x what saved earns'). Keep $160 as the single twist number in beat 3."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.5s

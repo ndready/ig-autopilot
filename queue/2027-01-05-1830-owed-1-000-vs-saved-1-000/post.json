@@ -1,0 +1,185 @@
+{
+  "date": "2027-01-05",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Owed $1,000 vs saved $1,000",
+  "angle": "Versus: about $40 a year earned at 4% vs about $198 a year owed at 19.77%, simple-math examples, no product names. Move the first spare dollars to the card.",
+  "pillar": "first_1000",
+  "score": 70,
+  "hook_formula": "Named thing + one number (playbook)",
+  "hook": "Your card balance costs ==$200== a year.",
+  "style": "versus",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 85,
+  "hooks": [
+    {
+      "formula": "Named thing + one number (playbook)",
+      "text": "Your card balance costs ==$200== a year.",
+      "score": 85
+    },
+    {
+      "formula": "17 Head To Head",
+      "text": "Your owed $1,000 costs ==5x== what your saved one earns.",
+      "score": 74
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Saving while you owe feels ==responsible==. It's a $160 leak.",
+      "score": 73
+    },
+    {
+      "formula": "20 Permission",
+      "text": "Paying the card first isn't ==failing== at saving.",
+      "score": 68
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "If you save while you owe, ==read this==.",
+      "score": 62
+    }
+  ],
+  "caption": "Saving while you owe feels responsible.\nExample: $1,000 saved at 4% earns about $40. $1,000 owed at 20% costs about $200. That's a $160 gap, so spare cash goes to the card first, with a small cushion kept back.\nSend this to the friend who saves while carrying a balance.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 82,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.3,
+    "hook_words": 7,
+    "numbers": 3,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 puts '$200 a year' on screen with no caveat, so it reads as a fact about the viewer's card. The caveat 'Example: 20% card, 4% savings' only shows in beat 2. Put 'Example: $1,000 at 20%' on the receipt in beat 1, and make the receipt total say 'One year of interest (example)'.",
+      "Don't use the brief hook '5x what your saved one earns'. It needs math and starts with 'owed $1,000', which isn't a named scene. Keep the draft's top hook 'Your card balance costs $200 a year.' It's a named thing plus one number. To add feeling, try 'Your card balance is quietly costing $200 a year.'",
+      "$200 shows up in beats 1, 2 and 4, and the beat 4 voice line says it again ('how $200 a year stops costing you'). The playbook says one new number per beat. Beat 4 should drop the number and loop back with the feeling: 'Spare cash goes to the card first. That's the quiet win.'",
+      "Beats 2 and 3 are the same idea twice: $40 vs $200, then a $160 leak. Merge them into one versus beat showing 'Saved earns $40. Owed costs $200. Gap: $160.' That frees a beat to show the real stake, e.g. a $1,000 balance for 3 years, or a send beat. Otherwise cut to 3 beats and keep the whole reel around 12 seconds.",
+      "Beat 4 gives two instructions: 'Card first' and 'Keep a small cushion'. The checklist has three items on top of that. Keep one action for today: 'Send this month's spare $25 to the card.' Put the cushion in the caption as the caveat. Also soften 'leaks' and 'Card first' into example language ('In this example, the card wins'), because the post can't give advice. The caption's 'Send this to the friend who saves while carrying a balance' is good and names a who. Keep it as the single CTA.",
+      "The stakes are modest: $160 a year. Show a bigger number in one line, like a $2,000 balance costing $400. Or let the final beat say 'Gap: $160 a year, for doing the 'responsible' thing' so the contradiction carries the weight."
+    ]
+  },
+  "scheduled_at": "2027-01-05T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 199",
+  "beats": [
+    {
+      "line": "Your card balance costs $200 a year.",
+      "text": "Your card balance costs ==$200== a year.",
+      "label": "your card",
+      "visual": {
+        "type": "receipt",
+        "title": "Your card ==statement==",
+        "items": [
+          [
+            "Balance",
+            "[-$1,000]"
+          ],
+          [
+            "Autopay",
+            "on"
+          ],
+          [
+            "Minimum due",
+            "paid"
+          ]
+        ],
+        "total": [
+          "One year of interest",
+          "[-$200]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Owed costs five times what saved earns.",
+      "text": "Saved earns $40. Owed costs ==$200==.",
+      "label": "Example: 20% card, 4% savings",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "saved",
+          "value": "$40",
+          "note": "earned at 4%"
+        },
+        "right": {
+          "label": "owed",
+          "value": "$200",
+          "note": "paid at 20%"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Saving while you owe leaks $160 a year.",
+      "text": "Saving while you owe ==leaks==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$160",
+        "label": "lost a year saving ==while== you owe"
+      },
+      "cta": false
+    },
+    {
+      "line": "Spare cash goes to the card first. That's how $200 a year stops costing you.",
+      "text": "Spare cash? ==Card== first. Keep a small cushion.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==today==",
+        "items": [
+          "Find your card balance",
+          "Spare cash goes to the card",
+          "Keep a small cushion"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Your card costs ==$200== a year",
+  "cover_sub": "most people guess wrong",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.541
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-05T20:30:00-05:00",
+    "status": "queued"
+  }
+}
