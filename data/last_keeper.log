@@ -72,3 +72,18 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 13.0s
+[autopilot] generate: 2027-01-05-0900-first-1-000-is-20-weeks-at-50-a-week-eve (reel, editor 6.4, hook #10 score 78, grade 1.2, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Slides 7 (checklist) and 8 (table) repeat the same four items, so the back half feels padded. Drop the table, or make it the only recap. Cut the checklist and keep the table as the 'screenshot this' save slide. Or keep the checklist and use the freed slide for a single big_number payoff.", "$25 shows up on 6 slides and $1,300 on 3, plus the caption. The playbook says one new number per beat. Keep $1,300 on the big slide and the table total. On slides 5 and 6 drop the repeated $25 and write 'A planned treat isn't a slip. Spend it, stay on plan.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Invented claim: versus slide says 'Quit by week 3' with no source. The playbook bans claims the post can't back up. Change the value to 'Feels like a diet' and the note to 'Easy to quit when nothing is allowed', or put 'Example' on it.", "The same $2,800 / $1,600 / $300 / $100 / $800 breakdown appears twice, on the 'split' slide 4 and the 'table' slide 7. The playbook says to stop repeating numbers across slides. Cut the table slide. Keep the split as the worked example, or use a 'math' layout with the last line '= $800 left to spend'. Put the $1,200 payoff on a single big_number slide."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.1 (best 6.5) -> rewrite: ['Slides 6, 7 and 8 (split, checklist, table) all show the same payday order, and $25 is repeated on slides 3, 5, 6, 7, 8 and 9. The playbook says one new number per beat. Delete the table slide, or turn it into the single save slide and drop the checklist. Then the deck runs cover, step, versus, big, split, checklist, cta.', "The order contradicts itself. The split slide lists 'Fun line $25' before 'Left to spend $200'. The table puts 'Left to spend' third and 'Fun line' fourth. It's also unclear whether the $25 comes out of left to spend. Fix: in the split, put Fun line last and relabel Left to spend as '$175 after fun'. Or keep $200 and add the caveat 'Fun is its own $25 on top'. Pick one and use it everywhere."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] ds: lint errors in carousel: [{'level': 'error', 'at': 'item 7 (table)', 'msg': 'text still overflows after shrinking: table'}]

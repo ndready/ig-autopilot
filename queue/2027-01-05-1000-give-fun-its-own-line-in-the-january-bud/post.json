@@ -1,0 +1,217 @@
+{
+  "date": "2027-01-05",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Give fun its own line in the January budget",
+  "angle": "Checklist: bills, future you, left to spend, then a $25 a week fun line ($1,300 a year, example). Remix of the $40 fun winner. Save CTA.",
+  "pillar": "guilt_free",
+  "score": 72,
+  "hook_formula": 22,
+  "hook": "A no-fun budget isn't ==discipline==. It's a countdown.",
+  "style": "checklist",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A no-fun budget isn't ==discipline==. It's a countdown.",
+      "score": 88
+    },
+    {
+      "formula": "19 The Deadline (scene)",
+      "text": "January you will want a ==treat==. Plan it.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed a ==treat== in January.",
+      "score": 78
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you a budget needs ==fun==.",
+      "score": 72
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "For everyone whose January budget has ==zero fun==.",
+      "score": 68
+    }
+  ],
+  "caption": "A no-fun budget isn't discipline. It's a countdown.\nGive fun its own line after bills and future you. At $100 a month, that's $1,200 a year of guilt-free treats (example).\nSend this to the friend who says no fun until March.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 83,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.7,
+    "hook_words": 8,
+    "numbers": 16,
+    "humanizer": 86,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Invented claim: versus slide says 'Quit by week 3' with no source. The playbook bans claims the post can't back up. Change the value to 'Feels like a diet' and the note to 'Easy to quit when nothing is allowed', or put 'Example' on it.",
+      "The same $2,800 / $1,600 / $300 / $100 / $800 breakdown appears twice, on the 'split' slide 4 and the 'table' slide 7. The playbook says to stop repeating numbers across slides. Cut the table slide. Keep the split as the worked example, or use a 'math' layout with the last line '= $800 left to spend'. Put the $1,200 payoff on a single big_number slide.",
+      "The brief asked for a SAVE CTA after a checklist, but the CTA slide and caption use a send CTA. Make the cta title 'Save this before payday' with a short body. Save the send CTA for the next post, since the playbook says to alternate.",
+      "The brief's example was $25 a week ($1,300 a year). The draft switched to $100 a month ($1,200). The math is fine, but $1,200 is a modest stake, and the post never says whether it's a remix of the $40 winner. Pick one fun-line number and use it everywhere. A weekly $25 feels more concrete than a monthly $100. Also drop the bracket syntax '[+$2,800]' from the table rows, because a renderer may print the brackets.",
+      "Slide 5 ('step', title plus body, empty math) is a wall of text and says the same thing as the cover ('planned treat' vs 'countdown'). Replace it with a 'compare' or 'bars' slide, such as $25 a week planned vs. $0 planned then a $180 impulse spree, or cut it. The checklist item 'Spend it without guilt' isn't a do-it-tonight action. Replace it with 'Set a $25 transfer for payday'. The cover is decent, but 'countdown' is abstract. Try 'A budget with zero fun has a countdown timer.' Add a January scene (the card statement, the post-holiday week) on slide 2 or 3 so the post feels tied to the date."
+    ]
+  },
+  "scheduled_at": "2027-01-05T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 197",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "A no-fun budget isn't ==discipline==. It's a countdown.",
+      "sub": "Bills first. Then a little treat, on purpose.",
+      "kicker": "guilt-free money"
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "Budget with no fun",
+        "value": "Quit by week 3",
+        "note": "Feels like a diet. Then the binge."
+      },
+      "right": {
+        "label": "Budget with fun",
+        "value": "Still going",
+        "note": "Treats are part of the plan."
+      }
+    },
+    {
+      "template": "big",
+      "number": "$1,200",
+      "title": "a year of ==guilt-free== fun, planned",
+      "body": "Example: $100 a month, 12 months."
+    },
+    {
+      "template": "split",
+      "title": "Example: ==$2,800== take-home a month",
+      "items": [
+        [
+          "Bills",
+          "$1,600"
+        ],
+        [
+          "Future you",
+          "$300"
+        ],
+        [
+          "Fun line",
+          "$100"
+        ],
+        [
+          "Left to spend",
+          "$800"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "A planned treat isn't a slip.",
+      "body": "Spend it, stay on plan. No guilt, because it was never off the page.",
+      "math": []
+    },
+    {
+      "template": "checklist",
+      "title": "Set it up tonight",
+      "items": [
+        "Pick a separate card or envelope",
+        "Name it \"fun\" in your bank app",
+        "Move it right after payday",
+        "Spend it without guilt"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Example: $2,800 a month",
+      "rows": [
+        [
+          "Take-home",
+          "[+$2,800]"
+        ],
+        [
+          "Bills",
+          "[-$1,600]"
+        ],
+        [
+          "Future you",
+          "[-$300]"
+        ],
+        [
+          "Fun line",
+          "[-$100]"
+        ],
+        [
+          "Left to spend",
+          "$800"
+        ]
+      ],
+      "total": [
+        "Fun line, one year",
+        "$1,200"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says no fun until March.",
+      "body": "Give fun its own line and skip the guilt. Examples, not advice."
+    }
+  ],
+  "alt_text": "Eight-slide carousel from onepage.habits on why a January budget needs a planned fun line. It compares a budget with no fun that is quit by week 3 against one with fun that keeps going, shows an example $2,800 monthly take-home split into bills, future you, fun and left to spend, a four-item setup checklist, and a table recap. The $100 a month fun line adds up to $1,200 a year.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [
+    {
+      "level": "error",
+      "at": "item 7 (table)",
+      "msg": "text still overflows after shrinking: table"
+    }
+  ],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-05T12:00:00-05:00",
+    "status": "queued"
+  }
+}
