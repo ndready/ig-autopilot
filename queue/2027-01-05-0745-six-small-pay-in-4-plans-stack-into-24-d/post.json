@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-05",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Six small pay-in-4 plans stack into 24 due dates (example amounts)",
+  "angle": "Receipt of six named $50 buys, each four $12.50 payments, count 24 payments. Do today: list every due date on one page. Save CTA.",
+  "pillar": "debt_basics",
+  "score": 74,
+  "hook_formula": 12,
+  "hook": "'It's only ==$12.50==.' Said six times.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "'It's only ==$12.50==.' Said six times.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Pay-in-4 isn't one bill. It's ==four==.",
+      "score": 76
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you six small plans make ==24== payments.",
+      "score": 72
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to split it. Just ==count== the payments.",
+      "score": 68
+    },
+    {
+      "formula": 10,
+      "text": "If you've got six pay-in-4 plans, ==watch this==.",
+      "score": 66
+    }
+  ],
+  "caption": "It's only $12.50. Said six times.\nSix little pay-in-4 plans add up to 24 payments and $75 due every two weeks. Example amounts, but the pile-up is real.\nSave this for payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 79,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.9,
+    "hook_words": 6,
+    "numbers": 1,
+    "humanizer": 75,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: '$75 every two weeks' is only true if all six plans started the same day. Plans bought on different days give 24 separate due dates, not four $75 dates. Fix beat 3 and the caption to 'up to $75 due in one two-week stretch'. Alternatively say 'if you bought them all this week'. Keep 'Example' on screen, since the numbers are illustrative.",
+      "Number pile-up (the playbook's stop-doing): beat 3 shows 6 x $12.50, $75, 24 and 6 plans in a single frame. Cut the label to '==$75== every two weeks' and drop '6 x $12.50' and the repeated '24 payments from 6 little plans'. Move '24' to beat 4, where '24 payments. One page.' already lands. Beat 3's text and its visual label also say the same sentence twice.",
+      "Stakes feel thin because the buys total only $300. Make the felt number the cost to the paycheck: '$75 out of every paycheck' or '$150 a month gone before rent'. $75 biweekly is about $162 a month, so check the figure before using it. Lead with one number rather than a chain.",
+      "The hook shows the scene but never says what the plan is. A cold viewer sees '$12.50' and has to guess. Put 'pay-in-4' in the beat 1 label, replacing 'sound familiar?'. Use something like 'every pay-in-4 checkout', which also tells the right people it's for them.",
+      "The close doesn't loop back to the hook, and the send angle is missing. Change beat 4's line to 'It's only $12.50 until it's six of them. Count them today.' Then make the caption's last line one CTA that names a person: 'Save this for payday. Send it to the friend who says \"it's only $12.50.\"' Keep it to one CTA, and use the send version only if the last post was a save."
+    ]
+  },
+  "scheduled_at": "2027-01-05T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 195",
+  "beats": [
+    {
+      "line": "It's only twelve fifty. Said six times.",
+      "text": "'It's only ==$12.50==.' Said six times.",
+      "label": "sound familiar?",
+      "visual": {
+        "type": "count",
+        "number": "$12.50",
+        "label": "'it's only.' ==Again=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Six buys. Four payments each.",
+      "text": "Each one feels small",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: ==six== $50 buys",
+        "items": [
+          [
+            "Sneakers",
+            "4 x $12.50"
+          ],
+          [
+            "Phone case",
+            "4 x $12.50"
+          ],
+          [
+            "Desk lamp",
+            "4 x $12.50"
+          ],
+          [
+            "Hoodie",
+            "4 x $12.50"
+          ],
+          [
+            "Gift",
+            "4 x $12.50"
+          ],
+          [
+            "Blender",
+            "4 x $12.50"
+          ]
+        ],
+        "total": [
+          "Pay-in-4 plans open",
+          "6"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Six times twelve fifty is seventy-five dollars every two weeks. That's 24 payments.",
+      "text": "24 payments from 6 little plans",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$75",
+        "label": "every ==two weeks==. 6 x $12.50. 24 payments from 6 little plans"
+      },
+      "cta": false
+    },
+    {
+      "line": "Split it if you want. Just count it. List every payment today.",
+      "text": "24 payments. One ==page==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Save this: one page, today",
+        "items": [
+          "Every store",
+          "Every payment date",
+          "Every amount"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "'It's only $12.50.' Said six times.",
+  "cover_sub": "most people lose count",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.627
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-05T09:45:00-05:00",
+    "status": "queued"
+  }
+}

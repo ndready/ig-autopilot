@@ -1,50 +1,5 @@
 [
   {
-    "kind": "threads",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "'january is the longest month' is factually off: it has 31 days, same as several others. Say 'feels like the longest month'.",
-      "'split it into four weeks' is vague. Say 'split the paycheck into four weekly chunks'.",
-      "The pay-cycle scene is good and matches our playbook. Keep it.",
-      "'a cliff is easier as stairs' makes a stronger closing stance."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "'loyal to you longer than most apps' is an unprovable comparison and takes two reads. Simplify: 'the most loyal thing in your wallet'.",
-      "The dry humour is good. Keep the loyalty joke.",
-      "'name it: ___' is a fill-in-the-blank. Make it 'name it in the replies' so people answer.",
-      "No dollar amount, so the stakes are low. Leave it as a light, funny post, but don't expect a high usefulness score."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.6,
-    "pass": false,
-    "notes": [
-      "The belief flip is good but common. 'enjoying your money isn't the opposite of saving it' has been said a lot.",
-      "No concrete scene or number. Add one: 'a $40 night out you planned for'.",
-      "'it's the reason you'll keep doing it' is vague. Say what survives: 'your savings transfer survives payday'.",
-      "Keep one number only."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "The reel argues against itself. Beat 1 says 'Your $28 lunch isn't why you're broke.' Beat 2 then says it costs $1,456 a year, and beat 3 says swap it. Pick one idea. Either keep the permission angle ('You're allowed to buy lunch. Just know the number.') or the swap angle ('Your $28 lunch costs $1,456 a year.'). The swap angle is stronger and fits the 'You budget $X for your [named thing]. It costs $Y.' pattern from the playbook.",
-      "The last beat says 'Keep the lunch. Keep $832.' But the swap means giving up the $28 lunch for a $12 one. Write 'Same lunch break. $832 kept.' or 'Still lunch. Just $12 of it.' The caption's 'you still get lunch' is fine, but the on-screen text must match it.",
-      "Beat 3 versus card has four numbers ($28, $1,456, $12, $624), and the beat text adds a fifth ($832). The playbook caps frames at 2 numbers. Cut it down to '$28 lunch' vs '$12 lunch', with only '$1,456' and '$624' as the big values. Drop the '$1,456' and '$624' notes ('a year, once a week') and let the voice say '$832 kept' instead.",
-      "Beat 1 has visual: null, so the hook beat has nothing to look at. Add a receipt with named items, like 'Friday lunch $28', or a simple card showing '$28 x every Friday'. Beat 2's on-screen text 'It's the ==52 weeks==' is an abstract highlighted word, which the playbook says to stop. Use '$28 x 52 = $1,456' on screen, or '1 lunch. 52 Fridays.'",
-      "Add a dry loop-back and a clearer action. The CTA 'Save this for payday' is generic. Try 'Set a $16 transfer every Friday' ($28 - $12 = $16, which is $832 a year) and end with 'Lunch is fine. Fridays add up.' The caption just repeats the hook, so rewrite it to add the Friday-transfer action. Consider tying it to the new-year moment, since this posts on Dec 28."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6.9,
     "pass": false,
@@ -3448,6 +3403,54 @@
       "Beat 3 voice line says 'Example: $780 plus $370 is $1,150.' That puts three numbers in one beat, and the screen shows only $1,150. Make the screen a short math visual: '$780 card', '+ $370 pay-later', '= $1,150' with the last line highlighted. Or keep the single big number and cut $780 and $370 from the voiced line. Put 'Example' on screen as a caveat.",
       "Stakes: $1,150 once is modest, and nothing makes it hurt. Add one consequence line the screen can show, such as 'Pay-later stacked on rent' with a small payment, or 'at 24% the card costs about $X a month'. Be careful not to invent figures. Alternatively, make the stakes the relief: 'Most people guess low.' Only use that if it's phrased as an example rather than a stat.",
       "Visual: beats 1 and 4 are text-only, and beat 2 is a checklist with nothing to look at. Make beat 1 a phone or statement screen with the total shown as '$___'. Make beat 4 a flip: '$___ scary' crossed out to 'Not looking = scary'. The last beat should end on a rule to remember, such as 'Look tonight. 5 minutes.', so it works as the do-it-today action. Also check the 'send to a friend' CTA isn't used two posts in a row. A save CTA fits this checklist better."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: \"24 due dates\" isn't guaranteed. Six plans bought the same day share dates, so you'd have 24 payments on fewer dates. Say \"24 payments\" in the beat 3 line, text and visual label (\"24 payments from 6 little plans\"). Change the checklist item \"Every due date\" to \"Every payment date\" so it stays consistent.",
+      "Stakes: the felt number never appears. Add one line that totals it, such as \"$75 due every two weeks\" (6 x $12.50) or \"$300 in $12.50 slices\". Show that on the count visual instead of only \"24\". It's a real hit to a $2,800 paycheck and it's the reason to save the post.",
+      "Number overload: $12.50, six, $50, four, 24 and 6 again all appear in about 15 seconds. The receipt shows \"[-$50]\" six times, which repeats the same number. Show the $12.50 payment on each receipt row (\"Sneakers  4 x $12.50\") and drop the $50. Then the receipt matches the hook and leads straight to the 24 payments. Also remove the literal brackets in \"[-$50]\", which look like a formatting glitch.",
+      "Beat 1 has text only and no visual, and beat 2's on-screen text \"Six small buys\" repeats the receipt title. Give beat 1 a visual, such as a stack of six \"Payment due\" phone notifications or a checkout button with \"4 x $12.50\" circled. Cut the duplicate text so a sound-off viewer sees the scene immediately.",
+      "Voice and talkability: there's no side taken and no permission. Beat 4 just instructs. Add a stance in the older-sibling voice, such as \"Split it if you want. Just count it.\", to push people to reply \"this is me\". Put the caveat \"Example: six $50 buys\" on screen in beat 2, not only in the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "Accuracy: '$75 every two weeks' is only true if all six plans started the same day. Plans bought on different days give 24 separate due dates, not four $75 dates. Fix beat 3 and the caption to 'up to $75 due in one two-week stretch'. Alternatively say 'if you bought them all this week'. Keep 'Example' on screen, since the numbers are illustrative.",
+      "Number pile-up (the playbook's stop-doing): beat 3 shows 6 x $12.50, $75, 24 and 6 plans in a single frame. Cut the label to '==$75== every two weeks' and drop '6 x $12.50' and the repeated '24 payments from 6 little plans'. Move '24' to beat 4, where '24 payments. One page.' already lands. Beat 3's text and its visual label also say the same sentence twice.",
+      "Stakes feel thin because the buys total only $300. Make the felt number the cost to the paycheck: '$75 out of every paycheck' or '$150 a month gone before rent'. $75 biweekly is about $162 a month, so check the figure before using it. Lead with one number rather than a chain.",
+      "The hook shows the scene but never says what the plan is. A cold viewer sees '$12.50' and has to guess. Put 'pay-in-4' in the beat 1 label, replacing 'sound familiar?'. Use something like 'every pay-in-4 checkout', which also tells the right people it's for them.",
+      "The close doesn't loop back to the hook, and the send angle is missing. Change beat 4's line to 'It's only $12.50 until it's six of them. Count them today.' Then make the caption's last line one CTA that names a person: 'Save this for payday. Send it to the friend who says \"it's only $12.50.\"' Keep it to one CTA, and use the send version only if the last post was a save."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the beats say 'one paycheck' but the caption says 'one two-week stretch'. Your audience is paid monthly, so pick one. Write 'due in the same two weeks' everywhere, or drop the paycheck framing. The math itself checks out: 6 x $12.50 = $75, and 6 x 4 = 24.",
+      "Stakes: '$75' is too small to feel. The real shock is $300 owed on 'only $12.50' buys. Make beat 3 '$300 owed, $75 every two weeks' with a 'Example' tag. Keep 24 as the closing number, but cut one of the others so no beat has more than 2 numbers.",
+      "Receipt visual: the total line reads 'Plans open: 6', which is the number the viewer already knows. Change it to 'Payments due: 24', or add a 'x4 each' column. That puts the reveal on the receipt and not only in the voiceover. Also, the title says '$50 buys' while every row shows $12.50, so the viewer has to do math. Put '$50' on a few rows, e.g. 'Sneakers $50 (4 x $12.50)'.",
+      "Beat 2 text 'Each one feels small' is filler and sits next to a receipt that already shows it. Replace it with the turn, e.g. '6 plans. 24 due dates.'. Then beat 3 can carry the money amount.",
+      "Visual variety: beats 1 and 3 are both 'count' big numbers, so the reel has two near-identical frames. Make beat 3 a mini calendar or table of due dates, e.g. 'Jan 5: $75 / Jan 19: $75 / Feb 2: $75 / Feb 16: $75'. That shows the pile-up and sets up the 'list every due date' action."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "Accuracy: beat 2 says '24 due dates', but beat 3 shows 4 dates (Jan 5, 19, Feb 2, 16) and the caption says '24 payments'. Six same-day plans make 24 payments on 4 dates. Change beat 2 text to '6 plans. ==24== payments.' and keep 'payments' in every beat, caption and the brief angle.",
+      "Accuracy: '$300 owed' on Jan 5 is off, because the first $12.50 of each plan is paid at checkout, so $225 is still owed after day one. Write '$300 total' or '$75 every two weeks' instead. Also say the dates assume all six were bought the same day, on screen, e.g. 'Example: all bought Jan 5'.",
+      "Number overload: $12.50, six, $50, 24, $300 and $75 all appear, and 24 shows up in three beats. Playbook says one new number per beat. Beat 2 gets 24. Beat 3 gets only '$75 every two weeks'. Beat 4 loses the repeat: 'Write every date on one page.' Drop the $300 headline or keep it only in the caption.",
+      "Stakes and visual: the beat 3 bars are four identical $75 bars, which are flat and show nothing. Show the real pain instead: one bar for 'Your $75 pay-in-4 bill' against a bar for 'Your usual $0 pay-in-4 bill', or a calendar with 4 dates circled. Alternatively, voice 'That's $150 a month gone before rent' only if the example states the pay cycle. A paycheck-scale number lands harder than a $300 total.",
+      "Talkability and shareability: the reel takes a mild side ('Split it if you want') but invites no reply or send. Beat 4 could say 'Count yours. I'll wait.' to pull the 'this is me' reaction. Keep the single save CTA, since it's the right pick here. In the caption, replace 'How many plans are open?' with 'What's your number?' so it's answerable in 3 words and drives comments."
     ]
   }
 ]

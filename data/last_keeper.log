@@ -38,3 +38,24 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[reel] ok
 [autopilot] voice: 4 lines, 16.4s
+[autopilot] generate: 2027-01-04-1830-add-up-your-holiday-card-and-pay-later-t-r1 (reel, editor 6.5, hook #14 score 84, grade 0.9, gate pass)
+[autopilot] keeper: replaced 2027-01-04-1830-add-up-your-holiday-card-and-pay-later-t (gate: Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.) -> 2027-01-04-1830-add-up-your-holiday-card-and-pay-later-t-r1
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-05 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-05 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 52/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ['Accuracy: "24 due dates" isn\'t guaranteed. Six plans bought the same day share dates, so you\'d have 24 payments on fewer dates. Say "24 payments" in the beat 3 line, text and visual label ("24 payments from 6 little plans"). Change the checklist item "Every due date" to "Every payment date" so it stays consistent.', 'Stakes: the felt number never appears. Add one line that totals it, such as "$75 due every two weeks" (6 x $12.50) or "$300 in $12.50 slices". Show that on the count visual instead of only "24". It\'s a real hit to a $2,800 paycheck and it\'s the reason to save the post.']
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: '$75 every two weeks' is only true if all six plans started the same day. Plans bought on different days give 24 separate due dates, not four $75 dates. Fix beat 3 and the caption to 'up to $75 due in one two-week stretch'. Alternatively say 'if you bought them all this week'. Keep 'Example' on screen, since the numbers are illustrative.", "Number pile-up (the playbook's stop-doing): beat 3 shows 6 x $12.50, $75, 24 and 6 plans in a single frame. Cut the label to '==$75== every two weeks' and drop '6 x $12.50' and the repeated '24 payments from 6 little plans'. Move '24' to beat 4, where '24 payments. One page.' already lands. Beat 3's text and its visual label also say the same sentence twice."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.4) -> rewrite: ["Accuracy: the beats say 'one paycheck' but the caption says 'one two-week stretch'. Your audience is paid monthly, so pick one. Write 'due in the same two weeks' everywhere, or drop the paycheck framing. The math itself checks out: 6 x $12.50 = $75, and 6 x 4 = 24.", "Stakes: '$75' is too small to feel. The real shock is $300 owed on 'only $12.50' buys. Make beat 3 '$300 owed, $75 every two weeks' with a 'Example' tag. Keep 24 as the closing number, but cut one of the others so no beat has more than 2 numbers."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.6s
