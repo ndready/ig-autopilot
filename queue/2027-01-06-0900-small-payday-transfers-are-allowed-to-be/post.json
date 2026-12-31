@@ -1,0 +1,148 @@
+{
+  "date": "2027-01-06",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Small payday transfers are allowed to be enough",
+  "angle": "Example: $50 every payday on a biweekly schedule is $1,300 in a year, so small isn't pointless.",
+  "pillar": "guilt_free",
+  "score": 75,
+  "hook_formula": 20,
+  "hook": "Your ==$50== transfer isn't embarrassing.",
+  "style": "myth",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Your ==$50== transfer isn't embarrassing.",
+      "score": 84
+    },
+    {
+      "formula": 12,
+      "text": "\"$50 a payday? That's it?\" ==Yes==.",
+      "score": 72
+    },
+    {
+      "formula": 14,
+      "text": "For everyone ashamed of a ==$50== transfer.",
+      "score": 68
+    },
+    {
+      "formula": 22,
+      "text": "Saving big is the myth. ==Small== works.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you ==small== saving counts.",
+      "score": 60
+    }
+  ],
+  "caption": "Your $50 transfer isn't embarrassing.\nExample: $50 every payday, paid biweekly, is $1,300 in a year. That's your first $1,000 plus a buffer.\nSend this to the friend who says saving $50 is pointless.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 5,
+    "numbers": 6,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 3 puts too many numbers on one frame. The text is '$50 x 26 = $1,300' and the label adds 'first $1,000'. That's four numbers, and the playbook max is 2 per frame. Cut the label to 'your first ==$1,000==, plus a buffer' and show the math only on the line, or the reverse. Don't show both.",
+      "$50 is repeated in the hook, beat 1, beat 3, beat 4 and the caption, and $1,300 is revealed in both beat 2 and beat 3. The playbook says one new number per beat. Beat 2 should deliver the surprise ('$1,300 by next January') and beat 3 should show the how ('26 paydays'). Beat 4 should drop the $50 and say 'Set it up today', or 'Pick your number. Set it today.'",
+      "The audience is paid monthly, but the example is biweekly. A monthly-paid reader gets $600, not $1,300, and may think 'not me'. Add a quick on-screen swap in beat 3 or 4, like 'Paid monthly? $50 x 12 = $600. Make it $100.' That keeps the post honest and makes it fit more viewers. It also fixes the 'is $50 really enough' doubt.",
+      "Beat 4 contradicts itself. The line says 'Pick a number you won't miss' and then hands them $50. Change it to 'Start with $50. Raise it when it stops hurting.' The beat also has no visual. Add a checklist or a phone transfer-screen mock showing 'Payday: $50 -> Savings' so the sound-off viewer sees the action.",
+      "Beats 1 and 3 are both 'count' visuals, and beat 1 is just a number on a card. Make beat 1 show a scene: a phone savings screen with a '$50' transfer and a sheepish label. Make beat 3 a growth or stacking visual that climbs from $50 to $1,300 across 26 paydays, so the loop back to the hook is visible. The 'sheepish?' label is vague. Use 'the shame' or 'sound familiar?'.",
+      "Talkability and stakes are soft. $1,300 is nice but not surprising, and 'small is okay' is a common take. Take a firmer side in the caption: 'Skipping the transfer because it's only $50 costs you $1,300.' Then end with a 3-word comment question, such as 'What's your number?' The caption's send CTA is fine, but make it more specific: 'the friend who says $50 is pointless'."
+    ]
+  },
+  "scheduled_at": "2027-01-06T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 202",
+  "beats": [
+    {
+      "line": "Your $50 transfer isn't embarrassing.",
+      "text": "Your ==$50== transfer isn't embarrassing.",
+      "label": "sheepish?",
+      "visual": {
+        "type": "count",
+        "number": "$50",
+        "label": "your ==payday== transfer"
+      },
+      "cta": false
+    },
+    {
+      "line": "It sounds small. Paid biweekly, it isn't.",
+      "text": "Small isn't ==pointless==",
+      "label": "the myth",
+      "visual": {
+        "type": "flip",
+        "myth": "$50 sounds small",
+        "fact": "$1,300 by next January",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "$50 times 26 paydays is $1,300. Your first $1,000, plus a buffer.",
+      "text": "$50 x 26 = ==$1,300==",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,300",
+        "label": "your first ==$1,000== plus a buffer",
+        "note": "Example: $50, paid biweekly"
+      },
+      "cta": false
+    },
+    {
+      "line": "Pick a number you won't miss. Set a $50 transfer for payday.",
+      "text": "Set ==$50== up today",
+      "label": "remember",
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your ==$50== transfer isn't embarrassing.",
+  "cover_sub": "small still adds up",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 16.507
+  }
+}

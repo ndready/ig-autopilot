@@ -70,3 +70,16 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 17.7s
+[autopilot] generate: 2027-01-06-0745-start-the-christmas-pot-in-january-so-de (reel, editor 6.5, hook #19 score 84, grade 1.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Stakes are the weak spot. $1,300 a year is fine, but the draft doesn't frame it against anything. In the count beat, add a one-line tie to the promise: '$1,300 is your first $1,000 plus a buffer' (shown on screen, not just voiced). That makes one number feel like progress instead of a small total.", 'Hook \'"$50 a payday? That\'s it?" Yes.\' is a quote opener with a dismissive tone. It\'s closer to a feeling than a calculation, which is good, but it\'s a bare dialogue with no named person or scene. Try \'Your $50 transfer isn\'t embarrassing.\' It names the thing they own, takes their side, and has one number. The playbook says \'Your [named thing] ... $X\' held best.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Beat 3 puts too many numbers on one frame. The text is '$50 x 26 = $1,300' and the label adds 'first $1,000'. That's four numbers, and the playbook max is 2 per frame. Cut the label to 'your first ==$1,000==, plus a buffer' and show the math only on the line, or the reverse. Don't show both.", "$50 is repeated in the hook, beat 1, beat 3, beat 4 and the caption, and $1,300 is revealed in both beat 2 and beat 3. The playbook says one new number per beat. Beat 2 should deliver the surprise ('$1,300 by next January') and beat 3 should show the how ('26 paydays'). Beat 4 should drop the $50 and say 'Set it up today', or 'Pick your number. Set it today.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.7) -> rewrite: ['Accuracy error in beat 2: "Every other payday, that adds up to $1,300 by next January." $50 every other payday is 13 transfers, or $650. The $1,300 comes from 26 biweekly paydays, which is every payday. Write "Every payday, that\'s $1,300 by next January." Beat 3\'s growth visual (13 = $650, 26 = $1,300) is correct, so the voiceover contradicts the screen.', 'Too many numbers for a 10-18 second reel: $50, $1,300, 26, $650, $100, $1,000, $1,200. The playbook says one new number per beat. Cut the "$1,000, plus a buffer" line from beat 3 and let $1,300 be the only big number. Beat 3 can then just say "26 paydays. Same $50 each time."']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 16.5s
