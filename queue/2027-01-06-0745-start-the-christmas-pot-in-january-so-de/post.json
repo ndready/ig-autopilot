@@ -1,0 +1,181 @@
+{
+  "date": "2027-01-06",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Start the Christmas pot in January so December never lands on a card",
+  "angle": "Example: $777 of gifts is about $15 a week, so you'd have about $780 by next December with no card or pay-later plan.",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 19,
+  "hook": "Your December gifts cost ==$780==. Your card adds more.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your December gifts cost ==$780==. Your card adds more.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Gifts aren't the problem. Paying ==24%== for them is.",
+      "score": 78
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to buy the gifts. Skip the ==interest==.",
+      "score": 74
+    },
+    {
+      "formula": 10,
+      "text": "If December always lands on your card, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you December ==starts== in January.",
+      "score": 64
+    }
+  ],
+  "caption": "Your December gifts cost $780. Your card adds more.\nExample: $780 of gifts is $65 a payday from January. Carried a year on a 24% card, it's about $187 extra. Buy the gifts. Skip the interest.\nSend this to the friend who puts all the gifts on the card.\nWhat's your December number?\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 91,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 9,
+    "numbers": 6,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: '$187 more' assumes the full $780 sits on the card for 12 months with no payments, and that's rarely how people carry gift debt. Keep the 'Example: 24% APR, 12 months' caveat on screen and say it aloud as 'if you carry it a year'. Change the beat 2 line to 'Carry it a year at 24% and that's about $187 extra.'",
+      "Accuracy: '$65 a payday' only reaches $780 if you're paid monthly. Twice-a-month readers would save $1,560. Write 'monthly payday' or '$65 a month' in beat 3 and in the caption so the 12 x $65 math is obvious. The brief's $15 a week version also works if you want it weekly.",
+      "Number stacking: the draft uses $780, $187, $65 and 24%, then repeats $65 and 24% in the last beat and the caption. The playbook says one new number per beat. Cut '24%' from the closing line, which should be 'Buy the gifts. Skip the interest.' The $65 action then lives only on the checklist.",
+      "Beat 4 does too much. It has a spoken line with three ideas, a headline and a 3-item checklist, and it repeats the 'Gifts aren't the problem' hook line from hook #2. Trim the checklist to 2 items, 'Open a Christmas pot' and 'Schedule $65 on payday'. Delete 'Gifts never touch the card', since the on-screen rule already implies it.",
+      "CTA overload: the caption has a send CTA ('Send this to the friend...') and a comment question ('What's your December number?'), and the reel also has cta:true. Use one CTA only. Because the playbook says to alternate, pick the send CTA and name who: 'Send this to the friend who says \"I'll put it on the card\".' Drop the question.",
+      "Hook: '$780' is a clean single number, and 'Your card adds more' is a decent tension, but it's vague. Try 'Your December gifts cost $780. Your card makes it $967.' That puts the net number in the hook, so beat 2 doesn't have to introduce it, and the last beat can loop back to it.",
+      "Visual: beat 1 has no visual, only text. Add a receipt or gift list showing 3 named items (kids' gifts, the group-chat secret Santa, the family dinner) adding up to $780. Beat 2's versus and beat 3's growth work, but the final checklist plus headline is text-heavy. A single large '$65 on payday' would hold a sound-off viewer better."
+    ]
+  },
+  "scheduled_at": "2027-01-06T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 201",
+  "beats": [
+    {
+      "line": "Your December gifts cost $780. Your card adds more.",
+      "text": "Your December gifts cost ==$780==. Your card adds more.",
+      "label": "december",
+      "cta": false
+    },
+    {
+      "line": "On a 24% card, that's about $187 more.",
+      "text": "The card adds ==$187==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "on the card",
+          "value": "$187",
+          "note": "Example: 24% APR, 12 months"
+        },
+        "right": {
+          "label": "in a pot",
+          "value": "$0",
+          "note": "same gifts, no interest"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Or $65 a payday. Done by December.",
+      "text": "$65 a ==payday==",
+      "label": "the math",
+      "visual": {
+        "type": "growth",
+        "title": "Example: $65 a ==payday==",
+        "items": [
+          [
+            "Jan",
+            "$65"
+          ],
+          [
+            "Apr",
+            "$260"
+          ],
+          [
+            "Aug",
+            "$520"
+          ],
+          [
+            "Dec",
+            "$780"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Gifts aren't the problem. Paying 24% is. Set a $65 payday transfer today.",
+      "text": "Christmas pot: ==$65== on payday",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==today==",
+        "items": [
+          "Open a Christmas pot",
+          "Schedule $65 on payday",
+          "Gifts never touch the card"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Your December gifts cost $780",
+  "cover_sub": "your card adds more",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.744
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-06T09:45:00-05:00",
+    "status": "queued"
+  }
+}

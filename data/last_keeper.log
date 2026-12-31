@@ -52,3 +52,21 @@
 [autopilot] generate: editor 6.6 (best 6.7) -> rewrite: ["The brief's order is bills, future you, left to spend, then fun. The table and checklist skip 'future you' entirely. $2,800 - $1,500 - $108 = $1,192 'left to spend' implies $0 saved, which undercuts the first-$1,000 promise. Add a row such as 'Future you [-$200]' and change the left-to-spend result to $992. Add a checklist item 'Move savings first'.", "'Most zero-fun budgets get dropped by February' (slide 2) reads like a stat we can't back, and the playbook bans claims the post can't support. Rewrite it as 'A budget with no fun is easy to quit by February' or 'You'll want out of it by February'. Same fix for 'Cut fun to zero = Borrowing': soften it to 'Cut fun to zero = Guilt later'."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2027-01-05-1000-give-fun-its-own-line-in-the-january-bud-r1 (carousel, editor 6.7, hook #22 score 88, grade 4.4, gate pass)
+[autopilot] keeper: replaced 2027-01-05-1000-give-fun-its-own-line-in-the-january-bud (design lint error) -> 2027-01-05-1000-give-fun-its-own-line-in-the-january-bud-r1
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-06 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["The math checks out: 340+160+95+100+82 = $777, and $777 / 52 is about $15. But $777 and $780 sit side by side and read like a typo, and $777 looks invented. Make the total $780 so it equals $15 x 52 exactly (e.g. Coworkers $100, Wrapping and shipping $80). Then the receipt total and the final count are the same number and the 'about' goes away.", "There's no do-it-today action. The last beat only says 'remember', and the only CTA is the generic caption line. Change the last beat's line to 'Set a transfer today. $15 a week, or $65 on payday.' Set the on-screen text to 'Start the pot this week', so it loops back to the hook."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Hook 'Start in January and December costs $15 a week.' reads like a calculation, not a feeling. A tired thumb has to work out what 'December costs $15 a week' means. Lead with the felt scene and move the number to beat 3. Try: 'December isn't a surprise. Your card just acts like it is.' That is your best line, and it's currently buried in beat 2.", "Pick one cadence. The audience is paid monthly, so $15 a week is a mismatch. Beat 4's line 'Set a transfer today. $15 a week, or $65 on payday.' gives two options and two numbers. Say 'Set a $65 transfer for payday' and drop the weekly figure everywhere, including the hook."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.4) -> rewrite: ["Beat 1 hook, 'Your card ==acts== like it is': it has no number or named scene, and the playbook says the best-held reels open with a named thing plus one number. Try 'Your December gifts cost $780. Your card adds more.' or 'December is $65 a payday if you start now.' Both are under 10 words and need no math.", "Beat 2 receipt: it shows 5 line items plus a total, which is 6 numbers in one frame. The editor rule is max 2 numbers per frame, and a sound-off viewer will read none of them. Cut it to 3 named rows (Family gifts, Friends, Coworkers) with the total $780 circled. Or show a card statement with just one line, 'Holiday gifts $780'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.7s
