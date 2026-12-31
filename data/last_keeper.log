@@ -83,3 +83,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 16.5s
+[autopilot] generate: 2027-01-06-0900-small-payday-transfers-are-allowed-to-be (reel, editor 6.7, hook #20 score 84, grade 2.6, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2027-01-06 gate failed (2): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.', 'Slides [3] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['The math checks out: 3 gifts x 3 remaining $50 payments = 9 payments = $450, and each date is 3 x $50 = $150. But $450 shows up on the cover, the receipt total, the big number, the versus slide, the math slide and the caption. Cut the big-number slide (slide 4) or merge it into the cover. Slide 5 (versus) mostly repeats it too. Replace one of them with the feeling slide (see note 4) so the post keeps one new number per slide.', "The receipt on slide 3 shows only 'Jan 3 [-$150]', so a viewer can't see why it's $150. Change the rows to 'Jan 3 · 3 gifts x $50  [-$150]' or name the items ('Mom gift $50, Dad gift $50, Sam gift $50'). Make the title 'Example: three $200 gifts, pay-in-4'. That puts the caveat on screen, where the playbook wants it, instead of only on the last slide."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 7 (best 7) -> rewrite: ["Slides 3 and 4 show the same data twice. The table has $150 on each of three dates, and the split slide repeats $150 four times and adds a new $600. That breaks the 'one new number per beat' rule. Cut the split slide, or swap it for a `bars` or `big_number` slide showing '$150 paid in December vs $450 still to come'. That gives the visual variety the deck lacks, since it is currently step, table, split, step, checklist, table.", "The table title 'Example: three $200 gifts. Each date, 3 x $50.' makes the reader do math on the one slide that should feel like a receipt. Use 'Example: three $200 gifts, $50 left on each' and label the rows 'Jan 3: 3 payments, $150'. Put the $450 total in the last row, where it already is, as the payoff."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.8 (best 7) -> rewrite: ["The $450 is repeated on the cover, the slide 3 total, the slide 4 versus card and the slide 7 total. The playbook says one new number per beat. Keep $450 on the cover and the slide 3 total only. Change the versus card to show the shape of the problem, not the same sum again, e.g. '1 payment at checkout' vs '3 more per gift, all in January'.", "Slides 2 and 5 make the same point, that you forget the dates and each app only reminds you of its own payment. Both are text-only step slides, so the middle of the deck is wordy and repetitive. Cut slide 5 or turn it into a visual: three app icons labelled 'Jan 3', 'Jan 17', 'Jan 31', and 'nobody shows $450' as the caption."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

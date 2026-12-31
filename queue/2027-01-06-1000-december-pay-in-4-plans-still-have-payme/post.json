@@ -1,0 +1,212 @@
+{
+  "date": "2027-01-06",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "December pay-in-4 plans still have payments due in January",
+  "angle": "Example: three $200 gifts with $50 payments left on Jan 3, 17 and 31 is $450. Receipt with dates, then list your own due dates.",
+  "pillar": "debt_basics",
+  "score": 75,
+  "hook_formula": "Named scene + one number (feeling first)",
+  "hook": "Your December gifts still have ==$450== left to pay.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 87,
+  "hooks": [
+    {
+      "formula": "#6 The Receipt",
+      "text": "December's pay-in-4 still has ==$450== left in January.",
+      "score": 72
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you December's gifts bill you in ==January==.",
+      "score": 70
+    },
+    {
+      "formula": "#20 Permission",
+      "text": "You're allowed to ==check== what December still owes.",
+      "score": 64
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "If you split gifts in four, ==read this==.",
+      "score": 60
+    },
+    {
+      "formula": "Named scene + one number (feeling first)",
+      "text": "Your December gifts still have ==$450== left to pay.",
+      "score": 87
+    }
+  ],
+  "caption": "Your December gifts still have $450 left to pay.\nExample: three $200 gifts on pay-in-4, with $50 payments due Jan 3, 17 and 31. Swipe for the receipt, then list your own dates.\nSend this to the friend who says it's only $50.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.4,
+    "hook_words": 9,
+    "numbers": 22,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 7,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Slides 3 and 4 show the same data twice. The table has $150 on each of three dates, and the split slide repeats $150 four times and adds a new $600. That breaks the 'one new number per beat' rule. Cut the split slide, or swap it for a `bars` or `big_number` slide showing '$150 paid in December vs $450 still to come'. That gives the visual variety the deck lacks, since it is currently step, table, split, step, checklist, table.",
+      "The table title 'Example: three $200 gifts. Each date, 3 x $50.' makes the reader do math on the one slide that should feel like a receipt. Use 'Example: three $200 gifts, $50 left on each' and label the rows 'Jan 3: 3 payments, $150'. Put the $450 total in the last row, where it already is, as the payoff.",
+      "The cover says 'Your December gifts still have $450' but the number is an invented example. The caveat only appears in the caption and on slide 3. Add a small on-screen line to the cover sub, such as 'Example: three $200 gifts on pay-in-4'. Then 'Three gifts. Three dates. Here's the receipt.' can become 'Here's what one December looks like.' The cover then stays honest and the reader still feels seen.",
+      "The last slide has two CTAs: 'Send this to the friend who says it's only $50' and 'Follow for one money page a day'. The slide before it asks to screenshot, which is a save action, so the post gives three asks. Keep the send line, which is good and names a person, and drop 'Follow for...' from the slide. Keep follow only in the caption if needed. Remember the playbook says to alternate send and save CTAs.",
+      "Talkability is mild. 'Split it if you want. Just know the dates.' takes the reader's side but doesn't push back on anything. Slide 5's 'None of them add it up' is an absolute claim you can't back up. Say 'Each app reminds you of its own payment, not the total.' For a bolder stance, put a debatable line on slide 2, such as 'Pay-in-4 isn't the problem. Forgetting the dates is.' That gives people something to agree with or argue about."
+    ]
+  },
+  "scheduled_at": "2027-01-06T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 203",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "Your December gifts still have ==$450== left to pay.",
+      "sub": "Three gifts. Three dates. Here's the receipt.",
+      "kicker": "receipt check"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Pay-in-4 feels finished at checkout.",
+      "body": "Split it if you want. Just know the ==dates==."
+    },
+    {
+      "template": "table",
+      "kicker": "receipt",
+      "title": "Example: three $200 gifts. Each date, 3 x $50.",
+      "rows": [
+        [
+          "Jan 3",
+          "[-$150]"
+        ],
+        [
+          "Jan 17",
+          "[-$150]"
+        ],
+        [
+          "Jan 31",
+          "[-$150]"
+        ]
+      ],
+      "total": [
+        "Left in January",
+        "[-$450]"
+      ]
+    },
+    {
+      "template": "split",
+      "title": "Your ==$600== of gifts",
+      "items": [
+        [
+          "Paid in December",
+          "$150"
+        ],
+        [
+          "Jan 3",
+          "$150"
+        ],
+        [
+          "Jan 17",
+          "$150"
+        ],
+        [
+          "Jan 31",
+          "$150"
+        ]
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the catch",
+      "title": "Every plan sends its own reminder.",
+      "body": "None of them add it up. That's how a ==small== payment becomes a surprise."
+    },
+    {
+      "template": "checklist",
+      "title": "Check this week",
+      "items": [
+        "Open each pay-in-4 app",
+        "Write down every due date",
+        "Add up what's left",
+        "Set that aside on payday"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Your January list",
+      "rows": [
+        [
+          "Due ___",
+          "[-$___]"
+        ],
+        [
+          "Due ___",
+          "[-$___]"
+        ],
+        [
+          "Due ___",
+          "[-$___]"
+        ]
+      ],
+      "total": [
+        "Left in January",
+        "[-$___]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who says it's only $50.",
+      "body": "Examples, not advice. Follow for one money page a day."
+    }
+  ],
+  "alt_text": "Carousel in receipt style. A receipt shows an example of three $200 gifts on pay-in-4, with $150 due on Jan 3, Jan 17 and Jan 31, for $450 left in January. A split shows the $600 of gifts: $150 paid in December and $150 due on each January date. Later slides give a four-step checklist for this week and a blank table to fill in your own due dates.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-06T12:00:00-05:00",
+    "status": "queued"
+  }
+}
