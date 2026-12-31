@@ -1,50 +1,6 @@
 [
   {
     "kind": "threads",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Lint fail: 4 dollar amounts and a worked example. Cut to one number or none.",
-      "'$40' and '$198' assume specific rates (4% and about 20%) that aren't stated. Just say ~20% on the card.",
-      "The tug-of-war image is fresh. Keep it.",
-      "'savings pay you pennies' says the point without math, in one second."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6,
-    "pass": false,
-    "notes": [
-      "Accuracy error: '$200 a month or $50 a week? same money.' $200 x 12 = $2,400 and $50 x 52 = $2,600, so it isn't the same money.",
-      "Open with a feeling (monthly saving feels far away) instead of two dollar amounts with a question mark.",
-      "Keep the poll options. They're short and clear.",
-      "The 'that's my vote' stance is good. Make it sharper."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.6,
-    "pass": false,
-    "notes": [
-      "'rate your january paycheck plan' is a worksheet prompt, not a person with a view.",
-      "Lead with the funny truth: 'we'll see' isn't a plan.",
-      "'nobody's grading' is filler. Cut it.",
-      "End on a 3-word answerable ask, like 'score yours, 1 to 10'."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "The crash-diet metaphor is good and a little bold. Keep it.",
-      "Weak line: 'the spending comes back hungry.' It's stated as universal fact. Soften with 'often'.",
-      "'$40 a week of planned fun lasts longer' is the only action. Name what the fun is (a Friday dinner) to make it concrete.",
-      "Stakes are small. Say what the plan protects, e.g. the rest of the month."
-    ]
-  },
-  {
-    "kind": "threads",
     "overall": 6.1,
     "pass": false,
     "notes": [
@@ -3457,6 +3413,54 @@
       "Slide 6 'big' uses '1/3' as the number and adds a new $1,300 rent just to make a comparison. That is a new number, an unexplained 'Example rent.' caption, and a weaker figure than $450. Show '$450' in big type with 'more than a third of a $1,300 rent' as the label. Or use the $1,200 rent from our other examples and drop the fraction.",
       "Talkability is low because nothing invites a reply and the post takes no side. Slide 2 'Pay-in-4 isn't sneaky' mostly defends the apps. Take the reader's side instead: 'No app adds it up for you. So you do.' Then end the caption with a 3-word question, like 'How many apps?', and add one friend send line, like 'Send to the friend who says it's only $50'. Keep it to one CTA, so make the save or the send the only ask.",
       "The cover is good (named scene plus one number), but 'left to pay' is flat. Try 'Your December gifts are still billing you ==$450==.' It's more alive and puts the feeling first. The final two slides are both 'screenshot/save' (the blank table, then a cta that repeats the ask). Merge them: keep the blank table as the payoff and make the cta short, 'Fill in your own dates today.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Stakes are the weakest part. '$4 a year' vs '$40' is a trivial gap, and it's the reason the hook doesn't land. Stay with the $1,000 example (it matches the pillar), but make the cost felt: 'Your $1,000 earned you $4 last year. A coffee.' Or end on the gap as one line: 'Same $1,000. $36 a year apart.' That's still small, so lean on the feeling and the permission, not the size.",
+      "Hook: 'Your savings account pays you $4 a year.' is clear, but it's a flat statement and reads like a stat. It also assumes the reader has $1,000 saved and earns 0.39%. Make it a named scene with the feeling first: 'Your savings pay you less than a coffee.' Then the $4 appears on screen in beat 1. Keep it 10 words or fewer and don't add a second number.",
+      "Accuracy and consistency: the hook says 'pays you $4 a year' as fact, but the angle says rates are examples. Beat 1 has no caveat and reads like the reader's actual account. Put 'Example: $1,000 at 0.39%' on screen in beat 1, not only in beat 2's quiz question. Also 0.39% of $1,000 is $3.90, so say 'about $4' on screen. The beat 4 line also says 'ten times the pay', which is right ($4 to $40), but the caption never mentions it. Pick one framing for every place.",
+      "The quiz is a weak mechanic. Options $4/$40/$400 make $40 obvious: the reader only has to pick the middle value, and $400 is absurd. Beat 2 and beat 3 also repeat the exact same question and options, so the reveal adds nothing. Fix: make the options closer and more tempting ($10 / $40 / $100), and have beat 3 show the answer growing as a bar or a count-up ($4 bar next to a $40 bar) instead of repeating the quiz card. That gives the sound-off viewer a different visual per beat.",
+      "Beat 4 gives no do-it-today action. 'Four or folks. Check your own rate today.' is vague: check where? Replace with one concrete step in a few words, e.g. 'Open your bank app. Find the rate.' Also tie back to the hook: 'Your $4 could be $40.' Missing is any take-a-side stance or permission: add 'Not your fault. Nobody tells you.' to take the reader's side, and it's the line people will reply to."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.8,
+    "pass": false,
+    "notes": [
+      "Hook 'Your $1,000 earned less than a ==coffee==.' is clear, but it's a flat fact. Take the reader's side and name the scene. Try: 'Your bank is paying you in pocket change.' Keep $4 on screen as the one number. Note the brief's hook ('Your savings account pays you $4 a year') is also stronger on specificity, so don't lose the $4.",
+      "Beat 2 line says 'At 0.39 percent, that's four dollars. At four percent?' and the on-screen text shows 0.39%, $4 and 4% in about five seconds. That is the number chain the playbook says to stop. Drop 0.39% from the voice. Say 'Same money, higher rate. Guess what it earns.' Leave the rates as small labels on the quiz and bars frames.",
+      "Beat 3 voiceover 'Forty dollars. Not your fault. Nobody tells you.' repeats $40 and the permission is generic. The bars visual already shows $4 vs $40. Replace it with a stance: 'Same money. Ten times the pay. You only had to move it.' Also fix the on-screen text: 'Same money, ==10x== the pay' is cleaner than '$4 vs $40' repeated in the bars title.",
+      "Stakes are thin. $36 a year doesn't make anyone feel anything. Add one net number that lands: '$36 extra a year, for one app tap' is still small, so try reframing with a bigger first pot, or show the gap as 'ten times'. Do not invent a bigger rate. If you keep $1,000, make 10x the headline instead of $40.",
+      "The final beat is a four-item checklist plus a voiceover that stacks three instructions ('Open your bank app. Find the rate.'). That breaks one idea, one action. Cut the checklist to 3 items and drop 'Check every January' and the 'Example rates' item from it. Put the caveat in a small on-screen line. Voice: 'Open your bank app. Find your rate. Is it your $4 or your $40?' That loops back to the hook."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Stakes are the weak spot. '$4 a year' vs '$40' is a trivial gap, so the 'ten times the pay' claim feels small. Say the gap in one line: 'That's $36 a year for one tap.' Or show the lift on a bigger, believable balance (e.g. a $1,000 fund you keep for 3 years). Don't bolt on a second chain of math.",
+      "Hook 'Your bank pays you $4 a year.' names no feeling and no scene. Try 'Your savings account is paying you in pocket change.' with $4 as the on-screen number, or 'Your $1,000 is earning about $4 a year.' Also, the draft hook list says 'bank' and the brief says 'savings account'. Pick one, and say 'savings account' since it is the thing they own. Also add 'Example' to the first frame so the claim is not read as fact.",
+      "Beat 1 repeats the hook. Line 'Your bank is paying you in pocket change.' and text 'Your bank pays you $4 a year.' say the same thing. Make beat 1 the scene (a savings balance of $1,000 with '$4 a year' circled) and keep the voice line different: 'That's $1,000 sitting there, earning about a coffee.' The coffee is a loose comparison, so only use it if you can keep it accurate.",
+      "Beat 3 repeats beats 1 and 2 again (the $4 and $40, again, plus 'ten times'). Three beats with the same two numbers. Cut the 'ten times' line and use the bars to show the gap in dollars ('+$36 a year'), or merge beats 2 and 3 so the quiz reveal IS the bars. Aim for 3 beats and about 12 to 14 seconds.",
+      "Quiz in beat 2: options $10 / $40 / $400 make the answer obvious, as $40 is the middle option and the others are clearly off. Make the wrong options tempting, like $4 / $40 / $100, or $15 / $40 / $75. Also the quiz question gives away the earlier number, so the reveal has no tension."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Hook: 'Your $1,000 is earning about ==$4== a year.' has two dollar amounts and no feeling. The brief's own hook, 'Your savings account pays you $4 a year.', is cleaner and has one number. Better still, add a feeling: 'Your savings account is paying you about $4 a year.' Put the example caveat in the first beat label, not only in the caption.",
+      "Stakes: the payoff is $36 a year, which is thin and the playbook says to avoid thin-stakes numbers. Don't invent a bigger outcome. Instead make the $36 feel real in the twist line: 'Same money. $36 more. Ten minutes.' Or show the gap as two bars ($4 vs $40) so the tenfold difference carries it, not the small dollar amount.",
+      "Beats 2 and 3 show the same quiz question twice, which wastes a beat. Beat 2's on-screen text says 'higher rate' but never shows '4%' (only the question does), so a sound-off viewer can't tell what the rate is. Change beat 2 text to 'Same $1,000 at 4%. Guess.' Change beat 3 to a bars visual ($4 vs $40) with '+$36' so the visuals vary.",
+      "Beat 4: the checklist items are vague. 'See what other accounts pay' isn't something you can do today. Write 'Open your bank app. Find the rate (APY).' and 'Compare it to the 4% example.' Keep the on-screen line 'Is yours $4 or $40?' and add 'Check yours today' as the one action. The 'Is yours...' question is fine but could be answered 'neither', so use 'What's your rate?' if you want comments.",
+      "Talkability and CTA: the angle is a correct but bland lesson, with no side taken. Add one line that takes the reader's side, e.g. 'Your account isn't broken. It's just not trying.' The send CTA in the caption ('the friend who says their savings are fine') is good, but check it's not a repeat of the last post, since the playbook says to use send CTAs at most every other post. Otherwise swap to a save CTA ('Save this for payday') and keep one CTA only."
     ]
   }
 ]

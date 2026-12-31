@@ -99,3 +99,21 @@
 [autopilot] llm[carousel] ok
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2027-01-06-1000-december-pay-in-4-plans-still-have-payme (carousel, editor 7, hook #Named scene + one number (feeling first) score 87, grade 2.4, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-06 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-06 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Stakes are the weakest part. '$4 a year' vs '$40' is a trivial gap, and it's the reason the hook doesn't land. Stay with the $1,000 example (it matches the pillar), but make the cost felt: 'Your $1,000 earned you $4 last year. A coffee.' Or end on the gap as one line: 'Same $1,000. $36 a year apart.' That's still small, so lean on the feeling and the permission, not the size.", "Hook: 'Your savings account pays you $4 a year.' is clear, but it's a flat statement and reads like a stat. It also assumes the reader has $1,000 saved and earns 0.39%. Make it a named scene with the feeling first: 'Your savings pay you less than a coffee.' Then the $4 appears on screen in beat 1. Keep it 10 words or fewer and don't add a second number."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Hook 'Your $1,000 earned less than a ==coffee==.' is clear, but it's a flat fact. Take the reader's side and name the scene. Try: 'Your bank is paying you in pocket change.' Keep $4 on screen as the one number. Note the brief's hook ('Your savings account pays you $4 a year') is also stronger on specificity, so don't lose the $4.", "Beat 2 line says 'At 0.39 percent, that's four dollars. At four percent?' and the on-screen text shows 0.39%, $4 and 4% in about five seconds. That is the number chain the playbook says to stop. Drop 0.39% from the voice. Say 'Same money, higher rate. Guess what it earns.' Leave the rates as small labels on the quiz and bars frames."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Stakes are the weak spot. '$4 a year' vs '$40' is a trivial gap, so the 'ten times the pay' claim feels small. Say the gap in one line: 'That's $36 a year for one tap.' Or show the lift on a bigger, believable balance (e.g. a $1,000 fund you keep for 3 years). Don't bolt on a second chain of math.", "Hook 'Your bank pays you $4 a year.' names no feeling and no scene. Try 'Your savings account is paying you in pocket change.' with $4 as the on-screen number, or 'Your $1,000 is earning about $4 a year.' Also, the draft hook list says 'bank' and the brief says 'savings account'. Pick one, and say 'savings account' since it is the thing they own. Also add 'Example' to the first frame so the claim is not read as fact."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 13.7s

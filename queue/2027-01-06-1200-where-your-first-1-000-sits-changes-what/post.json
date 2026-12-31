@@ -1,0 +1,168 @@
+{
+  "date": "2027-01-06",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Where your first $1,000 sits changes what it earns",
+  "angle": "Quiz: $1,000 earns about $4 a year at the 0.39% national average and about $40 near 4%. Label rates as examples, no bank names, end on checking your own rate today.",
+  "pillar": "first_1000",
+  "score": 72,
+  "hook_formula": 13,
+  "hook": "Your $1,000 is earning about ==$4== a year.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 13,
+      "text": "Your $1,000 is earning about ==$4== a year.",
+      "score": 84
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you your savings account pays ==pocket change==.",
+      "score": 72
+    },
+    {
+      "formula": 22,
+      "text": "Saving isn't the problem. Where it ==sits== is.",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ask your savings account for ==more==.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone whose savings account just ==sits== there.",
+      "score": 64
+    }
+  ],
+  "caption": "Your $1,000 is earning about $4 a year.\nExample rates, they change and vary by account: $1,000 at 0.39% earns about $4 a year, and near 4% about $40. That's $36 more for the same money.\nSend this to the friend who says their savings are fine.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 8,
+    "numbers": 3,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 4,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your $1,000 is earning about ==$4== a year.' has two dollar amounts and no feeling. The brief's own hook, 'Your savings account pays you $4 a year.', is cleaner and has one number. Better still, add a feeling: 'Your savings account is paying you about $4 a year.' Put the example caveat in the first beat label, not only in the caption.",
+      "Stakes: the payoff is $36 a year, which is thin and the playbook says to avoid thin-stakes numbers. Don't invent a bigger outcome. Instead make the $36 feel real in the twist line: 'Same money. $36 more. Ten minutes.' Or show the gap as two bars ($4 vs $40) so the tenfold difference carries it, not the small dollar amount.",
+      "Beats 2 and 3 show the same quiz question twice, which wastes a beat. Beat 2's on-screen text says 'higher rate' but never shows '4%' (only the question does), so a sound-off viewer can't tell what the rate is. Change beat 2 text to 'Same $1,000 at 4%. Guess.' Change beat 3 to a bars visual ($4 vs $40) with '+$36' so the visuals vary.",
+      "Beat 4: the checklist items are vague. 'See what other accounts pay' isn't something you can do today. Write 'Open your bank app. Find the rate (APY).' and 'Compare it to the 4% example.' Keep the on-screen line 'Is yours $4 or $40?' and add 'Check yours today' as the one action. The 'Is yours...' question is fine but could be answered 'neither', so use 'What's your rate?' if you want comments.",
+      "Talkability and CTA: the angle is a correct but bland lesson, with no side taken. Add one line that takes the reader's side, e.g. 'Your account isn't broken. It's just not trying.' The send CTA in the caption ('the friend who says their savings are fine') is good, but check it's not a repeat of the last post, since the playbook says to use send CTAs at most every other post. Otherwise swap to a save CTA ('Save this for payday') and keep one CTA only."
+    ]
+  },
+  "scheduled_at": "2027-01-06T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 204",
+  "beats": [
+    {
+      "line": "Your $1,000 is earning about four dollars a year.",
+      "text": "Your $1,000 is earning about ==$4== a year.",
+      "label": "example",
+      "visual": {
+        "type": "count",
+        "number": "$4",
+        "label": "a year on $1,000 at 0.39%. Example rate."
+      },
+      "cta": false
+    },
+    {
+      "line": "Same money, example rate near 4%. What's it earn?",
+      "text": "Same money, higher ==rate==. Guess.",
+      "label": "guess",
+      "visual": {
+        "type": "quiz",
+        "question": "Example: $1,000 at 4% earns in a year?",
+        "options": [
+          "$15",
+          "$75",
+          "$40"
+        ],
+        "answer": "$40"
+      },
+      "cta": false
+    },
+    {
+      "line": "About forty dollars. That's $36 more, same money.",
+      "text": "[+$36] a year, same money",
+      "label": "the twist",
+      "visual": {
+        "type": "reveal",
+        "question": "Example: $1,000 at 4% earns in a year?",
+        "options": [
+          "$15",
+          "$75",
+          "$40"
+        ],
+        "answer": "$40"
+      },
+      "cta": false
+    },
+    {
+      "line": "Find your own rate today. Is it four dollars, or forty?",
+      "text": "Is yours ==$4== or $40?",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Example rates. Check ==yours== today.",
+        "items": [
+          "Find your savings account rate",
+          "See what other accounts pay"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "guess the number",
+  "cover_text": "Your $1,000 is earning about ==$4== a year",
+  "cover_sub": "most people guess wrong",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.669
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-06T14:00:00-05:00",
+    "status": "queued"
+  }
+}
