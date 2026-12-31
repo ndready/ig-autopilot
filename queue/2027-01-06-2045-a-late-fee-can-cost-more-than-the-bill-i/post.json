@@ -1,0 +1,166 @@
+{
+  "date": "2027-01-06",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "A late fee can cost more than the bill it came from",
+  "angle": "Example: a $25 minimum paid a day late adds a $35 fee, so it becomes $60. Do it today: move the due date to the day after payday.",
+  "pillar": "spending_traps",
+  "score": 72,
+  "hook_formula": 17,
+  "hook": "Your ==$35== late fee cost more than the bill.",
+  "style": "receipt",
+  "source": "remix",
+  "trial": true,
+  "hook_score": 78,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Your ==$35== late fee cost more than the bill.",
+      "score": 78
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Late fees punish your ==calendar==, not your character.",
+      "score": 70
+    },
+    {
+      "formula": "20 Permission",
+      "text": "Forgetting a bill once doesn't make you ==bad with money==.",
+      "score": 64
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you a late fee can beat the ==bill==.",
+      "score": 63
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop setting due dates ==before== payday.",
+      "score": 62
+    }
+  ],
+  "caption": "Your $35 late fee cost more than the bill.\nExample: a $25 card minimum paid one day late, plus a $35 fee, is $60. Fees vary. Do it today: move the due date to the day after payday. Late monthly, that's $420 a year, and it's a calendar problem, not a you problem.\nSend this to the friend who pays everything the day it's due.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 76,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.6,
+    "hook_words": 9,
+    "numbers": 4,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "Beat 1 is text only, so the hook has nothing to look at. Show a phone alert or statement line with 'Late fee $35' circled, and keep the $25 off this frame. The playbook says every beat needs something to see.",
+      "The reel stacks numbers: $35, $25, $60, then dates 4th/5th/6th, then $420. The receipt frame alone carries three. Keep the receipt, but cut the 4th/5th/6th detail from the versus beat to 'due: before payday' vs 'due: day after payday'. Keep $420 as the only new number in its beat.",
+      "The ending is out of order. The reel closes on 'Calendar problem, not a you problem', and the do-it-today action sits in beat 3. Swap them: $420 first, then end on 'Move the due date to the day after payday', which loops back to the late fee in the hook. Change the last on-screen text to 'Due date: day after payday'.",
+      "The $420 stakes line is a hypothetical, 'if it's monthly'. Many readers have never been late 12 times, so it may read as scare math. Either make it a quiet one-off, like 'One missed date, $35 gone', or label it on screen as 'Worst case: late every month'. The $60 total is also small. Consider a framing like 'a $25 payment costs $60 when it's a day late'.",
+      "The caption's send CTA, 'the friend who pays everything the day it's due', targets someone who doesn't get late fees. Name the person who does: 'Send this to the friend who says I'll pay it tomorrow.' Also add one accuracy line about the fix: 'Most card issuers let you change the due date in the app. Check yours.' Without it, 'move the due date' may not be doable for everyone. Note that $25 is the card minimum, not a bill, so 'cost more than the bill' is slightly loose. 'Cost more than the payment' is truer."
+    ]
+  },
+  "scheduled_at": "2027-01-06T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 206",
+  "beats": [
+    {
+      "line": "Your $35 late fee cost more than the bill.",
+      "text": "Your ==$35== late fee cost more than the bill.",
+      "label": "the sting",
+      "cta": false
+    },
+    {
+      "line": "One day late, and that $25 minimum is $60.",
+      "text": "Example, fees vary",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: one ==late== card minimum",
+        "items": [
+          [
+            "Card minimum",
+            "[-$25]"
+          ],
+          [
+            "Late fee",
+            "[-$35]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$60]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Today, move the due date to the day after payday.",
+      "text": "Due date: ==day after== payday",
+      "label": "do it today",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "due date",
+          "value": "4th",
+          "note": "Payday: 5th"
+        },
+        "right": {
+          "label": "moved to",
+          "value": "6th",
+          "note": "day after payday"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Late monthly, that's $420 a year. Fix the calendar.",
+      "text": "==Calendar== problem, not a you problem",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$420",
+        "label": "a year in ==late fees== if it's monthly"
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your ==$35== late fee cost more than the bill.",
+  "cover_sub": "just one day late",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 13.712
+  }
+}
