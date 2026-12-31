@@ -1,0 +1,200 @@
+{
+  "date": "2027-01-05",
+  "time": "10:00",
+  "format": "carousel",
+  "trial": false,
+  "pillar": "guilt_free",
+  "style": "checklist",
+  "hook_formula": 22,
+  "topic": "Give fun its own line in the January budget",
+  "angle": "Checklist: bills, future you, left to spend, then a $25 a week fun line ($1,300 a year, example). Remix of the $40 fun winner. Save CTA. (rewrite: previous version was weak: design lint error)",
+  "hook": "A no-fun budget isn't ==discipline==. It's a countdown.",
+  "source": "remix",
+  "variant": "r1",
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "A no-fun budget isn't ==discipline==. It's a countdown.",
+      "score": 88
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed fun in your ==January== budget.",
+      "score": 82
+    },
+    {
+      "formula": "Quiet truth (feeling-first)",
+      "text": "Joyless budgets don't survive ==February==.",
+      "score": 79
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you a strict budget ==backfires==.",
+      "score": 74
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your Friday tacos need a ==$25== line.",
+      "score": 72
+    }
+  ],
+  "caption": "A no-fun budget isn't discipline. It's a countdown.\nGive fun its own line, about $25 a week, and that's $1,300 a year you can spend with no guilt. Example amount, pick yours.\nSend this to the friend who calls budgets joyless.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 4.4,
+    "hook_words": 8,
+    "numbers": 12,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 6
+    },
+    "notes": [
+      "Cover: \"It's a countdown\" is abstract. A countdown to what? The playbook says abstract-word hooks held worst. Add the scene or the payoff: \"A no-fun budget isn't discipline. It's a countdown to a $90 Saturday.\" Or keep it and make the sub carry the scene: \"By February, you're ordering delivery on the card.\" Don't put the number in the hook. Keep the cover to one idea.",
+      "The brief says Save CTA, but slide 8 and the caption use a send CTA. Slide 7 says \"screenshot this\", which is a save prompt, so the post mixes two asks. Pick one. Save fits a checklist best. CTA title: \"Save this for payday\". Body: \"Bills, future you, fun, the rest. Examples, not advice.\" Cut the send line from the caption and end with \"Save this for payday.\"",
+      "Slides 6 and 7 say the same thing. The checklist lists bills, future you, fun, everyday spending, and the table repeats that order. Drop the table, or turn the checklist into a different job. Make the checklist the three actions: \"Set the $25 transfer\", \"Name the fun line 'Fun'\", \"Spend it with no apology\". Keep the table as the worked payday split.",
+      "Number repetition: $25 appears on slides 3, 5 and 7 and in the caption, $1,300 on slides 3 and the caption, and slide 7 carries five numbers. The playbook says one new number per beat. Keep $1,300 as the single big number on slide 3. Show $25 only in the math slide. On the table, cut it to Bills, Fun and Left rather than four rows with brackets.",
+      "Weekly vs monthly is unlabeled. The table title says \"$25 a week\" but the Fun row shows $108, which is the monthly figure. Label the column \"per month\", or write the row as \"Fun [-$108] (about $25 a week)\". Also fix the awkward \"Zero-fun plans get ==quit== by February\" to \"Zero-fun budgets get ==quit== by February\" or \"Most zero-fun budgets get dropped by February\". Soften it, since it's a claim with no data behind it.",
+      "Talkability: the post is correct but agreeable, and nobody has a reason to argue. Add a mild stance with an either/or in the versus slide or the caption: \"Cutting fun isn't saving. It's borrowing from next month's guilt.\" Replace the weak \"Spent on purpose.\" body on the math slide with \"No guilt. It was planned.\""
+    ]
+  },
+  "scheduled_at": "2027-01-05T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 197",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "A no-fun budget isn't ==discipline==. It's a countdown.",
+      "sub": "Friday tacos need a line in your budget too.",
+      "kicker": "january budget"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Zero-fun plans get ==quit== by February",
+      "body": "You spend anyway, then feel guilty. Guilt isn't a savings plan.",
+      "math": []
+    },
+    {
+      "template": "big",
+      "number": "$1,300",
+      "title": "A year of ==guilt-free== fun",
+      "body": "From $25 a week. Example amount, pick yours."
+    },
+    {
+      "template": "versus",
+      "title": "Same paycheck, ==different== Fridays",
+      "left": {
+        "label": "No fun line",
+        "value": "Quit",
+        "note": "Treats feel like slips"
+      },
+      "right": {
+        "label": "Fun line",
+        "value": "Kept",
+        "note": "Treats are on the plan"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the math",
+      "title": "When the fun money's ==gone==, you're done",
+      "body": "Spent on purpose.",
+      "math": [
+        "Fun line [+$25]",
+        "Tacos [-$14]",
+        "Movie [-$11]",
+        "= $0 left, no guilt"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this on payday",
+      "items": [
+        "Bills first",
+        "Future you second",
+        "Fun gets its own line",
+        "Everyday spending gets the rest",
+        "Spend the fun. No guilt."
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Payday, in order. Fun is about $25 a week.",
+      "rows": [
+        [
+          "Bills",
+          "[-$1,500]"
+        ],
+        [
+          "Future you",
+          "[-$300]"
+        ],
+        [
+          "Fun",
+          "[-$108]"
+        ],
+        [
+          "Everyday spending",
+          "[-$892]"
+        ]
+      ],
+      "total": [
+        "Take-home",
+        "[+$2,800]"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who calls budgets joyless",
+      "body": "Fun on the page means fewer guilty Fridays. Examples, not advice."
+    }
+  ],
+  "alt_text": "Carousel for onepage.habits about giving fun its own line in a January budget: a cover about no-fun budgets, why zero-fun plans get quit by February, a $1,300 a year big number, a no-fun vs fun-line comparison, a tacos and movie worked example that uses up the fun money, a payday checklist, a table splitting an example $2,800 paycheck into bills, future you, fun and everyday spending, and a send-to-a-friend slide.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-05T12:00:00-05:00",
+    "status": "queued"
+  }
+}

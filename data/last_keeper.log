@@ -36,3 +36,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.1s
+[autopilot] generate: 2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d-r1 (reel, editor 6.9, hook #12 score 84, grade 2.6, gate FLAGGED 1)
+[autopilot] keeper: replaced 2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d-r1
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2027-01-05 gate failed (1): ['Slides [6] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["The hook is good: feeling first, 9 words, no math. 'Countdown' is a little abstract, though. Name the scene in the sub: change 'Give fun its own line.' to 'Friday tacos need a line in your budget too.' That gives the thumb something to picture.", 'The $25 and $1,300 repeat across 6+ slides: big, versus, split, step, checklist, table and the caption. The playbook says one new number per beat. Cut slide 8 (the table). It just restates slides 3 and 6, and it pushes the 8-slide arc toward filler. Let $1,300 appear once, in the big-number slide, and once in the caption.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ['Cover: "It\'s a countdown" is abstract. A countdown to what? The playbook says abstract-word hooks held worst. Add the scene or the payoff: "A no-fun budget isn\'t discipline. It\'s a countdown to a $90 Saturday." Or keep it and make the sub carry the scene: "By February, you\'re ordering delivery on the card." Don\'t put the number in the hook. Keep the cover to one idea.', 'The brief says Save CTA, but slide 8 and the caption use a send CTA. Slide 7 says "screenshot this", which is a save prompt, so the post mixes two asks. Pick one. Save fits a checklist best. CTA title: "Save this for payday". Body: "Bills, future you, fun, the rest. Examples, not advice." Cut the send line from the caption and end with "Save this for payday."']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.7) -> rewrite: ["The brief's order is bills, future you, left to spend, then fun. The table and checklist skip 'future you' entirely. $2,800 - $1,500 - $108 = $1,192 'left to spend' implies $0 saved, which undercuts the first-$1,000 promise. Add a row such as 'Future you [-$200]' and change the left-to-spend result to $992. Add a checklist item 'Move savings first'.", "'Most zero-fun budgets get dropped by February' (slide 2) reads like a stat we can't back, and the playbook bans claims the post can't support. Rewrite it as 'A budget with no fun is easy to quit by February' or 'You'll want out of it by February'. Same fix for 'Cut fun to zero = Borrowing': soften it to 'Cut fun to zero = Guilt later'."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
