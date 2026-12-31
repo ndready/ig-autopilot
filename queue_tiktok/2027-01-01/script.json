@@ -1,0 +1,262 @@
+{
+  "topic": "Thuế đất bỏ hoang 0,2% (Luật 33/2026/QH16): điều kiện bị đánh mới là chuyện chính",
+  "episode": "Thuế đất bỏ hoang",
+  "beats": [
+    {
+      "say": "Thuế đất bỏ hoang chỉ 0,2%. Sao dân ôm đất vẫn phải tính lại?",
+      "scene": {
+        "type": "hook",
+        "kicker": "Luật 33/2026/QH16",
+        "title": "Thuế đất bỏ hoang ==0,2%==: nhỏ thật không?",
+        "sub": "Điều kiện bị đánh mới là chuyện chính"
+      }
+    },
+    {
+      "say": "Vì chuyện chính không nằm ở con số. Luật 33/2026/QH16 có hiệu lực chung từ 1/1/2027. Riêng các mức thuế suất mới với đất áp dụng từ 1/7/2027. Điều kiện bị đánh mới là thứ cần mổ.",
+      "scene": {
+        "type": "timeline",
+        "kicker": "Mốc thời gian",
+        "title": "Hai mốc cần nhớ",
+        "points": [
+          {
+            "label": "1/1/2027",
+            "value": "Luật có hiệu lực",
+            "desc": "Hiệu lực chung",
+            "cue": "1/1/2027"
+          },
+          {
+            "label": "1/7/2027",
+            "value": "Áp dụng thuế suất đất mới",
+            "desc": "0,2% / 0,15% / 0,03%",
+            "cue": "1/7/2027"
+          }
+        ],
+        "source": "Luật 33/2026/QH16, Điều 4"
+      }
+    },
+    {
+      "say": "Có 3 mảnh ghép. Một, loại thuế này khác thuế thường. Hai, đất trống chưa chắc bị đánh. Ba, phép tính ôm đất chờ giá đã đổi.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 mảnh ghép",
+        "title": "Lộ trình tập này",
+        "items": [
+          {
+            "title": "Loại thuế khác thuế thường",
+            "cue": "loại thuế này khác"
+          },
+          {
+            "title": "Đất trống chưa chắc bị đánh",
+            "cue": "đất trống chưa chắc"
+          },
+          {
+            "title": "Phép tính ôm đất đổi",
+            "cue": "ôm đất chờ giá"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh một. 0,2% cao gần 7 lần thuế đất ở trong hạn mức. Lại không có hạn mức, nên toàn bộ phần bỏ hoang đều chịu thuế.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh ghép 1",
+        "title": "Gần 7 lần thuế đất thường",
+        "left": {
+          "label": "Đất bỏ hoang",
+          "value": "0,2%",
+          "desc": "Không có hạn mức",
+          "tone": "bad",
+          "cue": "0,2%"
+        },
+        "right": {
+          "label": "Đất ở trong hạn mức",
+          "value": "0,03%",
+          "desc": "Thuế suất hiện hành",
+          "cue": "trong hạn mức"
+        },
+        "note": "0,2 ÷ 0,03 ≈ 6,7 lần",
+        "source": "Báo Gia Lai; Thanh Niên, 2026"
+      }
+    },
+    {
+      "say": "Đất bỏ hoang chịu 0,2%. Đất sai mục đích 0,15%. Dự án phân kỳ đã duyệt chỉ 0,03%. Thuế lặp lại mỗi năm. Từ 1/1/2028, luật quy định giá đất tính thuế ổn định theo chu kỳ 3 năm.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh ghép 1",
+        "title": "Ba mức thuế, ba loại đất",
+        "items": [
+          {
+            "label": "Đất bỏ hoang",
+            "value": 0.2,
+            "display": "0,2%",
+            "hl": true,
+            "tone": "down",
+            "cue": "bỏ hoang"
+          },
+          {
+            "label": "Đất sai mục đích",
+            "value": 0.15,
+            "display": "0,15%",
+            "cue": "sai mục đích"
+          },
+          {
+            "label": "Dự án phân kỳ",
+            "value": 0.03,
+            "display": "0,03%",
+            "tone": "up",
+            "cue": "phân kỳ"
+          }
+        ],
+        "note": "Áp dụng từ 1/7/2027",
+        "source": "Luật 33/2026/QH16 (thuvienphapluat.vn)"
+      }
+    },
+    {
+      "say": "Mảnh hai. Đất trống chưa chắc là đất bỏ hoang. Theo dự thảo, UBND có thẩm quyền phải xác định trước. Thuế tính từ lúc đó, chỉ trên phần diện tích thực tế bỏ hoang.",
+      "scene": {
+        "type": "flow",
+        "kicker": "Mảnh ghép 2",
+        "title": "Đất trống chưa chắc là đất bỏ hoang",
+        "steps": [
+          {
+            "title": "UBND xác định",
+            "sub": "Theo dự thảo nghị định",
+            "cue": "UBND"
+          },
+          {
+            "title": "Tính thuế từ mốc đó",
+            "sub": "Kể từ thời điểm UBND xác định",
+            "cue": "từ lúc đó"
+          },
+          {
+            "title": "Chỉ phần thực tế bỏ hoang",
+            "sub": "Không phải cả thửa",
+            "cue": "phần diện tích"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Nghịch lý, theo ví dụ của một luật sư: hai thửa cùng bỏ hoang 5 năm. Thửa bị xác định sớm hơn 2 năm có thể trả thêm 2 năm thuế. Mấu chốt là ai xác định, và khi nào.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Mảnh ghép 2",
+        "title": "Cùng bỏ hoang 5 năm, thuế khác nhau",
+        "left": {
+          "label": "Thửa xác định muộn",
+          "value": "Tính thuế ít năm hơn",
+          "desc": "Cùng bỏ hoang 5 năm",
+          "cue": "hai thửa"
+        },
+        "right": {
+          "label": "Thửa xác định sớm",
+          "value": "+2 năm thuế",
+          "desc": "Sớm hơn 2 năm",
+          "tone": "bad",
+          "cue": "thêm 2 năm thuế"
+        },
+        "note": "Ví dụ của luật sư, theo dự thảo",
+        "source": "VnExpress; Báo Văn hóa, 12/2026"
+      }
+    },
+    {
+      "say": "Mảnh ba. Số minh họa: đất bảng giá 10 tỷ, nếu bị xác định bỏ hoang, chịu khoảng 20 triệu mỗi năm. Đây là số minh họa, không phải một thửa đất thật.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Mảnh ghép 3",
+        "value": 20,
+        "display": "20",
+        "prefix": "≈",
+        "unit": "triệu/năm",
+        "label": "Đất bảng giá 10 tỷ × 0,2%",
+        "delta": {
+          "dir": "up",
+          "text": "Chi phí thêm mỗi năm nếu bị xác định bỏ hoang"
+        },
+        "note": "Số minh họa",
+        "source": "Thuế suất 0,2%: Luật 33/2026/QH16"
+      }
+    },
+    {
+      "say": "Người ôm đất phải so khoản này với kỳ vọng giá tăng. Kỳ vọng thì không ai đảm bảo. Hướng dẫn chi tiết vẫn là dự thảo. Bảng giá từng tỉnh và trường hợp loại trừ có thể đổi.",
+      "scene": {
+        "type": "list",
+        "kicker": "Hệ quả cho túi tiền",
+        "title": "Phép tính ôm đất giờ khác",
+        "items": [
+          {
+            "title": "Chi phí giữ đất mỗi năm",
+            "sub": "Cộng dồn theo thời gian",
+            "tone": "bad",
+            "cue": "khoản này"
+          },
+          {
+            "title": "Kỳ vọng giá tăng",
+            "sub": "Không ai đảm bảo",
+            "cue": "kỳ vọng giá tăng"
+          },
+          {
+            "title": "Chi tiết vẫn là dự thảo",
+            "sub": "Bảng giá, loại trừ có thể đổi",
+            "cue": "dự thảo"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Con số 0,2% nhỏ, nhưng điều kiện bị đánh mới quyết định bạn trả bao nhiêu. Tập sau, mổ tiếp một khoản chi phí giữ tài sản.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Điều cần nhớ",
+        "title": "Thuế nhỏ, điều kiện bị đánh mới là chuyện lớn",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Theo dõi để xem tập sau"
+      }
+    }
+  ],
+  "caption": "Thuế đất bỏ hoang chỉ 0,2% nhưng không phải đất trống nào cũng bị đánh. Quan trọng là ai xác định và từ khi nào. Bạn hay người quen đang giữ đất trống không, và bạn nghĩ khoản này có làm đổi phép tính không? Nội dung tham khảo, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#thuedat",
+    "#datbohoang",
+    "#luatmoi2027",
+    "#kinhte",
+    "#tiennong",
+    "#moxe90s"
+  ],
+  "sources": [
+    {
+      "name": "Luật số 33/2026/QH16 (bản gốc PDF, thuvienphapluat.vn)",
+      "url": "https://cdn.thuvienphapluat.vn/uploads/tintuc/33_2026_QH16.pdf"
+    },
+    {
+      "name": "Luật Việt Nam - Luật số 33/2026/QH16 sửa đổi Luật Thuế TNDN, thuế sử dụng đất phi nông nghiệp, thuế TNCN",
+      "url": "https://luatvietnam.vn/dat-dai/luat-so-33-2026-qh16-sua-doi-luat-thue-thu-nhap-doanh-nghiep-luat-thue-thu-nhap-ca-nhan-459435-d1.html"
+    },
+    {
+      "name": "Báo Gia Lai - Đất bỏ hoang bao lâu thì bị tính thuế 0,2%",
+      "url": "https://baogialai.com.vn/dat-bo-hoang-bao-lau-thi-bi-tinh-thue-02-post607311.html"
+    },
+    {
+      "name": "Thanh Niên - Đề xuất đánh thuế cao đất bỏ hoang, gấp 7 lần đất trong hạn mức",
+      "url": "https://thanhnien.vn/de-xuat-danh-thue-cao-dat-bo-hoang-gap-7-lan-dat-trong-han-muc-185261006114421979.htm"
+    },
+    {
+      "name": "Thanh Niên - Áp thuế 0,2% đất bỏ hoang",
+      "url": "https://thanhnien.vn/ap-thue-02-dat-bo-hoang-can-phan-dinh-dau-co-va-dat-vuong-thu-tuc-185261007105708486.htm"
+    },
+    {
+      "name": "VnExpress - Địa phương xác định thời điểm đất bỏ hoang để tính thuế 0,2%",
+      "url": "https://vnexpress.net/du-kien-giao-dia-phuong-xac-dinh-thoi-diem-dat-bo-hoang-de-tinh-thue-0-2-5152925.html"
+    },
+    {
+      "name": "Báo Văn hóa qua Baomoi - Đất bỏ hoang chịu thuế 0,2% từ năm 2027",
+      "url": "https://baomoi.com/dat-bo-hoang-chiu-thue-0-2-tu-nam-2027-cach-xac-dinh-dien-tich-ra-sao-c56691003.epi"
+    },
+    {
+      "name": "CafeF - Áp thuế với đất bỏ hoang: Cần làm rõ đối tượng và thời điểm (VCCI)",
+      "url": "https://cafef.vn/ap-thue-voi-dat-bo-hoang-can-lam-ro-doi-tuong-va-thoi-diem-188261223104350668.chn"
+    }
+  ],
+  "est_seconds": 87.8
+}
