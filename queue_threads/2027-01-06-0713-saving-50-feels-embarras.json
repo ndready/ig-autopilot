@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-06",
+  "time": "07:13",
+  "scheduled_at": "2027-01-06T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "saving $50 feels embarrassing.\n\nstaying at $0 should feel worse.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 68,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "Line 1 is a fair feeling, but 'isn't embarrassing' only half-names the worry. Say the embarrassment out loud: 'saving $50 feels embarrassing.'",
+      "'waiting until it can be bigger' is vague. Contrast $50 with $0 so the stakes are one clear number pair.",
+      "It's correct but gentle. Take a firmer side: staying at zero should feel worse than saving a small amount."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-0713-saving-50-feels-embarras.jpg",
+  "card": "A ==$50== transfer isn't embarrassing."
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-06",
+  "time": "08:33",
+  "scheduled_at": "2027-01-06T08:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "$25 a paycheck feels too small to bother with.\n\nit's $650 a year you never had to go find.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 88,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "'myth: ... math:' is the template used in posts 2, 7 and 11. Pick one and rewrite the other two.",
+      "Line 1 opens with a label, not a feeling. Start with the thought the reader actually has: '$25 feels too small to bother with.'",
+      "The math is right: 26 paychecks x $25 = $650. Keep one number, $650."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-0833-25-a-paycheck-feels-too.jpg",
+  "card": "==$25== a paycheck is [+$650] a year"
+}

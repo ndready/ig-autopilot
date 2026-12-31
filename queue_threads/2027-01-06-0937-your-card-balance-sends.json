@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-06",
+  "time": "09:37",
+  "scheduled_at": "2027-01-06T09:37:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your card balance sends you a bill you never see.\n\n$3,000 at about 20% is $50 a month, every month.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'itemised' is British spelling and a receipt-format setup. Open with the feeling: a bill you never see.",
+      "'reminder you got: none' is odd, since card issuers do send statements. The point is that nobody flags the interest.",
+      "Four numbers and labels in a stacked format are hard to read in one second. Use one: $50 a month."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-0937-your-card-balance-sends.jpg",
+  "card": "Your ==$3,000== balance bills you [-$50] a month"
+}

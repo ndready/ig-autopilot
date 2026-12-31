@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-06",
+  "time": "10:53",
+  "scheduled_at": "2027-01-06T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "payday feels fake by the 2nd.\n\nwhich bill does it: rent or the card payment?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "rent",
+    "the card payment"
+  ],
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'feel fake' is a good feeling, but the question is abstract. Put it in a pay-cycle scene: payday feels fake by the 2nd.",
+      "The either/or is useful for a poll. Keep both options.",
+      "No number or stake. That's fine for a poll, but the scene needs a concrete time."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-1053-payday-feels-fake-by-the.jpg",
+  "card": "Payday feels fake: ==rent== or the card payment?"
+}

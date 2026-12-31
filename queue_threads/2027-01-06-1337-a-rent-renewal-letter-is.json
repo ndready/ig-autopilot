@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-06",
+  "time": "13:37",
+  "scheduled_at": "2027-01-06T13:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "a rent renewal letter is a pay cut with a nice font.\n\n$75 a month sounds small. it's $900 a year, gone before you see it.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.7,
+    "pass": false,
+    "notes": [
+      "Line 1 is excellent: a clear contradiction and a thing they own. Keep it.",
+      "$75 a month is $900 a year, which is correct. But you state both numbers back to back, so only one is new. Show the yearly total as the payoff.",
+      "'nobody mentions that at the signing' is a claim you can't back up. Replace it with a plain line about how it feels."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-1337-a-rent-renewal-letter-is.jpg",
+  "card": "A rent renewal is a pay cut with ==a nice font=="
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-06",
+  "time": "14:43",
+  "scheduled_at": "2027-01-06T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "your gym membership costs $96 a visit if you go 5 times a year.\n\nkeep it if you go. cancel it without guilt if you don't.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 84,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'myth: the gym membership is cheap.' is a weak, label-style opener. Use the named-scene hook: 'your gym membership costs $96 a visit.'",
+      "$40 x 12 = $480, / 5 visits = $96, which is correct. But $40, 5 and $96 in one line is a chain of numbers. Cut the $40.",
+      "The 'myth/math' template repeats in posts 2 and 11."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-1443-your-gym-membership-cost.jpg",
+  "card": "Your gym membership costs ==$96== a visit"
+}

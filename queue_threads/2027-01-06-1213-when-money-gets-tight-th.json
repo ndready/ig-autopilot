@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-06",
+  "time": "12:13",
+  "scheduled_at": "2027-01-06T12:13:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "when money gets tight, the savings go first. the fun feels more urgent.\n\nwhich one goes first for you?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 53,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 4.9,
+    "pass": false,
+    "notes": [
+      "The fill-in-the-blank and the either/or ask the same question twice. Cut one.",
+      "'the first thing you cut is ___' is a generic prompt with no stance. Say what people really do: they cut savings first.",
+      "'the fun or the savings?' is a decent 3-word answer, but it reads like a quiz."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

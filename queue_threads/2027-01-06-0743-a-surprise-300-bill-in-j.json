@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-06",
+  "time": "07:43",
+  "scheduled_at": "2027-01-06T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "a surprise $300 bill in january hits different when december already took the rest.\n\nheat, insurance or a tire: which one?",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "Good January scene, but there's no number, so nothing feels big. Add one example bill: 'a surprise $300 bill'.",
+      "'heat, insurance or a tire' is a strong 3-word reply prompt. Keep it.",
+      "Line 1 is a flat statement. Tie it to December so the reader feels the squeeze."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-0743-a-surprise-300-bill-in-j.jpg",
+  "card": "The january bill ==nobody== budgeted for."
+}

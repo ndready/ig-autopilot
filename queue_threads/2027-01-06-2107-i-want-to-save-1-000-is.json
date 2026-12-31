@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-06",
+  "time": "21:07",
+  "scheduled_at": "2027-01-06T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "'i want to save $1,000' is a wish.\n\n'$50 every friday' is a plan.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "The 'myth:' opener is a label, not a feeling, and it's the third post with the same template.",
+      "$50 x 20 weeks = $1,000, which is correct. But $1,000, $50 and 20 is three numbers; keep $1,000 and $50.",
+      "'someday' is a wish' is the strongest line. Move the contrast up to the hook."
+    ],
+    "rewritten": true
+  },
+  "style": "myth-or-math",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-06-2107-i-want-to-save-1-000-is.jpg",
+  "card": "==$50== a week for 20 weeks is a plan"
+}
