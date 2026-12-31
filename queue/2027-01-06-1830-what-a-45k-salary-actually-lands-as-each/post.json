@@ -1,0 +1,170 @@
+{
+  "date": "2027-01-06",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "What a $45k salary actually lands as each month",
+  "angle": "Example only, taxes vary by state: about $3,200 a month split into needs, fun and future you, with the biggest line as the leak.",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": 18,
+  "hook": "Your $45k salary pays you only ==$3,200==.",
+  "style": "breakdown",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 18,
+      "text": "Your $45k salary pays you only ==$3,200==.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission",
+      "text": "Your first paycheck will feel like a ==typo==.",
+      "score": 77
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you your paycheck is ==smaller== than your salary.",
+      "score": 68
+    },
+    {
+      "formula": "14 The Callout",
+      "text": "This is for everyone whose paycheck ==shrank== before payday.",
+      "score": 62
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Your $45k salary is really ==$3,200== a month.",
+      "score": 74
+    }
+  ],
+  "caption": "Your $45k salary pays you only $3,200 a month.\nExample only, taxes vary by state. Move $100 each monthly payday and you've got your first $1,000 by October.\nSend this to the friend who just got their first real paycheck.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.2,
+    "hook_words": 7,
+    "numbers": 8,
+    "humanizer": 90,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 5,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Hook: 'Your $45k salary pays you only $3,200.' drops 'a month' on screen, so $3,200 can read as a yearly figure. It also gives the reader nothing to feel. Try 'Your $45k salary never reaches your account.' with the $3,200 count-up as the proof, or keep the number and add the unit: 'Your $45k salary lands as $3,200 a month.' The 'only' is a mild shame tone.",
+      "The brief says the biggest line is the leak, but the draft never names it. Needs at $2,200 is biggest and only appears inside the split visual. Fun at $900 gets the spoken line and so reads as the culprit. Rewrite beat 3's line as 'Needs take $2,200. That's the big one. Fun gets $900. Future you gets $100.' Or make the leak the $100 versus $900 gap on purpose.",
+      "Number stacking breaks the playbook. Beat 2 says $3,750, $550 and $3,200 aloud, and the flip visual repeats two of them. Cut the voice to 'Taxes take about $550 before you see a cent.' and let the flip show $3,750 against $3,200. Also, $3,200 appears in beats 1 and 2 and the caption. Keep one new number per beat.",
+      "No stance and no permission. Beat 3 just lists the split. Take a side in the same breath: 'Fun at $900 is fine. But future you gets $100, and that's the one to move first.' That gives people something to agree with or argue about in replies.",
+      "Stakes and ending are soft. 'First $1,000 by October' is fine as the payoff, but the ending reads like a worksheet. Put '$1,200 a year' on screen, or contrast it with the $10,800 fun budget, so the gap is felt in one number. Make the last-beat action one clean line, 'Set a $100 transfer for payday', and loop back to the hook ('$3,200 in, $100 saved').",
+      "Caption copies the hook line word for word and the send CTA is generic. Name the friend: 'Send this to the friend who just got their first real paycheck and asked where it went.' Put the caveat on screen too, e.g. 'Example: $45k, single, taxes vary by state'."
+    ]
+  },
+  "scheduled_at": "2027-01-06T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 205",
+  "beats": [
+    {
+      "line": "Your $45k salary pays you only $3,200 a month.",
+      "text": "Your $45k salary pays you only ==$3,200==.",
+      "label": "example only",
+      "visual": {
+        "type": "count",
+        "number": "$3,200",
+        "label": "a month, in your ==account=="
+      },
+      "cta": false
+    },
+    {
+      "line": "On paper it's $3,750. Taxes take about $550.",
+      "text": "Paper vs ==account==",
+      "label": "taxes vary by state",
+      "visual": {
+        "type": "flip",
+        "myth": "$3,750 on paper",
+        "fact": "==$3,200== in your account",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Fun gets $900. Future you gets $100.",
+      "text": "Fun $900. Future you $100.",
+      "label": "the split",
+      "visual": {
+        "type": "split",
+        "title": "Where it ==goes==",
+        "items": [
+          [
+            "Needs",
+            "$2,200"
+          ],
+          [
+            "Fun",
+            "$900"
+          ],
+          [
+            "Future you",
+            "$100"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Move $100 every monthly payday. That's your first $1,000 by October.",
+      "text": "First ==$1,000== by October",
+      "label": "remember",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "by October from ==$100== a month"
+      },
+      "cta": false
+    }
+  ],
+  "series": "paycheck breakdown",
+  "cover_text": "Your $45k salary pays you only ==$3,200==.",
+  "cover_sub": "smaller than you'd guess",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 20.581
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-06T20:30:00-05:00",
+    "status": "queued"
+  }
+}
