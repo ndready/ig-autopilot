@@ -85,7 +85,7 @@
     ]
   },
   "scheduled_at": "2027-01-04T09:00:00-05:00",
-  "status": "queued",
+  "status": "cancelled",
   "attempts": 0,
   "design": "onepage.habits",
   "bar": 3,
@@ -158,5 +158,6 @@
     "voice": "af_heart",
     "duration": 12.283
   },
-  "regen_tries": 1
+  "regen_tries": 1,
+  "cancelled_reason": "replaced (gate: Include at least one worked calculation with real example numbers (2+ numbers).)"
 }

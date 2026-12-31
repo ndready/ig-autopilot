@@ -17,3 +17,22 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2026-12-31 05:09:34.699819129 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 20.2s
+[autopilot] generate: 2027-01-04-0900-if-rent-eats-over-half-your-paycheck-you-r2 (reel, editor 6.5, hook #named scene + one number score 88, grade 0.7, gate pass)
+[autopilot] keeper: replaced 2027-01-04-0900-a-4-coffee-on-a-near-zero-balance-and-th-r1 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2027-01-04-0900-if-rent-eats-over-half-your-paycheck-you-r2
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-05 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 58/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-05 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 57/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: '24 due dates' is really 24 payments. If all six buys are on one day, they land on only four dates, $75 each. Change the beat 2 text and the receipt total to '24 payments', and keep 'due dates' for the checklist, where the reader maps real dates.", "Beat 1 has `visual: null`. A sound-off viewer sees only the hook text plus the label 'sound familiar?', which is a yes/no question. Add a visual, such as a phone checkout with '4 x $12.50' circled, or a quick count of six 'only $12.50' tags. Replace the label with a statement like 'Six of them.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["The stakes are weak. $12.50 and $75 both feel small, and the reel never gives the total. Four rounds of $75 is $300 out in six weeks. Change beat 3's line to 'Seventy-five every two weeks. Four times. Three hundred dollars.' and put '$75 x 4 = $300' on screen. That makes $300 the one number that matters and keeps $75 as the step toward it.", "The brief asked for a save CTA, but the caption ends with 'Send this to the friend who says it's only $12.50.' That doesn't match the brief. Swap it for a save CTA with a reason to come back: 'Save this for the day before your next pay-in-4 buy.' Keep the send line for a later post, since the playbook says to send at most every other post. Also set cta:true on the last beat, because all four beats are currently false."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.9) -> rewrite: ["Beat 3 stacks numbers: the on-screen text and the versus card show $75, $4, $300 and '$12.50 x 6 = $75'. The playbook allows max 2 per frame. Cut the text to '$75 every two weeks'. Drop the '$75 x 4 = $300' line and the note under the right card. $300 only re-adds the six $50 prices, so it isn't a real reveal. Delete the label 'the twist'.", "The stakes are soft. $300 is just the price of the buys, with no hidden cost. Make the felt number the cash-flow hit: '$75 leaves every two weeks, before rent.' Voice line: 'That's seventy-five out, every two weeks, on top of your bills.' Keep the caveat 'example amounts' on screen. Do not invent fees or interest."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.1s

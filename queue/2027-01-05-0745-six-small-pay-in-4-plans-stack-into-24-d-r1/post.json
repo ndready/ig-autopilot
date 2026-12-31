@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-05",
+  "time": "07:45",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": 12,
+  "topic": "Six small pay-in-4 plans stack into 24 due dates (example amounts)",
+  "angle": "Receipt of six named $50 buys, each four $12.50 payments, count 24 payments. Do today: list every due date on one page. Save CTA. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "'It's only ==$12.50==.' Said six times.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 12,
+      "text": "'It's only ==$12.50==.' Said six times.",
+      "score": 84
+    },
+    {
+      "formula": 10,
+      "text": "If you've said 'it's only ==$12.50==', read this.",
+      "score": 72
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone with ==six== pay-in-4 plans.",
+      "score": 66
+    },
+    {
+      "formula": 22,
+      "text": "Pay-in-4 isn't ==small==. Six of them aren't.",
+      "score": 70
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to split a buy. ==Count== the payments.",
+      "score": 61
+    }
+  ],
+  "caption": "'It's only $12.50.' Said six times.\nSix $50 buys split in four is 24 payments, and $75 every two weeks if they all start the same day (example amounts). Pay-in-4 isn't evil. Not counting is.\nSend this to the friend who says it's only $12.50.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 6,
+    "numbers": 1,
+    "humanizer": 69,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.9,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 7,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The stakes are weak. $12.50 and $75 both feel small, and the reel never gives the total. Four rounds of $75 is $300 out in six weeks. Change beat 3's line to 'Seventy-five every two weeks. Four times. Three hundred dollars.' and put '$75 x 4 = $300' on screen. That makes $300 the one number that matters and keeps $75 as the step toward it.",
+      "The brief asked for a save CTA, but the caption ends with 'Send this to the friend who says it's only $12.50.' That doesn't match the brief. Swap it for a save CTA with a reason to come back: 'Save this for the day before your next pay-in-4 buy.' Keep the send line for a later post, since the playbook says to send at most every other post. Also set cta:true on the last beat, because all four beats are currently false.",
+      "The worked calculation is the payoff of this rewrite, but it never appears as math. Beat 2 shows six rows and '24 payments' with no equation. Add one line to the receipt total or label: '6 buys x 4 = 24'. In beat 3, add '$12.50 x 6 = $75' under the versus card. Show the math only where it is the payoff.",
+      "The last beat's on-screen text, 'Count every payment, not every price.', is fine, but it isn't the do-it-today rule. Change it to 'List every due date on one page.' to match the brief. Tighten the checklist items to 'List each buy / Add each due date / Total each round'. The current 'Write every due date' overlaps with the voiceover line.",
+      "The hook is decent but soft on the stakes. 'Said six times.' lands, and the quote opener fits the playbook's feeling-first rule. To take the reader's side with more bite, try the voiceover 'You said it's only twelve fifty. Six times.' The beat-4 line 'Pay-in-4 isn't evil. Not counting is.' is good permission, so keep it, and keep 'example, all bought same day' as the caveat label."
+    ]
+  },
+  "scheduled_at": "2027-01-05T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 195",
+  "beats": [
+    {
+      "line": "It's only twelve fifty. Said six times.",
+      "text": "'It's only ==$12.50==.' Said six times.",
+      "label": "six of them",
+      "visual": {
+        "type": "count",
+        "number": "6",
+        "label": "times you said ==only=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Six buys, four payments each. That's twenty-four.",
+      "text": "==24== payments",
+      "label": "example, all bought same day",
+      "visual": {
+        "type": "receipt",
+        "title": "Six buys",
+        "items": [
+          [
+            "Sneakers",
+            "[-$12.50]"
+          ],
+          [
+            "Phone case",
+            "[-$12.50]"
+          ],
+          [
+            "Jacket",
+            "[-$12.50]"
+          ],
+          [
+            "Lamp",
+            "[-$12.50]"
+          ],
+          [
+            "Headphones",
+            "[-$12.50]"
+          ],
+          [
+            "Hoodie",
+            "[-$12.50]"
+          ]
+        ],
+        "total": [
+          "Payments",
+          "24"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Twelve fifty feels small. Seventy-five every two weeks doesn't.",
+      "text": "==$75== every two weeks",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "one plan",
+          "value": "$12.50",
+          "note": "feels small"
+        },
+        "right": {
+          "label": "six plans",
+          "value": "$75",
+          "note": "every two weeks"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Pay-in-4 isn't evil. Not counting is. Write every date down tonight.",
+      "text": "Count every ==payment==, not every price.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "List each buy",
+          "Write every due date",
+          "Add up each round"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "'It's only $12.50.' Said six times.",
+  "cover_sub": "count the payments",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.139
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-05T09:45:00-05:00",
+    "status": "queued"
+  }
+}
