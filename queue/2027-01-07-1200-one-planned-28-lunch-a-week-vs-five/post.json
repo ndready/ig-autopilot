@@ -1,0 +1,182 @@
+{
+  "date": "2027-01-07",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "One planned $28 lunch a week vs five",
+  "angle": "Permission with a boundary: one lunch a week is $1,456 a year, five is $7,280, so keep the treat and know the number.",
+  "pillar": "guilt_free",
+  "score": 75,
+  "hook_formula": 20,
+  "hook": "Your $28 ==lunch== is allowed.",
+  "style": "showdown",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Your $28 ==lunch== is allowed.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Cutting lunch out isn't the fix. ==Knowing== your number is.",
+      "score": 69
+    },
+    {
+      "formula": 2,
+      "text": "Stop ==apologizing== for your Friday lunch.",
+      "score": 67
+    },
+    {
+      "formula": 12,
+      "text": "\"Lunch out is why I'm broke.\" ==Not== quite.",
+      "score": 65
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you one ==lunch== out is fine.",
+      "score": 63
+    }
+  ],
+  "caption": "Your $28 lunch is allowed.\nOne a week is $1,456 a year. Three a week is $4,368. Keep the treat, know the number.\nSend this to the friend who says lunch out is the problem.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 65,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.8,
+    "hook_words": 5,
+    "numbers": 3,
+    "humanizer": 68,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 5,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "The brief's contrast is one lunch vs five ($1,456 vs $7,280), but the draft uses three ($4,368). Switch beat 2 to 'One lunch vs five, a year' with bars $1,456 and $7,280. The bigger gap is the stakes, and five lunches a week is a real workweek habit. Update the caption, the versus card and the bars so every number matches.",
+      "Beat 3 says 'Set your number before Monday'. The viewer can't act on that because nobody knows what 'your number' is. Write a concrete action like 'Pick one lunch day. Skip the other four.' or 'Cap lunch out at $112 a month.' Then loop back to the hook: 'The $28 lunch stays. Just pick the day.'",
+      "The versus card uses 'keep' vs 'know' as its values. They're abstract one-word labels, and the playbook says those hold poorly. Put numbers on it: left '$1,456 a year' with note 'keep it', right '$7,280 a year' with note 'know it'. The last frame should carry the one number to remember.",
+      "Beat 2's line, 'Your card feels that.', is filler. 'Three is a subscription' is a cute claim that nothing backs up. Replace the pair with a plain side-taking line such as 'One lunch is a treat. Five is a second rent payment.' Only say that if the math supports it, or use 'Five is $7,280. Still allowed, just not free.'",
+      "Beats 1 and 3 are both phrased as permission, and the caption is a near-duplicate of the hook. Add something a reader could push back on in the caption, e.g. 'Cutting lunch isn't the fix. Not knowing the number is.' End with a 3-word comment prompt, or keep the friend-send CTA. Use one CTA only, and make it a save if you used a send last post."
+    ]
+  },
+  "scheduled_at": "2027-01-07T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 210",
+  "beats": [
+    {
+      "line": "Your $28 lunch is allowed.",
+      "text": "Your $28 ==lunch== is allowed.",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==$28== lunch",
+        "items": [
+          [
+            "Grain bowl",
+            "[-$16]"
+          ],
+          [
+            "Cold brew",
+            "[-$5]"
+          ],
+          [
+            "Cookie",
+            "[-$3]"
+          ],
+          [
+            "Tip",
+            "[-$4]"
+          ]
+        ],
+        "total": [
+          "Total",
+          "[-$28]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Once a week is $1,456 a year. Three times? $4,368. Your card feels that.",
+      "text": "One lunch vs ==three==, a year",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Example: $28 lunch, ==52 weeks==",
+        "items": [
+          [
+            "1 lunch a week",
+            "$1,456"
+          ],
+          [
+            "3 lunches a week",
+            "$4,368"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "One lunch is a treat. Three is a subscription. Set your number before Monday.",
+      "text": "Pick your ==lunch number== by Monday",
+      "label": "remember",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "1 lunch a week",
+          "value": "keep",
+          "note": "it's a treat"
+        },
+        "right": {
+          "label": "3 lunches a week",
+          "value": "know",
+          "note": "it's a subscription"
+        }
+      },
+      "cta": false
+    }
+  ],
+  "series": "cost of",
+  "cover_text": "Your $28 ==lunch== is allowed.",
+  "cover_sub": "one a week or three?",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.132
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-07T14:00:00-05:00",
+    "status": "queued"
+  }
+}
