@@ -1,7 +1,7 @@
 # Rules from audit 2026-12
 
-- Publish each caption once and tag every post with format and hook formula from one naming list. Check that the queue hook matches the caption before it goes out (the car repair post ran twice, and one hook was on the wrong caption).
-- Open reels on a named scene plus one number in the hook, modelled on the salad/steak reel (6.4s watch, best on record). Run 3 more scene-with-receipt hooks and beat 6.4s before calling it a pattern. Retire formula #22 as the default: 9 posts, 1 view in total.
-- Alternate the CTA: a send CTA naming a friend at most every other post, with a save CTA and a do-it-today action in between. 26 of 30 posts used send and none got a share.
-- Cut volume from about 6 posts a day to 2-3 reels a day, concentrated in the 13:00-15:00 UTC slot (1.0 views per post vs 0.38 elsewhere, directional). Hold carousels to 1 a week as a test, since 5 of 5 got 0 reach. Reassess once any reel passes 10 reach.
-- Before next month, open Account Status in the app and the profile manually. 23 of 30 posts got 0 reach, so check for restrictions. Also check the bio, link, pins, highlights, covers, photo, category and stories, and paste in the new name and bio.
+- Post one reel a day for 14 days instead of 5 to 7 a day. Baseline is 30 posts, 15 total reach, 0.5 reach per post, and 23 posts with 0 reach.
+- Build 3 reels in the salad shape ('You [did a named thing]. You paid $X for [other thing].') with a receipt on screen, and 3 as 'Your $X [named thing] costs $Y a year'. Read watch time only when a reel has 5+ views.
+- Pause carousels for 2 weeks. 0 of 5 got reach, profile visits or follows. Re-test with one after that.
+- Use one CTA per post. 26 of 30 captions said 'send this to the friend' and got 0 shares, so alternate save and send, and put 'Follow for one money page a day' on posts that get reach.
+- Clean the queue. No duplicate posts (the $400 repair reel went out twice), one hook_formula list with no nulls, hook text that matches the caption, and hashtags chosen by topic.
