@@ -1,0 +1,174 @@
+{
+  "date": "2027-01-07",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Bills hit before payday: one call moves the due dates after it",
+  "angle": "Example: phone, internet and insurance take $270 before a payday on the 15th, so tonight move each due date past payday.",
+  "pillar": "paycheck_math",
+  "score": 76,
+  "hook_formula": 19,
+  "hook": "Your phone bill hits before ==payday== does.",
+  "style": "checklist",
+  "source": "remix",
+  "trial": false,
+  "hook_score": 76,
+  "hooks": [
+    {
+      "formula": 19,
+      "text": "Your phone bill hits before ==payday== does.",
+      "score": 76
+    },
+    {
+      "formula": 22,
+      "text": "Broke before payday isn't spending. It's ==dates==.",
+      "score": 74
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ask your bills to ==wait==.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you bills can ==move==.",
+      "score": 70
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke before payday, ==watch this==.",
+      "score": 68
+    }
+  ],
+  "caption": "Your phone bill hits before payday does.\nExample: phone, internet and insurance take $270 before a payday on the 15th. Many let you move the due date if you ask, so tonight, open three bill apps.\nSend this to the friend who's always broke the week before payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.4,
+    "hook_words": 7,
+    "numbers": 2,
+    "humanizer": 69,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7.1,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 7,
+      "stakes": 5,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Stakes are the weakest part. $270 leaving before payday is a monthly timing problem, and the draft never says what it costs you. The last beat line, 'Your $270 can wait', also doesn't say what you get. Add one felt payoff, e.g. 'No more scraping by until the 15th' or 'Payday lands before the bills do'. Don't invent an overdraft fee.",
+      "Beat 1 has no visual, so the hook is text only. Show a calendar strip with the 3rd, 5th and 8th bills stacked before a 'PAYDAY 15th' marker. That makes the contradiction visible in one second, sound-off.",
+      "Beat 2 carries too many numbers: $90, $60, $120, $270, plus dates and the 15th in the title. Keep the receipt, because it shows named items, but cut the title to 'Example: payday the 15th'. Drop '$270 gone before you're paid' from the text, or drop the total. One number that matters per beat.",
+      "The twist beat repeats itself. The line, the flip fact and the beat text all say 'Many let you pick a new date' or 'Due dates can move'. Change the flip to myth 'Bills are stuck on their date.' and fact 'Ask. Many will move it.' Then add an on-screen caveat such as 'Check your provider first. Not every bill moves.' Insurance in particular may not.",
+      "There are two CTAs: 'Tonight, open three bill apps' in the reel and 'Send this to the friend...' in the caption. The playbook says one CTA only. Keep the action as the reel CTA, and use a save line or a short stance in the caption. Also, 'after the 15th' appears three times in the checklist. Use 'Phone: move to the 16th+' once, then 'Same for internet, insurance'.",
+      "Talkability is bland and correct. Take a side: 'Your bills don't get to choose your payday.' Or swap in the stronger alternate hook, 'Broke before payday isn't spending. It's dates.' It flips the belief and gives permission, which matches the playbook. Just keep it under 10 words and free of extra numbers."
+    ]
+  },
+  "scheduled_at": "2027-01-07T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 207",
+  "beats": [
+    {
+      "line": "Your phone bill hits before payday does.",
+      "text": "Your phone bill hits before ==payday== does.",
+      "label": "the scene",
+      "cta": false
+    },
+    {
+      "line": "Phone, internet, insurance. $270 leaves before your paycheck lands.",
+      "text": "==$270== gone before you're paid",
+      "label": "the pile-up",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: $270, payday the ==15th==",
+        "items": [
+          [
+            "Phone, 3rd",
+            "[-$90]"
+          ],
+          [
+            "Internet, 5th",
+            "[-$60]"
+          ],
+          [
+            "Insurance, 8th",
+            "[-$120]"
+          ]
+        ],
+        "total": [
+          "Gone before the 15th",
+          "[-$270]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Many let you pick a new date. Just ask.",
+      "text": "Due dates can ==move==",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "Due dates are fixed.",
+        "fact": "Many let you pick a new date.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Tonight, open three bill apps. Your $270 can wait.",
+      "text": "Due dates ==after== payday",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Due dates ==after== payday",
+        "items": [
+          "Phone: after the 15th",
+          "Internet: after the 15th",
+          "Insurance: after the 15th",
+          "Tonight: open 3 bill apps"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Your phone bill hits before ==payday== does.",
+  "cover_sub": "it's a dates problem",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.245
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-07T09:45:00-05:00",
+    "status": "queued"
+  }
+}
