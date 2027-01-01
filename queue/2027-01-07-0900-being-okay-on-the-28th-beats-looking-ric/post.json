@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-07",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Being okay on the 28th beats looking rich on the 3rd",
+  "angle": "Versus with example numbers: $150 night out looks rich Friday, $150 still in the account on the 28th is the real flex.",
+  "pillar": "paycheck_math",
+  "score": 72,
+  "hook_formula": 17,
+  "hook": "Friday's ==$150== looks rich. The 28th's is richer.",
+  "style": "versus",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 17,
+      "text": "Friday's ==$150== looks rich. The 28th's is richer.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to go out. Just ==pay== the $150 first.",
+      "score": 76
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone whose ==Friday night== ate the 28th.",
+      "score": 72
+    },
+    {
+      "formula": 10,
+      "text": "If you're broke by the 20th, ==read this==.",
+      "score": 66
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you the ==28th== is the real payday.",
+      "score": 62
+    }
+  ],
+  "caption": "Friday's $150 looks rich. The 28th's is richer.\nKeep one night's $150 each month and still go out the rest. That's $1,800 a year. Example numbers, your night out stays.\nSend this to the friend who says \"it's only one night.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.3,
+    "hook_words": 8,
+    "numbers": 6,
+    "humanizer": 85,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "scores": {
+      "hook": 6,
+      "scroll_stop": 6,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 6,
+      "clarity": 5,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Hook \"Friday's $150 looks rich. The 28th's is richer.\" needs a second read, because \"richer\" isn't a clear contradiction. Use the brief's plainer line: \"Being okay on the 28th is the flex.\" Or try a named scene: \"Friday's $150 dinner is gone by the 28th.\" Keep the one number.",
+      "The idea drifts between two versions. Beats 1-2 say the $150 is either spent Friday or still there on the 28th. Beat 3 says to skip one night a month. Beat 4 says to move $150 to savings and then go out anyway. Pick one. Suggested: \"Pay yourself $150 on payday, then spend the rest of your fun money guilt-free.\" Then the $1,800 is the yearly result of that single move.",
+      "Beat 2's text \"Same night, two endings\" doesn't match the visual. Spending $150 and keeping $150 aren't the same night. Change it to \"Two ways to spend Friday\" or \"One night, two 28ths\". Drop the brackets in \"[-$150]\" and \"[+$150]\" unless the renderer needs them. Write \"-$150\" and \"+$150\" plainly.",
+      "$150 appears in all four beats and the caption, which the playbook says to stop. Beat 1 already shows the number, so give beats 2 and 4 no repeated dollar amounts. Use \"Friday night\" versus \"the 28th\" in the versus, and \"Pay first\" in the checklist title. Let $1,800 be the only new number, in beat 3.",
+      "The end is soft for a send and a save. The caption line \"Keep one night's $150 each month and still go out the rest\" is confusing. Rewrite it: \"Set $150 aside on payday. Go out with the rest. That's $1,800 a year. Example numbers.\" The last beat should carry a rule to save, like \"Pay the 28th first.\" Keep the send line about the friend who says \"it's only one night.\" It's good and specific."
+    ]
+  },
+  "scheduled_at": "2027-01-07T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 208",
+  "beats": [
+    {
+      "line": "Friday's $150 looks rich. The 28th's is richer.",
+      "text": "Friday's ==$150== looks rich. The 28th's is richer.",
+      "label": "the flex",
+      "visual": {
+        "type": "count",
+        "number": "$150",
+        "label": "still in your account on the ==28th=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Friday, people see it. The 28th, only you do.",
+      "text": "Same night, two endings",
+      "label": "this or that",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "Friday night",
+          "value": "[-$150]",
+          "note": "Everyone sees it"
+        },
+        "right": {
+          "label": "the 28th",
+          "value": "[+$150]",
+          "note": "Only you feel it"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Keep one night's $150 a month, go out the rest. $1,800 a year.",
+      "text": "Example: $150, once a month",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$1,800",
+        "label": "a year. Example: ==$150==, once a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Move $150 to savings on payday. Then go out.",
+      "text": "Pay the ==$150== first.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Pay the ==$150== first",
+        "items": [
+          "Payday: move $150 to savings",
+          "Then plan the night out",
+          "Go out, no guilt"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "this or that",
+  "cover_text": "Friday's $150 vs the 28th",
+  "cover_sub": "Which one's richer?",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.979
+  }
+}
