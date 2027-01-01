@@ -1,0 +1,174 @@
+{
+  "date": "2027-01-07",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Your card's APR matters more than the rate headline",
+  "angle": "Myth vs math on an example $5,000 balance: the quarter-point hike adds about $12.50 a year, a 22% APR is about $1,100.",
+  "pillar": "debt_basics",
+  "score": 70,
+  "hook_formula": "Contrarian Flip",
+  "hook": "Your card is quietly charging you ==$1,100== a year.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Contrarian Flip",
+      "text": "Your card is quietly charging you ==$1,100== a year.",
+      "score": 84
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to ignore the ==rate news==. Read your statement.",
+      "score": 66
+    },
+    {
+      "formula": "Negative Command",
+      "text": "Stop watching the headline. Check your card's ==APR==.",
+      "score": 64
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you the ==headline== is the small number.",
+      "score": 62
+    },
+    {
+      "formula": "The Callout",
+      "text": "This is for anyone who never reads the ==interest== line.",
+      "score": 60
+    }
+  ],
+  "caption": "Your card is quietly charging you $1,100 a year.\nExample: $5,000 balance, nothing paid, 22% APR. A quarter-point hike adds about $12.50. Your APR is the bigger bill.\nSend this to the friend who says \"it's only a quarter point.\"\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 77,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.6,
+    "hook_words": 9,
+    "numbers": 1,
+    "humanizer": 77,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 8,
+      "accuracy": 6,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy: 'Your card is quietly charging you $1,100 a year' states it as fact about the viewer's own card. The $5,000 balance and 22% APR are only an example, and the caveat appears a beat later. Fix the hook: 'A $5,000 card balance costs $1,100 a year.' It keeps the one number and the playbook's 'costs $X a year' pattern. Alternatively: 'Your card balance costs more than the rate news.'",
+      "Accuracy: $1,100 is simple interest. With 'Paid this year: nothing', monthly compounding makes it closer to $1,220. Nobody actually pays nothing either, because minimums are due. Change the receipt row to 'Balance carried all year' and put 'about $1,100' on screen. Or say 'roughly'. Also drop the stray brackets in '[-$1,100]'.",
+      "Numbers repeat: $1,100 is in beat 1 and again as the receipt total, and $5,000 is in beat 1 and the receipt. The playbook says one new number per beat. Make the receipt show only 'Balance $5,000' and 'Interest, a year $1,100', and delete the filler row 'Statement / January'. Then the twist beat carries the new idea (interest vs headline) instead of repeating the setup.",
+      "Talkability is bland and correct, and 'rate news' is vague. Say which news, e.g. 'The Fed moved a quarter point. Your card's 22% is the real bill.' Then take a side in the caption: 'Ignore the rate headline. Read your statement.' That gives people something to agree or argue with. The send line 'it's only a quarter point' is too wonky for a friend-tag. Try 'the friend who only checks the headline, never the statement.'",
+      "The last beat is jargon-heavy: 'Your APR beats the headline' and 'Spot the APR line' assume the viewer knows what APR is. Use the rule to remember: 'Interest line: check it monthly', or give APR a plain tag, 'APR = yearly interest rate'. The checklist's 'Find last month's interest' is the useful do-it-today action, so lead with it. The end doesn't loop back to the $1,100 hook. Add 'That's your $1,100 number.'"
+    ]
+  },
+  "scheduled_at": "2027-01-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 212",
+  "beats": [
+    {
+      "line": "Your card is quietly charging you eleven hundred a year.",
+      "text": "Your card is quietly charging you ==$1,100== a year.",
+      "label": "example",
+      "visual": {
+        "type": "count",
+        "number": "$1,100",
+        "label": "a year. Example: ==$5,000== balance, nothing paid"
+      },
+      "cta": false
+    },
+    {
+      "line": "A quarter-point hike? Twelve fifty.",
+      "text": "The hike adds ==$12.50==",
+      "label": "the headline",
+      "visual": {
+        "type": "flip",
+        "myth": "The rate hike is my real problem",
+        "fact": "A quarter-point hike: $12.50",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Your 22 percent, nothing paid, is the real bill.",
+      "text": "Your ==APR== is the real bill",
+      "label": "the twist",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: your ==card== statement",
+        "items": [
+          [
+            "Statement",
+            "January"
+          ],
+          [
+            "Balance",
+            "$5,000"
+          ],
+          [
+            "Paid this year",
+            "nothing"
+          ]
+        ],
+        "total": [
+          "Interest, a year",
+          "[-$1,100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Find last month's interest charge. Your APR beats the headline.",
+      "text": "Your ==APR== beats the headline",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this tonight",
+        "items": [
+          "Open your card app",
+          "Find last month's interest",
+          "Spot the ==APR== line"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your card charges $1,100 a year",
+  "cover_sub": "the headline is small",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 12.347
+  }
+}
