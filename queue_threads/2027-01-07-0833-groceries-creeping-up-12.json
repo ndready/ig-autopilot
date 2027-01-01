@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-07",
+  "time": "08:33",
+  "scheduled_at": "2027-01-07T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": 3,
+  "text": "groceries creeping up $12 a week feels like nothing.\n\nit's a pay cut you never see leave. quiet rent.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.2,
+    "pass": false,
+    "notes": [
+      "'a cart that's $12 a week pricier isn't in your head' is clumsy. Nobody gets it in one second. Open with the feeling: groceries creeping up and it feeling like nothing.",
+      "'example math, but it adds up' is filler. Cut it. Put the one number in the scene instead.",
+      "'Quiet rent' is a great closer. Keep it, and lead with the dollar amount you can feel."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-07-0833-groceries-creeping-up-12.jpg",
+  "card": "Same cart, ==$12== pricier a week: [-$624] a year"
+}

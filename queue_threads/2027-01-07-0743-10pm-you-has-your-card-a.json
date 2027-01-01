@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-07",
+  "time": "07:43",
+  "scheduled_at": "2027-01-07T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": 14,
+  "text": "10pm you has your card and zero supervision.\n\nwhat was your last late-night buy?",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.3,
+    "pass": false,
+    "notes": [
+      "Good scene, but the '___.' fill-in opener is also used in posts 4 and 10. Three of the same template in one batch reads like a bot. Keep the scene and change the shape.",
+      "Open with 'tired you at 10pm has your card and zero supervision' as the feeling, and end on a short question about the last late-night buy.",
+      "'What was it?' is fine, but 'your last late-night buy?' is easier to answer in 3 words."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

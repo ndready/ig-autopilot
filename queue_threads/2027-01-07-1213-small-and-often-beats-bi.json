@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-07",
+  "time": "12:13",
+  "scheduled_at": "2027-01-07T12:13:00-05:00",
+  "pillar": "poll",
+  "hook_formula": 17,
+  "text": "small and often beats big and once, when the week goes wrong.\n\nwhich one survives your bad weeks?",
+  "topic_tag": "Saving Money",
+  "poll": [
+    "$50 every Friday",
+    "$200 on the 1st"
+  ],
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "'same-ish money, different habit' is vague and takes no side. State a view: small and often holds up better when the week goes wrong.",
+      "The options are fine, under 25 characters, and $50 x 4 is about $200, so the comparison is fair. Keep them.",
+      "Ask 'which one survives your bad weeks' so it's personal."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-07-1213-small-and-often-beats-bi.jpg",
+  "card": "$50 every ==Friday== or $200 on the 1st?"
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-07",
+  "time": "14:43",
+  "scheduled_at": "2027-01-07T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": 24,
+  "text": "a $1,000 goal feels fake until it has a date.\n\n$50 a week is 20 weeks. that's one season, not a lifetime.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.9,
+    "pass": false,
+    "notes": [
+      "'lands it in late may' depends on today's date, which the post never states. That makes the claim unverifiable and possibly wrong. Use 20 weeks, which is $1,000 / $50 and always true.",
+      "'stops feeling fake when it has a date' is a good feeling. Keep it as line 1, but shorten it.",
+      "End on a stance, not a calendar guess."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-07-1443-a-1-000-goal-feels-fake.jpg",
+  "card": "$50 a week from today: [+$1,000] by ==late May=="
+}

@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-07",
+  "time": "09:37",
+  "scheduled_at": "2027-01-07T09:37:00-05:00",
+  "pillar": "take",
+  "hook_formula": 20,
+  "text": "stop comparing your savings to someone with a ten-year head start.\n\nyour only scoreboard is you, last january.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Line 1 runs 19 words, too long for a one-second read. 'someone who's been working twice as long' is also vague. Write 'someone with a ten-year head start'.",
+      "'you, last january' is the best line here. Make it the payoff and cut 'that's not a fair race'.",
+      "Drop the fairness explanation. Take the reader's side in one sentence."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-07-0937-stop-comparing-your-savi.jpg",
+  "card": "Compare your savings to ==last January==, not to them."
+}

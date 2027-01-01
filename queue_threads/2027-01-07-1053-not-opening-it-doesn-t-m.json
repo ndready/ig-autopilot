@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-07",
+  "time": "10:53",
+  "scheduled_at": "2027-01-07T10:53:00-05:00",
+  "pillar": "question",
+  "hook_formula": 10,
+  "text": "not opening it doesn't make it smaller.\n\nwhich one are you dodging: the card statement, the loan login or the bank app?",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "Same '___.' template as posts 1 and 10. Swap in a belief-flip opener such as 'not opening it doesn't make it smaller'.",
+      "The card statement, loan login and bank app are good concrete nouns. Keep them as the either/or at the end.",
+      "Lead with the feeling (avoidance), not the blank."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

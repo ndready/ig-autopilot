@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-07",
+  "time": "17:33",
+  "scheduled_at": "2027-01-07T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": 3,
+  "text": "nobody feels ready to save.\n\nstart with an amount so small it's almost funny. $10 on payday counts.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "'Nobody feels ready' is the 100th generic money tip. Add a concrete amount and a dry line.",
+      "'start small enough that it's boring' is fine but vague. Write '$10 on payday counts'.",
+      "Give it a stance: the amount should be almost funny."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-07-1733-nobody-feels-ready-to-sa.jpg",
+  "card": "Nobody feels ==ready== to save. Start boring."
+}
