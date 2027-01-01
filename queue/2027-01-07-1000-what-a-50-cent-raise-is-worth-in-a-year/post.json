@@ -1,0 +1,198 @@
+{
+  "date": "2027-01-07",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "What a 50-cent raise is worth in a year",
+  "angle": "Guess before you swipe: $0.50 x 40 hours x 52 weeks is $1,040 before tax, about $20 a week, so send the first $20 to the $1,000 fund.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": 24,
+  "hook": "A ==50-cent== raise feels like an insult. Guess its worth.",
+  "style": "quiz",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 24,
+      "text": "A ==50-cent== raise feels like an insult. Guess its worth.",
+      "score": 86
+    },
+    {
+      "formula": "#20 Permission (feeling first)",
+      "text": "You're allowed to roll your eyes at a ==50-cent== raise.",
+      "score": 72
+    },
+    {
+      "formula": "#22 Contrarian Flip (named thing)",
+      "text": "A ==50-cent== raise isn't the joke you think it is.",
+      "score": 70
+    },
+    {
+      "formula": "#14 The Callout",
+      "text": "This is for everyone who got a ==50-cent== raise.",
+      "score": 66
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you what a ==raise== adds up to.",
+      "score": 50
+    }
+  ],
+  "caption": "A 50-cent raise feels like an insult. Guess its worth.\nOn 40 hours a week it adds up to $1,040 a year before tax, about $20 a week.\nSpend it or save it, but decide before it blends in.\nSend this to whoever just got a tiny raise.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 68,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.9,
+    "hook_words": 10,
+    "numbers": 22,
+    "humanizer": 89,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 7,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "The $1,040 / $20 a week pair shows up on slides 3, 4, 6 and 7 and again in the caption. The playbook says one new number per beat. Cut the table slide (4), since it repeats the big-number math, or merge it into slide 3. Keep the $20 for the payoff slide.",
+      "The audience is paid monthly, but slide 4 says 'Hourly, paid weekly' and the action is a '$20 transfer for payday'. Those don't fit together. Change the checklist item to 'Set an $87 transfer for payday', which is $1,040 / 12, or keep $20 and say 'every Friday'. Add the monthly version to the table row if you keep it.",
+      "The caption says 'Spend it or save it, but decide before it blends in.' That sits on the fence. Take a side with permission: 'Spend some if you want. But move the first $20 before it blends in.' The closing CTA slide also has a hedge-filled body: 'Examples, not advice. Take-home is a bit less, and your hours may differ.' The take-home caveat is already on slide 7. Keep the caveat once and make the CTA say who to send it to: 'Send this to the friend who laughed at their 50-cent raise.'",
+      "The 'catch' slide claims 'That's why it vanishes' and 'nobody notices it leave'. That is a confident claim with nothing behind it, and the versus slide's '$0 to show' is also asserted. Soften it to 'Small raises blend into regular spending' and show a visual instead, such as a weekly $20 stack growing to $1,040. The slide is a text-only step right now.",
+      "The quiz is the best idea here, but the answer order gives nothing to argue about. Make the wrong picks tempting and talkable: change A to '$260' and B to '$520', so people who guessed low get a real 'no way'. Add a line under the answer like 'Most people guess under $600', but only if you can back it up. Otherwise write 'Comment your guess before you swipe' and use that as the reply prompt.",
+      "The slide 7 label 'About a year to your first $1,000, before tax' is slightly off, since $20 a week takes 50 weeks. It's fine as 'about', but the next sentence, 'Still quiet progress', is filler. End on the payoff instead: 'A raise you never missed, now a $1,000 fund.'"
+    ]
+  },
+  "scheduled_at": "2027-01-07T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 209",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "A ==50-cent== raise feels like an insult. Guess its worth.",
+      "sub": "For anyone who just got a raise",
+      "kicker": "a quick quiz"
+    },
+    {
+      "template": "step",
+      "label": "your guess",
+      "title": "50 cents more an hour. Worth what in a ==year==?",
+      "body": "You work 40 hours a week. Pick one.",
+      "math": [
+        "A. $2,080",
+        "B. $520",
+        "C. $1,040"
+      ]
+    },
+    {
+      "template": "big",
+      "number": "$1,040",
+      "title": "It's ==C==. A year of that raise, before tax.",
+      "body": "$0.50 x 40 hours x 52 weeks."
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Hourly, paid weekly: the ==raise== on your stub",
+      "rows": [
+        [
+          "Raise per hour",
+          "[+$0.50]"
+        ],
+        [
+          "Hours a week",
+          "40"
+        ],
+        [
+          "Raise per week",
+          "[+$20]"
+        ]
+      ],
+      "total": [
+        "A year, before tax",
+        "[+$1,040]"
+      ]
+    },
+    {
+      "template": "step",
+      "label": "the catch",
+      "title": "It won't feel like money. That's why it ==vanishes==.",
+      "body": "Nobody feels $20 a week. So nobody notices it leave."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "left alone",
+        "value": "$0 to show",
+        "note": "Blends into regular spending"
+      },
+      "right": {
+        "label": "moved on payday",
+        "value": "$20 a week",
+        "note": "Starts your first $1,000 quietly"
+      }
+    },
+    {
+      "template": "big",
+      "number": "$20 a week",
+      "title": "About a year to your first ==$1,000==, before tax.",
+      "body": "Take-home is a bit less, so it can take a little longer. Still quiet progress."
+    },
+    {
+      "template": "checklist",
+      "title": "On your ==next payday==",
+      "items": [
+        "Spot the raise on your stub",
+        "Set a $20 transfer for payday",
+        "Rename the account: First $1,000"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to whoever just got a ==tiny raise==",
+      "body": "Examples, not advice. Take-home is a bit less, and your hours may differ."
+    }
+  ],
+  "alt_text": "Quiz carousel titled 'A 50-cent raise feels like an insult. Guess its worth.' Slide 2 offers three answers: A $2,080, B $520, C $1,040. Slide 3 reveals C: 50 cents more an hour on 40 hours a week is $1,040 a year before tax. A table for hourly pay, paid weekly, shows a $0.50 hourly raise becoming $20 a week and $1,040 a year. Later slides compare leaving the raise alone with moving $20 a week, which is about a year to a first $1,000 before tax, then a payday checklist and a send-this slide.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg",
+    "slide_09.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-07T12:00:00-05:00",
+    "status": "queued"
+  }
+}
