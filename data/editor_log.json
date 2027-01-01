@@ -1,53 +1,5 @@
 [
   {
-    "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "The math is correct: $450+$140+$120+$70=$780, $780x12=$9,360, $450x12=$5,400, and the extras add up to $330. No fixes needed there.",
-      "Beat 3, 'That's $9,360 a year, not $5,400.' adds a third number the viewer never saw built. Nothing on screen shows $450x12. Either cut '$5,400' and let the beat be '$9,360 a year. For a car you budgeted $450 for.' or show '$450 x 12 = $5,400' as a quick versus. As is, the viewer has to do math.",
-      "Beat 4 versus ($450 vs $780) repeats the hook almost word for word, so the reel ends where it started. Make the last beat a do-it-today action with a dry loop-back, e.g. text 'Add up your car's 4 bills tonight', line 'Your payment's the cheap part. Add up the other three tonight. Save this for payday.' The current 'Budget the real $780' only works for the example car, not the viewer's own.",
-      "On-screen texts 'The ==extra== bills', 'A year of ==car==' and 'Budget the ==real== number' are vague, and the highlight sits on one abstract word. The playbook flags this pattern as weak. Put the number or the named item on screen instead: '+$330 a month nobody budgets', '$9,360 a year', 'Insurance. Gas. Repairs.' Also drop the odd highlight on 'month' in the receipt title.",
-      "Talkability is middling because the angle is a familiar money tip. Make it bolder and name a person to send it to. For example: 'Send this to the friend who says 'it's only the payment.'' Or end on a stance, 'The payment's the cheap part.' Also make sure the '[-$450]' bracket markup renders cleanly and doesn't show up on screen. The reel uses a save CTA in the last beat and a follow CTA in the caption, so keep to one CTA in the video."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "The math checks out: 450+140+120+70 = 780, 780x12 = 9,360, and 140+120+70 = 330. The one wording problem is beat 3's visual label, '$9,360 a year, from a $450 payment'. It implies the payment alone produces $9,360. Change it to 'a year, for a $450 payment' or 'a year. Not $5,400.' The second version gives a clean A-vs-B and keeps it to two numbers.",
-      "Beat 2 text '$330 a month nobody budgets' adds a third number on top of a receipt that already shows five. The playbook says at most 2 numbers per frame, and the voice says $780 while the screen says $330. Make the on-screen text '==3 bills== nobody budgets' or 'The part you forgot'. Let the receipt carry the numbers, and let the highlighted $780 total be the payoff.",
-      "The last beat's voice line is too long: 'The payment's the cheap part. Add up the other three tonight. Send this to your 'it's only the payment' friend.' That is three sentences with a CTA, in a reel that must stay 10-18 seconds. Cut it to 'The payment's the cheap part. Send this to the friend who says 'it's only the payment.'' The checklist on screen already covers 'add up the other three'.",
-      "Loop back to the hook with something dry, as the playbook asks. For example, end on 'Your car has a payment. It also has a personality.' or 'The $450 was the intro.' The on-screen rule text 'Add up your car's 3 other bills' is an instruction, not a rule to remember. Try 'Car cost = payment + 3 more bills'. That is a saveable formula and the CTA remains a single send.",
-      "The hook states $780 as fact for the reader, while the brief says to label it as an example. The receipt title does say 'Example', but the caption repeats the hook with no hedge until line 2. Soften the hook slightly, e.g. 'Your $450 car payment is really more like $780.' That reads as an example, avoids a 'you budget' claim some viewers will dispute, and keeps the feeling first. Also check that the bracketed values like '[-$450]' are renderer syntax and won't show literal brackets on screen."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.5,
-    "pass": false,
-    "notes": [
-      "Hook: 'Your $450 car payment is really more like $780.' Use the brief's version instead: 'You budget $450 for your car. It costs $780.' It has a stronger 'you budget X, it costs Y' contrast, matches the pattern the playbook says to test, and drops the soft 'really more like'. Keep the $450 highlight.",
-      "Accuracy: the caption says 'The payment's the cheap part.' That's wrong, because $450 is the biggest line on the receipt ($450 of $780). Cut it. Write 'The payment's just the part you see.' Drop the 'Contrarian Flip' hook option too, since it has the same flaw.",
-      "Usefulness: there's no do-it-today action. The last beat only sends the viewer to a friend. Add one short action, e.g. 'Add up your insurance, gas and repairs. Budget the real number.' Then loop back to the hook: 'The $450 was the intro' is good, so keep it as the dry close.",
-      "Beat 4 visual: the checklist ('Payment, Insurance, Gas, Repairs') repeats the receipt from beat 2, so it adds nothing new and is the weakest frame. Replace it with a versus or flip: '$450 budgeted' next to '$780 real', and keep the rule text 'Car cost = payment + 3 bills'. Beat 1 text also duplicates the voice line word for word. Make it just '$450 vs $780' so the screen adds something.",
-      "Beat 3: '$9,360 a year. Not $5,400.' brings in $5,400 without any math shown, so the viewer has to work out that it's $450 x 12. Show '$780 x 12' on screen, or drop the $5,400 and let $9,360 stand alone. Also name the sender more sharply in the CTA, e.g. 'Send this to the friend who says \"it's only the payment\"', and use save instead of send if the last post used send."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Beat 1 has nothing to look at. The text '$450 vs $780' has no visual, so a sound-off viewer gets a text card. Add a versus or a two-line receipt (budgeted $450 / real $780) so the hook frame shows the gap. Beat 4 then needs a different visual, such as a checklist of the 3 bills to add up.",
-      "Beat 3 puts three numbers on one frame: the headline '$9,360 a year' plus the visual label '$780 x 12'. The playbook limit is 2 per frame. Cut the label to 'a year, for one car'. The voice already says it's $780 a month.",
-      "The $9,360 includes the $450 payment they already know about. The surprise is the $330 a month they didn't budget, which is $3,960 a year. Either lead beat 3 with that ('$3,960 a year nobody budgeted') or keep $9,360 and add that one line. Keep it to one number per beat.",
-      "The close, 'Add up insurance, gas and repairs. Budget that.', is a good rule but not a do-it-today action. Replace it with something like 'Tonight, find your insurance bill and add it to your car line.' Keep the dry loop-back, but 'the $450 was the intro' is slightly cryptic. Try 'The $450 was just the opening act.'",
-      "The brackets in the receipt items ('[-$450]', '[-$780]') may render literally on screen. Check the renderer's format and drop the brackets if they show. Also, nothing here invites a reply. The send CTA is good, but a 3-word comment prompt in the caption, like 'What's your real number?', would help talkability. The car-cost angle is common, so the dry tone has to carry the originality."
-    ]
-  },
-  {
     "kind": "carousel",
     "overall": 6.5,
     "pass": false,
@@ -3455,6 +3407,54 @@
       "$50 x 20 weeks = $1,000, which is correct. But $1,000, $50 and 20 is three numbers; keep $1,000 and $50.",
       "'someday' is a wish' is the strongest line. Move the contrast up to the hook.",
       "Make the plan feel doable and specific, like a day: '$50 every friday'."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.4,
+    "pass": false,
+    "notes": [
+      "The ending has no do-it-today action. 'Order in if you want. Just know it's $967. Save this.' gives the reader nothing to do. Replace it with something like 'Pick one night a week to pick up instead.' Keep 'Order in. Know the price.' as the on-screen rule, and drop 'Save this' from the voiceover.",
+      "Beat 4 repeats $967, which the playbook says to stop. Change the line to 'Order in if you want. Just know the price.' and keep the number only in beat 1 and the caption. The on-screen text 'Order in. Know the price.' is already right.",
+      "The count visual ('$33 short of your first $1,000') is a trivial number as the hero stat and it muddles the point. $967 is what they spend, not what they save. Make the twist the flip, with the big count showing '$967' and the label 'that's a first $1,000 in a year'. Or reword the voiceover to 'Skip half the orders and that's about $483 kept.' Show one new number per beat.",
+      "Sharing and talk value are weak. Name a person in the caption or final beat, e.g. 'Send this to the friend who says delivery is only a few bucks.' Take a sharper side as well: 'Delivery isn't the problem. Not knowing the price is.'",
+      "The $9.30 comes from a secondhand Substack summary of the LendingTree study, and the brief says to verify it. Check the original before posting. Label it on screen as 'Example: 2 orders a week, about $9.30 extra each'. Only say 'a study found' if you confirm the source, and don't present $9.30 as the price of every order."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: $9.30 an order comes from a secondhand Substack summary of the LendingTree study, and the brief says to check the original first. Until someone has, soften the caption: change 'at about $9.30 extra each' to 'if delivery adds about $9.30 an order (one study's average)'. Keep 'Example: 2 orders a week' on screen in every beat that shows a dollar figure, not only beat 1.",
+      "Number stacking: the reel carries $967, $9.30, $18.60 and $484, and the playbook says one new number per beat. Beat 1 already shows $9.30 twice, in the item row and the total row. Cut the duplicate row and keep it in the total only. Drop $18.60 as a headline. Beat 2 should be the multiplication as one line: '$9.30 x 2 x 52 = $967'.",
+      "The receipt rows are weak. 'Your meal: same as pickup' and 'Tip: your call' are filler, and a sound-off viewer can't see a price in them. Use named items instead: 'Burrito bowl $14.00', 'Delivery + service fees $9.30', 'Same bowl, pickup: $14.00'. The total then shows the gap, not a vague 'extra per order, about'.",
+      "Beat 3 is the weakest, and it adds a fourth number ('keep $484') for a small gain. Replace it with the payoff the brief set up: '$967 is almost your first $1,000.' That loops back to the account promise and lifts the stakes. Make the flip 'Only a few bucks' -> '$967 a year'. Then the $484 saving can go, or become the do-it-today step.",
+      "Beat 4 has two ideas: 'Order in if you want. Just know the price.' and 'Pick up one night a week.' The line is too long for the screen. Make the on-screen rule one action that loops back to the hook: 'Order in. Pick up once a week.' Keep the permission in the voiceover only. The caption send CTA names a good friend, but check it isn't the same CTA as the last post. If it was, switch to a save CTA with a rule, e.g. 'Rule: delivery fees = about $9 an order.'"
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the receipt doesn't match the study. $9.30 extra at +79.5% means the pickup meal is about $11.70, not $14.00. With a $14 bowl, $9.30 is about 66%. Change the bowl to $11.70 on both lines, or drop the percentage claim. Also show the delivered total ($21.00) so the receipt adds up. 'added on' is not a number.",
+      "Unverified source: the brief says the LendingTree figure is secondhand and must be checked before posting. If you can't confirm it, label it on screen ('Example: $9 fee, 2 orders a week') and keep the caption's 'one study's average' wording. Don't present $9.30 as fact.",
+      "Repeated number: $967 is on screen in beats 1, 2 and 3, and the playbook says one new number per beat. Beat 3 ('Not a few bucks. $967.') adds nothing new. Replace it with the new payoff: 'Pick up once a week: about $484 back.' ($9.30 x 52 = $483.60.) That gives a fresh number and a reason for the closing action.",
+      "Beat 2 is a chain of numbers: '$9.30 x 2 x 52 = $967'. The math is the payoff here, so one line is fine. Cut the duplicate label under the count, which repeats the same math. Use 'Example: 2 orders a week' only.",
+      "Last beat is soft. 'Order in. Pick up once a week.' doesn't loop back to the $967 hook, and it's a tip with no number. Rewrite it as 'Order in. Just know the price.' or 'Pick up once a week, keep $484.' The flip's myth ('Delivery is only a few bucks') is a strawman nobody says. Use the real line: 'It's only $10 an order.' Name the friend who says it in a send CTA ('Send to the friend who orders in every Friday') to give a reason to share."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.1,
+    "pass": false,
+    "notes": [
+      "Beat 3 has a math error. 'Only ten bucks an order? Twice a week, that's $967.' But $10 x 2 x 52 = $1,040, and the real figure is $9.30 x 2 x 52 = $967. The $10 also contradicts the $9.30 on the previous beat. Rewrite the line as 'It's only $9.30 an order. Twice a week, that's $967.' Put '$9.30 x 2 x 52 = $967' on screen as the payoff. It's the only place the math is the payoff.",
+      "Beat 2 implies invented facts. The receipt is titled 'One study's average order' with a $11.70 burrito bowl, but the source only gives a 79.5% markup and about $9.30 extra per order. The bowl and its price are back-calculated, not from the study. Retitle it 'Example order' and keep the bowl as an illustration. Say 'one study's average markup: $9.30' as a separate line. The brief also says the figure is secondhand from a Substack, so verify the LendingTree original before posting. If it can't be verified, soften it to 'about $9' and drop the study attribution.",
+      "Beat 3 is redundant. It repeats $967 from beat 1 and adds a third number ($10). The playbook says one new number per beat. Use the flip beat for the payoff instead. Myth: 'It's only $9.30.' Fact: '2 a week = $967. Nearly your first $1,000.' That links to the account promise and gives the reader a feeling to react to. Cut the 'Only $10 an order?' on-screen text.",
+      "The last beat has no do-it-today action and no stance on screen. The screen says 'Send to the Friday order-in friend', and the permission line 'Order in when you want. Just know the price.' is only in the voiceover. Make the on-screen text the rule, e.g. 'Order in. Pick up once a week. Keep $484.' Move the send CTA to the caption only, so the reel ends with one action looping back to the hook. Also consider whether a send CTA is due, since you should use it at most every other post.",
+      "The hook is just a number claim. Consider a named scene first: 'Your Friday order-in costs $967 a year.' A named night is more 'this is me' than 'delivery habit'. Keep 'Example: 2 orders a week' visible on frame 1 so the caveat lands with the number. Visuals are mostly fine, but beats 1 and 4 are thin (text and a count). Show the delivery app checkout with the fee circled in beat 1 or 2, as the playbook suggests."
     ]
   }
 ]

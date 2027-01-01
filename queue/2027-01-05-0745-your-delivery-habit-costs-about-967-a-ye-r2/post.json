@@ -1,0 +1,160 @@
+{
+  "date": "2027-01-05",
+  "time": "07:45",
+  "format": "reel",
+  "trial": false,
+  "pillar": "debt_basics",
+  "style": "receipt",
+  "hook_formula": "Named scene + one number",
+  "topic": "Your delivery habit costs about $967 a year (example: 2 orders a week)",
+  "angle": "Receipt check. A study cited in a Dec 23-ish roundup puts the delivery markup at about $9.30 an order. Example: 2 orders a week x $9.30 = $18.60 a week, which is $967 a year. That's close to a first $1,000. Take one side with permission: 'Order in when you want it. Just know the price.' Put 'Example: 2 orders a week' on screen. | lead with: Two delivery orders a week cost about $967 a year | lead with: Two delivery orders a week cost about $967 a year | lead with: Two delivery orders a week cost about $967 a year",
+  "hook": "Your delivery habit costs ==$967== a year.",
+  "source": "daily-scan",
+  "why_now": "A LendingTree study found delivery app orders cost 79.5% more than pickup of the same meal, about $9.30 extra per order. That figure is secondhand, from a Substack piece posted about a week ago. It fits the post-holiday 'where did it go' mood and the New Year reset. Check the original LendingTree study before posting.",
+  "variant": "r2",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "Named scene + one number",
+      "text": "Your delivery habit costs ==$967== a year.",
+      "score": 84
+    },
+    {
+      "formula": "#20 Permission",
+      "text": "You're allowed to ==order in==. Know the price.",
+      "score": 75
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "If you order in twice a week, ==read this==.",
+      "score": 70
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you delivery costs ==$9.30== extra an order.",
+      "score": 66
+    },
+    {
+      "formula": "#22 Contrarian Flip",
+      "text": "Cutting lattes isn't the fix. ==Delivery== fees are.",
+      "score": 62
+    }
+  ],
+  "caption": "Your delivery habit costs about $967 a year.\nExample: 2 orders a week at about $9.30 extra each is $18.60 a week. That's $33 short of a first $1,000. Order in when you want it. Just know the price.\nSave this for payday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 0.6,
+    "hook_words": 7,
+    "numbers": 6,
+    "humanizer": 87,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.4,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 4,
+      "specificity": 8,
+      "clarity": 8,
+      "originality": 5,
+      "shareability": 4,
+      "stakes": 7,
+      "accuracy": 7,
+      "visual": 6
+    },
+    "notes": [
+      "The ending has no do-it-today action. 'Order in if you want. Just know it's $967. Save this.' gives the reader nothing to do. Replace it with something like 'Pick one night a week to pick up instead.' Keep 'Order in. Know the price.' as the on-screen rule, and drop 'Save this' from the voiceover.",
+      "Beat 4 repeats $967, which the playbook says to stop. Change the line to 'Order in if you want. Just know the price.' and keep the number only in beat 1 and the caption. The on-screen text 'Order in. Know the price.' is already right.",
+      "The count visual ('$33 short of your first $1,000') is a trivial number as the hero stat and it muddles the point. $967 is what they spend, not what they save. Make the twist the flip, with the big count showing '$967' and the label 'that's a first $1,000 in a year'. Or reword the voiceover to 'Skip half the orders and that's about $483 kept.' Show one new number per beat.",
+      "Sharing and talk value are weak. Name a person in the caption or final beat, e.g. 'Send this to the friend who says delivery is only a few bucks.' Take a sharper side as well: 'Delivery isn't the problem. Not knowing the price is.'",
+      "The $9.30 comes from a secondhand Substack summary of the LendingTree study, and the brief says to verify it. Check the original before posting. Label it on screen as 'Example: 2 orders a week, about $9.30 extra each'. Only say 'a study found' if you confirm the source, and don't present $9.30 as the price of every order.",
+      "The visuals are thin. Beat 1 and beat 4 have no visual, so only two of four beats show anything. Add a phone checkout with the $9.30 fee circled to beat 1, and a simple either/or, 'order in' vs 'pick up', to beat 4. Nothing should be text alone."
+    ]
+  },
+  "scheduled_at": "2027-01-05T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 195",
+  "beats": [
+    {
+      "line": "Your delivery habit costs about $967 a year.",
+      "text": "Your delivery habit costs ==$967== a year.",
+      "label": "delivery",
+      "cta": false
+    },
+    {
+      "line": "Two orders a week, $9.30 extra each. That's $18.60.",
+      "text": "Two orders, ==$18.60== a week",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: ==2 orders== a week",
+        "items": [
+          [
+            "Tuesday order extra",
+            "[-$9.30]"
+          ],
+          [
+            "Friday order extra",
+            "[-$9.30]"
+          ]
+        ],
+        "total": [
+          "One week",
+          "[-$18.60]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "All year, that's $33 short of your first $1,000.",
+      "text": "Almost a first ==$1,000==",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$33",
+        "label": "short of your first ==$1,000== in a year"
+      },
+      "cta": false
+    },
+    {
+      "line": "Order in if you want. Just know it's $967. Save this.",
+      "text": "Order in. Know the ==price==.",
+      "label": "remember",
+      "cta": true
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Delivery costs $967 a year",
+  "cover_sub": "2 orders a week",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 19.173
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-05T09:45:00-05:00",
+    "status": "queued"
+  }
+}

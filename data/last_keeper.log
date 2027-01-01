@@ -1,151 +1,18 @@
-[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 6405 chars), retrying with 12000
+[autopilot] llm[daily-scan] cut off at max_tokens (blocks: ['thinking', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'server_tool_use', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'web_search_tool_result', 'thinking', 'text'], 3883 chars), retrying with 12000
 [autopilot] llm[daily-scan] ok
-[autopilot] keeper: daily scan +8 ideas
+[autopilot] keeper: daily scan +9 ideas
 [autopilot] llm[rescore] ok
 [autopilot] keeper: rescored 80 ideas
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beat 2 is overloaded. 'Take $3,000. Rent at 55% leaves $1,350. At 30%, $2,100.' plus a versus card shows 5 numbers, and the playbook max is 2 per frame. Make the card two big values only ($1,350 vs $2,100) and move 55% and 30% into small labels. Put 'Example: $3,000 take-home' on screen as the caveat.", "Beat 3 ('the twist') just restates beat 2, and $9,000 is already in the hook, beat 3 and the caption. The playbook says one new number per beat. Make beat 3 the real turn: show $750 a month as a 'rent-sized' item, e.g. 'That's a second rent every 17 months', or cut the beat. Then the reel is 3 beats and tighter."]
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["The ending has no do-it-today action. 'Order in if you want. Just know it's $967. Save this.' gives the reader nothing to do. Replace it with something like 'Pick one night a week to pick up instead.' Keep 'Order in. Know the price.' as the on-screen rule, and drop 'Save this' from the voiceover.", "Beat 4 repeats $967, which the playbook says to stop. Change the line to 'Order in if you want. Just know the price.' and keep the number only in beat 1 and the caption. The on-screen text 'Order in. Know the price.' is already right."]
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Hook 'Rent over half your pay costs you $9,000 a year.' says the $9,000 is a flat cost of paying over half. It's actually the gap between 55% and 30% rent on a $3,000 paycheck. Reword it with a named thing and the gap built in: 'Your rent is a $9,000 a year pay cut.' Put the caveat on screen in beat 1: 'Example: $3,000 pay, rent 55% vs 30%'. This also follows the playbook's 'Your [named thing] ... $X' pattern, which held viewers longest.", "Beat 2 versus card shows five numbers ($3,000, 55%, 30%, $1,350, $2,100). The editor's most repeated note is max 2 numbers per frame. Keep only '$1,350 vs $2,100 left each month' as the big values and move the percentages into small labels ('rent 55%', 'rent 30%'). Change the on-screen text to 'Same ==$3,000== paycheck' and drop the others. Beat 1's split (55% / 45%) plus the $9,000 text is also three numbers. Cut the 45% and make beat 1 just the hook plus one bar."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ['Accuracy: the math is right ($1,650 and $900 rent, $1,350 and $2,100 left, $750 a month, $9,000 a year). But "Your rent is a $9,000 a year pay cut" says it to everyone, and it isn\'t a pay cut. It\'s the gap against a hypothetical 30% rent. Write "Rent at 55% costs you $9,000 a year", or keep the hook and put "Example: $3,000 take-home" on screen in beat 1 as the caveat, not the beat label.', 'Number overload: beat 1 shows $9,000, $3,000, 55% and 30%. Beat 2 shows $3,000, 55%, $1,350, 30% and $2,100. The playbook says max 2 numbers per frame and one new number per beat. Beat 1: just "$9,000" with the caveat small. Beat 2: versus with only "$1,350 left" vs "$2,100 left", and put the rent share in small labels. Drop "Same $3,000 paycheck" from the headline text and say it in the voice line.']
+[autopilot] generate: editor 6.3 (best 6.4) -> rewrite: ["Accuracy: $9.30 an order comes from a secondhand Substack summary of the LendingTree study, and the brief says to check the original first. Until someone has, soften the caption: change 'at about $9.30 extra each' to 'if delivery adds about $9.30 an order (one study's average)'. Keep 'Example: 2 orders a week' on screen in every beat that shows a dollar figure, not only beat 1.", "Number stacking: the reel carries $967, $9.30, $18.60 and $484, and the playbook says one new number per beat. Beat 1 already shows $9.30 twice, in the item row and the total row. Cut the duplicate row and keep it in the total only. Drop $18.60 as a headline. Beat 2 should be the multiplication as one line: '$9.30 x 2 x 52 = $967'."]
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[0;93m2026-12-31 05:09:34.699819129 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-[autopilot] voice: 4 lines, 20.2s
-[autopilot] generate: 2027-01-04-0900-if-rent-eats-over-half-your-paycheck-you-r2 (reel, editor 6.5, hook #named scene + one number score 88, grade 0.7, gate pass)
-[autopilot] keeper: replaced 2027-01-04-0900-a-4-coffee-on-a-near-zero-balance-and-th-r1 (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2027-01-04-0900-if-rent-eats-over-half-your-paycheck-you-r2
-[autopilot] llm[reel] ok
-[autopilot] generate: 2027-01-05 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 58/100): cut filler words, vary sentence length, use 'you'."]
-[autopilot] llm[reel] ok
-[autopilot] generate: 2027-01-05 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 57/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] generate: editor 6.3 (best 6.4) -> rewrite: ["Accuracy: the receipt doesn't match the study. $9.30 extra at +79.5% means the pickup meal is about $11.70, not $14.00. With a $14 bowl, $9.30 is about 66%. Change the bowl to $11.70 on both lines, or drop the percentage claim. Also show the delivered total ($21.00) so the receipt adds up. 'added on' is not a number.", "Unverified source: the brief says the LendingTree figure is secondhand and must be checked before posting. If you can't confirm it, label it on screen ('Example: $9 fee, 2 orders a week') and keep the caption's 'one study's average' wording. Don't present $9.30 as fact."]
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Accuracy: '24 due dates' is really 24 payments. If all six buys are on one day, they land on only four dates, $75 each. Change the beat 2 text and the receipt total to '24 payments', and keep 'due dates' for the checklist, where the reader maps real dates.", "Beat 1 has `visual: null`. A sound-off viewer sees only the hook text plus the label 'sound familiar?', which is a yes/no question. Add a visual, such as a phone checkout with '4 x $12.50' circled, or a quick count of six 'only $12.50' tags. Replace the label with a statement like 'Six of them.'"]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.9 (best 6.9) -> rewrite: ["The stakes are weak. $12.50 and $75 both feel small, and the reel never gives the total. Four rounds of $75 is $300 out in six weeks. Change beat 3's line to 'Seventy-five every two weeks. Four times. Three hundred dollars.' and put '$75 x 4 = $300' on screen. That makes $300 the one number that matters and keeps $75 as the step toward it.", "The brief asked for a save CTA, but the caption ends with 'Send this to the friend who says it's only $12.50.' That doesn't match the brief. Swap it for a save CTA with a reason to come back: 'Save this for the day before your next pay-in-4 buy.' Keep the send line for a later post, since the playbook says to send at most every other post. Also set cta:true on the last beat, because all four beats are currently false."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.5 (best 6.9) -> rewrite: ["Beat 3 stacks numbers: the on-screen text and the versus card show $75, $4, $300 and '$12.50 x 6 = $75'. The playbook allows max 2 per frame. Cut the text to '$75 every two weeks'. Drop the '$75 x 4 = $300' line and the note under the right card. $300 only re-adds the six $50 prices, so it isn't a real reveal. Delete the label 'the twist'.", "The stakes are soft. $300 is just the price of the buys, with no hidden cost. Make the felt number the cash-flow hit: '$75 leaves every two weeks, before rent.' Voice line: 'That's seventy-five out, every two weeks, on top of your bills.' Keep the caveat 'example amounts' on screen. Do not invent fees or interest."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 14.1s
-[autopilot] generate: 2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d-r1 (reel, editor 6.9, hook #12 score 84, grade 2.6, gate FLAGGED 1)
-[autopilot] keeper: replaced 2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d-r1
-[autopilot] llm[carousel] ok
-[autopilot] generate: 2027-01-05 gate failed (1): ['Slides [6] have more than 30 words; max 25 per slide.']
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["The hook is good: feeling first, 9 words, no math. 'Countdown' is a little abstract, though. Name the scene in the sub: change 'Give fun its own line.' to 'Friday tacos need a line in your budget too.' That gives the thumb something to picture.", 'The $25 and $1,300 repeat across 6+ slides: big, versus, split, step, checklist, table and the caption. The playbook says one new number per beat. Cut slide 8 (the table). It just restates slides 3 and 6, and it pushes the 8-slide arc toward filler. Let $1,300 appear once, in the big-number slide, and once in the caption.']
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ['Cover: "It\'s a countdown" is abstract. A countdown to what? The playbook says abstract-word hooks held worst. Add the scene or the payoff: "A no-fun budget isn\'t discipline. It\'s a countdown to a $90 Saturday." Or keep it and make the sub carry the scene: "By February, you\'re ordering delivery on the card." Don\'t put the number in the hook. Keep the cover to one idea.', 'The brief says Save CTA, but slide 8 and the caption use a send CTA. Slide 7 says "screenshot this", which is a save prompt, so the post mixes two asks. Pick one. Save fits a checklist best. CTA title: "Save this for payday". Body: "Bills, future you, fun, the rest. Examples, not advice." Cut the send line from the caption and end with "Save this for payday."']
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.6 (best 6.7) -> rewrite: ["The brief's order is bills, future you, left to spend, then fun. The table and checklist skip 'future you' entirely. $2,800 - $1,500 - $108 = $1,192 'left to spend' implies $0 saved, which undercuts the first-$1,000 promise. Add a row such as 'Future you [-$200]' and change the left-to-spend result to $992. Add a checklist item 'Move savings first'.", "'Most zero-fun budgets get dropped by February' (slide 2) reads like a stat we can't back, and the playbook bans claims the post can't support. Rewrite it as 'A budget with no fun is easy to quit by February' or 'You'll want out of it by February'. Same fix for 'Cut fun to zero = Borrowing': soften it to 'Cut fun to zero = Guilt later'."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: 2027-01-05-1000-give-fun-its-own-line-in-the-january-bud-r1 (carousel, editor 6.7, hook #22 score 88, grade 4.4, gate pass)
-[autopilot] keeper: replaced 2027-01-05-1000-give-fun-its-own-line-in-the-january-bud (design lint error) -> 2027-01-05-1000-give-fun-its-own-line-in-the-january-bud-r1
-[autopilot] llm[plan] ok
-[autopilot] plan: 6 posts, 3 accounts to engage
-[autopilot] llm[reel] ok
-[autopilot] generate: 2027-01-06 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["The math checks out: 340+160+95+100+82 = $777, and $777 / 52 is about $15. But $777 and $780 sit side by side and read like a typo, and $777 looks invented. Make the total $780 so it equals $15 x 52 exactly (e.g. Coworkers $100, Wrapping and shipping $80). Then the receipt total and the final count are the same number and the 'about' goes away.", "There's no do-it-today action. The last beat only says 'remember', and the only CTA is the generic caption line. Change the last beat's line to 'Set a transfer today. $15 a week, or $65 on payday.' Set the on-screen text to 'Start the pot this week', so it loops back to the hook."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Hook 'Start in January and December costs $15 a week.' reads like a calculation, not a feeling. A tired thumb has to work out what 'December costs $15 a week' means. Lead with the felt scene and move the number to beat 3. Try: 'December isn't a surprise. Your card just acts like it is.' That is your best line, and it's currently buried in beat 2.", "Pick one cadence. The audience is paid monthly, so $15 a week is a mismatch. Beat 4's line 'Set a transfer today. $15 a week, or $65 on payday.' gives two options and two numbers. Say 'Set a $65 transfer for payday' and drop the weekly figure everywhere, including the hook."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.4) -> rewrite: ["Beat 1 hook, 'Your card ==acts== like it is': it has no number or named scene, and the playbook says the best-held reels open with a named thing plus one number. Try 'Your December gifts cost $780. Your card adds more.' or 'December is $65 a payday if you start now.' Both are under 10 words and need no math.", "Beat 2 receipt: it shows 5 line items plus a total, which is 6 numbers in one frame. The editor rule is max 2 numbers per frame, and a sound-off viewer will read none of them. Cut it to 3 named rows (Family gifts, Friends, Coworkers) with the total $780 circled. Or show a card statement with just one line, 'Holiday gifts $780'."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 17.7s
-[autopilot] generate: 2027-01-06-0745-start-the-christmas-pot-in-january-so-de (reel, editor 6.5, hook #19 score 84, grade 1.9, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Stakes are the weak spot. $1,300 a year is fine, but the draft doesn't frame it against anything. In the count beat, add a one-line tie to the promise: '$1,300 is your first $1,000 plus a buffer' (shown on screen, not just voiced). That makes one number feel like progress instead of a small total.", 'Hook \'"$50 a payday? That\'s it?" Yes.\' is a quote opener with a dismissive tone. It\'s closer to a feeling than a calculation, which is good, but it\'s a bare dialogue with no named person or scene. Try \'Your $50 transfer isn\'t embarrassing.\' It names the thing they own, takes their side, and has one number. The playbook says \'Your [named thing] ... $X\' held best.']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Beat 3 puts too many numbers on one frame. The text is '$50 x 26 = $1,300' and the label adds 'first $1,000'. That's four numbers, and the playbook max is 2 per frame. Cut the label to 'your first ==$1,000==, plus a buffer' and show the math only on the line, or the reverse. Don't show both.", "$50 is repeated in the hook, beat 1, beat 3, beat 4 and the caption, and $1,300 is revealed in both beat 2 and beat 3. The playbook says one new number per beat. Beat 2 should deliver the surprise ('$1,300 by next January') and beat 3 should show the how ('26 paydays'). Beat 4 should drop the $50 and say 'Set it up today', or 'Pick your number. Set it today.'"]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.7) -> rewrite: ['Accuracy error in beat 2: "Every other payday, that adds up to $1,300 by next January." $50 every other payday is 13 transfers, or $650. The $1,300 comes from 26 biweekly paydays, which is every payday. Write "Every payday, that\'s $1,300 by next January." Beat 3\'s growth visual (13 = $650, 26 = $1,300) is correct, so the voiceover contradicts the screen.', 'Too many numbers for a 10-18 second reel: $50, $1,300, 26, $650, $100, $1,000, $1,200. The playbook says one new number per beat. Cut the "$1,000, plus a buffer" line from beat 3 and let $1,300 be the only big number. Beat 3 can then just say "26 paydays. Same $50 each time."']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 16.5s
-[autopilot] generate: 2027-01-06-0900-small-payday-transfers-are-allowed-to-be (reel, editor 6.7, hook #20 score 84, grade 2.6, gate pass)
-[autopilot] llm[carousel] ok
-[autopilot] generate: 2027-01-06 gate failed (2): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.', 'Slides [3] have more than 30 words; max 25 per slide.']
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ['The math checks out: 3 gifts x 3 remaining $50 payments = 9 payments = $450, and each date is 3 x $50 = $150. But $450 shows up on the cover, the receipt total, the big number, the versus slide, the math slide and the caption. Cut the big-number slide (slide 4) or merge it into the cover. Slide 5 (versus) mostly repeats it too. Replace one of them with the feeling slide (see note 4) so the post keeps one new number per slide.', "The receipt on slide 3 shows only 'Jan 3 [-$150]', so a viewer can't see why it's $150. Change the rows to 'Jan 3 · 3 gifts x $50  [-$150]' or name the items ('Mom gift $50, Dad gift $50, Sam gift $50'). Make the title 'Example: three $200 gifts, pay-in-4'. That puts the caveat on screen, where the playbook wants it, instead of only on the last slide."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 7 (best 7) -> rewrite: ["Slides 3 and 4 show the same data twice. The table has $150 on each of three dates, and the split slide repeats $150 four times and adds a new $600. That breaks the 'one new number per beat' rule. Cut the split slide, or swap it for a `bars` or `big_number` slide showing '$150 paid in December vs $450 still to come'. That gives the visual variety the deck lacks, since it is currently step, table, split, step, checklist, table.", "The table title 'Example: three $200 gifts. Each date, 3 x $50.' makes the reader do math on the one slide that should feel like a receipt. Use 'Example: three $200 gifts, $50 left on each' and label the rows 'Jan 3: 3 payments, $150'. Put the $450 total in the last row, where it already is, as the payoff."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: editor 6.8 (best 7) -> rewrite: ["The $450 is repeated on the cover, the slide 3 total, the slide 4 versus card and the slide 7 total. The playbook says one new number per beat. Keep $450 on the cover and the slide 3 total only. Change the versus card to show the shape of the problem, not the same sum again, e.g. '1 payment at checkout' vs '3 more per gift, all in January'.", "Slides 2 and 5 make the same point, that you forget the dates and each app only reminds you of its own payment. Both are text-only step slides, so the middle of the deck is wordy and repetitive. Cut slide 5 or turn it into a visual: three app icons labelled 'Jan 3', 'Jan 17', 'Jan 31', and 'nobody shows $450' as the caption."]
-[autopilot] llm[carousel] ok
-[autopilot] llm[carousel] ok
-[autopilot] llm[editor-carousel] ok
-[autopilot] generate: 2027-01-06-1000-december-pay-in-4-plans-still-have-payme (carousel, editor 7, hook #Named scene + one number (feeling first) score 87, grade 2.4, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] generate: 2027-01-06 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
-[autopilot] llm[reel] ok
-[autopilot] generate: 2027-01-06 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.5 (best 5.5) -> rewrite: ["Stakes are the weakest part. '$4 a year' vs '$40' is a trivial gap, and it's the reason the hook doesn't land. Stay with the $1,000 example (it matches the pillar), but make the cost felt: 'Your $1,000 earned you $4 last year. A coffee.' Or end on the gap as one line: 'Same $1,000. $36 a year apart.' That's still small, so lean on the feeling and the permission, not the size.", "Hook: 'Your savings account pays you $4 a year.' is clear, but it's a flat statement and reads like a stat. It also assumes the reader has $1,000 saved and earns 0.39%. Make it a named scene with the feeling first: 'Your savings pay you less than a coffee.' Then the $4 appears on screen in beat 1. Keep it 10 words or fewer and don't add a second number."]
-[autopilot] llm[reel] ok
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.8 (best 5.8) -> rewrite: ["Hook 'Your $1,000 earned less than a ==coffee==.' is clear, but it's a flat fact. Take the reader's side and name the scene. Try: 'Your bank is paying you in pocket change.' Keep $4 on screen as the one number. Note the brief's hook ('Your savings account pays you $4 a year') is also stronger on specificity, so don't lose the $4.", "Beat 2 line says 'At 0.39 percent, that's four dollars. At four percent?' and the on-screen text shows 0.39%, $4 and 4% in about five seconds. That is the number chain the playbook says to stop. Drop 0.39% from the voice. Say 'Same money, higher rate. Guess what it earns.' Leave the rates as small labels on the quiz and bars frames."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Stakes are the weak spot. '$4 a year' vs '$40' is a trivial gap, so the 'ten times the pay' claim feels small. Say the gap in one line: 'That's $36 a year for one tap.' Or show the lift on a bigger, believable balance (e.g. a $1,000 fund you keep for 3 years). Don't bolt on a second chain of math.", "Hook 'Your bank pays you $4 a year.' names no feeling and no scene. Try 'Your savings account is paying you in pocket change.' with $4 as the on-screen number, or 'Your $1,000 is earning about $4 a year.' Also, the draft hook list says 'bank' and the brief says 'savings account'. Pick one, and say 'savings account' since it is the thing they own. Also add 'Example' to the first frame so the claim is not read as fact."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 13.7s
-[autopilot] generate: 2027-01-06-1200-where-your-first-1-000-sits-changes-what (reel, editor 6.3, hook #13 score 84, grade 2.6, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.2 (best 5.2) -> rewrite: ['Hook: "Your $45k salary lands as about $3,200 a month." is a fact with no feeling, and it\'s the generic paycheck-math opener. Lead with the feeling and keep one number. Try: "Payday never feels like a $45k salary." Put the $3,200 on screen in beat 1, as the number that replaces $45k.', "Number stacking: the reel shows $3,200, $1,900, $700, $1,200, $400, $300 and $600, and repeats $3,200, $1,900 and $600 across beats. The playbook says one new number per beat. Cut the bars beat down to rent $1,200 vs the rest. Drop the food and car/phone bars, and don't say $1,900 twice. Keep $600 for the last beat only, and take it out of the beat 2 split."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.3 (best 5.3) -> rewrite: ["Math gap: $3,200 - $1,900 - $700 = $600, and beat 3 moves only $100. The brief promised needs, fun and future you, but the bars show two lines. Add a third bar, 'Future you $600' (or $100 if you want the small habit), so the split adds up to $3,200 on screen. Then make the 'future you' line match the $1,200 a year in beat 3 (that's $100 x 12). Right now the numbers don't tie together.", "The brief's angle said 'biggest line as the leak', and the draft drops it. Name the needs line as the leak with a concrete noun: 'Rent takes $1,500. That's the leak.' Right now 'Needs take $1,900' is a vague bucket and nobody can say 'this is me' to it."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Hook: 'Your $45k salary lands as about $3,200 a month.' is a calculation with no feeling, and the reader has to do the $45k-to-monthly math themselves. Open on the felt moment with one number, e.g. 'Your $45k salary pays you $3,200.' or 'Your first paycheck will feel like a typo.' Hold $3,750 and $550 for beat 2.", "Beat 3 line 'Rent takes $1,500. That's the leak.' is shaky. Rent is a fixed cost, not a leak, and a reader on $45k will push back. The real gap is Fun $900 vs Future you $100. Rewrite as 'Fun gets $900. Future you gets $100.' and on-screen text 'Fun $900. Future you $100.' That gives a stance to argue with, and it sets up the $100 action. If the brief insists on rent, say 'Rent takes almost half'."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 20.6s
-[autopilot] generate: 2027-01-06-1830-what-a-45k-salary-actually-lands-as-each (reel, editor 6, hook #18 score 82, grade 3.2, gate pass)
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Accuracy: the hook says 'Your $35 late fee came from a $25 bill' as fact, but the caveat only appears in the caption. The playbook says to put the caveat on screen. Change beat 2 text to 'Example: $25 bill, $35 fee' or add a small 'Example, fees vary' line under the receipt.", "Accuracy and trust: the receipt line 'Apology from the bank [-$0]' is a joke row, and it dilutes the math. It also adds a third dollar figure ($0) to a frame that already carries $25, $35 and $60. Cut it, or replace it with a real line item like 'Possible interest' with no amount. Keep it to 2 line items plus a total, max 2 numbers per frame."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6 (best 6.2) -> rewrite: ["Accuracy risk: the receipt says 'Card minimum' with a $35 fee on a $25 bill. US credit card late fees generally can't exceed the minimum payment due, so this exact scenario is unlikely on a card. Change the receipt item to 'Phone bill' or 'Utility bill', and write 'Your $35 late fee came from a $25 phone bill.' Then fix the caption: 'a $25 minimum' becomes 'a $25 bill', and 'friend whose card is due the 3rd' becomes 'friend whose bills are due the 3rd'.", "Stakes are thin. $60 once is a shrug, and the playbook says to go bigger. Either raise the bill to something that hurts, such as a $120 car insurance bill with a $35 fee, or show the pattern: 'Due the 3rd, paid the 5th, every month.' Keep one net number on screen in the last beat."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] generate: editor 6.1 (best 6.2) -> rewrite: ["Accuracy: the brief says a $25 minimum paid ONE day late, but beat 2 says 'Two days late' and the caption says 'two days late'. Pick one. Write 'One day late, and that bill is $60.' in the line and the caption so the draft matches the brief.", "Accuracy: the receipt calls the $60 total 'a $25 phone bill' but the brief's example is a $25 minimum payment (card or loan), not a phone bill. A phone bill's full amount being $25 is odd. Say 'a $25 minimum payment' or 'card minimum' in the hook, beat 1, and caption. Keep the hook as 'Your $35 late fee came from a $25 minimum.' so it is consistent with the angle."]
-[autopilot] llm[reel] ok
-[autopilot] llm[editor-reel] ok
-[autopilot] voice: 4 lines, 13.7s
-[autopilot] generate: 2027-01-06-2045-a-late-fee-can-cost-more-than-the-bill-i (reel, editor 6.5, hook #17 score 78, grade 1.6, gate pass)
-[autopilot] llm[threads] ok
-[autopilot] llm[editor-threads] ok
-[autopilot] editor: threads reviewed 12, rewrote 12
-[autopilot] threads: 12 posts queued
-[autopilot] keeper: {"at": "2026-12-31T00:03:53.327335-05:00", "fresh_ideas": 174, "filled_ig": 6, "filled_threads": 12, "replaced": [{"post": "2027-01-04-0900-a-4-coffee-on-a-near-zero-balance-and-th-r1", "why": "gate: Include at least one worked calculation with real example numbers (2+ numbers).", "new": "2027-01-04-0900-if-rent-eats-over-half-your-paycheck-you-r2"}, {"post": "2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d", "why": "gate: Include at least one worked calculation with real example numbers (2+ numbers).", "new": "2027-01-05-0745-six-small-pay-in-4-plans-stack-into-24-d-r1"}, {"post": "2
+[0;93m2027-01-01 05:08:14.736696782 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[autopilot] voice: 4 lines, 19.2s
