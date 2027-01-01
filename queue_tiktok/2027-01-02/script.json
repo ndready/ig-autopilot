@@ -1,0 +1,228 @@
+{
+  "topic": "Lãi suất tiết kiệm đầu năm 2027: lãi niêm yết 9,5% khác lãi thực nhận ở điều kiện đi kèm",
+  "episode": "Lãi quảng cáo",
+  "beats": [
+    {
+      "say": "Cùng 1 tỷ, người lãi 54 triệu, người lãi 95 triệu?",
+      "scene": {
+        "type": "hook",
+        "kicker": "Tiết kiệm đầu 2027",
+        "title": "1 tỷ, 12 tháng: ==54 triệu== hay ==95 triệu==?",
+        "sub": "Khác nhau ở điều kiện đi kèm",
+        "note": "Số minh họa"
+      }
+    },
+    {
+      "say": "Chênh 41 triệu. Nhưng 9,5% bạn thấy trên quảng cáo không phải lãi suất chung. Đó là lãi suất có điều kiện.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Chênh lệch",
+        "value": 41,
+        "display": "41",
+        "unit": "triệu",
+        "label": "chênh tiền lãi trên 1 tỷ, 12 tháng",
+        "delta": {
+          "dir": "up",
+          "text": "95 − 54 triệu"
+        },
+        "note": "Số minh họa: lãi đơn cuối kỳ, 5,4% và 9,5%",
+        "source": "Tuổi Trẻ Online, 1/1/2027"
+      }
+    },
+    {
+      "say": "Mình tách ba mảnh ghép. Một, lãi niêm yết khác lãi thực nhận. Hai, điều kiện đi kèm. Ba, trừ lạm phát còn bao nhiêu.",
+      "scene": {
+        "type": "list",
+        "kicker": "3 mảnh ghép",
+        "title": "Đọc bảng lãi suất",
+        "items": [
+          {
+            "title": "Lãi niêm yết ≠ lãi thực nhận",
+            "cue": "lãi niêm yết"
+          },
+          {
+            "title": "Điều kiện đi kèm",
+            "cue": "điều kiện đi kèm"
+          },
+          {
+            "title": "Trừ lạm phát còn bao nhiêu",
+            "cue": "trừ lạm phát"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh 1. Nhóm bốn ngân hàng nhà nước niêm yết kỳ hạn 12 tháng tại quầy là 5,4% một năm.",
+      "scene": {
+        "type": "stat",
+        "kicker": "Mảnh 1 · Lãi niêm yết",
+        "value": 5.4,
+        "display": "5,4",
+        "unit": "%/năm",
+        "label": "Vietcombank, Agribank, BIDV, VietinBank, kỳ hạn 12 tháng, gửi tại quầy",
+        "source": "Tuổi Trẻ Online, 1/1/2027"
+      }
+    },
+    {
+      "say": "Ngân hàng số thì khác. Cake by VPBank niêm yết 6,9% cho kỳ hạn 6 tháng. Rồi cộng tới 2,2 điểm cho khách gửi lần đầu đủ điều kiện. Thành 9,1%. Mỗi đợt khuyến mại có hạn riêng.",
+      "scene": {
+        "type": "stack",
+        "kicker": "Mảnh 1 · Lãi thực nhận",
+        "title": "Cake by VPBank, kỳ hạn 6 tháng",
+        "parts": [
+          {
+            "label": "Lãi niêm yết",
+            "value": 6.9,
+            "display": "6,9%",
+            "cue": "6 tháng"
+          },
+          {
+            "label": "Khuyến mại, khách gửi lần đầu",
+            "value": 2.2,
+            "display": "+2,2",
+            "color": "accent",
+            "cue": "2,2 điểm"
+          }
+        ],
+        "note": "6,9 + 2,2 = 9,1%. Chỉ cho khách đủ điều kiện, mỗi đợt có hạn riêng",
+        "source": "Lao Động 25/12/2026; Thời báo Ngân hàng 1/1/2027"
+      }
+    },
+    {
+      "say": "Mảnh 2. Điều kiện chính là cái giá bạn trả. Tuổi Trẻ ghi nhận: 9,5% đến từ mã ưu đãi do nhân viên đưa, còn app hiển thị 8,8%. Một chương trình cộng lãi khác, lên 9 đến 9,1%, chạy đến 5/1, chỉ cho tiền gửi mới, không cho tái tục.",
+      "scene": {
+        "type": "doc",
+        "kicker": "Mảnh 2 · Điều kiện",
+        "source": "Tuổi Trẻ qua vietnam.vn, 1/1/2027",
+        "title": "Đầu năm mới, có ngân hàng chào lãi suất tiết kiệm tới 9,5%/năm",
+        "quote": "Mức ==9,5%== cần ==mã ưu đãi==, app hiển thị 8,8%. Chương trình cộng lãi khác (9–9,1%): đến ==5/1==, chỉ ==tiền gửi mới==, không áp cho ==tái tục==."
+      }
+    },
+    {
+      "say": "Có chỗ còn gắn với hạng khách ưu tiên hoặc số dư lớn. Trước khi chuyển tiền, hỏi ba thứ: kỳ hạn nào, tiền mới hay cũ, ưu đãi bao lâu.",
+      "scene": {
+        "type": "list",
+        "kicker": "Mảnh 2 · Hỏi trước khi gửi",
+        "title": "Ba câu hỏi",
+        "items": [
+          {
+            "title": "Kỳ hạn nào?",
+            "sub": "6 tháng hay 12 tháng",
+            "cue": "kỳ hạn nào"
+          },
+          {
+            "title": "Tiền mới hay tiền cũ?",
+            "sub": "Tái tục có được ưu đãi không",
+            "tone": "bad",
+            "cue": "tiền mới hay cũ"
+          },
+          {
+            "title": "Ưu đãi kéo dài bao lâu?",
+            "sub": "Hết ưu đãi thì về lãi gì",
+            "cue": "ưu đãi bao lâu"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Mảnh 3. Trừ lạm phát. CPI tháng 11 tăng 3,14% so với cùng kỳ. Lãi 5,4% trừ đi còn khoảng 2,3 điểm. Theo CPI bình quân 11 tháng 4,44%, chỉ còn khoảng 1 điểm. Còn 9,5% trừ CPI tháng 11, giả sử hưởng đủ cả năm, thì còn khoảng 6,4 điểm.",
+      "scene": {
+        "type": "bars",
+        "kicker": "Mảnh 3 · Lãi thực",
+        "title": "Lãi trừ lạm phát (điểm %)",
+        "items": [
+          {
+            "label": "5,4% trừ CPI tháng 11",
+            "value": 2.3,
+            "display": "2,3",
+            "cue": "2,3 điểm"
+          },
+          {
+            "label": "5,4% trừ CPI bình quân",
+            "value": 1.0,
+            "display": "1,0",
+            "tone": "down",
+            "cue": "1 điểm"
+          },
+          {
+            "label": "9,5% trừ CPI tháng 11 (giả định)",
+            "value": 6.4,
+            "display": "6,4",
+            "hl": true,
+            "tone": "up",
+            "cue": "6,4 điểm"
+          }
+        ],
+        "note": "Số minh họa: phép trừ đơn giản, 9,5% hưởng đủ cả năm là giả định. CPI là lạm phát đã xảy ra, không phải dự báo. CPI 11/2026: 3,14%; bình quân 11 tháng: 4,44%",
+        "source": "Cục Thống kê qua VietnamPlus, Nhân Dân (3/12/2026)"
+      }
+    },
+    {
+      "say": "Giả sử, số minh họa: ưu đãi 9,5% chỉ hưởng 2 tháng, 10 tháng còn lại 5,4%. Lãi cả năm khoảng 61 triệu, không phải 95 triệu.",
+      "scene": {
+        "type": "compare",
+        "kicker": "Hệ quả cho túi tiền",
+        "title": "Trên 1 tỷ, 12 tháng",
+        "left": {
+          "label": "Chỉ 5,4% cả năm",
+          "value": "54 triệu",
+          "desc": "Không có ưu đãi",
+          "cue": "5,4%"
+        },
+        "right": {
+          "label": "9,5% chỉ 2 tháng",
+          "value": "≈61 triệu",
+          "desc": "10 tháng còn lại 5,4%",
+          "cue": "khoảng 61 triệu"
+        },
+        "note": "Số minh họa: giả định, lãi đơn, không phải lãi của ngân hàng nào"
+      }
+    },
+    {
+      "say": "Lãi suất quảng cáo là mức cao nhất, cho người đủ điều kiện. Lãi bạn nhận là giá sau điều kiện. Tập sau: cách đọc điều kiện khi vay mua nhà.",
+      "scene": {
+        "type": "takeaway",
+        "kicker": "Ghi nhớ",
+        "title": "Lãi quảng cáo ≠ lãi thực nhận",
+        "sub": "Nội dung tham khảo, không phải lời khuyên đầu tư.",
+        "cta": "Tập sau: đọc điều kiện khi vay mua nhà"
+      }
+    }
+  ],
+  "caption": "Cùng 1 tỷ, cùng kỳ hạn mà lãi có thể lệch hàng chục triệu, vì điều kiện đi kèm. Bạn đã từng bị lãi suất quảng cáo làm ngạc nhiên chưa? Các con số 54, 95, 61 triệu là số minh họa, không phải lời khuyên đầu tư.",
+  "hashtags": [
+    "#laisuat",
+    "#tietkiem",
+    "#tienbac",
+    "#nganhang",
+    "#taichinhcanhan",
+    "#mosexe90s"
+  ],
+  "sources": [
+    {
+      "name": "Tuổi Trẻ Online, 1/1/2027",
+      "url": "https://tuoitre.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-95-nam-100270101224021905.htm"
+    },
+    {
+      "name": "Tuổi Trẻ qua vietnam.vn, 1/1/2027",
+      "url": "https://www.vietnam.vn/dau-nam-moi-co-ngan-hang-chao-lai-suat-tiet-kiem-toi-9-5-nam"
+    },
+    {
+      "name": "Lao Động, 25/12/2026 (Cake by VPBank: niêm yết 6,9%, cộng 2,2 điểm, 9,1%)",
+      "url": "https://laodong.vn/kinh-doanh/lai-suat-91-khi-gui-tiet-kiem-ky-han-6-thang-1822879.ldo"
+    },
+    {
+      "name": "Thời báo Ngân hàng, 1/1/2027",
+      "url": "https://thoibaonganhang.vn/lai-suat-tiet-kiem-gui-tai-quay-va-online-phan-hoa-manh-192943.html"
+    },
+    {
+      "name": "VietnamPlus (Cục Thống kê), CPI tháng 11/2026",
+      "url": "https://www.vietnamplus.vn/chi-so-gia-tieu-dung-thang-112026-giam-141-do-gia-xang-dau-the-gioi-ha-nhiet-post1152054.vnp"
+    },
+    {
+      "name": "Nhân Dân (Cục Thống kê), CPI bình quân 11 tháng 2026",
+      "url": "https://nhandan.vn/bo-tai-chinh-cap-nhat-hai-kich-ban-lam-phat-nam-2026-post1011361.html"
+    }
+  ],
+  "est_seconds": 90.1
+}
