@@ -1,0 +1,182 @@
+{
+  "date": "2027-01-07",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "January gym sign-up: cost per visit",
+  "angle": "Example: $40 a month is $480 a year, and at 5 visits that's $96 a visit, so keep it if you go and plan for it if you don't.",
+  "pillar": "spending_traps",
+  "score": 75,
+  "hook_formula": "named scene + one number",
+  "hook": "Your gym membership costs ==$96== a visit.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 88,
+  "hooks": [
+    {
+      "formula": "named scene + one number",
+      "text": "Your gym membership costs ==$96== a visit.",
+      "score": 88
+    },
+    {
+      "formula": "permission",
+      "text": "You're allowed to ==cancel== a gym you never use.",
+      "score": 77
+    },
+    {
+      "formula": "quiet truth",
+      "text": "January you won't be ==more disciplined==.",
+      "score": 74
+    },
+    {
+      "formula": "contrarian flip",
+      "text": "A gym you skip is a ==donation==.",
+      "score": 72
+    },
+    {
+      "formula": "identity call-out",
+      "text": "If you joined in January, ==read this==.",
+      "score": 63
+    }
+  ],
+  "caption": "Your gym membership costs $96 a visit.\nExample: a $40 card is $480 a year. At 5 visits that's $96 a visit, at 20 visits it's $24. Go, keep it. Skip, cancel it.\nSend this to the friend who joined with you in January.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 94,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.0,
+    "hook_words": 7,
+    "numbers": 5,
+    "humanizer": 74,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 1 receipt mixes units. 'Monthly charge -$40' sits next to 'Visits a year 5', so $96 only works if the viewer multiplies by 12 in their head. Change the receipt to 'Gym card, a year -$480', 'Visits 5', 'Each visit -$96'. Then beat 1 needs no math, and the monthly $40 can stay in the voice line.",
+      "Beat 2 repeats beat 1. The $480 and the 5 visits are already on the receipt. With the receipt fixed, cut beat 2 or fold it into the receipt. Use the freed beat for the twist, so the reel is 3 beats and runs 10-14 seconds. That also fixes the number chain ($40, $480, 5, $96, 20, $24), which the playbook says to stop. Keep one new number per beat.",
+      "Beat 3 is the strongest beat, but the spoken line 'Same card, 20 visits a year? $24 a visit.' is a question followed by math. Say 'Go twice a month and it's $24 a visit.' That is a scene a viewer recognises. On the bars, show the $96 bar long and the $24 bar short, with no extra labels.",
+      "The last beat is muddy. The spoken line 'Go, keep it. Skip, cancel it. Or keep paying $96 a visit.' gives three options and is not a do-it-today action. It also doesn't loop back to the hook. Write 'Check your app. Count your visits. Under 10 this year? Cancel it.' On screen use one rule: 'Under 10 visits? Cancel.' Drop 'Go: keep it', because that half of the advice is obvious. Only the cancel branch is a decision.",
+      "Talkability is bland. Nothing takes a side or gives permission, and 'donation' is the only edge. Use permission in the same breath, e.g. 'Keep the gym if you go. Just know the price.' or 'Cancelling isn't quitting. It's math.' This is the January joiner's guilt, so name it. Also, the checklist title 'A gym you skip is a donation' leans on guilt. Either save 'donation' for the hook or soften it.",
+      "Caption: the first line repeats the hook, and 'Go, keep it. Skip, cancel it.' repeats the last beat. Replace the second sentence with the saveable rule 'Rule: annual cost / visits = your price per visit.' Check that the send CTA ('Send this to the friend who joined with you in January') doesn't follow another send CTA in the last post. If it does, use a save CTA instead. Keep the 'Example:' caveat on screen in beat 1, not only in beat 2."
+    ]
+  },
+  "scheduled_at": "2027-01-07T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 211",
+  "beats": [
+    {
+      "line": "Your gym membership costs $96 a visit.",
+      "text": "Your gym membership costs ==$96== a visit.",
+      "label": "january math",
+      "visual": {
+        "type": "receipt",
+        "title": "Example ==gym== card",
+        "items": [
+          [
+            "Monthly charge",
+            "[-$40]"
+          ],
+          [
+            "Visits a year",
+            "5"
+          ]
+        ],
+        "total": [
+          "Each visit",
+          "[-$96]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "That's $480 a year for five visits.",
+      "text": "Example: ==$480== a year",
+      "label": "the year",
+      "visual": {
+        "type": "count",
+        "number": "$480",
+        "label": "a year, for ==5 visits=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Same card, 20 visits a year? $24 a visit.",
+      "text": "Same card, ==$24== a visit",
+      "label": "the twist",
+      "visual": {
+        "type": "bars",
+        "title": "Same card, ==one year==",
+        "items": [
+          [
+            "5 visits a year",
+            "$96"
+          ],
+          [
+            "20 visits a year",
+            "$24"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Go, keep it. Skip, cancel it. Or keep paying $96 a visit.",
+      "text": "Go: keep it. Skip: ==cancel==.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "A gym you skip is a ==donation==",
+        "items": [
+          "Count your visits first",
+          "Go: keep it",
+          "Skip: cancel it"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Your gym membership costs ==$96== a visit.",
+  "cover_sub": "5 visits all year",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.245
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-07T20:30:00-05:00",
+    "status": "queued"
+  }
+}
