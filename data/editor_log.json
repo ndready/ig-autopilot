@@ -1,54 +1,6 @@
 [
   {
     "kind": "reel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Hook: the draft's top pick, \"Your $60k salary isn't a ==$5,000== month.\", makes the viewer divide 60k by 12 and is also a bit false, because $60k IS $5,000 a month on paper. Go back to the brief hook: \"You budget on ==$5,000==. Your paycheck says ==$3,900==.\" It's a clean A-vs-B contrast with no math, and it matches the playbook's 'You budget $X... it costs $Y' pattern. Use it as beat 1 text, line and flip.",
-      "Beat 1 flip: the myth says \"A $60k salary = $5,000 a month\", which is true on paper, so the flip contradicts itself. Write the myth as \"You budget on $5,000 a month\" and the fact as \"You get $3,900\". Drop $60k from the frame so it holds one A-vs-B pair. Keep $60k for the caption.",
-      "Beat 3 split: the text and visual show four numbers ($3,900, $2,300, $900, $700) in one frame. The playbook caps it at 2 per frame. Make the split show only the three categories with the big number $3,900 above. Or keep the amounts and cut the text to \"Give every dollar a job\" with no number. Also name items viewers own: Bills (rent, phone), Future you (savings transfer), Fun (Friday takeout).",
-      "Beat 2: \"Tax and payroll took about $1,100 here\" is fine, but the line then says $13,200 a year. Put one number on screen at a time. Text: \"$1,100 gone every month\", then let the count animate to $13,200. Add the plain stake in the voiceover: \"That's a used car you never see.\" Keep it clear this is an example, since take-home varies by state.",
-      "Beat 4 checklist: three items at the end of a 10-18 second reel is too much to read. It also doesn't loop back dryly to the hook. Cut it to one action, \"Find your last payslip. Budget on that number.\", and end with a dry line like \"The $5,000 was never invited.\" Keep the send CTA in the caption only, and keep it, since it names a friend."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.7,
-    "pass": false,
-    "notes": [
-      "Beat 3 split puts three dollar amounts on screen ($2,300, $900, $700). The playbook caps frames at 2 numbers. Show only 'Future you $900' and 'Fun $700' with the rest as 'Bills', or use a bar split by share. Shorten 'Future you (savings transfer)' to 'Future you'.",
-      "Beat 4 ('Budget on your payslip') has no visual, so the closing frame is plain text. Give it one: a payslip card with 'Net pay' circled, or a checklist 'Find payslip / Use the net number / Set the transfer'. That also makes the do-it-today action visible.",
-      "Beat 2 voice says 'Tax took $1,100... A used car, gone.' This clashes with the caption's 'tax and payroll'. It also overclaims: taxes aren't all 'gone', and a $13,200 'used car' is a loose comparison. Write 'Tax and payroll took $1,100. That's $13,200 a year.' Drop 'gone', or say 'a decent used car' only if you keep it. Put 'in this example' on screen once, not as a stuck-on disclaimer.",
-      "The hook is clear but starts with a number contrast, not a feeling or a named person. Try a feeling-first alternative: 'Why you're broke on a $60k salary.' Or keep the A-vs-B hook and add 'paycheck' as the named scene. The flip in beat 1 repeats the hook text exactly, so the viewer sees the same line twice. Use the flip to add something new, like 'Salary' versus 'Paycheck'.",
-      "Gross vs net is the most common money explainer, so the angle needs a bolder stance. Add a take people can argue with: 'Your raise talk should start from take-home.' Add a save-worthy rule on the final beat, such as 'Rule: budget on the number that lands.' The caption's send line is good and names the friend, so keep it."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 5,
-    "pass": false,
-    "notes": [
-      "Accuracy: the $360 only holds if you never pay anything down, but a 'pay monthly' plan is installments. $1,000 at 35.99% APR paid in 12 equal payments costs about $200 in interest (roughly $100 a month, $1,205 total). Either switch the example to that ('$1,000 couch, 12 payments, about $200 extra') or say plainly that $360 is for a balance nobody touches. As written, 'Just for letting it sit' misdescribes the product.",
-      "Hook: 'Nobody tells you pay-monthly isn't ==interest-free==.' is a jargon claim with one highlighted abstract word, the pattern the playbook says to stop. Name a scene and one number instead: 'That $1,000 couch on pay-monthly? It costs $1,200.' (use the amortized figure). It should read in one second with no math.",
-      "Beat 1 has no visual (visual: null) and only repeats the hook, so it wastes the most important second for a sound-off viewer. Show a checkout screen with two buttons, 'Pay in 4: $0 interest' vs 'Pay monthly: 35.99% APR'. That also delivers the A-vs-B contrast the draft only states in words.",
-      "Quiz beats: the options $36 / $120 / $360 make $360 the obvious pick, and the 'Guess the interest' question needs math from a tired viewer. Beat 3 repeats the same question and options as beat 2, and beat 4 shows $360 a third time. Make the quiz options less guessable ($150 / $200 / $360), then use beat 4 for a different visual, like a receipt showing '$1,000 price, +$200 interest, $1,200 total'.",
-      "Ending and talkability: 'Check the rate before you tap' is a vague action, and there is no loop-back to the hook or save/send CTA (all cta: false). Change the last beat to 'Find the APR before you tap Pay monthly', then add a dry loop-back like 'Interest-free was the pay-in-4 button.' Add one CTA that names someone, e.g. 'Send to the friend who says it's basically pay-in-4.' Also avoid saying 'Pay-in-4 is free' flatly, since late fees exist. Say 'usually no interest' instead."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Beat 1 versus card: 'Pay in 4 $0' sits against 'Pay monthly 35.99%', which compares a dollar amount with a rate. With $1,000 and $1,200 in the hook text, that is 4 numbers in one beat (playbook max is 2). Show only the contrast. Left: 'Pay in 4 / $1,000 total'. Right: 'Pay monthly / $1,200 total'. Move 35.99% to the quiz beat.",
-      "Beat 2 quiz: the question stacks '$1,000, 12 payments, 35.99% APR' and then three options. The tired thumb has to do math. Cut the on-screen question to 'Guess the extra cost' and show '$1,000 couch' and '35.99% APR' as two small labels. The options $150, $200 and $360 are fine, but $360 is a trap that the video never explains. Either drop it or add a beat-3 note: '$360 is if you pay nothing for a year'. Otherwise viewers who know the 'untouched balance' math will argue.",
-      "Accuracy is fine but needs clear labelling. About $200 holds for 12 equal payments at 35.99% APR (roughly $205). The brief's $360 angle is a different case, an untouched balance. Keep the caveat on screen, not only in the caption. Beat 3 should read 'About $200 on 12 equal payments'. Right now the screen is silent about the assumption.",
-      "Beat 4 receipt: the row 'Interest-free [-$0] cut' is confusing for sound-off viewers. Replace it with 'Pay in 4 interest: $0' or delete it. Receipt rows should be 'Couch $1,000', 'Interest $200', 'Total $1,200'. The voice line 'Interest-free was the pay-in-4 button. Send it to your friend...' is too long and does two jobs. Shorten to: 'Check the APR before you tap. Send this to the friend who says it's basically pay-in-4.'",
-      "The ending has a CTA but no dry loop-back to the hook. Add a closing text like 'Your couch is $1,000. The couch plan is $1,200.' or 'Comfy couch, pricey cushion.' Stakes are modest at $200. Say it in plain words: 'That's $200 for sitting down.' It lands harder than a bare number."
-    ]
-  },
-  {
-    "kind": "reel",
     "overall": 6.1,
     "pass": false,
     "notes": [
@@ -3453,6 +3405,54 @@
       "Good permission line, but 'a plan for the next payday is plenty' is soft. Give it a bite by contrasting it with a plan you never open.",
       "The five-year plan idea is strong. Keep it.",
       "A bland agreeable lesson scores 5-6 on talkability. Take a clearer side."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 5.6,
+    "pass": false,
+    "notes": [
+      "Accuracy and framing: the math is right ($5,000 x 0.25% = $12.50, $5,000 x 22% = $1,100), but the comparison is a straw man. Nobody thinks a quarter-point hike is the big deal, and the hike is already inside the 22%. Change the turn to: 'The hike adds $12.50. Your APR already costs $1,100.' Cut the 'myth: the rate headline is the big deal' flip, because it invents a belief the viewer doesn't hold.",
+      "Hook: 'Your card is quietly charging you $1,100 a year' is false for anyone who pays in full, and APR isn't 'quiet'. It's printed on the statement. The $1,100 only applies if you carry $5,000 all year. Put that caveat on screen, not just in the caption, e.g. 'Example: $5,000 carried all year'. Consider a hook like 'Your card's rate hike costs $12.50. Your APR costs $1,100.' That is a legitimate A-vs-B with two numbers. Or 'If you carry a balance, your APR is the real bill.'",
+      "Beat 2 on-screen text 'The headline is small' is vague, and the voiceover 'That's your APR' in beat 3 is muddy. Replace the beat 3 line with the worked math: '$5,000 x 22% = $1,100 a year'. Show that equation as the payoff, since it's the calculation the brief asked for. Add 'about, before compounding' in small text.",
+      "Beat 4 is a plain text card with no visual, and 'Check the APR on your statement' isn't a do-it-today action. Use a checklist or a statement mock-up with APR circled, and say: 'Open your card app. Find APR. Multiply by your balance.' End by looping to the hook: 'That number is your real yearly bill.' Caption adds nothing new and has no reason to save or send, so add a rule like 'Balance x APR = your yearly cost' for saves.",
+      "Visual: beats 1 and 4 are just text, and the $12.50 bar will be invisible next to $1,100. Show a card statement with the APR line circled in beat 1, keep the bars in beat 3 and label the tiny bar clearly, and end on the formula. This matches the playbook note to give each beat something to see and keep one new number per beat. Right now $1,100 appears in beats 1, 3 and the caption."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Beat 1 hook \"Carry a balance? APR is the bill, not the hike.\" opens with a question a tired thumb can answer \"no\" to. It's also jargon: \"APR\" and \"the hike\" assume the viewer knows the news. The brief's own hook is stronger and fits the playbook pattern of a named thing plus one number. Use \"Your card is quietly charging you $1,100 a year.\" as beat 1 text and keep the visual.",
+      "Beat 1 receipt visual ends on \"Paid in full? $0 interest\". That contradicts the example, which is a $5,000 balance carried all year, and it shows a number that isn't the point. Change the total line to [\"Interest, 1 year\", \"$1,100\"] or [\"Balance carried\", \"$5,000\"]. Cut the \"Purchases\" row, or show named items like \"Target $84\" if you keep it.",
+      "Beat 2 has four numbers on screen: $5,000, +0.25 pt, $12.50 and 22% APR, plus $1,100. Beat 3 then repeats $5,000, 22% and $1,100. The playbook says one new number per beat and no repeats. Make beat 2 only the contrast, \"Rate hike: $12.50. Your APR: $1,100.\", and drop the \"(tiny)\" label. Make beat 3 the formula \"balance x APR\" with $1,100 as the only result. Don't restate the inputs.",
+      "The \"rate hike\" is never explained. Add 3 words on screen in beat 2, such as \"Fed hike, +0.25 pt\", so the $12.50 has a reason to be there. Also replace \"about, before compounding\" in the count label. It's jargon on screen, and compounding would make the bill higher. Put it in the caption as \"at least about $1,100\" and keep the screen caveat to \"Example: $5,000 at 22%\".",
+      "Nothing here gives the viewer a reason to send it or reply. The caption ends with a generic \"Save this for payday.\" Take a side in the caption, something like \"Ignore the headline. Read your statement.\" Then add one send line naming a person: \"Send to the friend who says 'it's only a quarter point'.\" The last beat's checklist has 4 items and is text-heavy for 3-4 seconds. Cut it to 3 items: \"Find your APR / Times your balance / That's your year\"."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "Accuracy: the caption says 'at least about $1,100', which isn't safe. $5,000 x 22% = $1,100 only if the balance stays at $5,000 all year with simple interest. Paying it down makes it lower, and monthly compounding makes it higher (about $1,200). Write 'about $1,100 if the balance just sits at $5,000'. Put the same caveat on screen in beat 3, not only in beat 1's receipt title.",
+      "Hook: 'quietly charging you $1,100 a year' states a cost as if the viewer owes it. Most 22-35 viewers don't carry $5,000. Name the scene so it lands as 'this is me': 'Your $5,000 card balance costs $1,100 a year.' That follows the playbook's 'Your [named thing] costs $X a year' pattern and the number is now tied to a thing they own.",
+      "Beat 2 line 'The hike adds $12.50. Your APR is the real bill.' is the right turn, but 'Fed hike' is never explained and the flip shows two numbers plus the beat text. Simplify the flip to 'Rate hike: +$12.50' against 'Your APR: $1,100', and drop 'Fed'. Say 'a quarter-point rate hike' once in the voiceover.",
+      "Beats 3 and 4 repeat $1,100 and the APR idea from beats 1 and 2, which the playbook says to stop. Merge them into one beat. Replace 'Times your balance. That's your year.' and the checklist item 'Times your balance' (ungrammatical) with one real action: 'Open your card app. Find the APR. Write it down.' Then loop back to the hook in the last beat, e.g. 'Your APR is your price tag.'",
+      "Shareability and talkability: the send CTA quotes 'it's only a quarter point', which few friends actually say, so it feels made up. Use a scene people recognize: 'Send to the friend who never checks the APR on their card.' Take a side in the caption, e.g. 'Headlines are noise. Your statement is the bill.' Also add permission in the same breath, e.g. 'No shame, most people never look.' Keep the tone calm-older-sibling."
+    ]
+  },
+  {
+    "kind": "reel",
+    "overall": 6.3,
+    "pass": false,
+    "notes": [
+      "Accuracy: the hook says 'The card statement line you skip costs $1,100 a year' as if it applies to everyone. It only holds for a $5,000 balance with no payments. Put the caveat in the hook, e.g. 'On a $5,000 balance, your APR costs about $1,100 a year.' Or keep the hook and show 'Example: $5,000, no payments' in beat 1 too. Also write 'about $1,100' on screen. Monthly compounding with no payments would come to nearer $1,200, so the receipt total '[-$1,100]' reads too exact.",
+      "Accuracy and logic: the twist compares the $12.50 change from a hike with the full $1,100 interest bill. That's apples to oranges, and a sharp viewer will notice. Show it as a like-for-like pair: 'Hike adds $12.50. The 22% itself is $1,100.' Say 'the 0.25% hike' so the $12.50 reads as the increase and $1,100 as the total.",
+      "Clarity: 'rate hike' and 'rate headline' are never explained. Whose hike is it? Add 'Fed' or 'news' once in beat 3, e.g. 'Rate news: +$12.50 on your card'. 'A quarter-point' is jargon for a tired viewer. Write '0.25%'.",
+      "Repetition: $1,100 appears in the hook, the receipt, the flip and the caption. The playbook says to stop repeating one number across beats. Give each beat one new thing. Beat 2 could show the monthly cost (about $92 a month) instead. Beat 3 should be the contrast only. Beat 1 still needs a visual, since a text-only hook is weak for sound-off viewers. Add a card statement with the APR line circled.",
+      "Usefulness, talkability and ending: 'Find the APR, write it down' doesn't change anything. Finish with the action that cuts the $1,100: 'Pay more than the minimum this payday' or 'Ask your card for a lower APR'. Loop back to the hook's number. Take a bolder side, e.g. 'The news headline isn't your bill. Your statement is.' Also drop 'most people never look' from the caption, since it's an unbacked claim. Replace it with a 3-word comment question like 'What's your APR?'."
     ]
   }
 ]

@@ -1,0 +1,167 @@
+{
+  "date": "2027-01-07",
+  "time": "20:45",
+  "format": "reel",
+  "trial": true,
+  "pillar": "debt_basics",
+  "style": "myth",
+  "hook_formula": "The Callout",
+  "topic": "Your card's APR matters more than the rate headline",
+  "angle": "Myth vs math on an example $5,000 balance: the quarter-point hike adds about $12.50 a year, a 22% APR is about $1,100. (rewrite: previous version was weak: gate: Include at least one worked calculation with real example numbers (2+ numbers).)",
+  "hook": "The card statement line you skip costs ==$1,100== a year.",
+  "source": "seasonal",
+  "variant": "r1",
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "The Callout",
+      "text": "The card statement line you skip costs ==$1,100== a year.",
+      "score": 84
+    },
+    {
+      "formula": "Head To Head",
+      "text": "Rate hike: ==$12.50==. Your APR: $1,100.",
+      "score": 74
+    },
+    {
+      "formula": "The Objection",
+      "text": "\"It's just a quarter point.\" Read your ==statement==.",
+      "score": 70
+    },
+    {
+      "formula": "Nobody Tells You",
+      "text": "Nobody tells you your ==APR== is the real bill.",
+      "score": 66
+    },
+    {
+      "formula": "Permission",
+      "text": "You're allowed to ==look== at your card's APR.",
+      "score": 62
+    }
+  ],
+  "caption": "The card statement line you skip costs $1,100 a year.\nExample: about $1,100 if $5,000 just sits at 22% APR all year. A quarter-point rate hike adds about $12.50. Headlines are noise. Your statement is the bill. No shame, most people never look.\nSend this to the friend who never checks the APR on their card.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 69,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.2,
+    "hook_words": 10,
+    "numbers": 4,
+    "humanizer": 79,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.3,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 6,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 7,
+      "accuracy": 6,
+      "visual": 6
+    },
+    "notes": [
+      "Accuracy: the hook says 'The card statement line you skip costs $1,100 a year' as if it applies to everyone. It only holds for a $5,000 balance with no payments. Put the caveat in the hook, e.g. 'On a $5,000 balance, your APR costs about $1,100 a year.' Or keep the hook and show 'Example: $5,000, no payments' in beat 1 too. Also write 'about $1,100' on screen. Monthly compounding with no payments would come to nearer $1,200, so the receipt total '[-$1,100]' reads too exact.",
+      "Accuracy and logic: the twist compares the $12.50 change from a hike with the full $1,100 interest bill. That's apples to oranges, and a sharp viewer will notice. Show it as a like-for-like pair: 'Hike adds $12.50. The 22% itself is $1,100.' Say 'the 0.25% hike' so the $12.50 reads as the increase and $1,100 as the total.",
+      "Clarity: 'rate hike' and 'rate headline' are never explained. Whose hike is it? Add 'Fed' or 'news' once in beat 3, e.g. 'Rate news: +$12.50 on your card'. 'A quarter-point' is jargon for a tired viewer. Write '0.25%'.",
+      "Repetition: $1,100 appears in the hook, the receipt, the flip and the caption. The playbook says to stop repeating one number across beats. Give each beat one new thing. Beat 2 could show the monthly cost (about $92 a month) instead. Beat 3 should be the contrast only. Beat 1 still needs a visual, since a text-only hook is weak for sound-off viewers. Add a card statement with the APR line circled.",
+      "Usefulness, talkability and ending: 'Find the APR, write it down' doesn't change anything. Finish with the action that cuts the $1,100: 'Pay more than the minimum this payday' or 'Ask your card for a lower APR'. Loop back to the hook's number. Take a bolder side, e.g. 'The news headline isn't your bill. Your statement is.' Also drop 'most people never look' from the caption, since it's an unbacked claim. Replace it with a 3-word comment question like 'What's your APR?'."
+    ]
+  },
+  "scheduled_at": "2027-01-07T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 212",
+  "beats": [
+    {
+      "line": "The card statement line you skip costs $1,100 a year.",
+      "text": "The card statement line you skip costs ==$1,100== a year.",
+      "label": "the catch",
+      "cta": false
+    },
+    {
+      "line": "That's $5,000 at 22%, left alone.",
+      "text": "$5,000 at ==22%==",
+      "label": "the math",
+      "visual": {
+        "type": "receipt",
+        "title": "Example: $5,000 that ==just sits==",
+        "items": [
+          [
+            "Card balance",
+            "$5,000"
+          ],
+          [
+            "APR",
+            "22%"
+          ],
+          [
+            "Payments this year",
+            "none"
+          ]
+        ],
+        "total": [
+          "Interest, 1 year",
+          "[-$1,100]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A quarter-point rate hike adds $12.50. Your APR is the bill.",
+      "text": "Hike vs ==APR==",
+      "label": "the twist",
+      "visual": {
+        "type": "flip",
+        "myth": "Rate hike: +$12.50",
+        "fact": "Your APR: $1,100 if it sits",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Open your card app. Your APR is your price tag.",
+      "text": "Find your ==APR==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Do this ==today==",
+        "items": [
+          "Open your card app",
+          "Find the APR",
+          "Write it down"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "The card statement line you skip costs ==$1,100== a year.",
+  "cover_sub": "if you carry a balance",
+  "template": "paper",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.397
+  }
+}
