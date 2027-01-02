@@ -1,0 +1,177 @@
+{
+  "date": "2027-01-08",
+  "time": "18:30",
+  "format": "reel",
+  "topic": "Paying off last Christmas at $61 a week",
+  "angle": "Example: $1,223 owed divided by 20 weeks is about $61, gone by late May before interest; save CTA.",
+  "pillar": "debt_basics",
+  "score": 75,
+  "hook_formula": 14,
+  "hook": "Christmas is still on your card. ==$1,223==.",
+  "style": "countup",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "Christmas is still on your card. ==$1,223==.",
+      "score": 82
+    },
+    {
+      "formula": "20 Permission",
+      "text": "You're allowed to pay off Christmas ==slowly==.",
+      "score": 73
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Paying Christmas off slowly is ==fine==.",
+      "score": 68
+    },
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you Christmas ==keeps charging== interest.",
+      "score": 66
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop ==ignoring== the Christmas balance on your card.",
+      "score": 64
+    }
+  ],
+  "caption": "Christmas is still on your card. $1,223.\nExample: $61 every Friday for about 21 weeks, even with roughly $55 of interest at 24% APR, and it's gone by early June. Paying slowly isn't failing. Ignoring it is.\nSave this for the day you set up Friday's payment.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 100,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.1,
+    "hook_words": 7,
+    "numbers": 4,
+    "humanizer": 72,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 6,
+      "stakes": 5,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Timeline doesn't match the brief. The brief says 20 weeks and late May before interest. The draft says 21 Fridays and early June with interest. The 21 is defensible ($1,223 plus about $55 interest is about $1,278, and $1,278 / $61 is about 21 payments). But 21 Fridays from Jan 8 ends May 28, not early June. Pick one start date, then write 'first payment Jan 8, last one May 28' or 'first payment Jan 15, last one June 4'. Keep that one date in the beat, checklist and caption.",
+      "Beat 1 is overloaded. The hook line plus the receipt show 5 dollar figures ($1,223, $612, $340, $271, and the total $1,223 again). The playbook says max 2 numbers per frame. Cut the receipt to 3 named items with no amounts, or show only the total. Keep $1,223 large and once. Use 'Gifts, flights home, party food' so the named things carry the feeling.",
+      "The last beat repeats what beats 2 and 3 already said. The checklist restates $61, 21 Fridays and early June, and 'gone by early June' is also the beat text. The playbook flags repeated numbers. Make the checklist actions only: 'Open your card app', 'Set autopay: Fridays', 'Pick the amount'. Leave $61 and the date to the beat text.",
+      "Stakes and talkability are soft. $55 of interest is a small number and the lesson is correct but mild. Either make $55 the payoff ('Slow costs $55. Ignoring it costs more.' and show the same balance left alone at 24% for a year, about $290 extra) or add a side-taking line. Tweak the flip to 'Paying slowly isn't failing. Pretending it's not there is.' A send CTA on a later post could name 'the friend still paying off December'.",
+      "Keep the 'Example: 24% APR' caveat on screen, but show the weekly math once. Beat 2 says '$61 a Friday' and the voiceover says 'About $61', while the brief's $1,223 / 20 = $61.15 leaves about $3. Say 'about $61' on screen and name the assumption, 'before interest', in beat 2. Then beat 3 can introduce the $55 as the new number. The last voiceover line ('21 Fridays. Christmas gone by early June. Save this for set-up day.') is also too long for the final beat. Trim it to 'Set it up Friday. Save this.'"
+    ]
+  },
+  "scheduled_at": "2027-01-08T18:30:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 217",
+  "beats": [
+    {
+      "line": "Christmas is still on your card. $1,223.",
+      "text": "Christmas is still on your card. ==$1,223==.",
+      "label": "january card",
+      "visual": {
+        "type": "receipt",
+        "title": "Last ==Christmas==, still on the card",
+        "items": [
+          [
+            "Gifts",
+            "[-$612]"
+          ],
+          [
+            "Flights home",
+            "[-$340]"
+          ],
+          [
+            "Party and food",
+            "[-$271]"
+          ]
+        ],
+        "total": [
+          "Still owed",
+          "[-$1,223]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Split it. About $61 every Friday.",
+      "text": "Split it: ==$61== a Friday",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$61",
+        "label": "every ==Friday== until it's gone"
+      },
+      "cta": false
+    },
+    {
+      "line": "Slow costs about $55. Paying slowly isn't failing. Ignoring it is.",
+      "text": "Slow is ==not== failing",
+      "label": "the catch",
+      "visual": {
+        "type": "flip",
+        "myth": "Paying it off slowly is failing.",
+        "fact": "It costs about ==$55== extra. Example: 24% APR.",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "21 Fridays. Christmas gone by early June. Save this for set-up day.",
+      "text": "Christmas, gone by ==early June==",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Set up ==Friday==",
+        "items": [
+          "Autopay $61 every Friday",
+          "21 Fridays, that's it",
+          "Christmas gone by early June"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "the real number",
+  "cover_text": "Christmas is still on your card",
+  "cover_sub": "smaller than you think",
+  "template": "bar",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 17.04
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-08T20:30:00-05:00",
+    "status": "queued"
+  }
+}

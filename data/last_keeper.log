@@ -81,3 +81,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 14.6s
+[autopilot] generate: 2027-01-08-1200-lunch-vs-rent-check-the-bigger-line (reel, editor 6.8, hook #22 score 84, grade -0.2, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-08 gate failed (1): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.']
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 5.7 (best 5.7) -> rewrite: ["Beat 1 has no number and no visual. 'Christmas on your card isn't a ==crisis==.' is a bland reassurance, and it's not the brief's hook ('If Christmas is still on your card, start here'). Open with the named scene plus the one number, e.g. 'Christmas is still on your card. $1,223.' Show a card statement with the $1,223 circled. The playbook's best holds were 'Your [named thing] ... $X'.", "Beat 2 says 'Split it over 20 weeks' before the reader knows what 'it' is. $1,223 doesn't appear until beat 3. Move $1,223 to beat 2 as the receipt or statement visual. Then the count visual shows '$61 a week'. Beat 3 then carries only the new info: halfway at week ten, done by late May."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy: 'gone by late May' conflicts with '+$55 interest'. If you pay only $61 a week for 20 weeks at 24% APR, a small balance is left over. Fix the last beat to 'about 21 weeks, early June with interest', or raise the payment to about $64 a week. Then use one date everywhere, including the hook and caption.", "Hook: use the Callout version 'Christmas is still on your card. $1,223.' It beats the briefed 'start here', which is vague and has no number. Drop 'Christmas on your card, gone by late May' as an alternate, since it makes the same date promise."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.8 (best 6.8) -> rewrite: ["Timeline doesn't match the brief. The brief says 20 weeks and late May before interest. The draft says 21 Fridays and early June with interest. The 21 is defensible ($1,223 plus about $55 interest is about $1,278, and $1,278 / $61 is about 21 payments). But 21 Fridays from Jan 8 ends May 28, not early June. Pick one start date, then write 'first payment Jan 8, last one May 28' or 'first payment Jan 15, last one June 4'. Keep that one date in the beat, checklist and caption.", "Beat 1 is overloaded. The hook line plus the receipt show 5 dollar figures ($1,223, $612, $340, $271, and the total $1,223 again). The playbook says max 2 numbers per frame. Cut the receipt to 3 named items with no amounts, or show only the total. Keep $1,223 large and once. Use 'Gifts, flights home, party food' so the named things carry the feeling."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 17.0s
