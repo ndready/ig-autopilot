@@ -68,3 +68,16 @@
 [autopilot] generate: editor 6.6 (best 6.7) -> rewrite: ["Accuracy: the versus slide says 'Raise, moved first' = 'Kept', but the math slide moves only $25 of the $50. Change the right side to 'Half kept' with the note '$25 a check in savings'. Otherwise the slide promises the whole $1,300 and the next slide delivers half.", "Accuracy: the headline number is $1,300, but the action only saves $650 ($25 x 26). Show $650 on screen, for example a math line '$25 x 26 = $650 saved'. Then the reader sees what the habit actually does."]
 [autopilot] llm[carousel] ok
 [autopilot] llm[editor-carousel] ok
+[autopilot] generate: 2027-01-08-1000-your-raise-is-gone-before-you-see-it (carousel, editor 7, hook #14 score 86, grade 3.9, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.3) -> rewrite: ["Beat 2 line '$28 a week is $1,456 a year. Small.' undercuts itself. $1,456 is more than the $1,000 first goal, and calling it small is a judgment the math doesn't back up. Write: '$28 a week. $1,456 a year. Real money, just not the big one.' That keeps the permission and stays honest.", "Too many numbers are spoken across the reel: $28, $1,456, $2,000, $24,000. The playbook says one new number per beat. Drop the weekly and monthly figures from the voice. Say 'Lunch, $1,456 a year' in beat 2 and 'Rent, $24,000' in beat 3. Put '$28 a week' and '$2,000 a month' only in small caveat text, e.g. 'Example: $28 lunches, $2,000 rent'. Also, the bars in beat 3 repeat $1,456, which is the repeat-number habit the playbook says to stop."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.4 (best 6.4) -> rewrite: ["Receipt and math don't match. Beat 1 shows one $14 Tuesday lunch, but beat 2 says $28 a week. A sound-off viewer has to guess it's two lunches. Change the receipt title to 'Lunch x2 a week' and make the total '[-$28]', or add 'x2' on screen. Then $28 x 52 = $1,456 follows directly.", "The action contradicts the twist. Beat 3 says 'Rent is fixed', then beat 4 says 'Find your biggest line', which is rent, so the viewer has nothing to do. Pick one idea. For example: 'Rent is the big line. Lunch is the small one. Check the lines you can move.' Then make the action 'Open your bank app. Circle one fee or subscription.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.3 (best 6.4) -> rewrite: ["Hook: 'Your lunch isn't the $24,000 problem.' A cold $24,000 means nothing in one second, and the viewer has to work out that it's rent. Go back to the brief's feeling-first line: 'Your lunch is not why you're broke.' Keep $24,000 for beat 3, where it lands as the reveal.", "Beat 1 has no visual, so the opening frame is text only. Show a receipt with 'Chicken bowl $14' and a circled total, or a lunch bag next to a rent notice. The named thing on screen is what held watch time in the playbook."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 14.6s

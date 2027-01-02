@@ -1,0 +1,169 @@
+{
+  "date": "2027-01-08",
+  "time": "12:00",
+  "format": "reel",
+  "topic": "Lunch vs rent: check the bigger line",
+  "angle": "Myth flip: example $28 lunch a week is $1,456 a year, rent at $2,000 a month is $24,000; send CTA naming the friend who blames lunch.",
+  "pillar": "spending_traps",
+  "score": 75,
+  "hook_formula": 22,
+  "hook": "Your lunch is ==not== why you're broke.",
+  "style": "myth",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 22,
+      "text": "Your lunch is ==not== why you're broke.",
+      "score": 84
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==eat lunch== out.",
+      "score": 66
+    },
+    {
+      "formula": 12,
+      "text": "\"Lunch is why I'm broke.\" ==Check the math==.",
+      "score": 63
+    },
+    {
+      "formula": 17,
+      "text": "Lunch vs rent: one is ==16 times== bigger.",
+      "score": 62
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you which ==bill== is the big one.",
+      "score": 57
+    }
+  ],
+  "caption": "Your lunch is not why you're broke.\nExample: two $14 lunches a week is $1,456 a year. Rent at $2,000 a month is $24,000, about 16 times more. Keep the lunch and check the bigger line first.\nSend this to the friend who blames lunch.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": -0.2,
+    "hook_words": 7,
+    "numbers": 3,
+    "humanizer": 78,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 7,
+      "usefulness": 6,
+      "specificity": 7,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 7,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 4 is overloaded. The line 'Rent's 16 times that. Open your bank app. Find your biggest line. Send this to the friend who blames lunch.' is about 20 words and carries a result, two actions and a send CTA. Cut it to 'Rent's 16 times that. Send this to the friend who blames lunch.' Move the bank-app action to the on-screen checklist, or drop the send CTA and keep one action.",
+      "The lunch example is weak and easy to argue with. Two lunches a week is a small, convenient figure, and a commenter will say 'I buy lunch five days a week.' Either use the brief's '$28 lunch a week' framing so the hook, math and caption match the source, or state the scope on screen, such as 'Example: $14 bowl, twice a week'. Keep the $1,456 only if you keep that scope.",
+      "Too many numbers for a 10-18 second reel: $14, $1,456, $24,000, $2,000, 12 months and 16 times. The playbook says one new number per beat. In beat 3, show only '$24,000 rent' and drop '$2,000 x 12' from the visual, or drop '16 times' from the voice line. Leave the $2,000 math in the caption.",
+      "The versus visual in beat 1 shows lunch as '$14' and rent as 'due'. That is a weak comparison on the opening frame, because the viewer sees $14 against no number. Show a real rent figure or an outsized bar so the myth flip lands sound-off. The same applies to beat 3: 'Rent is the big line' is a flat label. Use 'Rent: 16x your lunch habit' or similar.",
+      "The final checklist item 'Lunch stays' is not an action. Make it 'Keep the lunch', or replace it with a do-today step such as 'Write your rent next to your lunch total'. The permission is good ('Keep the lunch'), but the takeaway that rent is bigger than lunch is obvious. Add a sharper second layer, for example 'Rent is fixed, so check the small bills you can still change', or the line will read as the 100th 'lunch isn't the problem' post.",
+      "Small accuracy and tone point: 'Your lunch is not why you're broke' is absolute. Soften it slightly in the caption, for example 'Your lunch usually isn't the biggest line', so it stays bold without claiming something the post can't prove. 24,000 / 1,456 is about 16.5, so 'about 16 times' is fine in the caption, but use 'about' in the voice line too."
+    ]
+  },
+  "scheduled_at": "2027-01-08T12:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "ink",
+  "page": "page 216",
+  "beats": [
+    {
+      "line": "Your lunch is not why you're broke.",
+      "text": "Your lunch is ==not== why you're broke.",
+      "label": "the myth",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "lunch",
+          "value": "$14",
+          "note": "one chicken bowl"
+        },
+        "right": {
+          "label": "rent",
+          "value": "due",
+          "note": "the 1st, every month"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Two lunches a week: $1,456 a year.",
+      "text": "Example: two $14 lunches a week",
+      "label": "the math",
+      "visual": {
+        "type": "flip",
+        "myth": "Lunch is why I'm broke",
+        "fact": "Two $14 lunches a week: ==$1,456== a year",
+        "flip_at": 1.6
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent is $24,000.",
+      "text": "Rent is the ==big== line",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$24,000",
+        "label": "Example: $2,000 x 12 months of ==rent=="
+      },
+      "cta": false
+    },
+    {
+      "line": "Rent's 16 times that. Open your bank app. Find your biggest line. Send this to the friend who blames lunch.",
+      "text": "Keep the ==lunch==. Know the big line.",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Keep the lunch. Know the big line.",
+        "items": [
+          "Open your bank app",
+          "Find your biggest line",
+          "Lunch stays"
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "myth or math",
+  "cover_text": "Your lunch is not why you're broke",
+  "cover_sub": "look at the bigger line",
+  "template": "card",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 14.608
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-08T14:00:00-05:00",
+    "status": "queued"
+  }
+}
