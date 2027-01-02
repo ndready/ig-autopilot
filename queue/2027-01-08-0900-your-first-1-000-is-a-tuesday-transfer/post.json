@@ -1,0 +1,185 @@
+{
+  "date": "2027-01-08",
+  "time": "09:00",
+  "format": "reel",
+  "topic": "Your first $1,000 is a Tuesday transfer",
+  "angle": "Example: $77 a week hits $1,000 in 13 weeks; pick a boring Tuesday, set it once, follow CTA.",
+  "pillar": "first_1000",
+  "score": 76,
+  "hook_formula": "Named scene + one number",
+  "hook": "Your first ==$1,000== is a boring Tuesday.",
+  "style": "notebook",
+  "source": "outlier",
+  "trial": true,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": "3 Nobody Tells You",
+      "text": "Nobody tells you $1,000 gets saved on a ==Tuesday==.",
+      "score": 74
+    },
+    {
+      "formula": "Named scene + one number",
+      "text": "Your first ==$1,000== is a boring Tuesday.",
+      "score": 84
+    },
+    {
+      "formula": "10 If This, Then Watch",
+      "text": "Broke by the 20th? Try a ==Tuesday==.",
+      "score": 72
+    },
+    {
+      "formula": "2 Negative Command",
+      "text": "Stop saving ==whatever's left== at the end of the month.",
+      "score": 66
+    },
+    {
+      "formula": "22 Contrarian Flip",
+      "text": "Saving $1,000 isn't a big moment. It's a ==Tuesday==.",
+      "score": 70
+    }
+  ],
+  "caption": "Your first $1,000 is a boring Tuesday.\nExample: $77 a week is $1,001 in 13 weeks. Then a $400 car repair comes out of savings, not a 24% card.\nSet the $77 transfer for this Tuesday.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 73,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 7,
+    "numbers": 7,
+    "humanizer": 92,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.8,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 6,
+      "originality": 7,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 8
+    },
+    "notes": [
+      "Two ideas are fighting. The post is 'set a Tuesday transfer' in beats 1-2, then beat 3 turns into 'a 24% card vs savings for a car repair'. Cut the repair twist, or make it one line. A cleaner twist is 'Tuesday beats payday-leftovers because it moves before you can spend it'. This follows the one post = one idea rule.",
+      "Beat 3 stacks $400, 24% and $96, and beat 4 adds $601 and $400 again. That breaks the playbook rule of one new number per beat. Show only '+$96' in the versus, and put the caveat on screen: 'Example: $400 carried a year at 24%'. Right now the $96 has no stated timeframe on its own screen.",
+      "The 'Boring wins' logic is shaky. Paying from savings leaves $601, but the reader's real fear is being down $400. Reword the last beat to loop back to the hook, for example 'Tuesday's $77 is why a $400 repair isn't a crisis'. Make the final on-screen text the rule, e.g. 'Same day. Every week.' Drop 'Still saved: $601'.",
+      "Beat 1 line 'Your first $1,000 is a boring Tuesday' reads as a slogan, not a felt scene. Lead with the feeling, for example 'Broke before payday? Fix it on a Tuesday.' If you keep the brief's hook, 'Nobody tells you $1,000 gets saved on a Tuesday' is fine. Don't use the 'Nobody tells you' and 'boring Tuesday' lines together.",
+      "The CTA is weak and inconsistent. The brief asks for a follow CTA, but the last beat only says 'Set it today' and the caption never says 'Follow for one money page a day'. The reel says 'today' while the caption says 'this Tuesday'. Use one action: 'Set the $77 transfer now, for Tuesday.' Then add the follow line to the caption. Nothing here gives a send hook. Add 'Send to the friend who says \"I'll save what's left\"' in the next send-CTA slot.",
+      "The receipt's total '[-$77]' looks like leftover markup. Make sure it renders as '-$77'. Beat 2 also duplicates the hook's number logic ($77 x 13 weeks = $1,001), so the $1,001 on screen is fine. Just label it 'about $1,000' in the voice so the near-$1,000 doesn't feel fussy."
+    ]
+  },
+  "scheduled_at": "2027-01-08T09:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "cobalt",
+  "page": "page 214",
+  "beats": [
+    {
+      "line": "Your first $1,000 is a boring Tuesday.",
+      "text": "Your first ==$1,000== is a boring Tuesday.",
+      "label": "tuesday",
+      "visual": {
+        "type": "receipt",
+        "title": "Your ==bank app==, Tuesday",
+        "items": [
+          [
+            "From",
+            "Checking"
+          ],
+          [
+            "To",
+            "Savings"
+          ],
+          [
+            "Repeats",
+            "Every week"
+          ]
+        ],
+        "total": [
+          "Moved",
+          "[-$77]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Move $77 each Tuesday. Thirteen weeks: $1,001.",
+      "text": "Thirteen small Tuesdays",
+      "label": "the math",
+      "visual": {
+        "type": "count",
+        "number": "$1,001",
+        "label": "$77 x ==13 weeks=="
+      },
+      "cta": false
+    },
+    {
+      "line": "A $400 repair on a 24% card costs about $96 extra.",
+      "text": "The card adds ==$96==",
+      "label": "the twist",
+      "visual": {
+        "type": "versus",
+        "left": {
+          "label": "on a 24% card",
+          "value": "+$96",
+          "note": "extra, in a year"
+        },
+        "right": {
+          "label": "from savings",
+          "value": "$0",
+          "note": "no extra"
+        }
+      },
+      "cta": false
+    },
+    {
+      "line": "Paid from savings, you'd still have $601. Boring wins. Set it today.",
+      "text": "Still saved: ==$601==",
+      "label": "remember",
+      "visual": {
+        "type": "split",
+        "title": "Your savings, after ==one repair==",
+        "items": [
+          [
+            "Car repair",
+            "$400"
+          ],
+          [
+            "Still saved",
+            "$601"
+          ]
+        ]
+      },
+      "cta": true
+    }
+  ],
+  "series": "one page",
+  "cover_text": "Your first ==$1,000== is a boring Tuesday",
+  "cover_sub": "set it once",
+  "template": "soft",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 18.917
+  }
+}
