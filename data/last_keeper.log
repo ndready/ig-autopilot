@@ -52,3 +52,19 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 18.9s
+[autopilot] generate: 2027-01-08-0900-your-first-1-000-is-a-tuesday-transfer (reel, editor 6.8, hook #Named scene + one number score 84, grade 1.8, gate pass)
+[autopilot] llm[carousel] ok
+[autopilot] generate: 2027-01-08 gate failed (3): ['Hook needs a feeling, a contrast (but/not/never/nobody/stop/instead...) or one number.', 'Reading level is grade 7.1; rewrite in shorter sentences and plainer words (grade 6 or lower).', 'Slides [8] have more than 30 words; max 25 per slide.']
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.7 (best 6.7) -> rewrite: ["Slides 4, 5, 6 and 8 all say the same thing: $50 in, $25 moved, $650 saved. The playbook says one new number per beat, and $1,300 and $650 each show up three times. Cut the split slide (6) and the table (8), or merge them into one. That gives a tight 7 slides: cover, why, big $1,300, versus, math, checklist, cta. If you keep a screenshot slide, make it the only place the full table appears and drop the math slide's duplicate lines.", "The cover line 'Your $50 raise is already gone.' leaves it unclear whether $50 is per paycheck or per month. It also reads as if the raise vanishes, and the carousel then says it blends in. Write 'Your $50 raise is already gone' only if slide 2 immediately shows '$50 more per biweekly check'. Put the caveat on screen in slide 3 or 4: 'Example: $50 more take-home, 26 paychecks a year'. The playbook asks for the caveat on screen, and it also settles gross vs net."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.7) -> rewrite: ["Slide 6 contradicts the bars slide. The math line '= $25 still yours' implies the moved $25 isn't yours, while slide 5 says moving $25 means you kept $650. Rewrite the math as 'Raise on one check [+$50]', 'Moved to savings [-$25]', '= $25 left to spend, guilt-free'. That also sets up the permission line in the checklist.", "The CTA body 'Half to you now. Half to future you. Both count.' muddies the idea. Replace it with a plain stance, e.g. 'Spend half your raise. Just move the other half first.' Keep 'Examples, not advice.'"]
+[autopilot] llm[carousel] ok
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok
+[autopilot] generate: editor 6.6 (best 6.7) -> rewrite: ["Accuracy: the versus slide says 'Raise, moved first' = 'Kept', but the math slide moves only $25 of the $50. Change the right side to 'Half kept' with the note '$25 a check in savings'. Otherwise the slide promises the whole $1,300 and the next slide delivers half.", "Accuracy: the headline number is $1,300, but the action only saves $650 ($25 x 26). Show $650 on screen, for example a math line '$25 x 26 = $650 saved'. Then the reader sees what the habit actually does."]
+[autopilot] llm[carousel] ok
+[autopilot] llm[editor-carousel] ok

@@ -1,0 +1,193 @@
+{
+  "date": "2027-01-08",
+  "time": "10:00",
+  "format": "carousel",
+  "topic": "Your raise is gone before you see it",
+  "angle": "Example: $50 more per biweekly check is $1,300 a year; move $25 first, table summary, save CTA (3-5 word cover).",
+  "pillar": "paycheck_math",
+  "score": 77,
+  "hook_formula": 14,
+  "hook": "You never ==felt== your raise.",
+  "style": "notebook",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 86,
+  "hooks": [
+    {
+      "formula": 14,
+      "text": "You never ==felt== your raise.",
+      "score": 86
+    },
+    {
+      "formula": "#3 Nobody Tells You",
+      "text": "Nobody tells you a raise feels like ==nothing==.",
+      "score": 78
+    },
+    {
+      "formula": "#20 Permission",
+      "text": "You're allowed to ==spend== half your raise.",
+      "score": 76
+    },
+    {
+      "formula": "#22 Contrarian Flip",
+      "text": "Raises don't vanish. You just ==don't notice== them.",
+      "score": 72
+    },
+    {
+      "formula": "#10 If This, Then Watch",
+      "text": "Just got a raise? ==Read this== first.",
+      "score": 62
+    }
+  ],
+  "caption": "You never felt your raise.\nExample: $50 more take-home per biweekly check is $1,300 a year. Move $25 first and that's $650 saved.\nSend this to the friend who just got a raise.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 80,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 3.9,
+    "hook_words": 5,
+    "numbers": 20,
+    "humanizer": 84,
+    "fails": []
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 8,
+      "talkability": 6,
+      "usefulness": 8,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 6,
+      "shareability": 6,
+      "stakes": 6,
+      "accuracy": 8,
+      "visual": 7
+    },
+    "notes": [
+      "CTA conflict: the brief asks for a save CTA, but slide 7 says 'screenshot this' and slide 8 plus the caption say 'Send this to the friend who just got a raise.' That is two CTAs. Pick one. Change slide 8 title to 'Save this for the day your raise lands.' and the caption's last line to 'Save this for payday 1 of your raise.' Keep the send CTA for the next post.",
+      "Repeated numbers: $1,300 appears on slide 3, the table and the caption, and $650 appears on slide 5, the table and the caption. The playbook says one new number per beat. Drop the $1,300 row from the table, or cut the $650 line from slide 5's math. Slide 5 should stay per-check ('$25 moved each payday'). Let the table carry the yearly totals.",
+      "Slide 5 math mixes per-check and yearly figures in one block ('+$50', '-$25', '= $650 saved a year'). The jump is easy to misread. Rewrite the lines as '$50 raise per check', '- $25 moved to savings', '= $25 kept to spend', then put '$25 x 26 = $650 a year' as the highlighted result.",
+      "Slide 5 body 'Do it before the first check lands' clashes with the title 'Move half on payday' and with slide 2, where the raise has already landed. Write 'Set the transfer for payday, before the money hits your spending.'",
+      "The table breaks the half-your-raise idea: the $50 row moves 100% of the raise, so it is no longer 'half'. Make the rows '$10, $25, $50 moved' with a note 'Half of a $50 raise is $25'. Or change the rows to raises of $20, $50 and $100 with half moved ($260, $650, $1,300). The total row 'Your pick x 26 checks / a year' is awkward; use 'x 26 paychecks = your year'.",
+      "Slide 3 big_number title is a wall of text for a big-number slide: 'a year. Example: $50 more take-home on each biweekly check, 26 checks.' Shorten the label to 'a year from a $50 raise' and move the caveat to the body: 'Example: $50 more take-home, 26 biweekly checks.'",
+      "Slide 4 versus is vague: 'Gone' vs 'Half kept', 'No plan, no trace'. Show numbers on both sides: '$0 saved' vs '$650 saved', with notes 'Spent without noticing' and '$25 moved each payday'. That makes it a visible contrast and a stronger stakes beat.",
+      "Slide 6 has two weak items: 'Spot the gap from before' is vague (write 'Compare new take-home to your last check'), and it overlaps the table as a second save slide. Merge them, or move the checklist after the table so the arc is cover, why, number, compare, how, table, checklist, cta."
+    ]
+  },
+  "scheduled_at": "2027-01-08T10:00:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 215",
+  "slides": [
+    {
+      "template": "cover",
+      "hook": "You never ==felt== your raise.",
+      "sub": "$50 more per check",
+      "kicker": "paycheck math"
+    },
+    {
+      "template": "step",
+      "label": "why",
+      "title": "Payday 3: same groceries, same gas, ==$50== gone.",
+      "body": "Nothing felt different, so nothing got saved."
+    },
+    {
+      "template": "big",
+      "number": "$1,300",
+      "title": "a year. Example: $50 more take-home on each biweekly check, 26 checks."
+    },
+    {
+      "template": "versus",
+      "left": {
+        "label": "Raise, no plan",
+        "value": "Gone",
+        "note": "No plan, no trace"
+      },
+      "right": {
+        "label": "Raise, half moved",
+        "value": "Half kept",
+        "note": "$25 a check in savings"
+      }
+    },
+    {
+      "template": "step",
+      "label": "the trick",
+      "title": "Move half on ==payday==.",
+      "body": "Do it before the first check lands.",
+      "math": [
+        "Raise on one check [+$50]",
+        "Moved to savings [-$25]",
+        "= $650 saved a year ($25 x 26)"
+      ]
+    },
+    {
+      "template": "checklist",
+      "title": "Do this when the raise lands",
+      "items": [
+        "Find your new take-home",
+        "Spot the gap from before",
+        "Set a $25 transfer for payday",
+        "Spend the other half"
+      ]
+    },
+    {
+      "template": "table",
+      "kicker": "screenshot this",
+      "title": "Pick a number, keep it",
+      "rows": [
+        [
+          "Move $10 a check",
+          "[+$260]"
+        ],
+        [
+          "Move $25 a check",
+          "[+$650]"
+        ],
+        [
+          "Move $50 a check",
+          "[+$1,300]"
+        ]
+      ],
+      "total": [
+        "Your pick x 26 checks",
+        "a year"
+      ]
+    },
+    {
+      "template": "cta",
+      "title": "Send this to the friend who just got a raise.",
+      "body": "Spend half your raise. Bank the other half first, guilt-free. Examples, not advice."
+    }
+  ],
+  "alt_text": "Eight-slide carousel from onepage.habits. The cover reads 'You never felt your raise' with the sub line '$50 more per check'. The second slide says that by payday 3 it's the same groceries, the same gas, and the $50 is gone. A big number shows $1,300 a year, an example of $50 more take-home on each of 26 biweekly checks. A versus slide compares a raise with no plan (gone) to a raise with half moved (half kept, $25 a check in savings). A worked example shows a $50 raise, $25 moved to savings, and $650 saved a year from $25 x 26. A four-item checklist follows, then a table to screenshot: moving $10, $25 or $50 a check adds up to $260, $650 or $1,300 a year over 26 checks. The last slide says to send it to the friend who just got a raise: spend half your raise, bank the other half first. Examples, not advice.",
+  "files": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "design_lint": [],
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-08T12:00:00-05:00",
+    "status": "queued"
+  }
+}
