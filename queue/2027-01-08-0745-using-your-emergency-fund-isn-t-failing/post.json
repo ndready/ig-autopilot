@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-08",
+  "time": "07:45",
+  "format": "reel",
+  "topic": "Using your emergency fund isn't failing",
+  "angle": "Checklist of what counts (car repair yes, concert no), then refill at $50 a week; one number $1,000; save CTA.",
+  "pillar": "guilt_free",
+  "score": 77,
+  "hook_formula": 20,
+  "hook": "Using your emergency fund isn't ==failing==.",
+  "style": "checklist",
+  "source": "seasonal",
+  "trial": false,
+  "hook_score": 84,
+  "hooks": [
+    {
+      "formula": 20,
+      "text": "Using your emergency fund isn't ==failing==.",
+      "score": 84
+    },
+    {
+      "formula": 22,
+      "text": "Spending your emergency fund isn't the mistake. ==Not refilling== is.",
+      "score": 72
+    },
+    {
+      "formula": 3,
+      "text": "Nobody tells you it's meant to be ==spent==.",
+      "score": 69
+    },
+    {
+      "formula": 14,
+      "text": "For everyone who ==felt bad== after a car repair.",
+      "score": 67
+    },
+    {
+      "formula": 10,
+      "text": "If a car repair just ate your fund, ==read this==.",
+      "score": 66
+    }
+  ],
+  "caption": "Using your emergency fund isn't failing.\nExample: a $400 repair leaves you $600. Put back $50 a week and you're whole in 8 weeks.\nSave this for payday.\nExamples, not advice.\n#personalfinance #bnpl #debtfree #emergencyfund",
+  "hashtags": [
+    "#personalfinance",
+    "#bnpl",
+    "#debtfree",
+    "#emergencyfund"
+  ],
+  "humanizer": {
+    "score": 86,
+    "verdict": "PASS",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 2.9,
+    "hook_words": 6,
+    "numbers": 3,
+    "humanizer": 75,
+    "fails": []
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 7,
+      "usefulness": 8,
+      "specificity": 7,
+      "clarity": 8,
+      "originality": 6,
+      "shareability": 5,
+      "stakes": 4,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Accuracy/consistency: the spoken line says 'Set a $50 payday transfer' but the caption says '$50 a week' and the brief says weekly. 'Payday' for a monthly-paid audience (our audience is paid monthly) makes it $50 a month, which is 8 months, not 8 weeks. Pick one. Fix the line to 'Set a $50 transfer every Friday' and the caption to match, or say 'Move $50 every week', and keep 'Whole again in 8 weeks'.",
+      "Number chain: beat 1 shows $1,000, then $400, $600, $50, 8 weeks, and the bars add $200 and $0. That's 5+ numbers in 4 beats, which breaks the 'one new number per beat' rule. Cut the $600 (the reader can subtract) and drop the 4-week bar. Bars can be just 'Start $600' and 'Week 8 $1,000', so the bars show the fund refilling to the $1,000 hook number.",
+      "Bars visual is misleading: 'Start $0, 4 weeks $200, 8 weeks $400' shows the amount put back, but the fund starts at $600. The viewer sees $0 and thinks the fund is empty. Show the fund balance: $600 -> $800 -> $1,000. That makes the payoff loop back to the $1,000 in beat 1.",
+      "Stakes are low and the payoff is soft. A $400 repair is believable but the reel never makes the reader feel the cost of NOT refilling. Add one stake line in beat 4: 'Skip refilling and the next surprise lands on the card.' Tie it to BNPL/card creep, which is the audience's pain. It gives the reel a reason to exist beyond a permission slip.",
+      "Shareability and talkability are weak: the save CTA is in the caption only ('Save this for payday') and no beat has cta:true. Make the last beat carry it: 'Save this for the next surprise bill.' Also sharpen the bold line. 'That's not an emergency. That's a Tuesday.' is good, so put it on screen instead of the bland 'Not an ==emergency==.' Consider ending the caption with a 3-word question: 'Concert tickets: emergency?' to drive replies.",
+      "Hook is a bit generic: 'isn't failing' is a familiar reframe. The named scene version (formula 14 or 10, 'If a car repair just ate your fund') is more concrete and gives a felt scene. Consider 'A car repair ate your fund. You didn't fail.' (8 words, no math). Also the beat 1 visual label 'Example: a fund, a $400 repair' is clunky. Use 'Example: $1,000 fund, $400 repair' so that the two numbers read as one scene.",
+      "Beat 2 checklist mixes 'yes' items with a 'cut' item in one list and has 4 rows, which is fine, but the 'cut' styling must read sound-off. Make the concert row visibly crossed out with an X, and add a short tick/X mark so the viewer gets yes vs no without audio. Also the spoken line is long for a beat (about 16 words); trim to 'Car repair, vet bill: yes. Concert tickets: no.' and keep the Tuesday joke only if it fits."
+    ]
+  },
+  "scheduled_at": "2027-01-08T07:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "lime",
+  "page": "page 213",
+  "beats": [
+    {
+      "line": "Using your emergency fund isn't failing.",
+      "text": "Using your emergency fund isn't ==failing==.",
+      "label": "permission",
+      "visual": {
+        "type": "count",
+        "number": "$1,000",
+        "label": "Example: a ==fund==, a $400 repair"
+      },
+      "cta": false
+    },
+    {
+      "line": "Car repair, vet bill: yes. Concert tickets? That's not an emergency. That's a Tuesday.",
+      "text": "Concert tickets? Not an ==emergency==.",
+      "label": "what counts",
+      "visual": {
+        "type": "checklist",
+        "title": "What it's ==for==",
+        "items": [
+          "Car repair",
+          "Vet bill",
+          "Flight home",
+          [
+            "Concert tickets",
+            "cut"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "A $400 repair. You still have $600.",
+      "text": "A ==$400== repair. You still have $600.",
+      "label": "the math",
+      "visual": {
+        "type": "split",
+        "title": "Example: a ==$400== repair",
+        "items": [
+          [
+            "Spent",
+            "$400"
+          ],
+          [
+            "Still there",
+            "$600"
+          ]
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Set a $50 payday transfer. The fund did its job.",
+      "text": "Whole again in ==8 weeks==",
+      "label": "remember",
+      "visual": {
+        "type": "bars",
+        "title": "$50 x 8 = ==$400== back",
+        "items": [
+          [
+            "Start",
+            "$0"
+          ],
+          [
+            "4 weeks",
+            "$200"
+          ],
+          [
+            "8 weeks",
+            "$400"
+          ]
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "do this tonight",
+  "cover_text": "Using it isn't failing",
+  "cover_sub": "guilt not included",
+  "template": "accent",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 15.077
+  },
+  "story": {
+    "file": "story.jpg",
+    "scheduled_at": "2027-01-08T09:45:00-05:00",
+    "status": "queued"
+  }
+}

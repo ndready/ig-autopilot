@@ -18,3 +18,23 @@
 [autopilot] llm[editor-reel] ok
 [0;93m2027-01-02 05:08:59.922155830 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 [autopilot] voice: 4 lines, 15.4s
+[autopilot] generate: 2027-01-07-2045-your-card-s-apr-matters-more-than-the-ra-r1 (reel, editor 6.3, hook #The Callout score 84, grade -0.2, gate pass)
+[autopilot] keeper: replaced 2027-01-07-2045-your-card-s-apr-matters-more-than-the-ra (gate: Include at least one worked calculation with real example numbers (2+ numbers).) -> 2027-01-07-2045-your-card-s-apr-matters-more-than-the-ra-r1
+[autopilot] llm[plan] cut off at max_tokens (blocks: ['thinking'], 0 chars), retrying with 32000
+[autopilot] llm[plan] ok
+[autopilot] plan: 6 posts, 3 accounts to engage
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-08 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 63/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Accuracy and consistency: the brief says one number, $1,000, but the reel uses $400, $600, $50 and 8 weeks. Beat 3's text has two numbers ('$400 repair leaves $600') and its visual title adds a third ('$1,000 fund'). Cut the beat 3 text to 'A ==$400== repair. You still have $600.' and drop the $1,000 from the split title. Beat 4 should be 'Whole again in 8 weeks' with '$50 a week' as the only small label.", "Caveat: the reel says 'whole again in 8 weeks' without saying that is $50 x 8 = $400. Add the math in one line on screen: '$50 x 8 = $400 back'. Show the caveat too: 'Example: $1,000 fund, $400 repair'. The playbook wants the caveat on screen."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.6 (best 6.6) -> rewrite: ["Accuracy/consistency: the spoken line says 'Set a $50 payday transfer' but the caption says '$50 a week' and the brief says weekly. 'Payday' for a monthly-paid audience (our audience is paid monthly) makes it $50 a month, which is 8 months, not 8 weeks. Pick one. Fix the line to 'Set a $50 transfer every Friday' and the caption to match, or say 'Move $50 every week', and keep 'Whole again in 8 weeks'.", "Number chain: beat 1 shows $1,000, then $400, $600, $50, 8 weeks, and the bars add $200 and $0. That's 5+ numbers in 4 beats, which breaks the 'one new number per beat' rule. Cut the $600 (the reader can subtract) and drop the 4-week bar. Bars can be just 'Start $600' and 'Week 8 $1,000', so the bars show the fund refilling to the $1,000 hook number."]
+[autopilot] llm[reel] ok
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6 (best 6.6) -> rewrite: ["Accuracy: the hook and caption say a repair 'ate your fund', but the example is a $400 repair on a $1,000 fund, so $600 is left. Change the hook to 'A car repair dented your fund. That's not failing.' Or make the repair $1,000 and refill in 20 weeks. Pick one story and keep it the same in the hook, the visual and the caption.", "Beat 2 on-screen text 'Concert? That's a ==Tuesday==.' doesn't make sense sound-off, and 'Tuesday' is a random word. Write 'Concert tickets? That's a want.' Also remove the mixed tuple/string items in the checklist. The title 'Tick = yes. X = no' is a legend, so let the ticks and the X show it. Label the visual 'What counts'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 15.1s
