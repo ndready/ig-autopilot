@@ -1,145 +1,5 @@
 [
   {
-    "kind": "threads",
-    "overall": 6.2,
-    "pass": false,
-    "notes": [
-      "'debt isn't a personality trait' is a good belief flip and it takes the reader's side.",
-      "'a number with an interest rate' is abstract. Use a thing they own: the statement they haven't opened.",
-      "'numbers can move' is vague. Give one small action, like looking at it once.",
-      "Avoid anything that sounds like loan advice. Stay on the feeling."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "'broke by the 20th' is a strong named scene and a real pain. Keep it.",
-      "'sounds fake' is good, but say what sounds fake: an emergency fund of 'three months'.",
-      "'that's a real first goal' is a bit soft. Say 'one week of bills' so the bridge is concrete.",
-      "Keep the bridge to a single line pointing at the carousel."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "The quoted excuse is a great opener and the audience will recognise it.",
-      "'motivation peaks on january 1' reads as a fact. Make it a joke: it shows up on january 1 and fades by february.",
-      "'an automatic transfer' is the generic advice everyone gives. Name the amount, $25, so it feels real.",
-      "Keep the dry close: 'doesn't need a mood'."
-    ]
-  },
-  {
-    "kind": "threads",
-    "overall": 5.7,
-    "pass": false,
-    "notes": [
-      "'checking your balance... isn't boring. it's calm.' argues against something nobody said. Open with the feeling people actually have.",
-      "'before or after, which one are you?' has no clear referent. Spell out the two habits.",
-      "Tapping buy first and checking after is the scene, and guilt is the feeling. Use both.",
-      "End with a 3-word answer: before or after."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 7.3,
-    "pass": false,
-    "notes": [
-      "Every calculation checks out: 13 x $700 = $9,100, $700 / $50 = 14 weeks, $9,100 / $50 = 182 weeks, $1,000 / $50 = 20 weeks, 52 x $50 = $2,600. The problem is the premise. $700 a week in bills is about $3,000 a month, which is more than the $2,800 take-home this audience typically has. Use $400 a week instead: three months is $5,200, one week is $400, and $50 a week gets there in 8 weeks. Update every slide and the caption to match.",
-      "Slides 4, 5, 6 and 9 repeat the same $50-a-week, 14-week numbers four times, and the slide 4 versus card is a chain of numbers ($9,100, 182 weeks, $700, 14 weeks). Cut the table slide, which duplicates the checklist and bars. Merge the math slide into the versus slide, or drop the versus 'note' lines and let the bars show the gap. That gives a tighter 8 slides with a different visual on each.",
-      "Slide 2 body: 'It's also where a lot of people quit.' 'A lot' is vague and reads like an invented stat. Write 'Sounds responsible. It's also where you quit by week three.' or 'It's also where the plan dies.' Keep the felt problem and drop the claim.",
-      "Slide 10 body: 'Examples, not advice.' is a stuck-on disclaimer, which the playbook says to stop. Replace it with a dry loop-back to the hook, e.g. 'One week first. Three months can stop sounding fake later.' The caption also has no today-action line. Add 'Set a $50 transfer for payday.'",
-      "Slide 6 labels like 'Week 14: one week' are clumsy, and the '[+$50]' brackets look like leftover markup. Use 'Week 14 / one week of bills' as label and value, drop the brackets, and keep at most 2 numbers per row. For talkability, make slide 7 bolder than 'too small to matter'. Try '\"$400 won't fix anything.\" It fixes the $400 surprise.' That is a line people will reply to."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.8,
-    "pass": false,
-    "notes": [
-      "Pay cycle clash. The checklist says 'Move $50 a week' and the caption says 'Set a $50 transfer for payday', but this audience is paid monthly. One $50 transfer a month takes 8 months, not 8 weeks. Pick one: 'Move $200 on payday ($50 a week)' in both places, and say 'about 2 months' instead of 'in 8' weeks if you go monthly.",
-      "Hook: 'sounds fake' is vague. Does it mean untrue or out of reach? Try 'Three months of bills feels impossible. Start with ==one week==.' It names the feeling clearly, still has no math and stays under 10 words. Keep ==one week== as the only highlight.",
-      "The caption ends with two CTAs: 'Set a $50 transfer for payday' and then 'Send this to the friend...'. The playbook says one CTA per post. Keep the do-it-today action in the caption and let the final slide carry the send prompt. Or cut the action line and keep only the send line. Also add a 3-word comment question to the caption, for example 'What's your week?'.",
-      "Too many ideas on one post. Slide 4 puts three goals on one set of bars ($400, $1,000, $5,200), and the table adds a fourth number, $2,600. The post is meant to be one idea: start with one week. Cut the $1,000 bar to a 2-bar compare of $400 vs $5,200. Move the $1,000 and $2,600 to a single payoff line, since the $1,000 is the account's promise. Also, the table's 'total' row reads 'Every week / $50', which isn't a total. Change it to 'Year one: $2,600'.",
-      "Weak spots in the copy. 'The one that usually lands on a card' is an unsupported claim, so write 'The one that lands on a card if you have no cushion.' Two 'myth' step slides (2 and 5) use the same format. Make slide 5 a compare or a flip instead. The brief example was $700 a week ($9,100), but the draft uses $400 and $5,200. That's fine if every slide matches. Check the cover sub, which could carry '$400 a week' so the reader pictures it. Also confirm 'step', 'big' and 'table' match the renderer's layout names, since the last version failed a design lint."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Slide 5 (versus) has the values swapped. 'no cushion' shows $400 and 'one week saved' shows $0, which is backwards and contradicts the notes next to them. Fix: left 'no cushion' = $0, 'Surprise bill goes on a card'. Right 'one week saved' = $400, 'Surprise bill gets paid in cash'. This is the one accuracy error that must be fixed before publishing.",
-      "Slide 5 is also a weak idea. The quote '$400 won't fix anything.' is a straw man nobody said, so the versus slide doesn't push the story forward. Rewrite the title as a feeling the reader has, like 'A $400 cushion is too small to matter.', then let the versus disprove it with a real scene such as a $380 car repair.",
-      "Slide 8 (table) is ambiguous. The rows are running balances ($400, $1,000, $1,600) but they're labelled '+$', so a reader will add them up and expect more than the $2,400 total. Change the cells to plain balances ('$400', '$1,000', '$1,600') and label the column 'Saved so far'. Or give the rows as paydays: 'Month 2 / $400', 'Month 5 / $1,000', 'Month 12 / $2,400'. Drop 'Month 8: keep going', which is filler.",
-      "Slides 3 and 4 repeat each other. The big $5,200 and the bars both say 'one week is small, three months is huge'. Merge them: keep the bars slide with the 13 x $400 line as its subtitle, and free a slide for the felt problem (the scene of a surprise bill hitting the card). That also stops the draft stacking big, bars and versus, which are all number-vs-number slides.",
-      "Cut the repeated 'Example:' labels and the stuck-on 'Examples, not advice.' in the CTA, because the playbook says to stop stuck-on disclaimers. Trim the cover hook to 10 words or fewer, e.g. 'Three months of bills feels fake. Start with ==one week==.' The caption closer 'What's your week?' is vague, so use 'What's your weekly bill number?' if you want a 3-word answer."
-    ]
-  },
-  {
-    "kind": "carousel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Slide 5 title \"A $400 cushion is too small to matter.\" reads as the claim the post argues against, so a skimmer could take it as the post's own advice. Rewrite it as the real point: \"$400 is small. It still beats $0 when the repair shop calls.\"",
-      "Slide 2 body \"It's also where a lot of plans quit.\" uses a vague phrase and an unbacked claim. Replace it with a plain feeling: \"Sounds responsible. Feels impossible on a $2,800 paycheck.\" That takes the reader's side and drops the stat nobody can verify.",
-      "Slide 4 is all text and no visual. \"That's why one week matters more than it looks\" is filler. Turn it into a receipt or flip: \"$380 repair, no cushion = card\" and let the versus slide carry the payoff. Or cut the slide and the deck tightens to 8.",
-      "Stakes are soft. $400 and $5,200 are fine, but the pull is in the table's $2,400 in a year and the first $1,000 by month 5. Put \"$1,000 by month 5\" on the cover sub or the cta so the reader sees where one week leads. The brief promised it, and the draft only hints at it.",
-      "The deck has two CTAs: a send prompt on the last slide and \"What's your weekly bill number?\" in the caption. The playbook says one CTA only. Keep the send line and end the caption on the do-it-today action: \"Add up one week of bills tonight.\" Also add one dry loop-back to the hook, e.g. \"Three months can wait. One week can't.\""
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 5.8,
-    "pass": false,
-    "notes": [
-      "Beat 3 says 'You paid $12 to dodge $6. That's $6 lost.' The $6 loss is only clear if the viewer does the math ($50 with the candle vs $44 without). Show that on screen instead. Make the versus 'With candle $50' vs 'Just pay shipping $44', and say 'You paid $6 extra for a candle you didn't want.' The current versus ($12 paid, $6 saved) makes viewers wonder why the loss isn't $12.",
-      "The $144 comes from $6 x 24, but that step never appears. Viewers will see $12, $6, $38, $50 and $144, and some will guess $12 x 24 = $288. Add one payoff line: '$6 x 24 = $144'. Change the count label to 'a year in filler regret', or 'a year, for candles you didn't want'. Cut the number of figures per frame to 2.",
-      "The post never gives a do-it-today action and the rule is only implied. Replace the last line 'The candle was the shipping fee' with the rule 'Filler that costs more than shipping isn't free shipping.' Then end on the action: 'Next time, add only what's already on your list, or pay the $6.' The dry 'candle was the shipping fee' loop can stay as the closing sting.",
-      "The loss claim has a missing caveat. If you wanted the candle, nothing was lost. Add 'if you didn't want it' in beat 3 or the caption. It protects accuracy and takes the reader's side instead of mildly scolding them. 'You bought' also lands a bit accusatory. Consider the permission hook 'You're allowed to pay the $6 shipping' (it's in your list), or open the voiceover with 'We've all done it.'",
-      "Beat 1 has no visual, just the hook text. Playbook: give every beat something to see. Put a mini cart or price tags on screen ($12 candle next to a $6 shipping tag) so the contradiction can be seen. In the caption, drop '(example numbers)'; the playbook says no stuck-on disclaimers. Say 'Say a $38 cart...' plainly. Swap the CTA to a send that names someone ('Send this to the friend who adds a filler to hit free shipping'), unless the last post used a send."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.3,
-    "pass": false,
-    "notes": [
-      "Beat 4 line is a wall of speech: '$6 times 24 is $144. Filler isn't free shipping. Add only what's on your list.' Cut it to '$6 extra, twice a month, is $144 a year. Before you add filler, price the shipping alone.' That gives one do-it-today action and a dry loop-back, which the playbook asks for.",
-      "Beat 4 on-screen text 'The candle was the shipping fee.' is a joke, not a rule to remember. Use 'Filler costs more than shipping' or 'Price the shipping alone first'. Also change the count label 'a year of filler regret': it leans on shame, so write 'a year of filler you didn't want'.",
-      "The hook promises permission ('You're allowed to pay the $6 shipping') but nothing pays it off until the last beat. Either open on the brief's stronger scene, 'You bought a $12 candle to save $6.' (a clear contradiction, 2 numbers as an A-vs-B), or make beat 3 say it back: 'Paying $6 was the cheaper choice.'",
-      "Beat 3's versus ($50 vs $44) repeats beat 1's versus, so the visuals feel samey. Make beat 3 a flip or bars showing $44 vs $50, with 'You paid $6 more to save $6' as the reveal. Also fix the receipt: the bracketed '[-$38]', '[-$50]' amounts look like rendering glitches. Use plain '$38', '$12', '$0', and 'You paid $50' with the 'Without candle: $44' line right under it.",
-      "Fix the caption. 'Say a $38 cart...' is the banned 'Say you...' setup, and it just repeats the reel. Open with the scene ('Free shipping at $50. Your cart's at $38.'), state the caveat once ('if you wanted the candle, fine'), and keep one send CTA. Also say whether $144 is a 'twice a month' assumption, so the stakes number feels honest rather than invented."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.4,
-    "pass": false,
-    "notes": [
-      "Accuracy: the count beat reads '$144 a year of filler you didn't want'. $144 is the extra you pay ($6 x 24), not the filler. Twenty-four $12 candles is $288. Change the label to 'extra a year for \"free\" shipping' and keep $144 as the one number.",
-      "The receipt never shows the proof. It has $38 + $12 + $0 = $50 but not the $44 you'd have paid without the filler. Add a second line, or a split with '$50 with filler' and '$44 without'. Then the viewer sees the $6 loss without doing math.",
-      "The flip beat is muddled. 'You paid $6 more to save $6' makes the viewer stop and parse it, and it repeats beat 1. Use myth 'Free shipping saved me $6' and fact '$50 with the candle. $44 without.' Or cut the beat, which also tightens the reel.",
-      "Stakes are thin. $6 a time and $144 a year is mild. Don't invent a bigger number. Instead show how it adds up: '$6 a time' sliding to '$144 a year' on screen, with a plain-words line like 'That's a month of a streaming plan for stuff you didn't pick'. Keep one number.",
-      "The closing line is a lecture: 'Before you add filler, price the shipping alone.' Make it one do-it-today action with a dry loop-back to the hook, e.g. 'Next cart: pay the $6. The candle can stay on the shelf.' Also shorten the voiceover, since beat 4 runs too long for 10-18 seconds."
-    ]
-  },
-  {
-    "kind": "reel",
-    "overall": 6.9,
-    "pass": false,
-    "notes": [
-      "Beat 2, the receipt: it has four dollar amounts ($38, $12, $0, $50). The playbook caps a frame at 2 numbers. Cut the 'Shipping $0' row and make the filler row the hero, e.g. 'Filler candle you didn't want $12'. Then the viewer sees the trap without adding anything up. Also drop the '[-$..]' bracket-and-minus formatting unless the renderer needs it. If it prints literally, it looks like a bug.",
-      "Caption: '(twice a month is an example, not your number)' is the stuck-on disclaimer the playbook says to stop. Delete it. Say 'Do that twice a month and it's $144 a year.' The 'twice a month' wording already makes the example clear.",
-      "Beat 1 has no visual, only the hook text, and the voice line just repeats it. A sound-off viewer sees a text card for the first 2-3 seconds. Show a mini cart with a candle dropping in next to '$6 shipping' or a small versus: '$12 candle' vs '$6 shipping'. Make the scene something you can see.",
-      "Beat 4's voice line is three sentences ('Twice a month is $144 a year. Next cart, pay the $6. Candle stays on the shelf.'). That is a lot for the last beat of a 10-18s reel. Trim to 'Twice a month, that's $144 a year. Pay the $6.' Save the dry candle line for the on-screen text, or cut it. Also the on-screen rule 'Next cart, pay the $6' sits next to the big $144 count and competes with it. Let $144 own the frame.",
-      "Talkability and originality are middling. 'Free shipping filler' is a well-worn tip and the hook is a bit neutral. Give the reader a side to take, e.g. 'Free shipping isn't a deal when you buy a candle you don't want.' Make the caption CTA specific: 'Send this to the friend whose cart always ends at $50.00 exactly.' Also add one caveat in plain words: if you'd have bought the candle anyway, it's not filler."
-    ]
-  },
-  {
     "kind": "reel",
     "overall": 6,
     "pass": false,
@@ -3461,6 +3321,145 @@
       "$240 appears in beat 1, again as the big count in beat 3, and in the caption, and $20 is said twice. The playbook says one new number per beat. Keep $240 in the hook and the final beat only. Let beat 3 show something new, such as '12 runs x $20' as a visual, or drop the count card and give the receipt more time.",
       "Beat 1's flip ('Bulk in the bin is the priciest pack') is a good bold line, but it arrives at 1.6s, after the hook is already read. It also nearly duplicates the hook text. Either cut the flip, or make beat 1 the scene (the bin or drawer with soft spinach) and open the flip on the receipt.",
       "Beat 4 is a long voiceover ('Name two meals first. Can't? Buy the small pack. That's smart, not cheap.') and has no loop back to the hook or any send/save hook. Close with 'Bulk only counts if you eat it' and show $240 becoming $0. Add one reason to send, e.g. 'Send this to the friend who buys the family pack for one person,' or a 3-word comment question like 'What's your tub?'. The follow CTA in the caption is fine, but the reel has no CTA beat. This is a topic angle many accounts already cover, so the named items (spinach tub, avocado bag) are what make it fresh; lean on them."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "The dated pay scene with no math fits the playbook, and the opener is strong.",
+      "'december just sent the invoice' is a good line. 'it's allowed to sting' is soft permission with nothing concrete behind it.",
+      "Name a thing they own. Swap 'the invoice' for 'the card statement' so the reader can picture it.",
+      "There is nothing to do or argue with. End on a stance, e.g. 'the sting is information, not failure.'",
+      "No stakes at all. Even one example figure would lift specificity and stakes."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 4.9,
+    "pass": false,
+    "notes": [
+      "'the charge ... you didn't recognise was ___' is awkward to parse, and 'recognise' is UK spelling for a US audience.",
+      "The blank has no stance, so the reply is a one-word shrug. Make the scene universal and ask for the answer.",
+      "Say what you want to hear: 'every card statement has one charge you swear you never made. what was yours?'",
+      "A named example like a streaming trial or an app renewal would beat the abstract 'charge'."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Line one is a calculation ('three forgotten $12 subscriptions is $432 a year'), and the playbook shows calculation openers get almost no views. Open with the couch.",
+      "The math is correct (3 x $12 x 12 = $432), but the hook carries three numbers. Keep only $432.",
+      "'a couch you never even picked out' is the best image in the post. Lead with it.",
+      "Add a stance or action ending, e.g. 'cancel one tonight.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.5,
+    "pass": false,
+    "notes": [
+      "The 'myth: / math:' labels read like a worksheet, and there is no actual math after 'math:'.",
+      "Drop the labels and speak to the reader: 'you don't need three months saved to start.'",
+      "'$1,000 is the start. three months is the finish line' is a good contrast, but 'the door' lands better than 'the start'.",
+      "This is on-promise for the account ($1,000 first), so keep the single number."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'one of these lasts past february' is a decent tease, but the reader has to get to line two to know what 'these' are.",
+      "The poll question should take a side. Give each option a feeling: virtuous vs possible.",
+      "The options are short and fine (under 25 characters), so keep them.",
+      "Avoid claiming a failure rate for no-spend months. Frame it as a feeling, not a statistic."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "This takes the reader's side and gives permission, which is on voice. The opener is good.",
+      "No number at all. Add one: 'your $400 grocery budget from last january is fiction now.'",
+      "'prices moved and your paycheck stayed put' is the strongest beat. Keep it.",
+      "'budget the new number' is a good actionable stance. Tie it to a month so it feels doable today.",
+      "Stakes are thin without an amount."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'second friday of january' is a great named scene, but the fill-in-the-blank gives no stance.",
+      "A blank invites only a one-word answer. Offer the feeling and ask for the reader's own.",
+      "Add a concrete detail: the balance you check right before you close the app.",
+      "End with a 3-word question: 'dread, fine, or hiding?'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "The hook is a chain of numbers: 'six', 'twenty-four', '$12.50'. That is three numbers and needs math to get it.",
+      "The math is not shown. Six checkouts x 4 payments is 24 payments, but the reader has to work that out, and the total is never given.",
+      "The buy-now-pay-later creep pain is excellent. Lead with the feeling: 'it never felt like a decision.'",
+      "Use one number that matters, like the amount landing in one week.",
+      "Avoid implying the payment schedule. Say 'pay-in-four' plainly and give one example total."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 6.8,
+    "pass": false,
+    "notes": [
+      "'a raise and can't name one thing it paid for' is a strong, relatable hook.",
+      "The bridge line is flat. 'today's carousel is about' sounds like a newsletter.",
+      "No number. A $300 raise example makes it concrete.",
+      "Tell them it's not their fault before the pointer, in the same breath.",
+      "Make the pointer shorter and more curious: 'the carousel shows where it went.'"
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "'doesn't break on rent day' is a fresh belief-flip, and the phone, internet and insurance list is concrete.",
+      "It has no number, so the stakes don't register. Add one: a $340 cluster.",
+      "Say 'the week before payday' to pin the timing.",
+      "End on a stance like 'plan for the small bills.' Keep it short.",
+      "Flag the $340 as an example so it isn't read as a claim."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Two questions are stacked: the fill-in-the-blank and 'keep it or return it?'. It is muddled and the blank is vague.",
+      "Use one line and take a side, e.g. 'i'd return it.'",
+      "Name the scene: the unopened box or bag by the door.",
+      "'keep or return?' is a fine closing question.",
+      "No number, so the stakes are invisible. Fine for a question post, but the stance has to do the work."
+    ]
+  },
+  {
+    "kind": "threads",
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "The line is good and relatable. 'sunday to wednesday' is a nice detail.",
+      "It is the same template as 'guilt isn't a savings plan' (X is a bad savings plan). Vary the shape if both run in the same week.",
+      "Add the one number that works, the $25 payday transfer, to give the stance something to point at.",
+      "'doesn't need your mood' is the best closer. Keep it.",
+      "Cut the first sentence's 'bad savings plan' so the opener isn't a repeat."
     ]
   }
 ]

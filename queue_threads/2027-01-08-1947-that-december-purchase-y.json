@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-08",
+  "time": "19:47",
+  "scheduled_at": "2027-01-08T19:47:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "that december purchase you still haven't opened.\n\nkeep or return? i'd return it.",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 75,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "Two questions are stacked: the fill-in-the-blank and 'keep it or return it?'. It is muddled and the blank is vague.",
+      "Use one line and take a side, e.g. 'i'd return it.'",
+      "Name the scene: the unopened box or bag by the door."
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}

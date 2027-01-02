@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "time": "21:07",
+  "scheduled_at": "2027-01-08T21:07:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "motivation shows up on sunday and leaves by wednesday.\n\nan automatic $25 transfer doesn't need your mood.",
+  "topic_tag": "Saving Money",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "The line is good and relatable. 'sunday to wednesday' is a nice detail.",
+      "It is the same template as 'guilt isn't a savings plan' (X is a bad savings plan). Vary the shape if both run in the same week.",
+      "Add the one number that works, the $25 payday transfer, to give the stance something to point at."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-08-2107-motivation-shows-up-on-s.jpg",
+  "card": "Motivation is a bad ==savings plan=="
+}

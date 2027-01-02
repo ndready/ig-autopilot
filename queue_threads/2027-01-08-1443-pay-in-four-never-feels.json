@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "time": "14:43",
+  "scheduled_at": "2027-01-08T14:43:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "pay-in-four never feels like spending in december.\n\nit does when $75 of payments land in the same week.",
+  "topic_tag": "Debt",
+  "poll": null,
+  "humanizer": {
+    "score": 61,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 5.5,
+    "pass": false,
+    "notes": [
+      "The hook is a chain of numbers: 'six', 'twenty-four', '$12.50'. That is three numbers and needs math to get it.",
+      "The math is not shown. Six checkouts x 4 payments is 24 payments, but the reader has to work that out, and the total is never given.",
+      "The buy-now-pay-later creep pain is excellent. Lead with the feeling: 'it never felt like a decision.'"
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-08-1443-pay-in-four-never-feels.jpg",
+  "card": "6 checkouts, ==24 payments== of [-$12.50]"
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-08",
+  "time": "10:53",
+  "scheduled_at": "2027-01-08T10:53:00-05:00",
+  "pillar": "poll",
+  "hook_formula": null,
+  "text": "no-spend months feel virtuous. treat budgets feel possible.\n\nwhich one lasts past february?",
+  "topic_tag": "Budgeting",
+  "poll": [
+    "No-spend month",
+    "Planned treat budget"
+  ],
+  "humanizer": {
+    "score": 44,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6,
+    "pass": false,
+    "notes": [
+      "'one of these lasts past february' is a decent tease, but the reader has to get to line two to know what 'these' are.",
+      "The poll question should take a side. Give each option a feeling: virtuous vs possible.",
+      "The options are short and fine (under 25 characters), so keep them."
+    ],
+    "rewritten": true
+  },
+  "style": "this-or-that",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-08-1053-no-spend-months-feel-vir.jpg",
+  "card": "==No-spend== month or planned treat budget?"
+}

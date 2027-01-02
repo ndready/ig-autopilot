@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "time": "08:33",
+  "scheduled_at": "2027-01-08T08:33:00-05:00",
+  "pillar": "money_math",
+  "hook_formula": null,
+  "text": "you bought a couch this year and never sat on it.\n\nit's three forgotten subscriptions. $432.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 81,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 6.6,
+    "pass": false,
+    "notes": [
+      "Line one is a calculation ('three forgotten $12 subscriptions is $432 a year'), and the playbook shows calculation openers get almost no views. Open with the couch.",
+      "The math is correct (3 x $12 x 12 = $432), but the hook carries three numbers. Keep only $432.",
+      "'a couch you never even picked out' is the best image in the post. Lead with it."
+    ],
+    "rewritten": true
+  },
+  "style": "receipt",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-08-0833-you-bought-a-couch-this.jpg",
+  "card": "3 forgotten subscriptions: ==[-$432]== a year"
+}

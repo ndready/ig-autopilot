@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "time": "17:33",
+  "scheduled_at": "2027-01-08T17:33:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your month doesn't break on rent day.\n\nit breaks when the phone, internet and insurance land the week before payday. say, $340.",
+  "topic_tag": "Budgeting",
+  "poll": null,
+  "humanizer": {
+    "score": 78,
+    "verdict": "PASS"
+  },
+  "editor": {
+    "overall": 7.2,
+    "pass": false,
+    "notes": [
+      "'doesn't break on rent day' is a fresh belief-flip, and the phone, internet and insurance list is concrete.",
+      "It has no number, so the stakes don't register. Add one: a $340 cluster.",
+      "Say 'the week before payday' to pin the timing."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-08-1733-your-month-doesn-t-break.jpg",
+  "card": "Your month breaks on ==small bills==, not rent"
+}

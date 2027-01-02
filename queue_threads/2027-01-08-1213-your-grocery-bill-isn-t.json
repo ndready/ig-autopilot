@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "time": "12:13",
+  "scheduled_at": "2027-01-08T12:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "your grocery bill isn't creeping because you got careless.\n\nprices moved and your paycheck didn't. your $400 budget from last january is fiction now.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 70,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 7,
+    "pass": false,
+    "notes": [
+      "This takes the reader's side and gives permission, which is on voice. The opener is good.",
+      "No number at all. Add one: 'your $400 grocery budget from last january is fiction now.'",
+      "'prices moved and your paycheck stayed put' is the strongest beat. Keep it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-08-1213-your-grocery-bill-isn-t.jpg",
+  "card": "Groceries didn't creep because you got ==careless=="
+}

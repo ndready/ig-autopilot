@@ -1,0 +1,30 @@
+{
+  "date": "2027-01-08",
+  "time": "07:13",
+  "scheduled_at": "2027-01-08T07:13:00-05:00",
+  "pillar": "take",
+  "hook_formula": null,
+  "text": "you didn't fail at january. december just sent the invoice, and the card statement is allowed to sting.",
+  "topic_tag": "Personal Finance",
+  "poll": null,
+  "humanizer": {
+    "score": 74,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 6.7,
+    "pass": false,
+    "notes": [
+      "The dated pay scene with no math fits the playbook, and the opener is strong.",
+      "'december just sent the invoice' is a good line. 'it's allowed to sting' is soft permission with nothing concrete behind it.",
+      "Name a thing they own. Swap 'the invoice' for 'the card statement' so the reader can picture it."
+    ],
+    "rewritten": true
+  },
+  "style": "take",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0,
+  "image": "queue_threads/img/2027-01-08-0713-you-didn-t-fail-at-janua.jpg",
+  "card": "January you didn't fail. December sent the ==invoice==."
+}

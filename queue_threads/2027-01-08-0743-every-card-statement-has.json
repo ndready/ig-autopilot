@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-08",
+  "time": "07:43",
+  "scheduled_at": "2027-01-08T07:43:00-05:00",
+  "pillar": "question",
+  "hook_formula": null,
+  "text": "every card statement has one charge you swear you never made.\n\nwhat was yours?",
+  "topic_tag": "Money Tips",
+  "poll": null,
+  "humanizer": {
+    "score": 71,
+    "verdict": "FAIL"
+  },
+  "editor": {
+    "overall": 4.9,
+    "pass": false,
+    "notes": [
+      "'the charge ... you didn't recognise was ___' is awkward to parse, and 'recognise' is UK spelling for a US audience.",
+      "The blank has no stance, so the reply is a one-word shrug. Make the scene universal and ask for the answer.",
+      "Say what you want to hear: 'every card statement has one charge you swear you never made. what was yours?'"
+    ],
+    "rewritten": true
+  },
+  "style": "fill-blank",
+  "bar": 3,
+  "status": "queued",
+  "attempts": 0
+}
