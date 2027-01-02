@@ -1,0 +1,176 @@
+{
+  "date": "2027-01-08",
+  "time": "20:45",
+  "format": "reel",
+  "topic": "Bulk pack waste",
+  "angle": "Salad-shape receipt with named items and the wasted ones struck out; example $20 thrown out, about $240 a year at one run a month; follow CTA.",
+  "pillar": "spending_traps",
+  "score": 71,
+  "hook_formula": 6,
+  "hook": "Your fridge drawer costs ==$240== a year.",
+  "style": "receipt",
+  "source": "seasonal",
+  "trial": true,
+  "hook_score": 82,
+  "hooks": [
+    {
+      "formula": 6,
+      "text": "Your fridge drawer costs ==$240== a year.",
+      "score": 82
+    },
+    {
+      "formula": 20,
+      "text": "You're allowed to ==skip== the bulk pack.",
+      "score": 66
+    },
+    {
+      "formula": 14,
+      "text": "This is for everyone who tossed the ==spinach== tub.",
+      "score": 63
+    },
+    {
+      "formula": 22,
+      "text": "Bulk packs aren't cheap if they ==rot==.",
+      "score": 62
+    },
+    {
+      "formula": 17,
+      "text": "Bulk pack vs small pack: the ==$240== math",
+      "score": 52
+    }
+  ],
+  "caption": "Your fridge drawer might be a $240 a year leak.\nOne bulk salad run, $20 in the bin. Once a month, that adds up to $240. Example, not a rule. Name two meals before you buy bulk, or grab the small pack.\nWhat did you toss?\nFollow for one money page a day.\nExamples, not advice.\n#moneyhabits #paycheckbudget #budgetingtips #savingmoney",
+  "hashtags": [
+    "#moneyhabits",
+    "#paycheckbudget",
+    "#budgetingtips",
+    "#savingmoney"
+  ],
+  "humanizer": {
+    "score": 65,
+    "verdict": "FAIL",
+    "fixes": []
+  },
+  "quality": {
+    "grade": 1.8,
+    "hook_words": 7,
+    "numbers": 0,
+    "humanizer": 75,
+    "fails": [
+      "Include at least one worked calculation with real example numbers (2+ numbers)."
+    ]
+  },
+  "editor": {
+    "overall": 6.5,
+    "pass": false,
+    "scores": {
+      "hook": 7,
+      "scroll_stop": 7,
+      "talkability": 5,
+      "usefulness": 7,
+      "specificity": 8,
+      "clarity": 7,
+      "originality": 5,
+      "shareability": 5,
+      "stakes": 6,
+      "accuracy": 7,
+      "visual": 7
+    },
+    "notes": [
+      "Beat 2 receipt: four item prices plus a $20 total is a chain of 5 numbers on one frame. The playbook caps it at 2 per frame. Keep the item names struck out, show the prices small or only on the strike, and make the big '$20' the only loud number.",
+      "Beat 4: 'Can't? Buy the small one' and 'Skipping is allowed' are two versions of the same permission, and 'Two meals, or skip it' repeats them a third time. Cut it to two items: 'Name 2 meals for it' and 'Can't? Buy the small pack.' Put the permission in the voice line, not in a third checklist box.",
+      "The ending never goes back to the hook. Close on the drawer: change the last beat's text to 'Empty drawer, keep the $240' or similar, so the rule to remember loops to 'Your fridge drawer costs $240 a year.'",
+      "Caption has two CTAs ('What did you toss?' plus 'Follow for one money page a day'), and the playbook says one CTA only. Keep the follow line, since that's the brief's CTA, and drop the question. Or make the question the only ask and save the follow for another post. Also the caption opens 'might be a $240 a year leak', which softens the hook's flat claim. Write 'Your fridge drawer can cost $240 a year' and keep 'Example, not a rule' after it.",
+      "Beat 3: the caveat 'Example: $20 wasted, once a month' is small print under the number, but the hook claims $240 as if it's fact. Put 'Example: one $20 bin run a month' on screen earlier, in beat 2 under the receipt, so the claim holds up from the start. Tighten beat 3's line to 'One run a month. $240.' to be sharper, and add a tag-a-friend angle to the last beat, like 'Send this to the friend who buys the 6-pack cucumbers'. Alternate with a save CTA, as the playbook says."
+    ]
+  },
+  "scheduled_at": "2027-01-08T20:45:00-05:00",
+  "status": "queued",
+  "attempts": 0,
+  "design": "onepage.habits",
+  "bar": 3,
+  "ground": "paper",
+  "page": "page 218",
+  "beats": [
+    {
+      "line": "Your fridge drawer costs you two hundred forty dollars a year.",
+      "text": "Your fridge drawer costs ==$240== a year.",
+      "label": "the drawer",
+      "cta": false
+    },
+    {
+      "line": "One bulk salad run. Twenty dollars, gone soft.",
+      "text": "Twenty dollars, ==gone soft==",
+      "label": "the receipt",
+      "visual": {
+        "type": "receipt",
+        "title": "One bulk ==salad== run",
+        "items": [
+          [
+            "Spinach tub",
+            "[-$6]",
+            "cut"
+          ],
+          [
+            "Cucumber 6-pack",
+            "[-$5]",
+            "cut"
+          ],
+          [
+            "Cherry tomatoes",
+            "[-$4]",
+            "cut"
+          ],
+          [
+            "Avocado bag",
+            "[-$5]",
+            "cut"
+          ]
+        ],
+        "total": [
+          "Thrown out",
+          "[-$20]"
+        ]
+      },
+      "cta": false
+    },
+    {
+      "line": "Once a month, that's your year.",
+      "text": "Once a month",
+      "label": "the twist",
+      "visual": {
+        "type": "count",
+        "number": "$240",
+        "label": "a year. Example: $20 wasted, once a month"
+      },
+      "cta": false
+    },
+    {
+      "line": "Name two meals before you buy bulk. Can't? Skipping it's allowed.",
+      "text": "Two meals, or ==skip== it",
+      "label": "remember",
+      "visual": {
+        "type": "checklist",
+        "title": "Before the bulk pack",
+        "items": [
+          "Name 2 meals for it",
+          "Can't? Buy the small one",
+          "Skipping is allowed"
+        ]
+      },
+      "cta": false
+    }
+  ],
+  "series": "receipt check",
+  "cover_text": "Your fridge drawer: ==$240== a year.",
+  "cover_sub": "you've tossed spinach too",
+  "template": "ink",
+  "files": [
+    "reel.mp4"
+  ],
+  "cover": "cover.jpg",
+  "voice": {
+    "voice": "af_heart",
+    "duration": 11.856
+  }
+}

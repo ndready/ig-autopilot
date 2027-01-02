@@ -97,3 +97,20 @@
 [autopilot] llm[reel] ok
 [autopilot] llm[editor-reel] ok
 [autopilot] voice: 4 lines, 17.0s
+[autopilot] generate: 2027-01-08-1830-paying-off-last-christmas-at-61-a-week (reel, editor 6.8, hook #14 score 82, grade 2.1, gate pass)
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-08 gate failed (1): ['Include at least one worked calculation with real example numbers (2+ numbers).']
+[autopilot] llm[reel] ok
+[autopilot] generate: 2027-01-08 gate failed (2): ['Include at least one worked calculation with real example numbers (2+ numbers).', "Reads machine-written (humanizer 61/100): cut filler words, vary sentence length, use 'you'."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.2) -> rewrite: ["Accuracy: the receipt math is wrong. Spinach $6 + cucumbers $5 + tomatoes $4 + avocados $5 = $20, so that part adds up. But the hook says 'You bought the bulk pack' (one pack) while the receipt shows four different items, so the claim doesn't match what's on screen. Change the hook to 'You bought the salad stuff in bulk. You binned $20.' or show one pack thrown out.", "Hook: 'You bought the bulk pack. You threw out $20.' is a flat accusation, and it opens on 'You bought', which the playbook doesn't favour. Try a named scene plus one number: 'Your fridge drawer is a $240 a year problem.' This fits the 'Your [named thing] costs $X a year' test the playbook wants. Alternatively, keep $20 and open on the feeling: 'That soggy spinach tub cost you $6.'"]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.5 (best 6.5) -> rewrite: ["Beat 2 receipt: four item prices plus a $20 total is a chain of 5 numbers on one frame. The playbook caps it at 2 per frame. Keep the item names struck out, show the prices small or only on the strike, and make the big '$20' the only loud number.", "Beat 4: 'Can't? Buy the small one' and 'Skipping is allowed' are two versions of the same permission, and 'Two meals, or skip it' repeats them a third time. Cut it to two items: 'Name 2 meals for it' and 'Can't? Buy the small pack.' Put the permission in the voice line, not in a third checklist box."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] generate: editor 6.2 (best 6.5) -> rewrite: ["CTA clash: beat 4 says 'Send this to your bulk-pack friend' and the caption says 'Follow for one money page a day'. The brief asked for a follow CTA, and the playbook says one CTA only. Cut the send line from the spoken beat and end on the action: 'Name two meals first. Can't? Buy the small pack.' Keep the follow line in the caption only.", "$240 appears in the hook, the count beat and the final beat text. The playbook says one new number per beat. Keep $240 in the hook and the payoff count. Change beat 3's text to something new, like 'Twelve bins a year', and cut '$240' from the last beat."]
+[autopilot] llm[reel] ok
+[autopilot] llm[editor-reel] ok
+[autopilot] voice: 4 lines, 11.9s
